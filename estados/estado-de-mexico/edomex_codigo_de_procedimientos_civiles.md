@@ -7,19 +7,18 @@ jurisdiction: Estado de México
 published: '2002-07-01'
 last_reform: '2021-05-14'
 articles: 1066
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=25392&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-10-13'
+source: https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/ley/doc/codvig003.doc
+publisher: Legislatura del Estado de México
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 superseded_by: CNPCF
+transitory_source: 'Suprema Corte de Justicia de la Nación: el congreso publica menos transitorios'
 ---
 
 # Código de Procedimientos Civiles del Estado de México
 
-## Libro PRIMERO · Parte General
-
-### Título PRIMERO · Jurisdicción
+### TITULO PRIMERO · Jurisdicción
 
 ###### Artículo 1.1.
 
@@ -43,21 +42,15 @@ Las reglas generales sobre substanciación del proceso, regirán en toda activid
 
 Organos jurisdiccionales
 
-*REFORMADO, G.G. 8 DE MAYO DE 2003*
-
 La jurisdicción en el Estado la ejerce el Tribunal Superior de Justicia funcionando en Pleno o Salas Colegiadas y Unitarias Regionales, los Jueces de Primera Instancia y de Cuantía Menor.
 
 ###### Artículo 1.5.
-
-*REFORMADA SU DENOMINACIÓN, G.G. 10 DE MAYO DE 2013*
 
 De la fe pública de los magistrados y de los jueces
 
 Los Magistrados y Jueces en el ejercicio de sus funciones tendrán una fe pública limitada consistente, en que las resoluciones que pronuncien gozarán de certidumbre jurídica y de verdad en cuanto a la interpretación y aplicación de la ley al caso concreto y una vez que causen ejecutoria podrán ser oponibles también a aquellos que no litigaron.
 
 Los Secretarios de Acuerdos, así como los Secretarios Notificadores o Ejecutores adscritos, tendrán una fe pública amplia, en la que podrán certificar la existencia de eventos y circunstancias que dan lugar a hechos jurídicos o no jurídicos, dentro de un procedimiento que sucedan en el ejercicio de sus funciones, ya sea durante el desarrollo de una diligencia judicial, o que así lo ordene a discreción el titular del órgano jurisdiccional al que pertenecen.
-
-*ADICIONADO, G.G. 10 DE MAYO DE 2013*
 
 Las audiencias que se graben en audio y video no requerirán la presencia del secretario de acuerdos, salvo que por la naturaleza de su objeto, el juez estime necesaria la presencia de aquél. En este supuesto, el juez que las presida tendrá fe pública en sus actuaciones y se apoyará de un técnico judicial, quien fungirá como auxiliar de sala.
 
@@ -67,9 +60,9 @@ Otras funciones judiciales
 
 Los Tribunales tendrán intervención de acuerdo con este Código en procedimientos no contenciosos.
 
-### Título SEGUNDO · Organización y Competencia
+### TITULO SEGUNDO · Organización y Competencia
 
-#### Capítulo I · Del Pleno del Tribunal Superior de Justicia
+#### CAPITULO I · Del Pleno del Tribunal Superior de Justicia
 
 ###### Artículo 1.7.
 
@@ -77,27 +70,23 @@ Atribuciones del Pleno
 
 Corresponde al Pleno del Tribunal Superior de Justicia, dirimir los conflictos de competencia que se susciten entre las Salas.
 
-#### Capítulo II · De las Salas Civiles y Familiares
+#### CAPITULO II · De las Salas Civiles y Familiares
 
 ###### Artículo 1.8.
 
 Atribuciones de las Salas Colegiadas civiles y familiares
 
-*REFORMADO, G.G. 8 DE MAYO DE 2003*
-
 Las Salas Colegiadas Civiles y Familiares, conocerán:
 
 I. De la substanciación de los recursos de apelación en contra de sentencias definitivas;
 
-II. De las recusaciones o excusas de sus miembros, de los magistrados unitarios de su jurisdicción, así como de la oposición de las partes, y solicitar en su caso, la designación del sustituto al Presidente del H. Tribunal Superior de Justicia; y
+II. De las recusaciones o excusas de sus miembros, de los magistrados unitarios de su jurisdicción, así como de la oposición de las partes, y solicitar en su caso, la designación del sustituto al presidente del H. Tribunal Superior de Justicia; y
 
 III. De los demás asuntos que les encomiendan otros ordenamientos legales.
 
 ###### Artículo 1.8.1.
 
 Atribuciones de las Salas Unitarias civiles y familiares
-
-*ADICIONADO, G.G. 8 DE MAYO DE 2003*
 
 Las Salas Unitarias civiles y familiares, conocerán:
 
@@ -111,21 +100,15 @@ IV. De los conflictos de competencia que se susciten entre los Jueces; y
 
 V. De los demás asuntos que les encomienden otros ordenamientos legales.
 
-#### Capítulo III · De los Jueces de Primera Instancia
+#### CAPITULO III · De los Jueces de Primera Instancia
 
 ###### Artículo 1.9.
-
-*REFORMADA SU DENOMINACIÓN, G.G. 10 DE MAYO DE 2013*
 
 Atribuciones de los jueces civiles
 
 Los Jueces de Primera Instancia de la materia civil, conocerán y resolverán de:
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 20 DE DICIEMBRE DE 2016*
-
-I. Los juicios civiles y mercantiles cuando el valor del negocio exceda de mil veces el valor diario de la Unidad de Medida y Actualización vigente, o no cuantificables en dinero, con excepción de los que correspondan al derecho familiar y al mercantil, si hubiera en el lugar juzgados de estas materias;
-
-*ADICIONADO, G.G. 5 DE OCTUBRE DE 2011*
+I. Los juicios civiles y mercantiles cuando el valor del negocio exceda de mil veces el valor diario de la Unidad de Medida y Actualización vigente, o no cuantificables en dinero, con excepción de los que correspondan al derecho familiar y al mercantil, si hubiera en el lugar juzgados de estas materias.
 
 También conocerán del juicio oral mercantil, hasta por el monto que señala el Código de Comercio.
 
@@ -145,8 +128,6 @@ Los Jueces de Primera Instancia de la materia familiar conocerán y resolverán 
 
 I. Los asuntos relacionados con el derecho familiar y el estado civil de las personas;
 
-*REFORMADA, G.G. 19 DE FEBRERO DE 2009*
-
 II. Los juicios sucesorios y de petición de herencia;
 
 III. Las diligencias preliminares de consignación en materia familiar;
@@ -157,25 +138,17 @@ V. Los demás asuntos familiares cuyo conocimiento les atribuyan las leyes.
 
 ###### Artículo 1.10.1.
 
-*ADICIONADO, G.G. 10 DE MAYO DE 2013*
-
 Atribuciones de los jueces mercantiles
 
 Los jueces mercantiles de primera instancia conocerán y resolverán los asuntos relacionados con dicha materia.
 
-#### Capítulo IV · De los Jueces de Cuantía Menor
+#### CAPITULO IV · De los Jueces de Cuantía Menor
 
 ###### Artículo 1.11.
 
-*REFORMADA SU DENOMINACIÓN, G.G. 10 DE MAYO DE 2013*
-
 Atribuciones de los jueces de cuantía menor
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 10 DE MAYO DE 2013*
-
 Los jueces de cuantía menor conocerán y resolverán en materia civil y mercantil, respecto de esta última siempre que no existieran, en el ámbito de su competencia, juzgados especializados, de:
-
-*REFORMADA, G.G. 20 DE DICIEMBRE DE 2016*
 
 I. Los juicios cuyo monto no exceda de mil veces el valor diario de la Unidad de Medida y Actualización vigente, exceptuando los asuntos que son de la competencia de los jueces de primera instancia.
 
@@ -185,7 +158,9 @@ III. La diligenciación de exhortos, cartas rogatorias, suplicatorias, requisito
 
 IV. Los demás asuntos cuyo conocimiento les atribuyan las leyes.
 
-### Título TERCERO · Demás Servidores Públicos de la
+### TITULO TERCERO · Demás Servidores Públicos de la
+
+Administración de Justicia
 
 ###### Artículo 1.12.
 
@@ -229,19 +204,13 @@ Fe pública del Secretario
 
 Los Secretarios tienen fe pública en todo lo relativo al ejercicio de su encargo.
 
-*ADICIONADO, G.G. 10 DE MAYO DE 2013*
-
 Los secretarios participarán como fedatarios públicos en el desahogo de audiencias por videoconferencia que se soliciten al órgano jurisdiccional de su adscripción, así como aquéllas que el propio órgano jurisdiccional ordene en el ámbito territorial de competencia.
-
-*ADICIONADO, G.G. 10 DE MAYO DE 2013*
 
 Cuando no exista notificador adscrito, los secretarios realizarán las notificaciones no personales y deberán remitir los expedientes o instructivos de notificaciones personales, acompañando las constancias necesarias a las centrales de ejecutores y notificadores.
 
-Cuidado de expedientes, libros y documentos
-
-*REFORMADO, G.G. 6 DE ENERO DE 2016*
-
 ###### Artículo 1.15.
+
+Cuidado de expedientes, libros y documentos
 
 Los Secretarios son responsables de los expedientes físicos y digitales, libros y documentos que existan en el Juzgado. Cuando, por disposición de la ley o del Juez, deban entregar alguno de los mencionados objetos a otro servidor público, recabarán constancia.
 
@@ -260,8 +229,6 @@ Diligencias fuera del Juzgado
 El cumplimiento de las resoluciones judiciales que tengan lugar fuera del Juzgado, cuando no estén encomendadas a otro servidor, estarán a cargo del Ejecutor. A falta de éste, desempeñará ese cargo el Secretario o el funcionario judicial que el Juez autorice en autos.
 
 ###### Artículo 1.17 Bis.
-
-*ADICIONADO, G.G. 6 DE ENERO DE 2016*
 
 Diligencias por medios electrónicos
 
@@ -311,8 +278,6 @@ En los locales de los Tribunales, las notificaciones pueden realizarlas, indisti
 
 ###### Artículo 1.24 Bis.
 
-*ADICIONADO, G.G. 6 DE ENERO DE 2016*
-
 Notificaciones por correo electrónico
 
 Las notificaciones se podrán realizar por correo electrónico que las partes señalen para efecto de oír y recibir todo tipo de notificaciones y documentos.
@@ -339,7 +304,7 @@ Fe pública de otros servidores judiciales
 
 El Notificador tendrá fe pública en el ejercicio de sus funciones, así como aquellos que expresamente lo determine la ley.
 
-### Título CUARTO · Competencia
+### TITULO CUARTO · Competencia
 
 ###### Artículo 1.28.
 
@@ -479,11 +444,11 @@ V. En los juicios sucesorios, el del lugar donde haya tenido su último domicili
 
 VI. Aquél en cuyo territorio radica el juicio sucesorio para conocer de las acciones:
 
-a). - De petición de herencia;
+a).- De petición de herencia;
 
-b). - Contra la sucesión antes de la partición y adjudicación de los bienes;
+b).- Contra la sucesión antes de la partición y adjudicación de los bienes;
 
-c). - De nulidad, rescisión y evicción de la adjudicación hereditaria;
+c).- De nulidad, rescisión y evicción de la adjudicación hereditaria;
 
 VII. En los concursos de acreedores, el del domicilio del deudor;
 
@@ -491,19 +456,13 @@ VIII. En los procedimientos no contenciosos, el del domicilio del que promueve, 
 
 IX. En los asuntos relativos a la tutela, el de la residencia de los menores o incapacitados, para la designación del tutor, y en los demás casos el del domicilio de éste;
 
-*REFORMADA, G.G. 14 DE MARZO DE 2016*
-
 X. En lo relativo a los impedimentos para contraer matrimonio, el del domicilio de los pretendientes.
 
 XI. Para lo relativo al matrimonio y cuestiones familiares, el del domicilio conyugal o familiar;
 
-*REFORMADA, G.G. 3 DE MAYO DE 2012*
-
 XII. En los procedimientos de divorcio, el del último domicilio donde hicieron vida en común;
 
-XIII. En los casos de alimentos, el del domicilio del acreedor alimentario;
-
-*ADICIONADA, G.G. 16 DE ENERO DE 2007*
+XIII. En los casos de alimentos, el del domicilio del acreedor alimentario.
 
 XIV. En los procedimientos de violencia familiar, el del domicilio del receptor de violencia.
 
@@ -563,9 +522,9 @@ El Juez que se considere incompetente por razón de materia, grado o cuantía pu
 
 Esta resolución es apelable sin efecto suspensivo.
 
-### Título QUINTO · Competencia Subjetiva, Excusas y Recusaciones
+### TITULO QUINTO · Competencia Subjetiva, Excusas y Recusaciones
 
-#### Capítulo I · Garantía de Imparcialidad
+#### CAPITULO I · Garantía de Imparcialidad
 
 ###### Artículo 1.52.
 
@@ -625,7 +584,7 @@ II. De los Jueces, la Sala de su adscripción;
 
 III. De los Secretarios, el titular del Tribunal de que se trate.
 
-#### Capítulo II · De las Excusas
+#### CAPITULO II · De las Excusas
 
 ###### Artículo 1.55.
 
@@ -653,7 +612,7 @@ Si alguna de las partes estima que la excusa no está legalmente fundada, o que 
 
 Si se declara injustificada la excusa, el servidor será sancionado en términos de la propia Ley.
 
-#### Capítulo III · De las Recusaciones
+#### CAPITULO III · De las Recusaciones
 
 ###### Artículo 1.59.
 
@@ -685,11 +644,7 @@ Puede interponerse la recusación hasta antes de citación para sentencia defini
 
 Organo que conoce de la recusación
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 8 DE MAYO DE 2003*
-
 En casos de recusación, conocerán:
-
-*REFORMADA, G.G. 8 DE MAYO DE 2003*
 
 I. De los Magistrados, la Sala Colegiada de la que formen parte, la que se integrará conforme a la ley; tratándose de un magistrado unitario, conocerá la sala colegiada de su jurisdicción.
 
@@ -767,8 +722,6 @@ Los que conozcan de una recusación son irrecusables sólo para ese efecto.
 
 ###### Artículo 1.73.
 
-*REFORMADO, G.G. 20 DE DICIEMBRE DE 2016*
-
 Multas por recusación improcedente y su aplicación
 
 Si se declara improcedente la recusación, se impondrá al recusante una multa hasta de doscientas veces el valor diario de la Unidad de Medida y Actualización vigente, misma que se aplicará al Fondo Auxiliar para la Administración de Justicia.
@@ -791,9 +744,11 @@ Efectos de la recusación improcedente
 
 En la resolución que declare improcedente la recusación, se ordenará hacer efectiva la multa, y se remitirá copia de la misma al recusado quien seguirá conociendo del asunto.
 
-### Título SEXTO · Partes
+### TITULO SEXTO · Partes
 
-#### Capítulo I · De las Personas que pueden Intervenir en el Procedimiento Judicial
+#### CAPITULO I · De las Personas que pueden Intervenir
+
+en el Procedimiento Judicial
 
 ###### Artículo 1.77.
 
@@ -816,8 +771,6 @@ Representación procesal
 Los interesados o sus representantes legítimos podrán comparecer por sí o por mandatario o procurador.
 
 ###### Artículo 1.79 Bis.
-
-*ADICIONADO, G.G. 6 DE AGOSTO DE 2015*
 
 Representación en suplencia
 
@@ -851,7 +804,7 @@ Cambios de legitimación
 
 Los cambios de legitimación en la causa o en el proceso, surten efectos desde que la ley lo señale o a partir de que se hagan constar en el juicio.
 
-#### Capítulo II · Del Litisconsorcio
+#### CAPITULO II · Del Litisconsorcio
 
 ###### Artículo 1.84.
 
@@ -907,21 +860,17 @@ Revocación de representante común
 
 En cualquier estado del juicio, los interesados por unanimidad, pueden revocar el nombramiento de representante común, sustituyéndolo por otro.
 
-#### Capítulo III · De los Patronos
+#### CAPITULO III · De los Patronos
 
 ###### Artículo 1.93.
 
 Patrocinio de Licenciado en Derecho
-
-*REFORMADO, G.G. 1 DE JUNIO DE 2016*
 
 Todo interesado en cualquier actividad judicial debe tener el patrocinio de un Licenciado en Derecho o su equivalente con título y cédula de ejercicio profesional legalmente expedidos; salvo en materia de violencia familiar, alimentos y juicio sumario de usucapión, donde el Juez, en su caso, le designará un defensor público.
 
 ###### Artículo 1.94.
 
 Autorización de las promociones
-
-*REFORMADO, G.G. 1 DE JUNIO DE 2016*
 
 Los Licenciados en derecho autorizarán con su firma autógrafa o electrónica avanzada toda promoción escrita o verbal de sus clientes, para justificar su patrocinio. La falta de firma del profesional, no impedirá que se les dé curso en los juicios de violencia familiar, alimentos y sumario de usucapión. El Juez tomará las medidas necesarias a efecto de que el demandante de violencia familiar, de alimentos y de usucapión en juicio sumario, no quede en estado de indefensión cuando no cuente con licenciado en derecho que lo patrocine y para ello, tomará la medida citada en el artículo anterior y el defensor público lo asistirá en las diligencias en la que deba intervenir.
 
@@ -931,9 +880,9 @@ Exhibición de cédula profesional
 
 Los Tribunales exigirán la presentación de la cédula de ejercicio profesional de los abogados patronos o asesores, la cual registrarán en el libro respectivo. Quienes no la presenten por ningún motivo se les permitirá figurar en audiencias o diligencias, ni enterarse de actuaciones o revisar expedientes. Los servidores judiciales que lo consintieren incurrirán en responsabilidad administrativa conforme a la ley.
 
-### Título SEPTIMO · Actos Procesales en General
+### TITULO SEPTIMO · Actos Procesales en General
 
-#### Capítulo I · De las Formalidades Judiciales
+#### CAPITULO I · De las Formalidades Judiciales
 
 ###### Artículo 1.96.
 
@@ -943,15 +892,11 @@ Las actuaciones judiciales y promociones pueden efectuarse en cualquier forma, s
 
 Deberán escribirse con material indeleble; además de que las promociones cuando presenten correcciones, a través de tachaduras, enmendaduras o entrerrenglonados deberán salvarse con firma del interesado, lo que se hará constar por el servidor judicial al momento de su recepción.
 
-*ADICIONADO, G.G. 6 DE ENERO DE 2016*
-
 Las promociones se podrán presentar vía electrónica en el portal que para tal efecto habilite el Consejo de la Judicatura. Para que se tenga por interpuesta una promoción por medio de un documento electrónico, en dicho escrito deberá constar la Firma Electrónica Avanzada de quien suscribe el documento.
 
-Firmas de promociones y actuaciones judiciales
-
-*REFORMADO, G.G. 6 DE ENERO DE 2016*
-
 ###### Artículo 1.97.
+
+Firma de promociones y actuaciones judiciales
 
 Las promociones y actuaciones judiciales deberán firmarse de forma autógrafa o en su caso con Firma Electrónica Avanzada por quienes las realizan. Las partes si no saben escribir o no pueden firmar, imprimirán su huella.
 
@@ -1015,15 +960,11 @@ Son días hábiles todos los del año, excepto sábados y domingos y los que se�
 
 Horas hábiles
 
-*REFORMADO, G.G. 10 DE MAYO DE 2013*
-
 Son horas hábiles las que median entre las siete y las diecinueve.
 
 ###### Artículo 1.108.
 
 Juicios en los que no hay días y horas inhábiles
-
-*REFORMADO, G.G. 10 DE MAYO DE 2013*
 
 En los juicios sobre alimentos, nulidad de matrimonio, divorcio incausado, restitución internacional de menores, controversias del derecho familiar, servidumbres legales, posesiones y los demás que determinen las leyes, no hay días ni horas inhábiles.
 
@@ -1045,11 +986,7 @@ Inmediación procesal
 
 Los Jueces y Magistrados recibirán por si mismos las declaraciones y presidirán todas las audiencias.
 
-*ADICIONADO, G.G. 10 DE MAYO DE 2013*
-
 Las audiencias podrán desarrollarse por videoconferencia, cuando por su objeto resulte factible, sea posible técnicamente y sea necesario a juicio del juzgador.
-
-*ADICIONADO, G.G. 10 DE MAYO DE 2013*
 
 Las audiencias por videoconferencia serán grabadas en audio y video, el acta se ajustará en lo conducente a lo señalado por el artículo 5.27 de este Código. En ambos lugares deberá haber un Fedatario Público.
 
@@ -1083,9 +1020,11 @@ Alcance de la declaración de nulidad
 
 La nulidad de una actuación no implicará la de las demás que sean independientes de ella.
 
-#### Capítulo II · De la Presentación de Escritos y Promociones
+#### CAPITULO II · De la Presentación de Escritos y Promociones
 
 ###### Artículo 1.116.
+
+Tiempo de presentación de promociones
 
 Las promociones físicas sólo podrán presentarse dentro del horario laborable que señale el Consejo de la Judicatura.
 
@@ -1099,13 +1038,9 @@ II. Las promociones que se presenten en día hábil pero hora inhábil, se tendr
 
 Constancia de presentación de promociones
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 6 DE ENERO DE 2016*
-
 En las promociones presentadas en forma física se hará constar el día y la hora de su presentación y el número de anexos debidamente descritos, sellándola y rubricándola la persona autorizada para ello.
 
 Lo mismo se hará en la copia que será devuelta al interesado.
-
-*ADICIONADO, G.G. 6 DE ENERO DE 2016*
 
 Para el caso de las promociones presentadas vía electrónica, el portal que habilite el Consejo de la Judicatura, emitirá un acuse de recibo en el que consten los datos establecidos en el párrafo anterior. El acuse de recibo será enviado por documento electrónico al promovente y al Juzgado respectivo.
 
@@ -1113,13 +1048,9 @@ Para el caso de las promociones presentadas vía electrónica, el portal que hab
 
 Razón de cuenta de promociones
 
-*REFORMADO, G.G. 6 DE ENERO DE 2016*
-
 El Secretario dará cuenta al titular del Tribunal con la presentación de las promociones físicas o en su caso vía electrónica a más tardar al día siguiente. La razón de cuenta se firmará autógrafa o en su caso electrónicamente por aquel y el Juez o Magistrado.
 
 ###### Artículo 1.119.
-
-*REFORMADA SU DENOMINACIÓN, G.G. 10 DE MAYO DE 2013*
 
 Presentación de promociones y digitalización
 
@@ -1127,21 +1058,13 @@ A través de la Oficialía de Partes Común, donde las haya, se presentarán los
 
 A los escritos y sus copias se les anotarán los requisitos que para las demás promociones.
 
-*ADICIONADO, G.G. 10 DE MAYO DE 2013*
-
 En la oficialía de partes común se digitalizarán las demandas y los documentos base de la acción y, en su oportunidad, se integrarán al expediente electrónico respectivo, para su consulta, por quienes hayan sido autorizados para ello, conforme a la regulación que para tal efecto emita el Consejo de la Judicatura del Estado, remitiéndose inmediatamente al juzgado en turno, quien acusará el correspondiente recibo.
 
-*ADICIONADO, G.G. 10 DE MAYO DE 2013*
-
 En los lugares donde no exista dicha oficialía, la recepción y digitalización se hará por el juzgado ante el que se presenten tales documentos.
-
-*ADICIONADO, G.G. 10 DE MAYO DE 2013*
 
 Los titulares de los órganos jurisdiccionales serán los responsables de vigilar la digitalización de todas las promociones y documentos que presenten las partes y que se incorpore el contenido de los acuerdos, resoluciones o sentencias y toda información relacionada con los expedientes en el sistema. Los secretarios de acuerdos vigilarán que, tanto en el expediente electrónico como en el impreso, sea incorporada cada promoción, documento, el contenido de autos y resoluciones, a fin de que coincidan en su totalidad. El Consejo de la Judicatura del Estado emitirá los acuerdos generales que considere necesarios, a efecto de establecer las bases y el correcto funcionamiento del expediente electrónico. En caso de falta de coincidencia entre el expediente electrónico con el impreso, a petición de parte o de oficio, será subsanada por el órgano jurisdiccional.
 
 ###### Artículo 1.119 Bis.
-
-*ADICIONADO, G.G. 6 DE ENERO DE 2016*
 
 Presentación de demanda vía electrónica
 
@@ -1150,8 +1073,6 @@ Los interesados en promover procedimiento podrán presentar su escrito de demand
 Una vez recibido el escrito de demanda, se emitirá un acuse de recibido en el que constarán los datos establecidos para el caso de presentación de promociones especificando además, el juzgado al que fue turnada la demanda.
 
 Cuando el escrito de demanda se presente a través de medios electrónicos los documentos base de la acción podrán presentarse en vía electrónica, pudiendo requerirse los originales de dichos instrumentos en el momento procesal que el Juez determine para tal efecto.
-
-*ADICIONADO, G.G. 5 DE ABRIL DE 2021*
 
 Lo anterior, con apercibimiento para el caso de omisión, de que se tendrán por ciertos los hechos que se pretendan demostrar con la prueba que, en su caso, haya motivado el requerimiento.
 
@@ -1167,13 +1088,11 @@ Los escritos que se refieran al mismo asunto que se tramita o vaya a tramitarse 
 
 ###### Artículo 1.121.
 
-*REFORMADO, G.G. 20 DE DICIEMBRE DE 2016*
-
 Sanción por tratar de eludir turno
 
 Si se comprueba alguna acción eludiendo el turno, una vez presentado un escrito por el que se inicie un procedimiento, ya sea exhibiendo varios del mismo para elegir el Juzgado que convenga, ya desistiéndose de la instancia, sin acreditar la necesidad de hacerlo, o cualquier otra acción similar, el promovente y sus abogados patronos se harán acreedores solidariamente a una multa de cien veces el valor diario de la Unidad de Medida y Actualización vigente que impondrá el Tribunal que continúe conociendo, se turnará el asunto y se dará vista al Ministerio Público para los efectos de iniciar la averiguación correspondiente.
 
-#### Capítulo III · Del Orden, Correcciones Disciplinarias y Medios de Apremio
+#### CAPITULO III · Del Orden, Correcciones Disciplinarias y Medios de Apremio
 
 ###### Artículo 1.122.
 
@@ -1189,8 +1108,6 @@ Es corrección disciplinaria:
 
 I. El apercibimiento o amonestación;
 
-*REFORMADA, G.G. 20 DE DICIEMBRE DE 2016*
-
 II. La multa que no exceda de cien veces el valor diario de la Unidad de Medida y Actualización vigente.
 
 ###### Artículo 1.124.
@@ -1198,8 +1115,6 @@ II. La multa que no exceda de cien veces el valor diario de la Unidad de Medida 
 Medios de apremio
 
 Los Jueces para hacer cumplir sus determinaciones, siempre que no existan otros específicos determinados por la Ley, pueden emplear indistintamente, los siguientes medios de apremio:
-
-*REFORMADA, G.G. 20 DE DICIEMBRE DE 2016*
 
 I. Multa hasta de cien veces el valor diario de la Unidad de Medida y Actualización vigente, que podrá duplicarse en caso de reincidencia.
 
@@ -1211,19 +1126,17 @@ IV. Cateo por orden escrita;
 
 V. Arresto hasta por treinta y seis horas.
 
-*ADICIONADO, G.G. 31 DE JULIO DE 2015*
-
 Impuesta la medida de apremio y de no ser cumplimentada la determinación judicial, previo apercibimiento, se procederá contra el rebelde por el delito de desobediencia.
 
-#### Capítulo IV · Del Control y Reposición de Autos y Expedición de Copias
+#### CAPITULO IV · Del Control y Reposición de Autos
+
+y Expedición de Copias
 
 ###### Artículo 1.125.
 
 Folio y rúbrica de expedientes
 
 Los Secretarios foliarán debidamente los expedientes, al agregarse cada una de las hojas; rubricarán todas éstas en el centro de lo escrito y pondrán el sello del Tribunal en el fondo del cuaderno, de manera que queden selladas las dos caras.
-
-*ADICIONADO, G.G. 6 DE ENERO DE 2016*
 
 Para el caso del expediente digital, el Consejo de la Judicatura establecerá en un acuerdo general, la forma en la que se realizará la foliación y el sellado de los archivos que se adjunten.
 
@@ -1257,8 +1170,6 @@ Expedición de copias certificadas
 
 Si uno de los litigantes pide copia certificada de un documento o pieza que obre en el expediente, el Juzgador de oficio, o el contrario, podrán adicionar copias de otras constancias a las solicitadas, a más tardar al día siguiente; de no hacerlo se expedirán en la forma inicialmente pedida.
 
-*ADICIONADO, G.G. 6 DE ENERO DE 2016*
-
 Los documentos que obren en el expediente digital, podrán descargarse e imprimirse por cualquiera de las partes y tendrán el carácter de copias certificadas si cuentan con la cadena de Firma Electrónica Avanzada del Secretario o el Sello Electrónico respectivo.
 
 ###### Artículo 1.131.
@@ -1279,7 +1190,7 @@ Certificación de copias
 
 Las copias de constancias judiciales serán certificadas y autorizadas por el Secretario del Tribunal que las expida.
 
-#### Capítulo V · De los Principios Rectores del Proceso
+#### CAPITULO V · De los Principios Rectores del Proceso
 
 ###### Artículo 1.134.
 
@@ -1311,13 +1222,11 @@ Principio de dirección del proceso
 
 La dirección del proceso está confiada al Juez, el que la ejercerá de acuerdo con las disposiciones de este Código; deberá tomar las medidas que ordena la ley para prevenir y, en su caso, sancionar cualquier actividad u omisión con la finalidad de impedir el fraude procesal, la colusión y las conductas ilícitas o dilatorias.
 
-#### Capítulo VI · De la Denuncia de Hechos Delictuosos
+#### CAPITULO VI · De la Denuncia de Hechos Delictuosos
 
 ###### Artículo 1.139.
 
 Intervención del Ministerio Público
-
-*REFORMADO, G.G. 9 DE AGOSTO DE 2012*
 
 Cuando en un negocio judicial, se denuncien hechos presumiblemente delictuosos, el Juez de los autos, los pondrá de inmediato en conocimiento del Ministerio Público, para los efectos conducentes.
 
@@ -1327,13 +1236,11 @@ Suspensión de citación para sentencia sólo por consignación de los hechos
 
 Solo cuando el Ministerio Público ejercite acción penal, y los hechos son de tal naturaleza que si se llegare a dictar sentencia con motivo de ellos, ésta deba necesariamente influir en la resolución civil, el Ministerio Público pedirá y el Juez podrá ordenar que se suspenda el procedimiento, hasta que se resuelva el asunto penal.
 
-#### Capítulo VII · De los Exhortos y Despachos
+#### CAPITULO VII · De los Exhortos y Despachos
 
 ###### Artículo 1.141.
 
 Remisión de exhortos y despachos
-
-*REFORMADO, G.G. 6 DE ENERO DE 2016*
 
 Las diligencias que deban practicarse fuera del territorio competencial de donde se siga el juicio, se encomendarán por exhorto o despacho de manera física o en su caso electrónica, al Juez del lugar correspondiente.
 
@@ -1375,11 +1282,9 @@ Medio de remitir los exhortos
 
 Los Tribunales pueden, si lo consideran conveniente, acordar que los exhortos y despachos que manden expedir se entreguen, para hacerlos llegar a su destino, a la parte interesada que hubiere solicitado la práctica de la diligencia, quien los devolverá dentro del plazo de tres días de practicada la diligencia, si por su conducto se devuelven. De no hacerlo en ese plazo se le aplicarán los medios de apremio.
 
-*ADICIONADO, G.G. 29 DE NOVIEMBRE DE 2013*
-
 Los exhortos y despachos entre tribunales del Estado y entre éstos y otros tribunales podrán remitirse por medios electrónicos, conforme a los lineamientos que al respecto emita el Consejo de la Judicatura. Debiendo dejar constancia en autos cuando se haga por dichos medios. Todas las constancias para la diligenciación se remitirán digitalizadas de oficio.
 
-#### Capítulo VIII · De los Plazos Judiciales
+#### CAPITULO VIII · De los Plazos Judiciales
 
 ###### Artículo 1.148.
 
@@ -1485,8 +1390,6 @@ Sólo disfrutará del plazo extraordinario la parte a quien se conceda y únicam
 
 ###### Artículo 1.163.
 
-*REFORMADO, G.G. 20 DE DICIEMBRE DE 2016*
-
 Multa por no realizarse el acto procesal
 
 Cuando no se lleve a cabo la diligencia para la cual se concedió el plazo extraordinario, por causas imputables al solicitante, se le impondrá una multa hasta de quinientas veces el valor diario de la Unidad de Medida y Actualización vigente, que se aplicará en favor de la contraparte en vía de indemnización.
@@ -1497,7 +1400,7 @@ Plazo de tres días
 
 Cuando la ley no señale plazo para la práctica de algún acto procesal o para el ejercicio de una facultad, se tiene por señalado el de tres días.
 
-#### Capítulo IX · De las Notificaciones y Citaciones
+#### CAPITULO IX · De las Notificaciones y Citaciones
 
 ###### Artículo 1.165.
 
@@ -1514,8 +1417,6 @@ III. Por lista en los lugares donde las resoluciones no se incluyan en el Bolet�
 IV. Por correo certificado;
 
 V. Por edictos;
-
-*REFORMADA, G.G. 6 DE ENERO DE 2016*
 
 VI. Vía electrónica.
 
@@ -1535,11 +1436,7 @@ La resolución en que se mande hacer una notificación, citación o emplazamient
 
 ###### Artículo 1.168.
 
-*REFORMADO, G.G. 10 DE MAYO DE 2013*
-
 Domicilio o correo electrónico institucional para oír notificaciones personales
-
-*REFORMADO, G.G. 6 DE ENERO DE 2016*
 
 Las partes, en el primer escrito o en la primera diligencia judicial en que intervengan, deben señalar el correo electrónico para la realización de notificaciones vía electrónica, y el domicilio en la población en que esté ubicado el Tribunal, para que se les hagan las notificaciones que deban ser personales.
 
@@ -1551,21 +1448,15 @@ Debe señalarse también el domicilio en que ha de hacerse la primera notificaci
 
 ###### Artículo 1.170.
 
-*REFORMADA SU DENOMINACIÓN, G.G. 10 DE MAYO DE 2013*
-
 Notificaciones cuando no se señala lugar
-
-*REFORMADO, G.G. 6 DE ENERO DE 2016*
 
 Cuando una de las partes no señale correo electrónico o domicilio físico para oír notificaciones, las que deban ser personales se le harán por lista y boletín.
 
 ###### Artículo 1.171.
 
-*REFORMADO, G.G. 10 DE MAYO DE 2013*
-
 Domicilio o correo electrónico institucional inexistente
 
-También se harán por lista y boletín las notificaciones que deban ser personales, en caso de que se señale domicilio o correo electrónico institucional inexistente, previo cercioramiento y razón del notificador.
+También se harán por lista y boletín las notificaciones que deban ser personales, en caso de que se señale domicilio o correo electrónico institucional inexistente, previo cercíoramiento y razón del notificador.
 
 ###### Artículo 1.172.
 
@@ -1591,9 +1482,7 @@ IV. En los demás casos señalados en este Código.
 
 Modo de practicar notificaciones personales
 
-*REFORMADO, G.G. 6 DE ENERO DE 2016*
-
-Las notificaciones personales se harán al interesado, o a través de su representante, o procurador, o de quien se encuentre en el domicilio físico o por correo electrónico designado, entregándose instructivo en el cual se hará constar la fecha y hora; el nombre del promovente, el Juez que manda practicar la diligencia; la determinación que se manda notificar, comprendiendo sólo la parte resolutiva, si fuere sentencia.
+Las notificaciones personales se harán al interesado, o a través de su representante, o procurador, o de quien se encuentre en el domicilio físico o por correo electrónico designado, entregándose instructivo en el cual se hará constar la fecha y hora; el nombre del promovente; el Juez que manda practicar la diligencia; la determinación que se manda notificar, comprendiendo sólo la parte resolutiva, si fuere sentencia.
 
 Para el caso de las notificaciones en domicilio físico, en la razón se asentará el nombre y apellido de la persona que lo recibe, recabando de ser posible, datos de su identificación y su firma.
 
@@ -1601,43 +1490,27 @@ Las notificaciones personales también se podrán realizar vía electrónica, a 
 
 ###### Artículo 1.174.1.
 
-*REFORMADA SU DENOMINACIÓN, G.G. 6 DE ENERO DE 2016*
-
 Notificaciones por correo electrónico institucional
-
-*REFORMADO PRIMER PÁRRAFO, G.G. 6 DE ENERO DE 2016*
 
 Las notificaciones por correo electrónico se realizarán de la manera siguiente:
 
-*ADICIONADA, G.G. 10 DE MAYO DE 2013*
-
 I. El notificador accederá al sistema de notificación electrónica del Poder Judicial del Estado para remitir la notificación correspondiente al correo electrónico señalado en autos;
-
-*REFORMADA, G.G. 6 DE ENERO DE 2016*
 
 II. En la notificación se enviará el instructivo que incluirá la fecha y hora de realización, el nombre del promovente, el juez que manda practicar la diligencia, una reproducción de la resolución que se manda notificar comprendiendo solo la parte resolutiva, si fuere sentencia, la cadena de Firma Electrónica Avanzada o Sello Electrónico generados por el sistema de notificación electrónica, así como el nombre del notificador que la realiza. De existir anexos, serán digitalizados y remitidos como archivos adjuntos.
 
-*ADICIONADA, G.G. 10 DE MAYO DE 2013*
-
 III. Una impresión del instructivo se agregará al expediente físico, el cual será firmado por el notificador que la haya practicado y se le colocará el sello del juzgado respectivo.
-
-*ADICIONADO, G.G. 10 DE MAYO DE 2013*
 
 La notificación por correo electrónico se tendrá por practicada y surtirá todos sus efectos legales al día siguiente de su realización, con independencia de la fecha en que se consulte el correo electrónico respectivo.
 
-*ADICIONADO, G.G. 10 DE MAYO DE 2013*
-
 El Consejo de la Judicatura a través del área respectiva, administrará un sistema de correo electrónico institucional para las notificaciones electrónicas.
 
-Emplazamiento al demandado
-
 ###### Artículo 1.175.
+
+Emplazamiento al demandado
 
 Si se trata de emplazamiento o primera notificación, se hará personalmente al demandado o a su representante en el domicilio designado, y encontrándolo presente en la primera busca, el Notificador, previo cercioramiento de su identidad y domicilio, entenderá la diligencia con éste, entregándole y corriéndole traslado con el escrito de demanda y demás documentos presentados con la misma, así como con transcripción del auto que ordene el emplazamiento que contendrá todos los datos de identificación del juicio y del Tribunal donde se encuentra radicado. El Notificador levantará razón del acto, anotando todas las circunstancias anteriores, recabando la firma o huella digital del emplazado y notificado; de no poder hacerlo o rehusarse, se harán constar tales hechos.
 
 ###### Artículo 1.176.
-
-*REFORMADO, G.G. 4 DE ENERO DE 2021*
 
 En caso de que el Notificador no encontrare en el domicilio señalado al demandado o a su representante en la primera busca, o encontrándolo no se identifique a través de un documento oficial que acredite su identidad, le dejará citatorio en el que hará constar la fecha y hora de su entrega, la hora fija hábil del día siguiente para que le espere, nombre del promovente, Tribunal que ordena la diligencia, la determinación que se manda notificar y el nombre y domicilio de la persona a quien se entrega la cita, recabando su firma o huella digital, o haciendo constar que ésta no supo hacerlo o se negó a firmar, de todo lo cual asentará razón en autos
 
@@ -1665,13 +1538,11 @@ Cuando el Notificador tuviere sospecha fundada de que se niegue que la persona p
 
 Notificación por edictos
 
-Cuando hubiere que citar a juicio a alguna persona que haya desaparecido, no tenga domicilio fijo o se ignora donde se encuentra, la notificación se hará por edictos que contendrán una relación suscinta (sic) de la demanda que se publicarán por tres veces, de siete en siete días, en el periódico oficial "Gaceta del Gobierno", en otro de mayor circulación en la población donde se haga la citación y en el boletín judicial, haciéndole saber que debe presentarse dentro del plazo de treinta días contados a partir del siguiente al de la última publicación.
+Cuando hubiere que citar a juicio a alguna persona que haya desaparecido, no tenga domicilio fijo o se ignora donde se encuentra, la notificación se hará por edictos que contendrán una relación suscinta de la demanda que se publicarán por tres veces, de siete en siete días, en el periódico oficial "Gaceta del Gobierno", en otro de mayor circulación en la población donde se haga la citación y en el boletín judicial, haciéndole saber que debe presentarse dentro del plazo de treinta días contados a partir del siguiente al de la última publicación.
 
 El Secretario fijará además, en la puerta del Tribunal, una copia íntegra de la resolución, por todo el tiempo del emplazamiento. Si pasado este plazo no comparece por sí, por apoderado o por gestor que pueda representarla, se seguirá el juicio en rebeldía, haciéndole las ulteriores notificaciones por lista y boletín.
 
 El Juez tomará previamente, las providencias necesarias para cerciorarse de la necesidad de emplazar, en la forma señalada en este precepto, y adoptará las medidas que estime pertinentes con el propósito de que se investigue su domicilio, solicitando el auxilio de la policía judicial y los cuerpos de seguridad pública estatal o municipal.
-
-*ADICIONADO, G.G. 6 DE SEPTIEMBRE DE 2011*
 
 En las controversias de la fracción I del artículo 5.2 del presente ordenamiento, el Juez girará oficio al Instituto de la Función Registral del Estado de México, a las instituciones de seguridad social, al Instituto Federal Electoral, a la Secretaría de Hacienda y Crédito Público o en su caso, a la Institución que señale el actor, para que informen si se encuentra registrado el demandado y en su caso, el domicilio con que cuenta.
 
@@ -1689,11 +1560,7 @@ En el Tribunal se harán las notificaciones, citaciones y emplazamientos, si los
 
 ###### Artículo 1.184.
 
-*REFORMADA SU DENOMINACIÓN, G.G. 10 DE MAYO DE 2013*
-
 Firma de la Notificación
-
-*REFORMADO PRIMER PÁRRAFO, G.G. 10 DE MAYO DE 2013*
 
 Deben firmar la notificación, la persona que las hace y aquéllas a quienes se hacen. Si estas no supieren o no quisieren firmar, lo hará constar el notificador o el secretario. No se requiere la firma de la persona a quien se hace la notificación cuando se realice por correo electrónico institucional.
 
@@ -1704,8 +1571,6 @@ Si el interesado lo pide, se le dará copia simple de la resolución que se le n
 Notificación a persona autorizada
 
 Puede notificarse a los interesados por medio de la persona que expresamente hubieren autorizado.
-
-*ADICIONADO, G.G. 10 DE MAYO DE 2013*
 
 Las partes podrán autorizar que se les realicen notificaciones de carácter personal, por correo electrónico institucional asignado, lo que implicará la autorización expresa del solicitante en el sentido de que se le tendrán por legalmente practicadas.
 
@@ -1745,7 +1610,7 @@ Convalidación de notificación
 
 Si el interesado ejercita la facultad procesal o cumple la carga impuesta por la resolución no notificada o notificada defectuosamente, el incidente de nulidad será desechado de plano, surtiendo ésta sus efectos como si se hubiera hecho con arreglo a la ley.
 
-#### Capítulo X · De las Resoluciones Judiciales
+#### CAPITULO X · De las Resoluciones Judiciales
 
 ###### Artículo 1.192.
 
@@ -1767,7 +1632,7 @@ Plazo para dictar las resoluciones
 
 Los decretos y autos se dictarán a más tardar al día siguiente de la presentación de la promoción.
 
-La (sic) sentencias interlocutorias se pronunciarán dentro de los cinco días a partir de la fecha en que el incidente quede en estado de resolución.
+La sentencias interlocutorias se pronunciarán dentro de los cinco días a partir de la fecha en que el incidente quede en estado de resolución.
 
 Las sentencias definitivas se dictarán dentro de los quince días siguientes a la fecha de citación. Sólo cuando hubiere necesidad de que el Juez examine documentos cuya complejidad así lo exija, podrá disponer de un plazo adicional de ocho días.
 
@@ -1837,7 +1702,7 @@ Modificación de resoluciones provisionales
 
 Las resoluciones judiciales dictadas con el carácter de provisionales pueden modificarse en sentencia interlocutoria o en la definitiva.
 
-#### Capítulo XI · De la Sentencia Ejecutoria y Preclusión
+#### CAPITULO XI · De la Sentencia Ejecutoria y Preclusión
 
 ###### Artículo 1.205.
 
@@ -1903,8 +1768,6 @@ Posibilidad de modificar sentencia ejecutoria
 
 Las sentencias dictadas en juicios de alimentos, sobre patria potestad, interdicción, procesos judiciales no contenciosos y las demás que prevengan las leyes, sólo tendrán autoridad de cosa juzgada mientras no se alteren o cambien las circunstancias que afecten el ejercicio de la acción que se dedujo en el juicio correspondiente; sólo podrán alterarse o modificarse mediante nuevo juicio.
 
-*ADICIONADO, G.G. 29 DE AGOSTO DE 2007*
-
 Podrán acudir, a través de un juicio autónomo, a solicitar la modificación de sentencia definitiva que haya determinado la pérdida de la patria potestad por incumplimiento de la pensión alimenticia únicamente cuando se compruebe que ha cumplido con ésta por más de un año y, en su caso, otorgue garantía anual sobre la misma, para que proceda su recuperación.
 
 ###### Artículo 1.214.
@@ -1919,15 +1782,13 @@ Concepto de preclusión
 
 La preclusión es la pérdida de la facultad de las partes en juicio para realizar determinados actos procesales, después de que se han ejecutado otros o ha transcurrido cierto plazo legal. Tiene por objeto dar precisión y seguridad al procedimiento y atribuir firmeza a las resoluciones que, sin producir la excepción de cosa juzgada, tienen efectos que han de ser respetados en el procedimiento, cuando dichas resoluciones no ameriten recurso alguno.
 
-#### Capítulo XII · De los Incidentes
+#### CAPITULO XII · De los Incidentes
 
 ###### Artículo 1.216.
 
 Incidentes genéricos
 
 Los incidentes que no tengan señalada una tramitación especial, se sujetarán a la establecida en este Capítulo.
-
-*REFORMADO, G.G. 6 DE ENERO DE 2016*
 
 Se substanciarán con un escrito físico o en su caso electrónico de cada parte, sin suspensión del principal, con el que se inicie se ofrecerán pruebas y se correrá traslado a la contraria para que dentro de tres días manifieste lo que a su derecho corresponda y ofrezca pruebas.
 
@@ -1969,7 +1830,7 @@ Efectos de las interlocutorias
 
 Las resoluciones incidentales surten efecto únicamente en el juicio en que hayan sido dictadas, a no ser que la resolución se refiera a varios juicios, caso en el cual surtirá efecto en todos ellos.
 
-#### Capítulo XIII · De las Costas
+#### CAPITULO XIII · De las Costas
 
 ###### Artículo 1.223.
 
@@ -2029,8 +1890,6 @@ Monto máximo de las costas
 
 Cualquiera que fuesen las actividades ejecutadas y los gastos expensados en el proceso, las costas no podrán exceder del veinte por ciento del valor de la suerte principal.
 
-*REFORMADO, G.G. 20 DE DICIEMBRE DE 2016*
-
 En los negocios menores a cien veces el valor diario de la Unidad de Medida y Actualización vigente, no se causarán costas.
 
 ###### Artículo 1.230.
@@ -2039,7 +1898,7 @@ Solidaridad del pago de costas
 
 Cuando se condene a costas por las causas de temeridad o mala fe previstas en este Código, serán responsables de su pago, solidariamente, el interesado y su abogado patrono.
 
-#### Capítulo XIV · De la Suspensión e Interrupción del Proceso
+#### CAPITULO XIV · De la Suspensión e Interrupción del Proceso
 
 ###### Artículo 1.231.
 
@@ -2109,7 +1968,7 @@ Actuaciones válidas ante un tribunal distinto
 
 Los actos ejecutados ante un Tribunal distinto del que conoce del negocio, durante el tiempo de la suspensión o interrupción, pero antes de que ésta se le comunique, son plenamente eficaces.
 
-#### Capítulo XV · De la Extinción del Proceso
+#### CAPITULO XV · De la Extinción del Proceso
 
 ###### Artículo 1.240.
 
@@ -2195,13 +2054,11 @@ III. En los juicios de alimentos;
 
 IV. En las actuaciones de procedimientos no contenciosos.
 
-*ADICIONADA, G.G. 6 DE AGOSTO DE 2015*
-
 V. En perjuicio de niñas, niños y adolescentes.
 
-### Título OCTAVO · Prueba
+### TITULO OCTAVO · Prueba
 
-#### Capítulo I · Reglas Generales
+#### CAPITULO I · Reglas Generales
 
 ###### Artículo 1.250.
 
@@ -2217,11 +2074,7 @@ Los Tribunales podrán decretar, en todo tiempo, en cualquier juicio, la prácti
 
 Los gastos que se originen serán cubiertos por el actor o en su defecto por el demandado, sin perjuicio de lo que en su oportunidad se resuelva sobre condenación en costas.
 
-*REFORMADO, G.G. 6 DE AGOSTO DE 2015*
-
 En materia familiar, cuando haya que decidir sobre la guarda y custodia de los menores, en los casos en que las partes, el Ministerio Público o la Procuraduría de Protección de Niñas, Niños y Adolescentes del Estado de México no hayan solicitado la realización de pruebas periciales en materia de trabajo social y psicología familiar, para demostrar qué persona es la más idónea para hacerse cargo de manera definitiva del menor, el Juez las mandará realizar oficiosamente.
-
-*ADICIONADO, G.G. 24 DE AGOSTO DE 2015*
 
 En caso de que el tutor con la guarda y custodia tuviera una nueva pareja con la cual el menor tuviera que cohabitar, el Juez podrá solicitar las mismas pruebas periciales a las que se refiere el párrafo anterior con el propósito de garantizar el interés superior de niñas, niños y adolescentes.
 
@@ -2345,15 +2198,13 @@ Salvo disposición en contrario, lo dispuesto en este título es aplicable a tod
 
 ###### Artículo 1.266.1.
 
-*ADICIONADO, G.G. 10 DE MAYO DE 2013*
-
 Desahogo de pruebas por videoconferencia
 
 Los medios de prueba podrán desahogarse por videoconferencia cuando su naturaleza así lo permita, sea posible técnicamente y resulte necesario a juicio del juzgador.
 
 El desahogo de pruebas por videoconferencias serán grabadas en audio y video, el acta se ajustará a lo señalado por el artículo 5.27 de este Código.
 
-#### Capítulo II · De la Confesión
+#### CAPITULO II · De la Confesión
 
 ###### Artículo 1.267.
 
@@ -2555,7 +2406,7 @@ Justificación de inasistencia a absolver posiciones
 
 El absolvente que demuestre justa causa para no haber comparecido, podrá solicitar dentro del plazo que quede insubsistente la declaración de confeso, sin perjuicio de que puedan articularse de nuevo posiciones a solicitud de la parte interesada, hasta antes de la fase de alegatos.
 
-#### Capítulo III · De los Documentos Públicos y Privados
+#### CAPITULO III · De los Documentos Públicos y Privados
 
 ###### Artículo 1.293.
 
@@ -2637,7 +2488,7 @@ Precisión de la causa o motivo de la objeción
 
 La objeción del documento debe precisar el motivo o la causa.
 
-#### Capítulo IV · De la Prueba Pericial
+#### CAPITULO IV · De la Prueba Pericial
 
 ###### Artículo 1.304.
 
@@ -2773,7 +2624,7 @@ Honorarios de los peritos
 
 Los honorarios de cada perito serán pagados por la parte que lo hubiere nombrado, sin perjuicio de lo que se resuelva en definitiva sobre condenación en costas.
 
-#### Capítulo V · De la Inspección Judicial
+#### CAPITULO V · De la Inspección Judicial
 
 ###### Artículo 1.323.
 
@@ -2793,7 +2644,7 @@ Planos y fotografías de lo inspeccionado
 
 De la inspección judicial a criterio del Juez o a petición de parte, se levantarán planos o se sacarán fotografías del lugar u objetos inspeccionados cuando sea posible, y se redactará acta circunstanciada, firmando los que en ella intervienen.
 
-#### Capítulo VI · De la Prueba Testimonial
+#### CAPITULO VI · De la Prueba Testimonial
 
 ###### Artículo 1.326.
 
@@ -2981,7 +2832,9 @@ Resolución sobre tacha de testigos
 
 La tacha de testigos se analizará en la sentencia definitiva o en la interlocutoria si fue incidente donde se tachó el dicho.
 
-#### Capítulo VII · De los Elementos de Convicción Producidos o
+#### CAPITULO VII · De los Elementos de Convicción Producidos o
+
+Descubiertos por la Ciencia o la Tecnología
 
 ###### Artículo 1.352.
 
@@ -3007,7 +2860,7 @@ Notas taquigráficas como prueba
 
 Los escritos y notas taquigráficas pueden presentarse como prueba, acompañándose la traducción, con especificación del sistema taquigráfico.
 
-#### Capítulo VIII · De las Presunciones
+#### CAPITULO VIII · De las Presunciones
 
 ###### Artículo 1.356.
 
@@ -3019,7 +2872,7 @@ Presunción es la consecuencia que la ley o el Juez deducen de un hecho conocido
 
 Hecho fundatorio de la presunción legal
 
-El que tiene a su favor una presunción legal, sólo está obligado a probar el hecho en que se funda la presunción.
+El que tiene a su favor una presunción legal, sólo está obligado a probar el hecho en que se funda la presunción
 
 ###### Artículo 1.358.
 
@@ -3029,7 +2882,7 @@ No se admite prueba contra la presunción legal, cuando la ley lo prohíba expre
 
 Contra las demás presunciones legales y contra las humanas, es admisible la prueba.
 
-#### Capítulo IX · De la Valoración de la Prueba
+#### CAPITULO IX · De la Valoración de la Prueba
 
 ###### Artículo 1.359.
 
@@ -3037,9 +2890,9 @@ Sistema libre de valoración
 
 El Juez goza de libertad para valorar las pruebas, con excepción de los documentos públicos que siempre harán prueba plena. Lo hará tanto en lo individual como en su conjunto, atendiendo las reglas de la lógica y la experiencia. Explicará detalladamente los fundamentos de su valoración y su decisión.
 
-### Título NOVENO · Recursos
+### TITULO NOVENO · Recursos
 
-#### Capítulo I · Disposiciones Generales
+#### CAPITULO I · Disposiciones Generales
 
 ###### Artículo 1.360.
 
@@ -3059,13 +2912,11 @@ Irrenunciabilidad de los recursos
 
 Los recursos no son renunciables.
 
-#### Capítulo II · De la Revocación
+#### CAPITULO II · De la Revocación
 
 ###### Artículo 1.362.
 
 Resoluciones materia de revocación
-
-*REFORMADO, G.G. 8 DE MAYO DE 2003*
 
 Los autos que no fueren apelables y los decretos, son revocables por el juez o tribunal que los dictó.
 
@@ -3087,7 +2938,7 @@ La resolución de la revocación es irrecurrible
 
 La resolución que decida la revocación no admite recurso.
 
-#### Capítulo III · De la Apelación
+#### CAPITULO III · De la Apelación
 
 ###### Artículo 1.366.
 
@@ -3203,8 +3054,6 @@ Admitido el recurso, se correrá traslado a la contraria con la copia de los agr
 
 Domicilio para notificaciones en segunda instancia
 
-*REFORMADO, G.G. 6 DE ENERO DE 2016*
-
 El apelante al interponer el recurso señalará domicilio físico o correo electrónico para oír notificaciones en segunda instancia. La parte contraria lo hará en el plazo para contestar los agravios. Si no lo hicieren, las notificaciones se les harán de acuerdo a las reglas para las que no son personales.
 
 ###### Artículo 1.384.
@@ -3216,8 +3065,6 @@ Con el escrito de apelación, agravios y contestación a ellos, si la hubo, y su
 ###### Artículo 1.385.
 
 Remisión del cuaderno de apelación, autos o testimonio
-
-*REFORMADO, G.G. 6 DE ENERO DE 2016*
 
 Concluido el plazo de traslado de los agravios, se remitirán a la Sala de manera física o en su caso electrónico, el cuaderno de apelación, los autos originales o testimonio de constancias.
 
@@ -3249,8 +3096,6 @@ Cuando la apelación se haya admitido con efecto suspensivo y se declara admisib
 
 Alegatos en segunda instancia
 
-*REFORMADO, G.G. 6 DE ENERO DE 2016*
-
 Dentro de los cinco días siguientes a la calificación del grado, las partes podrán presentar alegatos por escrito, ante el Tribunal de Alzada o en documento electrónico en el portal que para tal efecto se habilite.
 
 ###### Artículo 1.391.
@@ -3265,7 +3110,7 @@ Devolución de autos y remisión de testimonio
 
 Notificada la sentencia se remitirá testimonio de ella y de sus notificaciones, devolviéndose los autos al Juzgado de origen.
 
-#### Capítulo IV · De la Queja
+#### CAPITULO IV · De la Queja
 
 ###### Artículo 1.393.
 
@@ -3285,7 +3130,9 @@ El recurso de queja se interpondrá a los tres días siguientes de notificado el
 
 ###### Artículo 1.395.
 
-(DEROGADO, G.G. 10 DE JULO DE 2014)
+Garantía para admitir la queja
+
+Derogado.
 
 ###### Artículo 1.396.
 
@@ -3307,13 +3154,15 @@ Si se declara fundada la queja, se ordenará admitir la demanda o apelación.
 
 ###### Artículo 1.399.
 
-(DEROGADO, G.G. 10 DE JULO DE 2014)
+Queja infundada
 
-## Libro SEGUNDO · Función Jurisdiccional
+Derogado.
 
-### Título PRIMERO · Acciones y Excepciones
+## LIBRO SEGUNDO · Función Jurisdiccional
 
-#### Capítulo I · De las Acciones
+### TITULO PRIMERO · Acciones y Excepciones
+
+#### CAPITULO I · De las Acciones
 
 ###### Artículo 2.1.
 
@@ -3363,15 +3212,11 @@ No procede la acción plenaria de posesión, en los casos en que ambas posesione
 
 ###### Artículo 2.8.
 
-(F. DE E., P.O. 1 DE JULIO DEL 2002)
-
 Acción negatoria y confesoria
 
 Procede la acción negatoria para obtener la declaración de libertad o la reducción de gravámenes de bienes inmuebles, la demolición de obras o señales que importen gravámenes, la cancelación o anotación en el Registro Público de la Propiedad, y conjuntamente, en su caso, la indemnización de daños y perjuicios.
 
 Sólo se dará esta acción al poseedor a título de dueño, o que tenga derecho real sobre el bien.
-
-(F. DE E., P.O. 1 DE JULIO DEL 2002)
 
 La acción confesoria compete al titular del derecho real inmueble y al poseedor del predio dominante que esté interesado en la existencia de la servidumbre. Se da esta acción contra el tenedor o poseedor jurídico que contraría el gravamen para que se obtenga el reconocimiento, la declaración de los derechos y obligaciones del gravamen y el pago de frutos, daños y perjuicios, en su caso, y se haga cesar la violación. Si fuere la sentencia condenatoria, el actor puede exigir del reo que afiance el respeto del derecho.
 
@@ -3394,8 +3239,6 @@ Finalidad de la petición de herencia
 La petición de herencia se ejercitará para que sea declarado heredero el actor, se le haga entrega de los bienes hereditarios con sus accesiones, se le rindan cuentas y se le indemnice.
 
 ###### Artículo 2.12.
-
-*REFORMADO, G.G. 18 DE DICIEMBRE DE 2014*
 
 Acciones del copropietario
 
@@ -3517,7 +3360,7 @@ Desistimiento de la acción
 
 La acción se extingue por su desistimiento.
 
-#### Capítulo II · De las Excepciones
+#### CAPITULO II · De las Excepciones
 
 ###### Artículo 2.31.
 
@@ -3581,9 +3424,9 @@ III. La excusión;
 
 IV. Las demás que señale la ley.
 
-### Título SEGUNDO · Actos Previos al Juicio
+### TITULO SEGUNDO · Actos Previos al Juicio
 
-#### Capítulo I · De los Medios Preparatorios a Juicio
+#### CAPITULO I · De los Medios Preparatorios a Juicio
 
 ###### Artículo 2.38.
 
@@ -3709,7 +3552,9 @@ Agregado de las diligencias al principal
 
 Promovido el juicio, el Juez, a petición del que hubiere solicitado el medio preparatorio a juicio, mandará agregar las diligencias practicadas.
 
-#### Capítulo II · De la Separación de Personas como Acto Previo a Juicio
+#### CAPITULO II · De la Separación de Personas
+
+como Acto Previo a Juicio
 
 ###### Artículo 2.55.
 
@@ -3765,7 +3610,7 @@ Efectos de la no presentación de demanda
 
 Si al vencimiento del plazo concedido no se acredita al Juez que se ha presentado la demanda, denuncia o querella, cesarán los efectos de la separación decretada.
 
-#### Capítulo III · De la Preparación del Juicio Arbitral
+#### CAPITULO III · De la Preparación del Juicio Arbitral
 
 ###### Artículo 2.64.
 
@@ -3793,7 +3638,7 @@ En la junta procurará el Juez que los interesados elijan árbitro de común acu
 
 Lo mismo se hará cuando el árbitro así nombrado renunciare o muriere y no hubiere substituto.
 
-#### Capítulo IV · De los Actos Preliminares de la Consignación
+#### CAPITULO IV · De los Actos Preliminares de la Consignación
 
 ###### Artículo 2.68.
 
@@ -3849,7 +3694,7 @@ Nombramiento de depositario en la consignación
 
 En todos los casos anteriores, el depositario será designado por el Juez.
 
-#### Capítulo V · De las Providencias Precautorias
+#### CAPITULO V · De las Providencias Precautorias
 
 ###### Artículo 2.77.
 
@@ -3979,9 +3824,9 @@ Caso en que no es necesaria garantía
 
 En las providencias precautorias sobre acciones de obra nueva u obra peligrosa, no se exigirá garantía, cuando la medida sea de notoria urgencia y exista grave amenaza de daño.
 
-### Título TERCERO · Litigio y Presentación de Documentos
+### TITULO TERCERO · Litigio y Presentación de Documentos
 
-#### Capítulo I · Del Litigio
+#### CAPITULO I · Del Litigio
 
 ###### Artículo 2.97.
 
@@ -4001,7 +3846,7 @@ Decisión de puntos controvertidos
 
 Puede ser propuesta al Juez una demanda tanto para la resolución de todas, como para la de algunas de las cuestiones que puedan surgir para la decisión de una controversia.
 
-#### Capítulo II · De la Presentación de Documentos
+#### CAPITULO II · De la Presentación de Documentos
 
 ###### Artículo 2.100.
 
@@ -4009,15 +3854,11 @@ Documentos que deben exhibirse
 
 A toda demanda o contestación deberá acompañarse, necesariamente:
 
-*REFORMADA, G.G. 6 DE ENERO DE 2016) (F. DE E., G.G. 3 DE FEBRERO DE 2016*
-
 I. El o los documentos en que funde su derecho, en forma física o electrónica.
 
 Si no los tuviere a su disposición, designará el archivo o lugar en que se hallen los originales;
 
 II. El documento con el que se acredite el derecho de comparecer a nombre de otro, en su caso;
-
-*REFORMADA, G.G. 6 DE ENERO DE 2016*
 
 III. Copia del escrito y los documentos, cuando haya de correrse traslado al colitigante. En caso de que la presentación de la demanda y de las pruebas se realice de manera electrónica, se adjuntarán los archivos respectivos.
 
@@ -4063,9 +3904,9 @@ Resguardo de documentos
 
 Los documentos originales, pueden ser guardados en caja de seguridad del Tribunal, si se ordena, pudiendo agregarse copia autorizada de ellos al expediente.
 
-### Título CUARTO · Juicios
+### TITULO CUARTO · Juicios
 
-#### Capítulo I · Del Juicio Ordinario
+#### CAPITULO I · Del Juicio Ordinario
 
 ###### Artículo 2.107.
 
@@ -4099,8 +3940,6 @@ Corrección de la demanda
 
 Si la demanda fuere obscura o irregular, el Juez debe prevenir al actor, una sola vez, para que dentro de tres días la aclare, corrija o complete, señalándole específicamente sus defectos; apercibiéndole que de no hacerlo, no le será admitida.
 
-*ADICIONADO, G.G. 24 DE ABRIL DE 2012*
-
 El Juez también debe prevenir al actor, en los mismos términos, cuando se omita alguno de los requisitos a que se refieren los artículos 2.100 y 2.108 de este Código, a efecto de que subsane los requisitos omitidos. En lo conducente, se prevendrá al demandado al formular su contestación, con el apercibimiento de que de no hacerlo, se acordará en los términos en que fue presentada.
 
 ###### Artículo 2.110.
@@ -4109,7 +3948,7 @@ El auto admisorio de demanda es irrecurrible
 
 El auto que admite una demanda no es recurrible.
 
-#### Capítulo II · De la Notificación de la Demanda o Emplazamiento
+#### CAPITULO II · De la Notificación de la Demanda o Emplazamiento
 
 ###### Artículo 2.111.
 
@@ -4143,7 +3982,7 @@ III. Obligar al demandado a contestar ante el Juez que lo emplazó;
 
 IV. Producir las consecuencias de la interpelación judicial.
 
-#### Capítulo III · De la Contestación de la Demanda
+#### CAPITULO III · De la Contestación de la Demanda
 
 ###### Artículo 2.115.
 
@@ -4181,7 +4020,7 @@ Declaración de confeso a instancia de parte
 
 Las declaraciones a que se refiere el artículo anterior, se harán a instancia de parte, para ello el Juez de oficio examinará si la notificación se realizó conforme a la ley.
 
-#### Capítulo IV · De la Fase Conciliatoria y Depuración Procesal
+#### CAPITULO IV · De la Fase Conciliatoria y Depuración Procesal
 
 ###### Artículo 2.121.
 
@@ -4213,7 +4052,7 @@ Recurso contra la resolución sobre excepciones
 
 La resolución que decida sobre las excepciones procesales, será apelable sin efecto suspensivo. La que se dicte sobre la excepción de cosa juzgada será apelable con efecto suspensivo.
 
-#### Capítulo V · Del Plazo Probatorio
+#### CAPITULO V · Del Plazo Probatorio
 
 ###### Artículo 2.126.
 
@@ -4263,37 +4102,51 @@ Plazo supletorio o complementario de prueba
 
 Sólo podrán practicarse después de vencido el plazo de desahogo las pruebas que ofrecidas en tiempo no pudieron practicarse por causas ajenas al oferente. En estos casos el Juez, si lo cree conveniente, podrá mandar concluirlas, a solicitud de parte dando conocimiento de ello a la contraria y señalando al efecto por una sola vez un plazo hasta de cinco días. Ese auto no es recurrible.
 
-#### Capítulo VI · De las Controversias de Orden Familiar
+#### CAPITULO VI · De las Controversias de Orden Familiar
 
 ###### Artículo 2.134.
 
-(DEROGADO, G.G. 6 DE MARZO DE 2010)
+Reglas para los juicios del orden familiar
+
+Se deroga.
 
 ###### Artículo 2.135.
 
-(DEROGADO, G.G. 6 DE MARZO DE 2010)
+Ofrecimiento de pruebas
+
+Se deroga.
 
 ###### Artículo 2.136.
 
-(DEROGADO, G.G. 6 DE MARZO DE 2010)
+Desahogo de pruebas y audiencia final
+
+Se deroga.
 
 ###### Artículo 2.137.
 
-(DEROGADO, G.G. 6 DE MARZO DE 2010)
+Orden de descuento para alimentos
+
+Se deroga.
 
 ###### Artículo 2.138.
 
-(DEROGADO, G.G. 6 DE MARZO DE 2010)
+Audiencia de conciliación y depuración
+
+Se deroga.
 
 ###### Artículo 2.139.
 
-(DEROGADO, G.G. 6 DE MARZO DE 2010)
+Apelación de la sentencia que concede alimentos
+
+Se deroga.
 
 ###### Artículo 2.140.
 
-(DEROGADO, G.G. 6 DE MARZO DE 2010)
+Suplencia de la queja en asuntos del orden familiar
 
-#### Capítulo VII · De la Fase de Alegatos
+Se deroga.
+
+#### CAPITULO VII · De la Fase de Alegatos
 
 ###### Artículo 2.141.
 
@@ -4301,7 +4154,7 @@ Plazo para alegar
 
 Concluido el plazo de desahogo de pruebas, dentro de los tres días siguientes, las partes pueden presentar sus alegatos por escrito.
 
-#### Capítulo VIII · De la Sentencia
+#### CAPITULO VIII · De la Sentencia
 
 ###### Artículo 2.142.
 
@@ -4315,7 +4168,7 @@ Plazo para dictar sentencia
 
 Concluido el plazo para alegar, se dictará sentencia.
 
-#### Capítulo IX · Del Juicio Ejecutivo
+#### CAPITULO IX · Del Juicio Ejecutivo
 
 ###### Artículo 2.144.
 
@@ -4395,9 +4248,9 @@ Con la contestación de demanda se dará vista al actor por dos días, en los qu
 
 ###### Artículo 2.155.
 
-Si un título ejecutivo contiene obligaciones recíprocas, la parte que solicite la ejecución, al presentar la demanda hará la consignación de las prestaciones debidas al demandado, o comprobará, fehacientemente, haber cumplido con su obligación.
+Título ejecutivo con obligaciones recíprocas
 
-### Título · ejecutivo con obligaciones recíprocas
+Si un título ejecutivo contiene obligaciones recíprocas, la parte que solicite la ejecución, al presentar la demanda hará la consignación de las prestaciones debidas al demandado, o comprobará, fehacientemente, haber cumplido con su obligación.
 
 ###### Artículo 2.156.
 
@@ -4405,9 +4258,9 @@ Juicio ejecutivo para recuperar el bien vendido
 
 El contrato de compraventa bajo condición resolutoria de la falta de pago del precio, inscrito en el Registro Público de la Propiedad, da lugar a acción ejecutiva para recuperar el bien vendido, si el acreedor consigna las prestaciones recibidas del demandado, con la reducción correspondiente al demérito del bien, calculado en el contrato o por el Juez.
 
-### Título QUINTO · Vía de Apremio
+### TITULO QUINTO · Vía de Apremio
 
-#### Capítulo I · De la Ejecución de las Sentencias
+#### CAPITULO I · De la Ejecución de las Sentencias
 
 ###### Artículo 2.157.
 
@@ -4595,7 +4448,7 @@ Ejecución de sentencias extranjeras
 
 La ejecución de las sentencias extranjeras se sujetará a lo que disponen las leyes federales.
 
-#### Capítulo II · Del Embargo
+#### CAPITULO II · Del Embargo
 
 ###### Artículo 2.186.
 
@@ -4947,7 +4800,7 @@ Aspectos que abarca la retribución al depositario
 
 En las retribuciones al interventor o depositario señalados en este capítulo, queda comprendido cualquier pago de honorarios de abogados, patronos o procuradores que emplee.
 
-#### Capítulo III · De los Remates
+#### CAPITULO III · De los Remates
 
 ###### Artículo 2.228.
 
@@ -4989,7 +4842,7 @@ Los acreedores citados, y los que se presenten con certificados del Registro pos
 
 Publicación de la venta judicial
 
-Valuados los bienes, se anunciará su venta en el periódico oficial "Gaceta del Gobierno" y en el Boletín Judicial por una sola vez, así como en la tabla de avisos del Juzgado. Si los bienes estuvieren ubicados en diversos Distritos, en un Juzgado de cada uno de ellos se fijará edicto.
+Valuados los bienes, se anunciará su venta en el periódico oficial “Gaceta del Gobierno” y en el Boletín Judicial por una sola vez, así como en la tabla de avisos del Juzgado. Si los bienes estuvieren ubicados en diversos Distritos, en un Juzgado de cada uno de ellos se fijará edicto.
 
 ###### Artículo 2.235.
 
@@ -5004,8 +4857,6 @@ Subsecuentes almonedas
 Si en la segunda almoneda no hubiere postura legal, se citará como se dispone en artículos anteriores, para ulteriores almonedas hasta obtener el remate legal, sin que haya más deducciones del valor de remate.
 
 ###### Artículo 2.236 Bis.
-
-*ADICIONADO, G.G. 6 DE ENERO DE 2016*
 
 Realización de las almonedas
 
@@ -5163,9 +5014,9 @@ V. En cualquier tiempo, después de ordenada la venta, puede el ejecutante pedir
 
 VI. Los gastos de corretaje o comisión serán de cuenta del deudor, y se deducirán preferentemente del precio de venta.
 
-### Título SEXTO · Procedimientos Especiales
+### TITULO SEXTO · Procedimientos Especiales
 
-#### Capítulo I · De las Tercerías
+#### CAPITULO I · De las Tercerías
 
 ###### Artículo 2.258.
 
@@ -5173,9 +5024,9 @@ Procedencia de la tercería
 
 En un juicio seguido por dos o más personas puede intervenir uno o más terceros, siempre que tengan interés propio y distinto al del actor o demandado.
 
-###### Artículo 2.259.
-
 Diversos tipos de tercerías.
+
+###### Artículo 2.259.
 
 Las tercerías son coadyuvantes o excluyentes. Es coadyuvante la tercería que auxilia la pretensión de alguna de las partes. Es excluyente en la que se alega tener mejor derecho.
 
@@ -5219,9 +5070,9 @@ Sentencia que resuelve la tercería
 
 El derecho que deduce el tercero coadyuvante deberá resolverse en la sentencia del principal.
 
-###### Artículo 2.265.
-
 Traslado de la petición del coadyuvante.
+
+###### Artículo 2.265.
 
 Con el escrito inicial del tercero coadyuvante se dará traslado a las otras partes por tres días, para que expresen lo que a sus intereses convenga.
 
@@ -5231,9 +5082,9 @@ Fundamento de las tercerías excluyentes
 
 Las tercerías excluyentes son de dominio o de preferencia; las primeras deben fundarse en el dominio que sobre los bienes en cuestión o sobre la acción que se ejercita alega el tercero; y las segundas, en el mejor derecho que éste deduzca para ser pagado.
 
-###### Artículo 2.267.
-
 Tiempo para interponer las tercerías excluyentes.
+
+###### Artículo 2.267.
 
 Las tercerías excluyentes, pueden oponerse en cualquier etapa del juicio; pero si son de dominio hasta antes de que se dé posesión de los bienes; y si son de preferencia, mientras no se haya hecho el pago.
 
@@ -5253,9 +5104,9 @@ Si la tercería es de preferencia, el juicio continuará hasta la enajenación d
 
 ###### Artículo 2.270.
 
-Con la demanda de tercería excluyente, deberá presentarse el título en que se funde, sin cuyo requisito se desechará de plano.
+Título para la procedencia de la tercería excluyente
 
-### Título · para la procedencia de la tercería excluyente
+Con la demanda de tercería excluyente, deberá presentarse el título en que se funde, sin cuyo requisito se desechará de plano.
 
 ###### Artículo 2.271.
 
@@ -5275,9 +5126,9 @@ Falta de legitimación en tercería excluyente de dominio
 
 Es improcedente la tercería excluyente de dominio, si el promovente consintió en la constitución del gravamen o derecho real, en garantía de la obligación que se reclama.
 
-###### Artículo 2.274.
-
 Llamamiento de terceros a juicio.
+
+###### Artículo 2.274.
 
 Las partes podrán pedir que un tercero sea llamado a juicio para que le pare perjuicio la sentencia en los siguientes casos:
 
@@ -5289,7 +5140,7 @@ III. El fiador respecto del deudor principal y los cofiadores, siempre que en es
 
 IV. En los demás casos señalados por la ley.
 
-#### Capítulo II · Del Divorcio por Mutuo Consentimiento
+#### CAPITULO II · Del Divorcio por Mutuo Consentimiento
 
 ###### Artículo 2.275.
 
@@ -5303,23 +5154,15 @@ II. Copia certificada del acta de su matrimonio;
 
 III. Copia certificada del acta de nacimiento de sus menores hijos.
 
-*ADICIONADO, G.G. 7 DE JUNIO DE 2018*
-
 El juez velará para que el convenio que se adjunte a la solicitud de divorcio por mutuo consentimiento, sea acorde con el interés superior de los menores e incapaces.
 
 ###### Artículo 2.276.
 
-*REFORMADO, G.G. 19 DE FEBRERO DE 2009*
-
 Audiencia de avenencia
-
-*REFORMADO, G.G. 9 DE AGOSTO DE 2012*
 
 Presentada la solicitud, el juez citará a los cónyuges a una audiencia, dentro de los cinco días siguientes, en la que procurará avenirlos. En el propio auto, señalará los puntos del convenio que no se ajusten a derecho o que no considere de equidad; propondrá que lo corrijan o ajusten por escrito a más tardar en la audiencia respectiva.
 
 ###### Artículo 2.277.
-
-*REFORMADO, G.G. 19 DE FEBRERO DE 2009*
 
 Desarrollo de la audiencia
 
@@ -5330,8 +5173,6 @@ El juez concederá el uso de la palabra a los solicitantes y, en su caso al Mini
 ###### Artículo 2.278.
 
 Resolución del divorcio
-
-*REFORMADO, G.G. 19 DE FEBRERO DE 2009*
 
 En la audiencia, el juez dictará resolución en la que decidirá sobre el convenio; si lo aprueba, declarará la disolución del vínculo matrimonial.
 
@@ -5347,13 +5188,9 @@ El cónyuge menor de edad necesita de un tutor especial para poder solicitar su 
 
 Comparecencia personalísima de los cónyuges
 
-*REFORMADO, G.G. 19 DE FEBRERO DE 2009*
-
 Los cónyuges comparecerán personalmente a la audiencia de avenencia.
 
 ###### Artículo 2.281.
-
-*REFORMADO, G.G. 19 DE FEBRERO DE 2009*
 
 Inasistencia de las partes
 
@@ -5362,8 +5199,6 @@ Cuando, sin causa justificada, uno o ambos cónyuges no asistan a la audiencia, 
 La inasistencia podrá justificarse hasta la celebración de la audiencia; el juez señalará nuevo día y hora para la audiencia de avenencia dentro de los cinco días siguientes.
 
 ###### Artículo 2.282.
-
-*REFORMADO, G.G. 19 DE FEBRERO DE 2009*
 
 Garantía de los alimentos
 
@@ -5383,7 +5218,7 @@ Anotación en el Registro Civil
 
 De la sentencia ejecutoriada de divorcio, se remitirá copia certificada a los oficiales del Registro Civil respectivos para que a costa de los interesados proceda conforme a las disposiciones del Código Civil.
 
-#### Capítulo III · Del Juicio Arbitral
+#### CAPITULO III · Del Juicio Arbitral
 
 ###### Artículo 2.285.
 
@@ -5543,7 +5378,7 @@ Responsabilidad de los árbitros por no cumplir sus obligaciones
 
 A solicitud fundada de cualquiera de las partes, el Juez competente debe compeler a los árbitros a cumplir sus obligaciones.
 
-#### Capítulo IV · De la Conciliación y Mediación
+#### CAPITULO IV · De la Conciliación y Mediación
 
 ###### Artículo 2.307.
 
@@ -5559,7 +5394,7 @@ Procedimiento de los medios alternativos
 
 Los plazos y procedimientos que regirán estos medios alternativos a la vía jurisdiccional, se regularán de acuerdo al reglamento respectivo.
 
-#### Capítulo V · Del Desahucio
+#### CAPITULO V · Del Desahucio
 
 ###### Artículo 2.309.
 
@@ -5669,21 +5504,15 @@ Vía de apremio
 
 Ejecutado el lanzamiento, y en caso de que se hayan embargado bienes, previa liquidación de las rentas adeudadas, se procederá en la vía de apremio.
 
-#### Capítulo V · -Bis
+#### Capítulo V-Bis · Del juicio sumario de usucapión
 
 ###### Artículo 2.325.1.
 
-*ADICIONADO, G.G. 1 DE JUNIO DE 2016*
-
 Procedencia
-
-(F. DE E., G.G. 24 DE JUNIO DE 2016)
 
 Se tramitará en este procedimiento especial, el juicio de usucapión o prescripción adquisitiva de buena fe sobre inmuebles con superficie igual o menor a doscientos metros cuadrados o cuyo valor no exceda lo establecido en el artículo 3 fracción XL inciso B), del Código Financiero del Estado de México y Municipios.
 
 ###### Artículo 2.325.2.
-
-*ADICIONADO, G.G. 1 DE JUNIO DE 2016*
 
 Supletoriedad
 
@@ -5691,15 +5520,11 @@ En lo que no se oponga a la naturaleza del presente procedimiento, son aplicable
 
 ###### Artículo 2.325.3.
 
-*ADICIONADO, G.G. 1 DE JUNIO DE 2016*
-
 Cambio de vía
 
 Cuando el demandado al contestar la demanda promueva reconvención, el juez ordenará la tramitación del juicio en la vía ordinaria civil, dejando subsistentes las actuaciones relativas a la fijación de la controversia.
 
 ###### Artículo 2.325.4.
-
-*ADICIONADO, G.G. 1 DE JUNIO DE 2016*
 
 Legitimación pasiva en la usucapión
 
@@ -5707,23 +5532,17 @@ La usucapión de los bienes inmuebles se promoverá contra el que aparezca como 
 
 ###### Artículo 2.325.5.
 
-*ADICIONADO, G.G. 1 DE JUNIO DE 2016*
-
 Emplazamiento
 
 El emplazamiento se entenderá con el demandado, su representante, mandatario o procurador, entregando instructivo que contenga los requisitos del artículo 1.174 de este Código, levantándose acta de la diligencia, a la cual se agregará copia del instructivo entregado donde de ser posible, se haya recabado la firma de quien atiende o la constancia del resultado de haberlo requerido.
 
 El notificador, previo cercioramiento de la identidad del demandado y su domicilio, asentará en el acta relativa los medios por los cuales llega a tal convicción. De encontrarse el demandado, entenderá con éste la diligencia, corriéndole traslado con la demanda y sus anexos, debidamente sellados y cotejados.
 
-(F. DE E., G.G. 24 DE JUNIO DE 2016)
-
 En caso de no encontrarse la persona buscada, el emplazamiento se llevará a cabo en términos de los artículos 1.176 y 1.177 de este Código el instructivo se entregará a sus parientes, empleados o a cualquier otra persona que viva o labore en ese domicilio.
 
 De negarse el demandado o la persona con quien se entienda la diligencia a recibir la documentación relativa al emplazamiento, el Notificador la fijará en lugar visible de la puerta de acceso al domicilio y recabará muestras fotográficas de lo anterior.
 
 ###### Artículo 2.325.6.
-
-*ADICIONADO, G.G. 1 DE JUNIO DE 2016*
 
 Notificaciones
 
@@ -5733,15 +5552,11 @@ El resto de las notificaciones en juicio se practicarán y surtirán sus efectos
 
 ###### Artículo 2.325.7.
 
-*ADICIONADO, G.G. 1 DE JUNIO DE 2016*
-
 Revisión oficiosa del emplazamiento
 
 Si el demandado no contesta la demanda, al día siguiente de fenecido el plazo concedido para tal efecto; el juez revisará de oficio si el emplazamiento se practicó conforme a lo establecido en este Código. De ser así, sin que medie petición de parte, realizará las declaraciones a que alude el artículo 2.119 de este Código.
 
 ###### Artículo 2.325.8.
-
-*ADICIONADO, G.G. 1 DE JUNIO DE 2016*
 
 Incidentes
 
@@ -5749,23 +5564,17 @@ Todos los incidentes que se intenten, se promoverán fuera de audiencia y serán
 
 ###### Artículo 2.325.9.
 
-*ADICIONADO, G.G. 1 DE JUNIO DE 2016*
-
 Contestación a la demanda
 
 El demandado cuenta con un plazo de cinco días siguientes al emplazamiento para dar contestación a la demanda.
 
 ###### Artículo 2.325.10.
 
-*ADICIONADO, G.G. 1 DE JUNIO DE 2016*
-
 Allanamiento y confesión de la demanda
 
 Si el demandado se allana o confiesa expresamente los hechos de la demanda, el juez de oficio turnará el expediente para dictar sentencia definitiva, dentro del plazo previsto en el artículo 2.325.25.
 
 ###### Artículo 2.325.11.
-
-*ADICIONADO, G.G. 1 DE JUNIO DE 2016*
 
 Depuración procesal
 
@@ -5775,23 +5584,17 @@ En los escritos respectivos, las partes ofrecerán las pruebas documentales rela
 
 ###### Artículo 2.325.12.
 
-*ADICIONADO, G.G. 1 DE JUNIO DE 2016*
-
 Ofrecimiento de pruebas
 
 En la demanda y contestación a la misma, las partes deberán ofrecer sus pruebas.
 
 ###### Artículo 2.325.13.
 
-*ADICIONADO, G.G. 1 DE JUNIO DE 2016*
-
 Objeción de documentos
 
 Las partes podrán objetar los documentos presentados: el demandado en la contestación a la demanda; y, el actor, al desahogar la vista que se mande dar con la misma, tratándose de los presentados hasta entonces. Los exhibidos con posterioridad, podrán serlo en un plazo de tres días, contados desde la notificación del auto que los haya tenido como pruebas.
 
 ###### Artículo 2.325.14.
-
-*ADICIONADO, G.G. 1 DE JUNIO DE 2016*
 
 Apertura del juicio a prueba
 
@@ -5801,19 +5604,13 @@ Corresponde al juez velar por la oportuna preparación y debido desahogo de las 
 
 ###### Artículo 2.325.15.
 
-*ADICIONADO, G.G. 1 DE JUNIO DE 2016*
-
 Pruebas admisibles en el juicio sumario de usucapión
 
 Además de los medios de prueba previstos en el artículo 1.265 de este Código, serán admisibles, la declaración de parte y la instrumental de actuaciones.
 
 ###### Artículo 2.325.16.
 
-*ADICIONADO, G.G. 1 DE JUNIO DE 2016*
-
 Declaración de parte
-
-(F. DE E., G.G. 24 DE JUNIO DE 2016)
 
 Las preguntas serán planteadas de manera interrogativa, deben ser claras y versarán sobre hechos y circunstancias de que tenga noticia y que guarden relación con el objeto de la controversia, sin incorporar valoraciones, ni calificaciones.
 
@@ -5825,8 +5622,6 @@ Puede el juez interrogar al declarante cuando lo estime necesario para el conoci
 
 ###### Artículo 2.325.17.
 
-*ADICIONADO, G.G. 1 DE JUNIO DE 2016*
-
 Pericial
 
 Al ofrecerse la pericial, debe acompañarse el escrito en que el perito nombrado por la parte interesada, acepte y proteste el cargo, cumpliendo los requisitos señalados por el artículo 1.309 de este Código.
@@ -5837,7 +5632,7 @@ Para los mismos fines se dará vista al actor si quien ofrece la prueba es el de
 
 Admitida la prueba pericial, el juez ordenará, de ser necesario, que dentro de los tres días siguientes se recaben las muestras o datos para su desahogo.
 
-Los peritos deben emitir su dictamen dentro de los cinco días contados a partir del siguiente al de la admisión de la prueba, o bien, a la diligencia donde se hallan (sic) recabado las muestras o datos.
+Los peritos deben emitir su dictamen dentro de los cinco días contados a partir del siguiente al de la admisión de la prueba, o bien, a la diligencia donde se hallan recabado las muestras o datos.
 
 Si los dictámenes rendidos por las partes resultan sustancialmente contradictorios, a más tardar al día siguiente de que se hayan rendido y sin que medie solicitud de parte, el juez nombrará perito oficial, quien al día siguiente deberá aceptar y protestar el cargo conferido.
 
@@ -5849,15 +5644,11 @@ Las partes podrán recusar al perito oficial por las causas y conforme al proced
 
 ###### Artículo 2.325.18.
 
-*ADICIONADO, G.G. 1 DE JUNIO DE 2016*
-
 Testimonial
 
 Desde el auto que se tenga por anunciada la prueba testimonial, se correrá traslado con el interrogatorio a la contraria por el plazo de tres días, para los efectos del artículo 1.335 de este Código.
 
 ###### Artículo 2.325.19.
-
-*ADICIONADO, G.G. 1 DE JUNIO DE 2016*
 
 Efectividad de la prueba
 
@@ -5867,19 +5658,13 @@ Si la contraria del oferente, por cualquier medio obstaculiza el desahogo de las
 
 ###### Artículo 2.325.20.
 
-*ADICIONADO, G.G. 1 DE JUNIO DE 2016*
-
 Plazo para la celebración de la audiencia de juicio
 
 La audiencia de juicio debe celebrarse dentro de los diez días hábiles siguientes al en que se haya fijado la contienda, se haya depurado el proceso o se haya declarado la rebeldía del demandado, según sea el caso.
 
-(F. DE E., G.G. 24 DE JUNIO DE 2016)
-
 Si fue admitida la prueba pericial y ambas partes nombraron perito, el plazo para celebrar la audiencia será de veinte días.
 
 ###### Artículo 2.325.21.
-
-*ADICIONADO, G.G. 1 DE JUNIO DE 2016*
 
 Audiencia de juicio
 
@@ -5905,23 +5690,17 @@ De todo lo actuado durante la audiencia se levantará acta y, de ser posible, se
 
 ###### Artículo 2.325.22.
 
-*ADICIONADO, G.G. 1 DE JUNIO DE 2016*
-
 Promociones en audiencia
 
 Sin perjuicio de que hasta antes de la hora de iniciación de la audiencia, las partes puedan presentar las promociones escritas que deseen, las que se formulen durante la audiencia serán verbales y en la misma forma resolverá el juez.
 
 ###### Artículo 2.325.23.
 
-*ADICIONADO, G.G. 1 DE JUNIO DE 2016*
-
-de la audiencia de juicio
+Suspensión de la audiencia de juicio
 
 Si una prueba no se desahoga por causas ajenas al oferente o su contraria, la audiencia podrá suspenderse por una sola vez, para continuar dentro de los cinco días siguientes y, si a pesar de ello no se logra la recepción de la prueba, el juez resolverá con base en los demás elementos aportados.
 
 ###### Artículo 2.325.24.
-
-*ADICIONADO, G.G. 1 DE JUNIO DE 2016*
 
 Alegatos
 
@@ -5929,15 +5708,11 @@ Desahogadas las pruebas, las partes contarán con un lapso de cinco minutos cada
 
 ###### Artículo 2.325.25.
 
-*ADICIONADO, G.G. 1 DE JUNIO DE 2016*
-
 Sentencia definitiva
 
 Concluida la fase de alegatos, el juez dictará sentencia definitiva dentro del plazo de cinco días.
 
 ###### Artículo 2.325.26.
-
-*ADICIONADO, G.G. 1 DE JUNIO DE 2016*
 
 Recurso de revocación
 
@@ -5951,25 +5726,19 @@ La revocación sólo podrá plantearse en la audiencia y al momento de emitirse 
 
 ###### Artículo 2.325.27.
 
-*ADICIONADO, G.G. 1 DE JUNIO DE 2016*
-
 Recurso de apelación
 
 La apelación procede en contra de las sentencias interlocutorias y definitivas.
 
-#### Capítulo V · (SIC)
+#### CAPITULO V · Del Nombramiento de Tutores y Curadores
 
 ###### Artículo 2.326.
 
 Procedencia del nombramiento de tutores y curadores
 
-*REFORMADO, G.G. 19 DE FEBRERO DE 2009*
-
 Para conferir la tutela, se debe declarar previamente el estado de minoridad o interdicción de la persona que va a quedar sujeta a ella. Lo dispuesto sobre tutela es aplicable a la curatela en lo conducente.
 
 ###### Artículo 2.327.
-
-*REFORMADO, G.G. 19 DE FEBRERO DE 2009*
 
 Legitimación
 
@@ -5987,17 +5756,13 @@ V. El albacea;
 
 VI. El tutor testamentario;
 
-*REFORMADA, G.G. 6 DE AGOSTO DE 2015*
-
 VII. El Sistema para el Desarrollo Integral de la Familia a través de la Procuraduría de Protección de Niñas, Niños y Adolescentes.
 
 VIII. El Ministerio Público.
 
 ###### Artículo 2.328.
 
-Prueba de la minoría de edad
-
-*REFORMADO, G.G. 9 DE AGOSTO DE 2012*
+Declaración de la minoría de edad
 
 Si a la solicitud de declaración de minoría, se acompaña el acta de nacimiento del menor, se hará la declaración de plano; o se hará cuando se exhiba.
 
@@ -6023,9 +5788,9 @@ Garantía del tutor
 
 El tutor dentro de los diez días que siguen a la aceptación, debe otorgar las garantías en términos del Código Civil, de no hacerlo no se le discernirá del cargo.
 
-###### Artículo 2.332.
-
 Oposición al nombramiento de los cargos.
+
+###### Artículo 2.332.
 
 El menor podrá oponerse al nombramiento del tutor y curador, cuando tuviere dieciséis años o más, expresando los motivos que tuviere para ello, los que serán calificados por el Juez.
 
@@ -6039,15 +5804,11 @@ En caso de impedimento, separación o excusa del tutor o curador propietarios, s
 
 Objeción a las cuentas
 
-*REFORMADO, G.G. 19 DE FEBRERO DE 2009*
-
 La objeción a la rendición de cuentas del tutor, en todo o en parte, se substanciará conforme a lo siguiente:
 
 En la objeción se ofrecerán las pruebas que la justifiquen; se correrá traslado al tutor y, en su caso al curador; se señalará fecha para audiencia dentro de los cinco días siguientes en la que se recibirán pruebas, alegatos y se dictará resolución.
 
 ###### Artículo 2.335.
-
-*REFORMADO, G.G. 19 DE FEBRERO DE 2009*
 
 Substanciación del procedimiento
 
@@ -6061,19 +5822,13 @@ El nombramiento de tutor interino deberá recaer entre las personas más idónea
 
 ###### Artículo 2.337.
 
-*REFORMADA SU DENOMINACIÓN, G.G. 19 DE FEBRERO DE 2009*
-
 Requisitos de la petición
 
 El escrito de petición de declaración de estado de interdicción, deberá contener:
 
 I. Nombre, edad, domicilio, estado civil y actual residencia de la persona cuya interdicción se solicita;
 
-*REFORMADA, G.G. 19 DE FEBRERO DE 2009*
-
 II. Nombre, domicilio del cónyuge o parientes en línea recta o colaterales hasta el cuarto grado, de entre quienes el solicitante hará la propuesta de tutor interino;
-
-*REFORMADA, G.G. 19 DE FEBRERO DE 2009*
 
 III. Los hechos que dan motivo a la petición;
 
@@ -6081,15 +5836,11 @@ IV. El certificado o certificados relativos al diagnóstico y pronóstico de la 
 
 V. Especificación de los bienes conocidos como propiedad de la persona y que deben ser sometidos a la vigilancia judicial;
 
-*REFORMADA, G.G. 19 DE FEBRERO DE 2009*
-
 VI. Especificación del parentesco o vínculo que une al solicitante con la persona de cuya interdicción se trate; y
 
 VII. Exhibir, en su caso el documento de designación de tutor o curador, que haya hecho el incapaz.
 
 ###### Artículo 2.338.
-
-*REFORMADO, G.G. 19 DE FEBRERO DE 2009*
 
 Determinaciones que debe dictar el juez
 
@@ -6105,8 +5856,6 @@ Si el presunto interdicto no puede ser presentado ante el juez, éste se traslad
 
 ###### Artículo 2.339.
 
-*REFORMADO, G.G. 19 DE FEBRERO DE 2009*
-
 Audiencia preliminar
 
 En la audiencia preliminar el juez examinará a la persona cuya interdicción se solicite, para que en base a ello y al diagnóstico médico acompañado, de ser procedente, le nombre tutor interino de entre los propuestos por el solicitante y que asistan a esta audiencia, a efecto de que acepte, proteste y se le discierna el cargo.
@@ -6116,8 +5865,6 @@ Se le correrá traslado al tutor interino con la solicitud planteada, para que c
 Se dictarán las medidas necesarias sobre la persona y bienes del presunto interdicto.
 
 ###### Artículo 2.339.1.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Audiencia principal
 
@@ -6130,8 +5877,6 @@ El juez interrogará al presunto interdicto cuando éste pueda expresarse.
 ###### Artículo 2.340.
 
 Dictámenes médicos
-
-*REFORMADO, G.G. 19 DE FEBRERO DE 2009*
 
 Los médicos podrán practicar los exámenes adicionales que juzguen necesarios.
 
@@ -6151,9 +5896,7 @@ Los interesados podrán ofrecer otros medios idóneos de prueba si así lo consi
 
 ###### Artículo 2.342.
 
-(DEROGADO, G.G. 19 DE FEBRERO DE 2009)
-
-Resolución
+Derogado
 
 ###### Artículo 2.343.
 
@@ -6169,17 +5912,13 @@ La sentencia sobre estado de interdicción es apelable sin efecto suspensivo.
 
 ###### Artículo 2.344.1.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
-
 Revocación de la interdicción
 
 La interdicción se revocará cuando cese la causa que la motivó. Para decretar la revocación se observarán las mismas disposiciones que para declararla.
 
-#### Capítulo VII · Del Procedimientos de Violencia Familiar
+#### CAPÍTULO VII · DEL PROCEDIMIENTO DE VIOLENCIA FAMILIAR
 
 ###### Artículo 2.345.
-
-*REFORMADO, G.G. 14 DE MARZO DE 2016*
 
 Las partes de un conflicto de violencia familiar podrán resolver sus diferencias mediante el procedimiento de controversia de violencia familiar.
 
@@ -6187,111 +5926,73 @@ En los casos de violencia familiar, quedan prohibidos todo tipo de procedimiento
 
 ###### Artículo 2.346.
 
-*REFORMADO, G.G. 14 DE MARZO DE 2016*
-
-El procedimiento que se refiere en este capítulo, se llevará a cabo en forma sumarísima, sin omitir allegarse todos los elementos de convicción necesarios para resolver la controversia.
+El procedimiento a que se refiere este capítulo, se llevará a cabo en forma sumarísima, sin omitir allegarse todos los elementos de convicción necesarios para resolver la controveresia.
 
 ###### Artículo 2.347.
-
-*REFORMADO, G.G. 6 DE AGOSTO DE 2015*
 
 Tratándose de niñas, niños y adolescentes, incapaces y adultos mayores de sesenta años, deberán ser escuchados y tomados en cuenta durante el procedimiento, considerando su edad, grado de madurez y capacidad.
 
 ###### Artículo 2.348.
 
-*ADICIONADA SU DENOMINACIÓN, G.G. 19 DE FEBRERO DE 2009*
-
 Procedimientos escritos
-
-*REFORMADO PRIMER PÁRRAFO, G.G. 14 DE MARZO DE 2016*
 
 El procedimiento que señala este capítulo se iniciará por escrito. El Poder Judicial del Estado instrumentará un formato de demanda que será distribuido en las oficialías del Registro Civil, oficialías calificadoras y las mediadora-conciliadoras en los municipios, coordinaciones municipales de derechos humanos, sistemas municipales de Desarrollo Integral de la Familia, Procuraduría de Protección de Niñas, Niños y Adolescentes del Estado de México, procuradurías de protección municipales y juzgados de lo familiar.
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 19 DE FEBRERO DE 2009*
-
 Esta demanda podrá ser presentada por:
-
-*REFORMADA, G.G. 29 DE AGOSTO DE 2007*
 
 I. El receptor de la violencia familiar;
 
-*REFORMADA, G.G. 29 DE AGOSTO DE 2007*
-
 II. Cualquier miembro del grupo familiar; y
 
-*REFORMADA, G.G. 29 DE AGOSTO DE 2007*
-
 III. Cualquier persona que tenga conocimiento de la violencia familiar.
-
-*REFORMADA, G.G. 6 DE AGOSTO DE 2015*
 
 IV. La Procuraduría de Protección de Niñas, Niños y Adolescentes del Estado de México y las procuradurías de protección municipales.
 
 ###### Artículo 2.349.
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 6 DE MARZO DE 2010*
-
 El escrito de demanda deberá contener:
-
-*ADICIONADA, G.G. 16 DE ENERO DE 2007*
 
 I. El Juzgado ante el cual se promueve;
 
-*ADICIONADA, G.G. 16 DE ENERO DE 2007*
-
 II. La naturaleza del procedimiento que insta;
-
-*REFORMADA, G.G. 6 DE MARZO DE 2010*
 
 III. Nombre y domicilio del que interpone la demanda en los supuestos de las fracciones II y III del artículo anterior;
 
-*ADICIONADA, G.G. 16 DE ENERO DE 2007*
-
 IV. Nombre y domicilio del receptor de violencia;
-
-*ADICIONADA, G.G. 16 DE ENERO DE 2007*
 
 V. Nombre y domicilio del generador de violencia;
 
-*ADICIONADA, G.G. 16 DE ENERO DE 2007*
-
 VI. Vínculo o relación que exista entre el receptor y el generador de violencia;
-
-*ADICIONADA, G.G. 16 DE ENERO DE 2007*
 
 VII. Narración sucinta de los hechos, expresando las circunstancias de lugar, tiempo y modo;
 
-*REFORMADA, G.G. 6 DE MARZO DE 2010*
-
 VIII. El ofrecimiento de las pruebas conducentes a acreditar su demanda; y
-
-*REFORMADA, G.G. 6 DE MARZO DE 2010*
 
 IX. Protesta y firma del que interpone la demanda o del receptor de la violencia.
 
-##### Sección PRIMERA · De la Conciliación
+##### SECCIÓN PRIMERA · De la Conciliación
+
+(Derogado)
 
 ###### Artículo 2.350.
 
-(DEROGADO, G.G. 14 DE MARZO DE 2016)
+Derogado.
 
 ###### Artículo 2.351.
 
-(DEROGADO, G.G. 14 DE MARZO DE 2016)
+Derogado.
 
 ###### Artículo 2.352.
 
-(DEROGADO, G.G. 14 DE MARZO DE 2016)
+Derogado.
 
 ###### Artículo 2.353.
 
-(DEROGADO, G.G. 14 DE MARZO DE 2016)
+Derogado.
 
-##### Sección SEGUNDA · De la Controversia de Violencia Familiar
+##### SECCIÓN SEGUNDA · De la Controversia de Violencia familiar
 
 ###### Artículo 2.354.
-
-*REFORMADO, G.G. 19 DE FEBRERO DE 2009*
 
 Traslado de la demanda
 
@@ -6299,15 +6000,11 @@ Admitida la demanda se correrá traslado al presunto generador de violencia y se
 
 ###### Artículo 2.355.
 
-*ADICIONADA SU DENOMINACIÓN, G.G. 19 DE FEBRERO DE 2009*
-
 Medidas de protección
-
-*REFORMADO, G.G. 14 DE MARZO DE 2016*
 
 Al admitirse la demanda de violencia familiar o durante el proceso, a su juicio, el juez dictará las medidas de protección que podrán ser:
 
-l. De emergencia.
+I. De emergencia.
 
 II. De protección preventiva.
 
@@ -6315,11 +6012,9 @@ III. De naturaleza civil.
 
 ###### Artículo 2.355 Bis.
 
-*ADICIONADO, G.G. 14 DE MARZO DE 2016*
-
 Son medidas de protección de emergencia las siguientes:
 
-l. Desocupación por el agresor o probable responsable del domicilio conyugal o del que habite la víctima, independientemente de la acreditación de propiedad o posesión del inmueble, aún en los casos de arrendamiento o comodato del mismo.
+I. Desocupación por el agresor o probable responsable del domicilio conyugal o del que habite la víctima, independientemente de la acreditación de propiedad o posesión del inmueble, aún en los casos de arrendamiento o comodato del mismo.
 
 II. Prohibición al probable responsable y a aquellas personas que estén de acuerdo con él, de acercarse al domicilio, lugar de trabajo, de estudios, del domicilio de las y de los ascendientes y descendientes, o cualquier otro que frecuente la víctima.
 
@@ -6330,8 +6025,6 @@ IV. Autorizar al receptor de violencia o víctima un domicilio diferente de aqu�
 V. Prohibición de intimidar o molestar a la víctima, así como a cualquier integrante de su núcleo familiar.
 
 ###### Artículo 2.355 Ter.
-
-*ADICIONADO, G.G. 14 DE MARZO DE 2016*
 
 Son medidas de protección preventiva las siguientes:
 
@@ -6349,8 +6042,6 @@ VI. Auxilio policíaco de reacción inmediata a favor de la víctima, con autori
 
 ###### Artículo 2.355 Quáter.
 
-*ADICIONADO, G.G. 14 DE MARZO DE 2016*
-
 Corresponderá a la autoridad competente otorgar las medidas emergentes y preventivas, tomando en consideración:
 
 I. El riesgo o peligro existente.
@@ -6360,8 +6051,6 @@ II. La seguridad de la víctima.
 III. Los elementos con que se cuente.
 
 ###### Artículo 2.355 Quinquies.
-
-*ADICIONADO, G.G. 14 DE MARZO DE 2016*
 
 Son medidas de protección de naturaleza civil, las siguientes:
 
@@ -6383,17 +6072,11 @@ VIII. Las demás que considere necesarias.
 
 ###### Artículo 2.356.
 
-*REFORMADO, G.G. 6 DE MARZO DE 2010*
-
 El generador de violencia al contestar deberá referirse a cada uno de los hechos narrados en la demanda y ofrecerá las pruebas respectivas. El silencio y las evasivas harán que se tengan por admitidos aquellos hechos sobre los que se suscitó controversia.
 
 ###### Artículo 2.357.
 
-*REFORMADO, G.G. 19 DE FEBRERO DE 2009*
-
 Señalamiento de la audiencia inicial
-
-*REFORMADO PRIMER PÁRRAFO, G.G. 14 DE MARZO DE 2016*
 
 Contestada la demanda o transcurrido el término para ello, la o el juez señalará día y hora para que, dentro de los cinco días hábiles siguientes, tenga verificativo la audiencia inicial, enunciación de la litis, depuración procesal, admisión y preparación de pruebas.
 
@@ -6403,15 +6086,11 @@ De no contestarse la demanda, se tendrán por presuntamente aceptados los hechos
 
 ###### Artículo 2.358.
 
-*REFORMADO, G.G. 19 DE FEBRERO DE 2009*
-
 Día y hora para la audiencia principal
 
 Verificada la audiencia inicial, se señalará día y hora para que, dentro de los diez días siguientes, tenga verificativo la audiencia principal de desahogo de pruebas, alegatos y, en su caso, sentencia, sin perjuicio de dictarla dentro de los cinco días siguientes en audiencia.
 
 ###### Artículo 2.359.
-
-*REFORMADO, G.G. 19 DE FEBRERO DE 2009*
 
 Efectos de la sentencia
 
@@ -6419,31 +6098,23 @@ En la sentencia se determinará la forma de restablecer la paz y el orden famili
 
 ###### Artículo 2.360.
 
-*ADICIONADO, G.G. 16 DE ENERO DE 2007*
-
 Son apelables, sin efecto suspensivo, las resoluciones que decreten una de las medidas de protección previstas en el artículo 2.355 de este Código.
 
 ###### Artículo 2.360 Bis.
-
-*ADICIONADO, G.G. 14 DE MARZO DE 2016*
 
 Reparación de los daños y perjuicios
 
 Los integrantes de la familia que incurran en violencia familiar, deberán reparar los daños y perjuicios que se ocasionen con la conducta, con independencia de otro tipo de sanciones que éste y otros ordenamientos legales establezcan.
 
-#### Capítulo VIII · Restitución Internacional de Menores
+#### CAPÍTULO VIII · RESTITUCIÓN INTERNACIONAL DE MENORES
 
 ###### Artículo 2.361.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Objeto
 
 Si en términos de la Convención sobre los Aspectos Civiles de la Sustracción Internacional de Menores o convenio internacional en la materia, se pretende la restitución de un menor que hubiere sido sustraído ilícitamente del país de su residencia habitual o trasladado legalmente y retenido ilícitamente, se procederá de acuerdo con lo previsto en este capítulo.
 
 ###### Artículo 2.362.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Juez competente
 
@@ -6453,15 +6124,11 @@ El que ejerza jurisdicción en el lugar donde se localice el menor, cuando se so
 
 ###### Artículo 2.363.
 
-*REFORMADO, G.G. 6 DE AGOSTO DE 2015*
-
 Legitimación
 
 Podrán promover este procedimiento quienes ejerzan la patria potestad o la persona o institución que tenga la guarda y custodia de las niñas, niños o adolescentes. Las actuaciones se practicarán con intervención de la Procuraduría de Protección de Niñas, Niños y Adolescentes del Estado de México, las procuradurías de protección municipales y del Ministerio Público, quienes en todo momento velarán y resguardarán por los intereses de niñas, niños y adolescentes y de las personas o instituciones con los derechos mencionados.
 
 ###### Artículo 2.364.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Restitución de menor al Estado Mexicano
 
@@ -6472,8 +6139,6 @@ La solicitud reunirá los requisitos que establece la Convención sobre los Aspe
 De no existir prevención alguna, el juez remitirá, a la brevedad, la solicitud a la autoridad central de la Secretaría de Relaciones Exteriores para los efectos del trámite de restitución.
 
 ###### Artículo 2.365.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Restitución de menor por la autoridad central de otro país
 
@@ -6489,35 +6154,23 @@ b) Por escrito oponga excepciones y defensas al existir alguna de las causas est
 
 ###### Artículo 2.366.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
-
 Incomparecencia del requerido
 
 Si el requerido no comparece a la audiencia, se tendrá por precluído su derecho para oponer excepciones y defensas y ofrecer pruebas.
 
-*REFORMADO, G.G. 6 DE AGOSTO DE 2015*
-
 El Juez citará a los interesados, a la Procuraduría de Protección de Niñas, Niños y Adolescentes, a las procuradurías de protección municipales y al Ministerio Público a una audiencia oral que tendrá lugar en un plazo no mayor a cinco días siguientes.
 
-*REFORMADO, G.G. 6 DE AGOSTO DE 2015*
-
 En la audiencia se escuchará a ambas partes quienes podrán expresar alegatos, a la Procuraduría de Protección de Niñas, Niños y Adolescentes del Estado de México, al Ministerio Público y, en su caso, a las niñas, niños y adolescentes.
-
-*REFORMADO, G.G. 6 DE AGOSTO DE 2015*
 
 El Juez resolverá en la audiencia o dentro de los tres días siguientes, si procede o no la restitución, conforme al interés superior de niñas, niños y adolescentes y los términos de las convenciones aplicables.
 
 ###### Artículo 2.367.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Restitución voluntaria
 
 Si comparece el requerido y accediere a la restitución voluntaria del menor, el juez dará por concluido el procedimiento y ordenará su entrega a la persona o institución que acredite tener la guarda y custodia.
 
 ###### Artículo 2.368.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Oposición a la restitución
 
@@ -6530,8 +6183,6 @@ II. El juez de considerarlo, oirá la opinión del menor en atención a la edad 
 III. El juez podrá recabar todos aquellos elementos que estime pertinentes en favor del menor.
 
 ###### Artículo 2.369.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Audiencia principal
 
@@ -6547,15 +6198,11 @@ De la sentencia quedará constancia íntegra por escrito.
 
 ###### Artículo 2.370.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
-
 Restitución favorable del menor
 
 Si el juez resolviera favorablemente la restitución del menor, solicitará la colaboración de la autoridad central del Servicio Exterior Mexicano y de las que considere pertinentes a fin de lograr la reincorporación del menor al lugar de su residencia habitual.
 
 ###### Artículo 2.371.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Supletoriedad
 
@@ -6563,17 +6210,13 @@ En lo que no se oponga al presente capítulo, se aplicarán los lineamientos que
 
 ###### Artículo 2.372.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
-
 Medios de impugnación
 
 La sentencia definitiva que conceda la restitución del menor será apelable con efecto suspensivo; la que la niegue, sin efecto suspensivo.
 
-#### Capítulo IX · Del Divorcio Incausado
+#### CAPÍTULO IX · DEL DIVORCIO INCAUSADO
 
 ###### Artículo 2.373.
-
-*ADICIONADO, G.G. 3 DE MAYO DE 2012*
 
 Requisitos
 
@@ -6585,41 +6228,25 @@ II. Acta de nacimiento de los hijos, en copia certificada; y
 
 III. Propuesta de convenio que habrá de regular las consecuencias de la disolución del vínculo matrimonial, debiendo contener:
 
-*REFORMADO, G.G. 14 DE MARZO DE 2016*
-
 a) La designación sobre la guarda y custodia de las niñas, los niños y los adolescentes o incapaces quedará preferentemente al cuidado de la madre y el domicilio donde vivirán.
 
 b) El régimen de visita y convivencia respecto del progenitor que no ejercerá la guarda y custodia de los menores;
 
 c) La designación del cónyuge que seguirá habitando, en su caso, el domicilio donde se haga vida en común;
 
-d) La cantidad que por concepto de alimentos se propone, para atender las necesidades de los hijos y en su caso del cónyuge a quien deba darse alimentos, la forma, lugar y temporalidad para hacerlo, los elementos que permitan al Juez fijar la pensión propuesta, así como la garantía para asegurar su cumplimiento;
-
-*ADICIONADO, G.G. 14 DE MARZO DE 2016*
+d) La cantidad que por concepto de alimentos se propone, para atender las necesidades de los hijos y en su caso del cónyuge a quien deba darse alimentos, la forma, lugar y temporalidad para hacerlo, los elementos que permitan al Juez fijar la pensión propuesta, así como la garantía para asegurar su cumplimiento.
 
 La cónyuge que carezca de bienes y que durante el matrimonio haya realizado cotidianamente trabajo del hogar consistente en tareas de administración, dirección, atención y cuidado de las y los hijos tendrá derecho a alimentos, mismo que no será inferior al cuarenta por ciento del total del sueldo, hasta que las y los hijos cumplan la mayoría de edad o que se dediquen al estudio, sin menoscabo de la repartición equitativa de bienes.
 
-*ADICIONADO, G.G. 14 DE MARZO DE 2016*
-
 Tratándose de las y los hijos mayores de edad discapacitados, previa acreditación con la documentación idónea expedida por una institución pública de salud, al cuidado de la cónyuge, el cónyuge deberá proporcionarlos de por vida.
-
-*ADICIONADO, G.G. 14 DE MARZO DE 2016*
 
 La cónyuge que no tenga hijas o hijos y que carezca de bienes o que durante el matrimonio haya realizado cotidianamente trabajo del hogar, consistente en tareas de administración, dirección y atención, tendrá derecho a alimentos, mismo que no será inferior al treinta por ciento del total del sueldo, por el tiempo que haya durado el matrimonio, sin menoscabo de la repartición equitativa de bienes.
 
-*ADICIONADO, G.G. 14 DE MARZO DE 2016*
-
 El cónyuge que se encuentre imposibilitado física y mentalmente para trabajar, previa acreditación con la documentación idónea expedida por una institución pública de salud, tendrá derecho a alimentos, el cual no será inferior al veinte por ciento del total del sueldo, por el tiempo que haya durado el matrimonio, sin menoscabo de la repartición equitativa de bienes.
-
-*ADICIONADO, G.G. 14 DE MARZO DE 2016*
 
 En la resolución que se dicte con respecto a los alimentos, se fijarán las bases para actualizar la pensión y las garantías para su efectividad.
 
-*ADICIONADO, G.G. 14 DE MARZO DE 2016*
-
 Los alimentos determinados por convenio o sentencia, se modificarán de acuerdo a los ingresos del deudor alimentario. En este caso, el incremento en los alimentos se ajustará a lo que obtenga el deudor. Estas prevenciones deberán expresarse siempre en la sentencia o convenio correspondiente.
-
-*ADICIONADO, G.G. 14 DE MARZO DE 2016*
 
 Cuando no sean comprobables el salario o ingresos del deudor alimentario, la o el juez resolverá tomando como referencia la capacidad económica y el nivel de vida que el deudor y sus acreedores alimentarios hayan llevado en el último año, la cantidad correspondiente no podrá ser inferior a una unidad de medida y actualización por cada acreedor alimentario.
 
@@ -6633,8 +6260,6 @@ Se exhibirá copia de la solicitud y documentos exhibidos para traslado.
 
 ###### Artículo 2.374.
 
-*ADICIONADO, G.G. 3 DE MAYO DE 2012*
-
 Procedimiento
 
 Presentada la solicitud, de no existir prevención alguna, el juez admitirá a trámite la petición, dando vista al otro cónyuge y, proveerá sobre las medidas precautorias solicitadas o las que estime necesarias para salvaguardar el interés superior de los menores o incapaces.
@@ -6643,15 +6268,11 @@ Además, se señalará día y hora para una audiencia de avenencia que tendrá v
 
 ###### Artículo 2.375.
 
-*ADICIONADO, G.G. 3 DE MAYO DE 2012*
-
 Vista por edictos
 
 Si el otro cónyuge no se localiza en el domicilio señalado, no tiene uno fijo o se ignora su paradero, la notificación se hará por edictos. La audiencia se señalará dentro de los cinco días siguientes a la fecha de exhibición de las publicaciones que contengan los edictos respectivos.
 
 ###### Artículo 2.376.
-
-*ADICIONADO, G.G. 3 DE MAYO DE 2012*
 
 Audiencia de Avenencia
 
@@ -6662,8 +6283,6 @@ De manifestar su conformidad con los términos del convenio y, de no haber obser
 La aprobación del convenio podrá ser sólo sobre los puntos en que haya consenso, respecto de los restantes se procederá conforme al precepto legal siguiente.
 
 ###### Artículo 2.377.
-
-*ADICIONADO, G.G. 3 DE MAYO DE 2012*
 
 Falta de consenso en el convenio
 
@@ -6677,8 +6296,6 @@ Con los escritos que presenten las partes, se les dará vista para que manifiest
 
 ###### Artículo 2.378.
 
-*ADICIONADO, G.G. 3 DE MAYO DE 2012*
-
 Citación a la audiencia inicial
 
 De no formularse pretensión alguna, o transcurrido el plazo a que se refiere el artículo anterior, el juez citará a las partes a la audiencia inicial a que se refiere el artículo 5.50 de este Código, que tendrá verificativo dentro de los cinco días siguientes.
@@ -6687,23 +6304,21 @@ El procedimiento continuará conforme a las reglas del Libro Quinto de este Cód
 
 ###### Artículo 2.379.
 
-*ADICIONADO, G.G. 3 DE MAYO DE 2012*
-
 Irrecurribilidad
 
 La resolución que decrete el divorcio será irrecurrible.
 
-#### Capítulo X · DEL PROCEDIMIENTO SUMARIO DE CONCLUSIÓN DE PATRIA POTESTAD
+#### CAPÍTULO X · DEL PROCEDIMIENTO SUMARIO DE CONCLUSIÓN DE PATRIA POTESTAD
 
 ###### Artículo 2.380.
 
+Procedencia
+
 El procedimiento sumario de conclusión de patria potestad tiene lugar en los supuestos previstos en el artículo 4.223 fracciones VI y VII del Código Civil del Estado de México.
 
-*ADICIONADO, G.G. 7 DE JUNIO DE 2018*
+###### Artículo 2.381.
 
 Legitimación
-
-###### Artículo 2.381.
 
 Tienen legitimación para promover el procedimiento sumario de conclusión de patria potestad:
 
@@ -6713,11 +6328,9 @@ II. Las procuradurías de protección municipales en su caso; y
 
 III. La familia extensa o ampliada.
 
-*ADICIONADO, G.G. 7 DE JUNIO DE 2018*
+###### Artículo 2.382.
 
 Contenido de la demanda
-
-###### Artículo 2.382.
 
 El escrito de demanda deberá contener y acompañar los documentos siguientes:
 
@@ -6741,39 +6354,31 @@ IX. Las valoraciones de trabajo social y psicología en las que conste que se ll
 
 X. Los demás medios de prueba que se estimen pertinentes.
 
-*ADICIONADO, G.G. 7 DE JUNIO DE 2018*
+###### Artículo 2.383.
 
 Admisión de la demanda
-
-###### Artículo 2.383.
 
 Presentada la demanda y cumplidos los requisitos, el Juez la admitirá a trámite ordenando citar a los padres de la niña, niño o adolescente, para el efecto de que en un plazo de cinco días hábiles manifiesten lo que a su derecho corresponda, ofrezcan pruebas y presenten alegatos.
 
 Para el caso de que la persona citada se allane a lo solicitado o confiese expresamente los hechos, el Juez procederá a dictar sentencia dentro del plazo de cinco días hábiles.
 
-*ADICIONADO, G.G. 7 DE JUNIO DE 2018*
+###### Artículo 2.384.
 
 Notificaciones
-
-###### Artículo 2.384.
 
 La citación y la sentencia definitiva serán notificadas de manera personal a las partes, conforme a las reglas de las notificaciones personales.
 
 Las notificaciones subsecuentes en el juicio se practicarán y surtirán sus efectos conforme a las reglas para las no personales.
 
-*ADICIONADO, G.G. 7 DE JUNIO DE 2018*
+###### Artículo 2.385.
 
 Notificación por edictos
 
-###### Artículo 2.385.
-
 Si la persona citada no se localiza en el domicilio señalado, no tiene uno fijo o se ignora su paradero, la notificación se hará por edictos que contendrá una relación sucinta de la demanda, en una sola publicación en el periódico oficial "Gaceta del Gobierno" y en un periódico de mayor circulación, haciéndole saber que debe presentarse dentro del plazo de cinco días contados a partir del siguiente al de la publicación, valorando el Juez solicitar el auxilio de investigación por parte de la policía ministerial o municipal.
 
-*ADICIONADO, G.G. 7 DE JUNIO DE 2018*
+###### Artículo 2.386.
 
 Audiencia
-
-###### Artículo 2.386.
 
 Contestada la demanda y transcurrido el término señalado para ello, el Juez señalará día y hora para que en el término de cinco días hábiles tenga verificativo la audiencia en la que proveerá lo conducente a la contestación de demanda, admisión y preparación de pruebas ofrecidas por las partes, el Juez señalará fecha y hora para el desahogo de la audiencia que tenga verificativo dentro del plazo de tres días hábiles siguientes, en la que se desahogarán las pruebas admitidas, se formularán alegatos y se dictará sentencia atendiendo el interés superior de la niña, niño o adolescente.
 
@@ -6781,19 +6386,15 @@ En caso de no dictar sentencia en la audiencia por la complejidad del asunto, se
 
 En la audiencia se desahogarán las pruebas en presencia de la Procuraduría de Protección de Niñas, Niños y Adolescentes del Estado de México, las procuradurías de protección municipales en su caso y el Ministerio Público, quienes intervendrán para velar por el interés superior de las niñas, niños o adolescentes.
 
-*ADICIONADO, G.G. 7 DE JUNIO DE 2018*
+###### Artículo 2.387.
 
 Supletoriedad
 
-###### Artículo 2.387.
-
 En lo que no se oponga a la naturaleza del presente procedimiento, son aplicables las disposiciones del Libro Quinto de este Código.
 
-#### Capítulo XI · Del Juicio Hipotecario
+#### CAPÍTULO XI · Del Juicio Hipotecario
 
 ###### Artículo 2.388.
-
-*ADICIONADO, G.G. 14 DE ABRIL DE 2021*
 
 Objeto
 
@@ -6804,8 +6405,6 @@ Serán competentes para conocer de ellas los Tribunales Civiles de Primera Insta
 Las demás acciones derivadas del contrato de hipoteca, se tramitarán en la vía ordinaria.
 
 ###### Artículo 2.389.
-
-*ADICIONADO, G.G. 14 DE ABRIL DE 2021*
 
 Procedencia
 
@@ -6819,21 +6418,17 @@ III. Que la escritura pública donde conste esté inscrita en el Instituto de la
 
 ###### Artículo 2.390.
 
-*ADICIONADO, G.G. 14 DE ABRIL DE 2021*
-
 Supletoriedad
 
 En lo no previsto, serán aplicables las disposiciones que rigen el juicio ordinario civil y, en su defecto, las generales de este Código; en lo que no se opongan a la naturaleza del juicio hipotecario.
 
 ###### Artículo 2.391.
 
-*ADICIONADO, G.G. 14 DE ABRIL DE 2021*
-
 Admisión de demanda
 
 Presentada la demanda, acompañada de la escritura pública donde conste el crédito hipotecario, el tribunal revisará su competencia y si se reúnen los requisitos fijados en los artículos anteriores; de ser así, dictará auto admisorio con efectos de mandamiento en forma, donde se ordene:
 
-I. Requerir de pago a la parte demandada, en su caso;
+l. Requerir de pago a la parte demandada, en su caso;
 
 II. Expedir inmediatamente cédula hipotecaria y entregarla con las formalidades debidas;
 
@@ -6847,13 +6442,11 @@ VI. Notificar a los acreedores hipotecarios anteriores para que, si lo desean, e
 
 VII. Si lo permiten las estipulaciones contenidas en el contrato de hipoteca, practicar avalúo del bien hipotecado, una vez efectuado el emplazamiento, y
 
-VIII. Librar los exhortes (sic) correspondientes, para el supuesto de que el bien hipotecado, o los domicilios de la parte demandada o los acreedores anteriores que resultaren, se ubiquen fuera del lugar del juicio.
+VIII. Librar los exhortes correspondientes, para el supuesto de que el bien hipotecado, o los domicilios de la parte demandada o los acreedores anteriores que resultaren, se ubiquen fuera del lugar del juicio.
 
 ###### Artículo 2.392.
 
-*ADICIONADO, G.G. 14 DE ABRIL DE 2021*
-
-Cedula hipotecarla (sic)
+Cedula hipotecarla
 
 La cedula hipotecaria es el documento expedido por el tribunal que conozca del asunto para efectos de registro. Contendrá una relación sucinta de la demanda y del título en el cual se funde esta; así como el mandamiento expreso y terminante de que la finca es objeto de juicio hipotecario y se encuentra en depósito judicial.
 
@@ -6865,19 +6458,17 @@ b) Los dos restantes serán entregados, uno a la parte actora y otro a la demand
 
 Si fueren materia de la acción varios bienes hipotecados, se expedirán cuantas cedulas hipotecarias correspondan para cada uno de ellos, en la forma que este artículo previene.
 
-Anotada la cedula hipotecaria, no surtirá efecto embargo alguno, toma de posesión, diligencia precautoria o cualquiera otra que entorpezca el juicio hipotecario o viole los derechos adquiridos por la parte actora sino en virtud de sentencia ejecutoriada relativa al mismo inmueble, debidamente registrada y anterior en fecha a la presentación de la demanda que ha motivado la expedición de la cédula o de la providencia dictada a petición de (sic) persona acreedora con mejor derecho.
+Anotada la cedula hipotecaria, no surtirá efecto embargo alguno, toma de posesión, diligencia precautoria o cualquiera otra que entorpezca el juicio hipotecario o viole los derechos adquiridos por la parte actora sino en virtud de sentencia ejecutoriada relativa al mismo inmueble, debidamente registrada y anterior en fecha a la presentación de la demanda que ha motivado la expedición de la cédula o de la providencia dictada a petición de persona acreedora con mejor derecho.
 
 ###### Artículo 2.393.
 
-*ADICIONADO, G.G. 14 DE ABRIL DE 2021*
-
 Depósito judicial de la finca hipotecada
 
-A partir de que se le entregue la cédula hipotecaria, a la parte deudora se constituye en depositarla (sic) judicial de la finca hipotecada, con todos los derechos y obligaciones relativos, establecidos en el Libro Séptimo, Tercera Parte. Título Octavo, del Código Civil.
+A partir de que se le entregue la cédula hipotecaria, a la parte deudora se constituye en depositarla judicial de la finca hipotecada, con todos los derechos y obligaciones relativos, establecidos en el Libro Séptimo, Tercera Parte. Título Octavo, del Código Civil.
 
-Si la parte deudora no acepta la responsabilidad como depositarla (sic) judicial, entregará desde luego la posesión material de la finca para que la ejerza con dicho carácter la parte actora o la persona nombrada por ésta quienes, en su caso, deberán cumplir con las obligaciones legalmente establecidas para ello.
+Si la parte deudora no acepta la responsabilidad como depositarla judicial, entregará desde luego la posesión material de la finca para que la ejerza con dicho carácter la parte actora o la persona nombrada por ésta quienes, en su caso, deberán cumplir con las obligaciones legalmente establecidas para ello.
 
-Cuando la parte actora funja como depositarla (sic) judicial, puede servir como fianza el crédito que reclama. Si se trata de terceras personas, en todo caso otorgarán garantía.
+Cuando la parte actora funja como depositarla judicial, puede servir como fianza el crédito que reclama. Si se trata de terceras personas, en todo caso otorgarán garantía.
 
 La parte actora tendrá derecho de nombrar depositario cuando así se estipule en el contrato contenido en la escritura de hipoteca, o cuando la parte deudora no acepte dicha responsabilidad.
 
@@ -6885,19 +6476,17 @@ Quien ostente el cargo de depositario deberá rendir cuenta mensual de su admini
 
 ###### Artículo 2.394.
 
-*ADICIONADO, G.G. 14 DE ABRIL DE 2021*
-
 Ejecución del auto admisorio
 
 La ejecución del auto que admita la demanda en la vía hipotecaria, se llevará a cabo de acuerdo con lo siguiente:
 
-I. La cédula hipotecaria será enviada a la oficina del Instituto de la Función Registral para los efectos establecidos en el artículo 2.392;
+l. La cédula hipotecaria será enviada a la oficina del Instituto de la Función Registral para los efectos establecidos en el artículo 2.392;
 
 II. Mediante diligencia que atienda a las formalidades relativas al emplazamiento, la parte deudora será requerida de pago, cuando su obtención constituya una de las pretensiones. De lograrlo, quien esté a cargo de la diligencia dará cuenta al tribunal para que se resuelva lo conducente;
 
 III. En caso de no obtener pago o cuando éste no se haya reclamado, se hará entrega a la parte demandada de la cédula hipotecaria. En el mismo acto, también se entregará un tanto a la parte actora;
 
-IV. Hecha la entrega de la cédula hipotecaria, se requerirá (sic) la parte deudora para que exprese Si acepta o no la responsabilidad como depositaría judicial del bien hipotecado, lo cual deberá contestar en ese acto.
+IV. Hecha la entrega de la cédula hipotecaria, se requerirá la parte deudora para que exprese Si acepta o no la responsabilidad como depositaría judicial del bien hipotecado, lo cual deberá contestar en ese acto.
 
 Para el caso de que la diligencia se haya entendido con diversa persona, dicha manifestación deberá hacerla la parte deudora dentro de los cinco días siguientes; mientras tanto, se le considerará como depositaría.
 
@@ -6907,15 +6496,11 @@ V. Enseguida, corriéndole traslado con copia cotejada de la demanda y documento
 
 ###### Artículo 2.395.
 
-*ADICIONADO, G.G. 14 DE ABRIL DE 2021*
-
 Excepciones oponibles
 
 En los juicios hipotecarios, son admisibles toda clase de excepciones.
 
 ###### Artículo 2.396.
-
-*ADICIONADO, G.G. 14 DE ABRIL DE 2021*
 
 Reconvención
 
@@ -6923,23 +6508,17 @@ No procede la reconvención en los juicios hipotecarios.
 
 ###### Artículo 2.397.
 
-*ADICIONADO, G.G. 14 DE ABRIL DE 2021*
-
 Vista con la contestación de demanda
 
 Con la contestación de demanda que, en su caso, se formule; se mandará dar vista a la parte actora, por el plazo de tres días.
 
 ###### Artículo 2.398.
 
-*ADICIONADO, G.G. 14 DE ABRIL DE 2021*
-
 Ofrecimiento de pruebas
 
 En los escritos relativos a la fijación de la controversia, las partes deben ofrecer sus pruebas, relacionándolas con los hechos materia de debate.
 
 ###### Artículo 2.399.
-
-*ADICIONADO, G.G. 14 DE ABRIL DE 2021*
 
 Trámite sumarísimo
 
@@ -6951,8 +6530,6 @@ La falta de contestación a la demanda sólo producirá los efectos anteriores, 
 
 ###### Artículo 2.400.
 
-*ADICIONADO, G.G. 14 DE ABRIL DE 2021*
-
 Trámite sumario
 
 En el auto que tenga por desahogada la vista respecto de las excepciones opuestas o si se declara la rebeldía cuando el emplazamiento se efectuó por edictos, el tribunal depurará el proceso resolviendo las excepciones procesales o de cosa juzgada interpuestas por la parte demandada, o bien, pronunciándose sobre los presupuestos procesales que estimare insatisfechos, de ser procedente.
@@ -6960,8 +6537,6 @@ En el auto que tenga por desahogada la vista respecto de las excepciones opuesta
 Si de la depuración procesal no resultare concluido el proceso, proveerá sobre la admisión y preparación de pruebas. Además, fijará día y hora para la celebración de una audiencia de juicio, la cual deberá verificarse dentro de los quince días siguientes.
 
 ###### Artículo 2.401.
-
-*ADICIONADO, G.G. 14 DE ABRIL DE 2021*
 
 Etapa probatoria
 
@@ -6979,8 +6554,6 @@ La ejecución del cobro de las multas a que hace referencia este artículo corre
 
 ###### Artículo 2.402.
 
-*ADICIONADO, G.G. 14 DE ABRIL DE 2021*
-
 Objeción e Impugnación de documentos
 
 La objeción e impugnación de documentos se sujetarán a las reglas generales y serán resueltas en la sentencia definitiva.
@@ -6989,13 +6562,11 @@ El requerimiento a las partes para que presenten físicamente alguno de los docu
 
 ###### Artículo 2.403.
 
-*ADICIONADO, G.G. 14 DE ABRIL DE 2021*
-
 Audiencia de juicio
 
 La audiencia de juicio comprenderá:
 
-I. Fase conciliatoria;
+l. Fase conciliatoria;
 
 II. Desahogo de pruebas;
 
@@ -7005,15 +6576,11 @@ IV. Citación para sentencia.
 
 ###### Artículo 2.404.
 
-*ADICIONADO, G.G. 14 DE ABRIL DE 2021*
-
 Fase conciliatoria
 
 El tribunal procurará conciliar a las partes, les mencionará los beneficios, así como los efectos y alcances de la transacción. Si logran avenirse, se formulará el convenio respectivo.
 
 ###### Artículo 2.405.
-
-*ADICIONADO, G.G. 14 DE ABRIL DE 2021*
 
 Desahogo de pruebas
 
@@ -7021,23 +6588,17 @@ En caso de no lograrse el convenio, se procederá a desahogar los medios de prue
 
 ###### Artículo 2.406.
 
-*ADICIONADO, G.G. 14 DE ABRIL DE 2021*
-
 Formulación de alegatos
 
 Concluido el desahogo de pruebas, las partes alegarán brevemente y en forma verbal lo que a su derecho convenga; sin que sea permisible dictar los argumentos relativos.
 
 ###### Artículo 2.407.
 
-*ADICIONADO, G.G. 14 DE ABRIL DE 2021*
-
 Citación para sentencia
 
 Agotada la oportunidad para alegar, quedarán citadas las partes para oír sentencia, bastando para tal efecto su comparecencia a la audiencia, o bien, la publicación del acta relativa, ante su inasistencia.
 
 ###### Artículo 2.408.
-
-*ADICIONADO, G.G. 14 DE ABRIL DE 2021*
 
 Suspensión de audiencia
 
@@ -7047,8 +6608,6 @@ La continuación de la audiencia no debe ser suspendida o diferida, salvo por ca
 
 ###### Artículo 2.409.
 
-*ADICIONADO, G.G. 14 DE ABRIL DE 2021*
-
 Sentencia
 
 El tribunal deberá dictar sentencia definitiva dentro del plazo de ocho días.
@@ -7056,8 +6615,6 @@ El tribunal deberá dictar sentencia definitiva dentro del plazo de ocho días.
 Si existe causa justificada, mediante auto que la funde y motive, podrá el tribunal disponer de un plazo adicional de ocho días para resolver.
 
 ###### Artículo 2.410.
-
-*ADICIONADO, G.G. 14 DE ABRIL DE 2021*
 
 Efectos de la resolución
 
@@ -7067,8 +6624,6 @@ De lo contrario, será condenada en costas y se dejarán a salvo sus derechos pa
 
 ###### Artículo 2.411.
 
-*ADICIONADO, G.G. 14 DE ABRIL DE 2021*
-
 Impugnación de la sentencia
 
 La sentencia será apelable en el efecto no suspensivo. En consecuencia, de ser condenatoria, se requiere previa fianza para proceder al remate.
@@ -7077,8 +6632,6 @@ Se tendrá por no puesta la estipulación contractual que releve de su otorgamie
 
 ###### Artículo 2.412.
 
-*ADICIONADO, G.G. 14 DE ABRIL DE 2021*
-
 Efectos de la decisión de segunda instancia
 
 De revocarse por la Alzada el fallo que declaro procedente el remate, luego que vuelvan los autos al juzgado de su origen, se mandara cancelar la anotación de la cedula hipotecaria.
@@ -7086,8 +6639,6 @@ De revocarse por la Alzada el fallo que declaro procedente el remate, luego que 
 Si no se hubiere verificado el remate, se restituirá la finca a la parte demandada, ordenando al depositario que rinda cuentas con pago, dentro del plazo de diez días. En caso contrario, se hará efectiva la caución.
 
 ###### Artículo 2.413.
-
-*ADICIONADO, G.G. 14 DE ABRIL DE 2021*
 
 Otros acreedores hipotecarios
 
@@ -7099,23 +6650,17 @@ Quienes tengan un crédito hipotecario cuya existencia se desprenda del certific
 
 ###### Artículo 2.414.
 
-*ADICIONADO, G.G. 14 DE ABRIL DE 2021*
-
 Convenio sobre avalúo del bien hipotecado
 
 El convenio sobre el avalúo no surtirá efecto alguno en el juicio hipotecario, cuando el precio se fije antes de exigirse la deuda. Cualquier convenio posterior sólo será tomado en consideración cuando no perjudique derechos de terceras personas.
 
 ###### Artículo 2.415.
 
-*ADICIONADO, G.G. 14 DE ABRIL DE 2021*
-
 Adjudicación directa
 
-Previo avalúo, rendido de conformidad con las disposiciones relativas contenidas en este capítulo, si se actualiza el supuesto previsto en el artículo 7.1122 del Código Civil, procederá la adjudicación directa en favor del acreedor, sin más limitante que la de no perJud1car (sic) derechos de terceras personas.
+Previo avalúo, rendido de conformidad con las disposiciones relativas contenidas en este capítulo, si se actualiza el supuesto previsto en el artículo 7.1122 del Código Civil, procederá la adjudicación directa en favor del acreedor, sin más limitante que la de no perJud1car derechos de terceras personas.
 
 ###### Artículo 2.416.
-
-*ADICIONADO, G.G. 14 DE ABRIL DE 2021*
 
 Remate
 
@@ -7127,15 +6672,17 @@ II. Si alguna de las partes deja de exhibir avalúo, se entenderá su conformida
 
 III. Para el supuesto de que ninguna de las partes exhiba avalúo, dentro del plazo indicado en la fracción I de este precepto, cualquiera de ellas podrá presentarlo posteriormente; en cuya hipótesis, se considerará como base para el remate, el primero en tiempo;
 
-IV. De exhibirse oportunamente avalúas (sic) por ambas partes y resultar discordantes, se tendrá como precio del bien para fundar el remate, la cantidad derivada del promedio de ambos avalúas (sic), siempre y cuando la diferencia no exceda de treinta por ciento. Si excediere de dicho porcentaje, el tribunal ordenará se practique nuevo avalúo por un perito tercero en discordia, adscrito al Tribunal Superior de Justicia, quien contará con un plazo de cinco días para rendirlo, y
+IV. De exhibirse oportunamente avalúas por ambas partes y resultar discordantes, se tendrá como precio del bien para fundar el remate, la cantidad derivada del promedio de ambos avalúas, siempre y cuando la diferencia no exceda de treinta por ciento. Si excediere de dicho porcentaje, el tribunal ordenará se practique nuevo avalúo por un perito tercero en discordia, adscrito al Tribunal Superior de Justicia, quien contará con un plazo de cinco días para rendirlo, y
 
-V. Los avalúas (sic) tendrán una vigencia de seis meses.
+V. Los avalúas tendrán una vigencia de seis meses.
 
-## Libro TERCERO · Procedimientos Judiciales no Contenciosos
+## LIBRO TERCERO · Procedimientos Judiciales no Contenciosos
 
-### Título UNICO · Actos que por Disposición de la Ley a Solicitud de los Particulares Requieren Intervención del Juez cuando no Exista Litigio
+### TITULO UNICO · Actos que por Disposición de la Ley a Solicitud de los Particulares
 
-#### Capítulo I · Disposiciones Comunes
+Requieren Intervención del Juez cuando no Exista Litigio
+
+#### CAPITULO I · Disposiciones Comunes
 
 ###### Artículo 3.1.
 
@@ -7169,21 +6716,15 @@ El Ministerio Público será oído cuando:
 
 I. La solicitud promovida afecte intereses públicos;
 
-*REFORMADA, G.G. 9 DE AGOSTO DE 2012*
-
 II. Se refiera a la persona o bienes de menores o incapacitados, cuando carezca de representante legal o el Juez advierta que es omiso o actúa en contra de los intereses de aquéllos;
 
 III. Tenga relación con los bienes y derechos de un ausente;
-
-*REFORMADA, G.G. 9 DE AGOSTO DE 2012*
 
 IV. Lo considere necesario el Juez, o
 
 V. Lo dispongan las leyes.
 
 ###### Artículo 3.3 Bis.
-
-*ADICIONADO, G.G. 6 DE AGOSTO DE 2015*
 
 Intervención de la Procuraduría de Protección de Niñas, Niños y Adolescentes del Estado de México
 
@@ -7194,8 +6735,6 @@ La Procuraduría de Protección de Niñas, Niños y Adolescentes del Estado de M
 Audiencia previa
 
 Se notificará a la persona que sea necesario oírla, haciendo de su conocimiento que quedan las actuaciones a su vista; igualmente se le dará a conocer la fecha para recibir pruebas o para la práctica de las diligencias decretadas.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 En asuntos del derecho familiar, en su caso, se señalará fecha dentro de los cinco días siguientes para la audiencia de recepción de pruebas o para la práctica de las diligencias respectivas.
 
@@ -7213,7 +6752,9 @@ Impugnación
 
 Las providencias dictadas en procedimientos judiciales no contenciosos, son apelables con efecto suspensivo si el recurso lo interpone el promovente y en el efecto no suspensivo, cuando las recurra un tercero.
 
-#### Capítulo II · De la Autorización para Vender, Gravar Bienes y Transigir
+#### CAPITULO II · De la Autorización para Vender, Gravar Bienes y Transigir
+
+Derechos de Menores o Sujetos a Interdicción
 
 ###### Artículo 3.7.
 
@@ -7224,8 +6765,6 @@ Para vender o gravar bienes que pertenezcan a menores o sujetos a interdicción,
 I. Bienes inmuebles y derechos reales sobre ellos;
 
 II. Alhajas y muebles valiosos;
-
-*REFORMADA, G.G. 20 DE DICIEMBRE DE 2016*
 
 III. Acciones sobre personas jurídicas colectivas, cuando la suma de sus valores exceda de quinientas veces el valor diario de la Unidad de Medida y Actualización vigente.
 
@@ -7247,23 +6786,17 @@ Quien solicite la venta o gravamen, deberá proponer las bases del remate en lo 
 
 Substanciación de la solicitud de venta o gravamen
 
-*REFORMADO, G.G. 19 DE FEBRERO DE 2009*
-
 Admitida a trámite la solicitud, el juez citará a una audiencia que se verificará dentro de los diez días siguientes.
 
 El juez designará perito para que proceda a la valuación de los bienes propuestos para venta o gravamen; el dictamen será rendido en la audiencia antes referida.
 
-*REFORMADO, G.G. 6 DE AGOSTO DE 2015*
-
-En la audiencia, el juez oirá al promovente, al tutor especial o al curador y, en su caso, al Ministerio Público y a la procuraduría de Protección de Niñas, Niños y Adolescentes del Estado de México, recibirá los medios de prueba propuestos, y dictará resolución.
+En la audiencia, el juez oirá al promovente, al tutor especial o al curador y, en su caso, al Ministerio Público y a la Procuraduría de Protección de Niñas, Niños y Adolescentes del Estado de México, recibirá los medios de prueba propuestos, y dictará resolución.
 
 La resolución que se dicte será apelable con efecto suspensivo.
 
 ###### Artículo 3.11.
 
-(DEROGADO, G.G. 19 DE FEBRERO DE 2009)
-
-Nombramiento de perito
+Derogado
 
 ###### Artículo 3.12.
 
@@ -7285,39 +6818,41 @@ Transacción sobre derechos de menores o sujetos a interdicción
 
 Lo dispuesto en este capítulo se aplicará, en lo conducente, a las transacciones de derechos de menores o sujetos a interdicción.
 
-#### Capítulo III · De la Adopción
+#### CAPÍTULO III · De la Adopción
+
+Derogado
 
 ###### Artículo 3.15.
 
-(DEROGADO, G.G. 20 DE AGOSTO DE 2015)
-
 Requisitos de la adopción
+
+Derogado.
 
 ###### Artículo 3.16.
 
-(DEROGADO, G.G. 20 DE AGOSTO DE 2015)
-
 Requisitos de la solicitud
+
+Derogado.
 
 ###### Artículo 3.17.
 
-(DEROGADO, G.G. 20 DE AGOSTO DE 2015)
-
 Resolución
+
+Derogado.
 
 ###### Artículo 3.18.
 
-(DEROGADO, G.G. 15 DE MAYO DE 2012)
-
 Revocación de la adopción
+
+Derogado
 
 ###### Artículo 3.19.
 
-(DEROGADO, G.G. 15 DE MAYO DE 2012)
-
 Menor de edad adoptado
 
-#### Capítulo IV · De la Inmatriculación
+Derogado
+
+#### CAPITULO IV · De la Inmatriculación
 
 ###### Artículo 3.20.
 
@@ -7337,8 +6872,6 @@ IV. Constancia del comisariado ejidal o comunal de que el inmueble no está suje
 
 Personas que deberán ser citadas
 
-*REFORMADO, G.G. 10 DE MAYO DE 2013*
-
 La información se recibirá con citación de la autoridad municipal, de los colindantes y de la persona a cuyo nombre se expidan las boletas prediales.
 
 ###### Artículo 3.22.
@@ -7351,7 +6884,7 @@ La posesión y sus demás requisitos legales, se justificará mediante tres test
 
 Publicación de la solicitud
 
-Para recibir la información, previamente se publicarán edictos con los datos necesarios de la solicitud del promovente, por dos veces con intervalos de por lo menos dos días, en el periódico oficial "Gaceta del Gobierno" y en otro periódico de circulación diaria.
+Para recibir la información, previamente se publicarán edictos con los datos necesarios de la solicitud del promovente, por dos veces con intervalos de por lo menos dos días, en el periódico oficial “Gaceta del Gobierno” y en otro periódico de circulación diaria.
 
 ###### Artículo 3.24.
 
@@ -7359,9 +6892,9 @@ Pronunciamiento de la resolución
 
 Comprobada debidamente la posesión, el Juez declarará que el poseedor se ha convertido en propietario.
 
-###### Artículo 3.25.
-
 Inscripción de la posesión.
+
+###### Artículo 3.25.
 
 La posesión apta para prescribir bienes inmuebles no inscritos en el Registro Público de la Propiedad, podrá ser objeto de registro; para cuyo efecto el interesado acompañará a su solicitud los documentos que se exigen para la información de dominio.
 
@@ -7387,11 +6920,9 @@ Si el opositor deja transcurrir seis meses sin promover en el procedimiento de o
 
 Protocolización de las informaciones
 
-*REFORMADO, G.G. 14 DE ABRIL DE 2020*
-
 Las resoluciones ejecutorias que declaren procedentes las informaciones se inscribirán en el Instituto de la Función Registral del Estado de México, una vez acreditado ante el Juez el pago de las contribuciones correspondientes señaladas en la legislación vigente.
 
-#### Capítulo V · Del Apeo o Deslinde
+#### CAPITULO V · Del Apeo o Deslinde
 
 ###### Artículo 3.30.
 
@@ -7433,9 +6964,9 @@ Documentos y planos
 
 A la solicitud se acompañarán los planos, títulos de propiedad y demás documentos que sean necesarios para la práctica de la diligencia.
 
-###### Artículo 3.34.
-
 Notificación a los colindantes y señalamiento de fecha y lugar para la diligencia.
+
+###### Artículo 3.34.
 
 Presentada la promoción, el Juez la mandará notificar a los colindantes, para que dentro de tres días exhiban los títulos o documentos de su posesión y nombren perito si quisieren hacerlo, y señalará día, hora y lugar para que tenga verificativo la diligencia de apeo o deslinde.
 
@@ -7461,11 +6992,11 @@ IV. Si hay oposición de alguno de los colindantes respecto a un punto determina
 
 V. El Juez mandará que se fijen las señales convenientes en los puntos deslindados, las que quedarán como límites legales.
 
-## Libro CUARTO · Concursos y Sucesiones
+## LIBRO CUARTO · Concursos y Sucesiones
 
-### Título PRIMERO · Concurso
+### TITULO PRIMERO · Concurso
 
-#### Capítulo I · Reglas Generales
+#### CAPITULO I · Reglas Generales
 
 ###### Artículo 4.1.
 
@@ -7531,7 +7062,7 @@ Medidas en el concurso
 
 Si el Juez declara el concurso, dictará las siguientes medidas:
 
-I. Notificar a los acreedores; los que no tengan domicilio conocido mediante edictos por dos veces de ocho en ocho días en el periódico oficial "Gaceta del Gobierno" y en otro de mayor circulación en la población donde se haga la citación;
+I. Notificar a los acreedores; los que no tengan domicilio conocido mediante edictos por dos veces de ocho en ocho días en el periódico oficial “Gaceta del Gobierno” y en otro de mayor circulación en la población donde se haga la citación;
 
 II. Nombrar síndico provisional;
 
@@ -7595,7 +7126,7 @@ Impedimentos para ser síndico
 
 El síndico tendrá los mismos impedimentos respecto del concursado y del Juez que los que tienen los tutores que administren bienes.
 
-#### Capítulo II · De las Funciones del Síndico
+#### CAPITULO II · De las Funciones del Síndico
 
 ###### Artículo 4.14.
 
@@ -7647,13 +7178,11 @@ IV. Los créditos podrán ser objetados por el síndico, por el concursado o por
 
 V. Terminado el reconocimiento y graduación, los acreedores, por mayoría de créditos y de personas asistentes designarán síndico definitivo o en su defecto lo hará el Juez.
 
-### Título SEGUNDO · Sucesiones
+### TITULO SEGUNDO · Sucesiones
 
-#### Capítulo I · Disposiciones Generales
+#### CAPITULO I · Disposiciones Generales
 
 ###### Artículo 4.17.
-
-*REFORMADO, G.G. 6 DE AGOSTO DE 2015*
 
 Medidas urgentes en caso de fallecimiento
 
@@ -7719,8 +7248,6 @@ IV. Las acciones de los legatarios reclamando sus legados siempre que sean anter
 
 Intervención al Ministerio Público
 
-*REFORMADO, G.G. 9 DE AGOSTO DE 2012*
-
 En los juicios sucesorios, se dará intervención al Ministerio Público cuando haya herederos incapaces, cuando éstos carezcan de representante legal o el juez advierta que es omiso o actúa en contra de los intereses de aquéllos.
 
 ###### Artículo 4.27.
@@ -7736,6 +7263,8 @@ Si no garantiza su manejo dentro del plazo señalado, se le removerá mediante i
 Secciones del juicio
 
 En el juicio sucesorio se formarán cuatro secciones, las que podrán iniciarse simultáneamente.
+
+##### Sección primera
 
 ###### Artículo 4.29.
 
@@ -7753,7 +7282,7 @@ V. Los incidentes sobre nombramiento o remoción de tutores;
 
 VI. Las resoluciones sobre la validez del testamento, la capacidad legal para heredar y la preferencia de derechos.
 
-##### Sección primera · Sección primera
+##### Sección segunda
 
 ###### Artículo 4.30.
 
@@ -7766,8 +7295,6 @@ II. El inventario y avalúo;
 III. Los incidentes que se promuevan;
 
 IV. La resolución sobre inventario y avalúo.
-
-##### Sección segunda · Sección segunda
 
 ###### Artículo 4.31.
 
@@ -7815,7 +7342,7 @@ Existencia de testamento en caso de intestado
 
 Si durante la tramitación de un intestado se exhibe el testamento, se sobreseerá aquél, para iniciar el juicio testamentario, a no ser que se refiera a una parte de los bienes hereditarios. En este caso se acumularán los juicios y el albacea será el testamentario; la liquidación y partición serán comunes; los inventarios lo serán cuando se acumulen antes de su formación.
 
-#### Capítulo II · De las Testamentarias
+#### CAPITULO II · De las Testamentarias
 
 ###### Artículo 4.36.
 
@@ -7853,7 +7380,7 @@ Impugnación de testamento
 
 Si se impugna la validez del testamento o la capacidad de algún heredero, se continuará el juicio hasta antes de la adjudicación, en tanto se dicta sentencia definitiva sobre la impugnación.
 
-#### Capítulo III · De los Intestados
+#### CAPITULO III · De los Intestados
 
 ###### Artículo 4.42.
 
@@ -7872,8 +7399,6 @@ Cualquiera que tenga interés en que se nombre albacea o interventor, podrá hac
 ###### Artículo 4.44.
 
 Citación a los presuntos herederos
-
-*REFORMADO, G.G. 31 DE AGOSTO DE 2012*
 
 El Juez al radicar la sucesión ordenará notificar a las personas señaladas como presuntos herederos legítimos para que, dentro de los treinta días siguientes, justifiquen sus derechos a la herencia; pedirá informes al Archivo General de Notarías que será acompañado por el reporte de búsqueda expedido por el Registro Nacional de Avisos de Testamento y al Registro Público de la Propiedad sobre la existencia de testamento.
 
@@ -7909,7 +7434,7 @@ Entrega de documentos
 
 Al albacea se le entregarán todos los documentos inherentes a los bienes que forman la masa hereditaria, y los herederos le concederán facilidades y auxilio para el desempeño de su cargo.
 
-#### Capítulo IV · Del Inventario y Avalúo
+#### CAPITULO IV · Del Inventario y Avalúo
 
 ###### Artículo 4.50.
 
@@ -7941,7 +7466,7 @@ Modificación de inventario y avalúo
 
 Aprobado el inventario y avalúo, sólo podrá modificarse cuando aparezcan o se excluyan bienes o se declare operante la oposición.
 
-#### Capítulo V · De la Administración y la Rendición de Cuentas
+#### CAPITULO V · De la Administración y la Rendición de Cuentas
 
 ###### Artículo 4.55.
 
@@ -8011,7 +7536,7 @@ Aprobación de la cuenta
 
 Aprobada la cuenta de administración, el albacea procederá a la liquidación de la herencia.
 
-#### Capítulo VI · De la Liquidación y Partición de la Herencia
+#### CAPITULO VI · De la Liquidación y Partición de la Herencia
 
 ###### Artículo 4.65.
 
@@ -8081,7 +7606,7 @@ Apelación de la adjudicación
 
 La resolución que decida sobre la adjudicación es apelable con efecto suspensivo.
 
-#### Capítulo VII · De la Transmisión Hereditaria del Patrimonio Familiar
+#### CAPITULO VII · De la Transmisión Hereditaria del Patrimonio Familiar
 
 ###### Artículo 4.76.
 
@@ -8089,7 +7614,7 @@ Adjudicación del patrimonio familiar
 
 Exhibida el acta de defunción, acreditado el derecho de los herederos y la existencia del patrimonio familiar, el Juez dictará resolución de adjudicación.
 
-#### Capítulo VIII · De la Tramitación por Notarios
+#### CAPITULO VIII · De la Tramitación por Notarios
 
 ###### Artículo 4.77.
 
@@ -8135,7 +7660,7 @@ III. El Notario redactará el instrumento en el que se relacionarán los documen
 
 IV. En el instrumento a que se refiere la fracción anterior, los legatarios podrán otorgar, a su vez, testamento público simplificado.
 
-#### Capítulo IX · De la Tramitación Especial
+#### CAPITULO IX · De la Tramitación Especial
 
 ###### Artículo 4.83.
 
@@ -8159,7 +7684,7 @@ Resolución en la tramitación especial
 
 El Juez en una sola audiencia y en presencia de los interesados, examinará los documentos y resolverá haciendo la declaración de herederos, y adjudicación de los bienes.
 
-#### Capítulo X · Disposiciones Comunes
+#### CAPITULO X · Disposiciones Comunes
 
 ###### Artículo 4.85.
 
@@ -8173,41 +7698,33 @@ Formalidad de la adjudicación
 
 La adjudicación de bienes hereditarios se hará con la misma formalidad que la ley exige para su venta.
 
-## Libro QUINTO · De las Controversias sobre el Estado Civil de las Personas y del Derecho Familiar
+## LIBRO QUINTO · DE LAS CONTROVERSIAS SOBRE EL ESTADO CIVIL
 
-### Título UNICO · De las Controversias sobre el Estado Civil de las Personas y del Derecho Familiar
+DE LAS PERSONAS Y DEL DERECHO FAMILIAR
 
-#### Capítulo I · Disposiciones Generales
+### TÍTULO ÚNICO · DE LAS CONTROVERSIAS SOBRE EL ESTADO CIVIL
+
+DE LAS PERSONAS Y DEL DERECHO FAMILIAR
+
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 5.1.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Reglas de las controversias
 
 Las controversias sobre el estado civil de las personas y del derecho familiar, se tramitarán de acuerdo con las reglas que se señalan en este Libro, y en lo no previsto, con las del Libro Segundo de este ordenamiento.
 
-*REFORMADO, G.G. 6 DE AGOSTO DE 2015*
-
 Las controversias de derecho familiar se consideran de orden público por constituir la base de la integración de la sociedad, estando facultado el juzgador para actuar de oficio, especialmente tratándose de niñas, niños y adolescentes, personas con discapacidad, en materia de alimentos, guarda y custodia, patria potestad y de las cuestiones relacionadas con violencia familiar, decretando las medidas cautelares tendientes a preservar la familia y a proteger a sus miembros. El juzgador deberá implementar las medidas de protección conducentes, a fin de garantizar el pleno goce, respeto, protección y promoción de los derechos humanos de niñas, niños y adolescentes.
 
-*ADICIONADO, G.G. 18 DE DICIEMBRE DE 2014*
-
 Tratándose de asuntos de reconocimiento de paternidad, el juzgador no requerirá nombrar a un tutor a favor del menor, excepto cuando quien lo promueva en su nombre tenga un interés opuesto al del menor.
-
-*REFORMADO, G.G. 6 DE AGOSTO DE 2015*
 
 El juez dictará las medidas tendientes a garantizar de manera provisional y definitiva el derecho de niñas, niños y adolescentes y de los padres a gozar de la convivencia familiar, velando en todo momento por el interés superior de aquellos.
 
 ###### Artículo 5.2.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
-
 Controversias
 
 Se sujetarán a estas controversias:
-
-*REFORMADA, G.G. 3 DE MAYO DE 2012*
 
 I. Las que se susciten con motivo de alimentos, guarda y custodia, convivencia, régimen patrimonial, patria potestad, parentesco, paternidad, nulidades relativas a esta materia y las demás relacionadas con el derecho familiar;
 
@@ -8219,15 +7736,11 @@ Quedan exceptuadas, las controversias relacionadas con el derecho sucesorio.
 
 ###### Artículo 5.3.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
-
 Principios del procedimiento
 
 Las controversias se regirán por los principios de oralidad, inmediación, publicidad, concentración y continuidad.
 
 ###### Artículo 5.3 bis.
-
-*ADICIONADO, G.G. 6 DE AGOSTO DE 2015*
 
 Principios del procedimiento relacionado con niñas, niños o adolescentes
 
@@ -8257,21 +7770,13 @@ XI. Implementar medidas para proteger a niñas, niños o adolescentes de sufrimi
 
 ###### Artículo 5.4.
 
-*REFORMADO SU EPÍGRAFE, G.G. 6 DE AGOSTO DE 2015*
-
 Derecho a la intimidad de las personas
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 6 DE AGOSTO DE 2015*
-
 El juzgador velará durante el proceso por el respeto al derecho a la intimidad de las partes y especialmente de niñas, niños y adolescentes, reconociendo a estos como sujetos de derecho, promoviendo, garantizando y protegiendo el pleno ejercicio y goce de los derechos humanos, conforme a su edad, desarrollo evolutivo, cognoscitivo y madurez.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Con ese objetivo podrá prohibir la difusión de datos e imágenes referidos al proceso o a las partes; o disponer, mediante resolución fundada, que todas o algunas de las actuaciones del procedimiento se realicen en forma reservada.
 
 ###### Artículo 5.5.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Suspensión de la audiencia
 
@@ -8279,17 +7784,11 @@ El procedimiento se desarrollará en audiencias sucesivas hasta su conclusión. 
 
 ###### Artículo 5.6.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
-
 Conciliación
-
-*REFORMADO, G.G. 14 DE MARZO DE 2016*
 
 En cualquier etapa del proceso, inclusive en segunda instancia hasta antes de dictar sentencia, las partes podrán conciliar sus intereses si la naturaleza del asunto lo permite, se someterá el convenio a la aprobación de la o el juez o sala, se exceptúa de lo anterior lo relativo al procedimiento de violencia familiar.
 
 ###### Artículo 5.7.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Traslado del personal
 
@@ -8297,17 +7796,13 @@ El juez podrá ordenar el traslado del personal de actuaciones y terceros, al do
 
 ###### Artículo 5.8.
 
-*REFORMADO, G.G. 18 DE DICIEMBRE DE 2014*
-
 Suplencia de la queja
 
 En el conocimiento y decisión de las controversias relacionadas con el derecho familiar y del estado civil de las personas, el juez podrá suplir la deficiencia de la queja e incluso analizar cuestiones distintas a las planteadas por las partes, si ello resulta imprescindible para proteger debidamente el interés de la familia y en particular, los derechos e intereses de los menores.
 
-#### Capítulo II · Actos Procesales en General
+#### CAPÍTULO II · ACTOS PROCESALES EN GENERAL
 
 ###### Artículo 5.9.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Peticiones orales
 
@@ -8315,23 +7810,17 @@ Salvo lo dispuesto en el presente título, las peticiones de las partes se formu
 
 ###### Artículo 5.10.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
-
 Determinaciones orales
 
 El juez proveerá oralmente y al momento toda petición que le sea planteada durante las audiencias salvo las excepciones de ley.
 
 ###### Artículo 5.11.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
-
 Diligencias fuera del juzgado
 
 Las diligencias de desahogo de pruebas que deban verificarse fuera del juzgado pero dentro de su ámbito de competencia territorial, serán presididas por el juez; se registrarán conforme a lo dispuesto para las audiencias en el juzgado.
 
 ###### Artículo 5.12.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Nulidad de una actuación
 
@@ -8340,8 +7829,6 @@ Sólo durante las audiencias podrán reclamarse las nulidades que de ellas se or
 La nulidad producida en la audiencia principal deberá reclamarse durante ésta, antes de que el juez pronuncie la sentencia definitiva.
 
 ###### Artículo 5.13.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Notificación en audiencia
 
@@ -8353,15 +7840,11 @@ La notificación personal que ordene el juzgador, contendrá un extracto sucinto
 
 ###### Artículo 5.14.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
-
 Tercerías en el procedimiento oral
 
 Las tercerías coadyuvantes que surjan dentro del procedimiento oral, se substanciarán en la misma pieza de autos; las excluyentes, por cuerda separada; conforme a las reglas y procedimientos de la controversia del derecho familiar y en lo demás, acorde a lo dispuesto en el capítulo I, Título Sexto, Libro Segundo.
 
 ###### Artículo 5.15.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Acumulación de autos
 
@@ -8377,23 +7860,19 @@ En la acumulación de juicios orales a ordinarios o viceversa, una vez concluida
 
 ###### Artículo 5.16.
 
-*REFORMADO, G.G. 6 DE AGOSTO DE 2015*
-
 Interés superior de niñas, niños y adolescentes
 
 El interés superior de niñas, niños y adolescentes es la prioridad que ha de otorgarse a los derechos de las niñas, niños y adolescentes, respecto de cualquier otro derecho.
 
-El derecho a (sic) las niñas, niños y adolescentes a ser escuchados y tomados en cuenta son principios rectores que el juez debe tener siempre como consideración primordial en la tramitación y resolución del asunto sometido a su conocimiento.
+El derecho a las niñas, niños y adolescentes a ser escuchados y tomados en cuenta son principios rectores que el juez debe tener siempre como consideración primordial en la tramitación y resolución del asunto sometido a su conocimiento.
 
 Al resolver una controversia, el juez podrá dictar las medidas que estime pertinentes para salvaguardar el interés superior de niñas, niños y adolescentes, entre otras, ordenar terapia médica, psicológica o social a sus progenitores o quienes integren el grupo familiar.
 
-Dentro de las 12 horas siguientes a la imposición (sic) alguna medida urgente de protección ordenada por la Procuraduría de Protección de Niñas, Niños y Adolescentes del Estado de México el órgano jurisdiccional competente deberá pronunciarse sobre la cancelación, ratificación o modificación de la medida que se encuentre vigente.
+Dentro de las 12 horas siguientes a la imposición alguna medida urgente de protección ordenada por la Procuraduría de Protección de Niñas, Niños y Adolescentes del Estado de México el órgano jurisdiccional competente deberá pronunciarse sobre la cancelación, ratificación o modificación de la medida que se encuentre vigente.
 
 En los asuntos en que estén involucrados niñas, niños y adolescentes o incapaces, el juez deberá suplir la deficiencia de la queja en beneficio de estos.
 
 ###### Artículo 5.17.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Suspensión de la audiencia
 
@@ -8401,13 +7880,11 @@ Las partes podrán de común acuerdo, por una sola vez, solicitar la suspensión
 
 ###### Artículo 5.18.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
+Registro de audiencias
 
-Registro de audiencias las audiencias se registrarán en video, audiograbación o cualquier medio apto, a juicio del juez, para producir seguridad en las actuaciones e información que permitan garantizar su fidelidad, integridad, conservación, reproducción de su contenido y acceso, a quienes de acuerdo a la ley tuvieren derecho a ello.
+Las audiencias se registrarán en video, audiograbación o cualquier medio apto, a juicio del juez, para producir seguridad en las actuaciones e información que permitan garantizar su fidelidad, integridad, conservación, reproducción de su contenido y acceso, a quienes de acuerdo a la ley tuvieren derecho a ello.
 
 ###### Artículo 5.19.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Limitación en el uso de la palabra
 
@@ -8415,21 +7892,17 @@ El juez podrá limitar el tiempo en el uso excesivo de la palabra; asumirá en t
 
 ###### Artículo 5.20.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
-
 Disciplina en la Sala de Audiencias
 
-En cada audiencia el secretario de acuerdos hará saber a las partes, comparecientes y público asistente, el orden, decoro y. respeto que deberán observar así como los nombres de los servidores públicos jurisdiccionales y demás participantes.
+En cada audiencia el secretario de acuerdos hará saber a las partes, comparecientes y público asistente, el orden, decoro y respeto que deberán observar así como los nombres de los servidores públicos jurisdiccionales y demás participantes.
 
 Corresponde al secretario verificar la identidad de los que intervendrán en las audiencias; hará constar la inasistencia de alguna de las partes.
 
-Si una parte o los terceros llegan al recinto oficial después de iniciada la audiencia, podrán incorporarse a partir de ese momento, sin embargo, tendrán por precluido el derecho para hacer valer las manifestaciones y demás actos referentes a las actuaciones ya celebradas.
+Si una parte o los terceros llegan al recinto oficial después de iniciada la audiencia, podrán incorporarse a partir de ese momento, sin embargo, tendrán por precluído el derecho para hacer valer las manifestaciones y demás actos referentes a las actuaciones ya celebradas.
 
 El Secretario hará constar el momento de su incorporación.
 
 ###### Artículo 5.21.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Recesos
 
@@ -8437,19 +7910,15 @@ El juez decretará los recesos que estime pertinentes para el mejor desarrollo d
 
 ###### Artículo 5.22.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
-
 Retraso de la audiencia
 
 En caso de que una audiencia en distinto proceso, se prolongue y llegue la hora señalada para la verificación de otra, las personas citadas deberán permanecer en el juzgado hasta que se termine aquella, acorde al orden de audiencias a verificarse. El secretario fijará diariamente en la lista, las audiencias a realizarse, con la mención del número de expediente, si se trata de la audiencia inicial o principal y el nombre de las partes.
 
 ###### Artículo 5.23.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
-
 Copia del registro de la audiencia
 
-Cuando fuera de audiencia se solicite copia de las (sic) video o audiograbaciones, con conocimiento de la contraria se obsequiarán; para tal efecto se acompañarán a la solicitud los discos compactos necesarios.
+Cuando fuera de audiencia se solicite copia de las video o audiograbaciones, con conocimiento de la contraria se obsequiarán; para tal efecto se acompañarán a la solicitud los discos compactos necesarios.
 
 Cuando la petición se realice en la audiencia, con conocimiento de la contraria, se autorizará.
 
@@ -8457,15 +7926,11 @@ Queda prohibido a las partes, terceros y autoridades, la difusión por cualquier
 
 ###### Artículo 5.24.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
-
 Conservación del registro de las audiencias
 
-La conservación de la video y audiograbación o de cualquier otro medio apto estimado por el juez que integren el expediente, se hará por duplicado el que se depositará en el área de seguridad del juzgado; cuando se dañe el soporte material del registro y se afecte su contenido; el juez ordenará reemplazarlo.
+La conservación de la video y audiograbación o de cualquier otro medio apto estimado por el juez que integren el expediente, se hará por duplicado el que se depositará en el área de seguridad del juzgado; cuando se dañe el soporte material del registro y se afecte su contenido, el juez ordenará reemplazarlo.
 
 ###### Artículo 5.25.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Prohibición para grabar audiencias
 
@@ -8473,23 +7938,17 @@ Queda prohibido utilizar equipos de telefonía, grabación y videograbación en 
 
 ###### Artículo 5.26.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
-
 Identificación de los registros de las audiencias
 
 A las video o audiograbaciones y cualquier otro registro determinado por el juez, se les asignará un número consecutivo, seguido de las iniciales JOF y el número de expediente.
 
 ###### Artículo 5.27.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
-
 Acta de audiencia
 
 De cada audiencia se instrumentará acta que contendrá la fecha, lugar, hora de inicio y término, el nombre de los servidores públicos y personas que hubieren intervenido, la relación de los actos procesales celebrados y la mención sucinta de requerimientos, citaciones, apercibimientos y cualquier otro acto que el juez determine deba comunicarse a las partes o terceros que no asistieron; la cual será firmada por el juez y el secretario.
 
 ###### Artículo 5.28.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Preclusión
 
@@ -8499,23 +7958,15 @@ El juez determinará el inicio y la conclusión de cada una de las etapas de las
 
 ###### Artículo 5.29.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
-
 Protesta de decir verdad
 
 Al inicio de las audiencias, el juez tomará la protesta de ley a quienes vayan a declarar.
 
 ###### Artículo 5.30.
 
-*REFORMADO, G.G. 9 DE AGOSTO DE 2012*
-
 Intervención del Ministerio Público
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 6 DE AGOSTO DE 2015*
-
 Cuando se involucren derechos relacionados con niñas, niños y adolescentes se dará intervención al Ministerio Público y a la Procuraduría de Protección de Niñas, Niños y Adolescentes del Estado de México y las procuradurías de protección municipales, desde el auto admisorio, cuando aquellos carezcan de representante legal. También se dará intervención al Ministerio Público cuando se trate de incapaces, desde el auto admisorio cuando carezcan de representante legal.
-
-*REFORMADO, G.G. 6 DE AGOSTO DE 2015*
 
 El Juez en cualquier etapa del procedimiento, cuando advierta que el representante legal es omiso o actúa en contra de los intereses de niñas, niños y adolescentes o incapaces dará intervención a la Procuraduría de Protección de Niñas, Niños y Adolescentes del Estado de México.
 
@@ -8523,17 +7974,13 @@ Tratándose de adultos mayores, el Juez dará intervención al Ministerio Públi
 
 ###### Artículo 5.31.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
-
 De los juicios especiales y procedimientos no contenciosos
 
 Son aplicables a los juicios especiales y procedimientos no contenciosos relacionados con derecho familiar y el estado civil de las personas, en lo conducente, las reglas señaladas en el presente libro.
 
-#### Capítulo III · De la Pruebas
+#### CAPÍTULO III · DE LAS PRUEBAS
 
 ###### Artículo 5.32.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Requisitos de los medios de prueba
 
@@ -8543,11 +7990,11 @@ I. Relacionarlas con los hechos controvertidos;
 
 II. Para la prueba testimonial sólo se precisará el nombre y apellidos de los testigos; cuando el oferente manifieste no poder presentarlos, señalará las razones de la imposibilidad y su domicilio.
 
-Cuando el testigo radiqué fuera de la competencia territorial del juzgado, se exhibirá interrogatorio para los efectos del artículo 1.339;
+Cuando el testigo radique fuera de la competencia territorial del juzgado, se exhibirá interrogatorio para los efectos del artículo 1.339.
 
 III. En la prueba pericial se precisará su objeto y se exhibirá el cuestionario sobre el cual deba versar.
 
-De no cumplirse con los requisitos a que se refieren las fracciones anteriores y de no subsanarse en la audiencia inicial, se inadmitirán;
+De no cumplirse con los requisitos a que se refieren las fracciones anteriores y de no subsanarse en la audiencia inicial, se inadmitirán.
 
 IV. Cuando se trate de documentos que obren ante personas jurídicas colectivas o físicas, o de informes que deban rendir, se proporcionarán los datos necesarios que permitan su desahogo. Para lo cual se librará de manera inmediata el oficio o exhorto correspondiente a fin de que en un término no mayor de tres días a partir de su recepción, se remitan los documentos o rindan los informes solicitados por el juzgado, con el apercibimiento de multa o arresto para el caso de incumplimiento.
 
@@ -8556,8 +8003,6 @@ El oficio o exhorto respectivo quedará a disposición del interesado el día de
 La falta de interés en el desahogo de estos medios de prueba, surtirá efectos de deserción en perjuicio de la parte oferente.
 
 ###### Artículo 5.33.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Declaración de parte
 
@@ -8575,25 +8020,19 @@ El juez interrogará al declarante cuando lo estime pertinente.
 
 ###### Artículo 5.34.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
-
 Declaración de parte y confesional
 
 La declaración de parte podrá recibirse con independencia de la confesional.
 
-Si se admiten la confesional y declaración de parte, ésta se desahogará al concluir aquélla.
+Si se admiten la confesional y declaración de parte, ésta se desahogará al concluir aquélla
 
 ###### Artículo 5.35.
-
-*REFORMADO, G.G. 6 DE AGOSTO DE 2015*
 
 Opinión de niñas, niños y adolescentes
 
 De existir niñas, niños o adolescentes, a petición de parte o de oficio, el Juez tomará las providencias necesarias para que sin formalidad alguna, participen, sean escuchados y tomados en cuenta y expresen de manera libre su opinión en los asuntos que les afecten.
 
 ###### Artículo 5.36.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Objeción de documentos
 
@@ -8603,19 +8042,15 @@ El juez proveerá lo conducente para recibir en la audiencia principal las proba
 
 ###### Artículo 5.37.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
-
 Citación de testigos
 
-De existir imposiblidad (sic) para presentar a los testigos, el juez ordenará su citación personal con el apercibimiento que de no asistir se les impondrá una multa o arresto a juicio del juzgador y se ordenará su presentación a través de la policía ministerial.
+De existir imposibilidad para presentar a los testigos, el juez ordenará su citación personal con el apercibimiento que de no asistir se les impondrá una multa o arresto a juicio del juzgador y se ordenará su presentación a través de la policía ministerial.
 
 Sólo una vez se ordenará la presentación del testigo; de no lograrse, se declarará desierta.
 
 El juez cuidará la indivisibilidad de la prueba.
 
 ###### Artículo 5.38.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Reglas para la recepción de pruebas
 
@@ -8657,31 +8092,25 @@ Cuando la parte oferente manifieste no tener más preguntas que formular a su te
 
 El juez podrá interrogar al testigo, de no hacerlo, le permitirá que se retire; cuidará que no se comunique con las personas que falten por rendir su testimonio.
 
-IV. las partes deberán presentar en la audiencia principal los medios de convicción que ofrezcan, salvo que al ofrecerlos manifiesten, bajo protesta de decir verdad, la imposibilidad de hacerlo, en este caso, a petición de parte el juez acordará lo conducente.
+IV. Las partes deberán presentar en la audiencia principal los medios de convicción que ofrezcan, salvo que al ofrecerlos manifiesten, bajo protesta de decir verdad, la imposibilidad de hacerlo, en este caso, a petición de parte el juez acordará lo conducente.
 
 V. Las documentales supervenientes se ofrecerán y desahogarán a más tardar en la audiencia principal y para ser admitidas se manifestará bajo protesta de decir verdad que tienen tal carácter, ya sea por ser de fecha posterior a los escritos de fijación de la litis, o bien, por tener conocimiento de su existencia después de la audiencia inicial, las que se recibirán con vista a la contraria.
 
-VI. los peritos y testigos podrán retirarse del recinto previa autorización del juez.
+VI. Los peritos y testigos podrán retirarse del recinto previa autorización del juez.
 
 ###### Artículo 5.39.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Oposición al desahogo de pruebas
 
 Se tendrán por ciertos los hechos que pretendan acreditar las partes al ofrecer los medios de prueba: cuando su contraria impida u obstaculice de cualquier forma su desahogo, no presente a los menores que tenga bajo su custodia y cuando no exhiba algún documento o instrumento de acreditarse que los tiene a su disposición.
 
-#### Capítulo IV · De la Demanda
+#### CAPÍTULO IV · DE LA DEMANDA
 
 ###### Artículo 5.40.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 De la demanda, reconvención y su contestación
 
 La demanda, la reconvención y contestación a éstas, se regularán por lo previsto en el Libro Segundo, en lo que no se oponga al presente capítulo.
-
-*ADICIONADO, G.G. 6 DE SEPTIEMBRE DE 2011*
 
 En las controversias de la fracción I del artículo 5.2 del presente ordenamiento no se requerirán formalidades especiales para acudir ante el Juez, y los jueces y tribunales deberán suplir la deficiencia de la queja en sus planteamientos de derecho.
 
@@ -8690,8 +8119,6 @@ En la demanda, reconvención y contestación a éstas, se ofrecerán las pruebas
 Además de los medios de prueba que este código establece, las partes podrán ofrecer la declaración de parte, sin más requisitos que los establecidos en este capítulo.
 
 ###### Artículo 5.40.1.
-
-*ADICIONADO, G.G. 24 DE ABRIL DE 2012*
 
 Del formato de demanda de alimentos
 
@@ -8703,15 +8130,11 @@ Igualmente el Poder Judicial del Estado distribuirá un formato de consignación
 
 ###### Artículo 5.41.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
-
 Presentación de documentos
 
 La presentación de documentos públicos podrá hacerse en copia simple, si el interesado manifiesta que carece de otra fehaciente, pero no producirá efectos, si no son exhibidos dentro de la audiencia inicial con los requisitos legales necesarios.
 
 ###### Artículo 5.42.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Excepciones supervenientes
 
@@ -8719,21 +8142,13 @@ Las excepciones supervenientes y los medios para acreditarlas, se harán valer a
 
 ###### Artículo 5.43.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
-
 Orden de descuento para alimentos
 
 En el auto admisorio de demanda, si el juez considera acreditada la obligación alimentaria, de oficio determinará el monto de la pensión alimenticia provisional y ordenará se realicen los descuentos correspondientes por la vía que considere más rápida.
 
-*ADICIONADO, G.G. 24 DE ABRIL DE 2012*
-
 El Juez deberá dictar el auto admisorio de demanda, a más tardar al día siguiente en que haya recibido el escrito de demanda.
 
-*ADICIONADO, G.G. 6 DE SEPTIEMBRE DE 2011*
-
 El Juez girará oficio al centro laboral del demandado, al Instituto de la Función Registral del Estado de México, a las instituciones de seguridad social o a la Secretaría de Hacienda y Crédito Público, para que informen sobre sueldos, prestaciones, ingresos y bienes declarados por el deudor alimentario.
-
-*REFORMADO, G.G. 14 DE NOVIEMBRE DE 2014*
 
 La orden de descuento de los alimentos o el informe solicitado, se atenderá de inmediato por el responsable de la fuente laboral o del área de recursos humanos, y dará respuesta dentro del término de tres días, con el apercibimiento que de no hacerlo se les aplicará una multa de arresto de hasta treinta y seis horas; sin perjuicio de la responsabilidad solidaria con el deudor alimentario y de su inscripción en el Registro de Deudores Alimentarios Morosos.
 
@@ -8743,17 +8158,11 @@ Fuera de los casos anteriores, se ordenará requerir al deudor alimentario sobre
 
 ###### Artículo 5.44.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
-
 Medidas provisionales
-
-*REFORMADO, G.G. 6 DE AGOSTO DE 2015*
 
 Cuando se controviertan derechos de niñas, niños y adolescentes o incapaces, el juez podrá dictar las medidas provisionales que estime pertinentes para salvaguardar los derechos de aquellos, ya sea a petición de parte, de la Procuraduría de Protección de Niñas, Niños y Adolescentes del Estado de México y las procuradurías de protección municipales o de oficio, con conocimiento de la posición de las partes sobre el particular.
 
 ###### Artículo 5.44.1.
-
-*ADICIONADO, G.G. 14 DE MAYO DE 2021*
 
 Conciliación, mediación y justicia restaurativa
 
@@ -8765,8 +8174,6 @@ El requisito previsto en el párrafo anterior, no será obligatorio en caso de v
 
 ###### Artículo 5.45.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
-
 Revisión de las medidas provisionales
 
 Las medidas provisionales serán revisadas de oficio y, en su caso, modificadas en la audiencia inicial en la que, inclusive, podrán dictarse otras.
@@ -8775,15 +8182,11 @@ Las resoluciones provisionales dictadas en la audiencia inicial sólo podrán mo
 
 ###### Artículo 5.46.
 
-*REFORMADO, G.G. 14 DE MAYO DE 2021*
-
 Fecha para la celebración de la audiencia inicial
 
 Una vez contestada la demanda o en su caso la reconvención y exhibida la constancia expedida por el Centro de Mediación, Conciliación y Justicia Restaurativa del Poder Judicial del Estado México, relativa a la Junta Informativa que prevé la Ley de Mediación, Conciliación y Promoción de la Paz Social para el Estado de México, que acredite que no se logró la extinción total del conflicto a través de convenio, el o la Jueza en el auto que tenga por presentada dicha constancia, citará a audiencia inicial, la cual, se verificará dentro de los cinco días siguientes.
 
 ###### Artículo 5.47.
-
-*REFORMADO, G.G. 20 DE DICIEMBRE DE 2016*
 
 Apercibimiento para el caso de inasistencia
 
@@ -8791,15 +8194,11 @@ El juez apercibirá a las partes, que para el caso de inasistencia a la audienci
 
 ###### Artículo 5.48.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
-
 Citación personal para la audiencia inicial
 
 La citación a la audiencia inicial se realizará mediante notificación personal a las partes.
 
 ###### Artículo 5.49.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Trámite sumario
 
@@ -8809,11 +8208,9 @@ De no ser procedente la conciliación por la naturaleza del asunto, en el auto q
 
 De no existir prueba pendiente por desahogar y el juez no estime necesaria la recepción de alguna, se señalará fecha, dentro de los cinco días siguientes, para la audiencia de alegatos y sentencia que podrá dictarse en la propia audiencia o dentro del plazo legal respectivo.
 
-#### Capítulo V · Audiencia Inicial
+#### CAPÍTULO V · AUDIENCIA INICIAL
 
 ###### Artículo 5.50.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Etapas de la audiencia inicial
 
@@ -8831,23 +8228,17 @@ V. Revisión de las medidas provisionales.
 
 ###### Artículo 5.51.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
-
 Inasistencia de las partes
 
 De inasistir las partes a la audiencia inicial, ésta se verificará de manera reservada, sin necesidad de que sea video o audiograbada; sólo se instrumentará un acta en la que se puntualizarán los acuerdos y providencias que se lleguen a emitir en el desahogo de cada fase.
 
 ###### Artículo 5.52.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
-
 Enunciación de la litis
 
 Declarada abierta la audiencia inicial, el juez precisará sucintamente las pretensiones de las partes.
 
 ###### Artículo 5.53.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Fase conciliatoria
 
@@ -8857,15 +8248,11 @@ En la etapa de conciliación el juez mencionará los inconvenientes que conlleva
 
 ###### Artículo 5.54.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
-
 Conciliación parcial
 
 Si las partes logran conciliar parcialmente sus diferencias, cuando la naturaleza de la litis lo permita, el juez aprobará el convenio y continuará la controversia con los puntos que no fueron objeto de éste.
 
 ###### Artículo 5.55.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Fase de depuración procesal
 
@@ -8875,33 +8262,23 @@ La excepción de falta de personalidad del actor o en la objeción que se haga a
 
 ###### Artículo 5.56.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
-
 Admisión de medios de prueba
 
 El juez procederá a admitir los medios de prueba ofrecidos en la demanda, reconvención y contestación a éstas, y las relacionadas con la objeción de documentos y tendrá por desahogadas las que su naturaleza así lo permita; dictará las medidas necesarias para preparar el desahogo de las restantes en la audiencia principal o fuera de ésta.
 
 Cuando se advierta la falta de algún requisito en el ofrecimiento de una prueba, el juez requerirá a la oferente para que lo subsane en ese acto, de no hacerlo en sus términos, la inadmitirá.
 
-*REFORMADO, G.G. 18 DE DICIEMBRE DE 2014*
-
 En los asuntos donde se controviertan derechos de menores e incapaces o en materia de alimentos a favor del acreedor alimentario, así como cuando se planteé la guarda y custodia y patria potestad, el juez podrá ordenar el desahogo y práctica de cualquier medio probatorio.
-
-*ADICIONADO, G.G. 18 DE DICIEMBRE DE 2014*
 
 En materia de guarda y custodia de menores se practicarán de forma oficiosa periciales en materia de psicología familiar y trabajo social.
 
-###### Artículo 5.56 Bis.
-
-*ADICIONADO, G.G. 18 DE DICIEMBRE DE 2014*
+###### Artículo 5.56 bis.
 
 Presunción de filiación
 
 En los juicios de paternidad cuando no obstante se hayan aplicado medidas de apremio a los presuntos ascendientes y éstos se niegan a practicarse la pericial en materia genética de ácido desoxirribonucleico, operará en su contra la presunción de filiación, salvo prueba en contrario.
 
 ###### Artículo 5.57.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Desahogo de pruebas fuera de audiencia
 
@@ -8911,15 +8288,11 @@ En el auto en que se admitan medios de prueba, se dejará a disposición del ofe
 
 ###### Artículo 5.58.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
-
 Revisión de las medidas provisionales
 
 Las medidas provisionales serán revisadas, a través del análisis conjunto de lo manifestado por las partes y las documentales exhibidas. El juez determinará las que perdurarán durante la tramitación del proceso, y sólo podrán ser modificadas en sentencia definitiva.
 
 ###### Artículo 5.59.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Día y hora de la audiencia principal
 
@@ -8927,17 +8300,13 @@ El juez señalará día y hora para la celebración de la audiencia principal de
 
 ###### Artículo 5.60.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
-
 Recepción de alegatos
 
 Si las pruebas admitidas, por su naturaleza, fueron desahogadas y el juez no considera la recepción de otra, se recibirán alegatos y, en su caso, dictará sentencia.
 
-#### Capítulo VI · De la Audiencia Principal
+#### CAPÍTULO VI · DE LA AUDIENCIA PRINCIPAL
 
 ###### Artículo 5.61.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Desarrollo de la audiencia principal
 
@@ -8949,8 +8318,6 @@ II. Se recibirán los medios de prueba, de preferencia, en el orden que fueron o
 
 III. Desahogadas las probanzas, se formularán alegatos, por un tiempo prudente a juicio del juez, sin derecho a réplica.
 
-*REFORMADA, G.G. 6 DE AGOSTO DE 2015*
-
 IV. El juez dictará la sentencia que contendrá los motivos y fundamentos del fallo, atendiendo el interés superior de niñas, niños y adolescentes, en cuestiones que los involucren, su lectura podrá efectuarse de manera resumida.
 
 De no dictar la sentencia en la audiencia, por la complejidad del asunto, se citará a las partes para oírla dentro de un plazo de diez días.
@@ -8959,15 +8326,11 @@ De la sentencia quedará constancia íntegra por escrito; una copia, se pondrá 
 
 ###### Artículo 5.62.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
-
 Causas de suspensión de la audiencia
 
 La audiencia principal sólo se suspenderá por motivo excepcional a juicio del juez.
 
 ###### Artículo 5.63.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 De los incidentes
 
@@ -8979,8 +8342,6 @@ El incidente de nulidad no suspende la citación para sentencia.
 
 ###### Artículo 5.64.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
-
 Recepción de pruebas después de la audiencia principal
 
 El juez ordenará el desahogo de las pruebas admitidas que no hayan sido recibidas en la audiencia principal por causas ajenas al oferente; y señalará nuevo día y hora para la continuación de la audiencia, en un plazo no mayor a cinco días.
@@ -8991,77 +8352,75 @@ Cuando se hayan solicitado informes de autoridades o particulares, se les requer
 
 ###### Artículo 5.64 Bis.
 
-*ADICIONADO, G.G. 14 DE NOVIEMBRE DE 2014*
-
 En la sentencia que condene el pago de la obligación alimentaria, los jueces deberán ordenar la inscripción respectiva en el Registro de Deudores Alimentarios Morosos y establecer que conjuntamente con la notificación de la sentencia se haga del conocimiento del obligado alimentario los alcances de su inscripción en el citado Registro, y sus consecuencias en caso de incumplimiento.
 
-#### Capítulo VII · Cambio de Vía en el Divorcio Necesario
+#### CAPITULO VII · CAMBIO DE VÍA EN EL DIVORCIO NECESARIO
+
+Derogado
 
 ###### Artículo 5.65.
 
-(DEROGADO, G.G. 3 DE MAYO DE 2012)
-
 Solicitud de divorcio por mutuo consentimiento
+
+Derogado
 
 ###### Artículo 5.66.
 
-(DEROGADO, G.G. 7 DE JUNIO DE 2018)
+Interés superior de menores e incapaces
+
+Derogado.
 
 ###### Artículo 5.67.
 
-(DEROGADO, G.G. 3 DE MAYO DE 2012)
-
 Análisis del convenio
+
+Derogado
 
 ###### Artículo 5.68.
 
-(DEROGADO, G.G. 3 DE MAYO DE 2012)
-
 Aprobación del convenio
+
+Derogado
 
 ###### Artículo 5.69.
 
-(DEROGADO, G.G. 3 DE MAYO DE 2012)
-
 Derechos de tercero
+
+Derogado
 
 ###### Artículo 5.70.
 
-(DEROGADO, G.G. 3 DE MAYO DE 2012)
-
 Sentencia irrecurrible
+
+Derogado
 
 ###### Artículo 5.71.
 
-(DEROGADO, G.G. 3 DE MAYO DE 2012)
-
 Levantamiento de la suspensión de la audiencia
+
+Derogado
 
 ###### Artículo 5.72.
 
-(DEROGADO, G.G. 3 DE MAYO DE 2012)
-
 Efectos de la solicitud de suspensión
+
+Derogado
 
 ###### Artículo 5.73.
 
-(DEROGADO, G.G. 3 DE MAYO DE 2012)
-
 Aplicación supletoria
 
-#### Capítulo VIII · De los Recursos
+Derogado
+
+#### CAPÍTULO VIII · DE LOS RECURSOS
 
 ###### Artículo 5.74.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Revocación fuera de audiencia
 
 Los autos y decretos dictados fuera de audiencia serán revocables conforme a las reglas generales.
 
 ###### Artículo 5.75.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 De la revocación en audiencia
 
@@ -9081,11 +8440,11 @@ La revocación sólo podrá plantearse en la audiencia y al momento de emitirse 
 
 ###### Artículo 5.76.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
+De la apelación
 
-De la apelación la apelación procede en contra de:
+La apelación procede en contra de:
 
-I. las resoluciones que ponen fin a la controversia;
+I. Las resoluciones que ponen fin a la controversia;
 
 II. El auto interlocutorio que resuelva sobre incompetencia; y
 
@@ -9093,15 +8452,11 @@ III. Las resoluciones interlocutorias y definitivas.
 
 ###### Artículo 5.77.
 
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
-
 Apelación de la sentencia que concede alimentos
 
 La sentencia que concede alimentos será apelable sin efecto suspensivo.
 
 ###### Artículo 5.78.
-
-*ADICIONADO, G.G. 19 DE FEBRERO DE 2009*
 
 Tramite de la apelación
 
@@ -9109,15 +8464,11 @@ El trámite y substanciación del recurso de apelación, se sujetará a las disp
 
 ###### Artículo 5.79.
 
-*REFORMADO, G.G. 18 DE DICIEMBRE DE 2014*
-
 Recepción de pruebas en segunda instancia
 
 La Sala podrá ordenar la recepción o ampliación de pruebas, cuando se trate asuntos que afecten los derechos de menores o incapaces y en materia de alimentos, guarda y custodia y patria potestad a favor del acreedor alimentario.
 
 ###### Artículo 5.80.
-
-*REFORMADO, G.G. 18 DE DICIEMBRE DE 2014*
 
 Reposición del procedimiento
 

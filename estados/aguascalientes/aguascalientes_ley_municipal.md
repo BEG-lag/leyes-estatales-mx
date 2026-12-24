@@ -7,22 +7,19 @@ jurisdiction: Aguascalientes
 published: '2003-10-06'
 last_reform: '2026-11-30'
 articles: 193
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=34210&tPub=1
-publisher: Suprema Corte de Justicia de la Nación y actualizado con el que publica el congreso del estado
-captured: '2026-12-19'
+source: https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/2484
+publisher: H. Congreso del Estado de Aguascalientes
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
-congress_source: https://congresoags.gob.mx/agenda_legislativa/leyes/descargarPdf/2484
-updated_articles:
-- Artículo 36
+audit_date: '2026-12-23'
 audit_note: El congreso no publica en ese documento los transitorios de la última reforma.
 ---
 
 # Ley Municipal para el Estado de Aguascalientes
 
-### Título PRIMERO · DEL MUNICIPIO
+### TITULO PRIMERO · DEL MUNICIPIO
 
-#### Capítulo PRIMERO · Disposiciones Preliminares
+#### CAPITULO PRIMERO · Disposiciones Preliminares
 
 ###### Artículo 1o.
 
@@ -62,13 +59,13 @@ La Hacienda Municipal se integra por el conjunto de bienes y derechos, activos y
 
 Las cuentas públicas municipales se revisarán mensualmente por el ayuntamiento y se fiscalizarán por el Congreso del Estado, a través del órgano competente a su cargo, de conformidad con la ley de la materia.
 
-#### Capítulo SEGUNDO · Organización Territorial
+#### CAPITULO SEGUNDO · Organización Territorial
 
 ###### Artículo 7o.
 
 Los municipios del Estado son once. Cada uno de ellos comprende la extensión y límites territoriales reconocidos y se denominan: Aguascalientes, Asientos, Calvillo, Cosío, Jesús María, Pabellón de Arteaga, Rincón de Romos, San José de Gracia, Tepezalá, San Francisco de los Romo y El Llano.
 
-#### Capítulo TERCERO · Población
+#### CAPITULO TERCERO · Población
 
 ###### Artículo 8o.
 
@@ -94,7 +91,9 @@ La declaración de pérdida de vecindad será realizada por el Ayuntamiento.
 
 La calidad de avecindado, no se perderá por ausencia en el desempeño de un cargo público o de elección popular, comisión oficial o de estudios.
 
-#### Capítulo TERCERO BIS · De las Mujeres
+#### CAPITULO TERCERO BIS · De las Mujeres
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 18 DE AGOSTO DE 2008*
 
 ###### Artículo 11 Bis.
 
@@ -146,7 +145,7 @@ VI. La perspectiva de género que permite incorporar a la mujer como sujeto soci
 
 Los ayuntamientos podrán promover el financiamiento de proyectos productivos para mujeres emprendedoras, y establecer mecanismos de apoyo técnico y capacitación para el fortalecimiento de dichos proyectos, en coordinación con el sector público, privado y organizaciones civiles.
 
-#### Capítulo CUARTO · De la Creación de Municipios
+#### CAPITULO CUARTO · De la Creación de Municipios
 
 ###### Artículo 12.
 
@@ -176,9 +175,9 @@ VIII. Que se cuente con la aprobación de las dos terceras partes de los municip
 
 Para fijar y modificar los límites de la extensión del territorio que corresponda a cada municipio, el Congreso del Estado se sujetará a los requisitos señalados en las fracciones I, VII y VIII del artículo anterior.
 
-### Título SEGUNDO · DEL GOBIERNO MUNICIPAL
+### TITULO SEGUNDO · DEL GOBIERNO MUNICIPAL
 
-#### Capítulo PRIMERO · Del Ayuntamiento
+#### CAPITULO PRIMERO · Del Ayuntamiento
 
 ###### Artículo 15.
 
@@ -276,7 +275,7 @@ Si el día de la instalación no hay mayoría de integrantes propietarios del Ay
 
 En caso de no completarse la integración del Ayuntamiento habiéndose agotado el procedimiento establecido en el artículo anterior, se procederá a nombrar a los miembros faltantes necesarios para integrar el Ayuntamiento, en la misma forma como se eligen los integrantes del Concejo Municipal, debiendo cumplir con los requisitos de elegibilidad previstos en la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado de Aguascalientes, la legislación electoral aplicable y esta Ley.
 
-#### Capítulo SEGUNDO · De la Suspensión de Ayuntamientos, Declaratoria de que han Desaparecido y de la Suspensión o Revocación del Mandato de Alguno de sus Miembros
+#### CAPITULO SEGUNDO · De la Suspensión de Ayuntamientos, Declaratoria de que han Desaparecido y de la Suspensión o Revocación del Mandato de Alguno de sus Miembros
 
 ###### Artículo 29.
 
@@ -348,7 +347,7 @@ IX. Por inasistencia a cinco sesiones de Cabildo, aun cuando no sean consecutiva
 
 El procedimiento que seguirá el Congreso del Estado se apegará a lo dispuesto en el Artículo 31 de esta Ley.
 
-#### Capítulo TERCERO · Facultades y Obligaciones de los Ayuntamientos
+#### CAPITULO TERCERO · Facultades y Obligaciones de los Ayuntamientos
 
 ###### Artículo 36.
 
@@ -564,7 +563,7 @@ k. Aprobar el Programa Municipal para prevenir, atender, sancionar y erradicar l
 
 *REFORMADO, P.O. 28 DE MARZO DE 2022*
 
-I. Constituir el Mecanismo Municipal de Adelanto a favor de las Mujeres, a efecto de impulsar y apoyar la aplicación de las políticas, estrategias y acciones, dirigidas al desarrollo de las mujeres del Municipio, a fin de lograr su plena participación en los ámbitos económico, político, social, cultural, laboral y educativo;
+l. Constituir el Mecanismo Municipal de Adelanto a favor de las Mujeres, a efecto de impulsar y apoyar la aplicación de las políticas, estrategias y acciones, dirigidas al desarrollo de las mujeres del Municipio, a fin de lograr su plena participación en los ámbitos económico, político, social, cultural, laboral y educativo;
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 28 DE MARZO DE 2022*
 
@@ -636,7 +635,7 @@ Los Ayuntamientos, en el ámbito de sus atribuciones, podrán establecer en sus 
 
 Los ayuntamientos vigilarán que los acuerdos, políticas y decisiones tomadas en el ejercicio de las atribuciones conferidas en el artículo 36 de esta Ley, sean ejecutados por los organismos y dependencias correspondientes, en apego a los principios de igualdad entre mujeres y hombres, generalidad, eficiencia, continuidad, imparcialidad, honradez y certeza.
 
-#### Capítulo CUARTO · Facultades y Obligaciones de los Presidentes Municipales
+#### CAPITULO CUARTO · Facultades y Obligaciones de los Presidentes Municipales
 
 ###### Artículo 38.
 
@@ -752,7 +751,9 @@ I. Cuando el Síndico se encuentre legalmente impedido para el caso; y
 
 II. Cuando el Síndico se niegue a cumplir su función; en este caso, el Presidente Municipal deberá recabar la autorización del Ayuntamiento.
 
-#### Capítulo QUINTO · Facultades y Obligaciones de la persona titular de la Sindicatura
+#### CAPITULO QUINTO · Facultades y Obligaciones de la persona titular de la Sindicatura
+
+*REFORMADA SU DENOMINACIÓN P.O. 3 DE JULIO DE 2026*
 
 ###### Artículo 42.
 
@@ -818,7 +819,7 @@ XVIII. Las demás que les confieran o impongan las leyes, los reglamentos o el A
 
 Los ayuntamientos podrán contar con un fondo de gestión social, para que la persona titular de la Sindicatura atienda las necesidades de personas o grupos en situación de vulnerabilidad o rezago social, conforme a las reglas de operación que cada Ayuntamiento establezca y a su disponibilidad presupuestaria.
 
-#### Capítulo SEXTO · Facultades y Obligaciones de los Regidores
+#### CAPITULO SEXTO · Facultades y Obligaciones de los Regidores
 
 ###### Artículo 43.
 
@@ -846,7 +847,7 @@ IX. Las demás que les otorguen esta Ley y demás disposiciones aplicables.
 
 Los ayuntamientos podrán contar con un fondo de gestión social, para que los regidores atiendan las necesidades de personas o grupos en situaciones de vulnerabilidad o rezago social, esto conforme a las reglas de operación que cada Ayuntamiento establezca y a su disponibilidad presupuestaria.
 
-#### Capítulo SEPTIMO · De las Licencias y Suplencia de los Miembros del Ayuntamiento
+#### CAPITULO SEPTIMO · De las Licencias y Suplencia de los Miembros del Ayuntamiento
 
 ###### Artículo 44.
 
@@ -876,9 +877,9 @@ II. En caso de ausencia de la persona titular de la Sindicatura, la misma será 
 
 III. Las faltas de los regidores no se cubrirán, cuando sean temporales y exista el número suficiente de miembros que marca la Ley para que los actos del Ayuntamiento tengan validez; cuando no haya ese número, o las faltas excedieran el plazo indicado, se llamará al suplente respectivo.
 
-### Título TERCERO · REGIMEN ADMINISTRATIVO
+### TITULO TERCERO · REGIMEN ADMINISTRATIVO
 
-#### Capítulo PRIMERO · De las Dependencias Administrativas
+#### CAPITULO PRIMERO · De las Dependencias Administrativas
 
 ###### Artículo 47.
 
@@ -976,27 +977,27 @@ La persona titular del órgano interno de control deberá cumplir con los siguie
 
 *ADICIONADA, P.O. 28 DE MARZO DE 2022*
 
-I. Ser ciudadano mexicano en pleno uso de sus derechos políticos y civiles y ser vecino del municipio del Ayuntamiento que lo nombre;
+I.- Ser ciudadano mexicano en pleno uso de sus derechos políticos y civiles y ser vecino del municipio del Ayuntamiento que lo nombre;
 
 *REFORMADA, P.O. 10 DE MARZO DE 2025*
 
-II. Contar con título de licenciatura en Derecho, Contaduría Pública o afines y cédula profesional debidamente registrada ante la Secretaría de Educación Pública;
+II.- Contar con título de licenciatura en Derecho, Contaduría Pública o afines y cédula profesional debidamente registrada ante la Secretaría de Educación Pública;
 
-III. (DEROGADA, P.O. 10 DE MARZO DE 2025)
-
-*REFORMADA, P.O. 27 DE NOVIEMBRE DE 2023*
-
-IV. Al momento de su designación no haya sido condenada por algún delito por hechos de corrupción, como los previstos en el Código Penal Federal o por delito que tenga previsto como tipos penales protectores de la Administración Pública en el Código Penal para el Estado de Aguascalientes, ni por algún otro delito doloso que se haya cometido en el ejercicio de la función pública, salvo que exista cabal cumplimiento de las penas y/o sanciones establecidas en la sentencia.
+III.- (DEROGADA, P.O. 10 DE MARZO DE 2025)
 
 *REFORMADA, P.O. 27 DE NOVIEMBRE DE 2023*
 
-V. Al momento de su designación no se encuentre inhabilitada por la comisión de faltas administrativas graves señaladas por la Ley General de Responsabilidades Administrativas y la Ley de Responsabilidades Administrativas del Estado de Aguascalientes; y
+IV.- Al momento de su designación no haya sido condenada por algún delito por hechos de corrupción, como los previstos en el Código Penal Federal o por delito que tenga previsto como tipos penales protectores de la Administración Pública en el Código Penal para el Estado de Aguascalientes, ni por algún otro delito doloso que se haya cometido en el ejercicio de la función pública, salvo que exista cabal cumplimiento de las penas y/o sanciones establecidas en la sentencia.
+
+*REFORMADA, P.O. 27 DE NOVIEMBRE DE 2023*
+
+V.- Al momento de su designación no se encuentre inhabilitada por la comisión de faltas administrativas graves señaladas por la Ley General de Responsabilidades Administrativas y la Ley de Responsabilidades Administrativas del Estado de Aguascalientes; y
 
 *ADICIONADA, P.O. 28 DE MARZO DE 2022*
 
-VI. Ser electo por los votos en el mismo sentido de cuando menos la mitad más uno de los miembros del Ayuntamiento con derecho a voz y voto en las sesiones de Cabildo.
+VI.- Ser electo por los votos en el mismo sentido de cuando menos la mitad más uno de los miembros del Ayuntamiento con derecho a voz y voto en las sesiones de Cabildo.
 
-#### Capítulo SEGUNDO · Formalidades de los Actos Jurídicos Municipales
+#### CAPITULO SEGUNDO · Formalidades de los Actos Jurídicos Municipales
 
 ###### Artículo 52.
 
@@ -1040,7 +1041,7 @@ Los actos jurídicos realizados en contravención a lo dispuesto por esta Ley, s
 
 Los actos jurídicos realizados por funcionarios municipales sin facultad para ello y los que se dicten viciados por error, dolo o violencia, serán revocados administrativamente por los ayuntamientos, previa audiencia de los interesados.
 
-#### Capítulo TERCERO · De los Actos Administrativos que Requieren Autorización del Congreso del Estado y los que Requieren el Acuerdo de las dos Terceras Partes del Ayuntamiento
+#### CAPITULO TERCERO · De los Actos Administrativos que Requieren Autorización del Congreso del Estado y los que Requieren el Acuerdo de las dos Terceras Partes del Ayuntamiento
 
 ###### Artículo 60.
 
@@ -1048,13 +1049,13 @@ Los Ayuntamientos requieren el acuerdo de las dos terceras partes de sus integra
 
 I. Enajenar los bienes muebles del Municipio o en cualquier acto o contrato que implique la transmisión de propiedad o posesión de los mismos;
 
-II. Dar en arrendamiento, comodato o usufructo los bienes muebles del Municipio por un término que exceda el período de la gestión del Ayuntamiento;
+II.- Dar en arrendamiento, comodato o usufructo los bienes muebles del Municipio por un término que exceda el período de la gestión del Ayuntamiento;
 
-III. Desincorporar del dominio público los bienes inmuebles del Municipio;
+III.- Desincorporar del dominio público los bienes inmuebles del Municipio;
 
-IV. Donar bienes inmuebles propiedad del Municipio;
+IV.- Donar bienes inmuebles propiedad del Municipio;
 
-V. Coordinarse o asociarse con municipios del Estado o de otras Entidades Federativas, para la prestación de servicios públicos o el mejor ejercicio de las funciones que le corresponden;
+V.- Coordinarse o asociarse con municipios del Estado o de otras Entidades Federativas, para la prestación de servicios públicos o el mejor ejercicio de las funciones que le corresponden;
 
 *REFORMADA, P.O. 20 DE NOVIEMBRE DE 2013*
 
@@ -1116,9 +1117,9 @@ Los ayuntamientos deberán enviar la solicitud de autorización para realizar cu
 
 Los Ayuntamientos, en el ámbito de su competencia, propondrán a la Legislatura Estatal, las cuotas o tarifas aplicables a impuestos, derechos, contribuciones de mejoras y las tablas de valores unitarios de suelo y construcciones que sirvan de base para el cobro de las contribuciones sobre la propiedad inmobiliaria para el Ejercicio Fiscal inmediato siguiente, en los términos señalados en la Ley de Presupuesto, Gasto Público y Responsabilidad Hacendaria del Estado de Aguascalientes y sus Municipios.
 
-### Título CUARTO · PATRIMONIO Y HACIENDA
+### TITULO CUARTO · PATRIMONIO Y HACIENDA
 
-#### Capítulo UNICO · Del Patrimonio y Hacienda Municipal
+#### CAPITULO UNICO · Del Patrimonio y Hacienda Municipal
 
 ###### Artículo 65.
 
@@ -1210,9 +1211,9 @@ V. Cuando desaparezcan o cesen las causas que dieron origen al convenio que se m
 
 Los conflictos que se presenten con motivo de la aplicación de los convenios que celebren los municipios con el Estado, serán resueltos por el Congreso de Estado, el cual emitirá las normas y procedimientos para la solución de los mismos.
 
-### Título QUINTO · DE LOS SERVICIOS PUBLICOS MUNICIPALES
+### TITULO QUINTO · DE LOS SERVICIOS PUBLICOS MUNICIPALES
 
-#### Capítulo PRIMERO · De los Servicios y Funciones Públicas Municipales
+#### CAPITULO PRIMERO · De los Servicios y Funciones Públicas Municipales
 
 ###### Artículo 74 Bis.
 
@@ -1306,7 +1307,7 @@ c) Deberá aprobarse el convenio por las dos terceras partes de los integrantes 
 
 d) Cuando el municipio tenga una incapacidad real para la ejecución o continuación en la ejecución del convenio, o bien que descuide sus funciones de gobierno o tenga que destinar recursos de otros programas para dar cumplimiento a las obligaciones que contrajo, lo hará saber al Titular del Ejecutivo del Estado, proponiéndole la forma que mejor estime necesaria para suspender o terminar el convenio.
 
-#### Capítulo SEGUNDO · Areas Estratégicas
+#### CAPITULO SEGUNDO · Areas Estratégicas
 
 ###### Artículo 79.
 
@@ -1340,19 +1341,19 @@ La Carta Hídrica tiene por objeto que los usuarios, fraccionadores y desarrolla
 
 El documento solicitado por los usuarios, fraccionadoras, urbanizadoras y desarrolladoras, con independencia de la información contenida en las factibilidades solicitadas, deberá contener como mínimo la siguiente información:
 
-I. Estructura de la red de agua potable;
+I.- Estructura de la red de agua potable;
 
-II. Estructura de la red de alcantarillado;
+II.- Estructura de la red de alcantarillado;
 
-III. Estructura de la red de captación de agua pluvial;
+III.- Estructura de la red de captación de agua pluvial;
 
-IV. Cuerpos de agua existentes en cada municipio;
+IV.- Cuerpos de agua existentes en cada municipio;
 
-V. Pozos y su nivel de abatimiento;
+V.- Pozos y su nivel de abatimiento;
 
-VI. Capacidad de recarga de los Acuíferos; y
+VI.- Capacidad de recarga de los Acuíferos; y
 
-VII. Zonas de aprovechamiento de aguas pluviales, para recarga de mantos acuíferos.
+VII.- Zonas de aprovechamiento de aguas pluviales, para recarga de mantos acuíferos.
 
 ###### Artículo 80.
 
@@ -1362,7 +1363,7 @@ Los servicios públicos no estratégicos podrán ser concesionados a particulare
 
 Los municipios podrán celebrar contratos con particulares para la realización de obras públicas y servicios relacionados con ellos, en los términos que fijen las leyes respectivas.
 
-#### Capítulo TERCERO · De la Policía Preventiva y Tránsito Municipal
+#### CAPITULO TERCERO · De la Policía Preventiva y Tránsito Municipal
 
 ###### Artículo 82.
 
@@ -1392,15 +1393,15 @@ La Policía Preventiva Municipal estará bajo el mando del Presidente de los Est
 
 Las corporaciones de Tránsito Municipal en el uso de sus facultades estarán a lo dispuesto por la Ley de Movilidad del Estado.
 
-#### Capítulo CUARTO · De la Impugnación de los Actos Municipales
+#### CAPITULO CUARTO · De la Impugnación de los Actos Municipales
 
 ###### Artículo 88.
 
 Los actos de las autoridades municipales, se regirán por esta Ley y en lo conducente por la Ley del Procedimiento Administrativo para el Estado de Aguascalientes en cuyos términos pueden recurrirse, pudiendo ser controvertidos de conformidad con la Ley del Procedimiento Contencioso Administrativo para el Estado.
 
-### Título SEXTO · REGLAMENTACION MUNICIPAL
+### TITULO SEXTO · REGLAMENTACION MUNICIPAL
 
-#### Capítulo UNICO · De la Reglamentación Municipal
+#### CAPITULO UNICO · De la Reglamentación Municipal
 
 ###### Artículo 89.
 
@@ -1466,9 +1467,9 @@ Los ayuntamientos expedirán los reglamentos, circulares y disposiciones adminis
 
 Los bandos, reglamentos y disposiciones de observancia general deberán publicarse en el Periódico Oficial del Estado, señalando su obligatoriedad y entrada en vigencia.
 
-### Título SEPTIMO · DE LOS SERVIDORES PUBLICOS MUNICIPALES
+### TITULO SEPTIMO · DE LOS SERVIDORES PUBLICOS MUNICIPALES
 
-#### Capítulo PRIMERO · De la Responsabilidad de los Servidores Públicos Municipales
+#### CAPITULO PRIMERO · De la Responsabilidad de los Servidores Públicos Municipales
 
 ###### Artículo 95.
 
@@ -1492,7 +1493,7 @@ Por las infracciones administrativas cometidas a esta Ley, Bandos y Reglamentos 
 
 De igual forma incurren en responsabilidad los servidores públicos que contravengan los principios y disposiciones que consagran las Leyes General y Estatal de Acceso de las Mujeres a una Vida Libre de Violencia, los Reglamentos a que se refiere el Artículo 92 Bis de esta Ley, o no den debido y cabal cumplimiento a las normas que de ellos emanan, o bien realicen cualquier práctica discriminatoria, o tolerancia de la violencia de género, en el ejercicio de su cargo o comisión.
 
-#### Capítulo SEGUNDO · De la Entrega y Recepción de la Administración Pública Municipal
+#### CAPITULO SEGUNDO · De la Entrega y Recepción de la Administración Pública Municipal
 
 ###### Artículo 98.
 
@@ -1526,7 +1527,9 @@ Los servidores públicos salientes harán constar por escrito cuando así proced
 
 Los Órganos Internos de Control en el ámbito de sus respectivas atribuciones, quedan facultados para dictar las disposiciones que se requieran para la adecuada aplicación y cumplimiento del contenido de este capítulo, con aprobación de la mayoría del Ayuntamiento y con base en las disposiciones de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes.
 
-### Título SEPTIMO BIS · DEL SISTEMA MUNICIPAL DE PREVENCION, ATENCION, SANCION Y ERRADICACION DE LA VIOLENCIA
+### TITULO SEPTIMO BIS · DEL SISTEMA MUNICIPAL DE PREVENCION, ATENCION, SANCION Y ERRADICACION DE LA VIOLENCIA
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 18 DE AGOSTO DE 2008*
 
 ###### Artículo 103 Bis.
 
@@ -1610,13 +1613,13 @@ VII. Prestar servicios de atención y asesoría jurídica, psicológica y social
 
 Para tales efectos, el Sistema Municipal para el Desarrollo Integral de la Familia tendrá adscritos los servidores públicos necesarios de acuerdo a lo que el Reglamento de la Ley en materia de Violencia Familiar establezca. Sin menoscabo del auxilio que recibirá de los cuerpos policíacos municipales.
 
-### Título OCTAVO · DISPOSICIONES REGLAMENTARIAS
+### TITULO OCTAVO · DISPOSICIONES REGLAMENTARIAS
 
 ###### Artículo 104.
 
 Las disposiciones contenidas en el presente y en los subsecuentes títulos serán aplicables en aquellos municipios que no cuenten con los códigos, con los bandos o reglamentos correspondientes, hasta en tanto expidan sus reglamentos sobre estas materias.
 
-#### Capítulo PRIMERO · Organización Territorial
+#### CAPITULO PRIMERO · Organización Territorial
 
 ###### Artículo 105.
 
@@ -1636,7 +1639,7 @@ IV. RANCHERÍA: Centro de población que no reúna los requisitos anteriores.
 
 El Ayuntamiento con base en los estudios que realice, declarará la categoría de las localidades o centros de población en su Municipio.
 
-#### Capítulo SEGUNDO · De la Instalación de los Ayuntamientos
+#### CAPITULO SEGUNDO · De la Instalación de los Ayuntamientos
 
 ###### Artículo 107.
 
@@ -1648,17 +1651,17 @@ El Secretario del Ayuntamiento pasará lista de asistencia a los miembros del Ay
 
 El Presidente Municipal electo solicitará a los regidores y síndicos electos que se pongan de pie, quien rendirá la protesta de ley en los siguientes términos:
 
-"YO......... PROTESTO GUARDAR Y HACER GUARDAR LA CONSTITUCION POLITICA DE LOS ESTADOS UNIDOS MEXICANOS, LA PARTICULAR DEL ESTADO Y LAS LEYES QUE DE AMBAS EMANEN, Y DESEMPEÑAR LEAL Y PATRIOTICAMENTE EL CARGO DE PRESIDENTE MUNICIPAL DEL MUNICIPIO DE.......... QUE EL PUEBLO ME HA CONFERIDO, MIRANDO EN TODO POR EL BIEN Y PROSPERIDAD DEL MUNICIPIO. Y SI NO LO HICIERE ASI, QUE EL PUEBLO ME LO DEMANDE";
+"YO . . . . . . . . . PROTESTO GUARDAR Y HACER GUARDAR LA CONSTITUCION POLITICA DE LOS ESTADOS UNIDOS MEXICANOS, LA PARTICULAR DEL ESTADO Y LAS LEYES QUE DE AMBAS EMANEN, Y DESEMPEÑAR LEAL Y PATRIOTICAMENTE EL CARGO DE PRESIDENTE MUNICIPAL DEL MUNICIPIO DE . . . . . . .. . . QUE EL PUEBLO ME HA CONFERIDO, MIRANDO EN TODO POR EL BIEN Y PROSPERIDAD DEL MUNICIPIO. Y SI NO LO HICIERE ASI, QUE EL PUEBLO ME LO DEMANDE";
 
 A continuación el Presidente Municipal electo tomará la protesta de ley a los regidores y síndicos electos, a quienes los interrogará en la forma siguiente:
 
-"CIUDADANOS............. PROTESTAN USTEDES CUMPLIR Y HACER CUMPLIR LA CONSTITUCION POLITICA DE LOS ESTADOS UNIDOS MEXICANOS, LA PARTICULAR DEL ESTADO DE AGUASCALIENTES Y LAS LEYES QUE DE AMBAS EMANEN, Y DESEMPEÑAR LEAL Y PATRIOTICAMENTE EL CARGO PARA EL QUE FUERON ELECTOS DEL MUNICIPIO DE.......... QUE EL PUEBLO LES HA CONFERIDO, MIRANDO EN TODO POR EL BIEN Y PROSPERIDAD DEL MUNICIPIO?" A lo cual contestarán – "SI PROTESTO" –. Acto seguido, el Presidente Municipal electo dirá: "SI ASI NO LO HICIERE QUE EL PUEBLO SE LOS DEMANDE";
+"CIUDADANOS . . . . . . . . . . . . . PROTESTAN USTEDES CUMPLIR Y HACER CUMPLIR LA CONSTITUCION POLITICA DE LOS ESTADOS UNIDOS MEXICANOS, LA PARTICULAR DEL ESTADO DE AGUASCALIENTES Y LAS LEYES QUE DE AMBAS EMANEN, Y DESEMPEÑAR LEAL Y PATRIOTICAMENTE EL CARGO PARA EL QUE FUERON ELECTOS DEL MUNICIPIO DE . . . . . . . . . . QUE EL PUEBLO LES HA CONFERIDO, MIRANDO EN TODO POR EL BIEN Y PROSPERIDAD DEL MUNICIPIO?" A lo cual contestarán – "SI PROTESTO" –. Acto seguido, el Presidente Municipal electo dirá: "SI ASI NO LO HICIERE QUE EL PUEBLO SE LOS DEMANDE";
 
 Acto continuo, el Presidente Municipal electo hará la declaratoria de instalación en los siguientes términos:
 
 *REFORMADO, P.O. 12 DE DICIEMBRE DE 2016*
 
-"EL H. AYUNTAMIENTO DEL MUNICIPIO DE......... SE DECLARA LEGALMENTE INSTALADO PARA EL PERIODO CONSTITUCIONAL DEL..... DE..... DEL AÑO..... AL..... DE..... DEL AÑO....... ",y
+"EL H. AYUNTAMIENTO DEL MUNICIPIO DE ......... SE DECLARA LEGALMENTE INSTALADO PARA EL PERIODO CONSTITUCIONAL DEL ..... DE ..... DEL AÑO ..... AL ..... DE ..... DEL AÑO . ...... ",y
 
 El Presidente Municipal electo, dará lectura a los lineamientos generales del Programa de Gobierno del Ayuntamiento.
 
@@ -1666,7 +1669,7 @@ El Presidente Municipal electo, dará lectura a los lineamientos generales del P
 
 Al término de la ceremonia de instalación, el Presidente Municipal saliente, hará entrega al Ayuntamiento electo, de todos los documentos que contenga el archivo, así como de los muebles, enseres y demás bienes que constituyan el patrimonio y hacienda municipal, en la forma y términos que establece el Título Décimo Tercero de esta Ley, y lo previsto en los ordenamientos municipales aplicables.
 
-#### Capítulo TERCERO · Funcionamiento de los Ayuntamientos y de las Comisiones
+#### CAPITULO TERCERO · Funcionamiento de los Ayuntamientos y de las Comisiones
 
 ###### Artículo 109.
 
@@ -1786,7 +1789,7 @@ Las Comisiones, para el estudio y dictamen de sus asuntos, previa solicitud al E
 
 Las Comisiones deberán concretarse a vigilar y a observar las actividades que correspondan a sus ramos, comunicando al Ayuntamiento las deficiencias o anomalías que observen, además de las propuestas de mejoras, para los efectos a que haya lugar.
 
-#### Capítulo CUARTO · Facultades y Obligaciones de los Presidentes Municipales
+#### CAPITULO CUARTO · Facultades y Obligaciones de los Presidentes Municipales
 
 ###### Artículo 116.
 
@@ -1796,7 +1799,7 @@ I. Vigilar que se integren y funcionen debidamente los consejos de colaboración
 
 II. Visitar los poblados del Municipio, en compañía de las personas que presidan los consejos municipales y de los comisionados del ramo que debe inspeccionar, para conocer sus problemas; informar de sus visitas al Ayuntamiento, comunicándole los problemas que a su juicio requieran urgente solución, a efecto de que sean tomadas las medidas tendientes a su resolución.
 
-#### Capítulo QUINTO · De las Dependencias Administrativas
+#### CAPITULO QUINTO · De las Dependencias Administrativas
 
 ###### Artículo 117.
 
@@ -1922,9 +1925,9 @@ XXIV. Rendir junto con el Presidente Municipal, al Congreso del Estado, a más t
 
 XXV. Las demás que le señalen las disposiciones legales y el propio Ayuntamiento.
 
-### Título NOVENO · AUTORIDADES, ORGANISMOS AUXILIARES Y COMITES MUNICIPALES
+### TITULO NOVENO · AUTORIDADES, ORGANISMOS AUXILIARES Y COMITES MUNICIPALES
 
-#### Capítulo PRIMERO · Autoridades Auxiliares
+#### CAPITULO PRIMERO · Autoridades Auxiliares
 
 ###### Artículo 122.
 
@@ -1932,7 +1935,7 @@ XXV. Las demás que le señalen las disposiciones legales y el propio Ayuntamien
 
 Son autoridades auxiliares municipales, los delegados, subdelegados, comisarios, jefes de sector, de sección y de manzana que designe el Ayuntamiento conforme a los procedimientos establecidos por éste, en los reglamentos respectivos.
 
-#### Capítulo SEGUNDO · De los Consejos de Participación Ciudadana y Colaboración Municipal
+#### CAPITULO SEGUNDO · De los Consejos de Participación Ciudadana y Colaboración Municipal
 
 ###### Artículo 123.
 
@@ -1982,7 +1985,7 @@ Los ayuntamientos podrán destinar recursos y coordinarse con las organizaciones
 
 Para satisfacer las necesidades colectivas, los ayuntamientos podrán solicitar la cooperación de instituciones privadas.
 
-#### Capítulo TERCERO · De la Comisión de Planeación Para el Desarrollo Municipal
+#### CAPITULO TERCERO · De la Comisión de Planeación Para el Desarrollo Municipal
 
 ###### Artículo 132.
 
@@ -2022,7 +2025,7 @@ El Presidente Municipal, al inicio de su período constitucional, convocará a o
 
 La Comisión de Planeación para el Desarrollo Municipal contará con un mínimo de cinco miembros encabezados por quien designe el Ayuntamiento, y podrá tener tantos como se juzgue conveniente, tomando en cuenta las condiciones económicas sociales y demográficas, para el eficaz desempeño de sus funciones, los cuales durarán en su encargo el período municipal correspondiente.
 
-#### Capítulo CUARTO · De los Consejos Municipales de Protección Civil
+#### CAPITULO CUARTO · De los Consejos Municipales de Protección Civil
 
 ###### Artículo 136.
 
@@ -2044,7 +2047,7 @@ V. Crear y establecer los órganos y mecanismos que promuevan y aseguren la part
 
 VI. Operar, sobre la base de las dependencias municipales, las agrupaciones sociales y voluntariado participantes, un sistema municipal en materia de prevención, información, capacitación, auxilio y protección civil en favor de la población del municipio.
 
-#### Capítulo QUINTO · De los Comités Ciudadanos de Control y Vigilancia de la Obra Pública Municipal
+#### CAPITULO QUINTO · De los Comités Ciudadanos de Control y Vigilancia de la Obra Pública Municipal
 
 ###### Artículo 138.
 
@@ -2092,7 +2095,7 @@ Las dependencias y entidades de la administración pública municipal que constr
 
 Las dependencias y entidades señaladas en el artículo anterior, harán la entrega-recepción de las obras ante los integrantes de los comités ciudadanos de control y vigilancia y de los vecinos de la localidad beneficiados con la obra.
 
-#### Capítulo SEXTO · Del Comité de Desarrollo Integral de la Familia
+#### CAPITULO SEXTO · Del Comité de Desarrollo Integral de la Familia
 
 ###### Artículo 145.
 
@@ -2102,17 +2105,17 @@ I. Fortalecer el núcleo familiar a través de la promoción social, que tienda 
 
 *REFORMADA, P.O. 12 DE JULIO DE 2010*
 
-II. Realizar estudios e investigaciones sobre los problemas de la familia, de los menores, de las personas adultas mayores, indigentes, de las personas con discapacidad y proponer soluciones adecuadas;
+II.- Realizar estudios e investigaciones sobre los problemas de la familia, de los menores, de las personas adultas mayores, indigentes, de las personas con discapacidad y proponer soluciones adecuadas;
 
 *REFORMADA, P.O. 12 DE JULIO DE 2010*
 
-III. Proporcionar servicios asistenciales a menores en estado de abandono, a las personas con discapacidad, sin recursos, personas adultas mayores desamparados e indigentes;
+III.- Proporcionar servicios asistenciales a menores en estado de abandono, a las personas con discapacidad, sin recursos, personas adultas mayores desamparados e indigentes;
 
 IV. Fomentar la educación para la integración social, a través de la enseñanza preescolar y extraescolar;
 
 *REFORMADA, P.O. 12 DE JULIO DE 2010*
 
-V. Fomentar y, en su caso, proporcionar servicios de rehabilitación, a los menores infractores, personas adultas mayores, a las personas con discapacidad y fármaco dependientes e indigentes;
+V.- Fomentar y, en su caso, proporcionar servicios de rehabilitación, a los menores infractores, personas adultas mayores, a las personas con discapacidad y fármaco dependientes e indigentes;
 
 VI. Apoyar y fomentar la nutrición y las acciones de medicina preventiva, dirigidas a los lactantes, las madres gestantes y población socialmente desprotegida;
 
@@ -2120,7 +2123,7 @@ VII. Promover el desarrollo de la comunidad, en el territorio del municipio;
 
 *REFORMADA, P.O. 12 DE JULIO DE 2010*
 
-VIII. Prestar servicios de asistencia jurídica y de orientación social a los menores, personas adultas mayores, indigentes y a las personas con discapacidad sin recursos;
+VIII.- Prestar servicios de asistencia jurídica y de orientación social a los menores, personas adultas mayores, indigentes y a las personas con discapacidad sin recursos;
 
 IX. Intervenir en el ejercicio de la tutela de menores, que corresponda al Estado en los términos de la ley, y auxiliar al Ministerio Público en la protección de incapaces y en los procedimientos civiles y familiares que les afecten de acuerdo a la Ley;
 
@@ -2138,7 +2141,7 @@ La organización, funciones, atribuciones y facultades necesarias para cumplir s
 
 El cargo de Presidente del Comité Municipal para el Desarrollo Integral de la Familia es de carácter honorario.
 
-#### Capítulo SEPTIMO · De las Concesiones
+#### CAPITULO SEPTIMO · De las Concesiones
 
 ###### Artículo 147.
 
@@ -2174,7 +2177,7 @@ II. Determinación del Ayuntamiento sobre la conveniencia social de que lo prest
 
 III. Convocatoria pública en la que se establezcan las bases y condiciones así como los plazos para su otorgamiento;
 
-N. DE E., DEL ANÁLISIS PARA LA APLICACIÓN DE LA REFORMA DEL P.O. 20 DE NOVIEMBRE DE 2013, SE ADVIERTE QUE EL TEXTO ANTERIOR CONSTABA DE 6 INCISOS.
+*N. DE E., DEL ANÁLISIS PARA LA APLICACIÓN DE LA REFORMA DEL P.O. 20 DE NOVIEMBRE DE 2013, SE ADVIERTE QUE EL TEXTO ANTERIOR CONSTABA DE 6 INCISOS.*
 
 *REFORMADA, P.O. 20 DE NOVIEMBRE DE 2013*
 
@@ -2256,9 +2259,9 @@ El Ayuntamiento emitirá la declaratoria de municipalización, una vez oído a l
 
 Una vez decretada la municipalización del servicio, si el Ayuntamiento carece de recursos para prestarlo, podrá concesionarlo en términos de esta Ley.
 
-### Título DECIMO · DESARROLLO MUNICIPAL
+### TITULO DECIMO · DESARROLLO MUNICIPAL
 
-#### Capítulo PRIMERO · De la Planeación Municipal
+#### CAPITULO PRIMERO · De la Planeación Municipal
 
 ###### Artículo 161.
 
@@ -2316,7 +2319,7 @@ El Plan de Desarrollo Municipal y los programas que de éste se deriven, serán 
 
 Los planes y programas podrán ser modificados o suspendidos siguiendo el mismo procedimiento que para su elaboración, aprobación y publicación, cuando lo demande el interés social o lo requieran las circunstancias de tipo técnico o económico.
 
-#### Capítulo SEGUNDO · De las Reservas Territoriales y uso del Suelo
+#### CAPITULO SEGUNDO · De las Reservas Territoriales y uso del Suelo
 
 ###### Artículo 171.
 
@@ -2326,7 +2329,7 @@ Los municipios formularán y administrarán la zonificación y el control de los
 
 Conjuntamente con el Gobierno del Estado, los municipios deberán promover y determinar con base en los programas de Desarrollo Urbano y de Vivienda, la adquisición y administración de reservas territoriales, para la ejecución de los mismos, de conformidad con las bases establecidas en el Código Urbano para el Estado de Aguascalientes.
 
-#### Capítulo TERCERO · Del Cuerpo de Bomberos
+#### CAPITULO TERCERO · Del Cuerpo de Bomberos
 
 ###### Artículo 173.
 
@@ -2340,9 +2343,11 @@ Los Ayuntamientos integrarán cuerpos de bomberos que tengan como objetivo, la p
 
 Los cuerpos de bomberos serán dotados por el Ayuntamiento respectivo del equipamiento necesario para desempeñar dignamente su función, conforme a la normatividad aplicable y su disponibilidad presupuestal.
 
-### Título DECIMO PRIMERO · DE LA JUSTICIA MUNICIPAL
+### TITULO DECIMO PRIMERO · DE LA JUSTICIA MUNICIPAL
 
-#### Capítulo UNICO · De los Jueces Cívicos
+#### CAPITULO UNICO · De los Jueces Cívicos
+
+*REFORMADA SU DENOMINACIÓN, P.O. 7 DE JUNIO DE 2021*
 
 ###### Artículo 175.
 
@@ -2390,9 +2395,9 @@ VI. Solicitar los informes de las instancias municipales facultadas para imparti
 
 El Bando o Reglamento Municipal determinará la forma de organización y funcionamiento de los juzgados cívicos de su Municipio.
 
-### Título DECIMO SEGUNDO · DE LAS SANCIONES ADMINISTRATIVAS
+### TITULO DECIMO SEGUNDO · DE LAS SANCIONES ADMINISTRATIVAS
 
-#### Capítulo UNICO · Sanciones Administrativas
+#### CAPITULO UNICO · Sanciones Administrativas
 
 ###### Artículo 179.
 
@@ -2464,27 +2469,17 @@ El procedimiento para la imposición de las sanciones señaladas en el Artículo
 
 ## TRANSITORIOS
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente Decreto entrará en vigor el día siguiente de su publicación.
 
-El presente Decreto entrará en vigor el día siguiente de su publicación.
+SEGUNDO.- Se abroga la Ley Orgánica Municipal del Estado de Aguascalientes, publicada el día 6 de noviembre de 2000, en el Periódico Oficial del Estado de Aguascalientes.
 
-**Transitorio SEGUNDO.**
+TERCERO.- Se derogan todas las disposiciones que se opongan a la presente Ley.
 
-Se abroga la Ley Orgánica Municipal del Estado de Aguascalientes, publicada el día 6 de noviembre de 2000, en el Periódico Oficial del Estado de Aguascalientes.
-
-**Transitorio TERCERO.**
-
-Se derogan todas las disposiciones que se opongan a la presente Ley.
-
-**Transitorio CUARTO.**
-
-Los actos jurídicos municipales y los trámites ante las autoridades municipales que se encuentren pendientes de resolución se sujetarán a los procedimientos previstos en la Ley que se abroga.
+CUARTO.- Los actos jurídicos municipales y los trámites ante las autoridades municipales que se encuentren pendientes de resolución se sujetarán a los procedimientos previstos en la Ley que se abroga.
 
 *ADICIONADO, P.O. 6 DE JUNIO DE 2005*
 
-**Transitorio QUINTO.**
-
-Se abroga la Ley Reglamentaria del Párrafo Tercero del Artículo 70 Constitucional, publicada en el Periódico Oficial del Estado de Aguascalientes el día 24 de marzo de 1985.
+QUINTO.- Se abroga la Ley Reglamentaria del Párrafo Tercero del Artículo 70 Constitucional, publicada en el Periódico Oficial del Estado de Aguascalientes el día 24 de marzo de 1985.
 
 Dado en el salón de sesiones del Poder Legislativo, a los treinta días del mes de julio del año 2003.
 
@@ -2504,9 +2499,7 @@ PRIMER SECRETARIO
 
 Dip. José Alfredo Cervantes García,
 
-**Transitorio SEGUNDO.**
-
-SECRETARIO
+SEGUNDO SECRETARIO
 
 Por tanto, mando se imprima, publique, circule y se le dé el debido cumplimiento.
 
@@ -2518,125 +2511,83 @@ EL SECRETARIO GENERAL DE GOBIERNO,
 
 Lic. Abelardo Reyes Sahagún
 
-N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.
+*N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.*
 
 P.O. 6 DE JUNIO DE 2005.
 
-**Transitorio ÚNICO.**
-
-El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ÚNICO.- El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 27 DE JUNIO DE 2005.
 
-**Transitorio UNICO.**
-
-El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+UNICO.- El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 26 DE NOVIEMBRE DE 2007.
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 18 DE FEBRERO DE 2008.
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 18 DE AGOSTO DE 2008.
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO SEGUNDO.- El Sistema Municipal a que se refiere el Artículo 103 Bis se instalará dentro de los 90 días siguientes a la entrada en vigencia del presente ordenamiento, de conformidad a las designaciones que al efecto realice el Ayuntamiento.
 
-**Artículo SEGUNDO.**
-
-El Sistema Municipal a que se refiere el Artículo 103 Bis se instalará dentro de los 90 días siguientes a la entrada en vigencia del presente ordenamiento, de conformidad a las designaciones que al efecto realice el Ayuntamiento.
-
-**Artículo TERCERO.**
-
-El Ayuntamiento de cada Municipio del Estado de Aguascalientes contará con doscientos setenta días a partir de la entrada en vigencia de este Decreto para emitir los Reglamentos a que se refieren las Fracciones I, II y III del Artículo 92 Bis de este ordenamiento.
+ARTÍCULO TERCERO.- El Ayuntamiento de cada Municipio del Estado de Aguascalientes contará con doscientos setenta días a partir de la entrada en vigencia de este Decreto para emitir los Reglamentos a que se refieren las Fracciones I, II y III del Artículo 92 Bis de este ordenamiento.
 
 P.O. 12 DE JULIO DE 2010.
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO.- El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTICULO SEGUNDO.- El Sistema para el Desarrollo Integral de la Familia del Estado de Aguascalientes deberá realizar las adecuaciones necesarias a la normatividad reglamentaria en un plazo máximo de 180 días naturales contados a partir de la entrada en vigencia del presente Decreto.
 
-**Artículo SEGUNDO.**
+ARTICULO TERCERO.- El Sistema para el Desarrollo Integral de la Familia del Estado, gestionará ante las autoridades gubernamentales una partida presupuestaria dentro del Ejercicio Fiscal del año 2011, con la finalidad de comenzar a implementar las obligaciones que se desprenden de este Decreto. Para los subsecuentes Presupuestos de Egresos se deberá contemplar una partida para el mantenimiento y operación permanente de los establecimientos a que hace referencia el Artículo 14 en su Fracción VI, de la Ley del Sistema Estatal de Asistencia Social y de Integración Familiar aprobado en este Decreto.
 
-El Sistema para el Desarrollo Integral de la Familia del Estado de Aguascalientes deberá realizar las adecuaciones necesarias a la normatividad reglamentaria en un plazo máximo de 180 días naturales contados a partir de la entrada en vigencia del presente Decreto.
-
-**Artículo TERCERO.**
-
-El Sistema para el Desarrollo Integral de la Familia del Estado, gestionará ante las autoridades gubernamentales una partida presupuestaria dentro del Ejercicio Fiscal del año 2011, con la finalidad de comenzar a implementar las obligaciones que se desprenden de este Decreto. Para los subsecuentes Presupuestos de Egresos se deberá contemplar una partida para el mantenimiento y operación permanente de los establecimientos a que hace referencia el Artículo 14 en su Fracción VI, de la Ley del Sistema Estatal de Asistencia Social y de Integración Familiar aprobado en este Decreto.
-
-**Artículo CUARTO.**
-
-Una vez publicado el presente Decreto en el Periódico Oficial del Estado, los municipios deberán emitir sus reglas en un plazo máximo de 180 días naturales contados a partir de la entrada en vigencia del presente Decreto.
+ARTICULO CUARTO.- Una vez publicado el presente Decreto en el Periódico Oficial del Estado, los municipios deberán emitir sus reglas en un plazo máximo de 180 días naturales contados a partir de la entrada en vigencia del presente Decreto.
 
 P.O. 19 DE JULIO DE 2010.
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
-
-**Artículo SEGUNDO.**
-
-Las referencias realizadas a la Comisión de Vigilancia de la Contaduría Mayor de Hacienda en la ley Orgánica de la Contaduría Mayor de Hacienda del Estado de Aguascalientes, y en otros ordenamientos jurídicos vigentes, se entenderán realizadas a la Comisión de Vigilancia, con todas las facultades inherentes.
+ARTÍCULO SEGUNDO.- Las referencias realizadas a la Comisión de Vigilancia de la Contaduría Mayor de Hacienda en la ley Orgánica de la Contaduría Mayor de Hacienda del Estado de Aguascalientes, y en otros ordenamientos jurídicos vigentes, se entenderán realizadas a la Comisión de Vigilancia, con todas las facultades inherentes.
 
 P.O. 11 DE OCTUBRE DE 2010.
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 20 DE NOVIEMBRE DE 2013.
 
 DECRETO NÚMERO 388, POR EL QUE SE REFORMAN LA FRACCIÓN V DEL ARTÍCULO 36; LAS FRACCIONES VI, VII Y SE ADICIONA LA FRACCIÓN VIII AL ARTÍCULO 60 DE LA LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES.
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 20 DE NOVIEMBRE DE 2013.
 
 DECRETO NÚMERO 431, POR EL QUE SE REFORMA EL ARTÍCULO 74 UBICADO EN EL TÍTULO QUINTO, CAPÍTULO PRIMERO "DE LOS SERVICIOS Y FUNCIONES PÚBLICAS MUNICIPALES", PARA QUEDAR COMO ARTÍCULO 74 BIS; SE ADICIONA EL PÁRRAFO SEGUNDO AL ARTÍCULO 77; SE REFORMAN LOS INCISOS F) Y H) DEL PÁRRAFO SEGUNDO DEL ARTÍCULO 78; SE REFORMA EL ARTÍCULO 79; LOS ARTÍCULOS 147 Y 148; LA FRACCIÓN IV DEL ARTÍCULO 150; SE ADICIONA EL SEGUNDO PÁRRAFO AL ARTÍCULO 151; SE REFORMAN LOS ARTÍCULOS 152 Y 156 DE LA LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES.
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 29 DE SEPTIEMBRE DE 2014.
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 8 DE JUNIO DE 2015.
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 27 DE JULIO DE 2015.
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto iniciará su vigencia al día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto iniciará su vigencia al día siguiente al de su publicación en el Periódico Oficial del Estado.
-
-**Artículo SEGUNDO.**
-
-En tanto no inicie su vigencia la autonomía de la Fiscalía General de la República, las referencias a dicha Fiscalía contenidas en el presente Decreto, se entenderán echas (sic) a la Procuraduría General de la Republica.
+ARTÍCULO SEGUNDO.- En tanto no inicie su vigencia la autonomía de la Fiscalía General de la República, las referencias a dicha Fiscalía contenidas en el presente Decreto, se entenderán echas (sic) a la Procuraduría General de la Republica.
 
 P.O. 25 DE ENERO DE 2016.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 293.- SE REFORMA LA LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 ARTÍUCULO (SIC) SEGUNDO.- Los Ayuntamientos del Estado tendrán un plazo de 180 días naturales contados a partir de (sic) inicio de vigencia del presente Decreto, para adecuar sus disposiciones reglamentarias, así como organizar su estructura administrativa en lo necesario para dar cumplimiento a la presente reforma.
 
@@ -2644,207 +2595,141 @@ P.O. 4 DE ABRIL DE 2016.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 327.- SE REFORMA Y ADICIONA LA LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.-. El presente Decreto iniciará su vigencia a los 60 días naturales siguientes a su publicación en el Periódico Oficial del Estado.
 
-. El presente Decreto iniciará su vigencia a los 60 días naturales siguientes a su publicación en el Periódico Oficial del Estado.
+ARTÍCULO SEGUNDO.- Dentro de los ciento ochenta días naturales contados a partir de que inicie su vigencia el presente Decreto, los Ayuntamientos emitirán las disposiciones reglamentarias necesarias a fin de regular:
 
-**Artículo SEGUNDO.**
+I.- La atención a los jóvenes, estableciendo los medios y procedimientos adecuados para ello; y
 
-Dentro de los ciento ochenta días naturales contados a partir de que inicie su vigencia el presente Decreto, los Ayuntamientos emitirán las disposiciones reglamentarias necesarias a fin de regular:
-
-I. La atención a los jóvenes, estableciendo los medios y procedimientos adecuados para ello; y
-
-II. La prevención de la discriminación hacia los jóvenes, promoviendo una cultura de equidad y la igualdad de oportunidades y trato.
+II.- La prevención de la discriminación hacia los jóvenes, promoviendo una cultura de equidad y la igualdad de oportunidades y trato.
 
 P.O. 8 DE AGOSTO DE 2016.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 364.- SE REFORMA EL ARTÍCULO 49 DE LA LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 12 DE DICIEMBRE DE 2016.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 17.- SE REFORMAN LOS ARTÍCULOS 18, 22 Y 107 DE LA LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO SEGUNDO.- Quedan derogadas todas las disposiciones normativas o reglamentarias que se opongan al presente Decreto.
 
-**Artículo SEGUNDO.**
+ARTÍCULO TERCERO.- Los Ayuntamientos de los municipios del Estado de Aguascalientes, deberán en un plazo no mayor a 30 días naturales, contados a partir de la entrada en vigor del presente decreto, reformar sus disposiciones municipales con el objeto de adecuarlas al mismo.
 
-Quedan derogadas todas las disposiciones normativas o reglamentarias que se opongan al presente Decreto.
+ARTÍCULO CUARTO.- Los Presidentes Municipales, Regidores y Síndicos que resultaron electos en la elección constitucional del año 2016, iniciaran sus funciones el 1º de enero del año 2017 y concluirán su período constitucional el 14 de octubre del año 2019, los cuales tendrán derecho a la reelección consecutiva por un período más; y los electos en el año 2019 iniciarán sus funciones el 15 de octubre de ese mismo año y concluirán su período constitucional el 14 de octubre del año 2021, tal y como lo establece el ARTÍCULO CUARTO TRANSITORIO del Decreto Número 69 publicado en el Periódico Oficial del Estado de Aguascalientes del 28 de julio de 2014.
 
-**Artículo TERCERO.**
-
-Los Ayuntamientos de los municipios del Estado de Aguascalientes, deberán en un plazo no mayor a 30 días naturales, contados a partir de la entrada en vigor del presente decreto, reformar sus disposiciones municipales con el objeto de adecuarlas al mismo.
-
-**Artículo CUARTO.**
-
-Los Presidentes Municipales, Regidores y Síndicos que resultaron electos en la elección constitucional del año 2016, iniciaran sus funciones el 1º de enero del año 2017 y concluirán su período constitucional el 14 de octubre del año 2019, los cuales tendrán derecho a la reelección consecutiva por un período más; y los electos en el año 2019 iniciarán sus funciones el 15 de octubre de ese mismo año y concluirán su período constitucional el 14 de octubre del año 2021, tal y como lo establece el ARTÍCULO CUARTO TRANSITORIO del Decreto Número 69 publicado en el Periódico Oficial del Estado de Aguascalientes del 28 de julio de 2014.
-
-**Artículo QUINTO.**
-
-Para la Protesta de Ley materia de la presente reforma, los Ayuntamientos deberán ajustarse a los períodos constitucionales correspondientes.
+ARTÍCULO QUINTO.- Para la Protesta de Ley materia de la presente reforma, los Ayuntamientos deberán ajustarse a los períodos constitucionales correspondientes.
 
 P.O. 27 DE FEBRERO DE 2017.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 64.- SE REFORMAN, ADICIONAN Y DEROGAN DIVERSOS ARTÍCULOS DE LA LEY DE PRESUPUESTO, GASTO PÚBLICO Y RESPONSABILIDAD HACENDARÍA".]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor a los 15 días naturales de su publicación en el Periódico Oficial del Estado de Aguascalientes, salvo por lo dispuesto en los Artículos Segundo al Octavo Transitorios siguientes.
 
-El presente Decreto entrará en vigor a los 15 días naturales de su publicación en el Periódico Oficial del Estado de Aguascalientes, salvo por lo dispuesto en los Artículos Segundo al Octavo Transitorios siguientes.
+ARTÍCULO SEGUNDO.- El porcentaje a que hace referencia el Artículo 22 de la Ley de Presupuesto, Gasto Público y Responsabilidad Hacendaria del Estado de Aguascalientes y sus Municipios, relativo al nivel de aportación al fideicomiso para realizar acciones preventivas o atender daños ocasionados por desastres naturales, corresponderá a un 2.5 por ciento para el año 2017, 5.0 por ciento para el año 2018, 7.5 por ciento para el año 2019 y, a partir del año 2020 se observará el porcentaje establecido en el artículo citado.
 
-**Artículo SEGUNDO.**
-
-El porcentaje a que hace referencia el Artículo 22 de la Ley de Presupuesto, Gasto Público y Responsabilidad Hacendaria del Estado de Aguascalientes y sus Municipios, relativo al nivel de aportación al fideicomiso para realizar acciones preventivas o atender daños ocasionados por desastres naturales, corresponderá a un 2.5 por ciento para el año 2017, 5.0 por ciento para el año 2018, 7.5 por ciento para el año 2019 y, a partir del año 2020 se observará el porcentaje establecido en el artículo citado.
-
-**Artículo TERCERO.**
-
-La Fracción I del Artículo 22 Ter de la Ley de Presupuesto, Gasto Público y Responsabilidad Hacendaria del Estado de Aguascalientes y sus Municipios entrará en vigor para efectos del Presupuesto de Egresos correspondiente al ejercicio fiscal 2018.
+ARTÍCULO TERCERO.- La Fracción I del Artículo 22 Ter de la Ley de Presupuesto, Gasto Público y Responsabilidad Hacendaria del Estado de Aguascalientes y sus Municipios entrará en vigor para efectos del Presupuesto de Egresos correspondiente al ejercicio fiscal 2018.
 
 Adicionalmente, los servicios personales asociados a seguridad pública y al personal médico, paramédico y afín, estarán exentos del cumplimiento de lo dispuesto en el Artículo 22 Ter de la Ley de Presupuesto, Gasto Público y Responsabilidad Hacendaria del Estado de Aguascalientes y sus Municipios hasta el año 2020. En ningún caso, la excepción transitoria deberá considerar personal administrativo.
 
 Las nuevas leyes federales o reformas a las mismas, a que se refiere el último párrafo de la fracción a que se refiere el presente transitorio serán aquéllas que se emitan con posterioridad a la entrada en vigor de la Ley de Presupuesto, Gasto Público y Responsabilidad Hacendaria del Estado de Aguascalientes y sus Municipios.
 
-**Artículo CUARTO.**
+ARTÍCULO CUARTO.- El porcentaje a que hace referencia el Artículo 22 Quáter de la Ley de Presupuesto, Gasto Público y Responsabilidad Hacendaria del Estado de Aguascalientes y sus Municipios, relativo a los adeudos del ejercicio fiscal anterior de los Presupuestos de Egresos del Estado, será del 5 por ciento para el ejercicio 2017, 4 por ciento para el 2018, 3 por ciento para el 2019, y, a partir del 2020 se observará el porcentaje establecido en el artículo citado.
 
-El porcentaje a que hace referencia el Artículo 22 Quáter de la Ley de Presupuesto, Gasto Público y Responsabilidad Hacendaria del Estado de Aguascalientes y sus Municipios, relativo a los adeudos del ejercicio fiscal anterior de los Presupuestos de Egresos del Estado, será del 5 por ciento para el ejercicio 2017, 4 por ciento para el 2018, 3 por ciento para el 2019, y, a partir del 2020 se observará el porcentaje establecido en el artículo citado.
+ARTÍCULO QUINTO.- El registro de proyectos de Inversión pública productiva y el sistema de registro y control de las erogaciones de servicios personales, a que se refiere el Artículo 46, Fracción III, segundo párrafo y la Fracción V, segundo párrafo, respectivamente de la Ley de Presupuesto, Gasto Público y Responsabilidad Hacendaria del Estado de Aguascalientes y sus Municipios, deberá estar en operación a más tardar el 1o. de enero de 2018.
 
-**Artículo QUINTO.**
-
-El registro de proyectos de Inversión pública productiva y el sistema de registro y control de las erogaciones de servicios personales, a que se refiere el Artículo 46, Fracción III, segundo párrafo y la Fracción V, segundo párrafo, respectivamente de la Ley de Presupuesto, Gasto Público y Responsabilidad Hacendaria del Estado de Aguascalientes y sus Municipios, deberá estar en operación a más tardar el 1o. de enero de 2018.
-
-**Artículo SEXTO.**
-
-Los Excedentes Fiscales derivados de Ingresos de libre disposición a que hace referencia el Artículo 40 Bis, fracción I de la Ley de Presupuesto, Gasto Público y Responsabilidad Hacendaria del Estado de Aguascalientes y sus Municipios, podrán destinarse a reducir el Balance presupuestario de recursos disponibles negativo de ejercicios anteriores, a partir de la entrada en vigor de esta Ley y hasta el ejercicio fiscal 2022.
+ARTÍCULO SEXTO.- Los Excedentes Fiscales derivados de Ingresos de libre disposición a que hace referencia el Artículo 40 Bis, fracción I de la Ley de Presupuesto, Gasto Público y Responsabilidad Hacendaria del Estado de Aguascalientes y sus Municipios, podrán destinarse a reducir el Balance presupuestario de recursos disponibles negativo de ejercicios anteriores, a partir de la entrada en vigor de esta Ley y hasta el ejercicio fiscal 2022.
 
 En lo correspondiente al último párrafo del Artículo 14 de la Ley de Presupuesto, Gasto Público y Responsabilidad Hacendaria del Estado de Aguascalientes y sus Municipios, adicionalmente podrán destinarse a Gasto Corriente hasta el ejercicio fiscal 2018 los Excedentes Fiscales derivados de Ingresos de libre disposición, siempre y cuando la Entidad Federativa se clasifique en un nivel de endeudamiento sostenible de acuerdo al Sistema de Alertas.
 
-**Artículo SÉPTIMO.**
+ARTÍCULO SÉPTIMO.- Las disposiciones relacionadas con el equilibrio presupuestario y la responsabilidad hacendaria de los Municipios a que se refieren los Artículos 16, 22 Bis, y 22 Quáter de la Ley de Presupuesto, Gasto Público y Responsabilidad Hacendaria del Estado de Aguascalientes y sus Municipios, entrarán en vigor para efectos del ejercicio fiscal 2018, con las salvedades previstas en el transitorio Octavo y .los que apliquen de acuerdo a dicha Ley
 
-Las disposiciones relacionadas con el equilibrio presupuestario y la responsabilidad hacendaria de los Municipios a que se refieren los Artículos 16, 22 Bis, y 22 Quáter de la Ley de Presupuesto, Gasto Público y Responsabilidad Hacendaria del Estado de Aguascalientes y sus Municipios, entrarán en vigor para efectos del ejercicio fiscal 2018, con las salvedades previstas en el transitorio Octavo y.los que apliquen de acuerdo a dicha Ley
+ARTÍCULO OCTAVO.- El porcentaje a que hace referencia el Artículo 22 Quáter de la Ley de Presupuesto, Gasto Público y Responsabilidad Hacendaria del Estado de Aguascalientes y sus Municipios, relativo a los adeudos del ejercicio fiscal anterior de los Municipios, será del 5.5 por ciento para el año 2018, 4.5 por ciento para el año 2019, 3.5 por ciento para el año 2020 y, a partir del año 2021 se estará al porcentaje establecido en dicho Artículo.
 
-**Artículo OCTAVO.**
-
-El porcentaje a que hace referencia el Artículo 22 Quáter de la Ley de Presupuesto, Gasto Público y Responsabilidad Hacendaria del Estado de Aguascalientes y sus Municipios, relativo a los adeudos del ejercicio fiscal anterior de los Municipios, será del 5.5 por ciento para el año 2018, 4.5 por ciento para el año 2019, 3.5 por ciento para el año 2020 y, a partir del año 2021 se estará al porcentaje establecido en dicho Artículo.
-
-**Artículo NOVENO.**
-
-Se Derogan todas las disposiciones jurídicas que se opongan a lo establecido en el presente Decreto.
+ARTÍCULO NOVENO.- Se Derogan todas las disposiciones jurídicas que se opongan a lo establecido en el presente Decreto.
 
 P.O. 3 DE JULIO DE 2017.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 112.- LEY DE AGUA PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 10 DE JULIO DE 2017.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 117.- SE REFORMA Y ADICIONA LA LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Se exhorta a los Ayuntamientos del Estado a armonizar sus disposiciones reglamentarias con la presente reforma dentro de los 180 días contados a partir de la entrada en vigencia de la misma, a fin de implementar mecanismos para sancionar el acoso callejero.
+ARTÍCULO SEGUNDO.- Se exhorta a los Ayuntamientos del Estado a armonizar sus disposiciones reglamentarias con la presente reforma dentro de los 180 días contados a partir de la entrada en vigencia de la misma, a fin de implementar mecanismos para sancionar el acoso callejero.
 
 P.O. 16 DE ABRIL DE 2018.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 267.- SE REFORMA Y ADICIONA LA LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-EI presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- EI presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 25 DE JUNIO DE 2018.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 328.- SE ADICIONA EL ARTÍCULO 79, Y UN ARTÍCULO 79 BIS A LA LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 2 DE JULIO DE 2018.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 333.- SE REFORMAN LAS FRACCIONES VIII, XXXI Y XXXIII DEL ARTÍCULO 36; LAS FRACCIONES V, XIII DEL ARTÍCULO 48, EL ARTÍCULO 50; EL PRIMER PÁRRAFO Y LA FRACCIÓN II DEL ARTÍCULO 51; EL ARTÍCULO 72; LAS FRACCIONES XVI Y XVII DEL ARTÍCULO 113; Y EL PRIMER PÁRRAFO Y LAS FRACCIONES VI Y XI DEL ARTÍCULO 121. ASÍ COMO SE ADICIONA UNA FRACCIÓN XVIII AL ARTÍCULO 113 DE LA LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES”.]*
+[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 333.- SE REFORMAN LAS FRACCIONES VIII, XXXI Y XXXIII DEL ARTÍCULO 36; LAS FRACCIONES V, XIII DEL ARTÍCULO 48, EL ARTÍCULO 50; EL PRIMER PÁRRAFO Y LA FRACCIÓN II DEL ARTÍCULO 51; EL ARTÍCULO 72; LAS FRACCIONES XVI Y XVII DEL ARTÍCULO 113; Y EL PRIMER PÁRRAFO Y LAS FRACCIONES VI Y XI DEL ARTÍCULO 121. ASÍ COMO SE ADICIONA UNA FRACCIÓN XVIII AL ARTÍCULO 113 DE LA LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES”.]
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, con excepción de la Reforma al Artículo 113, que entrará en vigor el 15 de octubre de 2019.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, con excepción de la Reforma al Artículo 113, que entrará en vigor el 15 de octubre de 2019.
 
 P.O. 15 DE ABRIL DE 2019.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 138.- SE REFORMAN LOS ARTÍCULOS 3°, 36, 37, 97, 103, 113 Y 161; Y SE DEROGAN LAS FRACCIONES I, II Y III DEL ARTÍCULO 103 SEXIES, DE LA LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia, al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO. El presente Decreto iniciará su vigencia, al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 15 DE ABRIL DE 2019.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 139.- SE REFORMA Y ADICIONA EL ARTÍCULO 113 DE LA LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia el 15 de Octubre de 2019.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia el 15 de Octubre de 2019.
 
 P.O. 30 DE SEPTIEMBRE DE 2019.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 207.- ARTÍCULO PRIMERO.- SE REFORMA EL ARTÍCULO 64, LA FRACCIÓN XII DEL ARTÍCULO 121, SE ADICIONA UN SEGUNDO PÁRRAFO A LA FRACCIÓN IV DEL ARTÍCULO 36 (SIC) LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES; ARTÍCULO SEGUNDO.- SE REFORMA EL ARTÍCULO 26; Y SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 26 Y UN SEGUNDO PÁRRAFO AL ARTÍCULO 34 DE LA LEY DEL PRESUPUESTO GASTO PÚBLICO Y RESPONSABILIDAD HACENDARIA."]*
+[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 207.- ARTÍCULO PRIMERO.- SE REFORMA EL ARTÍCULO 64, LA FRACCIÓN XII DEL ARTÍCULO 121, SE ADICIONA UN SEGUNDO PÁRRAFO A LA FRACCIÓN IV DEL ARTÍCULO 36 (SIC) LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES; ARTÍCULO SEGUNDO.- SE REFORMA EL ARTÍCULO 26; Y SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 26 Y UN SEGUNDO PÁRRAFO AL ARTÍCULO 34 DE LA LEY DEL PRESUPUESTO GASTO PÚBLICO Y RESPONSABILIDAD HACENDARIA."]
 
-**Artículo ÚNICO.**
-
-El presente decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 7 DE JUNIO DE 2021.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 559.- SE REFORMAN LOS ARTÍCULOS 175, 176, 177 PRIMER PÁRRAFO Y SUS FRACCIONES I, II Y IV Y 178, ASÍ COMO EL NOMBRE DEL CAPÍTULO ÚNICO “DE LOS JUECES CALIFICADORES” DEL TÍTULO DÉCIMO PRIMERO, PARA PASAR A SER “DE LOS JUECES CÍVICOS”, TODOS DE LA LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Los Ayuntamientos de la entidad deberán adecuar sus normas internas de conformidad con esta reforma en un plazo máximo de un año contado a partir de su inicio de vigencia.
+ARTÍCULO SEGUNDO.- Los Ayuntamientos de la entidad deberán adecuar sus normas internas de conformidad con esta reforma en un plazo máximo de un año contado a partir de su inicio de vigencia.
 
 P.O. 28 DE JUNIO DE 2021.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 572.- SE REFORMA LA (SIC) FRACCIONES XVIII Y XIX DEL ARTÍCULO 113 Y SE ADICIONA UNA FRACCIÓN XX AL ARTÍCULO 113 DE LA LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 28 DE JUNIO DE 2021.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 573.- SE ADICIONA UN TERCER PÁRRAFO AL ARTÍCULO 110 DE LA LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciara su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto iniciara su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 2 DE AGOSTO DE 2021.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 575.- SE ADICIONA UN SEGUNDO Y TERCER PÁRRAFO AL ARTÍCULO 8° DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES. (CERTIFICACIÓN DE PLAZO, DECLARATORIA CONSTITUCIONAL Y DECRETO)".]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+ARTÍCULO SEGUNDO.- Los Poderes Ejecutivo, Judicial y Organismos Constitucionales Autónomos deberán, en un plazo improrrogable de un año a partir de la entrada en vigor del presente Decreto, realizar las adecuaciones normativas correspondientes a efecto de observar el contenido del Párrafo Segundo del artículo 8° de esta Constitución.
 
-**Artículo SEGUNDO.**
-
-Los Poderes Ejecutivo, Judicial y Organismos Constitucionales Autónomos deberán, en un plazo improrrogable de un año a partir de la entrada en vigor del presente Decreto, realizar las adecuaciones normativas correspondientes a efecto de observar el contenido del Párrafo Segundo del artículo 8° de esta Constitución.
-
-**Artículo TERCERO.**
-
-La observancia del contenido del artículo 41 de la Constitución Política de los Estados Unidos Mexicanos, y el artículo 8° de la Constitución Política del Estado de Aguascalientes, será aplicable a las siguientes administraciones que tomen posesión de su encargo, misma que habrá de realizarse de manera progresiva a partir de las nuevas designaciones y nombramientos que correspondan, de conformidad con la ley correspondiente, a partir del proceso electoral siguiente a la entrada en vigor del presente Decreto, según corresponda, de la siguiente manera:
+ARTÍCULO TERCERO.- La observancia del contenido del artículo 41 de la Constitución Política de los Estados Unidos Mexicanos, y el artículo 8° de la Constitución Política del Estado de Aguascalientes, será aplicable a las siguientes administraciones que tomen posesión de su encargo, misma que habrá de realizarse de manera progresiva a partir de las nuevas designaciones y nombramientos que correspondan, de conformidad con la ley correspondiente, a partir del proceso electoral siguiente a la entrada en vigor del presente Decreto, según corresponda, de la siguiente manera:
 
 A. Para el Poder Legislativo, a partir del 15 de septiembre del 2021;
 
@@ -2856,254 +2741,172 @@ D. Para el Poder Judicial a partir del 1° de enero de 2022.
 
 E. Por lo que hace a los Organismos Constitucionales Autónomos, su integración y designación habrá de realizarse de manera progresiva a partir de las nuevas designaciones y nombramientos que corresponda, de conformidad con la legislación correspondiente.
 
-**Artículo CUARTO.**
-
-Las referencias o alusiones en la redacción de la Constitución Política del Estado de Aguascalientes y de las leyes que de ella emanen, hechas hacia mujeres u hombres, representa a ambos sexos, salvo que de la misma naturaleza de la norma se desprenda la individualización hacia un sexo determinado, que en ningún caso deberá implicar discriminación o trato diferenciado injusto.
+ARTÍCULO CUARTO.- Las referencias o alusiones en la redacción de la Constitución Política del Estado de Aguascalientes y de las leyes que de ella emanen, hechas hacia mujeres u hombres, representa a ambos sexos, salvo que de la misma naturaleza de la norma se desprenda la individualización hacia un sexo determinado, que en ningún caso deberá implicar discriminación o trato diferenciado injusto.
 
 P.O. 27 DE DICIEMBRE DE 2021.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 23.- SE REFORMA LA FRACCIÓN I DEL ARTÍCULO 71 Y SE ADICIONAN DOS ÚLTIMOS PÁRRAFOS AL ARTÍCULO 4° DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES. (CERTIFICACIÓN DE PLAZO, DECLARATORIA CONSTITUCIONAL Y DECRETO)”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTICULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 28 DE MARZO DE 2022.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 98.- SE REFORMA LA LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Se Derogan todas las disposiciones normativas y/o reglamentarias que se opongan al presente Decreto.
+ARTÍCULO SEGUNDO.- Se Derogan todas las disposiciones normativas y/o reglamentarias que se opongan al presente Decreto.
 
 P.O. 28 DE MARZO DE 2022.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 100.- SE REFORMA LA LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente decreto entra en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente decreto entra en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Los Ayuntamientos de los municipios del Estado de Aguascalientes, deberán reformar sus disposiciones municipales con el objeto de adecuarlas al mismo, en un plazo no mayor a 90 días naturales contados a partir de la entrada en vigor del presente decreto.
+ARTÍCULO SEGUNDO.- Los Ayuntamientos de los municipios del Estado de Aguascalientes, deberán reformar sus disposiciones municipales con el objeto de adecuarlas al mismo, en un plazo no mayor a 90 días naturales contados a partir de la entrada en vigor del presente decreto.
 
 P.O. 27 DE NOVIEMBRE DE 2023.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 482.- SE REFORMA LA LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Estado.
 
 P.O. 8 DE ENERO DE 2024.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 532.- SE REFORMA LA LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigencia a partir del día siguiente al de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigencia a partir del día siguiente al de su publicación en el Periódico Oficial del Estado.
 
 P.O. 13 DE MAYO DE 2024.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 650.- SE REFORMA LA LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente decreto iniciara su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente decreto iniciara su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 13 DE MAYO DE 2024.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 652.- SE REFORMA LA LEY DE PROTECCIÓN AMBIENTAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Transitorio PRIMERO.**
+PRIMERO.– El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Transitorio SEGUNDO.**
-
-Los Municipios del Estado de Aguascalientes, conforme a sus posibilidades, destinarán los recursos financieros que les permitan ponderar la implementación e instalación de luminarias ahorradoras tipo LED para el servicio de alumbrado público.
+SEGUNDO.– Los Municipios del Estado de Aguascalientes, conforme a sus posibilidades, destinarán los recursos financieros que les permitan ponderar la implementación e instalación de luminarias ahorradoras tipo LED para el servicio de alumbrado público.
 
 P.O. 24 DE JUNIO DE 2024.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 712.- SE REFORMA LA LEY QUE REGULA LA VENTA Y CONSUMO DE BEBIDAS ALCOHÓLICAS EN EL ESTADO DE AGUASCALIENTES; Y, LA LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente decreto entrará en vigor a partir del día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-El presente decreto entrará en vigor a partir del día siguiente al de su publicación en el Periódico Oficial del Estado.
-
-**Artículo SEGUNDO.**
-
-Los ayuntamientos tendrán un término de 180 días naturales contados a partir del inicio de vigencia de este Decreto para aprobar la reglamentación y expedir el protocolo de prevención y actuación contra las agresiones, los acosos y los actos de violencia sexual que puedan suceder en los establecimientos específicos para la venta y consumo de bebidas alcohólicas.
+ARTÍCULO SEGUNDO.- Los ayuntamientos tendrán un término de 180 días naturales contados a partir del inicio de vigencia de este Decreto para aprobar la reglamentación y expedir el protocolo de prevención y actuación contra las agresiones, los acosos y los actos de violencia sexual que puedan suceder en los establecimientos específicos para la venta y consumo de bebidas alcohólicas.
 
 P.O. 12 DE AGOSTO DE 2024.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 763.- SE REFORMA LA LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor a los 180 días naturales contados al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrará en vigor a los 180 días naturales contados al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO SEGUNDO.- Los Municipios de conformidad con su disponibilidad tecnológica y presupuestaria, realizarán las adecuaciones necesarias para la implementación de la obligación contenida en virtud del presente Decreto, para dar pleno cumplimiento a ésta a la entrada en vigor del mismo.
 
-**Artículo SEGUNDO.**
-
-Los Municipios de conformidad con su disponibilidad tecnológica y presupuestaria, realizarán las adecuaciones necesarias para la implementación de la obligación contenida en virtud del presente Decreto, para dar pleno cumplimiento a ésta a la entrada en vigor del mismo.
-
-**Artículo TERCERO.**
-
-Quedan sin efecto todas aquellas disposiciones normativas y/o reglamentarias que se opongan al presente Decreto.
+ARTÍCULO TERCERO.- Quedan sin efecto todas aquellas disposiciones normativas y/o reglamentarias que se opongan al presente Decreto.
 
 P.O. 25 DE NOVIEMBRE DE 2024.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 14.- SE REFORMA LA LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. - El presente decreto entrará en vigor a partir del día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-El presente decreto entrará en vigor a partir del día siguiente al de su publicación en el Periódico Oficial del Estado.
-
-**Artículo SEGUNDO.**
-
-Los Municipios que, a la entrada en vigor del presente decreto, no cuenten con una comisión edilicia especializada en la atención de las cuestiones migratorias, deberán instalarla y realizar las adecuaciones pertinentes a su normatividad municipal, a más tardar dentro de los ciento ochenta días siguientes a la entrada en vigor de la presente reforma.
+ARTÍCULO SEGUNDO. - Los Municipios que, a la entrada en vigor del presente decreto, no cuenten con una comisión edilicia especializada en la atención de las cuestiones migratorias, deberán instalarla y realizar las adecuaciones pertinentes a su normatividad municipal, a más tardar dentro de los ciento ochenta días siguientes a la entrada en vigor de la presente reforma.
 
 P.O. 25 DE NOVIEMBRE DE 2024.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 24.- SE REFORMA LA LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-El presente decreto entrará en vigor a partir del día siguiente al de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente decreto entrará en vigor a partir del día siguiente al de su publicación en el Periódico Oficial del Estado.
 
 P.O. 10 DE MARZO DE 2025.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 116.- SE REFORMA LA LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 16 DE ABRIL DE 2025.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 176.- SE REFORMA LA FRACCIÓN XVIII DEL ARTÍCULO 36 DE LA LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 14 DE JULIO DE 2025.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 216.- SE REFORMA LA LEY MUNICIPAL DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 22 DE SEPTIEMBRE DE 2025.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 245.- SE REFORMA LA LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Transitorio SEGUNDO.**
-
-Los municipios contarán con un plazo de 90 días contados a partir de su inicio de vigencia, para la adecuación de la reglamentación correspondiente materia del presente Decreto.
+SEGUNDO.- Los municipios contarán con un plazo de 90 días contados a partir de su inicio de vigencia, para la adecuación de la reglamentación correspondiente materia del presente Decreto.
 
 P.O. 20 DE OCTUBRE DE 2025.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 263. SE REFORMA LA LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 22 DE DICIEMBRE DE 2025.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 348.- SE REFORMA LA LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO SEGUNDO.- Los Ayuntamientos deberán adecuar sus bandos y reglamentos para incorporar las medidas restaurativas previstas en este Decreto, en un plazo no mayor a ciento ochenta días naturales contados a partir de su entrada en vigor.
 
-**Artículo SEGUNDO.**
+ARTÍCULO TERCERO.- La Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes, en coordinación con el Sistema DIF Estatal y los Sistemas DIF Municipales, emitirá los lineamientos orientadores para la aplicación de las medidas restaurativas y de corresponsabilidad familiar, en un plazo no mayor a noventa días naturales a partir de la publicación del presente Decreto.
 
-Los Ayuntamientos deberán adecuar sus bandos y reglamentos para incorporar las medidas restaurativas previstas en este Decreto, en un plazo no mayor a ciento ochenta días naturales contados a partir de su entrada en vigor.
+ARTÍCULO CUARTO.- El Sistema DIF Estatal, en coordinación con los Sistemas DIF Municipales, desarrollará en un plazo no mayor a ciento veinte días naturales los programas de orientación, apoyo psicosocial y fortalecimiento familiar que sirvan de base para la implementación de las medidas restaurativas.
 
-**Artículo TERCERO.**
-
-La Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes, en coordinación con el Sistema DIF Estatal y los Sistemas DIF Municipales, emitirá los lineamientos orientadores para la aplicación de las medidas restaurativas y de corresponsabilidad familiar, en un plazo no mayor a noventa días naturales a partir de la publicación del presente Decreto.
-
-**Artículo CUARTO.**
-
-El Sistema DIF Estatal, en coordinación con los Sistemas DIF Municipales, desarrollará en un plazo no mayor a ciento veinte días naturales los programas de orientación, apoyo psicosocial y fortalecimiento familiar que sirvan de base para la implementación de las medidas restaurativas.
-
-**Artículo QUINTO.**
-
-Los Ayuntamientos, en coordinación con el Sistema DIF Estatal, deberán capacitar a jueces cívicos y personal operativo en enfoque restaurativo, derechos humanos e interés superior de la niñez, en un plazo no mayor a noventa días naturales contados a partir de la entrada en vigor del presente Decreto.
+ARTÍCULO QUINTO.- Los Ayuntamientos, en coordinación con el Sistema DIF Estatal, deberán capacitar a jueces cívicos y personal operativo en enfoque restaurativo, derechos humanos e interés superior de la niñez, en un plazo no mayor a noventa días naturales contados a partir de la entrada en vigor del presente Decreto.
 
 P.O. 12 DE ENERO DE 2026.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 360.- SE REFORMA LA LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Transitorio ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 6 DE ABRIL DE 2026.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 423.- SE REFORMAN LA LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 11 DE MAYO DE 2026.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 485.- SE REFORMA LA LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO SEGUNDO. Las autoridades municipales, en el ámbito de sus respectivas competencias, deberán realizar las adecuaciones normativas, administrativas y operativas necesarias para el cumplimiento del presente Decreto.
 
-**Artículo SEGUNDO.**
-
-Las autoridades municipales, en el ámbito de sus respectivas competencias, deberán realizar las adecuaciones normativas, administrativas y operativas necesarias para el cumplimiento del presente Decreto.
-
-**Artículo TERCERO.**
-
-Quedan sin efectos todas aquellas disposiciones que se oponga (sic) al presente Decreto.
+ARTÍCULO TERCERO. Quedan sin efectos todas aquellas disposiciones que se oponga (sic) al presente Decreto.
 
 P.O. 26 DE MAYO DE 2026.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 500.- SE ADICIONA EL ARTÍCULO 11 QUÁTER A LA LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 3 DE JULIO DE 2026.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 558.- SE REFORMA LA LEY MUNICIPAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de la entrada en vigor de las reformas correspondientes a la Constitución Política del Estado de Aguascalientes que armonicen el régimen de integración de los ayuntamientos y la prohibición de la reelección inmediata, previa publicación en el Periódico Oficial del Estado de Aguascalientes, salvo las disposiciones cuya vigencia o aplicación se encuentre expresamente prevista en los artículos transitorios siguientes.
 
-El presente Decreto entrará en vigor al día siguiente de la entrada en vigor de las reformas correspondientes a la Constitución Política del Estado de Aguascalientes que armonicen el régimen de integración de los ayuntamientos y la prohibición de la reelección inmediata, previa publicación en el Periódico Oficial del Estado de Aguascalientes, salvo las disposiciones cuya vigencia o aplicación se encuentre expresamente prevista en los artículos transitorios siguientes.
+ARTÍCULO SEGUNDO. Las disposiciones relativas a la integración de los ayuntamientos previstas en los artículos 3o. y 17 del presente Decreto serán aplicables a partir del periodo constitucional municipal subsecuente que corresponda, conforme a lo dispuesto en la Constitución Política de los Estados Unidos Mexicanos y la Constitución Política del Estado de Aguascalientes.
 
-**Artículo SEGUNDO.**
+ARTÍCULO TERCERO. Las disposiciones relativas a la prohibición de reelección inmediata previstas en el artículo 18 del presente Decreto serán aplicables a partir del proceso electoral local ordinario correspondiente al año 2030, en términos del Decreto por el que se reforman y adicionan los artículos 55, 59, 82, 115, 116 y 122 de la Constitución Política de los Estados Unidos Mexicanos, publicado en el Diario Oficial de la Federación el 1 de abril de 2025.
 
-Las disposiciones relativas a la integración de los ayuntamientos previstas en los artículos 3o. y 17 del presente Decreto serán aplicables a partir del periodo constitucional municipal subsecuente que corresponda, conforme a lo dispuesto en la Constitución Política de los Estados Unidos Mexicanos y la Constitución Política del Estado de Aguascalientes.
+ARTÍCULO CUARTO. Los Ayuntamientos del Estado deberán adecuar sus disposiciones reglamentarias y administrativas en un plazo no mayor a noventa días naturales contados a partir de la entrada en vigor del presente Decreto.
 
-**Artículo TERCERO.**
-
-Las disposiciones relativas a la prohibición de reelección inmediata previstas en el artículo 18 del presente Decreto serán aplicables a partir del proceso electoral local ordinario correspondiente al año 2030, en términos del Decreto por el que se reforman y adicionan los artículos 55, 59, 82, 115, 116 y 122 de la Constitución Política de los Estados Unidos Mexicanos, publicado en el Diario Oficial de la Federación el 1 de abril de 2025.
-
-**Artículo CUARTO.**
-
-Los Ayuntamientos del Estado deberán adecuar sus disposiciones reglamentarias y administrativas en un plazo no mayor a noventa días naturales contados a partir de la entrada en vigor del presente Decreto.
-
-**Artículo QUINTO.**
-
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+ARTÍCULO QUINTO. Se derogan todas las disposiciones que se opongan al presente Decreto.

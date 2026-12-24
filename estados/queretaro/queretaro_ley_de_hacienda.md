@@ -10,9 +10,22 @@ articles: 234
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=101804&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
-audit: mas_reciente
-audit_date: '2026-12-19'
-audit_note: Incluye una reforma posterior a la que muestra el congreso del estado en su propia versión.
+audit: atrasado
+audit_date: '2026-12-23'
+pending_reforms:
+- published: '2026-12-21'
+  gazette: La Sombra de Arteaga, Periódico Oficial del Estado de Querétaro
+  in_force: '2027-01-01'
+  articles:
+  - '93'
+  - '105'
+  - '125'
+  - '127'
+  - '132'
+  - '144'
+  - '166'
+  - '168'
+  - '171'
 ---
 
 # Ley de Hacienda del Estado de Querétaro

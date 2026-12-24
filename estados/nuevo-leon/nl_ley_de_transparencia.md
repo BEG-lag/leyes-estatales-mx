@@ -7,17 +7,17 @@ jurisdiction: Nuevo León
 published: '2016-07-01'
 last_reform: '2022-04-15'
 articles: 210
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=115455&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/LEY%20DE%20TRANSPARENCIA%20Y%20ACCESO%20A%20LA%20INFORMACION%20PUBLICA%20DEL%20ESTADO%20DE%20NUEVO%20LEON.docx
+publisher: H. Congreso del Estado de Nuevo León
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 audit_note: 'La Ley General de Transparencia y Acceso a la Información Pública (DOF 20-03-2025) cambió las reglas y las autoridades de la materia. No abroga por sí sola esta ley, pero no se encontró que el congreso local la haya armonizado: confirma qué autoridad y qué procedimiento aplican.'
 ---
 
 # Ley de Transparencia y Acceso a la Información Pública del Estado de Nuevo León
 
-### Título PRIMERO · DISPOSICIONES GENERALES
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 #### Capítulo I · Objeto de la Ley
 
@@ -57,11 +57,11 @@ IV. Ajustes Razonables: Modificaciones y adaptaciones necesarias y adecuadas que
 
 V. Áreas: Instancias que cuentan o puedan contar con la información. Tratándose del sector público, serán aquellas que estén previstas en el reglamento interior, estatuto orgánico respectivo o equivalentes;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 VI. Área Metropolitana: La que comprende los municipios de Apodaca, García, General Escobedo, Guadalupe, Juárez, Monterrey, San Pedro Garza García, San Nicolás de los Garza y Santa Catarina, Nuevo León, que integran el área metropolitana de Monterrey.
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 VII. Clasificación: Acto por el cual se determina que la información que posee un sujeto obligado es reservada o confidencial;
 
@@ -69,35 +69,35 @@ VII. Clasificación: Acto por el cual se determina que la información que posee
 
 VIII. Clasificación de la Información: Proceso mediante el cual el sujeto obligado determina que la información que le ha sido solicitada actualiza alguno de los supuestos de reserva y/o confidencialidad. Dicho proceso incluye la revisión y marcado de los documentos y expedientes, así como el señalamiento por escrito del fundamento y los motivos por los cuales la información se encuentra clasificada;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 IX. Comisión: Comisión de Transparencia y Acceso a la Información del Estado de Nuevo León;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 X. Comisionado: Cada uno de los integrantes del pleno de la Comisión;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XI. Comité de Transparencia: Instancia a la que hace referencia el artículo 56 de la presente Ley;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XII. Conjunto de Datos: La serie de datos estructurados, con caracteres reconocibles por computadora y dispositivos electrónicos vinculados entre sí y agrupados dentro de una misma unidad temática y física, de forma que puedan ser procesados apropiadamente por computadora o cualquier otro dispositivo electrónico para obtener información;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XIII. Consejo Nacional: Consejo Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XIV. Cuota: Se refiere al valor diario de la Unidad de Medida y Actualización (UMA);
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XV. Datos: El registro informativo simbólico, cuantitativo o cualitativo, generado u obtenido por los sujetos obligados;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XVI. Datos abiertos: Los datos digitales de carácter público que son accesibles en línea que pueden ser usados, reutilizados y redistribuidos por cualquier interesado y que deben tener las siguientes características:
 
@@ -121,7 +121,7 @@ i) En formatos abiertos: Están disponibles con el conjunto de características 
 
 j) De libre uso: Citan la fuente de origen como único requerimiento para ser utilizados libremente.
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XVII. Datos personales: La información numérica, alfabética, gráfica, fotográfica, acústica o de cualquier otro tipo concerniente a una persona física identificada o identificable, relativa al origen étnico o racial, las características físicas, morales o emocionales, a la vida afectiva y familiar, domicilio particular, número telefónico particular, cuenta personal de correo electrónico, patrimonio personal y familiar, ideología y opiniones políticas, creencias, convicciones religiosas o filosóficas, estados de salud físico o mental, las preferencias sexuales, la huella digital, ácido desoxirribonucleico (ADN), fotografía, número de seguridad social, y toda aquélla que permita la identificación de la misma;
 
@@ -129,15 +129,15 @@ XVII. Datos personales: La información numérica, alfabética, gráfica, fotogr
 
 XVIII. Días: Los días hábiles que serán todos los días del año a excepción de los sábados, los domingos; así como aquellos en los que se suspendan las labores de la Comisión por acuerdo del Pleno o por determinación de otras disposiciones legales;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XIX. Disponibilidad de la información: Principio que constriñe a los sujetos obligados a poner al alcance de los particulares la información;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XX. Documento: Los expedientes, reportes, estudios, actas, resoluciones, oficios, correspondencia, acuerdos, directivas, directrices, circulares, contratos, convenios, instructivos, notas, memorandos, estadísticas o bien, cualquier otro registro que documente el ejercicio de las facultades, funciones y competencias de los sujetos obligados, sus servidores públicos e integrantes, sin importar su fuente o fecha de elaboración. Los documentos podrán estar en cualquier medio, sea escrito, impreso, sonoro, visual, electrónico, informático u holográfico;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XXI. Enlace de información: El servidor público designado expresamente por los titulares de cualquier sujeto obligado, como responsables del trámite de las solicitudes de acceso a la información pública y las relativas a los datos personales y demás facultades que le confiera la presente;
 
@@ -145,93 +145,93 @@ XXI. Enlace de información: El servidor público designado expresamente por los
 
 XXII. Enlace de transparencia: El servidor público designado expresamente por los titulares de cualquier sujeto obligado, para dar cumplimiento a la información derivada de las obligaciones a que se refiere la presente Ley;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XXIII. Estado: El Estado Libre y Soberano de Nuevo León;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XXIV. Expediente: Unidad documental constituida por uno o varios documentos de archivo, ordenados y relacionados por un mismo asunto, actividad o trámite de los sujetos obligados;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XXV. Formatos Abiertos: Conjunto de características técnicas y de presentación de la información que corresponden a la estructura lógica usada para almacenar datos de forma integral y facilitan su procesamiento digital, cuyas especificaciones están disponibles públicamente y que permiten el acceso sin restricción de uso por parte de los usuarios, los cuales deberán ser en formatos que permitan la manipulación de la información con fines de análisis de la misma;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XXVI. Formatos Accesibles: Cualquier manera o forma alternativa que dé acceso a los solicitantes de información, en forma tan viable y cómoda como la de las personas sin discapacidad ni otras dificultades para acceder a cualquier texto impreso y/o cualquier otro formato convencional en el que la información pueda encontrarse;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XXVII. Fuente de acceso público: Aquellos sistemas de datos personales cuya consulta puede ser realizada por cualquier persona, no impedida por una disposición limitativa y sin más exigencia que, en su caso, el pago de una contraprestación económica. No se considerará fuente de acceso público cuando la información contenida en la misma sea obtenida o tenga una procedencia ilícita, conforme a las disposiciones establecidas por la presente Ley y demás normativa aplicable;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XXVIII. Fuente de origen: El sujeto obligado que en el ámbito de su respectiva competencia genere y resguarde los datos;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XXIX. Formatos reutilizables: Archivos electrónicos que contienen información que generen, obtengan, adquieran, transformen o conserven por cualquier título los sujetos obligados, susceptibles de ser utilizados mediante herramientas o aplicaciones libres o propietarias, cuyos datos pueden estar estructurados;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XXX. Indicador de gestión pública: Expresión cuantitativa o cualitativa, correspondiente a un índice, medida, cociente o fórmula, que mide el grado de cumplimiento de los objetivos y metas de los sujetos obligados y de sus programas que impactan de manera directa en la población;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XXXI. Información: Los datos contenidos en los documentos que los sujetos obligados generan, obtienen, adquieren, transforman o conservan por cualquier título o aquella que por disposición legal deban generar;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XXXII. Información clasificada: Aquélla que no es susceptible de acceso público por ser reservada o confidencial;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XXXIII. Información confidencial: Aquélla relativa a particulares que no es accesible a terceros, salvo que medie el consentimiento de su titular o por disposición de una Ley;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XXXIV. Información relevante: La información que demanda el público en general o por grupos específicos, estimada con base en metodologías que se hagan públicas, así como aquélla que dé cuenta de las tareas sustantivas de los sujetos obligados;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XXXV. Información reservada: Aquélla cuyo acceso se encuentre restringido de manera excepcional y temporal por una razón de interés público prevista en una Ley;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XXXVI. Información de interés público: Se refiere a la información que resulta relevante o beneficiosa para la sociedad y no simplemente de interés individual, cuya divulgación resulta útil para que el público comprenda las actividades que llevan a cabo los sujetos obligados;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XXXVII. Instituto: El Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XXXVIII. Ley: La Ley de Transparencia y Acceso a la Información Pública del Estado de Nuevo León;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XXXIX. Ley General: La Ley General de Transparencia y Acceso a la Información Pública;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XL. Metadatos: Los datos estructurados y actualizados que describen el contexto y las características de contenido, captura, procesamiento, calidad, condición, acceso y distribución de un conjunto de datos, que sirven para facilitar su búsqueda, identificación y uso;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XLI. Modalidad: Formato en que será otorgada la información pública que sea requerida, la cual podrá ser por escrito, mediante copias simples o certificadas, correo electrónico, fotografías, cintas de video, dispositivos de archivos electrónicos o magnéticos, registros digitales, sonoros, visuales, holográficos, y en general, todos aquellos medios o soportes derivados de los avances de la ciencia y la tecnología en que obre la información;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XLII. Obligaciones de transparencia: La información que por disposición legal los sujetos obligados deben publicar y actualizar en un portal de internet en los términos y condiciones previstas en esta Ley;
 
-XLIII. (DEROGADA, P.O. 20 DE AGOSTO DE 2021)
+XLIII. Derogada.
 
 *REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XLIV. Plataforma Nacional de Transparencia: Sistema informático que se integrará por sistemas de transparencia, de acceso a la información, y de datos personales a que hace referencia el Título Tercero de la Ley General;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XLV. Principios rectores en materia de derechos humanos:
 
@@ -251,19 +251,19 @@ XLVI. Prueba de daño: Procedimiento para valorar, mediante elementos objetivos 
 
 XLVII. Prueba de interés público: Es el proceso de ponderación entre el beneficio que reporta dar a conocer la información pedida o solicitada contra el daño que su divulgación genera en los derechos de las personas, llevado a cabo por la Comisión;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XLVIII. Quórum: El Pleno de la Comisión requiere de la asistencia de la mitad más uno de sus integrantes para sesionar válidamente y ejercer sus atribuciones, requiriéndose en todo momento la asistencia del Presidente;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XLIX. Recursos públicos: Conjunto de personas, bienes materiales, financieros y técnicos con que cuenta y utiliza cualquier autoridad, entidad, órgano y organismo de los poderes Legislativo, Ejecutivo y Judicial, organismos autónomos, partidos políticos, fideicomisos y fondos públicos, así como de cualquier persona física, moral o sindicato, independientemente de su origen para alcanzar sus objetivos y producir los bienes o servicios que son de su competencia;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 L. Servidores Públicos: Los mencionados en el párrafo primero del artículo 105 de la Constitución Política del Estado Libre y Soberano de Nuevo León;
 
-*REFORMADA [N. DE E. CON SUS INCISOS], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 LI. Sujetos obligados:
 
@@ -289,15 +289,15 @@ j) Cualquier entidad, programa, fondo o fideicomiso sujeto a control presupuesta
 
 k) Cualquier otro órgano o autoridad estatal o municipal.
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 LII. Transparencia proactiva: Conjunto de actividades e iniciativas que promueven la reutilización de la información relevante por parte de la sociedad, publicada en un esfuerzo que va más allá de las obligaciones establecidas en las leyes;
 
-*ADICIONADA [N. DE E. REFORMADA], P.O. 20 DE AGOSTO DE 2021*
+*ADICIONADA, P.O. 20 DE AGOSTO DE 2021*
 
-LIII. Unidad de Transparencia: Es la encargada de recabar y difundir información relativa a las obligaciones de transparencia, recibir y dar trámite (sic) las solicitudes de acceso a la información; así como proponer e implementar acciones conjuntas para asegurar una mayor eficiencia en los procesos de transparencia y protección de datos personales al interior de la Comisión de acuerdo a lo establecido en el artículo 58 de esta Ley.
+LIII. Unidad de Transparencia: Es la encargada de recabar y difundir información relativa a las obligaciones de transparencia, recibir y dar trámite las solicitudes de acceso a la información; así como proponer e implementar acciones conjuntas para asegurar una mayor eficiencia en los procesos de transparencia y protección de datos personales al interior de la Comisión de acuerdo a lo establecido en el artículo 58 de esta Ley.
 
-*ADICIONADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*ADICIONADA, P.O. 20 DE AGOSTO DE 2021*
 
 LIV. Versión Pública: Documento o Expediente en el que se da acceso a información, eliminando u omitiendo las partes o secciones clasificadas.
 
@@ -457,7 +457,7 @@ XII. Difundir proactivamente información de interés público;
 
 XIII. Dar atención a las recomendaciones de la Comisión;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XIV. Dar aviso a la Comisión con la documentación correspondiente, en un plazo de hasta quince días, de la creación o la extinción del sujeto obligado;
 
@@ -465,7 +465,7 @@ XIV. Dar aviso a la Comisión con la documentación correspondiente, en un plazo
 
 XV. Señalar a la Comisión el domicilio y dirección de correo electrónico para oír y recibir notificaciones, así mismo, dar aviso en caso de variación de domicilio o correo electrónico para los efectos antes señalados; y
 
-*ADICIONADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*ADICIONADA, P.O. 20 DE AGOSTO DE 2021*
 
 XVI. Las demás que resulten de la normatividad aplicable.
 
@@ -477,9 +477,11 @@ Los sujetos obligados serán los responsables del cumplimiento de las obligacion
 
 Los fideicomisos y fondos públicos, considerados entidades paraestatales deberán dar cumplimiento a las obligaciones establecidas en las leyes a que se refiere el artículo anterior por sí mismos, a través de sus propias áreas, unidades de transparencia y comités de transparencia. En el caso de los fideicomisos y fondos públicos que no cuenten con estructura orgánica y, por lo tanto, no sean considerados una entidad paraestatal, así como de los mandatos públicos y demás contratos análogos, cumplirán con las obligaciones de esta Ley a través de la unidad administrativa responsable de coordinar su operación.
 
-### Título SEGUNDO · SISTEMAS DE TRANSPARENCIA, ACCESO A LA INFORMACION Y PROTECCION DE DATOS PERSONALES
+### TÍTULO SEGUNDO · SISTEMAS DE TRANSPARENCIA, ACCESO A LA INFORMACION Y PROTECCION DE DATOS PERSONALES
 
 #### Capítulo I · Sistema Estatal
+
+*DEROGADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 20 DE AGOSTO DE 2021*
 
 ###### Artículo 27.
 
@@ -531,7 +533,7 @@ Los fideicomisos y fondos públicos, considerados entidades paraestatales deber�
 
 La Comisión de Transparencia y Acceso a la Información es un órgano autónomo, especializado, independiente, imparcial y colegiado, con personalidad jurídica y patrimonio propio, con plena autonomía técnica, de gestión, capacidad para decidir sobre el ejercicio de su presupuesto y determinar su organización interna, responsable de garantizar, en el ámbito de su competencia, el ejercicio de los derechos de acceso a la información y la protección de datos personales, conforme a los principios y bases establecidos por el artículo 6° de la Constitución Política de los Estados Unidos Mexicanos, el artículo 6° de la Constitución Política del Estado Libre y Soberano de Nuevo León, así como por lo previsto en las demás disposiciones aplicables.
 
-*ADICIONADO [N. DE E. CON SUS FRACCIONES E INCISOS], P.O. 20 DE AGOSTO DE 2021*
+*ADICIONADO SEGUNDO PÁRRAFO, P.O. 20 DE AGOSTO DE 2021*
 
 La Comisión elaborará el Programa de la Cultura de Transparencia y de Protección de Datos Personales, conforme a las bases siguientes:
 
@@ -619,7 +621,7 @@ VIII. No haber sido postulado como candidato para algún cargo de elección popu
 
 ###### Artículo 46.
 
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2016*
+*REFORMADO, P.O. 05 DE DICIEMBRE DE 2016*
 
 Los Comisionados, previa convocatoria pública, serán designados por el Congreso del Estado en sesión pública, mediante el voto de las dos terceras partes de sus integrantes, de no alcanzarse dicha votación, se procederá a la designación mediante insaculación.
 
@@ -631,7 +633,7 @@ La Comisión de Gobernación y Organización Interna de los Poderes, será la en
 
 Los Candidatos deben ser entrevistados por parte de la Comisión de Gobernación y Organización Interna de los Poderes.
 
-Una vez revisadas (sic) los requisitos y llevado a cabo las entrevistas, la Comisión de Gobernación y Organización Interna de los Poderes, hará una propuesta de candidatos finalistas para ser elegidos por el Pleno como Comisionados. El dictamen de la Comisión dictaminadora, contendrá una lista de finalistas, sobre la cual se deberá basar el Pleno del Congreso del Estado, para elegir a cada Comisionado.
+Una vez revisadas los requisitos y llevado a cabo las entrevistas, la Comisión de Gobernación y Organización Interna de los Poderes, hará una propuesta de candidatos finalistas para ser elegidos por el Pleno como Comisionados. El dictamen de la Comisión dictaminadora, contendrá una lista de finalistas, sobre la cual se deberá basar el Pleno del Congreso del Estado, para elegir a cada Comisionado.
 
 ###### Artículo 48.
 
@@ -675,15 +677,15 @@ II. La estructura orgánica que acuerde el Pleno y se establezca en el reglament
 
 ###### Artículo 53.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE AGOSTO DE 2021*
+*REFORMADO, P.O. 20 DE AGOSTO DE 2021*
 
 Las sesiones del Pleno serán ordinarias y extraordinarias y se desarrollarán de manera pública. Las sesiones se llevarán a cabo en el recinto oficial de la Comisión, salvo que por causas de fuerza mayor o caso fortuito no fuera posible celebrarlas en ese local, o que el Pleno estime pertinente cambiar de sede. En estos casos, en la convocatoria se señalará el lugar en que tendrá verificativo.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADO, P.O. 20 DE AGOSTO DE 2021*
 
 Cuando exista declaratoria de emergencia de protección civil o sanitaria emitida por autoridad competente en términos de la legislación aplicable, o en otros casos en los cuales, de manera excepcional y justificada, la realización de sesiones presenciales no fuera posible, éstas se podrán celebrar de manera virtual o a distancia durante el período de duración de las medidas, utilizando para ello herramientas tecnológicas, debiéndose cumplir los requisitos y formalidades establecidas en esta Ley y las demás disposiciones legales aplicables.
 
-*ADICIONADO [N. DE E. REUBICADO], P.O. 20 DE AGOSTO DE 2021*
+*ADICIONADO, P.O. 20 DE AGOSTO DE 2021*
 
 En las sesiones se tratarán primordialmente los asuntos relacionados con el recurso de revisión y demás procedimientos previstos en esta Ley. Las ordinarias se celebrarán una vez por semana, previa convocatoria con 48 horas de anticipación; y las extraordinarias se celebrarán en cualquier momento y se convocarán con al menos 24 horas de anticipación.
 
@@ -787,9 +789,9 @@ XLIV. Fomentar, en el ejercicio de sus atribuciones y para el cumplimiento de lo
 
 *REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
-XLV. Elaborar y presentar públicamente ante el Congreso del Estado, dentro de la segunda quincena del mes de enero, un informe anual de actividades y de la evaluación general en materia de acceso a la información pública y en (sic) protección de datos personales en el Estado, así como del ejercicio de su actuación;
+XLV. Elaborar y presentar públicamente ante el Congreso del Estado, dentro de la segunda quincena del mes de enero, un informe anual de actividades y de la evaluación general en materia de acceso a la información pública y en protección de datos personales en el Estado, así como del ejercicio de su actuación;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XLVI. Aprobar los informes de avances de gestión financiera trimestrales, así como la cuenta pública anual;
 
@@ -797,7 +799,7 @@ XLVI. Aprobar los informes de avances de gestión financiera trimestrales, así 
 
 XLVII. La Comisión certificará a los sujetos obligados, organizaciones o asociaciones de la sociedad, así como personas en general, que ofrezcan, en forma interdisciplinaria y profesional, cursos o talleres en materia de acceso a la información pública y protección de datos personales, la Comisión para llevar a cabo esta certificación podrá celebrar convenios de colaboración con otros organismos garantes, esto de acuerdo a lo que se establezca en la normatividad y/o lineamientos que se emitan al respecto; y
 
-*ADICIONADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*ADICIONADA, P.O. 20 DE AGOSTO DE 2021*
 
 XLVIII. Las demás que les confieran esta Ley y otras disposiciones aplicables.
 
@@ -807,21 +809,31 @@ El Presidente de la Comisión tendrá las siguientes facultades:
 
 I. Representar legalmente a la Comisión con facultades de mandatario para actos de administración, pleitos y cobranzas, así como otorgar y sustituir poderes generales y especiales para estos actos, de conformidad con las disposiciones jurídicas aplicables y previa autorización del Pleno;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 23 DE ENERO DE 2019*
+*REFORMADA, P.O. 23 DE ENERO 2019*
 
 II. Participar como integrante del Comité Coordinador del Sistema Estatal Anticorrupción;
 
+*REFORMADA, P.O. 23 DE ENERO 2019*
+
 III. Vigilar el correcto desempeño de las actividades de la Comisión;
+
+*REFORMADA, P.O. 23 DE ENERO 2019*
 
 IV. Convocar a sesiones al Pleno y conducir las mismas, en los términos del reglamento respectivo;
 
+*REFORMADA, P.O. 23 DE ENERO 2019*
+
 V. Cumplir y hacer cumplir los acuerdos adoptados por el Pleno;
+
+*REFORMADA, P.O. 23 DE ENERO 2019*
 
 VI. Emitir los acuerdos necesarios para el cumplimiento de sus funciones;
 
+*REFORMADA, P.O. 23 DE ENERO 2019*
+
 VII. Ejercer, por sí, o a través, de los órganos designados en el reglamento interior, el presupuesto de egresos de la Comisión, bajo la supervisión del Pleno; y
 
-*ADICIONADA [N. DE E. REUBICADA], P.O. 23 DE ENERO DE 2019*
+(ADCIONADA, P.O. 23 DE ENERO 2019)
 
 VIII. Las demás que le confiera esta Ley y su reglamento interior.
 
@@ -891,11 +903,11 @@ X. Fomentar la transparencia y accesibilidad al interior del sujeto obligado;
 
 XI. Hacer del conocimiento de la instancia competente la probable responsabilidad por el incumplimiento de las obligaciones previstas en la presente Ley y en las demás disposiciones aplicables;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 20 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
 XII. Comparecer en representación legal del sujeto obligado dentro de los procedimientos que se estén sustanciando ante la Comisión, dándoles el seguimiento que corresponde; y
 
-*ADICIONADA [N. DE E. REUBICADA], P.O. 20 DE AGOSTO DE 2021*
+*ADICIONADA, P.O. 20 DE AGOSTO DE 2021*
 
 XIII. Las demás que se desprendan de la normatividad aplicable.
 
@@ -911,7 +923,7 @@ Cuando persista la negativa de colaboración, la Unidad de Transparencia lo har�
 
 Sin perjuicio de lo establecido en el artículo 58 cada sujeto obligado en el ámbito de su competencia podrá determinar la forma de organización y funcionamiento, con la naturaleza jurídica que sea más adecuada, para la consecución de sus funciones y el cumplimiento de las obligaciones derivadas de la presente Ley.
 
-*ADICIONADO, P.O. 20 DE AGOSTO DE 2021*
+*ADICIONADO SEGUNDO PÁRRAFO, P.O. 20 DE AGOSTO DE 2021*
 
 Cada sujeto obligado procurará que las personas designadas como responsables de la Unidad de Transparencia estén certificadas y tengan preferentemente un nivel directivo o equivalente y cuenten con conocimientos y experiencia afines en materia de acceso a la información pública y protección de datos personales.
 
@@ -957,9 +969,11 @@ VI. Opinar sobre la adopción de criterios generales en materia sustantiva; y
 
 VII. Analizar y proponer la ejecución de programas, proyectos y acciones relacionadas con la materia de transparencia y acceso a la información y su accesibilidad.
 
-### Título TERCERO · PLATAFORMA DE TRANSPARENCIA
+### TÍTULO TERCERO · PLATAFORMA DE TRANSPARENCIA
 
 #### Capítulo Único · De la Plataforma de Transparencia
+
+*DEROGADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 20 DE AGOSTO DE 2021*
 
 ###### Artículo 64.
 
@@ -977,7 +991,7 @@ VII. Analizar y proponer la ejecución de programas, proyectos y acciones relaci
 
 (DEROGADO, P.O. 20 DE AGOSTO DE 2021)
 
-### Título CUARTO · CULTURA DE TRANSPARENCIA Y APERTURA GUBERNAMENTAL
+### TÍTULO CUARTO · CULTURA DE TRANSPARENCIA Y APERTURA GUBERNAMENTAL
 
 #### Capítulo I · De la promoción de la transparencia, el derecho de acceso a la información y protección de datos personales
 
@@ -985,7 +999,7 @@ VII. Analizar y proponer la ejecución de programas, proyectos y acciones relaci
 
 *REFORMADO, P.O. 20 DE AGOSTO DE 2021*
 
-Los sujetos obligados deberán cooperar con la Comisión para capacitar y actualizar, de forma permanente, a todos sus Servidores Públicos en materia del derecho de acceso a la información y protección de datos personales, a través de los medios que se considere pertinente (sic).
+Los sujetos obligados deberán cooperar con la Comisión para capacitar y actualizar, de forma permanente, a todos sus Servidores Públicos en materia del derecho de acceso a la información y protección de datos personales, a través de los medios que se considere pertinente.
 
 Con el objeto de crear una cultura de la transparencia, acceso a la información y protección de datos personales entre los habitantes del Estado de Nuevo León, la Comisión deberá promover, en colaboración con instituciones educativas y culturales del sector público o privado, actividades, mesas de trabajo, exposiciones y concursos relativos a la transparencia y acceso a la información y protección de datos personales.
 
@@ -1039,19 +1053,19 @@ II. Armonizar el acceso a la información por sectores;
 
 *REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
-III. Facilitar el ejercicio del derecho de acceso a la información a las personas;
+III.- Facilitar el ejercicio del derecho de acceso a la información a las personas;
 
 *REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
-IV. Procurar la accesibilidad de la información;
+IV.- Procurar la accesibilidad de la información;
 
 *ADICIONADA, P.O. 20 DE AGOSTO DE 2021*
 
-V. Fomentar la protección de datos personales; y
+V.- Fomentar la protección de datos personales; y
 
 *ADICIONADA, P.O. 20 DE AGOSTO DE 2021*
 
-VI. Llevar a cabo la capacitación permanente de los titulares de la Unidad de Transparencia y personal adscrito a la misma, en las materias de transparencia, protección de datos personales, archivo, gobierno abierto, datos abiertos y sus formatos.
+VI.- Llevar a cabo la capacitación permanente de los titulares de la Unidad de Transparencia y personal adscrito a la misma, en las materias de transparencia, protección de datos personales, archivo, gobierno abierto, datos abiertos y sus formatos.
 
 #### Capítulo II · De la Transparencia Proactiva
 
@@ -1085,7 +1099,11 @@ La Comisión coordinará las estrategias de medición y evaluación de resultado
 
 La Comisión podrá concertar con personas privadas o sectores de la sociedad, su inclusión en la política de transparencia proactiva, cuando sus actividades o productos puedan resultar de interés público o relevancia social.
 
-#### Capítulo II Bis · Del Gobierno Abierto
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 27 DE DICIEMBRE DE 2021*
+
+Capítulo ll Bis
+
+Del Gobierno Abierto
 
 ###### Artículo 76 Bis.
 
@@ -1137,7 +1155,7 @@ Las Unidades Administrativas de cada uno de los sujetos obligados encargados de 
 
 Lo anterior no implica la transferencia o duplicidad de los conjuntos de datos almacenados en los archivos o servidores de las fuentes de origen.
 
-### Título QUINTO · OBLIGACIONES DE TRANSPARENCIA
+### TÍTULO QUINTO · OBLIGACIONES DE TRANSPARENCIA
 
 #### Capítulo I · De las disposiciones generales
 
@@ -1153,7 +1171,7 @@ Estos lineamientos contemplarán la homologación en la presentación de la info
 
 ###### Artículo 85.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE AGOSTO DE 2021*
+*REFORMADO, P.O. 20 DE AGOSTO DE 2021*
 
 La información correspondiente a las obligaciones de transparencia de la presente Ley, deberá de publicarse y actualizarse durante los siguientes treinta días naturales a partir de la fecha en que se generó la misma o a más tardar a los treinta días naturales posteriores de la conclusión del periodo que informa, lo que sea menor, señalando la fecha de su actualización.
 
@@ -1177,7 +1195,7 @@ La información de obligaciones de transparencia deberá publicarse con perspect
 
 ###### Artículo 88.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE AGOSTO DE 2021*
+*REFORMADO, P.O. 20 DE AGOSTO DE 2021*
 
 La Comisión y los sujetos obligados promoverán la implementación de ajustes razonables y de medidas de inclusión social, a través de la suscripción de acuerdos con instituciones públicas especializadas, para llevar a cabo la transcripción en braille o en general con la generación de cualquier formato que permita garantizar a las personas el derecho humano de acceso a la información y protección de datos personales.
 
@@ -1241,33 +1259,33 @@ IV. Las metas y objetivos de las Áreas de conformidad con sus programas operati
 
 V. Los indicadores relacionados con temas de interés público o trascendencia social que conforme a sus funciones, deban establecer;
 
-(F. DE E., P.O. 2 DE NOVIEMBRE DE 2016)
+(F. DE E. P.O. 02 DE NOVIEMBRE DE 2016)
 
 VI. Los indicadores que permitan rendir cuenta de sus objetivos y resultados;
 
-(F. DE E., P.O. 2 DE NOVIEMBRE DE 2016)
+(F. DE E. P.O. 02 DE NOVIEMBRE DE 2016)
 
 VII. Los indicadores estratégicos y de gestión, así como los resultados obtenidos en las evaluaciones del desempeño que se realicen a través de la verificación del grado de cumplimiento de sus objetivos y metas;
 
-VIII. El directorio de todos los Servidores Públicos, a partir del nivel de jefe de departamento o su equivalente, o de menor nivel, cuando se brinde atención al público; manejen o apliquen recursos públicos; realicen actos de autoridad o presten servicios profesionales bajo el régimen de confianza u honorarios y personal de base. El directorio deberá incluir, al menos el nombre, cargo o nombramiento asignado, nivel del puesto en la estructura orgánica, fecha de alta en el cargo, número telefónico, domicilio para recibir correspondencia y dirección de correo electrónico oficiales;
+VIII.- El directorio de todos los Servidores Públicos, a partir del nivel de jefe de departamento o su equivalente, o de menor nivel, cuando se brinde atención al público; manejen o apliquen recursos públicos; realicen actos de autoridad o presten servicios profesionales bajo el régimen de confianza u honorarios y personal de base. El directorio deberá incluir, al menos el nombre, cargo o nombramiento asignado, nivel del puesto en la estructura orgánica, fecha de alta en el cargo, número telefónico, domicilio para recibir correspondencia y dirección de correo electrónico oficiales;
 
-IX. La remuneración bruta y neta de todos los Servidores Públicos de base o de confianza, de todas las percepciones, incluyendo sueldos, prestaciones, gratificaciones, primas, comisiones, dietas, bonos, estímulos, ingresos y sistemas de compensación, señalando la periodicidad de dicha remuneración, dicha información deberá vincularse con el nombre completo del servidor público, cargo y nivel de puesto;
+IX.- La remuneración bruta y neta de todos los Servidores Públicos de base o de confianza, de todas las percepciones, incluyendo sueldos, prestaciones, gratificaciones, primas, comisiones, dietas, bonos, estímulos, ingresos y sistemas de compensación, señalando la periodicidad de dicha remuneración, dicha información deberá vincularse con el nombre completo del servidor público, cargo y nivel de puesto;
 
-X. Los gastos de representación y viáticos, así como el objeto e informe de comisión correspondiente, donde se vinculen estos gastos mensuales al servidor público que los ejecutó con motivo de su encargo o comisión;
+X.- Los gastos de representación y viáticos, así como el objeto e informe de comisión correspondiente, donde se vinculen estos gastos mensuales al servidor público que los ejecutó con motivo de su encargo o comisión;
 
-XI. El número total de las plazas y del personal de base y confianza, especificando el total de las vacantes, por nivel de puesto, para cada unidad administrativa;
+XI.- El número total de las plazas y del personal de base y confianza, especificando el total de las vacantes, por nivel de puesto, para cada unidad administrativa;
 
 *REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
-XII. Las contrataciones de servicios profesionales por honorarios, señalando los nombres de los prestadores de servicios, los servicios contratados, el monto de los honorarios y el periodo de contratación, así como la relación analítica mensual de pagos hechos a contratistas, proveedores, representaciones, (sic) asesorías;
+XII.- Las contrataciones de servicios profesionales por honorarios, señalando los nombres de los prestadores de servicios, los servicios contratados, el monto de los honorarios y el periodo de contratación, así como la relación analítica mensual de pagos hechos a contratistas, proveedores, representaciones, asesorías;
 
-XIII. La información en versión pública de las declaraciones patrimoniales de los Servidores Públicos que así lo determinen, en los sistemas habilitados para ello, de acuerdo a la normatividad aplicable;
+XIII.- La información en versión pública de las declaraciones patrimoniales de los Servidores Públicos que así lo determinen, en los sistemas habilitados para ello, de acuerdo a la normatividad aplicable;
 
-XIV. El domicilio de la Unidad de Transparencia, además de la dirección electrónica donde podrán recibirse las solicitudes para obtener la información;
+XIV.- El domicilio de la Unidad de Transparencia, además de la dirección electrónica donde podrán recibirse las solicitudes para obtener la información;
 
-XV. Las convocatorias a concursos para ocupar cargos públicos y los resultados de los mismos;
+XV.- Las convocatorias a concursos para ocupar cargos públicos y los resultados de los mismos;
 
-XVI. La información de los programas de subsidios, estímulos y apoyos, en el que se deberá informar respecto de los programas de transferencia, de servicios, de infraestructura social y de subsidio, en los que se deberá contener lo siguiente:
+XVI.- La información de los programas de subsidios, estímulos y apoyos, en el que se deberá informar respecto de los programas de transferencia, de servicios, de infraestructura social y de subsidio, en los que se deberá contener lo siguiente:
 
 a) Área;
 
@@ -1303,21 +1321,21 @@ o) Informes periódicos sobre la ejecución y los resultados de las evaluaciones
 
 p) Padrón de beneficiarios mismo que deberá contener los siguientes datos: nombre de la persona física o denominación social de las personas morales beneficiarias, el monto, recurso, beneficio o apoyo otorgado para cada una de ellas, unidad territorial, en su caso, edad y sexo;
 
-XVII. Las condiciones generales de trabajo, contratos o convenios que regulen las relaciones laborales del personal de base o de confianza, así como los recursos públicos económicos, en especie o donativos, que sean entregados a los sindicatos y ejerzan como recursos públicos;
+XVII.- Las condiciones generales de trabajo, contratos o convenios que regulen las relaciones laborales del personal de base o de confianza, así como los recursos públicos económicos, en especie o donativos, que sean entregados a los sindicatos y ejerzan como recursos públicos;
 
-XVIII. La información curricular, desde el nivel de jefe de departamento o equivalente, hasta el titular del sujeto obligado, así como, en su caso, las sanciones administrativas de que haya sido objeto;
+XVIII.- La información curricular, desde el nivel de jefe de departamento o equivalente, hasta el titular del sujeto obligado, así como, en su caso, las sanciones administrativas de que haya sido objeto;
 
-XIX. El listado de Servidores Públicos con sanciones administrativas definitivas, especificando la causa de sanción y la disposición;
+XIX.- El listado de Servidores Públicos con sanciones administrativas definitivas, especificando la causa de sanción y la disposición;
 
-XX. Los servicios que ofrecen señalando los requisitos para acceder a ellos;
+XX.- Los servicios que ofrecen señalando los requisitos para acceder a ellos;
 
-XXI. Los trámites, con sus requisitos, formatos, plazos y costos que ofrecen;
+XXI.- Los trámites, con sus requisitos, formatos, plazos y costos que ofrecen;
 
 *REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
-XXII. La información financiera sobre el presupuesto asignado, así como los informes del ejercicio trimestral del gasto, en términos de la Ley General de Contabilidad Gubernamental y demás normatividad aplicable, esto para al menos los últimos 6 ejercicios fiscales;
+XXII.- La información financiera sobre el presupuesto asignado, así como los informes del ejercicio trimestral del gasto, en términos de la Ley General de Contabilidad Gubernamental y demás normatividad aplicable, esto para al menos los últimos 6 ejercicios fiscales;
 
-XXIII. La información relativa a la deuda pública, en términos de la normatividad aplicable la cual deberá contener por lo menos, lo siguiente:
+XXIII.- La información relativa a la deuda pública, en términos de la normatividad aplicable la cual deberá contener por lo menos, lo siguiente:
 
 a) Financiamiento adquirido con la Banca Comercial o de Desarrollo:
 
@@ -1357,17 +1375,17 @@ b) Deuda con Proveedores y Contratistas, incluida la adquirida a través de Cade
 
 c) Pasivos Contingentes, señalando al menos el monto y el concepto que lo origina;
 
-XXIV. Los montos destinados a gastos relativos a comunicación social y publicidad oficial desglosada por tipo de medio, proveedores, número de contrato y concepto o campaña, indicando en su caso el periodo y la pauta contratada;
+XXIV.- Los montos destinados a gastos relativos a comunicación social y publicidad oficial desglosada por tipo de medio, proveedores, número de contrato y concepto o campaña, indicando en su caso el periodo y la pauta contratada;
 
-XXV. Los informes de resultados de las auditorías al ejercicio presupuestal de cada sujeto obligado que se realicen y, en su caso, las aclaraciones que correspondan;
+XXV.- Los informes de resultados de las auditorías al ejercicio presupuestal de cada sujeto obligado que se realicen y, en su caso, las aclaraciones que correspondan;
 
-XXVI. El resultado de la dictaminación de los estados financieros;
+XXVI.- El resultado de la dictaminación de los estados financieros;
 
-XXVII. Los montos, criterios, convocatorias y listado de personas físicas o morales a quienes, por cualquier motivo, se les asigne o permita usar recursos públicos o, en los términos de las disposiciones aplicables, realicen actos de autoridad. Asimismo, los informes que dichas personas les entreguen sobre el uso y destino de dichos recursos;
+XXVII.- Los montos, criterios, convocatorias y listado de personas físicas o morales a quienes, por cualquier motivo, se les asigne o permita usar recursos públicos o, en los términos de las disposiciones aplicables, realicen actos de autoridad. Asimismo, los informes que dichas personas les entreguen sobre el uso y destino de dichos recursos;
 
-XXVIII. Las concesiones, contratos, convenios, permisos, licencias o autorizaciones otorgados, especificando los titulares de aquéllos, debiendo publicarse su objeto, nombre o razón social del titular, vigencia, tipo, términos, condiciones, monto y modificaciones, así como si el procedimiento involucra el aprovechamiento de bienes, servicios y/o recursos públicos;
+XXVIII.- Las concesiones, contratos, convenios, permisos, licencias o autorizaciones otorgados, especificando los titulares de aquéllos, debiendo publicarse su objeto, nombre o razón social del titular, vigencia, tipo, términos, condiciones, monto y modificaciones, así como si el procedimiento involucra el aprovechamiento de bienes, servicios y/o recursos públicos;
 
-XXIX. La información sobre los resultados sobre procedimientos de adjudicación directa, invitación restringida y licitación de cualquier naturaleza, incluyendo la Versión Pública del Expediente respectivo y de los contratos celebrados, que deberá contener, por lo menos, lo siguiente:
+XXIX.- La información sobre los resultados sobre procedimientos de adjudicación directa, invitación restringida y licitación de cualquier naturaleza, incluyendo la Versión Pública del Expediente respectivo y de los contratos celebrados, que deberá contener, por lo menos, lo siguiente:
 
 a) De licitaciones públicas o procedimientos de invitación restringida:
 
@@ -1389,23 +1407,23 @@ a) De licitaciones públicas o procedimientos de invitación restringida:
 
 9\. La partida presupuestal, de conformidad con el clasificador por objeto del gasto, en el caso de ser aplicable;
 
-(F. DE E., P.O. 2 DE NOVIEMBRE DE 2016)
+(F. DE E. P.O. 02 DE NOVIEMBRE DE 2016)
 
 10\. Origen de los recursos especificando si son federales, estatales o municipales, así como el tipo de fondo de participación o aportación respectiva;
 
-(F. DE E., P.O. 2 DE NOVIEMBRE DE 2016)
+(F. DE E. P.O. 02 DE NOVIEMBRE DE 2016)
 
 11\. Los convenios modificatorios que, en su caso, sean firmados, precisando el objeto y la fecha de celebración;
 
-(F. DE E., P.O. 2 DE NOVIEMBRE DE 2016)
+(F. DE E. P.O. 02 DE NOVIEMBRE DE 2016)
 
 12\. Los informes de avance físico y financiero sobre las obras o servicios contratados;
 
-(F. DE E., P.O. 2 DE NOVIEMBRE DE 2016)
+(F. DE E. P.O. 02 DE NOVIEMBRE DE 2016)
 
 13\. El convenio de terminación; y
 
-(F. DE E., P.O. 2 DE NOVIEMBRE DE 2016)
+(F. DE E. P.O. 02 DE NOVIEMBRE DE 2016)
 
 14\. El finiquito;
 
@@ -1433,57 +1451,57 @@ b) De las adjudicaciones directas:
 
 11\. El finiquito;
 
-XXX. Los informes que por disposición legal generen los sujetos obligados;
+XXX.- Los informes que por disposición legal generen los sujetos obligados;
 
-XXXI. Las estadísticas que generen en cumplimiento de sus facultades, competencias o funciones con la mayor desagregación posible;
+XXXI.- Las estadísticas que generen en cumplimiento de sus facultades, competencias o funciones con la mayor desagregación posible;
 
-XXXII. Informe de avances programáticos o presupuestales, balances generales y su estado financiero;
+XXXII.- Informe de avances programáticos o presupuestales, balances generales y su estado financiero;
 
-XXXIII. Padrón de proveedores y contratistas;
+XXXIII.- Padrón de proveedores y contratistas;
 
-XXXIV. Los convenios de coordinación con la Federación, Estados, Municipios, y de concertación con los sectores social y privado;
+XXXIV.- Los convenios de coordinación con la Federación, Estados, Municipios, y de concertación con los sectores social y privado;
 
-XXXV. El inventario de bienes muebles e inmuebles en posesión y propiedad;
+XXXV.- El inventario de bienes muebles e inmuebles en posesión y propiedad;
 
-XXXVI. Las recomendaciones emitidas por los órganos públicos del Estado mexicano u organismos internacionales garantes de los derechos humanos, así como las acciones que han llevado a cabo para su atención;
+XXXVI.- Las recomendaciones emitidas por los órganos públicos del Estado mexicano u organismos internacionales garantes de los derechos humanos, así como las acciones que han llevado a cabo para su atención;
 
-XXXVII. Las resoluciones y laudos que se emitan en procesos o procedimientos seguidos en forma de juicio;
+XXXVII.- Las resoluciones y laudos que se emitan en procesos o procedimientos seguidos en forma de juicio;
 
-XXXVIII. Los mecanismos de participación ciudadana;
+XXXVIII.- Los mecanismos de participación ciudadana;
 
-XXXIX. Los programas que ofrecen, incluyendo información sobre la población, objetivo y destino, así como los trámites, tiempos de respuesta, requisitos y formatos para acceder a los mismos;
+XXXIX.- Los programas que ofrecen, incluyendo información sobre la población, objetivo y destino, así como los trámites, tiempos de respuesta, requisitos y formatos para acceder a los mismos;
 
-XL. Las actas y resoluciones del Comité de Transparencia de los sujetos obligados;
+XL.- Las actas y resoluciones del Comité de Transparencia de los sujetos obligados;
 
-XLI. Todas las evaluaciones y encuestas que hagan los sujetos obligados a programas financiados con recursos públicos;
+XLI.- Todas las evaluaciones y encuestas que hagan los sujetos obligados a programas financiados con recursos públicos;
 
-XLII. Los estudios financiados con recursos públicos;
+XLII.- Los estudios financiados con recursos públicos;
 
-XLIII. El listado de jubilados y pensionados y el monto que reciben;
+XLIII.- El listado de jubilados y pensionados y el monto que reciben;
 
-XLIV. Los ingresos recibidos por cualquier concepto señalando el nombre de los responsables de recibirlos, administrarlos y ejercerlos, así como su destino, indicando el destino de cada uno de ellos;
+XLIV.- Los ingresos recibidos por cualquier concepto señalando el nombre de los responsables de recibirlos, administrarlos y ejercerlos, así como su destino, indicando el destino de cada uno de ellos;
 
-XLV. Donaciones hechas a terceros en dinero o en especie, efectuada y recibida, precisando el donante y destinatario;
+XLV.- Donaciones hechas a terceros en dinero o en especie, efectuada y recibida, precisando el donante y destinatario;
 
-XLVI. El catálogo de disposición y guía de archivo documental;
+XLVI.- El catálogo de disposición y guía de archivo documental;
 
-XLVII. Las actas de sesiones ordinarias y extraordinarias públicas y privadas, así como las opiniones y recomendaciones que emitan, en su caso, los consejos consultivos las cuales deberán estar a más tardar 30 días después de celebrarse la reunión en que se aprueben las mismas;
+XLVII.- Las actas de sesiones ordinarias y extraordinarias públicas y privadas, así como las opiniones y recomendaciones que emitan, en su caso, los consejos consultivos las cuales deberán estar a más tardar 30 días después de celebrarse la reunión en que se aprueben las mismas;
 
-XLVIII. Los contratos de asociación público privada, de forma integral;
+XLVIII.- Los contratos de asociación público privada, de forma integral;
 
-XLIX. Una relación de los servidores públicos comisionados por cualquier causa, incluso de carácter sindical, indicando el objeto, lugar y duración de la Comisión;
+XLIX.- Una relación de los servidores públicos comisionados por cualquier causa, incluso de carácter sindical, indicando el objeto, lugar y duración de la Comisión;
 
-L. Un listado de los programas de capacitación, el número de servidores públicos capacitados así como las evaluaciones de los mismos;
+L.- Un listado de los programas de capacitación, el número de servidores públicos capacitados así como las evaluaciones de los mismos;
 
-LI. Los resultados de las evaluaciones de desempeño de los servidores públicos, de acuerdo con la normatividad aplicable;
+LI.- Los resultados de las evaluaciones de desempeño de los servidores públicos, de acuerdo con la normatividad aplicable;
 
-*REFORMADA, P.O. 9 DE DICIEMBRE DE 2020*
+*REFORMADA, P.O. 09 DE DICIEMBRE DE 2020*
 
-LII. El listado de las acciones de inconstitucionalidad y controversias constitucionales de las que sean parte, y las resoluciones que se emitan;
+LII.- El listado de las acciones de inconstitucionalidad y controversias constitucionales de las que sean parte, y las resoluciones que se emitan;
 
-*REFORMADA [N. DE E. CON SUS INCISOS], P.O. 6 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 06 DE AGOSTO DE 2021*
 
-LIII. La información relativa al objeto, aplicación, erogación, destino, justificación, reglas de operación, de los fondos públicos especiales creados y autorizados por el Congreso del Estado, para atender casos de fuerza mayor, desastres naturales, contingencias, declaración de emergencias sanitarias, o cualquier otra situación especial, con cargo a recursos asignados al Ejecutivo del Estado en la Ley de Egresos del Estado correspondiente. La información de dichos fondos ejercidos por el Ejecutivo del Estado, deberá presentarse en un micrositio en su portal de internet, en un plazo no mayor a quince días naturales y contendrá de manera específica, por lo menos:
+LIII.- La información relativa al objeto, aplicación, erogación, destino, justificación, reglas de operación, de los fondos públicos especiales creados y autorizados por el Congreso del Estado, para atender casos de fuerza mayor, desastres naturales, contingencias, declaración de emergencias sanitarias, o cualquier otra situación especial, con cargo a recursos asignados al Ejecutivo del Estado en la Ley de Egresos del Estado correspondiente. La información de dichos fondos ejercidos por el Ejecutivo del Estado, deberá presentarse en un micrositio en su portal de internet, en un plazo no mayor a quince días naturales y contendrá de manera específica, por lo menos:
 
 a) Información pública de los recursos destinados para la atención del caso de fuerza mayor, desastre natural, contingencia o declaración de emergencia sanitaria;
 
@@ -1493,7 +1511,9 @@ c) En caso de alguna adjudicación directa la información señalada en el incis
 
 d) En su caso información de fideicomisos, fondos, mandatos o cualquier contrato análogo que se utilice o constituya para la atención del caso de fuerza mayor, desastre natural, contingencia o declaración de emergencia sanitaria.
 
-LIV. Cualquier otra información que sea de utilidad o se considere relevante, además de la que, con base en la información estadística, responda a las preguntas hechas con más frecuencia por el público.
+*RECORRIDA [ADICIONADA], P.O. 09 DE DICIEMBRE DE 2020*
+
+LIV.- Cualquier otra información que sea de utilidad o se considere relevante, además de la que, con base en la información estadística, responda a las preguntas hechas con más frecuencia por el público.
 
 Los sujetos obligados deberán informar a la Comisión y verificar que se publiquen en la Plataforma Nacional de Transparencia, cuáles son los rubros que son aplicables a sus páginas de Internet, con el objeto de que éstos verifiquen y aprueben, de forma fundada y motivada, la relación de fracciones aplicables a cada sujeto obligado.
 
@@ -1503,25 +1523,25 @@ Los sujetos obligados deberán informar a la Comisión y verificar que se publiq
 
 Además de lo señalado en el Artículo 95 de la presente Ley, los sujetos obligados del Poder Ejecutivo y de los municipios, deberán poner a disposición del público y actualizar la siguiente información:
 
-I. El Plan Estatal o Municipal de desarrollo, según corresponda;
+I.- El Plan Estatal o Municipal de desarrollo, según corresponda;
 
-II. El presupuesto de egresos y las fórmulas de distribución de los recursos otorgados;
+II.- El presupuesto de egresos y las fórmulas de distribución de los recursos otorgados;
 
-III. Las fechas de pago y recepción de las Participaciones y Aportaciones Federales y Estatales a municipios, los montos efectivamente pagados;
+III.- Las fechas de pago y recepción de las Participaciones y Aportaciones Federales y Estatales a municipios, los montos efectivamente pagados;
 
-IV. El listado de expropiaciones decretadas y ejecutadas que incluya, cuando menos, la fecha de expropiación, el domicilio y la causa de utilidad pública y las ocupaciones superficiales;
+IV.- El listado de expropiaciones decretadas y ejecutadas que incluya, cuando menos, la fecha de expropiación, el domicilio y la causa de utilidad pública y las ocupaciones superficiales;
 
-V. El nombre, denominación o razón social y clave del registro federal de los contribuyentes a los que se les hubiera cancelado o condonado algún crédito fiscal, así como los montos respectivos. Asimismo, la información estadística sobre las exenciones previstas en las disposiciones fiscales;
+V.- El nombre, denominación o razón social y clave del registro federal de los contribuyentes a los que se les hubiera cancelado o condonado algún crédito fiscal, así como los montos respectivos. Asimismo, la información estadística sobre las exenciones previstas en las disposiciones fiscales;
 
-VI. La relación de constancias, certificados, permisos, licencias, autorizaciones, registros de manifestaciones y dictámenes de las obras que se lleven a cabo en el Estado, que permita conocer el estado, situación jurídica y modificación de cualquier índole de cada predio;
+VI.- La relación de constancias, certificados, permisos, licencias, autorizaciones, registros de manifestaciones y dictámenes de las obras que se lleven a cabo en el Estado, que permita conocer el estado, situación jurídica y modificación de cualquier índole de cada predio;
 
-VII. Los nombres de las personas a quienes se les habilitó para ejercer como notarios públicos y oficiales de registro civil, así como sus datos de contacto, la información relacionada con el proceso de otorgamiento de la patente y las sanciones que se les hubieran aplicado;
+VII.- Los nombres de las personas a quienes se les habilitó para ejercer como notarios públicos y oficiales de registro civil, así como sus datos de contacto, la información relacionada con el proceso de otorgamiento de la patente y las sanciones que se les hubieran aplicado;
 
-VIII. La información detallada que contengan los planes o programas en materia de desarrollo urbano, ordenamiento territorial y ecológico, los tipos y usos de suelo, licencias de uso y construcción otorgadas por los gobiernos municipales;
+VIII.- La información detallada que contengan los planes o programas en materia de desarrollo urbano, ordenamiento territorial y ecológico, los tipos y usos de suelo, licencias de uso y construcción otorgadas por los gobiernos municipales;
 
-IX. Las disposiciones administrativas, directamente o a través de la autoridad competente, con el plazo de anticipación que prevean las disposiciones aplicables al sujeto obligado de que se trate, salvo que su difusión pueda comprometer los efectos que se pretenden lograr con la disposición o se trate de situaciones de emergencia, de conformidad con dichas disposiciones;
+IX.- Las disposiciones administrativas, directamente o a través de la autoridad competente, con el plazo de anticipación que prevean las disposiciones aplicables al sujeto obligado de que se trate, salvo que su difusión pueda comprometer los efectos que se pretenden lograr con la disposición o se trate de situaciones de emergencia, de conformidad con dichas disposiciones;
 
-X. En lo relativo a la ejecución de una obra pública, en un lugar visible en el sitio de ejecución de la obra e impresa en una superficie no menor a 2 metros de altura por 3 metros de ancho, la siguiente información:
+X.- En lo relativo a la ejecución de una obra pública, en un lugar visible en el sitio de ejecución de la obra e impresa en una superficie no menor a 2 metros de altura por 3 metros de ancho, la siguiente información:
 
 a) Nombre del proyecto;
 
@@ -1533,7 +1553,7 @@ d) Fecha de inicio de la obra;
 
 e) Fecha de terminación de la obra;
 
-f) Nombre de la persona a quien se (sic) adjudicado la obra;
+f) Nombre de la persona a quien se adjudicado la obra;
 
 g) Modo de contratación;
 
@@ -1543,7 +1563,7 @@ i) Responsable de la ejecución de la obra por parte de la persona adjudicada y 
 
 j) Responsable de la ejecución de la obra por parte del sujeto obligado y sus datos de contacto.
 
-XI. La información relativa a la Glosa de Gobierno.
+XI.- La información relativa a la Glosa de Gobierno.
 
 *ADICIONADA, P.O. 15 DE ABRIL DE 2022*
 
@@ -1561,7 +1581,7 @@ b) Número de órdenes de protección otorgadas por las autoridades competentes;
 
 c) Numero de carpetas de supervisión que se trabajan en la Unidad de Medidas Cautelares y Suspensión Condicional del Proceso.
 
-2.- Las Secretarías de Seguridad Pública de los Municipios:
+2.- Las Secretarías de Seguridad Publica de los Municipios:
 
 a) Número de detenciones; y
 
@@ -1571,9 +1591,9 @@ Además de la información prevista en las fracciones anteriores, el Poder Ejecu
 
 *REFORMADA, P.O. 23 DE ABRIL DE 2021*
 
-I. Los nombres de las personas a quienes se les otorgó la patente de notario, sus datos de contacto, el trámite de selección aplicable y, en su caso, el resultado de los exámenes aplicados, así como las suplencias, suspensiones, renuncias y sanciones impuestas;
+I.- Los nombres de las personas a quienes se les otorgó la patente de notario, sus datos de contacto, el trámite de selección aplicable y, en su caso, el resultado de los exámenes aplicados, así como las suplencias, suspensiones, renuncias y sanciones impuestas;
 
-II. (DEROGADA, P.O. 23 DE ABRIL DE 2021)
+II.- (Derogada. P.O. 23 DE ABRIL DE 2021.)
 
 ###### Artículo 97.
 
@@ -1639,7 +1659,7 @@ IV. El estatuto que regule el servicio profesional de carrera de la auditoría;
 
 V. Los informes de resultados de las observaciones, recomendaciones y acciones promovidas y, en su caso, de la imposición de las multas respectivas, y demás acciones que deriven de los resultados de las auditorías practicadas;
 
-VI. Los informes entregados al Congreso del Estado del estado (sic) que guardan la solventación de las observaciones, recomendaciones y acciones promovidas a las entidades fiscalizadas, con motivo de la fiscalización de la Cuenta Pública; y
+VI. Los informes entregados al Congreso del Estado del estado que guardan la solventación de las observaciones, recomendaciones y acciones promovidas a las entidades fiscalizadas, con motivo de la fiscalización de la Cuenta Pública; y
 
 VII. Los informes del estado de trámite de las acciones promovidas a las entidades fiscalizadas, con base en los registros de las unidades administrativas auditoras.
 
@@ -1649,7 +1669,7 @@ Además de lo señalado en el artículo 95 de la presente Ley, los sujetos oblig
 
 I. Los criterios judiciales;
 
-*REFORMADA, P.O. 1 DE FEBRERO DE 2021*
+*REFORMADA, P.O. 01 DE FEBRERO DE 2021*
 
 II. Las versiones públicas de todas las sentencias emitidas;
 
@@ -1675,7 +1695,7 @@ VIII. La lista de acuerdos que diariamente se publiquen.
 
 Además de lo señalado en el artículo 95 de la presente Ley, los órganos u organismos autónomos deberán poner a disposición del público y actualizar la siguiente información:
 
-I. El organismo público local electoral del Estado:
+I.- El organismo público local electoral del Estado:
 
 a) Los listados de partidos políticos, asociaciones y agrupaciones políticas o de ciudadanos registrados ante la autoridad electoral;
 
@@ -1703,7 +1723,7 @@ l) Los dictámenes, informes y resoluciones sobre pérdida de registro y liquida
 
 m) El monitoreo de medios; y,
 
-n) La lista de acuerdos, así como es (sic) listado de los expedientes sobre quejas resueltas por violaciones a la ley electoral, incluyendo cuando menos:
+n) La lista de acuerdos, así como es listado de los expedientes sobre quejas resueltas por violaciones a la ley electoral, incluyendo cuando menos:
 
 1\) Número de expediente;
 
@@ -1721,7 +1741,7 @@ n) La lista de acuerdos, así como es (sic) listado de los expedientes sobre que
 
 8\) Los archivos de video y audio, así como las versiones estenográficas de los debates organizados entre candidatos a cargos de elección popular;
 
-II. Organismo de protección de los derechos humanos del Estado:
+II.- Organismo de protección de los derechos humanos del Estado:
 
 a) Las recomendaciones enviadas a cada sujeto obligado y el estado que guarda su cumplimiento, así como los documentos que sirven de guía para la actuación del organismo;
 
@@ -1749,9 +1769,9 @@ i) Actas y versiones estenográficas de sesiones del Consejo Consultivo en Derec
 
 Además de las obligaciones de transparencia previstas en las fracciones anteriores, la Comisión Estatal de Derechos Humanos, deberá publicar y actualizar la información relativa al estado que guardan las investigaciones de los hechos que constituyan violaciones graves de derechos humanos y, en su caso, el resultado de las mismas.
 
-III. La Comisión:
+III.- La Comisión:
 
-a) La relación de verificaciones realizadas del cumplimiento a la (sic) obligaciones previstas en la presente Ley, las observaciones emitidas y el seguimiento a cada una de ellas;
+a) La relación de verificaciones realizadas del cumplimiento a la obligaciones previstas en la presente Ley, las observaciones emitidas y el seguimiento a cada una de ellas;
 
 b) Los resultados de la evaluación del cumplimiento de la presente Ley por parte de los sujetos obligados;
 
@@ -1781,7 +1801,7 @@ n) El programa anual de trabajo y el resultado del mismo; y
 
 ñ) Los programas de promoción de la cultura de la transparencia.
 
-IV. Tribunal de Justicia administrativa:
+IV.- Tribunal de Justicia administrativa:
 
 a) Las estadísticas de asuntos atendidos por el tribunal;
 
@@ -1791,7 +1811,7 @@ c) Las listas de notificación de los acuerdos, resoluciones y sentencias emitid
 
 *ADICIONADA, P.O. 23 DE ABRIL DE 2021*
 
-V. Fiscalía General de Justicia. La información estadística de:
+V.- Fiscalía General de Justicia. La información estadística de:
 
 a) Denuncias y/o querellas presentadas;
 
@@ -1879,7 +1899,7 @@ XXII. Informes sobre el gasto del financiamiento público ordinario recibido par
 
 XXIII. Las resoluciones dictadas por los órganos de control;
 
-XXIV. XXIV – (SIC) Los montos de financiamiento público otorgados mensualmente, en cualquier modalidad, a sus órganos estatal y municipales, así como los descuentos correspondientes a sanciones;
+XXIV.- Los montos de financiamiento público otorgados mensualmente, en cualquier modalidad, a sus órganos estatal y municipales, así como los descuentos correspondientes a sanciones;
 
 XXV. El estado de situación financiera y patrimonial; el inventario de los bienes inmuebles de los que sean propietarios, así como los anexos que formen parte integrante de los documentos anteriores;
 
@@ -2045,7 +2065,7 @@ VII. Transcurrido lo anterior, el Pleno de la Comisión deberá aprobar la verif
 
 *REFORMADA, P.O. 20 DE AGOSTO DE 2021*
 
-VIII. El sujeto obligado deberá cumplir con la resolución en un plazo no mayor de veinte días contados a partir del día siguiente al (sic) en que se le notifique la misma, así mismo deberá informar dentro del mismo plazo el cumplimiento de la resolución;
+VIII. El sujeto obligado deberá cumplir con la resolución en un plazo no mayor de veinte días contados a partir del día siguiente al en que se le notifique la misma, así mismo deberá informar dentro del mismo plazo el cumplimiento de la resolución;
 
 IX. (DEROGADA, P.O. 20 DE AGOSTO DE 2021)
 
@@ -2151,7 +2171,7 @@ El sujeto obligado deberá cumplir con la resolución en un plazo de quince día
 
 ###### Artículo 123.
 
-Transcurrido el plazo señalado en el artículo anterior, el sujeto obligado deberá informar (sic) la Comisión sobre el cumplimento de la resolución.
+Transcurrido el plazo señalado en el artículo anterior, el sujeto obligado deberá informar la Comisión sobre el cumplimento de la resolución.
 
 La Comisión verificará el cumplimiento a la resolución; si considera que se dio cumplimiento a la resolución, se emitirá un acuerdo de cumplimiento y se ordenará el cierre del Expediente.
 
@@ -2161,7 +2181,7 @@ Cuando la Comisión considere que existe un incumplimiento total o parcial de la
 
 En caso de que la Comisión considere que subsiste el incumplimiento total o parcial de la resolución, en un plazo no mayor a cinco días posteriores al aviso de incumplimiento al superior jerárquico del servidor público responsable del mismo, se emitirá un acuerdo de incumplimiento y se informará al Pleno para que, en su caso, imponga las medidas de apremio o determinaciones que resulten procedentes.
 
-### Título SEXTO · INFORMACIÓN CLASIFICADA
+### TÍTULO SEXTO · INFORMACIÓN CLASIFICADA
 
 #### Capítulo I · De las disposiciones generales de la clasificación y desclasificación de la información
 
@@ -2221,7 +2241,7 @@ III. La limitación se adecua al principio de proporcionalidad y representa el m
 
 ###### Artículo 130.
 
-Los sujetos obligados deberán aplicar, de manera restrictiva y limitada, las excepciones al derecho de acceso a la información prevista (sic) en el presente Título y deberán acreditar su procedencia.
+Los sujetos obligados deberán aplicar, de manera restrictiva y limitada, las excepciones al derecho de acceso a la información prevista en el presente Título y deberán acreditar su procedencia.
 
 La carga de la prueba para justificar toda negativa de acceso a la información, por actualizarse cualquiera de los supuestos de reserva previstos, corresponderá a los sujetos obligados.
 
@@ -2355,7 +2375,7 @@ V. Cuando se transmita entre sujetos obligados y entre éstos y los sujetos de d
 
 Para efectos de la fracción IV del presente artículo, la Comisión deberá aplicar la prueba de interés público. Además, se deberá corroborar una conexión patente entre la información confidencial y un tema de interés público y la proporcionalidad entre la invasión a la intimidad ocasionada por la divulgación de la información confidencial y el interés público de la información.
 
-### Título SÉPTIMO · PROCEDIMIENTOS DE ACCESO A LA INFORMACIÓN PÚBLICA
+### TÍTULO SÉPTIMO · PROCEDIMIENTOS DE ACCESO A LA INFORMACIÓN PÚBLICA
 
 #### Capítulo I · Del Procedimiento de Acceso a la Información
 
@@ -2521,7 +2541,7 @@ Los montos de los derechos aplicables deberán establecerse en la Ley de Haciend
 
 La información deberá ser entregada sin costo, cuando implique la entrega de no más de veinte hojas simples. Las unidades de transparencia podrán exceptuar el pago de reproducción y envío atendiendo a las circunstancias socioeconómicas del solicitante.
 
-### Título OCTAVO · DE LOS PROCEDIMIENTOS DE IMPUGNACIÓN EN MATERIA DE ACCESO A LA INFORMACIÓN PÚBLICA
+### TÍTULO OCTAVO · DE LOS PROCEDIMIENTOS DE IMPUGNACIÓN EN MATERIA DE ACCESO A LA INFORMACIÓN PÚBLICA
 
 #### Capítulo I · Del Recurso de Revisión ante la Comisión
 
@@ -2647,15 +2667,9 @@ Dentro del plazo señalado en el párrafo anterior, el organismo garante podrá 
 
 II. Admitido el recurso de revisión, el Comisionado ponente requerirá al sujeto obligado para que dentro de un plazo de siete días siguientes a la notificación rinda un informe justificado respecto del acto impugnado, pudiendo ofrecer las pruebas que estime pertinentes, de conformidad con lo establecido en la presente Ley;
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO, P.O. 20 DE AGOSTO DE 2021*
-
 III. Recibida la contestación o transcurrido el plazo para contestar el recurso, la Comisión dará vista al recurrente, para que en el plazo de tres días manifieste lo que a su derecho convenga, pudiendo ofrecer las pruebas que estime pertinentes, de conformidad con lo establecido en la presente Ley;
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 20 DE AGOSTO DE 2021*
-
 Una vez desahogada o no, la vista de contestación, este órgano garante deberá citar a las partes a una audiencia de conciliación, en la que, de llegar a un acuerdo satisfactorio, ésta tendrá efectos vinculantes; si dentro de la audiencia no se llega a un acuerdo satisfactorio para ambas partes, pero manifiestan su intención de llegar a un acuerdo, la audiencia deberá de ser diferida, suspendiéndose el trámite del procedimiento durante el término que dure la conciliación. En caso de que las partes se encuentren satisfechas con sus pretensiones, se levantará el acta respectiva, y en su momento, se emitirá la resolución correspondiente.
-
-*ADICIONADO [N. DE E. REFORMADO], P.O. 20 DE AGOSTO DE 2021*
 
 En caso de incomparecencia de alguna de las partes, o por no encontrarse satisfechas con sus pretensiones, se continuará con la secuela procesal.
 
@@ -2667,11 +2681,11 @@ V. Las partes y el tercero interesado podrán ofrecer únicamente como pruebas d
 
 VI. Una vez desahogadas las pruebas, las partes tendrán un plazo común de tres días para que aleguen lo que a su derecho convenga, durante dicho plazo el Comisionado ponente podrá determinar la celebración de audiencias con las partes, así como decretar diligencias para mejor proveer;
 
-(F. DE E., P.O. 2 DE NOVIEMBRE DE 2016)
+(F. DE E. P.O. 02 DE NOVIEMBRE DE 2016)
 
 VII. Concluido el plazo señalado en la fracción VI del presente artículo, el Comisionado ponente decretará el cierre de instrucción y no se admitirá información adicional de las partes; y
 
-(F. DE E., P.O. 2 DE NOVIEMBRE DE 2016)
+(F. DE E. P.O. 02 DE NOVIEMBRE DE 2016)
 
 VIII. Decretado el cierre de instrucción, el expediente pasará a resolución.
 
@@ -2779,7 +2793,7 @@ La Comisión podrá solicitar al Instituto que ejerza la facultad de atracción,
 
 Los recurrentes podrán hacer del conocimiento del Instituto la existencia de recursos de revisión que de oficio podría conocer.
 
-En los casos en que el (sic) la Comisión sea el sujeto obligado recurrido, deberá notificar al Instituto, en un plazo que no excederá de tres días, a partir de que sea interpuesto el recurso, para los efectos establecidos en la Ley General.
+En los casos en que el la Comisión sea el sujeto obligado recurrido, deberá notificar al Instituto, en un plazo que no excederá de tres días, a partir de que sea interpuesto el recurso, para los efectos establecidos en la Ley General.
 
 ###### Artículo 186.
 
@@ -2789,7 +2803,7 @@ Previo a la decisión del Instituto sobre el ejercicio de la facultad de atracci
 
 ###### Artículo 187.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE AGOSTO DE 2021*
+*REFORMADO, P.O. 20 DE AGOSTO DE 2021*
 
 En un plazo de no mayor a tres días los sujetos obligados de manera directa, o a través de sus respectivas Unidades de Transparencia, darán estricto cumplimiento a las resoluciones de la Comisión, debiendo informar a esta última sobre su cumplimiento, allegando los documentos necesarios para acreditar el referido cumplimiento conforme a lo establecido en el artículo 178 de la presente ley.
 
@@ -2835,13 +2849,13 @@ La aprobación de un criterio por parte de los integrantes del Pleno de la Comis
 
 Cualquier persona podrá denunciar ante la Comisión, la contradicción de criterios.
 
-### Título NOVENO · MEDIDAS DE APREMIO Y SANCIONES
+### TÍTULO NOVENO · MEDIDAS DE APREMIO Y SANCIONES
 
 #### Capítulo I · De las Medidas de Apremio
 
 ###### Artículo 191.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE AGOSTO DE 2021*
+*REFORMADO, P.O. 20 DE AGOSTO DE 2021*
 
 La Comisión podrá imponer al servidor público encargado de cumplir con la resolución, o a quien fungía con el carácter de servidor público al momento de cometer la infracción, o a los miembros de los sindicatos, partidos políticos o a la persona física o moral responsable, las siguientes medidas de apremio para asegurar el cumplimiento de sus determinaciones:
 
@@ -2935,7 +2949,7 @@ XVI. No acatar las resoluciones emitidas por la Comisión, en ejercicio de sus f
 
 ###### Artículo 198.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE AGOSTO DE 2021*
+*REFORMADO, P.O. 20 DE AGOSTO DE 2021*
 
 Las conductas establecidas en el artículo anterior, cometidas por sujetos obligados que tengan el carácter de servidores públicos, o quien fungía con el carácter de servidor público al momento de cometer la infracción, se sancionarán de la siguiente manera:
 
@@ -2951,7 +2965,7 @@ Se aplicará multa adicional de hasta cincuenta cuotas por día, a quien persist
 
 ###### Artículo 199.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE AGOSTO DE 2021*
+*REFORMADO, P.O. 20 DE AGOSTO DE 2021*
 
 Las infracciones a lo previsto en la presente Ley por parte de sujetos obligados que no cuenten con la calidad de servidor público, o quien tenía la obligación al momento de cometer la infracción, serán sancionadas con:
 
@@ -3007,7 +3021,7 @@ Cuando haya causa justificada, por acuerdo indelegable del Pleno de la Comisión
 
 ###### Artículo 204.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE AGOSTO DE 2021*
+*REFORMADO, P.O. 20 DE AGOSTO DE 2021*
 
 Ante incumplimientos en materia de transparencia, acceso a la información, protección de datos personales y de lo que establece la Ley por parte de los partidos políticos, la Comisión dará vista al organismo público estatal electoral, para que resuelva lo conducente, de acuerdo con el procedimiento previsto por el artículo 203 de esta Ley, sin perjuicio de las sanciones establecidas para los partidos políticos en las leyes aplicables.
 
@@ -3027,7 +3041,7 @@ Las sanciones de carácter económico no podrán ser cubiertas con recursos púb
 
 ###### Artículo 207.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE AGOSTO DE 2021*
+*REFORMADO, P.O. 20 DE AGOSTO DE 2021*
 
 En todo lo no previsto por esta Ley, se aplicará supletoriamente la Ley de Justicia Administrativa para el Estado y Municipios de Nuevo León, y en defecto de ésta, el Código de Procedimientos Civiles del Estado de Nuevo León.
 
@@ -3045,65 +3059,37 @@ El servidor público que acate una resolución de la Comisión no será responsa
 
 ## TRANSITORIOS
 
-**Transitorio Primero.**
+Primero. La presente Ley entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Estado.
 
-La presente Ley entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Estado.
+Segundo. Se abroga la Ley de Transparencia y Acceso a la Información del Estado de Nuevo León, y sus posteriores reformas, publicada en el Periódico Oficial del Estado de fecha 19 de julio de 2008, a excepción de lo establecido en el Artículo Décimo Transitorio del presente Decreto, sin perjuicio de las siguientes disposiciones Transitorias.
 
-**Transitorio Segundo.**
+Tercero. Las solicitudes presentadas de conformidad con la ley que se abroga de acuerdo al Transitorio Segundo de este Decreto, así como los procedimientos que se encuentren en trámite a la entrada en vigor del presente Decreto, se sustanciarán conforme a las disposiciones vigentes al momento de su inicio, ante las autoridades que los hubieren iniciado.
 
-Se abroga la Ley de Transparencia y Acceso a la Información del Estado de Nuevo León, y sus posteriores reformas, publicada en el Periódico Oficial del Estado de fecha 19 de julio de 2008, a excepción de lo establecido en el Artículo Décimo Transitorio del presente Decreto, sin perjuicio de las siguientes disposiciones Transitorias.
-
-**Transitorio Tercero.**
-
-Las solicitudes presentadas de conformidad con la ley que se abroga de acuerdo al Transitorio Segundo de este Decreto, así como los procedimientos que se encuentren en trámite a la entrada en vigor del presente Decreto, se sustanciarán conforme a las disposiciones vigentes al momento de su inicio, ante las autoridades que los hubieren iniciado.
-
-**Transitorio Cuarto.**
-
-La Comisión de Transparencia y Acceso a la Información, creada en virtud de la Ley de Transparencia y Acceso a la Información del Estado de Nuevo León que se abroga de conformidad con el artículo Segundo Transitorio de este Decreto, continuará sus funciones bajo el amparo de la Ley que se expide mediante este Decreto, en la forma como se encuentra conformada, y sus integrantes continuarán en el ejercicio de sus funciones en los términos que fueron designados.
+Cuarto. La Comisión de Transparencia y Acceso a la Información, creada en virtud de la Ley de Transparencia y Acceso a la Información del Estado de Nuevo León que se abroga de conformidad con el artículo Segundo Transitorio de este Decreto, continuará sus funciones bajo el amparo de la Ley que se expide mediante este Decreto, en la forma como se encuentra conformada, y sus integrantes continuarán en el ejercicio de sus funciones en los términos que fueron designados.
 
 Sin perjuicio de lo dispuesto por el artículo Tercero Transitorio de este Decreto, los integrantes de la Comisión de Transparencia y Acceso a la Información ejercerán las atribuciones que les correspondan de acuerdo a este Decreto.
 
 La Comisión expedirá los lineamientos necesarios para el ejercicio de sus atribuciones y para ajustarse orgánicamente de conformidad con lo previsto en la presente Ley, dentro de los cuatro meses siguiente a la entrada en vigor del presente Decreto.
 
-**Transitorio Quinto.**
+Quinto. Los sujetos obligados deberán realizar los ajustes administrativos y designaciones necesarias para cumplir con lo previsto en la presente Ley, dentro de los 180 días siguiente a la entrada en vigor del presente Decreto.
 
-Los sujetos obligados deberán realizar los ajustes administrativos y designaciones necesarias para cumplir con lo previsto en la presente Ley, dentro de los 180 días siguiente a la entrada en vigor del presente Decreto.
+Sexto. No se podrán reducir o ampliar en otros ordenamientos estatales ni en la reglamentación municipal los plazos vigentes en la normatividad de la materia en perjuicio de los solicitantes de información.
 
-**Transitorio Sexto.**
+Séptimo. Los sujetos obligados se incorporarán a la Plataforma Nacional de Transparencia, en los términos que establezcan los lineamientos que emita el Sistema Nacional.
 
-No se podrán reducir o ampliar en otros ordenamientos estatales ni en la reglamentación municipal los plazos vigentes en la normatividad de la materia en perjuicio de los solicitantes de información.
+Octavo. De acuerdo a lo referido en el párrafo tercero del artículo Octavo Transitorio, del Decreto mediante el cual se expide la Ley General de Transparencia y Acceso a la Información Pública publicado en el Diario Oficial de la Federación de fecha 4 de mayo de 2015, en tanto entren en vigor los lineamientos que regularán la forma, términos y plazos en que los sujetos obligados deberán cumplir con las obligaciones de transparencia, a que se refieren los Capítulos del I al IV del Título Quinto de la presente Ley, los sujetos obligados deberán mantener y actualizar en sus respectivas páginas de Internet la información a que están obligados conforme a la ley que se abroga de acuerdo al artículo Segundo Transitorio de este Decreto.
 
-**Transitorio Séptimo.**
+Noveno. Para el efecto del cumplimiento de las obligaciones genéricas y específicas a las que se refiere la presente Ley, el Congreso del Estado aprobará, a más tardar dentro de los 180 días siguientes a la entrada en vigor del presente Decreto, un programa de reorganización administrativa que deberá, comprender, al menos, las normas y criterios para la homologación programática, presupuestal, contable y organizacional de los grupos legislativos; las obligaciones del Congreso y de los grupos legislativos en cuanto sujetos obligados respecto a los recursos que a través de éstos se asigna a los legisladores; el tratamiento fiscal y presupuestal de los ingresos, prestaciones, apoyos y recursos, en dinero o especie, que reciban los legisladores para realizar la función legislativa y de gestión; el régimen laboral del personal adscrito a los grupos legislativos, las comisiones y los legisladores, así como las reglas relativas al uso, custodia, administración y disposición de los recursos públicos que no tengan la condición de dietas o contraprestaciones laborales. Las obligaciones genéricas y específicas que corresponden al Congreso del Estado se harán efectivas conforme se implementen los programas de reorganización administrativa.
 
-Los sujetos obligados se incorporarán a la Plataforma Nacional de Transparencia, en los términos que establezcan los lineamientos que emita el Sistema Nacional.
+Décimo. En tanto no se expida la Ley General en materia de datos personales en posesión de sujetos obligados, permanecerá vigente la normatividad local en la materia.
 
-**Transitorio Octavo.**
+Décimo Primero. Para efecto de que la sucesión en la designación de los Comisionados se realice de manera escalonada, por única la designación para sustituir a los dos comisionados propietarios cuyo periodo termina en 2018 será cubierta designando, en su momento, a uno por 7 años y otro por 6 años, los nombramientos posteriores a los anteriores, serán por siete años, tal y como lo contempla la presente ley en su artículo 49.
 
-De acuerdo a lo referido en el párrafo tercero del artículo Octavo Transitorio, del Decreto mediante el cual se expide la Ley General de Transparencia y Acceso a la Información Pública publicado en el Diario Oficial de la Federación de fecha 4 de mayo de 2015, en tanto entren en vigor los lineamientos que regularán la forma, términos y plazos en que los sujetos obligados deberán cumplir con las obligaciones de transparencia, a que se refieren los Capítulos del I al IV del Título Quinto de la presente Ley, los sujetos obligados deberán mantener y actualizar en sus respectivas páginas de Internet la información a que están obligados conforme a la ley que se abroga de acuerdo al artículo Segundo Transitorio de este Decreto.
+Décimo Segundo. Todos los documentos que fueron reservados en términos de la Ley que se abroga, no perderán dicha calidad.
 
-**Transitorio Noveno.**
+Décimo Tercero. En un término de 180 días a partir de la publicación de la presente Ley, deberá quedar instalado el Sistema Estatal a que hace referencia los artículos del 27 al 37 de la presente Ley.
 
-Para el efecto del cumplimiento de las obligaciones genéricas y específicas a las que se refiere la presente Ley, el Congreso del Estado aprobará, a más tardar dentro de los 180 días siguientes a la entrada en vigor del presente Decreto, un programa de reorganización administrativa que deberá, comprender, al menos, las normas y criterios para la homologación programática, presupuestal, contable y organizacional de los grupos legislativos; las obligaciones del Congreso y de los grupos legislativos en cuanto sujetos obligados respecto a los recursos que a través de éstos se asigna a los legisladores; el tratamiento fiscal y presupuestal de los ingresos, prestaciones, apoyos y recursos, en dinero o especie, que reciban los legisladores para realizar la función legislativa y de gestión; el régimen laboral del personal adscrito a los grupos legislativos, las comisiones y los legisladores, así como las reglas relativas al uso, custodia, administración y disposición de los recursos públicos que no tengan la condición de dietas o contraprestaciones laborales. Las obligaciones genéricas y específicas que corresponden al Congreso del Estado se harán efectivas conforme se implementen los programas de reorganización administrativa.
-
-**Transitorio Décimo.**
-
-En tanto no se expida la Ley General en materia de datos personales en posesión de sujetos obligados, permanecerá vigente la normatividad local en la materia.
-
-**Transitorio Décimo Primero.**
-
-Para efecto de que la sucesión en la designación de los Comisionados se realice de manera escalonada, por única la designación para sustituir a los dos comisionados propietarios cuyo periodo termina en 2018 será cubierta designando, en su momento, a uno por 7 años y otro por 6 años, los nombramientos posteriores a los anteriores, serán por siete años, tal y como lo contempla la presente ley en su artículo 49.
-
-**Transitorio Décimo Segundo.**
-
-Todos los documentos que fueron reservados en términos de la Ley que se abroga, no perderán dicha calidad.
-
-**Transitorio Décimo Tercero.**
-
-En un término de 180 días a partir de la publicación de la presente Ley, deberá quedar instalado el Sistema Estatal a que hace referencia los artículos del 27 al 37 de la presente Ley.
-
-**Transitorio Décimo Cuarto.**
-
-Una vez que entre en vigor el presente Decreto el Comisionado Supernumerario, en un término de 120-ciento veinte días naturales gozará de las mismas facultades y atribuciones que le otorga la Ley a un Comisionado Propietario.
+Décimo Cuarto. Una vez que entre en vigor el presente Decreto el Comisionado Supernumerario, en un término de 120-ciento veinte días naturales gozará de las mismas facultades y atribuciones que le otorga la Ley a un Comisionado Propietario.
 
 Por lo tanto envíese al Ejecutivo del Estado para su promulgación y publicación en el Periódico Oficial del Estado.
 
@@ -3111,106 +3097,68 @@ Dado en el Salón de Sesiones del H. Congreso del Estado Libre y Soberano de Nue
 
 PRESIDENTE: DIP. DANIEL CARRILLO MARTÍNEZ; PRIMERA SECRETARIA: DIP. ALICIA MARIBEL VILLALÓN GONZÁLEZ; SEGUNDA SECRETARIA: DIP. LETICIA MARLENE BENVENUTTI VILLARREAL.-Rúbricas.-
 
-Por tanto mando se imprima, publique, circule y se le dé el debido cumplimiento. Dado en el Despacho del Poder Ejecutivo del Estado de Nuevo León, en Monterrey, su Capital, al día 03 de Junio de 2016.
+Por tanto mando se imprima, publique, circule y se le dé el debido cumplimiento. Dado en el Despacho del Poder Ejecutivo del Estado de Nuevo León, en Monterrey, su capital, al día 03 de Junio de 2016.
 
 EL C. GOBERNADOR CONSTITUCIONAL DEL ESTADO DE NUEVO LEÓN
 
 JAIME HELIODORO RODRÍGUEZ CALDERÓN
 
+RÚBRICA.-
+
 EL C. SECRETARIO GENERAL DE GOBIERNO
 
 MANUEL FLORENTINO GONZÁLEZ FLORES
+
+RÚBRICA.-
 
 LA C. CONTRALORA GENERAL DE LA CONTRALORÍA Y TRANSPARENCIA GUBERNAMENTAL
 
 NORA ELIA CANTÚ SUÁREZ
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+RÚBRICA.-
 
-P.O. 5 DE DICIEMBRE DE 2016.
+*FE DE ERRATAS P.O. 02 DE NOVIEMBRE DE 2016, AL DECRETO 119 PUBLICADO EL 01 DE JULIO DE 2016.*
 
-*[N. DE E. TRANSITORIO DEL “DECRETO NÚM. 173. SE REFORMA POR MODIFICACIÓN EL ARTÍCULO 46 DE LA LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL ESTADO DE NUEVO LEÓN”.]*
+P.O. 05 DE DICIEMBRE DE 2016. DEC. 173
 
-**Transitorio Único.**
+Único.- El presente Decreto entra en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado de Nuevo León.
 
-El presente Decreto entra en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado de Nuevo León.
+P.O. 23 DE ENERO DE 2019. DEC. 55
 
-P.O. 23 DE ENERO DE 2019.
+Único.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO NÚM. 055. SE REFORMA EL ARTÍCULO 55 DE LA LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL ESTADO DE NUEVO LEÓN, POR MODIFICACIÓN DE LA FRACCIÓN II, RECORRIENDO EL TEXTO ORIGINAL DE LA FRACCIÓN II A LA FRACCIÓN III Y SUBSECUENTEMENTE LAS DEMÁS, ADICIONANDO LA FRACCIÓN VIII; Y SE REFORMA POR ADICIÓN DE UNA FRACCIÓN V BIS, EL ARTÍCULO 33 DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA PARA EL ESTADO DE NUEVO LEÓN”.]*
+P.O. 09 DE DICIEMBRE DE 2020. DEC. 381. ART. 95
 
-**Transitorio Único.**
+ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+P.O. 01 DE FEBRERO DE 2021. DEC. 434. ART. 99
 
-P.O. 9 DE DICIEMBRE DE 2020.
+PRIMERO.. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-*[N. DE E. TRANSITORIO DEL "DECRETO NÚM. 381. SE REFORMA LA FRACCIÓN LII Y SE ADICIONA LA FRACCIÓN LIII RECORRIÉNDOSE LA ACTUAL LIII PARA SER LA NUEVA FRACCIÓN LIV DEL PÁRRAFO PRIMERO DEL ARTÍCULO 95 DE (SIC) LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL ESTADO DE NUEVO LEÓN".]*
+SEGUNDO. El Poder Judicial del Estado deberá dar cumplimiento a la obligación de hacer públicas todas las sentencias definitivas dentro del plazo que determina para tal efecto la Ley General de Transparencia y Acceso a la Información Pública.
 
-**Transitorio ÚNICO.**
+TERCERO. Las plataformas donde se publiquen y difundan las sentencias en sus versiones publicas deberán optimizarse para garantizar su manejo y consulta.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+P.O. 23 DE ABRIL DE 2021. DEC. 475. ARTS. 96 Y 100.
 
-P.O. 1 DE FEBRERO DE 2021.
+PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚM. 434. SE REFORMA LA FRACCIÓN II DEL ARTÍCULO 99 DE LA LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL ESTADO DE NUEVO LEÓN".]*
+SEGUNDO.- La Fiscalía General de Justicia, la Fiscalía Especializada en Combate a la Corrupción y la Fiscalía Especializada en Delitos Electorales contarán con un período de seis meses para publicar en la Plataforma Nacional de Transparencia y en su portal e Internet la información derivada de las obligaciones de transparencia. Dicho período se contará a partir de que se publique en el Periódico Oficial del Estado el presente Decreto y de que la Comisión de Transparencia y Acceso a la Información del Estado de Nuevo León proporcione al Titular de la Unidad de Transparencia, los elementos de seguridad de la Plataforma Nacional para acceder a los sistemas y llevar a cabo el registro de la información
 
-**Transitorio PRIMERO.**
+P.O. 06 DE AGOSTO DE 2021. DEC. 506. ART. 95
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+Único.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio SEGUNDO.**
+P.O. 20 DE AGOSTO DE 2021. DEC. 505.
 
-El Poder Judicial del Estado deberá dar cumplimiento a la obligación de hacer públicas todas las sentencias definitivas dentro del plazo que determina para tal efecto la Ley General de Transparencia y Acceso a la Información Pública.
+PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio TERCERO.**
+SEGUNDO.- Para efectos de las certificaciones a que se refiere el inciso b) de la fracción III del artículo 38 de la presente decreto, la Comisión deberá adecuar su normativa interna o emitir los lineamientos correspondientes.
 
-Las plataformas donde se publiquen y difundan las sentencias en sus versiones publicas deberán optimizarse para garantizar su manejo y consulta.
+P.O. 27 DE DICIEMBRE DE 2021. DEC. 032. ART. 76 BIS
 
-P.O. 23 DE ABRIL DE 2021.
+UNICO.- El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Estado.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚM. 475. SE REFORMA LA FRACCIÓN I DEL PÁRRAFO SEGUNDO DEL ARTÍCULO 96, SE ADICIONA LA FRACCIÓN V AL ARTÍCULO 100 Y SE DEROGA LA FRACCIÓN II DEL PÁRRAFO SEGUNDO DEL ARTÍCULO 96, DE LA LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL ESTADO DE NUEVO LEÓN”.]*
+P.O. 15 DE DICIEMBRE DE 2022. DEC. 110. ART. 96
 
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
-
-**Transitorio SEGUNDO.**
-
-La Fiscalía General de Justicia, la Fiscalía Especializada en Combate a la Corrupción y la Fiscalía Especializada en Delitos Electorales contarán con un período de seis meses para publicar en la Plataforma Nacional de Transparencia y en su portal e (sic) internet la información derivada de las obligaciones de transparencia. Dicho período se contará a partir de que se publique en el Periódico Oficial del Estado el presente Decreto y de que la Comisión de Transparencia y Acceso a la Información del Estado de Nuevo León proporcione al Titular de la Unidad de Transparencia, los elementos de seguridad de la Plataforma Nacional para acceder a los sistemas y llevar a cabo el registro de la información
-
-P.O. 6 DE AGOSTO DE 2021.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO NÚM. 506. SE REFORMA LA FRACCIÓN LIII DEL ARTÍCULO 95 DE LA LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL ESTADO DE NUEVO LEÓN”.]*
-
-**Transitorio Único.**
-
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
-
-P.O. 20 DE AGOSTO DE 2021.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚM 505 SE REFORMAN DIVERSOS ARTÍCULOS DE LA LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL ESTADO DE NUEVO LEÓN”.]*
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
-
-**Transitorio SEGUNDO.**
-
-Para efectos de las certificaciones a que se refiere el inciso b) de la fracción III del artículo 38 de la (sic) presente decreto, la Comisión deberá adecuar su normativa interna o emitir los lineamientos correspondientes.
-
-P.O. 27 DE DICIEMBRE DE 2021.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO NÚM. 032. SE REFORMA EL TÍTULO CUARTO, POR ADICIÓN DE UN CAPÍTULO LL (SIC) BIS, DEL GOBIERNO ABIERTO, Y DEL ARTÍCULO 76 BIS DE LA LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL ESTADO DE NUEVO LEÓN”.]*
-
-**Transitorio UNICO.**
-
-El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Estado.
-
-P.O. 15 DE ABRIL DE 2022.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO NÚM. 110. SE ADICIONAN LAS FRACCIONES XII Y XIII DEL ARTÍCULO 96 DE LA LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL ESTADO DE NUEVO LEÓN”.]*
-
-**Transitorio ÚNICO.**
-
-El presente Decreto entrara en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado.
+ÚNICO.- El presente Decreto entrara en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado.

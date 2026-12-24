@@ -7,18 +7,18 @@ jurisdiction: Baja California Sur
 published: '2006-02-21'
 last_reform: '2025-12-31'
 articles: 148
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=49474&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://www.cbcs.gob.mx/LEYES-BCS/LHaciendaBCS.doc
+publisher: H. Congreso del Estado de Baja California Sur
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley de Hacienda del Estado de Baja California Sur
 
 ### Título Primero · Disposiciones Generales
 
-#### Capítulo Único · Capítulo Único
+#### Capítulo Único
 
 ###### Artículo 1.
 
@@ -34,13 +34,9 @@ Cuando en esta Ley se tomen como base para el pago de los créditos a cargo de l
 
 ###### Artículo 4.
 
-*REFORMADO, B.O. 11 DE MARZO DE 2008*
-
 El pago de las contribuciones a que se refiere esta Ley se efectuará en las oficinas de la Dirección de Ingresos, Recaudaciones o Subrecaudaciones de Rentas de la Secretaría de Finanzas del Gobierno del Estado, o en otras dependencias oficiales, bancos, entidades financieras, casas comerciales, oficinas postales o terceros, así como por organismos públicos y privados, por disposición de la Ley, o mediante convenio que celebre la propia Secretaría con los mismos, como auxiliares en la administración y recaudación de los ingresos mencionados; a través de alguno de los medios de pago autorizados en el Código Fiscal o de los medios electrónicos autorizados por la misma Secretaría.
 
 ###### Artículo 5.
-
-*REFORMADO PRIMER PÁRRAFO, B.O. 20 DE JUNIO DE 2006*
 
 El entero de los pagos provisionales de los impuestos a que se refiere el Capítulo Segundo, del Título Segundo de esta Ley, se efectuará a más tardar el día 15 del mes inmediato posterior a aquél al que corresponde el pago.
 
@@ -49,8 +45,6 @@ Tratándose del entero de los pagos definitivos a que se refieren los Capítulos
 La declaración tanto de pagos provisionales, como del ejercicio y definitivas se presentarán en el formato oficial que al efecto autorice y publique en el Boletín Oficial de Gobierno la Secretaría de Finanzas.
 
 ###### Artículo 6.
-
-*REFORMADO PRIMER PÁRRAFO, B.O. 20 DE JUNIO DE 2006*
 
 Los contribuyentes de los impuestos a que se refiere el Capítulo Segundo de esta Ley presentarán declaración anual del ejercicio a más tardar antes de las siguientes fechas:
 
@@ -67,8 +61,6 @@ Para los efectos de esta Ley, se entenderá que se presta el servicio de hospeda
 Tratándose de ingresos que correspondan a residentes fuera del territorio del Estado, que se deriven de un contrato de servicio de hospedaje en la modalidad turística de tiempo compartido, se considerará que la fuente de riqueza se encuentra en territorio del Estado cuando en el mismo estén ubicados el o los bienes inmuebles que se destinen total o parcialmente a dicho servicio.
 
 Se equipara al servicio de hospedaje cuando a través de la enajenación de membresías o títulos similares, cualquiera que sea el nombre con el que se les designe, se permita el uso, goce, disfrute u hospedaje de uno o varios bienes inmuebles o de parte de los mismos, que se destinen a fines turísticos, vacacionales, recreativos, deportivos o cualquier otro.
-
-*REFORMADO [N. DE E. ADICIONADO], B.O. 24 DE DICIEMBRE DE 2008*
 
 También se equipara al servicio de hospedaje, los servicios portuarios de atraque de embarcaciones, prestados por las marinas turísticas.
 
@@ -118,10 +110,6 @@ La tasa de este Impuesto es:
 
 a) Del 2% sobre los valores establecidos en los incisos a), b) y c) del Artículo anterior.
 
-*[N. DE E. SE ADVIERTE QUE ESTE INCISO FUE REFORMADO POR ARTÍCULO TRIGÉSIMO DEL DECRETO 2379, PUBLICADO EN EL B.O. 31 DE OCTUBRE DE 2016, SE SUGIERE CONSULTAR LA PÁGINA 50 DE DICHA PUBLICACIÓN, QUE A LA LETRA DICE: “b) Tratándose de vehículos modelos de más de 10 años anteriores, únicamente se pagará una cuota equivalente a dos veces el valor diario de la Unidad de Medida y Actualización”.]*
-
-*REFORMADO POR ARTÍCULO TRIGÉSIMO SÉPTIMO DEL DECRETO 2379, B.O. 31 DE OCTUBRE DE 2016*
-
 b) Tratándose de vehículos modelos de más de 10 años anteriores, únicamente se pagará una cuota de dos veces el valor diario de la Unidad de Medida y Actualización.
 
 ###### Artículo 12.
@@ -138,8 +126,6 @@ Para los efectos de este Impuesto, se considerará el albergue sin incluir a los
 
 ###### Artículo 14.
 
-*REFORMADO, B.O. 10 DE FEBRERO DE 2012*
-
 Son sujetos de este Impuesto las personas físicas y morales que dentro del Estado de Baja California Sur, de manera permanente o temporal presten servicios de albergue u hospedaje, de manera directa o a través de operadores turísticos, intermediarios, representantes, o como se les designe, en los lugares indicados en el artículo anterior, a cambio de una contraprestación en dinero o especie, sin importar la duración de los mismos.
 
 ###### Artículo 15.
@@ -150,13 +136,9 @@ En los supuestos que el servicio de hospedaje se brinde en inmuebles afectos a l
 
 Cuando los usuarios convengan en recibir la prestación de servicios de hospedaje con otros servicios accesorios, incluidos como tales los de transportación, alimentos, bebidas, uso de instalaciones u otros similares, la base gravable será el 40% del importe total de la facturación, que se tendrá como valor del servicio de hospedaje.
 
-*ADICIONADO, B.O. 24 DE DICIEMBRE DE 2008*
-
 Tratándose de los servicios de hospedaje prestados por las marinas turísticas, se considerará como base de este impuesto el 20% del total de sus ingresos, por atraque de embarcaciones y/o renta de muelles.
 
 ###### Artículo 16.
-
-*REFORMADO, B.O. 16 DE DICIEMBRE DE 2022*
 
 El impuesto se calculará aplicando la tasa del 4% a la base gravable establecida en el artículo anterior.
 
@@ -168,21 +150,15 @@ Se entenderá por traslado del impuesto, el cobro o cargo que el contribuyente d
 
 ###### Artículo 18.
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 16 DE DICIEMBRE DE 2022*
-
 Los ingresos recaudados por este Impuesto se distribuirán conforme a la siguiente:
-
-*REFORMADA, B.O. 16 DE DICIEMBRE DE 2022*
 
 I. Los ingresos que correspondan a tres puntos porcentuales de la tasa referida en el artículo 16 de la presente ley, serán repartidos de la siguiente manera:
 
 a) El 80 por ciento de los ingresos recaudados en cada municipio será transferido por la Secretaría de Finanzas y Administración del Gobierno del Estado a los correspondientes Fideicomisos Estatales constituidos en cada municipio, para ser destinados a su promoción turística nacional e internacional, conforme a las acciones que determinen los comités técnicos de los referidos fideicomisos;
 
-b) El 17.5 por ciento de los ingresos recaudados en cada municipio será (sic) transferidos por la Secretaría de Finanzas y Administración del Gobierno del Estado al Fideicomiso de Turismo Estatal, para ser destinados a la promoción turística de todo el Estado a nivel nacional e internacional, conforme a las acciones que determine su comité técnico; y
+b) El 17.5 por ciento de los ingresos recaudados en cada municipio será transferidos por la Secretaría de Finanzas y Administración del Gobierno del Estado al Fideicomiso de Turismo Estatal, para ser destinados a la promoción turística de todo el Estado a nivel nacional e internacional, conforme a las acciones que determine su comité técnico; y
 
 c) El 2.5 por ciento de los ingresos recaudados en todo el Estado serán ejercidos por la Secretaría de Finanzas y Administración del Gobierno del Estado para cubrir los gastos originados con motivo de la administración del impuesto sobre hospedaje.
-
-*ADICIONADA, B.O. 16 DE DICIEMBRE DE 2022*
 
 II. Los ingresos que correspondan a un punto porcentual de la tasa referida en el artículo 16 de la presente ley, serán transferidos directamente por la Secretaría de Finanzas y Administración del Gobierno del Estado al patrimonio de los Fideicomisos para Obras de Infraestructura Social (FOIS) señalados en la fracción II del artículo 40 de esta ley, para ser destinados a obras de infraestructura social conforme a los siguientes porcentajes:
 
@@ -190,11 +166,9 @@ a) El 60 por ciento de los ingresos se transferirá al Fideicomiso de Obras de I
 
 b) El 40 por ciento restante se repartirá en partes iguales a los Fideicomisos de Obras de Infraestructura Social constituidos en cada uno de los demás municipios del Estado.
 
-III. (DEROGADA, B.O. 16 DE DICIEMBRE DE 2022)
+III. Se deroga.
 
-IV. (DEROGADA, B.O. 16 DE DICIEMBRE DE 2022)
-
-*REFORMADO, B.O. 16 DE DICIEMBRE DE 2022*
+IV. Se deroga.
 
 En caso de obtenerse ingresos excedentes por este impuesto, un punto porcentual de la tasa prevista en el artículo 16, deberá distribuirse en términos de la fracción II del presente artículo; y los ingresos excedentes por este impuesto relativos a los tres puntos porcentuales restantes de la tasa establecida en el artículo citado, deberán distribuirse de la siguiente manera:
 
@@ -230,11 +204,9 @@ I. Solicitar su inscripción en el Registro Estatal de Contribuyentes del Estado
 
 II. Trasladar a los usuarios de los servicios gravados el impuesto correspondiente, y enterarlo en las oficinas o instituciones indicadas en el Artículo 4 y en los plazos establecidos por el Artículo 20 de esta Ley.
 
-Los contribuyentes están obligados a enterar el impuesto, aún cuando no lo hubiesen trasladado a las personas que reciban el servicio de hospedaje.
+Los contribuyentes están obligados a enterar el impuesto, aun cuando no lo hubiesen trasladado a las personas que reciban el servicio de hospedaje.
 
 ###### Artículo 22 Bis.
-
-*ADICIONADO, B.O. 10 DE FEBRERO DE 2012*
 
 Cuando las actividades que son objeto de este impuesto se presten a través de operadores turísticos, intermediarios, representantes, o como se les designe, estos tendrán la obligación de recaudar el impuesto que se cause y efectuar pagos provisionales mensuales a cuenta del impuesto anual en los términos y plazos que se indican en el Artículo 20 de la presente Ley.
 
@@ -246,21 +218,13 @@ Cuando las actividades que son objeto de este impuesto se presten a través de o
 
 Son objeto de este Impuesto, los ingresos o premios derivados de loterías, rifas, sorteos y concursos de toda clase, cuando el billete, boleto, contraseña o cualquier otro comprobante que permita participar en el evento haya sido enajenado o distribuido en el territorio del Estado, siempre que el evento se lleve a cabo en esta entidad federativa o el premio se entregue en la misma.
 
-Se considera que el billete, boleto, contraseña o cualquier otro comprobante que permita participar en el evento se enajenó o distribuyó en el Estado, aún cuando por dicho acto no se haya efectuado cobro alguno.
-
-*ADICIONADO, B.O. 30 DE SEPTIEMBRE DE 2012*
+Se considera que el billete, boleto, contraseña o cualquier otro comprobante que permita participar en el evento se enajenó o distribuyó en el Estado, aun cuando por dicho acto no se haya efectuado cobro alguno.
 
 También es objeto de este impuesto la percepción de premios derivados de la celebración de juegos con apuestas. Para los efectos de este impuesto, se incluyen dentro de los juegos con apuestas, independientemente del nombre con el que se les designe, aquellos en los que el premio se obtenga por la destreza del participante en el uso de máquinas, que en su desarrollo utilicen imágenes visuales electrónicas como números, cartas, símbolos, figuras u otras similares, independientemente de que en alguna etapa de su desarrollo intervenga directa o indirectamente el azar.
 
-*ADICIONADO, B.O. 30 DE SEPTIEMBRE DE 2012*
-
 Igualmente se consideran juegos con apuestas aquellos en los que el participante deba estar presente en el juego, activamente o como espectador, y aquellos juegos en los que el participante haga uso de máquinas que utilicen algoritmos desarrollados en sistemas electrónicos o cualquier otro método mecánico, electrónico o electromagnético en el que la obtención del premio no dependa de factores controlables o susceptibles de ser conocidos o dominados por el participante.
 
-*ADICIONADO, B.O. 30 DE SEPTIEMBRE DE 2012*
-
 Asimismo, quedan comprendidos en los juegos con apuestas, los de apuestas remotas, también conocidos como libros foráneos, autorizados por autoridad competente, para captar y operar cruces de apuestas en eventos, competencias deportivas y juegos permitidos por la Ley, realizados en el extranjero o en territorio nacional, transmitidos en tiempo real y de forma simultánea en video y audio.
-
-*ADICIONADO, B.O. 30 DE SEPTIEMBRE DE 2012*
 
 De igual forma, quedan comprendidos en los juegos con apuestas, aquéllos establecimientos autorizados por autoridad competente en los que se reciban, capten, crucen o exploten apuestas.
 
@@ -274,8 +238,6 @@ II. Rifa, lotería o sorteo, todo evento en el cual se participe mediante un bol
 
 No se considerará como premio el reintegro correspondiente al billete que permitió participar en loterías.
 
-*ADICIONADA, B.O. 30 DE SEPTIEMBRE DE 2012*
-
 III. Para los efectos de este impuesto, se considera apuesta el monto susceptible de apreciarse en moneda nacional que se arriesga en un juego de los que requieran permiso de conformidad con lo dispuesto en la Ley Federal de Juegos y Sorteos, y su Reglamento, con la posibilidad de obtener o ganar un premio, cuyo monto sumado a la cantidad arriesgada deberá ser superior a ésta.
 
 ###### Artículo 25.
@@ -288,11 +250,11 @@ II. Las unidades económicas a que alude el tercer párrafo del Artículo Segund
 
 Se consideran sujetos de este Impuesto, las personas a que alude este artículo, que obtengan los premios gravados por este impuesto en los siguientes casos:
 
-a). Que el evento se desarrolle fuera del Estado y el premio se entregue en el mismo.
+a) Que el evento se desarrolle fuera del Estado y el premio se entregue en el mismo.
 
-b). Que el organizador sea residente de otra entidad federativa y el billete, boleto, contraseña o cualquier otro comprobante que permita participar en el evento, se haya enajenado o distribuido en el Estado.
+b) Que el organizador sea residente de otra entidad federativa y el billete, boleto, contraseña o cualquier otro comprobante que permita participar en el evento, se haya enajenado o distribuido en el Estado.
 
-c). Que el evento se desarrolle en el Estado y el premio se entregue en otra entidad federativa.
+c) Que el evento se desarrolle en el Estado y el premio se entregue en otra entidad federativa.
 
 ###### Artículo 26.
 
@@ -315,8 +277,6 @@ El monto del impuesto se calculará, aplicando a la base gravable a que alude el
 Las personas o instituciones que organicen, celebren los eventos, o entreguen los premios a que se refiere el Artículo 23 de esta Ley, están obligados a retener el impuesto que causen los sujetos mencionados en el Artículo 25 de esta Ley.
 
 La retención del impuesto prevista en el párrafo anterior deberá efectuarse al momento de realizar la entrega del premio.
-
-*ADICIONADO, B.O. 30 DE SEPTIEMBRE DE 2012*
 
 Los organismos públicos descentralizados de la Administración Pública Federal, aunque conforme a otras Leyes o Decretos no causen impuestos locales o estén exentos de ellos, deberán efectuar las retenciones de este impuesto y enterarlo de acuerdo al párrafo anterior.
 
@@ -344,11 +304,11 @@ Se exceptúa de la obligación de retener el impuesto al ganador del premio cuan
 
 Los ingresos provenientes de premios derivados de loterías, rifas, sorteos o concursos que sean donados por el contribuyente a instituciones de beneficencia y asistencia social ubicadas en el Estado de Baja California Sur, se considerarán exentos del pago de este impuesto hasta por el monto de lo donado.
 
-##### Sección Segunda · Del Impuesto por la Prestación de Servicios de Juegos con Apuestas y Concursos
+##### Sección Segunda · Del Impuesto por la Prestación de Servicios de Juegos con
+
+Apuestas y Concursos
 
 ###### Artículo 32-A.
-
-*ADICIONADO, B.O. 30 DE SEPTIEMBRE DE 2012*
 
 Son objeto de este impuesto las actividades de prestación de servicios consistentes en juegos con apuestas que se realicen en el territorio del Estado, independientemente del nombre con el que se les designe y que requieran permiso de conformidad con lo dispuesto en la Ley Federal de Juegos y Sorteos, y su Reglamento, así como los juegos y concursos en los que el premio se obtenga por la destreza del participante en el uso de máquinas o que en su desarrollo utilicen imágenes visuales electrónicas como números, símbolos, figuras u otras similares.
 
@@ -356,13 +316,9 @@ Quedan comprendidos en los juegos con apuestas, aquellos en los que sólo se rec
 
 ###### Artículo 32-B.
 
-*ADICIONADO, B.O. 30 DE SEPTIEMBRE DE 2012*
-
 Son sujetos de este impuesto las personas físicas, morales o unidades económicas sin personalidad jurídica, que en el territorio del Estado realicen las actividades de prestación de servicios a que se refiere el artículo 32-A de esta Ley, independientemente de que se trate de administradores, organizadores o anfitriones de algún establecimiento donde se lleve a cabo la prestación de los servicios. Son también sujetos de este impuesto las personas que paguen los premios, cuando sean distintas de las mencionadas en este artículo.
 
 ###### Artículo 32-C.
-
-*ADICIONADO, B.O. 30 DE SEPTIEMBRE DE 2012*
 
 Será base de este Impuesto:
 
@@ -378,31 +334,21 @@ Cuando el monto de las disminuciones a que se refieren las fracciones anteriores
 
 ###### Artículo 32-D.
 
-*ADICIONADO, B.O. 30 DE SEPTIEMBRE DE 2012*
-
 Este impuesto se determinará aplicando una tasa del 6% sobre la base del impuesto a que se refiere el artículo anterior.
 
 ###### Artículo 32-E.
-
-*ADICIONADO, B.O. 30 DE SEPTIEMBRE DE 2012*
 
 Este impuesto se causa en el momento que se entreguen a los participantes fichas, tarjetas, contraseñas, bandas magnéticas, dispositivos electrónicos u objetos similares que se utilicen para apostar en sustitución de cantidades de dinero y sean aceptadas para esos fines por la persona que realice el juego o en el momento de participación en el concurso.
 
 ###### Artículo 32-F.
 
-*ADICIONADO, B.O. 30 DE SEPTIEMBRE DE 2012*
-
 No se pagará este impuesto cuando la prestación del servicio a que se refiere este impuesto se realice por organismos o instituciones de enseñanza con reconocimiento de validez oficial de estudios, de asistencia social o de beneficencia, debidamente autorizadas por las Leyes de la materia.
 
 ###### Artículo 32-G.
 
-*ADICIONADO, B.O. 30 DE SEPTIEMBRE DE 2012*
-
 Los sujetos obligados al pago de los impuestos a que se refiere esta Sección, realizarán el pago a más tardar el día 20 del mes siguiente a aquél al que corresponda el pago, debiendo presentarse la declaración tratándose del Impuesto sobre la Obtención de Premios, en la oficina recaudadora que corresponda al domicilio en donde hayan sido pagados o entregados los premios y tratándose del Impuesto por la Prestación de Servicios de Juegos con Apuestas y Concursos, en la oficina recaudadora que corresponda al domicilio en donde se hayan organizado o celebrado tales eventos. Dicho pago se entenderá definitivo.
 
 ###### Artículo 32-H.
-
-*ADICIONADO, B.O. 30 DE SEPTIEMBRE DE 2012*
 
 Las personas físicas, morales o unidades económicas sin personalidad jurídica, que organicen, celebren, enajenen o vendan directamente o a través de terceras personas, billetes, boletos, contraseñas o cualquier otro comprobante que permita participar en los eventos a que se refiere el objeto de los impuestos a que se refiere esta sección, tendrán las siguientes obligaciones:
 
@@ -416,31 +362,21 @@ III. Conservar a disposición de las autoridades fiscales y exhibir cuando se le
 
 ###### Artículo 33.
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 7 DE OCTUBRE DE 2011*
-
 Son objeto de este impuesto los pagos efectuados en dinero o en especie por concepto de remuneraciones al trabajo personal prestado bajo la subordinación y dependencia de un patrón, independientemente de la designación que se les dé, dentro del territorio del Estado.
-
-*REFORMADO, B.O. 7 DE OCTUBRE DE 2011*
 
 Para los efectos de este gravamen, se consideran remuneraciones al trabajo personal prestado bajo la subordinación y dependencia de un patrón las siguientes: sueldos y salarios, cantidades pagadas por tiempo extraordinario, premios, primas, bonos, estímulos e incentivos, gratificaciones, aguinaldos, participación patronal al fondo de ahorros, primas de antigüedad, participación de los trabajadores en las utilidades de la empresa, comisiones, pagos realizados a administradores, comisarios o miembros de los consejos directivos de vigilancia o de administración de sociedades o asociaciones, ayuda para despensas o transporte, primas de seguros para gastos médicos o de vida, honorarios asimilables a los salarios.
 
 Para los efectos de este impuesto, se considerarán honorarios asimilables a salarios, los percibidos cuando las personas presten servicios preponderantemente a un prestatario, si dichos servicios se llevan a cabo en instalaciones de éste último, o si dichos ingresos representan para el prestador más del 50% de los ingresos que deriven de un servicio personal independiente.
 
-*ADICIONADO, B.O. 7 DE OCTUBRE DE 2011*
-
 Para los efectos de este impuesto, la prestación del servicio personal subordinado debe realizarse en territorio del Estado, con independencia de la forma y lugar de pago.
 
 ###### Artículo 34.
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 7 DE OCTUBRE DE 2011*
-
-Son sujetos de este impuesto las personas físicas o morales que realicen los pagos a que se refiere el artículo anterior, aún cuando no tuvieren domicilio, de cualquier tipo, en el Estado.
+Son sujetos de este impuesto las personas físicas o morales que realicen los pagos a que se refiere el artículo anterior, aun cuando no tuvieren domicilio, de cualquier tipo, en el Estado.
 
 Están obligados a retener y enterar este Impuesto en los términos de la presente ley, quienes obtengan de otras personas físicas o morales, en su calidad de intermediarias, de conformidad a los Artículos 13, 14 y 15 de la Ley Federal del Trabajo, domiciliadas dentro o fuera del territorio de esta entidad, la prestación de un servicio personal subordinado, siempre que el mismo se preste dentro del territorio del Estado. En este caso deberán entregar a la persona física o moral que les proporcione los trabajadores, la constancia de retención correspondiente.
 
 ###### Artículo 35.
-
-*REFORMADO PRIMER PÁRRAFO, B.O. 7 DE OCTUBRE DE 2011*
 
 Es base de este impuesto, el monto total de los pagos a que se refiere el artículo 33 de esta ley, erogados por los sujetos de este gravamen.
 
@@ -451,10 +387,6 @@ No forman parte de la base de este Impuesto, los siguientes conceptos:
 I. Instrumentos y herramientas de trabajo.
 
 II. Las cuotas por concepto de aportaciones de seguridad social efectuadas al Instituto Mexicano del Seguro Social y al Instituto del Fondo Nacional de la Vivienda de los Trabajadores.
-
-*[N. DE E. SE ADVIERTE QUE ESTA FRACCIÓN FUE REFORMADA POR ARTÍCULO TRIGÉSIMO DEL DECRETO 2379, PUBLICADO EN EL B.O. 31 DE OCTUBRE DE 2016, SE SUGIERE CONSULTAR LA PÁGINA 51 DE DICHA PUBLICACIÓN, QUE A LA LETRA DICE: "III. Los vales de despensa, canjeables por artículos de primera necesidad, en cantidad que no rebase el 40% del valor de la Unidad de Medida y Actualización, pagándose por el excedente el impuesto."]*
-
-*REFORMADA POR ARTÍCULO TRIGÉSIMO SÉPTIMO DEL DECRETO 2379, B.O. 31 DE OCTUBRE DE 2016*
 
 III. Los vales de despensa, canjeables por artículos de primera necesidad, en cantidad que no rebase el 40% del valor diario de la Unidad de Medida y Actualización, pagándose por el excedente el impuesto.
 
@@ -470,9 +402,7 @@ VIII. Viáticos.
 
 ###### Artículo 36.
 
-*REFORMADO, B.O. 31 DE DICIEMBRE DE 2025*
-
-Este impuesto se causará, liquidará y pagará en razón del 3% sobre el monto total de los pagos a que se refiere el artículo anterior, efectuados durante el mes calendario anterior a la fecha en que se realice el pago, aun cuando no exceda del valor diario de la Unidad de Medida y Actualización.
+Este impuesto se causará, liquidará y pagará a razón del 3% sobre el monto total de los pagos a que se refiere el artículo anterior, efectuados durante el mes calendario anterior a la fecha en que se realice el pago, aun cuando no exceda del valor diario de la Unidad de Medida y Actualización.
 
 ###### Artículo 37.
 
@@ -486,11 +416,7 @@ Para efectos de la fecha de pago de este impuesto se estará a lo dispuesto en e
 
 ###### Artículo 38.
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 7 DE OCTUBRE DE 2011*
-
 Son obligaciones de los contribuyentes de este impuesto:
-
-*REFORMADA, B.O. 7 DE OCTUBRE DE 2011*
 
 I. Inscribirse en el Registro Estatal de Contribuyentes en la Dirección de Ingresos, Recaudación o Subrecaudación de Rentas de la Secretaría de Finanzas que corresponda a su domicilio fiscal, y en caso de que no tuvieren domicilio, de cualquier tipo, en el Estado, el que corresponda al lugar en el que los trabajadores prestan el servicio personal subordinado, dentro de los quince días hábiles siguientes al de iniciación de actividades, utilizando al efecto, las formas oficiales aprobadas por la Secretaría de Finanzas, con los datos que las mismas exijan.
 
@@ -518,209 +444,219 @@ Para los efectos de la Fracción II de este artículo, se consideran institucion
 
 ###### Artículo 40.
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 31 DE DICIEMBRE DE 2015*
-
 Los ingresos recaudados por el Impuesto Sobre Nóminas que se entreguen al Gobierno del Estado, se destinarán íntegramente a la realización de inversiones públicas productivas; en el caso de los Municipios, se estará a lo dispuesto en la fracción II del presente artículo. Su distribución se realizará de la manera siguiente:
-
-*REFORMADA, B.O. 11 DE MARZO DE 2008*
 
 I. El 62.4% de estos recursos se entregarán al Gobierno del Estado para su aplicación conforme los mecanismos que el mismo acuerde;
 
-*REFORMADA, B.O. 31 DE DICIEMBRE DE 2015*
-
 II. El 37.6% restante se distribuirá entre los Municipios del Estado conforme a los porcentajes establecidos en el artículo 6 de la Ley de Coordinación Fiscal del Estado de Baja California Sur. El 53.2% de estos recursos será depositado directamente por la Secretaría de Finanzas del Gobierno del Estado al patrimonio del Fideicomiso para Obras de Infraestructura Social constituido en cada municipio; el 46.8% restante lo recibirá cada municipio y podrá ejercerlo de manera directa en obras de infraestructura social y/o al pago de alumbrado público.
 
-#### Capítulo Quinto · De los impuestos cedulares a los ingresos de las personas físicas Disposiciones Generales
+#### Capítulo Quinto · De los impuestos cedulares a los ingresos de las personas físicas
+
+Disposiciones Generales
+
+Derogado
 
 ###### Artículo 41.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 42.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 43.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 44.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 45.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 46.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 47.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 48.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 49.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 50.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
-##### Sección II · A los ingresos por arrendamiento y en general por otorgar el uso o goce temporal de inmuebles
+##### Sección II · A los ingresos por arrendamiento y en general por otorgar
+
+el uso o goce temporal de inmuebles
 
 ###### Artículo 51.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 52.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 53.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 54.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 55.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 56.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ##### Sección III · A los ingresos derivados de la enajenación de inmuebles
 
 ###### Artículo 57.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 58.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 59.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 60.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 61.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 62.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 63.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 64.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ##### Sección IV · A los ingresos por actividades empresariales
 
-##### Sección IV · . I
+##### Sección IV · I
+
+De las personas físicas con actividades empresariales
 
 ###### Artículo 65.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 66.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 67.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 68.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 69.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 70.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 71.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 72.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 73.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 74.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 75.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
-##### Sección IV · . II
+##### Sección IV · II
+
+Del régimen intermedio
 
 ###### Artículo 76.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 77.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 78.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 79.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
-##### Sección IV · . III
+##### Sección IV · III
+
+Del régimen de pequeños contribuyentes
 
 ###### Artículo 80.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 81.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 82.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
-#### Capítulo Sexto · De los requisitos de las deducciones, de las inversiones y de la deducción inmediata
+#### Capítulo VI · De los requisitos de las deducciones, de las inversiones
+
+y de la deducción inmediata
+
+Derogado
 
 ###### Artículo 83.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 84.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 85.
 
@@ -728,25 +664,25 @@ II. El 37.6% restante se distribuirá entre los Municipios del Estado conforme a
 
 ###### Artículo 86.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 87.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
 ###### Artículo 88.
 
-(DEROGADO, B.O. 28 DE FEBRERO DE 2006)
+Derogado.
 
-#### Capítulo VII · (sic)
+#### Capítulo VII · De las facultades de las autoridades fiscales
 
 ###### Artículo 89.
 
-(DEROGADO, B.O. 20 DE JUNIO DE 2006)
+Se deroga.
 
 ###### Artículo 90.
 
-(DEROGADO, B.O. 20 DE JUNIO DE 2006)
+Se deroga.
 
 ### Título Tercero · De los derechos
 
@@ -754,81 +690,89 @@ II. El 37.6% restante se distribuirá entre los Municipios del Estado conforme a
 
 ###### Artículo 91.
 
-(DEROGADO, B.O. 24 DE DICIEMBRE DE 2008)
+Se deroga.
 
 ###### Artículo 92.
 
-(DEROGADO, B.O. 24 DE DICIEMBRE DE 2008)
+Se deroga.
 
 ###### Artículo 93.
 
-(DEROGADO, B.O. 24 DE DICIEMBRE DE 2008)
+Se deroga.
 
-#### Capítulo Segundo · De los derechos por legalización de firmas, certificaciones y copias certificadas de documentos
+#### Capítulo Segundo · De los derechos por legalización de firmas, certificaciones y copias
 
-##### Sección I · De los derechos por servicios prestados por las autoridades de la secretaría general de gobierno
+certificadas de documentos
+
+##### Sección I · De los derechos por servicios prestados por las autoridades de la
+
+secretaría general de gobierno
 
 ###### Artículo 94.
 
-(DEROGADO, B.O. 24 DE DICIEMBRE DE 2008)
+Se deroga.
 
 ###### Artículo 95.
 
-(DEROGADO, B.O. 24 DE DICIEMBRE DE 2008)
+Se deroga.
 
 ###### Artículo 96.
 
-(DEROGADO, B.O. 24 DE DICIEMBRE DE 2008)
+Se deroga.
 
 ###### Artículo 97.
 
-(DEROGADO, B.O. 24 DE DICIEMBRE DE 2008)
+Se deroga.
 
 ##### Sección II · De los derechos prestados por las autoridades fiscales
 
 ###### Artículo 98.
 
-(DEROGADO, B.O. 24 DE DICIEMBRE DE 2008)
+Se deroga.
 
-##### Sección III · De los derechos por servicios prestados por la Secretaría de Planeación Urbana, Infraestructura y Ecología
+##### Sección III · De los derechos por servicios prestados por la Secretaría de
+
+Planeación Urbana, Infraestructura y Ecología
 
 ###### Artículo 99.
 
-(DEROGADO, B.O. 24 DE DICIEMBRE DE 2008)
+Se deroga.
 
 ###### Artículo 100.
 
-(DEROGADO, B.O. 24 DE DICIEMBRE DE 2008)
+Se deroga.
 
 ###### Artículo 101.
 
-(DEROGADO, B.O. 24 DE DICIEMBRE DE 2008)
+Se deroga.
 
-##### Sección IV · Por los servicios prestados por la Comisión Estatal para la Protección contra Riesgos Sanitarios (COEPRIS-BCS)
+##### Sección IV · Por los servicios prestados por la Comisión Estatal para la Protección
+
+contra riesgos sanitarios (COEPRIS-BCS)
 
 ###### Artículo 102.
 
-(DEROGADO, B.O. 24 DE DICIEMBRE DE 2008)
+Se deroga.
 
 ###### Artículo 103.
 
-(DEROGADO, B.O. 24 DE DICIEMBRE DE 2008)
+Se deroga.
 
 ###### Artículo 104.
 
-(DEROGADO, B.O. 24 DE DICIEMBRE DE 2008)
+Se deroga.
 
 ###### Artículo 105.
 
-(DEROGADO, B.O. 24 DE DICIEMBRE DE 2008)
+Se deroga.
 
 ###### Artículo 106.
 
-(DEROGADO, B.O. 24 DE DICIEMBRE DE 2008)
+Se deroga.
 
 ### Título Cuarto · De las contribuciones especiales de mejoras sociales
 
-#### Capítulo Único · Capítulo Único
+#### Capítulo Único
 
 ###### Artículo 107.
 
@@ -870,7 +814,7 @@ III. Urbanizaciones;
 
 a) Guarniciones y banquetas.
 
-b). Construcción, pavimentación, repavimentación o mantenimiento de calles, vialidades o caminos rurales.
+b) Construcción, pavimentación, repavimentación o mantenimiento de calles, vialidades o caminos rurales.
 
 IV. Construcciones o reparación de edificios públicos:
 
@@ -890,7 +834,7 @@ V. Adquisición o expropiación de inmuebles para la ejecución de obras públic
 
 VI. Adquisición de equipo para la prestación de servicios públicos;
 
-VII. En general, cualquier obra pública o acción de beneficio social.
+VII. En general, cualquier obra pública o acción de beneficio social;
 
 ###### Artículo 113.
 
@@ -1008,23 +952,23 @@ Si la obra no se realiza, los aportadores que hubieran pagado, podrán solicitar
 
 ### Título Quinto · De los productos
 
-#### Capítulo Único · Capítulo Único
+#### Capítulo Único
 
 ###### Artículo 125.
 
-(DEROGADO, B.O. 24 DE DICIEMBRE DE 2008)
+Se deroga.
 
 ###### Artículo 126.
 
-(DEROGADO, B.O. 24 DE DICIEMBRE DE 2008)
+Se deroga.
 
 ###### Artículo 127.
 
-(DEROGADO, B.O. 24 DE DICIEMBRE DE 2008)
+Se deroga.
 
 ### Título Sexto · Aprovechamientos
 
-#### Capítulo Único · Capítulo Único
+#### Capítulo Único
 
 ###### Artículo 128.
 
@@ -1036,7 +980,7 @@ Quedan comprendidos dentro de los términos del Artículo anterior:
 
 I. Recargos;
 
-II. Intereses derivados del pago extemporáneos (sic) de productos;
+II. Intereses derivados del pago extemporáneos de productos;
 
 III. Cauciones cuyas pérdidas se declaren por resolución firme a favor del Estado, así como los intereses que se generen por la misma;
 
@@ -1052,51 +996,37 @@ VIII. Otros aprovechamientos no especificados.
 
 ###### Artículo 129 Bis.
 
-*ADICIONADO, B.O. 30 DE NOVIEMBRE DE 2016*
-
 Los turistas extranjeros que ingresen al Estado pagarán el aprovechamiento a que se refiere el presente Artículo por el uso y aprovechamiento de obras que realiza el Estado destinadas a infraestructura sobre bienes de dominio público y por la prestación de servicios en el ejercicio de sus funciones de derecho público, tendientes a prevenir, mitigar o compensar las alteraciones o afectaciones a éstas.
-
-*REFORMADO, B.O. 27 DE DICIEMBRE DE 2021*
 
 Es sujeto de este aprovechamiento todo visitante extranjero con fines turísticos que ingrese al Estado de Baja California Sur y permanezca por más de 24 horas en el Estado. Para efectos de este aprovechamiento se entiende por turista lo establecido en la fracción XX del artículo 3 de la Ley General de Turismo, y la fracción XIX del artículo 5 de la Ley de Turismo para el Estado de Baja California Sur.
 
 El aprovechamiento se fijará a razón de una cuota de \$350.00 pesos, misma que será actualizada anualmente el primero de enero de cada año, considerando el periodo comprendido desde el decimotercer mes inmediato anterior y hasta el último mes anterior a aquél en que se efectúa la actualización. Para tal efecto, se aplicará el factor de actualización que resulte de dividir el Índice Nacional de Precios al Consumidor del mes inmediato anterior al más reciente del periodo, entre el Índice Nacional de Precios al Consumidor correspondiente al mes anterior al más antiguo del periodo.
 
-*DEROGADO CUARTO PÁRRAFO, B.O. 27 DE DICIEMBRE DE 2021*
+Se deroga.
 
-*DEROGADO QUINTO PÁRRAFO, B.O. 27 DE DICIEMBRE DE 2021*
+Se deroga.
 
-*DEROGADO SEXTO PÁRRAFO, B.O. 27 DE DICIEMBRE DE 2021*
+Se deroga.
 
-*DEROGADO SÉPTIMO PÁRRAFO, B.O. 27 DE DICIEMBRE DE 2021*
+Se deroga.
 
-*DEROGADO OCTAVO PÁRRAFO, B.O. 27 DE DICIEMBRE DE 2021*
-
-*ADICIONADO, B.O. 27 DE DICIEMBRE DE 2021*
+Se deroga.
 
 El aprovechamiento deberá ser enterado a la autoridad fiscal por los turistas extranjeros que permanezcan en el Estado durante más de 24 horas, a través de los mecanismos que defina la Secretaría de Finanzas y Administración; sin menoscabo de los mecanismos jurídicos establecidos en el artículo 4 de la presente Ley.
-
-*REFORMADO, B.O. 27 DE DICIEMBRE DE 2021*
 
 La Secretaría de Finanzas y Administración a través de las Reglas de Carácter General determinará los mecanismos para recaudar y enterar el aprovechamiento referido, así como el formato oficial en el que se establezcan los datos generales de cada turista extranjero que pague el aprovechamiento.
 
 ###### Artículo 129 Ter.
 
-*ADICIONADO, B.O. 30 DE MAYO DE 2017*
-
 Los ingresos recaudados por el aprovechamiento a que se refiere el artículo 129 Bis de esta Ley, serán distribuidos de la siguiente manera:
 
-*REFORMADA, B.O. 27 DE DICIEMBRE DE 2021*
-
 I. El 80% de estos recursos será depositado directamente por la Secretaría de Finanzas y Administración del Gobierno del Estado al Fideicomiso para la Administración del Aprovechamiento por el Uso de la Infraestructura Estatal y se utilizarán para el fortalecimiento de la Seguridad Pública y víctimas del delito, así como de la Salud, del Apoyo al Empleo, del Deporte, del Desarrollo agropecuario y pesquero, de la infraestructura turística y social, de la vivienda, de la Educación y de la Cultura en el Estado.
-
-*REFORMADA, B.O. 27 DE DICIEMBRE DE 2021*
 
 II. El 20% restante de los recursos, será aplicado para que el Gobierno del Estado pueda llevar a cabo la recaudación del aprovechamiento, así como las mejoras a la infraestructura y actualizaciones que sean necesarias para tal fin.
 
 ### Título Séptimo · De las participaciones e incentivos federales
 
-#### Capítulo Único · Capítulo Único
+#### Capítulo Único
 
 ###### Artículo 130.
 
@@ -1126,7 +1056,7 @@ Son subsidios federales los recursos que percibe el Estado, de manera no recurre
 
 ### Título Noveno · De los ingresos extraordinarios
 
-#### Capítulo Único · Capítulo Único
+#### Capítulo Único
 
 ###### Artículo 135.
 
@@ -1142,7 +1072,7 @@ IV. Cualesquiera otros no especificados.
 
 ### Título Décimo · De las reducciones para pensionados y jubilados
 
-#### Capítulo Único · Capítulo Único
+#### Capítulo Único
 
 ###### Artículo 136.
 
@@ -1158,248 +1088,194 @@ IV. Otras Instituciones de Seguridad Social que presten servicios en las diversa
 
 ###### Artículo 137.
 
-*REFORMADO, B.O. 24 DE DICIEMBRE DE 2008*
-
 Se establece a favor de los pensionados, jubilados y adultos mayores de 60 años, una reducción del 50% en el pago del Impuesto Sobre Enajenación de Bienes Muebles.
 
 El beneficio a que se refiere este artículo podrá hacerse efectivo en una sola ocasión por año, únicamente en los actos relativos a la persona del pensionado, jubilado o adulto mayor de 60 años.
 
 ## TRANSITORIOS
 
-**Transitorio PRIMERO.**
+PRIMERO: El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-: El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
+SEGUNDO: Se abroga la Ley de Hacienda del Estado de Baja California Sur, del 29 de junio de 2001.
 
-**Transitorio SEGUNDO.**
+TERCERO: Se derogan todas las disposiciones fiscales que se opongan a la presente Ley.
 
-: Se abroga la Ley de Hacienda del Estado de Baja California Sur, del 29 de junio de 2001.
+Dado en la Sala de Sesiones del Poder Legislativo del Estado, en La Paz, Baja California Sur, a los veinte días del mes de febrero del año dos mil seis. Presidente.- Dip. Rogelio Martínez Santillán.- Rúbrica. Secretaria.- Dip. Blanca Guadalupe Guluarte Guluarte.- Rúbrica.
 
-**Transitorio TERCERO.**
+TRANSITORIOS DECRETO No. 1611
 
-: Se derogan todas las disposiciones fiscales que se opongan a la presente Ley.
+ARTÍCULO PRIMERO.- El presente decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-DADO EN LA SALA DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, CAPITAL DEL ESTADO DE BAJA CALIFORNIA SUR, A LOS VEINTE DÍAS DEL MES DE FEBRERO DEL AÑO DOS MIL SEIS.
+ARTÍCULO SEGUNDO.- Los créditos fiscales causados hasta la fecha, en virtud de las contribuciones a que se refieren los capítulos Quinto y Sexto que se derogan, así como sus accesorios, quedan extinguidos en virtud del presente decreto.
 
-DIP. ROGELIO MARTINEZ SANTILAN
+ARTÍCULO TERCERO.- Quedan derogadas aquellas disposiciones que se opongan al presente decreto.
 
-P R E S I D E N T E
+Dado en el Salón de Sesiones del Poder Legislativo del Estado, en La Paz, Baja California Sur, a los 27 días del mes de febrero de 2006. Presidente.- Dip. Profr. Rogelio Martínez Santillán.- Rúbrica. Secretaria.- Dip. Blanca Guadalupe Guluarte Guluarte.- Rúbrica.
 
-DIP. BLANCA GUADALUPE GULUARTE GULUARTE
+TRANSITORIOS DECRETO No. 1616
 
-S E C R E T A R I A
+PRIMERO.- El presente Decreto entrara en vigor al día siguiente de su publicación en el boletín Oficial del Gobierno del Estado.
 
-EN CUMPLIMIENTO A LO DISPUESTO POR LA FRACCIÓN II DEL ARTÍCULO 79 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE BAJA CALIFORNIA SUR, EN LA RESIDENCIA DEL PODER EJECUTIVO, A LOS VEINTE DÍAS DEL MES DE FEBRERO DEL AÑO DOS MIL SEIS.
+SEGUNDO.- El impuesto sobre nómina causado durante el mes de febrero de 2006, se causara a una tasa del 2% y será a partir del 1 de marzo de 2006, que se causara a la tasa de 2.5%.
 
-A T E N T A M E N T E
+TERCERO.- Se derogan las disposiciones legales que se opongan al presente Decreto.
 
-SUFRAGIO EFECTIVO. NO REELECCIÓN.
+Dado en la Sala de Sesiones del Poder Legislativo, en La Paz, Baja California Sur, a los 01 de junio de 2006. Presidente.- Dip. Octavio Reséndiz Cornejo.- Rúbrica. Secretaria.- Dip. Silvia Adela Cueva Tabardillo.- Rúbrica.
 
-EL C. GOBERNADOR CONSTITUCIONAL DEL ESTADO DE BAJA CALIFORNIA SUR
+TRANSITORIO DECRETO No. 1623
 
-NARCISO AGÚNDEZ MONTAÑO
+Artículo Único.- El presente decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-EL C. SECRETARIO GENERAL DE GOBIERNO
+Dado en el Salón de Sesiones del Poder Legislativo del Estado, en La Paz, Baja California Sur, a los 29 días del mes de junio de 2006. Presidente.- Octavio Reséndiz Cornejo.- Rúbrica. Secretaria.- Dip. Silvia Adela Cueva Tabardillo.- Rúbrica.
 
-VÍCTOR MANUEL GULUARTE CASTRO
+TRANSITORIO DECRETO No. 1742
 
-N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.
+ÚNICO.- El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-B.O. 28 DE FEBRERO DE 2006.
+Dado en la Sala de Sesiones del Poder Legislativo, La Paz, Baja California Sur, a los once días del mes de marzo de dos mil ocho. Presidente.- Dip. José Carlos López Cisneros.- Rúbrica. Secretaria.- Dip. Ana Luisa Yuen Santa Ana.- Rúbrica.
 
-**Artículo Primero.**
+TRANSITORIO DECRETO No. 1783
 
-El presente decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+ÚNICO.- El presente decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-**Artículo Segundo.**
+Dado en el Salón de Sesiones del Poder Legislativo del Estado, en La Paz, Baja California Sur, a los nueve días del mes de diciembre del año 2008. Presidente.- Dip. Armando Cota Núñez.- Rúbrica. Secretaria.- Dip. Ady Margarita Núñez Abin.- Rúbrica.
 
-Los créditos fiscales causados hasta la fecha, en virtud de las contribuciones a que se refieren los capítulos Quinto y Sexto que se derogan, así como sus accesorios, quedan extinguidos en virtud del presente decreto.
+TRANSITORIOS DECRETO No. 1827
 
-**Artículo Tercero.**
+ÚNICO.- El presente Decreto entrará en vigor a partir del uno de enero del año dos mil diez, previa su publicación, en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-Quedan derogadas aquellas disposiciones que se opongan al presente decreto.
+DADO EN LA SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, La Paz Baja California Sur, a los ocho días del mes de diciembre del año dos mil nueve. Presidente.- Dip. Guillermo Santillán Meza.- Rúbrica. Secretario.- Dip. Juan Norberto Hernández Paularena.- Rúbrica.
 
-B.O. 20 DE JUNIO DE 2006.
+*FE DE ERRATAS AL DECRETO 1827*
 
-**Transitorio PRIMERO.**
+EN EL DECRETO 1827, MEDIANTE LA CUAL SE REFORMA LA FRACCIÓN II DEL ARTÍCULO 40 DE LA LEY DE HACIENDA DEL ESTADO DE BAJA CALIFORNIA SUR; SE REFORMA LA FRACCIÓN I DEL ARTÍCULO 1 Y LOS ARTÍCULOS 3 Y 4 PASANDO LOS INCISOS D),E) Y F), A SER INCISOS A), B) Y C) DEL ARTICULO 4 BIS, Y EL INCISO G) A SER INCISO E) DEL MISMO ARTICULO; SE ADICIONA UN INCISO L) AL ARTÍCULO 2, ASÍ COMO LOS ARTÍCULOS 4 BIS, 8 BIS Y 9 BIS DE LA LEY DE COORDINACIÓN FISCAL DEL ESTADO DE BAJA CALIFORNIA SUR, PUBLICADO EN EL BOLETÍN OFICIAL DEL GOBIERNO DEL ESTADO DE BAJA CALIFORNIA SUR, EL DÍA 31 DE DICIEMBRE DE 2009, PARA LOS EFECTOS A QUE HAYA LUGAR SE REALIZA LA SIGUIENTE:
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
+F E D E E R R A T A S
 
-**Transitorio SEGUNDO.**
+SE PUBLICÓ:
 
-El impuesto sobre nómina causado durante el mes de febrero de 2006, se causará a una tasa del 2% y será a partir del 1 de marzo de 2006, que se causará a la tasa de 2.5%.
+SE REFORMA LA FRACCIÓN II DEL ARTÍCULO 40 DE LA LEY DE HACIENDA DEL ESTADO DE BAJA CALIFORNIA SUR, PARA QUEDAR COMO SIGUE:
 
-**Transitorio TERCERO.**
+Artículo 40.- . . .
 
-Se derogan las disposiciones legales que se opongan al presente Decreto.
+I.- . . .
 
-B.O. 11 DE JULIO DE 2006.
+II.- El 37% restante se distribuirá entre los municipios del Estado conforme a los porcentajes establecidos en el artículo 6 de la ley de Coordinación Fiscal del Estado de Baja California Sur. El 53% de estos recursos será depositado directamente por la Secretaría de Finanzas del Gobierno del Estado al patrimonio del Fideicomiso para Obras de Infraestructura Social constituido en cada municipio; el 46.8% restante lo recibirá cada municipio y podrá ejercerlo de manera directa en obras de infraestructura social o depositarlo en citado fideicomiso.
 
-**Artículo Único.**
+DEBE DECIR:
 
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado.
+SE REFORMA LA FRACCIÓN II DEL ARTÍCULO 40 DE LA LEY DE HACIENDA DEL ESTADO DE BAJA CALIFORNIA SUR, PARA QUEDAR COMO SIGUE:
 
-B.O. 11 DE MARZO DE 2008.
+Artículo 40.- . . .
 
-**Transitorio ÚNICO.**
+I.- . . .
 
-El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+II.- El 37.6 % restante se distribuirá entre los municipios del Estado conforme a los porcentajes establecidos en el artículo 6 de la ley de Coordinación Fiscal del Estado de Baja California Sur. El 53.2% de estos recursos será depositado directamente por la Secretaría de Finanzas del Gobierno del Estado al patrimonio del Fideicomiso para Obras de Infraestructura Social constituido en cada municipio; el 46.8% restante lo recibirá cada municipio y podrá ejercerlo de manera directa en obras de infraestructura social o depositarlo en citado fideicomiso.
 
-B.O. 24 DE DICIEMBRE DE 2008.
+DADO EN LA SALA DE COMISIONES DEL PODER LEGISLATIVO DEL ESTADO, LA PAZ BAJA CALIFORNIA SUR, A LOS VEINTICUATRO DÍAS DEL MES DE AGOSTO DEL AÑO DOS MIL DIEZ. PRESIDENTE.- Dip. Silvestre De La Toba Camacho.- Rúbrica. SECRETARIO.- Dip. Juan Norberto Hernández Paularena.- Rúbrica.
 
-**Transitorio UNICO.**
+TRANSITORIO DECRETO No. 1937
 
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-B.O. 31 DE DICIEMBRE DE 2009.
+Dado en la Salón de Sesiones del Poder Legislativo del Estado, en La Paz Baja California Sur, a los seis días del mes de octubre de dos mil once. Presidente.- Dip. Juan Domingo Carballo Ruíz.- Rúbrica. Secretario.- Dip. Pablo Sergio Barrón Pinto.- Rúbrica.
 
-**Transitorio ÚNICO.**
+TRANSITORIO DECRETO No. 1986
 
-El presente Decreto entrará en vigor a partir del uno de enero del año dos mil diez, previa su publicación, en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+Único.- La presente reforma entrará en vigor el día 31 de enero del año 2012, previa su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur, debiendo la Secretaría de Finanzas del Gobierno del Estado, realizar los redireccionamientos necesarios en el presupuesto de egresos del ejercicio fiscal 2012, con relación a los recursos materia de este Decreto.
 
-B.O. 7 DE OCTUBRE DE 2011.
+DADO EN LA SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS TRECE DÍAS DEL MES DE DICIEMBRE DE 2011. Presidente.- Dip. Juan Domingo Carballo Ruíz.- Rúbrica. Secretario.- Dip. Pablo Sergio Barrón Pinto.- Rúbrica.
 
-**Transitorio ÚNICO.**
+TRANSITORIO DECRETO No. 1992
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+ÚNICO.- El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-B.O. 23 DE ENERO DE 2012.
+DADO EN LA SALON DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS TREINTA Y UN DÍAS DEL MES DE ENERO DE DOS MIL DOCE. Presidenta.- Dip. Jisela Páes Martínez.- Rúbrica. Secretario.- Dip. Omar Antonio Zavala Agúndez.- Rúbrica.
 
-**Transitorio Único.**
+TRANSITORIO DECRETO No. 2010
 
-La presente reforma entrará en vigor el día 31 de enero del año 2012, previa su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur, debiendo la Secretaría de Finanzas del Gobierno del Estado, realizar los redireccionamientos necesarios en el presupuesto de egresos del ejercicio fiscal 2012, con relación a los recursos materia de este Decreto.
+ÚNICO.- El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-B.O. 10 DE FEBRERO DE 2012.
+Dado en el Salón de Sesiones del Poder Legislativo del Estado, en La Paz, Baja California Sur, a los once días del mes de septiembre del año dos mil doce. Presidenta.- Dip. Edith Aguilar Villavicencio.- Rúbrica. Secretario.- Dip. Pablo Sergio Barrón Pinto.- Rúbrica.
 
-**Transitorio ÚNICO.**
+TRANSITORIOS DECRETO No. 2323
 
-El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.&lt;a (sic)
+PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-B.O. 30 DE SEPTIEMBRE DE 2012.
+SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio ÚNICO.**
+DADO EN LA SALA DE SESIONES DEL PODER LEGISLATIVO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS DIECISIETE DÍAS DEL MES DE DICIEMBRE DEL AÑO 2015. Presidenta.- Dip. Eda María Palacios Márquez.- Rúbrica. Secretaria.- Dip. Norma Alicia Peña Rodríguez.- Rúbrica.
 
-El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+TRANSITORIOS DECRETO No. 2379
 
-B.O. 31 DE DICIEMBRE DE 2015.
+PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 2323.- SE REFORMA EL PÁRRAFO ÚNICO Y LA FRACCIÓN II DEL ARTÍCULO 40 DE LA LEY DE HACIENDA; Y EL PÁRRAFO SEGUNDO DEL ARTÍCULO 14 DE LA LEY DE COORDINACIÓN FISCAL, AMBAS DEL ESTADO DE BAJA CALIFORNIA SUR".]*
+SEGUNDO.- El Ejecutivo del Estado y los Municipios deberán efectuar, en el ámbito de sus respectivas competencias, los ajustes correspondientes en sus reglamentos, bandos y demás normas administrativa, en un plazo que no exceda el día 28 de enero de 2017.
 
-**Transitorio PRIMERO.**
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR A LOS VEINTICUATRO DÍAS DEL MES DE OCTUBRE DEL AÑO DOS MIL DIECISEIS. Presidente.- Dip. Alfredo Zamora García.- Rúbrica. Secretaria.- Dip. Norma Alicia Peña Rodríguez.- Rúbrica.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+TRANSITORIOS DECRETO No. 2382
 
-**Transitorio SEGUNDO.**
+PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+SEGUNDO.- La Secretaría de Finanzas y Administración, dentro del término de 180 días naturales, contados a partir del día siguiente al de la entrada en vigor del presente Decreto, deberá emitir las reglas de carácter general en las que se determine la forma en que se recaudará y enterará el aprovechamiento materia de este Decreto.
 
-B.O. 31 DE OCTUBRE DE 2016.
+TERCERO.- El aprovechamiento señalado en el presente Decreto, se empezará a causar a partir de los 30 días naturales siguientes a aquel en que sean publicadas en el Boletín Oficial del Gobierno del Estado de Baja California Sur, las reglas de carácter general a que se refiere el Artículo Transitorio anterior.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 2379.- SE REFORMAN DIVERSAS DISPOSICIONES DEL MARCO JURÍDICO ESTATAL RELATIVAS A LA ARMONIZACIÓN EN MATERIA DE DESINDEXACIÓN DEL SALARIO MÍNIMO".]*
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR A LOS QUINCE DÍAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL DIECISEIS. Presidente.- Dip. Alfredo Zamora García.- Rúbrica. Secretaria.- Dip. Norma Alicia Peña Rodríguez.- Rúbrica.
 
-**Transitorio PRIMERO.**
+TRANSITORIOS DECRETO No. 2438
 
-: El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+PRIMERO.- El presente Decreto entrará en vigor el mismo día de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-**Transitorio SEGUNDO.**
+SEGUNDO.- En atención a dar cumplimiento con la obligación de la Secretaría de Finanzas y Administración de emitir las reglas de carácter general en las que se determine la forma en que se recaudará y enterará el aprovechamiento, se concede un plazo adicional al establecido en el artículo Segundo Transitorio del Decreto 2382 publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur número 47, de fecha 30 de noviembre del 2016, contado a partir del día siguiente al que venza la prorroga otorgada conforme al Decreto 2466 publicado en el Boletín Oficial del Gobierno del Estado del 28 de agosto del 2017, y concluirá hasta el 31 de diciembre del 2018.
 
-El Ejecutivo del Estado y los Municipios deberán efectuar, en el ámbito de sus respectivas competencias, los ajustes correspondientes en sus reglamentos, bandos y demás normas administrativa (sic), en un plazo que no exceda el día 28 de enero de 2017.
+*Artículo reformado BOGE 31-12-2017*
 
-B.O. 30 DE NOVIEMBRE DE 2016.
+TERCERO.- El Gobierno del Estado contará hasta el día 31 de diciembre del 2018 contados a partir de la entrada en vigor del presente Decreto, para constituir el fideicomiso al que hace mención la fracción I del artículo 129 Ter de la Ley de Hacienda del Estado de Baja California Sur.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 2382 SE ADICIONA EL ARTÍCULO 129 BIS A LA LEY DE HACIENDA DEL ESTADO DE BAJA CALIFORNIA SUR”.]*
+*Artículo reformado BOGE 31-12-2017*
 
-**Transitorio PRIMERO.**
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR A LOS TREINTA DIAS DEL MES DE MAYO DEL AÑO DOS MIL DIECISIETE. Presidente.- Dip. Edson Jonathan Gallo Zavala.- Rúbrica. Secretaria.- Dip. Maritza Muñoz Vargas.- Rúbrica.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+TRANSITORIOS DECRETO No. 2466
 
-**Transitorio SEGUNDO.**
+ÚNICO.- El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-La Secretaría de Finanzas y Administración, dentro del término de 180 días naturales, contados a partir del día siguiente al de la entrada en vigor del presente Decreto, deberá emitir las reglas de carácter general en las que se determine la forma en que se recaudará y enterará el aprovechamiento materia de este Decreto.
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS VEINTIOCHO DIAS DEL MES DE AGOSTO DEL AÑO DOS MIL DIECISIETE. Presidenta.- Dip. Norma Alicia Peña Rodríguez.- Rúbrica. Secretaria.- Dip. Diana Victoria Von Borstel Luna.- Rúbrica.
 
-**Transitorio TERCERO.**
+TRANSITORIOS DECRETO No. 2521
 
-El aprovechamiento señalado en el presente Decreto, se empezará a causar a partir de los 30 días naturales siguientes a aquel en que sean publicadas en el Boletín Oficial del Gobierno del Estado de Baja California Sur, las reglas de carácter general a que se refiere el Artículo Transitorio anterior.
+ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-B.O. 30 DE MAYO DE 2017.
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS QUINCE DÍAS DEL MES DE DICIEMBRE DEL AÑO DOS MIL DIECISIETE. Presidenta.- Dip. Diana Victoria Von Borstel Luna.- Rúbrica. Secretaria.- Dip. Maritza Muñoz Vargas.- Rúbrica.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 2438.- SE ADICIONA EL ARTICULO 129 TER A LA LEY DE HACIENDA DEL ESTADO DE BAJA CALIFORNIA SUR".]*
+TRANSITORIOS DECRETO No. 2806
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente Decreto entrará en vigor el 01 de enero de 2022, previa su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-El presente Decreto entrará en vigor el mismo día de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+SEGUNDO.- A partir de la aprobación del presente Decreto y hasta antes de la entrada en vigor del mismo, el Titular del Poder Ejecutivo del Estado de Baja California Sur, por conducto de la Secretaría de Finanzas y Administración del Gobierno del Estado de Baja California Sur, deberán llevar a cabo la actualización de las Reglas de Carácter General a que hace referencia el último párrafo del artículo 129 Bis del presente Decreto
 
-*REFORMADO, B.O. 31 DE DICIEMBRE DE 2017*
+TERCERO.- Se derogan las disposiciones normativas que se opongan a lo establecido en el presente Decreto.
 
-**Transitorio SEGUNDO.**
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR A LOS CATORCE DÍAS DEL MES DE DICIEMBRE DEL AÑO DOS MIL VEINTIUNO. Presidente.- Dip. Christian Agúndez Gómez.- Rúbrica. Secretaria.- Dip. María Guadalupe Moreno Higuera.- Rúbrica.
 
-En atención a dar cumplimiento con la obligación de la Secretaría de Finanzas y Administración de emitir las reglas de carácter general en las que se determine la forma en que se recaudará y enterará el aprovechamiento, se concede un plazo adicional al establecido en el artículo Segundo Transitorio del Decreto 2382 publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur número 47, de fecha 30 de noviembre del 2016, contado a partir del día siguiente al que venza la prorroga otorgada conforme al Decreto 2466 publicado en el Boletín Oficial del Gobierno del Estado del 28 de agosto del 2017, y concluirá hasta el 31 de diciembre del 2018.
+TRANSITORIOS DECRETO No. 2884
 
-*REFORMADO, B.O. 31 DE DICIEMBRE DE 2017*
+ARTÍCULO PRIMERO. El presente decreto entrará en vigor el día 01 de enero del año 2023, previa su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur, salvo lo dispuesto en el artículo transitorio siguiente que entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-**Transitorio TERCERO.**
+ARTÍCULO SEGUNDO. Sin menoscabo de lo previsto en el artículo transitorio primero, el Titular del Poder Ejecutivo del Estado de Baja California Sur, por conducto de la Secretaría de Finanzas y Administración del Gobierno del Estado, realizará la adecuación y armonización de todas las disposiciones jurídicas de carácter administrativo que guarden relación con la materia del presente Decreto, particularmente las relativas a los contratos de los fideicomisos de administración, inversión y fuente de pago para obras de infraestructura social, constituidos en cada municipio.
 
-El Gobierno del Estado contará hasta el día 31 de diciembre del 2018 contados a partir de la entrada en vigor del presente Decreto, para constituir el fideicomiso al que hace mención la fracción I del artículo 129 Ter de la Ley de Hacienda del Estado de Baja California Sur.
+ARTÍCULO TERCERO. Se derogan todas aquellas disposiciones que se opongan al presente decreto.
 
-B.O. 28 DE AGOSTO DE 2017.
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS 06 DÍAS DEL MES DE DICIEMBRE DE 2022. Presidente.- Dip. José María Avilés Castro.- Rúbrica. Secretaria.- Dip. Guadalupe Vázquez Jacinto.- Rúbrica.
 
-*[N. DE E. TRANSITORIO DEL "DECRETO 2466 SE REFORMAN LOS ARTÍCULOS SEGUNDO Y TERCERO TRANSITORIOS DEL DECRETO 2438 POR MEDIO DEL CUAL SE ADICIONÓ EL ARTÍCULO 129 TER A LA LEY DE HACIENDA DEL ESTADO DE BAJA CALIFORNIA SUR".]*
+TRANSITORIOS DECRETO No. 3262
 
-**Transitorio ÚNICO.**
+PRIMERO. El presente Decreto entrará en vigor el 01 de enero de 2026, previa publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+SEGUNDO. El titular del Poder Ejecutivo del Estado de Baja California Sur, por conducto de la Secretaría de Finanzas y Administración del Gobierno del Estado de Baja California Sur, realizará la adecuación y armonización de las disposiciones jurídicas de carácter administrativo que guarden relación con la materia del presente Decreto, incluso los contratos de fideicomisos de administración y fuente de pago para obras de infraestructura social, constituidos en cada municipio.
 
-B.O. 31 DE DICIEMBRE DE 2017.
+TERCERO. Se derogan las disposiciones normativas que se opongan a lo establecido en el presente Decreto.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 2521.- SE REFORMAN LOS ARTÍCULOS SEGUNDO Y TERCERO TRANSITORIOS DEL DECRETO 2438 POR MEDIO DEL CUAL SE ADICIONÓ EL ARTÍCULO 129 TER LA LEY DE HACIENDA DEL ESTADO DE BAJA CALIFORNIA SUR”.]*
-
-**Transitorio ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
-
-B.O. 27 DE DICIEMBRE DE 2021.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO 2806 SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LOS ARTÍCULOS 129 BIS Y 129 TER DE LA LEY DE HACIENDA PARA EL ESTADO DE BAJA CALIFORNIA SUR”.]*
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor el 01 de enero de 2022, previa su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
-
-**Transitorio SEGUNDO.**
-
-A partir de la aprobación del presente Decreto y hasta antes de la entrada en vigor del mismo, el Titular del Poder Ejecutivo del Estado de Baja California Sur, por conducto de la Secretaría de Finanzas y Administración del Gobierno del Estado de Baja California Sur, deberán llevar a cabo la actualización de las Reglas de Carácter General a que hace referencia el último párrafo del artículo 129 Bis del presente Decreto
-
-**Transitorio TERCERO.**
-
-Se derogan las disposiciones normativas que se opongan a lo establecido en el presente Decreto.
-
-B.O. 16 DE DICIEMBRE DE 2022.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO 2884 SE REFORMAN, DEROGAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE HACIENDA DEL ESTADO DE BAJA CALIFORNIA SUR”.]*
-
-**Artículo PRIMERO.**
-
-El presente decreto entrará en vigor el día 01 de enero del año 2023, previa su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur, salvo lo dispuesto en el artículo transitorio siguiente que entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
-
-**Artículo SEGUNDO.**
-
-Sin menoscabo de lo previsto en el artículo transitorio primero, el Titular del Poder Ejecutivo del Estado de Baja California Sur, por conducto de la Secretaría de Finanzas y Administración del Gobierno del Estado, realizará la adecuación y armonización de todas las disposiciones jurídicas de carácter administrativo que guarden relación con la materia del presente Decreto, particularmente las relativas a los contratos de los fideicomisos de administración, inversión y fuente de pago para obras de infraestructura social, constituidos en cada municipio.
-
-**Artículo TERCERO.**
-
-Se derogan todas aquellas disposiciones que se opongan al presente decreto.
-
-B.O. 31 DE DICIEMBRE DE 2025.
-
-*[N. DE E. TRANSITORIOS DEL "DECRETO 3262 SE REFORMA EL ARTÍCULO 36 DE LA LEY DE HACIENDA DEL ESTADO DE BAJA CALIFORNIA SUR".]*
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor el 01 de enero de 2026, previa publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
-
-**Transitorio SEGUNDO.**
-
-El titular del Poder Ejecutivo del Estado de Baja California Sur, por conducto de la Secretaría de Finanzas y Administración del Gobierno del Estado de Baja California Sur, realizará la adecuación y armonización de las disposiciones jurídicas de carácter administrativo que guarden relación con la materia del presente Decreto, incluso los contratos de fideicomisos de administración y fuente de pago para obras de infraestructura social, constituidos en cada municipio.
-
-**Transitorio TERCERO.**
-
-Se derogan las disposiciones normativas que se opongan a lo establecido en el presente Decreto.
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS 11 DÍAS DEL MES DE DICIEMBRE DEL AÑO 2025. Presidenta.- Dip. María Cristina Contreras Rebollo.- Rúbrica. Secretaria.- Dip. Karina Olivas Parra.- Rúbrica.

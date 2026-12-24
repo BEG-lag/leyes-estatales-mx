@@ -7,22 +7,22 @@ jurisdiction: Colima
 published: '2025-11-10'
 last_reform: '2025-11-10'
 articles: 175
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=182282&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/Nueva_Ley_Transparencia_Accesoalainformacion_10_noviembre_2025.docx
+publisher: H. Congreso del Estado de Colima
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley de Transparencia y Acceso a la Información Pública del Estado de Colima
 
-### Título PRIMERO · DISPOSICIONES GENERALES
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-#### Capítulo I · DEL OBJETO DE LA LEY
+#### CAPÍTULO I · DEL OBJETO DE LA LEY
 
 ###### Artículo 1.
 
-1\. La presente Ley es de orden público e interés social, de observancia general en el territorio del Estado de Colima, reglamentaria de los artículos 6º de la Constitución Política de los Estados Unidos Mexicanos y 2º, fracción III, y 5° de la Constitución Política del Estado Libre y Soberano de Colima, en materia de transparencia y acceso a la información pública y tiene el fin de garantizar el ejercicio del derecho que a toda persona corresponde, de tener acceso a la información pública en el Estado de Colima, y promover la transparencia y la rendición de cuentas.
+1\. La presente Ley es de orden público e interés social, de observancia general en el territorio del estado de Colima, reglamentaria de los artículos 6º de la Constitución Política de los Estados Unidos Mexicanos y 2º, fracción III, y 5° de la Constitución Política del Estado Libre y Soberano de Colima, en materia de transparencia y acceso a la información pública y tiene el fin de garantizar el ejercicio del derecho que a toda persona corresponde, de tener acceso a la información pública en el Estado de Colima, y promover la transparencia y la rendición de cuentas.
 
 ###### Artículo 2.
 
@@ -62,7 +62,7 @@ XIV. Resolver sobre la clasificación de la información pública en posesión d
 
 XV. Vigilar la protección de los datos personales en posesión de los sujetos obligados, como información confidencial, de conformidad con las disposiciones legales aplicables;
 
-XVI. Establecer las atribuciones que le competente (sic) a las Autoridades garantes, a la Contraloría como autoridad garante local del Poder Ejecutivo, así como a los órganos encargados de la contraloría interna u homólogos de los poderes legislativo y judicial, así como los órganos constitucionales autónomos del Estado de Colima, en la presente Ley;
+XVI. Establecer las atribuciones que le competente a las Autoridades garantes, a la Contraloría como autoridad garante local del Poder Ejecutivo, así como a los órganos encargados de la contraloría interna u homólogos de los poderes legislativo y judicial, así como los órganos constitucionales autónomos del Estado de Colima, en la presente Ley;
 
 XVII. Establecer los términos de participación de las Autoridades Garantes de la Entidad, en el Sistema Nacional de Acceso a la Información Pública; y
 
@@ -138,7 +138,7 @@ XXII. Ley General: La Ley General de Transparencia y Acceso a la Información P�
 
 XXIII. Persona que ejerce actos de autoridad: La persona que, con independencia de su naturaleza formal dicta, ordena, ejecuta o trata de ejecutar el acto que crea, modifica o extingue situaciones jurídicas en forma unilateral y obligatoria, y omita el acto que de realizarse crearía, modificaría o extinguiría dichas situaciones jurídicas;
 
-XXIV. Personas Servidoras públicas: Las señaladas con dicho carácter en la Constitución Política de los Estados Unidos Mexicano (sic) y en la Constitución Política del Estado Libre y Soberano de Colima;
+XXIV. Personas Servidoras públicas: Las señaladas con dicho carácter en la Constitución Política de los Estados Unidos Mexicano y en la Constitución Política del Estado Libre y Soberano de Colima;
 
 XXV. Plataforma Nacional de Transparencia: La descrita en el artículo 44 de la Ley General;
 
@@ -154,13 +154,15 @@ XXX. Versión pública: El documento o expediente en el que se otorga acceso a l
 
 2\. A falta de disposición expresa en esta Ley se aplicará supletoriamente la Ley General, las disposiciones generales que emita el Sistema Nacional, la Ley de Archivos del Estado de Colima, la Ley del Procedimiento Administrativo para el Estado de Colima y sus Municipios y la Ley General de Responsabilidades Administrativas.
 
-#### Capítulo II · DE LOS PRINCIPIOS QUE RIGEN EL DERECHO DE ACCESOA LA INFORMACIÓN PÚBLICA
+#### CAPÍTULO II · DE LOS PRINCIPIOS QUE RIGEN EL DERECHO DE ACCESO
+
+A LA INFORMACIÓN PÚBLICA
 
 ###### Artículo 5.
 
 1\. El derecho de acceso a la información pública es la prerrogativa que tiene toda persona para obtener y conocer la información generada, obtenida, adquirida, transformada o en posesión de los sujetos obligados, en los términos y condiciones de la presente Ley.
 
-2\. Con exclusión del tratamiento especial que debe concederse a la información confidencial o reservada, toda la información en posesión de los sujetos obligados se considera un bien de carácter e interés público y, por ende, cualquier persona tendrá acceso a ella en los términos y condiciones que establece la Ley General, los Tratados internaciones (sic) en los que el Estado mexicano sea parte, la presente Ley y demás disposiciones jurídicas aplicables.
+2\. Con exclusión del tratamiento especial que debe concederse a la información confidencial o reservada, toda la información en posesión de los sujetos obligados se considera un bien de carácter e interés público y, por ende, cualquier persona tendrá acceso a ella en los términos y condiciones que establece la Ley General, los tratados internacionales en los que el Estado mexicano sea parte, la presente Ley y demás disposiciones jurídicas aplicables.
 
 3\. La reserva de la información operará temporalmente y de manera excepcional, por razones de interés público o seguridad nacional conforme a los términos establecidos en la presente Ley y demás disposiciones jurídicas aplicables.
 
@@ -174,7 +176,7 @@ II. Congruencia: Implica que exista concordancia entre el requerimiento formulad
 
 III. Documentación: Consiste en que los sujetos obligados deberán otorgar acceso a los documentos que se encuentren en sus archivos o que estén obligados a documentar, de acuerdo con sus facultades, competencias o funciones, conforme a las características físicas de la información o del lugar donde se encuentre, sin que ello implique la elaboración de documentos ad hoc para atender las solicitudes de información;
 
-IV. Eficacia: Tutela de manera efectiva el derecho de acceso a la información pública;
+IV. Eficacia: Tutela de manera efectiva el derecho de acceso a la información pública.
 
 V. Excepcionalidad: Implica que la información podrá ser clasificada como reservada o confidencial únicamente si se actualizan los supuestos que esta Ley expresamente señala;
 
@@ -182,7 +184,7 @@ VI. Exhaustividad: Significa que la respuesta se refiera expresamente a cada uno
 
 VII. Gratuidad: Se obtienen sin entregar a cambio contraprestación alguna;
 
-VIII. Imparcialidad: Deben en sus actuaciones, ser ajenos o extraños a los intereses de las partes en controversia, sin inclinaciones hacia ninguna de las partes involucradas;
+VIII. Imparcialidad: Deben en sus actuaciones, ser ajenos o extraños a los intereses de las partes en controversia, sin inclinaciones hacia ninguna de las partes involucradas.
 
 IX. Independencia: Deben actuar sin influencias que puedan afectar la imparcialidad o la eficacia del derecho de acceso a la información;
 
@@ -246,9 +248,9 @@ XX. Transparencia: Dar publicidad a los actos relacionados con sus atribuciones,
 
 1\. La información que contenga datos personales o sensibles es intransferible, por lo que los sujetos obligados no deberán proporcionarla o hacerla pública, con excepción de aquellos casos en los que así lo imponga la ley. Esta información, así como la garantía de tutela de privacidad de datos personales en poder de los sujetos obligados, se regulará en los términos de la respectiva legislación.
 
-### Título SEGUNDO · CULTURA DE LA TRANSPARENCIA Y APERTURA INSTITUCIONAL
+### TÍTULO SEGUNDO · CULTURA DE LA TRANSPARENCIA Y APERTURA INSTITUCIONAL
 
-#### Capítulo I · DE LA PROMOCIÓN DE LA TRANSPARENCIA Y DEL DERECHO DE ACCESO A LA INFORMACIÓN
+#### CAPÍTULO I · DE LA PROMOCIÓN DE LA TRANSPARENCIA Y DEL DERECHO DE ACCESO A LA INFORMACIÓN
 
 ###### Artículo 13.
 
@@ -298,7 +300,7 @@ V. Fomentar las prácticas de apertura institucional.
 
 1\. Los sujetos obligados deberán proveer la instalación de cuando menos un equipo de cómputo que facilite el acceso a la información pública de oficio a que se refiere la presente Ley. Similar disposición deberá implementarse en las bibliotecas y archivos públicos dependientes del gobierno estatal o de los gobiernos municipales.
 
-#### Capítulo II · DE LA TRANSPARENCIA CON SENTIDO SOCIAL
+#### CAPÍTULO II · DE LA TRANSPARENCIA CON SENTIDO SOCIAL
 
 ###### Artículo 18.
 
@@ -312,9 +314,9 @@ V. Fomentar las prácticas de apertura institucional.
 
 1\. La información que se publique, como resultado de las políticas de transparencia con sentido social, deberá permitir la generación de conocimiento público útil, para disminuir asimetrías de la información, mejorar el acceso a trámites y servicios, optimizar la toma de decisiones de autoridades o cualquier persona y tener un objeto claro enfocado en las necesidades de sectores de la sociedad determinados o determinables.
 
-2\. La información pública focalizada se establece sobre prácticas específicas con el fin de hacer posible la evaluación oportuna, comparativa, sobre servicios, proyectos o políticas que establezcan o ejecuten los sujetos obligados, sobre un tema específico o relevante, que permita unificar criterios y generar información general y significativa de forma sistematizada y ordenada.
+2\. La información pública focalizada se establece sobre prácticas especificas con el fin de hacer posible la evaluación oportuna, comparativa, sobre servicios, proyectos o políticas que establezcan o ejecuten los sujetos obligados, sobre un tema específico o relevante, que permita unificar criterios y generar información general y significativa de forma sistematizada y ordenada.
 
-#### Capítulo III · DE LA APERTURA INSTITUCIONAL
+#### CAPÍTULO III · DE LA APERTURA INSTITUCIONAL
 
 ###### Artículo 21.
 
@@ -340,11 +342,13 @@ IV. Procurar mecanismos que fortalezcan la participación y la colaboración de 
 
 1\. Las dependencias y entidades de la administración pública estatal, deberán realizar acciones en materia de datos abiertos y apertura institucional conforme a las directrices planteadas por el Instituto Colimense para la Sociedad de la Información y el Conocimiento y de conformidad con las demás disposiciones normativas aplicables.
 
-### Título TERCERO · OBLIGACIONES DE TRANSPARENCIA
+### TÍTULO TERCERO · OBLIGACIONES DE TRANSPARENCIA
 
-##### Sección PRIMERA · DE LA INFORMACIÓN DE PUBLICACIÓN OBLIGATORIA EINFRAESTRUCTURA BÁSICA
+##### SECCIÓN PRIMERA · DE LA INFORMACIÓN DE PUBLICACIÓN OBLIGATORIA E
 
-#### Capítulo I · DE LAS DISPOSICIONES COMUNES A LOS SUJETOS OBLIGADOS
+INFRAESTRUCTURA BÁSICA
+
+#### CAPÍTULO I · DE LAS DISPOSICIONES COMUNES A LOS SUJETOS OBLIGADOS
 
 ###### Artículo 24.
 
@@ -396,7 +400,7 @@ II. Los partidos políticos quedarán bajo la competencia del Instituto Nacional
 
 1\. Los municipios de la Entidad cuya población sea inferior a setenta mil habitantes, siempre que sus posibilidades presupuestales no les permitan cumplir con sus obligaciones de transparencia, podrán solicitar a la autoridad garante local la divulgación en Internet de la información pública de oficio que les señala la presente Ley.
 
-#### Capítulo II · DE LAS OBLIGACIONES DE TRANSPARENCIA COMUNES
+#### CAPÍTULO II · DE LAS OBLIGACIONES DE TRANSPARENCIA COMUNES
 
 ###### Artículo 29.
 
@@ -450,9 +454,9 @@ IV. Las metas y objetivos de las áreas de conformidad con sus programas operati
 
 V. Los indicadores relacionados con temas de interés público o trascendencia social que, conforme a sus funciones, deban establecer, así como los que permitan rendir cuenta de sus objetivos y resultados;
 
-VI. El directorio de todas las personas servidoras públicas, incluyendo los que formen parte de los órganos de consulta y apoyo, a partir del nivel de jefatura de departamento o su equivalente, o de menor nivel, cuando se brinde atención al público; manejen o apliquen recursos públicos; realicen actos de autoridad o presten servicios profesionales bajo el régimen de confianza u honorarios y personal de base;
+VI. El directorio de todas las personas servidoras públicas, incluyendo los que formen parte de los órganos de consulta y apoyo, a partir del nivel de jefatura de departamento o su equivalente, o de menor nivel, cuando se brinde atención al público; manejen o apliquen recursos públicos; realicen actos de autoridad o presten servicios profesionales bajo el régimen de confianza u honorarios y personal de base.
 
-El directorio deberá incluir, al menos, el nombre, cargo o nombramiento asignado, nivel del puesto en la estructura orgánica, fecha de alta en el cargo, número telefónico oficial, domicilio para recibir correspondencia y dirección de correo electrónico oficiales; el directorio deberá contener, además, un apartado independiente que contenga el nombre de todas las cuentas oficiales de redes sociales digitales que administren los sujetos obligados, así como aquellas de los servidores públicos que voluntariamente decidan incorporarse a dicho directorio en los términos establecidos por el Sistema Nacional;
+El directorio deberá incluir, al menos , el nombre, cargo o nombramiento asignado, nivel del puesto en la estructura orgánica, fecha de alta en el cargo, número telefónico oficial, domicilio para recibir correspondencia y dirección de correo electrónico oficiales; el directorio deberá contener, además, un apartado independiente que contenga el nombre de todas las cuentas oficiales de redes sociales digitales que administren los sujetos obligados, así como aquellas de los servidores públicos que voluntariamente decidan incorporarse a dicho directorio en los términos establecidos por el Sistema Nacional;
 
 VII. La remuneración bruta y neta de todas las personas servidoras públicas de base o de confianza, de todas las percepciones, incluyendo sueldos, prestaciones, gratificaciones, primas, comisiones, dietas, bonos, estímulos, ingresos y sistemas de compensación, señalando la periodicidad de dicha remuneración;
 
@@ -626,7 +630,7 @@ XLVII. Cualquier otra información que sea de utilidad o se considere relevante,
 
 2\. Los sujetos obligados comunicarán a la Autoridad garante correspondiente de forma fundada y motivada, cuáles rubros de información detallados en este artículo es generada por ellos para que éste apruebe, fundada y motivadamente, la relación de la información que deberán publicar en la Plataforma Nacional de Transparencia, debiendo hacer mención de la que no les resulte aplicable.
 
-#### Capítulo III · DE LAS OBLIGACIONES ESPECÍFICAS DE LOS SUJETOS OBLIGADOS
+#### CAPÍTULO III · DE LAS OBLIGACIONES ESPECÍFICAS DE LOS SUJETOS OBLIGADOS
 
 ###### Artículo 31.
 
@@ -646,7 +650,7 @@ e) El Nombre, domicilio, teléfono y número de Fiat notarial de las personas a 
 
 f) Los planes de desarrollo urbano, ordenamiento territorial y ecológico;
 
-g) Los proyectos de disposiciones administrativas, salvo que su difusión pueda comprometer los efectos que se pretenden lograr con su omisión o se trate de situaciones de emergencia, en términos de lo previsto en la Ley General de Mejora Regulatoria y la particular del Estado; y
+g) Los proyectos de disposiciones administrativas, salvo que su difusión pueda comprometer los efectos que se pretenden lograr con su omisión o se trate de situaciones de emergencia, en términos de lo previsto en la Ley General de Mejora Regulatoria y la particular del estado; y
 
 h) La información detallada que contenga los gastos de los viajes fuera del territorio estatal con cargo al erario: órdenes de pago, facturas, montos del gasto, adjudicaciones directas, licitaciones, contratos y servicios especializados para contratación de lo mismo, así como el objeto de la comisión, gestión o encargo realizado; incorporando, según el caso, el nombre de todas las personas que con cargo al erario del Poder Ejecutivo participen en las actividades señaladas con anterioridad.
 
@@ -878,7 +882,7 @@ III. La relación y número de dictámenes de la cuenta pública;
 
 IV. La relación y número de denuncias y querellas penales presentadas;
 
-V. La relación y número de acciones de responsabilidad administrativas promovidas ante los órganos de control competentes; y
+V. La relación y número de acciones de responsabilidad administrativas promovidas ante los órganos de control competentes, y
 
 VI. La relación y número de acciones por responsabilidades de carácter civil, ejercitadas.
 
@@ -942,7 +946,7 @@ VIII. Convocatorias de ascensos, criterios, procesos de decisión y criterios de
 
 ###### Artículo 42.
 
-1\. Además de lo señalado en el artículo 30 de la presente Ley, las Autoridades garantes deberá (sic) hacer pública en Internet la siguiente información:
+1\. Además de lo señalado en el artículo 30 de la presente Ley, las Autoridades garantes deberá hacer pública en Internet la siguiente información:
 
 I. La relación de observaciones y las versiones públicas de todas las sentencias emitidas en los recursos de revisión y el seguimiento a cada una de ellas, incluyendo las respuestas entregadas por los sujetos obligados a las personas solicitantes en cumplimiento de las resoluciones;
 
@@ -1018,7 +1022,9 @@ VIII. Los contratos de obras, adquisiciones y servicios que involucren recursos 
 
 2\. La inobservancia de lo dispuesto en el presente artículo será considerada como una infracción a las disposiciones de este ordenamiento y dará lugar a imponer a las personas servidoras públicas omisas las sanciones consideradas en la presente Ley.
 
-#### Capítulo IV · DE LAS PERSONAS DE DERECHO PÚBLICO Y PRIVADO QUE EJERZAN GASTO PÚBLICO, RECIBAN SUBSIDIO O SUBVENCIÓN O EJERZAN ACTOS DE AUTORIDAD
+#### CAPÍTULO IV · DE LAS PERSONAS DE DERECHO PÚBLICO Y PRIVADO
+
+QUE EJERZAN GASTO PÚBLICO, RECIBAN SUBSIDIO O SUBVENCIÓN O EJERZAN ACTOS DE AUTORIDAD
 
 ###### Artículo 47.
 
@@ -1050,7 +1056,7 @@ VI. La demás que determine la autoridad garante que sea de utilidad o resulte r
 
 1\. Las personas físicas o morales que reciban y ejerzan recursos públicos o ejerzan actos de autoridad deberán proporcionar la información que permita al sujeto obligado que corresponda, cumplir con sus obligaciones de transparencia y atender las solicitudes de acceso correspondientes.
 
-#### Capítulo V · DE LA PUBLICACIÓN DE INFORMACIÓN ADICIONAL
+#### CAPÍTULO V · DE LA PUBLICACIÓN DE INFORMACIÓN ADICIONAL
 
 ###### Artículo 50.
 
@@ -1062,7 +1068,7 @@ VI. La demás que determine la autoridad garante que sea de utilidad o resulte r
 
 1\. El procedimiento para determinar la información adicional que deben publicar los sujetos obligados deberá considerar, cuando menos, las siguientes fases:
 
-I. Las Autoridades garantes solicitará (sic) a los sujetos obligados un listado de la información que generen, administren o posean y que, atendiendo a los lineamientos que emita el Sistema Nacional, se considere relevante y de interés público su difusión;
+I. Las Autoridades garantes solicitará a los sujetos obligados un listado de la información que generen, administren o posean y que, atendiendo a los lineamientos que emita el Sistema Nacional, se considere relevante y de interés público su difusión;
 
 II. Dentro del término que para tal efecto se señale, los sujetos obligados deberán hacer entrega a la Autoridad garante del listado de información que les fuera solicitado en términos de la fracción anterior, mismo que será materia de análisis por parte de las Autoridades garantes;
 
@@ -1072,7 +1078,7 @@ IV. El acuerdo que se emita deberá notificarse a los sujetos obligados que qued
 
 2\. La información a que se refiere este artículo, no restringe ni limita otro tipo de información pública que deban proporcionar los Sujetos Obligados, previa solicitud de la persona interesada en los términos previstos en la presente Ley.
 
-#### Capítulo VI · DE LOS COMITÉS DE TRANSPARENCIA
+#### CAPÍTULO VI · DE LOS COMITÉS DE TRANSPARENCIA
 
 ###### Artículo 52.
 
@@ -1140,7 +1146,7 @@ VI. Los datos estadísticos sobre las consultas de sus páginas de internet, los
 
 VII. Los demás que determine la Autoridad garante local, ya sea de forma general o en particular para un sujeto obligado, atendiendo a sus atribuciones y funciones.
 
-#### Capítulo VII · DE LAS UNIDADES DE TRANSPARENCIA
+#### CAPÍTULO VII · DE LAS UNIDADES DE TRANSPARENCIA
 
 ###### Artículo 57.
 
@@ -1196,7 +1202,7 @@ g) Apoyar y orientar a los particulares respecto de los recursos que tienen a su
 
 1\. Las áreas de los sujetos obligados deberán prestar apoyo a la Unidad de Transparencia para el adecuado cumplimiento de sus responsabilidades, en caso de que existiera negativa o reticencia a colaborar, la persona titular de dicha área dará aviso al superior jerárquico para que le ordene realizar sin demora las acciones conducentes. De persistir la negativa de colaboración, la Unidad de Transparencia lo hará del conocimiento de la autoridad competente para que ésta inicie, en su caso, el procedimiento de responsabilidad respectivo.
 
-#### Capítulo VIII · DE LOS ARCHIVOS ADMINISTRATIVOS
+#### CAPÍTULO VIII · DE LOS ARCHIVOS ADMINISTRATIVOS
 
 ###### Artículo 61.
 
@@ -1222,9 +1228,9 @@ g) Apoyar y orientar a los particulares respecto de los recursos que tienen a su
 
 1\. En el caso de los documentos electrónicos, los sujetos obligados deberán observar los criterios que de conformidad con los estándares internacionales emita la autoridad en materia de archivos, para normar su administración, de manera que aseguren su disponibilidad, preservación, integridad y autenticidad.
 
-##### Sección SEGUNDA · PROCEDIMIENTOS DE VERIFICACIÓN
+##### SECCIÓN SEGUNDA · PROCEDIMIENTOS DE VERIFICACIÓN
 
-#### Capítulo I · DE LA VERIFICACIÓN DE LAS OBLIGACIONES DE TRANSPARENCIA
+#### CAPÍTULO I · DE LA VERIFICACIÓN DE LAS OBLIGACIONES DE TRANSPARENCIA
 
 ###### Artículo 67.
 
@@ -1246,7 +1252,7 @@ III. Las Autoridades garantes verificarán que se corrijan las deficiencias enco
 
 2\. Durante la tramitación del procedimiento, las Autoridades garantes podrán requerir a los sujetos obligados la presentación de informes complementarios que le permitan apreciar los motivos que ocasionan la deficiencia de publicación de la información.
 
-#### Capítulo II · DE LA DENUNCIA POR INCUMPLIMIENTO A LAS OBLIGACIONES DE TRANSPARENCIA
+#### CAPÍTULO II · DE LA DENUNCIA POR INCUMPLIMIENTO A LAS OBLIGACIONES DE TRANSPARENCIA
 
 ###### Artículo 70.
 
@@ -1362,9 +1368,9 @@ II. Aclare o precise alguno de los requisitos o motivos de la denuncia.
 
 1\. En caso de que la Autoridad garante considere que subsiste el incumplimiento total o parcial de la resolución, dentro de los cinco días posteriores al aviso del incumplimiento al superior jerárquico de la persona servidora pública responsable del mismo, se emitirá un acuerdo de incumplimiento y, en su caso, se impondrán las medidas de apremio o determinaciones que resulten procedentes.
 
-### Título CUARTO · RESPONSABLES EN MATERIA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA
+### TÍTULO CUARTO · RESPONSABLES EN MATERIA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA
 
-#### Capítulo I · DEL SUBSISTEMA DE TRANSPARENCIA
+#### CAPÍTULO I · DEL SUBSISTEMA DE TRANSPARENCIA
 
 ###### Artículo 84.
 
@@ -1426,7 +1432,7 @@ VII. Las demás que le confiera el Sistema Nacional.
 
 1\. La presidencia del Comité Estatal para la Transparencia tiene el deber de publicar en su página de Internet lo relativo a las sesiones, acuerdos y demás información que genere dicho comité.
 
-#### Capítulo II · DE LAS AUTORIDADES GARANTES
+#### CAPÍTULO II · DE LAS AUTORIDADES GARANTES
 
 ###### Artículo 90.
 
@@ -1464,7 +1470,7 @@ XIII. Fomentar los principios de transparencia, rendición de cuentas, participa
 
 XIV. Emitir recomendaciones a los sujetos obligados, con el propósito de diseñar, implementar y evaluar acciones de apertura gubernamental que permitan orientar las políticas internas en la materia;
 
-XV. Promover la digitalización de la información pública en posesión de los sujetos obligados y la utilización de las tecnologías de información y comunicación, conforme a las políticas que establezca el Sistema Nacional;
+XV. Promover la digitalización de la información pública en posesión de los sujetos obligados y la utilización de las tecnologías de información y comunicación, conforme a las políticas que establezca el Sistema Nacional,
 
 XVI. Requerir a los sujetos obligados los datos, información y documentos necesarios para el ejercicio de sus atribuciones; y
 
@@ -1474,11 +1480,11 @@ XVII. Las demás que señalen las leyes, reglamentos y otras disposiciones legal
 
 1\. Las Autoridades garantes de los poderes judicial y legislativo, así como de los organismos autónomos, para el ejercicio y desempeño de las atribuciones que les otorga la Ley General y la presente Ley, tendrán la naturaleza jurídica, adscripción y estructura administrativa que se establezca en sus respectivos reglamentos interiores o análogos o acuerdos de carácter general, en el ámbito de sus respectivas competencias.
 
-#### Capítulo III · DE LA AUTORIDAD GARANTE LOCAL
+#### CAPÍTULO III · DE LA AUTORIDAD GARANTE LOCAL
 
 ###### Artículo 93.
 
-1\. La Contraloría se constituye como Autoridad garante local para ejercer, a través de la unidad administrativa respectiva que se determine en su Reglamento interior, las atribuciones y facultades que le confiere la Ley General, la presente ley y demás disposiciones jurídicas aplicables en la materia.
+1\. La Contraloría se constituye como Autoridad garante local para ejercer, a través de la unidad administrativa respectiva que se determine en su Reglamento interior, las atribuciones y facultades que le confiere la Ley General, la presente ley demás disposiciones jurídicas aplicables en la materia.
 
 2\. La Autoridad garante local conocerá de los asuntos en materia de transparencia de los municipios, conforme lo establece la presente ley y demás leyes aplicables de la materia.
 
@@ -1496,9 +1502,9 @@ IV. Asistir en suplencia de la presidencia del Comité estatal para la Transpare
 
 V. Las demás que se desprendan de las disposiciones jurídicas aplicables.
 
-### Título QUINTO · DIVERSOS TIPOS DE INFORMACIÓN
+### TÍTULO QUINTO · DIVERSOS TIPOS DE INFORMACIÓN
 
-#### Capítulo I · DE LA INFORMACIÓN PÚBLICA
+#### CAPÍTULO I · DE LA INFORMACIÓN PÚBLICA
 
 ###### Artículo 95.
 
@@ -1546,7 +1552,7 @@ e) En general, con toda persona física o moral, siempre que se implementen las 
 
 2\. Las partes podrán solicitar a la persona titular del órgano jurisdiccional que clasifique como confidencial la información que se aporte con motivo de los procesos que ante él se tramiten, así como los datos que pudieran conducir a su identificación; en ese supuesto, de plantearse alguna solicitud de información por un tercero, previamente deberá resolverse sobre la clasificación relativa, y sólo en caso de considerarla improcedente se acordará el acceso a la información solicitada.
 
-#### Capítulo II · DE LA CLASIFICACIÓN DE LA INFORMACIÓN
+#### CAPÍTULO II · DE LA CLASIFICACIÓN DE LA INFORMACIÓN
 
 ###### Artículo 99.
 
@@ -1590,7 +1596,7 @@ III. Determinar que el daño que puede producirse con la liberación de la infor
 
 2\. La Autoridad garante tendrá en todo momento acceso a la información que reserven los sujetos obligados para determinar su debida clasificación, desclasificación o procedencia de otorgar el acceso a la misma, debiendo invariablemente sustentar sus determinaciones en el principio de máxima publicidad.
 
-#### Capítulo III · DE LA INFORMACIÓN RESERVADA
+#### CAPÍTULO III · DE LA INFORMACIÓN RESERVADA
 
 ###### Artículo 103.
 
@@ -1674,11 +1680,11 @@ II. Cuando expire el plazo de clasificación;
 
 III. Por resolución de autoridad competente;
 
-IV. Por determinación del Comité de Transparencia; y
+IV. Por determinación del Comité de Transparencia, y
 
 V. Cuando se trate de información relacionada con violaciones graves a derechos humanos o delitos de lesa humanidad.
 
-#### Capítulo IV · DE LA INFORMACIÓN CONFIDENCIAL
+#### CAPÍTULO IV · DE LA INFORMACIÓN CONFIDENCIAL
 
 ###### Artículo 110.
 
@@ -1742,7 +1748,7 @@ II. La que comprenda hechos y actos de carácter económico, contable, jurídico
 
 3\. Invariablemente, durante el procedimiento que al efecto se instaure, deberá respetarse la garantía de audiencia de las personas titulares de la información confidencial y realizarse una valoración de los intereses en conflicto que permita razonablemente asegurar que los beneficios sociales de divulgar la información serán mayores a los perjuicios. En la valoración que se haga al respecto, se ponderará si la información fue entregada de manera voluntaria u obligatoria por los particulares.
 
-#### Capítulo V · DE LAS VERSIONES PÚBLICAS
+#### CAPÍTULO V · DE LAS VERSIONES PÚBLICAS
 
 ###### Artículo 115.
 
@@ -1758,9 +1764,9 @@ II. La que comprenda hechos y actos de carácter económico, contable, jurídico
 
 1\. En las versiones públicas no podrá omitirse la información que constituya obligaciones de transparencia previstas en la presente Ley.
 
-### Título SEXTO · ACCESO A LA INFORMACIÓN
+### TÍTULO SEXTO · ACCESO A LA INFORMACIÓN
 
-#### Capítulo I · DEL PROCEDIMIENTO DE ACCESO A LA INFORMACIÓN PÚBLICA
+#### CAPÍTULO I · DEL PROCEDIMIENTO DE ACCESO A LA INFORMACIÓN PÚBLICA
 
 ###### Artículo 118.
 
@@ -1906,7 +1912,7 @@ III. La certificación de documentos, cuando proceda.
 
 ###### Artículo 130.
 
-1\. Cuando la solicitud tenga por objeto información considerada como pública de oficio, esta deberá ser entregada en un plazo no mayor a cinco días hábiles.
+1\. Cuando la solicitud tenga por objeto información considerada como pública de oficio, ésta deberá ser entregada en un plazo no mayor a cinco días hábiles.
 
 ###### Artículo 131.
 
@@ -1970,7 +1976,7 @@ IV. Notificará al órgano interno de control o a la instancia correspondiente a
 
 1\. Los sujetos obligados promoverán la concertación de acuerdos con instituciones públicas y privadas especializadas que pudieran auxiliarles a entregar las respuestas a solicitudes de información, en lenguas indígenas, sistema braille o cualquier formato accesible, en forma más eficiente.
 
-#### Capítulo II · DEL RECURSO DE REVISIÓN
+#### CAPÍTULO II · DEL RECURSO DE REVISIÓN
 
 ###### Artículo 139.
 
@@ -2042,7 +2048,7 @@ II. El nombre de la persona solicitante o de su representante y, en su caso, de 
 
 III. El número de folio de respuesta de la solicitud de acceso;
 
-IV. La fecha en que fue notificada la respuesta a la persona solicitante o tuvo conocimiento del acto reclamado o de presentación de la solicitud, en caso de falta de respuesta;
+IV. La fecha en que fue notificada la respuesta a la persona solicitante o tuvo conocimiento del acto reclamado, o de presentación de la solicitud, en caso de falta de respuesta;
 
 V. El acto que se recurre;
 
@@ -2134,7 +2140,7 @@ IV. Cuando admitido el recurso sobrevenga o se advierta la existencia de una cau
 
 ###### Artículo 151.
 
-1\. En cualquier momento la Autoridad garante y sus integrantes podrán requerir a los sujetos obligados información que a su juicio resulte necesaria para resolver los recursos que sean sometidos a su conocimiento, así como tener acceso a la información clasificada para determinar su naturaleza según se requiera. El acceso se dará de conformidad con la normatividad previamente establecida por los sujetos obligados para el resguardo o salvaguarda de la información.
+1\. En cualquier momento la Autoridad garante y sus integrantes podrán requerir a los sujetos obligados información que a su juicio resulte necesaria para resolver los recursos que sean sometidos a su conocimiento, así como tener acceso a la información clasificada para determinar su naturaleza según se requiera. El acceso se dará de conformidad con la normatividad previamente establecida por los sujetos obligados para el resguardo o salvaguarda de la información
 
 2\. La información reservada o confidencial que, en su caso, sea consultada por la Autoridad garante, por resultar indispensable para resolver el asunto, deberá ser mantenida con ese carácter y no deberá estar disponible en el expediente, salvo en los casos en los que sobreviniera la desclasificación de dicha información y continuará bajo el resguardo del sujeto obligado en el que originalmente se encontraba.
 
@@ -2200,7 +2206,7 @@ III. Determinará las medidas de apremio o sanciones, según corresponda, que de
 
 1\. Cuando la Autoridad garante considere que alguna persona servidora pública pudiera haber incurrido en responsabilidad, deberá hacerlo del conocimiento del órgano interno de control del sujeto obligado para que inicie el procedimiento de sanción, o turne el conocimiento del caso a la instancia que corresponda, de acuerdo a las disposiciones aplicables en materia de responsabilidades administrativas, sin perjuicio de que continúe realizando las acciones necesarias para lograr el cumplimiento de sus determinaciones.
 
-#### Capítulo III · DE LOS CRITERIOS DE INTERPRETACIÓN
+#### Capítulo III · De los criterios de interpretación
 
 ###### Artículo 162.
 
@@ -2214,9 +2220,11 @@ III. Determinará las medidas de apremio o sanciones, según corresponda, que de
 
 2\. Todo criterio que emita la Autoridad garante local deberá contener una clave de control para su debida identificación.
 
-### Título SÉPTIMO · MEDIOS PARA HACER EFECTIVAS LAS DETERMINACIONES DE LAS AUTORIDADES GARANTES
+### TÍTULO SÉPTIMO · MEDIOS PARA HACER EFECTIVAS LAS DETERMINACIONES
 
-#### Capítulo I · DE LAS MEDIDAS DE APREMIO
+DE LAS AUTORIDADES GARANTES
+
+#### CAPÍTULO I · DE LAS MEDIDAS DE APREMIO
 
 ###### Artículo 164.
 
@@ -2248,7 +2256,7 @@ III. Para la imposición de las medidas de apremio previstas en el artículo que
 
 I. Cuando se formule el apercibimiento de imponer una medida de apremio, éste será comunicado a la persona servidora pública a quien se podría imponer dicha medida;
 
-II. En el caso de que se determine imponer una amonestación pública, ésta deberá constar por escrito y además de dirigirse a la persona servidora pública a quien se imponga, se hará llegar copia de la misma al superior jerárquico y al órgano de control, en su caso;
+II. En el caso de que se determine imponer una amonestación pública, ésta deberá constar por escrito y además de dirigirse a la persona servidora pública a quien se imponga, se hará llegar copia de la misma al superior jerárquico y al órgano de control, en su caso.
 
 La Autoridad garante dispondrá un rubro en su apartado de transparencia, para la publicación de las amonestaciones que imponga en el ejercicio de sus atribuciones; y
 
@@ -2264,7 +2272,7 @@ II. La reincidencia en la inobservancia de la resolución que corresponda; y
 
 III. Las condiciones económicas de la persona infractora.
 
-#### Capítulo II · DE LAS SANCIONES
+#### CAPÍTULO II · DE LAS SANCIONES
 
 ###### Artículo 168.
 
@@ -2308,7 +2316,7 @@ XV. No acatar las resoluciones emitidas por las Autoridades garantes, en ejercic
 
 I. Apercibimiento;
 
-II. Multa por el equivalente al importe de ciento cincuenta a mil quinientas veces el valor diario de la UMA; y
+II. Multa por el equivalente al importe de ciento cincuenta a mil quinientas veces el valor diario de la UMA, y
 
 III. Las previstas por la Ley General de Responsabilidades Administrativas.
 
@@ -2322,7 +2330,7 @@ I. La gravedad de la falta del sujeto obligado, determinada por elementos tales 
 
 II. La condición económica de la persona infractora;
 
-III. La reincidencia; y
+III. La reincidencia, y
 
 IV. En su caso, el cumplimiento espontáneo de las obligaciones que dieron origen al procedimiento sancionatorio, el cual podrá considerarse como atenuante de la sanción a imponerse.
 
@@ -2366,7 +2374,7 @@ V. La resolución que se pronuncie deberá ser notificada personalmente a la per
 
 I. Apercibimiento, por única ocasión, para que el sujeto obligado cumpla su obligación de manera inmediata, en los términos previstos en esta Ley, tratándose de los supuestos previstos en las fracciones I, III, V, VI y X del artículo 168 de esta Ley. Si una vez hecho el apercibimiento no se cumple de manera inmediata con la obligación en los términos previstos en esta Ley, tratándose de los supuestos mencionados en esta fracción, se aplicará multa de ciento cincuenta a doscientos cincuenta veces el valor diario de la UMA vigente al momento en el que se cometa la infracción;
 
-II. Multa de doscientos cincuenta a ochocientas veces el valor diario de la UMA vigente al momento en el que se cometa la infracción, en los casos previstos en las fracciones II y IV del artículo 168 de esta Ley; y
+II. Multa de doscientos cincuenta a ochocientas veces el valor diario de la UMA vigente al momento en el que se cometa la infracción, en los casos previstos en las fracciones II y IV del artículo 168 de esta Ley, y
 
 III. Multa de ochocientos a mil quinientas veces el valor diario de la UMA vigente al momento en el que se cometa la infracción, en los casos previstos en las fracciones VII, VIII, IX, XI, XII, XIII, XIV y XV del artículo 168 de esta Ley.
 
@@ -2378,75 +2386,45 @@ III. Multa de ochocientos a mil quinientas veces el valor diario de la UMA vigen
 
 ## TRANSITORIOS
 
-**Transitorio PRIMERO.**
+PRIMERO. - El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial "El Estado de Colima”, con excepción de lo previsto en los transitorios siguientes que prevean un plazo diverso.
 
-El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial "El Estado de Colima”, con excepción de lo previsto en los transitorios siguientes que prevean un plazo diverso.
+SEGUNDO. - Se abroga la Ley de Transparencia y Acceso a la Información Pública del Estado de Colima publicada mediante Decreto núm. 93 en el Periódico Oficial “El Estado de Colima” el día 30 de mayo de 2016, Tomo 101, Núm. 31, pág. 976, con sus consecuentes adiciones y reformas.
 
-**Transitorio SEGUNDO.**
+TERCERO. - Se derogan las disposiciones que se opongan a lo establecido en el presente Decreto, manteniéndose la vigencia de la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Colima hasta en tanto el Congreso del Estado armonice en el ámbito de su competencia el ordenamiento legal aplicable.
 
-Se abroga la Ley de Transparencia y Acceso a la Información Pública del Estado de Colima publicada mediante Decreto núm. 93 en el Periódico Oficial “El Estado de Colima” el día 30 de mayo de 2016, Tomo 101, Núm. 31, pág. 976, con sus consecuentes adiciones y reformas.
+CUARTO. - El Comité Estatal para la Transparencia, deberá quedar instalado dentro de los 60 días naturales posteriores a la entrada en vigor del presente Decreto.
 
-**Transitorio TERCERO.**
+Para la elección de las personas representantes de las Contralorías Municipales, la persona que presida el Comité Estatal para la Transparencia, realizará invitación directa tomando en cuenta lo dispuesto por el articulo 84 numeral 1 fracción VI y numeral 2 de la presente Ley
 
-Se derogan las disposiciones que se opongan a lo establecido en el presente Decreto, manteniéndose la vigencia de la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Colima hasta en tanto el Congreso del Estado armonice en el ámbito de su competencia el ordenamiento legal aplicable.
+QUINTO. - Las menciones, atribuciones o funciones contenidas en otras leyes, reglamentos y, en general, en cualquier disposición normativa, respecto al Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos del Estado de Colima, se entenderán hechas o conferidas a las Autoridades Garantes que adquieren tales atribuciones o funciones, según corresponda.
 
-**Transitorio CUARTO.**
+SEXTO. - Las personas servidoras públicas del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos del Estado de Colima, serán liquidadas en términos de la legislación aplicable según el tipo de persona trabajadora, erogación que será cubierta con cargo al Presupuesto de Egresos del Instituto del ejercicio fiscal que corresponda y se faculta al Comité de Transferencia señalado en el Transitorio Décimo Quinto de la presente Ley para realizar los pagos correspondientes.
 
-El Comité Estatal para la Transparencia, deberá quedar instalado dentro de los 60 días naturales posteriores a la entrada en vigor del presente Decreto.
+SÉPTIMO. – Las personas servidoras públicas del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos del Estado de Colima, que dejen de prestar sus servicios en el mencionado Instituto y que estén obligadas a presentar declaración patrimonial y de intereses, la presentarán en los sistemas habilitados para tales efectos, establecidos por el Instituto y conforme a la normativa aplicable, dentro de los sesenta días naturales posteriores a la entrada en Vigor del presente decreto. Lo anterior también es aplicable a las personas que se hayan desempeñado como servidoras públicas en el mencionado Instituto y que a la fecha de entrada en vigor del presente Decreto aún tengan pendiente cumplir con dicha obligación.
 
-Para la elección de las personas representantes de las Contralorías Municipales, la persona que presida el Comité Estatal para la Transparencia, realizará invitación directa tomando en cuenta lo dispuesto por el artículo 84 numeral 1 fracción VI y numeral 2 de la presente Ley.
-
-**Transitorio QUINTO.**
-
-Las menciones, atribuciones o funciones contenidas en otras leyes, reglamentos y, en general, en cualquier disposición normativa, respecto al Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos del Estado de Colima, se entenderán hechas o conferidas a las Autoridades Garantes que adquieren tales atribuciones o funciones, según corresponda.
-
-**Transitorio SEXTO.**
-
-Las personas servidoras públicas del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos del Estado de Colima, serán liquidadas en términos de la legislación aplicable según el tipo de persona trabajadora, erogación que será cubierta con cargo al Presupuesto de Egresos del Instituto del ejercicio fiscal que corresponda y se faculta al Comité de Transferencia señalado en el Transitorio Décimo Quinto de la presente Ley para realizar los pagos correspondientes.
-
-**Transitorio SÉPTIMO.**
-
-Las personas servidoras públicas del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos del Estado de Colima, que dejen de prestar sus servicios en el mencionado Instituto y que estén obligadas a presentar declaración patrimonial y de intereses, la presentarán en los sistemas habilitados para tales efectos, establecidos por el Instituto y conforme a la normativa aplicable, dentro de los sesenta días naturales posteriores a la entrada en Vigor del presente decreto. Lo anterior también es aplicable a las personas que se hayan desempeñado como servidoras públicas en el mencionado Instituto y que a la fecha de entrada en vigor del presente Decreto aún tengan pendiente cumplir con dicha obligación.
-
-**Transitorio OCTAVO.**
-
-Los recursos materiales y financieros con que cuente el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos del Estado de Colima, serán transferidos a la Secretaría de Planeación, Finanzas y Administración del Gobierno del Estado de Colima, dentro de los treinta días hábiles siguientes a la entrada en vigor de la presente ley.
+OCTAVO. – Los recursos materiales y financieros con que cuente el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos del Estado de Colima, serán transferidos a la Secretaría de Planeación, Finanzas y Administración del Gobierno del Estado de Colima, dentro de los treinta días hábiles siguientes a la entrada en vigor de la presente ley.
 
 Asimismo, el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos del Estado de Colima, deberá entregar a la citada dependencia, dentro de los diez días hábiles siguientes la entrada en vigor del presente Decreto, la información y formatos necesarios para integrar la Cuenta Pública y demás informes correspondientes al mes de octubre de 2025.
 
-**Transitorio NOVENO.**
+NOVENO.- Los registros, padrones y sistemas, internos y externos, que integran la Plataforma Nacional de Transparencia con los que cuenta el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos del Estado de Colima, así como los sistemas informáticos utilizados por dicho Instituto, incluso los que ya no se utilicen pero contengan registros históricos, incluida su documentación y titularidad, serán transferidos a la Contraloría General del Estado de Colima dentro de los treinta días hábiles siguientes a la entrada en vigor de la presente Ley.
 
-Los registros, padrones y sistemas, internos y externos, que integran la Plataforma Nacional de Transparencia con los que cuenta el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos del Estado de Colima, así como los sistemas informáticos utilizados por dicho Instituto, incluso los que ya no se utilicen pero contengan registros históricos, incluida su documentación y titularidad, serán transferidos a la Contraloría General del Estado de Colima dentro de los treinta días hábiles siguientes a la entrada en vigor de la presente Ley.
-
-**Transitorio DÉCIMO.**
-
-Los procedimientos iniciados con anterioridad a la entrada en vigor de esta Ley ante el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos del Estado de Colima, en materia de acceso a la información pública, se sustanciarán ante la Contraloría General del Estado de Colima, conforme a las disposiciones aplicables vigentes al momento de su inicio.
+DÉCIMO. - Los procedimientos iniciados con anterioridad a la entrada en vigor de esta Ley ante el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos del Estado de Colima, en materia de acceso a la información pública, se sustanciarán ante la Contraloría General del Estado de Colima, conforme a las disposiciones aplicables vigentes al momento de su inicio.
 
 La defensa legal ante autoridades administrativas, jurisdiccionales y judiciales de los actos administrativos y jurídicos emitidos por el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos del Estado de Colima, en materia de acceso a la información pública, se llevará a cabo por la Contraloría General del Estado de Colima.
 
 La Contraloría General del Estado de Colima, podrá remitir a la Autoridad garante competente aquellos asuntos que se mencionan en los párrafos anteriores que le corresponda conforme al ámbito de sus atribuciones para su atención.
 
-**Transitorio DÉCIMO PRIMERO.**
+DÉCIMO PRIMERO.- Los procedimientos iniciados con anterioridad a la entrada en vigor de la presente Ley ante el Instituto de Transparencia, Acceso a la Información y Protección de Datos del Estado de Colima, en materia de datos personales o cualquier otra distinta a la mencionada en el transitorio anterior, se sustanciarán conforme a las disposiciones vigentes al momento de su inicio ante la Contraloría General del Estado de Colima, conforme a lo que se refiere esta ley.
 
-Los procedimientos iniciados con anterioridad a la entrada en vigor de la presente Ley ante el Instituto de Transparencia, Acceso a la Información y Protección de Datos del Estado de Colima, en materia de datos personales o cualquier otra distinta a la mencionada en el transitorio anterior, se sustanciarán conforme a las disposiciones vigentes al momento de su inicio ante la Contraloría General del Estado de Colima, conforme a lo que se refiere esta ley.
+DÉCIMO SEGUNDO. - La persona titular del Ejecutivo Estatal deberá expedir las adecuaciones correspondientes a la Ley Orgánica del Poder Ejecutivo y de la Administración Pública del Estado de Colima, los reglamentos y demás disposiciones aplicables, dentro de los noventa días naturales siguientes a la entrada en vigor de la presente ley, a fin de armonizarlos a lo previsto en la misma.
 
-**Transitorio DÉCIMO SEGUNDO.**
-
-La persona titular del Ejecutivo Estatal deberá expedir las adecuaciones correspondientes a la Ley Orgánica del Poder Ejecutivo y de la Administración Pública del Estado de Colima, los reglamentos y demás disposiciones aplicables, dentro de los noventa días naturales siguientes a la entrada en vigor de la presente ley, a fin de armonizarlos a lo previsto en la misma.
-
-**Transitorio DÉCIMO TERCERO.**
-
-Los expedientes y archivos que a la entrada en vigor de la presente ley estén a cargo del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos del Estado de Colima, para el ejercicio de sus facultades sustantivas, competencias o funciones, de conformidad con la Ley General de Archivos y demás disposiciones jurídicas aplicables, serán transferidos a la Contraloría General del Estado de Colima dentro de los treinta días hábiles siguientes a la entrada en vigor de la presente Ley.
+DÉCIMO TERCERO.- Los expedientes y archivos que a la entrada en vigor de la presente ley estén a cargo del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos del Estado de Colima, para el ejercicio de sus facultades sustantivas, competencias o funciones, de conformidad con la Ley General de Archivos y demás disposiciones jurídicas aplicables, serán transferidos a la Contraloría General del Estado de Colima dentro de los treinta días hábiles siguientes a la entrada en vigor de la presente Ley.
 
 La Contraloría General del Estado de Colima, dentro de los sesenta días naturales siguientes contados a partir de que se reciban los expedientes y archivos que se mencionan en el párrafo anterior, podrá transferirlos a la autoridad garante correspondiente.
 
-**Transitorio DÉCIMO CUARTO.**
+DÉCIMO CUARTO. - El Órgano Interno de Control del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos del Estado de Colima, queda extinto y sus asuntos y procedimientos que, a la entrada en vigor de la presente Ley, estén a su cargo, así como los expedientes y archivos, serán transferidos a la Contraloría General del Estado de Colima, dentro de los veinte días hábiles siguientes a su entrada en vigor, y serán tramitados y resueltos por dicho órgano conforme a las disposiciones jurídicas vigentes al momento de su inicio.
 
-El Órgano Interno de Control del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos del Estado de Colima, queda extinto y sus asuntos y procedimientos que, a la entrada en vigor de la presente Ley, estén a su cargo, así como los expedientes y archivos, serán transferidos a la Contraloría General del Estado de Colima, dentro de los veinte días hábiles siguientes a su entrada en vigor, y serán tramitados y resueltos por dicho órgano conforme a las disposiciones jurídicas vigentes al momento de su inicio.
-
-**Transitorio DÉCIMO QUINTO.**
-
-Para efectos de lo dispuesto en los transitorios Sexto, Octavo, Noveno, Décimo Tercero y Décimo Cuarto de la presente Ley, el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos del Estado de Colima, deberá integrar, al día siguiente de la publicación de esta Ley, un Comité de Transferencia conformado por la Comisionada del mencionado Instituto y tres personas servidoras públicas del mismo, con al menos el nivel de dirección de área o equivalente, que tengan conocimiento o que se encuentren a su cargo los asuntos que se mencionan en los propios transitorios.
+DÉCIMO QUINTO.- Para efectos de lo dispuesto en los transitorios Sexto, Octavo, Noveno, Décimo Tercero y Décimo Cuarto de la presente Ley, el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos del Estado de Colima, deberá integrar, al día siguiente de la publicación de esta Ley, un Comité de Transferencia conformado por la Comisionada del mencionado Instituto y tres personas servidoras públicas del mismo, con al menos el nivel de dirección de área o equivalente, que tengan conocimiento o que se encuentren a su cargo los asuntos que se mencionan en los propios transitorios.
 
 El Comité de Transferencia estará vigente por un periodo de treinta días hábiles o por el tiempo que, dada razón justificada, el proceso para concretar la transferencia lo requiera, en el que sus integrantes participarán con las diversas autoridades competentes para recibir los asuntos que se señalan en los transitorios antes citados y realizar las demás acciones que se consideren necesarias para dichos efectos, estando facultados para la realización de los movimientos bancarios y firma de los documentos que resulten estrictamente necesarios para dicha transferencia.
 
@@ -2454,9 +2432,7 @@ El Comité de Transferencia, una vez concretados los traspasos de los recursos y
 
 Las personas que integren el Comité de Transferencia recibirán por sus servicios prestados la remuneración por honorarios que corresponda según la regulación que resulte aplicable a la Administración Pública Estatal.
 
-**Transitorio DÉCIMO SEXTO.**
-
-Las nuevas autoridades garantes del poder ejecutivo, del poder judicial y del poder legislativo, así como de los órganos constitucionales autónomos, deberán realizar las adecuaciones necesarias a su normativa interna en un plazo máximo de sesenta días naturales contados a partir de la entrada en vigor de la presente Ley.
+DÉCIMO SEXTO. - Las nuevas autoridades garantes del poder ejecutivo, del poder judicial y del poder legislativo, así como de los órganos constitucionales autónomos, deberán realizar las adecuaciones necesarias a su normativa interna en un plazo máximo de sesenta días naturales contados a partir de la entrada en vigor de la presente Ley.
 
 Para efectos de lo previsto en este transitorio, se suspenden por un plazo de noventa días naturales contados a partir de la entrada en vigor de esta Ley, todos y cada uno de los trámites, procedimientos y demás medios de impugnación, establecidos en este ordenamiento y demás normativa aplicable, con excepción de la recepción y atención de las solicitudes de información que se tramitan a través de la Plataforma Nacional de Transparencia por las autoridades que se mencionan en el párrafo anterior.
 
@@ -2464,23 +2440,9 @@ La C. Gobernadora del Estado de Colima, dispondrá se publique, circule y observ
 
 Dado en el Recinto Oficial del Poder Legislativo del Estado de Colima, a los 06 seis días del mes de noviembre de 2025 dos mil veinticinco.
 
-DIP. PRISCILA GARCÍA DELGADO
+DIP. PRISCILA GARCÍA DELGADO PRESIDENTA
 
-PRESIDENTA
-
-Firma.
-
-DIP. IRMA MIRELLA MARTÍNEZ SILVA
-
-SECRETARIA
-
-Firma.
-
-DIP. KAREN JUDITH JURADO ESCAMILLA
-
-SECRETARIA
-
-Firma.
+DIP. IRMA MIRELLA MARTÍNEZ SILVA SECRETARIA | DIP. KAREN JUDITH JURADO ESCAMILLA SECRETARIA
 
 Por lo tanto, mando se imprima, publique, circule y observe.
 
@@ -2490,7 +2452,9 @@ A t e n t a m e n t e
 
 “SUFRAGIO EFECTIVO. NO REELECCIÓN”
 
-LA GOBERNADORA CONSTITUCIONAL DEL ESTADO LIBRE YSOBERANO DE COLIMA
+LA GOBERNADORA CONSTITUCIONAL DEL ESTADO LIBRE Y
+
+SOBERANO DE COLIMA
 
 MTRA. INDIRA VIZCAÍNO SILVA
 
@@ -2500,4 +2464,4 @@ EL SECRETARIO GENERAL DE GOBIERNO
 
 LIC. ALBERTO ELOY GARCÍA ALCARAZ
 
-Firma
+Firma.

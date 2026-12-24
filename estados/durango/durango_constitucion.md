@@ -5,27 +5,24 @@ slug: durango_constitucion
 kind: constitucion
 jurisdiction: Durango
 published: '1917-11-01'
-last_reform: '2026-05-31'
+last_reform: '2026-11-26'
 articles: 192
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=4887&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-10'
-audit: atrasado
-audit_date: '2026-12-22'
-pending_reforms:
-- published: '2026-11-26'
-  gazette: Periódico Oficial del Estado de Durango
-  decree: '522'
-  in_force: '2026-11-27'
-  articles:
-  - '59'
-  - '82'
-  - '107'
-  - '108'
-  - '124'
-  - '125'
-  - 129 Bis
-  - '175'
+publisher: Suprema Corte de Justicia de la Nación y actualizado con el que publica el congreso del estado
+captured: '2026-12-23'
+audit: coincide
+audit_date: '2026-12-23'
+congress_source: https://congresodurango.gob.mx/Archivos/legislacion/CONSTITUCION%20POLITICA%20DEL%20ESTADO%20(NUEVA).docx
+updated_articles:
+- Artículo 59
+- Artículo 82
+- Artículo 107
+- Artículo 108
+- Artículo 124
+- Artículo 125
+- Artículo 129 BIS
+- Artículo 175
+audit_note: 'El texto ya incluye el decreto 522 (26-11-2026). Lee sus transitorios Segundo, Tercero y Quinto: la elección judicial es en 2028 y las magistraturas del Tribunal de Disciplina Judicial en funciones terminan su periodo.'
 ---
 
 # Constitución Política del Estado Libre y Soberano de Durango
@@ -980,8 +977,6 @@ Las y los extranjeros que se encuentren en el territorio del Estado tendrán los
 
 ###### Artículo 59.
 
-*REFORMADO, P.O. 29 DE AGOSTO DE 2013*
-
 Para los efectos de democracia participativa que contiene esta Constitución, se entiende por:
 
 I. Plebiscito, a la consulta ciudadana sobre la aprobación o rechazo de un acto o decisión del Poder Ejecutivo o de los ayuntamientos, trascendental para la vida pública del Estado o de los municipios.
@@ -992,15 +987,17 @@ III. Consulta popular, a la convocatoria expedida para que la ciudadanía opine 
 
 IV. Iniciativa Popular, al instrumento por medio del cual los ciudadanos duranguenses podrán presentar al Congreso del Estado, al Titular del Poder Ejecutivo o a los ayuntamientos, iniciativas de leyes, decretos, reglamentos o acuerdos sobre los asuntos que atañen a la comunidad o para el mejor funcionamiento de la administración pública.
 
-*ADICIONADA, P.O. 6 DE FEBRERO DE 2022*
-
-V. Revocación de mandato: es el instrumento de participación solicitado por la ciudadanía para determinar la conclusión anticipada en el desempeño del cargo de Gobernadora o Gobernador del Estado a partir de la pérdida de la confianza.
-
-La solicitud deberá plantearse durante los tres meses posteriores a la conclusión del tercer año del periodo constitucional, por un número equivalente, al menos, al diez por ciento de la lista nominal de electores del Estado, en la mitad más uno de los municipios o alcaldías de la entidad; podrá llevarse a cabo en una sola ocasión durante el periodo constitucional, mediante votación libre, directa y secreta; será vinculante cuando la participación corresponda como mínimo al cuarenta por ciento de dicha lista y la votación sea por mayoría absoluta. La jornada de votación se efectuará en fecha posterior y no coincidente con procesos electorales o de participación ciudadana locales o federales y quien asuma el mandato del ejecutivo revocado concluirá el periodo constitucional.
-
 Los actos o leyes sujetos a consulta seguirán en vigor, en tanto se llevan a cabo el plebiscito y el referéndum, excepto en los casos expresamente contemplados en la ley. Se podrán convocar varias consultas de manera simultánea.
 
 La ley establecerá los lineamientos para la procedencia, organización y demás reglas de las figuras de participación ciudadana.
+
+V. Revocación de mandato: es el instrumento de participación solicitado por la ciudadanía para determinar la conclusión anticipada en el desempeño del cargo de Gobernadora o Gobernador del Estado a partir de la pérdida de la confianza.
+
+La solicitud deberá plantearse durante los tres meses posteriores a la conclusión del tercer año del periodo constitucional, por un número equivalente, al menos, al diez por ciento de la lista nominal de electores del Estado, en la mitad más uno de los municipios o alcaldías de la entidad; podrá llevarse a cabo en una sola ocasión durante el periodo constitucional, mediante votación libre, directa y secreta; será vinculante cuando la participación corresponda como mínimo al cuarenta por ciento de dicha lista y la votación sea por mayoría absoluta. La jornada de votación se efectuará el primer domingo de junio del cuarto año del periodo constitucional de forma coincidente con la jornada electoral local y quien asuma el mandato del ejecutivo revocado concluirá el periodo constitucional.
+
+*ADICIONADO POR DEC. 566, P.O. 11 DEL 6 DE FEBRERO DE 2022.*
+
+*ARTÍCULO REFORMADO POR DEC. 522 P.O. 95 BIS DEL 26 DE NOVIEMBRE DE 2026.*
 
 ### Título cuarto · De la Soberanía y forma de gobierno
 
@@ -1332,10 +1329,6 @@ VI. Los decretos que contengan reformas a esta Constitución.
 
 ###### Artículo 82.
 
-*REFORMADO, P.O. 29 DE AGOSTO DE 2013*
-
-*REFORMADO [N. DE E REPUBLICADO ESTE PÁRRAFO], P.O. 24 DE MAYO DE 2022*
-
 El Congreso del Estado tiene facultades para legislar en todo aquello que no esté expresamente establecido como atribución del Congreso de la Unión o alguna de sus cámaras; además tiene las siguientes:
 
 I. Hacendarias y de presupuesto:
@@ -1346,13 +1339,11 @@ b) Decretar, en todo tiempo, las contribuciones que basten a cubrir los egresos 
 
 c) Expedir las bases legales sobre el límite del endeudamiento público del Estado y de los municipios.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE ENERO DE 2017*
-
 d) Autorizar al ejecutivo, a los ayuntamientos, los organismos descentralizados, empresas públicas y fideicomisos, los montos máximos para contratar obligaciones y empréstitos y en su caso, a afectar como garantía fuente de pago o de cualquier otra forma los ingresos que les correspondan, en los términos establecidos en las leyes correspondientes.
 
-*ADICIONADO, P.O. 26 DE ENERO DE 2017*
+Las autorizaciones a que se refiere este inciso deberán ser aprobados por el voto de las dos terceras partes de los miembros presentes del Congreso, previo análisis de su destino, capacidad de pago y, en su caso, el otorgamiento de garantía o el establecimiento de la fuente de pago y deberán realizarse bajo las mejores condiciones del mercado.
 
-Las autorizaciones a que se refiere este inciso deberán ser aprobados (sic) por el voto de las dos terceras partes de los miembros presentes del Congreso, previo análisis de su destino, capacidad de pago y, en su caso, el otorgamiento de garantía o el establecimiento de la fuente de pago y deberán realizarse bajo las mejores condiciones del mercado.
+*INCISO REFORMADO POR DEC. 48, LXVII, P. O. No. 8, 26 DE ENERO DE 2017.*
 
 e) Autorizar al Ejecutivo Estatal:
 
@@ -1362,21 +1353,17 @@ e) Autorizar al Ejecutivo Estatal:
 
 f) Expedir las bases legales que señale cuales serán los supuestos en los que los actos relativos al patrimonio inmobiliario municipal requieran de un acuerdo de mayoría calificada del ayuntamiento.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE MARZO DE 2017*
-
 II. De fiscalización, vigilancia y combate a la corrupción:
 
 a) Recibir la cuenta pública del Ejecutivo, los órganos constitucionales autónomos y los ayuntamientos.
 
-*REFORMADO, P.O. 12 DE SEPTIEMBRE DE 2024*
-
 b) Revisar, discutir y aprobar, en su caso, con vista del informe que rinda la Auditoría Superior del Estado, la cuenta pública que anualmente le presentarán, el Ejecutivo, los órganos constitucionales autónomos y los ayuntamientos del Estado, sobre sus respectivos ejercicios presupuestales.
 
-*REFORMADO, P.O. 12 DE SEPTIEMBRE DE 2024*
+*INCISO REFORMADO POR DEC. 585, P. O. 73 BIS DEL 12 DE SEPTIEMBRE DE 2024.*
 
 c) Coordinar y evaluar por medio de la Comisión correspondiente, el desempeño de las funciones de la Auditoría Superior del Estado.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2022*
+*INCISO REFORMADO POR DEC. 585, P. O. 73 BIS DEL 12 DE SEPTIEMBRE DE 2024.*
 
 d) Para citar a las personas titulares de las Secretarias de Despacho del Ejecutivo, a la persona titular de la Fiscalía General del Estado, a las personas titulares de las entidades de la administración pública estatal o municipal, a las personas titulares de los organismos constitucionales autónomos y demás servidores públicos previstos en esta Constitución, para que emitan opinión cuando se discuta una ley o informen cuando se estudie cualquier asunto concerniente a sus respectivos ramos.
 
@@ -1384,27 +1371,21 @@ e) Citar, a solicitud de la Comisión de Derechos Humanos del Estado, a las auto
 
 f) Recabar informes sobre todos los ramos de administración pública del Estado y de los municipios, cuando lo estime necesario para el mejor ejercicio de las funciones de la Legislatura.
 
-*REFORMADO, P.O. 17 DE MAYO DE 2018*
-
-g) Llevar un registro del patrimonio de los servidores públicos en los casos que proceda;
-
-*REFORMADO, P.O. 12 DE SEPTIEMBRE DE 2024*
+g) Llevar un registro del patrimonio de los servidores públicos en los casos que proceda.
 
 h) Expedir la ley que regule la organización y facultades de la Auditoría Superior del Estado y las demás que normen la gestión, control y evaluación de los Poderes del Estado, los Municipios y de los entes públicos estatal y municipales; así como para expedir la ley que establezca las bases de coordinación del Sistema Local Anticorrupción.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE DICIEMBRE DE 2025*
+*INCISO REFORMADO POR DEC. 585, P. O. 73 BIS DEL 12 DE SEPTIEMBRE DE 2024.*
 
 i) Expedir la ley que organice el Tribunal de Justicia Administrativa, dotado de plena autonomía para dictar sus fallos, y que establezca su organización, su funcionamiento, y los recursos para impugnar sus resoluciones; así como el recurso procesal en materia de acceso a la información pública y protección de datos personales.
 
-*ADICIONADO, P.O. 16 DE MARZO DE 2017*
-
 El Tribunal tendrá a su cargo dirimir las controversias que se susciten entre la administración pública estatal, municipal y los particulares.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2025*
+*INCISO REFORMADO POR DEC. 293 P.O. 99 BIS DE FECHA 11 DE DICIEMBRE DE 2025.*
 
 j) Expedir la Ley de Justicia Administrativa, que dirima las diferencias a las que alude el inciso anterior y además, distribuya competencias entre los gobiernos Estatal y municipales, para establecer las responsabilidades administrativas de los servidores públicos y las sanciones aplicables por los actos u omisiones graves en que éstos incurran, y las que correspondan a los particulares vinculados con faltas administrativas graves que al efecto prevenga, así como los procedimientos para su aplicación; así como el recurso procesal en materia de acceso a la información pública y protección de datos personales.
 
-*ADICIONADO, P.O. 16 DE MARZO DE 2017*
+*INCISO REFORMADO POR DEC. 293 P.O. 99 BIS DE FECHA 11 DE DICIEMBRE DE 2025.*
 
 k) Expedir las leyes que hagan efectivo el Sistema Local Anticorrupción, las cuales deberán prever los mecanismos necesarios para:
 
@@ -1418,47 +1399,45 @@ k) Expedir las leyes que hagan efectivo el Sistema Local Anticorrupción, las cu
 
 La Presidencia de la instancia de coordinación del Sistema Local Anticorrupción deberá corresponder al Consejo de Participación Ciudadana, y
 
-Los integrantes del Consejo de Participación Ciudadana deberán reunir como mínimo, los requisitos previstos en (sic) Ley General de la materia, expedida por el Congreso de la Unión y serán designados mediante un procedimiento análogo al previsto para el Consejo de Participación Ciudadana del Sistema Nacional Anticorrupción.
-
-*ADICIONADO, P.O. 16 DE MARZO DE 2017*
+Los integrantes del Consejo de Participación Ciudadana deberán reunir como mínimo, los requisitos previstos en Ley General de la materia, expedida por el Congreso de la Unión y serán designados mediante un procedimiento análogo al previsto para el Consejo de Participación Ciudadana del Sistema Nacional Anticorrupción.
 
 l) Designar, por el voto de las dos terceras partes de sus integrantes presentes, a los titulares de los órganos internos de control de los organismos constitucionales autónomos, contenidos en esta Constitución, que ejerzan recursos públicos aprobados en la Ley de Egresos del Estado.
 
-III. De nombramiento y ratificación de servidores públicos:
+*REFORMADO POR DEC. 119 P.O. 22 DE FECHA 16 DE MARZO DE 2017.*
 
-*REFORMADO, P.O. 21 DE NOVIEMBRE DE 2024*
+III. De nombramiento y ratificación de servidores públicos:
 
 a) Nombrar a la persona titular de la Auditoría Superior del Estado, las consejeras y los consejeros y comisionadas y comisionados de los órganos constitucionales autónomos, y en su caso a las y los presidentes municipales sustitutos.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2022*
+*INCISO REFORMADO POR DEC. 585, P. O. 73 BIS DEL 12 DE SEPTIEMBRE DE 2024.*
+
+*INCISO REFORMADO POR DEC. 071, P. O. 93 BIS DEL 21 DE NOVIEMBRE DE 2024.*
 
 b) Ratificar a la persona titular de la Fiscalía General del Estado.
 
-*REFORMADO, P.O. 21 DE NOVIEMBRE DE 2024*
-
 c) Designar por mayoría simple a las personas integrantes del Comité de Evaluación a que hace referencia el artículo 108 de esta Constitución.
 
-*REFORMADO, P.O. 21 DE NOVIEMBRE DE 2024*
+*INCISO REFORMADO POR DEC. 071, P. O. 93 BIS DEL 21 DE NOVIEMBRE DE 2024.*
 
-d) Designar, por mayoría simple a uno de los integrantes del Órgano de Administración del Poder Judicial, a que se refiere el artículo 125 de esta Constitución.
+d). Designar, por mayoría simple a uno de los integrantes del Órgano de Administración del Poder Judicial, a que se refiere el artículo 125 de esta Constitución.
 
-*REFORMADO, P.O. 21 DE NOVIEMBRE DE 2024*
+*INCISO REFORMADO POR DEC. 071, P. O. 93 BIS DEL 21 DE NOVIEMBRE DE 2024.*
 
 e) Tomar protesta a la Gobernadora o Gobernador del Estado, Magistradas y Magistrados, Juezas y Jueces del Poder Judicial, las comisionadas y los comisionados, consejeras y consejeros de los órganos constitucionales autónomos y a las y los servidores públicos que se determine en esta Constitución y en las leyes.
 
-*REFORMADO, P.O. 21 DE NOVIEMBRE DE 2024*
+*INCISO REFORMADO POR DEC. 071, P. O. 93 BIS DEL 21 DE NOVIEMBRE DE 2024.*
 
 f) Resolver sobre las renuncias o licencias que presenten la Gobernadora o el Gobernador del Estado, las diputadas y los diputados, las Magistradas y los Magistrados, las y los integrantes del Órgano de Administración del Poder Judicial, las Juezas y los Jueces y las comisionadas y los comisionados, consejeras y consejeros de los órganos constitucionales autónomos, en los términos de esta Constitución y de la ley.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2022*
+*INCISO REFORMADO POR DEC. 071, P. O. 93 BIS DEL 21 DE NOVIEMBRE DE 2024.*
 
 g) Nombrar Gobernadora o Gobernador del Estado Provisional, Interino o Substituto.
 
 IV. En materia municipal:
 
-*REFORMADO, P.O. 30 DE OCTUBRE DE 2022*
-
 a) Crear municipios, en los términos dispuestos por esta Constitución y la Legislación aplicable.
+
+*FRACCIÓN REFORMADA POR DEC. 155, P.O. 87, DEL 30 DE OCTUBRE DE 2022.*
 
 b) Autorizar, en su caso, a los ayuntamientos:
 
@@ -1472,15 +1451,13 @@ d) Nombrar al Concejo Municipal, en el caso de declarar la desaparición de un A
 
 e) Intervenir en los casos de falta definitiva de los presidentes municipales, en los términos establecidos en la ley.
 
-*REFORMADO [N. DE E. REPUBLICADO ESTE PÁRRAFO], P.O. 24 DE MAYO DE 2022*
-
 V. Otras facultades:
 
 a) Erigirse en Jurado de Acusación en los casos de presunta responsabilidad política y penal.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2022*
-
 b) Ratificar a las personas titulares de la Fiscalía General del Estado, a la persona titular de la Secretaria responsable del control interno del Ejecutivo del Estado y a la persona titular de la Fiscalía Especializada en Combate a la Corrupción con la aprobación de las dos terceras partes de las diputadas y los diputados presentes.
+
+*REFORMADO POR DEC. 119 P.O. 22 DE FECHA 16 DE MARZO DE 2017.*
 
 c) Convocar a elecciones ordinarias y extraordinarias.
 
@@ -1488,11 +1465,11 @@ d) Cambiar provisionalmente, en caso necesario, la residencia de los poderes del
 
 e) Conceder distinciones u honores por servicios distinguidos prestados al Estado y la Nación, en los términos de la ley.
 
-*REFORMADO, P.O. 12 DE SEPTIEMBRE DE 2024*
-
 f) Integrar comisiones para investigar el funcionamiento de cualquier órgano de la administración pública estatal o municipal. Los resultados de las investigaciones se harán de conocimiento del Pleno del Congreso del Estado, y en su caso, de la Gobernadora o Gobernador del Estado y de los ayuntamientos, así como a la Auditoría Superior del Estado y a la Fiscalía Especializada en Combate a la Corrupción, y podrán dar lugar a responsabilidades políticas o de otro tipo.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 24 DE MAYO DE 2022*
+*REFORMADO POR DEC. 119 P.O. 22 DE FECHA 16 DE MARZO DE 2017.*
+
+*INCISO REFORMADO POR DEC. 585, P. O. 73 BIS DEL 12 DE SEPTIEMBRE DE 2024.*
 
 g) Autorizar a la Gobernadora o Gobernador del Estado para:
 
@@ -1504,65 +1481,45 @@ h) Recibir los informes anuales de gestión gubernamental que rindan los poderes
 
 i) Decretar amnistías, en los casos que señala la ley.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2020*
-
 j) Expedir la ley que regule el Centro Estatal de Conciliación Laboral en términos de lo dispuesto por la Constitución Política de los Estados Unidos Mexicanos y la legislación aplicable.
+
+*ADICIONADO POR DEC. 287 P.O. 43 DEL 28 DE MAYO DE 2020.*
 
 k) Las demás que le confieren la Constitución Política de los Estados Unidos Mexicanos, la presente Constitución y las leyes.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 24 DE MAYO DE 2022*
+VI.- Durante los periodos de receso del Congreso, la representación del Poder Legislativo radicará en una Comisión Permanente, que se integrará por cinco diputados o diputadas propietarios y sus respectivos suplentes.
 
-VI. Durante los periodos de receso del Congreso, la representación del Poder Legislativo radicará en una Comisión Permanente, que se integrará por cinco diputados o diputadas propietarios y sus respectivos suplentes.
-
-*ADICIONADO, P.O. 26 DE ENERO DE 2017*
-
-Dicha Comisión deberá nombrarse en la última sesión de un periodo ordinario, integrándose de la forma que establezca la ley y que fungirá durante todo el receso, aún cuando el Congreso funcione en periodos extraordinarios.
-
-*REFORMADO, P.O. 24 DE MAYO DE 2022*
+Dicha Comisión deberá nombrarse en la última sesión de un periodo ordinario, integrándose de la forma que establezca la ley y que fungirá durante todo el receso, aun cuando el Congreso funcione en periodos extraordinarios.
 
 Cada una de las formas de organización parlamentaria, y en su caso, diputada o diputado independiente, acreditarán un representante con voz ante la Comisión Permanente, la Ley Orgánica del Congreso determinará cuales de ellas tendrá derecho a voto.
 
-*ADICIONADO, P.O. 26 DE ENERO DE 2017*
-
 De su instalación, se dará noticia a los titulares de los Poderes Ejecutivo y Judicial del Estado, al Poder Legislativo Federal, a las Legislaturas de las otras entidades federativas y a los Ayuntamientos de los Municipios del Estado.
-
-*ADICIONADO, P.O. 26 DE ENERO DE 2017*
 
 La Comisión Permanente deberá instalarse el día de su elección y su funcionamiento será determinado por la ley.
 
-*[N. DE E. PERTENECE A LA FRACCIÓN VI]*
+La Comisión Permanente tendrá las siguientes atribuciones:
 
-*REFORMADO [N. DE E. REPUBLICADO ESTE PÁRRAFO], P.O. 12 DE SEPTIEMBRE DE 2024*
+I.- Llevar la correspondencia;
 
-La Comisión Permanente tendrá las siguientes atribuciones;
+II.- Tomar la protesta de ley, en su caso, a la Gobernadora o Gobernador, a las Magistradas y Magistrados del Tribunal Superior de Justicia, del Tribunal de Menores Infractores, del Tribunal de Justicia Administrativa, a la persona titular de la Auditoría Superior del Estado y a las y los integrantes de la Comisión Estatal de Derechos Humanos del Estado de Durango;
 
-*ADICIONADA, P.O. 26 DE ENERO DE 2017*
+*FRACCIÓN REFORMADA POR DEC. 585, P. O. 73 BIS DEL 12 DE SEPTIEMBRE DE 2024.*
 
-I. Llevar la correspondencia;
+III.- Recibir los avisos de ausencia de la Gobernadora o Gobernador y conceder las autorizaciones o, en su caso, licencias que soliciten la Gobernadora o el Gobernador y las Magistradas y los Magistrados del Tribunal Superior de Justicia, del Tribunal de Disciplina Judicial, del Tribunal Electoral del Estado, del Tribunal de Justicia Administrativa, Tribunal de Justicia Penal para Adolescentes y las personas Comisionadas al Órgano de Administración del Poder Judicial;
 
-*REFORMADA, P.O. 12 DE SEPTIEMBRE DE 2024*
+*FRACCIÓN REFORMADA POR DEC. 522 P.O. 95 BIS DEL 26 DE NOVIEMBRE DE 2026.*
 
-II. Tomar la protesta de ley, en su caso, a la Gobernadora o Gobernador, a las Magistradas y Magistrados del Tribunal Superior de Justicia, del Tribunal de Menores Infractores, del Tribunal de Justicia Administrativa, a la persona titular de la Auditoría Superior del Estado y a las y los integrantes de la Comisión Estatal de Derechos Humanos del Estado de Durango;
+IV.- Acordar por sí o a pedimento del Ejecutivo, la celebración de períodos extraordinarios de sesiones del Congreso;
 
-*REFORMADA, P.O. 24 DE MAYO DE 2022*
+V.- Presidir los períodos extraordinarios de sesiones del Congreso;
 
-III. Recibir los avisos de ausencia de la Gobernadora o Gobernador y conceder las autorizaciones o, en su caso, licencias que soliciten la Gobernadora o el Gobernador y las Magistradas y los Magistrados del Tribunal Superior de Justicia, Magistradas y Magistrados Electorales, del Tribunal de Justicia Fiscal y Administrativa y del Tribunal de Menores Infractores y miembros del Consejo de la Judicatura;
+VI.- Recibir las iniciativas de ley y turnarlas para su estudio y dictamen a las comisiones legislativas que corresponda; y
 
-*ADICIONADA, P.O. 26 DE ENERO DE 2017*
+VII.- Las demás que le confiera esta Constitución y las leyes.
 
-IV. Acordar por sí o a pedimento del Ejecutivo, la celebración de períodos extraordinarios de sesiones del Congreso;
+*FRACCIÓN ADICIONADA DEC. 51, LXVII, P. O. No. 8, 26 DE ENERO DE 2017.*
 
-*ADICIONADA, P.O. 26 DE ENERO DE 2017*
-
-V. Presidir los períodos extraordinarios de sesiones del Congreso;
-
-*ADICIONADA, P.O. 26 DE ENERO DE 2017*
-
-VI. Recibir las iniciativas de ley y turnarlas para su estudio y dictamen a las comisiones legislativas que corresponda; y
-
-*ADICIONADA, P.O. 26 DE ENERO DE 2017*
-
-VII. Las demás que le confiera esta Constitución y las leyes.
+*REFORMADO POR DEC. 585 P.O. 11 EXT. DEL 24 DE MAYO DE 2022.*
 
 ###### Artículo 83.
 
@@ -2094,85 +2051,69 @@ La ley garantizará la independencia judicial, incluida la de las magistradas, l
 
 ###### Artículo 107.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE NOVIEMBRE DE 2024) (F. DE E., P.O. 3 DE DICIEMBRE DE 2024*
-
-Las Magistradas y los Magistrados; las Juezas y los Jueces, los integrantes del Órgano de Administración del Poder Judicial, estarán impedidos para el ejercicio de su profesión, salvo asuntos propios, durante el período de su encargo. Tampoco podrán, en ningún caso, aceptar ni desempeñar empleo o encargo de la Federación, de las entidades federativas o de particulares, salvo los caracteres académicos, científicos u honorifico.
-
-*REFORMADO, P.O. 29 DE AGOSTO DE 2013*
+Las Magistradas y los Magistrados; las Juezas y los Jueces, los integrantes del Órgano de Administración del Poder Judicial, estarán impedidos para el ejercicio de su profesión, salvo asuntos propios, durante el período de su encargo. Tampoco podrán, en ningún caso, aceptar ni desempeñar empleo o encargo de la Federación, de las entidades federativas o de particulares, salvo de los caracteres académicos, científicos u honorífico.
 
 Al vencimiento de su nombramiento, tendrán derecho a un haber por retiro y no podrán actuar como patronos, abogados o representantes ante los tribunales del Poder Judicial del Estado, dentro del año siguiente a la fecha de ese vencimiento.
 
-*REFORMADO, P.O. 21 DE NOVIEMBRE DE 2024) (F. DE E., P.O. 3 DE DICIEMBRE DE 2024*
+Las Magistradas y los Magistrados; las Juezas y los Jueces, y los integrantes del Órgano de Administración del Poder Judicial, percibirán una remuneración adecuada e irrenunciable, la cual no podrá ser mayor a lo percibido por la persona Titular del Poder Ejecutivo del Estado.
 
-Las Magistradas y los Magistrados; las Juezas y los Jueces, y los integrantes del Órgano de Administración del Poder Judicial, percibirán una remuneración adecuada e irrenunciable, la cual no podrá ser mayor a lo establecido por el artículo 127 de la Constitución Política de los Estados Unidos Mexicanos.
-
-*REFORMADO, P.O. 24 DE MAYO DE 2022*
-
-Las magistradas, los magistrados del Poder Judicial, las consejeras y los consejeros de la Judicatura, podrán desempeñar otra comisión o empleo de la Federación, del Estado o de los municipios, por los cuales se disfrute sueldo, con licencia previa del Congreso del Estado, y cesarán de sus funciones mientras dure la nueva ocupación.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 21 DE NOVIEMBRE DE 2024) (F. DE E., P.O. 3 DE DICIEMBRE DE 2024*
+Las Magistradas, los Magistrados del Poder Judicial, Comisionadas y Comisionados del Órgano de Administración del Poder Judicial, podrán desempeñar otra comisión o empleo de la Federación, del Estado o de los municipios, por los cuales se disfrute sueldo, con licencia previa del Congreso del Estado, y cesarán de sus funciones mientras dure la nueva ocupación.
 
 Las licencias de las Magistradas y Magistrados, las Juezas y Jueces que no excedan de un mes, podrán ser concedidas por el Órgano de Administración del Poder Judicial, en términos de lo dispuesto por esta Constitución. Las licencias que excedan de este tiempo deberán justificarse y podrán concederse sin goce de sueldo por la mayoría de los miembros presentes del Congreso del Estado o, en sus recesos por la Comisión Permanente, ninguna licencia podrá excederse del término de un año.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 21 DE NOVIEMBRE DE 2024) (F. DE E., P.O. 3 DE DICIEMBRE DE 2024*
-
 Cuando la falta de una Magistrada o Magistrado, Jueza o Juez excediere de un mes sin licencia o dicha falta se deba a su defunción, renuncia o cualquier causa de separación definitiva, ocupará la vacante la persona del mismo género que haya obtenido el segundo lugar en número de votos en la elección para ese cargo; en caso de declinación o imposibilidad, seguirá en orden de prelación la persona que haya obtenido mayor votación. El Congreso del Estado tomará protesta a la persona sustituta para desempeñarse por el periodo que reste del cargo.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 21 DE NOVIEMBRE DE 2024) (F. DE E., P.O. 3 DE DICIEMBRE DE 2024*
-
 Las renuncias de las Magistradas y Magistrados, las Juezas y Jueces, solamente procederán por causas graves; serán aprobadas por mayoría de los miembros presentes del Congreso o, en sus recesos, por la Comisión Permanente.
+
+*REFORMADO POR DEC. 585 P.O. 11 EXT. DEL 24 DE MAYO DE 2022.*
+
+*ARTÍCULO REFORMADO POR DEC. 071, P.O. 93 BIS DEL 21 DE NOVIEMBRE DE 2024.*
+
+*FE DE ERRATAS AL DECRETO 071, P.O. 12 EXT. DEL 3 DE DICIEMBRE DE 2024.*
+
+*ARTÍCULO REFORMADO POR DEC. 522 P.O. 95 BIS DEL 26 DE NOVIEMBRE DE 2026.*
 
 ##### Sección segunda · Del Tribunal Superior de Justicia
 
 ###### Artículo 108.
 
-*REFORMADO, P.O. 21 DE NOVIEMBRE DE 2024*
-
 El Tribunal Superior de Justicia, funciona en Pleno y en salas, y se integra con quince Magistradas y Magistrados. La presidencia del Tribunal Superior de Justicia, será por un periodo de tres años y se elegirá por el pleno de entre las cuatro personas que hayan obtenido el mayor número de votos en su respectiva elección, observando para ello el principio de alternancia de género.
 
 La persona que ocupe la presidencia del Tribunal Superior de Justicia rendirá protesta ante el Pleno del Tribunal, quien mientras ejerza su función no integrará Sala y no podrá volver a ser electo.
 
-El Tribunal Superior de Justicia contará, para el mismo periodo, con una vicepresidencia, que tendrá iguales atribuciones y obligaciones que aquél en el ejercicio de la suplencia, dicho cargo será ocupado por la persona que haya obtenido el segundo lugar en la elección a que se refiere el párrafo anterior.
+El Tribunal Superior de Justicia contará, para el mismo periodo, con una vicepresidencia, que tendrá iguales atribuciones y obligaciones que aquél en el ejercicio de la suplencia, dicho cargo será ocupado por la persona que haya obtenido el segundo lugar en la elección a que se refiere este artículo.
 
-(F. DE E., P.O. 3 DE DICIEMBRE DE 2024)
+Las Magistradas y Magistrados del Tribunal Superior de Justicia, del Tribunal de Disciplina Judicial, del Tribunal de Justicia Penal para Adolescentes, y las Juezas y Jueces, serán elegidos de manera libre, directa y secreta por la ciudadanía el día que se realicen las elecciones estatales ordinarias del año que corresponda conforme al siguiente procedimiento:
 
-Las Magistradas y Magistrados del Tribunal Superior de Justicia; del Tribunal de Disciplina Juridicial (sic); del Tribunal de Justicia Penal para Adolescentes, y las Juezas y Jueces, serán elegidos de manera libre, directa y secreta por la ciudadanía el día que se realicen las elecciones estatales ordinarias del año que corresponda conforme al siguiente procedimiento:
+I. Previo al plazo establecido en esta Constitución, para la publicación de la convocatoria por el Congreso del Estado, el Órgano de Administración del Poder Judicial, deberá hacer del conocimiento los cargos sujetos a elección y, en su caso la especialización por materia.
 
-I. El Órgano de Administración del Poder Judicial, por lo menos con sesenta días de anticipación a la fecha de inicio del proceso electoral informará al Congreso del Estado, la conclusión del encargo de integrantes del Poder Judicial que se encuentren próximos al término de su periodo;
-
-II. El Congreso del Estado, publicará la convocatoria para la integración del listado de candidaturas, dentro de los treinta días naturales siguientes a la instalación del primer periodo ordinario de sesiones del año anterior al de la elección que corresponda, la que contendrá las etapas completas del procedimiento, sus fechas y plazos improrrogables y los cargos a elegir. En el caso de Juezas y Jueces se precisará la especialización por materia, el distrito judicial respectivo y demás información que se requiera;
+II. El Congreso del Estado, publicará la convocatoria para la integración del listado de candidaturas, a más tardar el día treinta de abril del año anterior al de la elección que corresponda, la que contendrá las etapas completas del procedimiento, sus fechas y plazos improrrogables y los cargos a elegir. En el caso de Juezas y Jueces se precisará la especialización por materia, y la región por la que contenderán.
 
 III. Los Poderes del Estado postularán el número de candidaturas que corresponda a cada cargo conforme a lo precisado en el presente artículo. Para la evaluación y selección de sus postulaciones, observarán lo siguiente:
 
 a) Los Poderes establecerán mecanismos públicos, abiertos, transparentes, inclusivos, accesibles y paritarios que permitan la participación de todas las personas interesadas que acrediten los requisitos establecidos en esta Constitución y en las leyes;
 
-b) Cada Poder integrará un Comité de Evaluación conformado por tres personas reconocidas en la actividad jurídica, que recibirá los expedientes de las personas aspirantes, evaluará el cumplimiento de los requisitos constitucionales y legales e identificará a las personas mejor evaluadas que cuenten con los conocimientos técnicos necesarios para el desempeño del cargo y se hayan distinguido por su honestidad, buena fama pública, competencia y antecedentes académicos y profesionales en el ejercicio de la actividad jurídica.
+b) Cada Poder integrará un Comité de Evaluación conformado por cinco personas reconocidas en la actividad jurídica, quienes elegirán entre sus integrantes a una persona que coordinará sus trabajos.
 
-(F. DE E., P.O. 3 DE DICIEMBRE DE 2024)
+Las personas coordinadoras de los tres Comités integrarán una Comisión Coordinadora, responsable de verificar el cumplimiento de los requisitos constitucionales y legales de las personas participantes, establecer criterios y metodologías homologadas de evaluación, selección y exámenes de conocimientos, y emitir acuerdos que regulen los trabajos de los tres Comités.
 
-Para definir criterios uniformes y homologados, los Comités de Evaluación de los tres Poderes deberán integrarse en un Comité Estatal de Evaluación, en el cual podrán generar lineamientos sobre procedimientos y criterios de evaluación que deberán observar los Comités de Evaluación de cada Poder, para elegir a los perfiles mejor evaluados;
+c) Cada comité seleccionará, conforme a los criterios definidos por la Comisión Coordinadora, a las personas mejor evaluadas que además de cumplir con los requisitos constitucionales y legales, cuenten con los conocimientos técnicos necesarios para el desempeño del cargo y se hayan distinguido por su honestidad, buena fama pública, competencia y antecedentes académicos y profesionales en el ejercicio de la actividad jurídica, integrando un listado con las cuatro personas mejor evaluadas para cada cargo, observando la paridad de género.
 
-(F. DE E., P.O. 3 DE DICIEMBRE DE 2024)
+Posterior a ello, mediante insaculación pública depurarán el listado para ajustarlo a dos personas por cada cargo, siempre observando la paridad de género.
 
-c) Los Comités de Evaluación de cada Poder, integrarán un listado con las dos personas mejor evaluadas para cada cargo, observando la paridad de género, dichos listados se remitirán a la autoridad que represente a cada Poder del Estado para su aprobación y envío al Congreso del Estado.
+d) Ajustados los listados, los comités remitirán la información a la autoridad que represente a cada Poder para su aprobación y envío al Congreso del Estado.
 
-(F. DE E., P.O. 3 DE DICIEMBRE DE 2024)
-
-IV. El Congreso del Estado recibirá las postulaciones y remitirá los listados al Instituto Electoral y de Participación Ciudadana del Estado de Durango a más tardar el 15 de febrero del año de la elección que corresponda, a efecto de que organice el proceso electivo.
+IV. El Congreso del Estado recibirá las postulaciones y remitirá los listados al Instituto Electoral y de Participación Ciudadana del Estado de Durango dentro de los plazos fijados en la convocatoria que emita el Congreso del Estado a efecto de que organice el proceso electivo.
 
 Las personas candidatas podrán ser postuladas simultáneamente por uno o varios Poderes del Estado, siempre que aspiren al mismo cargo. Los Poderes que no remitan sus postulaciones al término del plazo previsto en la convocatoria no podrán hacerlo posteriormente, y
 
-V. El Instituto Electoral y de Participación Ciudadana del Estado de Durango efectuará los cómputos y declarará la validez de la elección, publicará los resultados y entregará las constancias a las candidaturas que obtengan el mayor número de votos, asignando los cargos alternadamente entre mujeres y hombres, iniciando por mujer. Dichos resultados podrán ser impugnados ante el Tribunal Electoral del Estado de Durango, quien resolverá las impugnaciones a más tardar el 15 de agosto del año de la elección. Las personas que resulten electas tomaran protesta ante el Congreso del Estado, el día que se instale el primer periodo ordinario de sesiones.
+V. El Instituto Electoral y de Participación Ciudadana del Estado de Durango efectuará los cómputos y declarará la validez de la elección, publicará los resultados y entregará las constancias a las candidaturas que obtengan el mayor número de votos, asignando los cargos alternadamente entre mujeres y hombres, iniciando por mujer. Dichos resultados podrán ser impugnados ante el Tribunal Electoral del Estado de Durango, quien resolverá las impugnaciones a más tardar el 15 de agosto del año de la elección, las autoridades electorales no podrán modificar los resultados ni la asignación de cargos después de esa fecha. Las personas que resulten electas tomarán protesta ante el Congreso del Estado, el día que se instale el primer periodo ordinario de sesiones, con excepción de las Magistradas y Magistrados del Tribunal de Disciplina Judicial quienes lo harán el día 18 de agosto ante la Comisión Permanente.
 
-Para el caso de Magistradas y Magistrados del Tribunal Superior de Justicia; del Tribunal de Disciplina Judicial; y del Tribunal de Justicia Penal para Adolescentes, la elección se realizará a nivel estatal conforme al procedimiento anterior y en los términos que dispongan las leyes. El Poder Ejecutivo postulará por conducto de la persona titular del Gobierno del Estado hasta dos personas aspirantes; el Poder Legislativo postulará, por mayoría simple, hasta dos personas, y el Poder Judicial del Estado, por conducto del Pleno del Tribunal Superior de Justicia, postulará por mayoría de ocho votos, hasta dos personas.
+Para el caso de Magistradas y Magistrados del Tribunal Superior de Justicia, del Tribunal de Disciplina Judicial y del Tribunal de Justicia Penal para Adolescentes, la elección se realizará a nivel estatal conforme al procedimiento anterior y en los términos que dispongan las leyes. El Poder Ejecutivo postulará por conducto de la persona titular del Gobierno del Estado dos personas aspirantes; el Poder Legislativo postulará, mediante votación de dos terceras partes de sus integrantes presentes, dos personas, y el Poder Judicial del Estado, por conducto del Pleno del Tribunal Superior de Justicia, postulará por mayoría de ocho votos, dos personas; debiendo observar en todo caso la paridad de género.
 
-Para el caso de Juezas y Jueces, el Estado se dividirá en dos regiones conforme a las necesidades que determine el Órgano de Administración del Poder Judicial, en los términos del procedimiento establecido en este artículo y en lo que dispongan las leyes. Cada uno de los Poderes postulará hasta dos personas para cada cargo: el Poder Ejecutivo lo hará por conducto de su titular; el Poder Legislativo postulará, por mayoría simple, hasta dos personas, y el Poder Judicial del Estado, por conducto del Pleno del Tribunal Superior de Justicia, postulará hasta dos personas por mayoría de ocho votos.
-
-(F. DE E., P.O. 3 DE DICIEMBRE DE 2024)
+Para el caso de Juezas y Jueces, el Estado se dividirá en dos regiones conforme a las necesidades que determine el Órgano de Administración del Poder Judicial, en los términos del procedimiento establecido en este artículo y en lo que dispongan las leyes. Cada uno de los Poderes postulará dos personas para cada cargo: el Poder Ejecutivo lo hará por conducto de su titular; el Poder Legislativo postulará, mediante votación de dos terceras partes de sus integrantes presentes, dos personas, y el Poder Judicial del Estado, por conducto del Pleno del Tribunal Superior de Justicia, postulará dos personas por mayoría de ocho votos, debiendo observar en todo caso la paridad de género.
 
 El Congreso del Estado incorporará a los listados que remita al Instituto Electoral y de Participación Ciudadana del Estado de Durango a las personas que se encuentren en funciones en los cargos señalados en el párrafo anterior al cierre de la convocatoria respectiva, excepto cuando manifiesten la declinación de su candidatura dentro de los treinta días posteriores a su publicación o sean postuladas para un cargo diverso.
-
-(F. DE E., P.O. 3 DE DICIEMBRE DE 2024)
 
 La etapa de preparación de la elección estatal correspondiente iniciará con la primera sesión que el Consejo General del Instituto Electoral y de Participación Ciudadana del Estado de Durango celebre en los primeros siete días del mes de noviembre del año anterior a la elección.
 
@@ -2181,6 +2122,12 @@ Las personas candidatas tendrán derecho de acceso a radio y televisión de mane
 Para todos los cargos de elección dentro del Poder Judicial, estará prohibido el financiamiento público o privado de sus campañas, así como la contratación por sí o por interpósita persona de espacios en radio y televisión o de cualquier otro medio de comunicación para promocionar candidatas y candidatos. Los partidos políticos y las personas servidoras públicas no podrán realizar actos de proselitismo ni posicionarse a favor o en contra de candidatura alguna.
 
 La duración de las campañas para los cargos señalados en el presente artículo será de treinta días y en ningún caso habrá etapa de precampaña. La ley establecerá la forma de las campañas, así como las restricciones y sanciones aplicables a las personas candidatas o servidoras públicas cuyas manifestaciones o propuestas excedan o contravengan los parámetros constitucionales y legales.
+
+*ARTÍCULO REFORMADO POR DEC. 071, P.O. 93 BIS DEL 21 DE NOVIEMBRE DE 2024.*
+
+*FE DE ERRATAS AL DECRETO 071, P.O. 12 EXT. DEL 3 DE DICIEMBRE DE 2024.*
+
+*ARTÍCULO REFORMADO POR DEC. 522, P.O. 95 BIS DEL 26 DE NOVIEMBRE DE 2026.*
 
 ###### Artículo 109.
 
@@ -2436,17 +2383,17 @@ Las decisiones del Órgano de Administración del Poder Judicial, en materia de 
 
 ###### Artículo 124.
 
-*REFORMADO, P.O. 21 DE NOVIEMBRE DE 2024*
-
 El Órgano de Administración del Poder Judicial, contará con independencia técnica y de gestión, y será responsable de la administración y carrera judicial del Poder Judicial.
 
-Tendrá a su cargo la determinación del número, división en distritos judiciales, competencia territorial y especialización por materias de los Juzgados; el ingreso, permanencia y separación del personal de carrera judicial y administrativo, así como su formación, promoción y evaluación de desempeño; la inspección del cumplimiento de las normas de funcionamiento administrativo del Poder Judicial; y las demás que establezcan las leyes.
+Tendrá a su cargo la determinación del número, división en distritos judiciales, competencia territorial y especialización por materias de los Juzgados; el ingreso, permanencia y separación del personal de carrera judicial y administrativo, así como su formación, promoción y evaluación de desempeño; la inspección del cumplimiento de las normas de funcionamiento administrativo del Poder Judicial, así como, investigar, sustanciar y resolver los procedimientos de responsabilidad administrativa del personal que no realiza funciones jurisdiccionales en el Poder Judicial; y las demás que establezcan las leyes.
+
+*ARTÍCULO REFORMADO POR DEC. 071, P.O. 93 BIS DE 21 DE NOVIEMBRE DE 2024.*
+
+*ARTÍCULO REFORMADO POR DEC. 522, P.O. 95 BIS DEL 26 DE NOVIEMBRE DE 2026.*
 
 ###### Artículo 125.
 
-*REFORMADO, P.O. 21 DE NOVIEMBRE DE 2024*
-
-El Pleno del Órgano de Administración del Poder Judicial se integrará por cinco personas que durarán en su encargo seis años improrrogables, de las cuales una será designada por el Poder Ejecutivo, por conducto de la persona titular; uno, por mayoría simple, del Congreso del Estado; y tres por el Pleno del Tribunal Superior de Justicia del Estado, con mayoría de ocho votos. La presidencia del Órgano será electa por la mayoría de sus integrantes por un periodo de dos años y quien la ocupe no podrá ostentarla de nueva cuenta.
+El Pleno del Órgano de Administración del Poder Judicial se integrará por cinco personas que durarán en su encargo seis años improrrogables, de las cuales una será designada por el Poder Ejecutivo, por conducto de la persona titular; uno, por las dos terceras partes de sus integrantes presentes del Congreso del Estado; y tres por el Pleno del Tribunal Superior de Justicia del Estado, con mayoría de ocho votos. La presidencia del Órgano será electa por la mayoría de sus integrantes por un periodo de dos años y quien la ocupe no podrá ostentarla de nueva cuenta.
 
 Quienes integren el Pleno del Órgano de Administración del Poder Judicial, deberán:
 
@@ -2459,6 +2406,12 @@ III. Tener título de licenciatura en derecho, economía, actuaría, administrac
 IV. Contar con un mínimo de treinta años al momento de tomar protesta; y
 
 V. No estar inhabilitados para desempeñar un empleo, cargo o comisión en el servicio público, ni haber sido condenados por delito doloso con sanción privativa de la libertad.
+
+*REFORMADO POR DEC. 585 P.O. 11 EXT. DEL 24 DE MAYO DE 2022.*
+
+*ARTÍCULO REFORMADO POR DEC. 071, P.O. 93 BIS DE 21 DE NOVIEMBRE DE 2024.*
+
+*ARTÍCULO REFORMADO POR DEC. 522, P.O. 95 BIS DEL 26 DE NOVIEMBRE DE 2026.*
 
 ###### Artículo 126.
 
@@ -2512,9 +2465,7 @@ Los procedimientos alternativos para la resolución de controversias se regirán
 
 ##### Sección Novena · Del Tribunal de Disciplina Judicial
 
-###### Artículo 129 Bis.
-
-*ADICIONADO, P.O. 21 DE NOVIEMBRE DE 2024*
+###### Artículo 129 BIS.
 
 El Tribunal de Disciplina Judicial es un órgano del Poder Judicial con independencia técnica, de gestión y para emitir sus resoluciones.
 
@@ -2522,9 +2473,7 @@ Se integrará por cinco personas electas por la ciudadanía a nivel estatal conf
 
 Para ser elegibles, las Magistradas y los Magistrados del Tribunal de Disciplina Judicial deberán reunir los requisitos señalados en el artículo 110 de esta Constitución y ser personas que se hayan distinguido por su capacidad profesional, honestidad y honorabilidad en el ejercicio de sus actividades.
 
-*NOTA: EL 23 DE MARZO DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO QUINTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 97/2025 Y SU ACUMULADA 102/2025, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LAS PORCIONES NORMATIVAS DEL PÁRRAFO CUARTO DE ESTE ARTÍCULO INDICADAS CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 13 DE ABRIL DE 2026, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
-
-Durarán NUEVE AÑOS en su encargo, serán sustituidos de manera escalonada y no podrán ser electos para un nuevo periodo. CADA TRES AÑOS se renovará la presidencia del Tribunal de manera rotatoria en función del número de votos que obtenga cada candidatura en la elección respectiva, correspondiendo la presidencia a quienes alcancen mayor votación.
+Durarán seis años en su encargo, serán sustituidos de manera escalonada y no podrán ser electos para un nuevo periodo. Cada dos años se renovará la presidencia del Tribunal de manera rotatoria en función del número de votos que obtenga cada candidatura en la elección respectiva, correspondiendo la presidencia a quienes alcancen mayor votación.
 
 El Tribunal de Disciplina Judicial funcionará en Pleno y en comisiones. El Pleno será la autoridad substanciadora en los términos que establezca la ley y resolverá en segunda instancia los asuntos de su competencia. Podrá ordenar oficiosamente o por denuncia el inicio de investigaciones, atraer procedimientos relacionados con faltas graves o hechos que las leyes señalen como delitos, ordenar medidas cautelares y de apremio y sancionar a las personas servidoras públicas que incurran en actos u omisiones contrarias a la ley.
 
@@ -2540,15 +2489,21 @@ Las sanciones que emita el Tribunal podrán incluir la amonestación, suspensió
 
 El Pleno del Tribunal, por mayoría de tres votos, será el encargado de resolver las controversias relacionadas con los procesos de readscripción de Juezas y Jueces que lleve a cabo el Órgano de Administración del Poder Judicial.
 
-El Tribunal evaluará el desempeño de las Magistradas y Magistrados y las Juezas y Jueces que resulten electas (sic) en la elección que corresponda, durante su primer año de ejercicio. La ley establecerá los métodos, criterios e indicadores aplicables a dicha evaluación.
+El Tribunal evaluará el desempeño de las Magistradas y Magistrados y las Juezas y Jueces que resulten electas en la elección que corresponda, durante su primer año de ejercicio, y aplicará programas de capacitación y actualización permanente coordinándose con la Universidad Judicial. La ley establecerá los métodos, criterios e indicadores aplicables a dicha evaluación.
 
-La ley señalará las áreas intervinientes en los procesos de evaluación y seguimiento de resultados, garantizando la imparcialidad y objetividad de las personas evaluadoras, así como los procedimientos para ordenar las siguientes medidas correctivas o sancionadoras cuando la evaluación resulte insatisfactoria:
+La ley señalará los criterios, metodologías, etapas, áreas intervinientes en los procesos de evaluación y seguimiento de resultados, garantizando la transparencia, imparcialidad y objetividad de los procesos de evaluación y de las personas evaluadoras, así como los procedimientos para ordenar las siguientes medidas correctivas o sancionadoras cuando la evaluación correspondiente resulte insatisfactoria:
 
 a) Medidas de fortalecimiento, consistentes en actividades de capacitación y otras tendientes a reforzar los conocimientos o competencias de la persona evaluada, a cuyo término se aplicará una nueva evaluación, y
 
 b) Cuando la persona servidora pública no acredite favorablemente la evaluación que derive de las medidas correctivas ordenadas o se niegue a acatarlas, el Tribunal podrá ordenar su suspensión de hasta un año y determinar las acciones y condiciones para su restitución. Transcurrido el año de suspensión sin acreditar satisfactoriamente la evaluación, el Tribunal resolverá de manera fundada y motivada la destitución de la persona servidora pública, sin responsabilidad para el Poder Judicial.
 
 Las Magistradas y los Magistrados del Tribunal de Disciplina ejercerán su función con independencia e imparcialidad. Durante su encargo, sólo podrán ser removidos en los términos del Título Séptimo de esta Constitución.
+
+*ARTÍCULO ADICIONADO POR DEC. 071, P.O. 93 BIS DE 21 DE NOVIEMBRE DE 2024.*
+
+*ARTÍCULO REFORMADO POR DEC.522, P.O. 95 BIS DE 26 DE NOVIEMBRE DE 2026.*
+
+Por sentencia del Pleno de la Suprema Corte de Justicia de la Nación a Acción de Inconstitucionalidad 97/2025 y su acumulada 102/2025, dictada con fecha 23 de marzo de 2026, declaró la Invalidez del artículo 129 Bis párrafo cuarto, en las porciones normativas: ‘…nueve años…’ y “cada tres años…”, de la Constitución Política del Estado Libre y Soberano de Durango, y notificada para efectos legales a este H. Congreso del Estado de Durango el 13 de abril de 2026.
 
 ### Título quinto · De los órganos constitucionales autónomos
 
@@ -3302,31 +3257,33 @@ Todo servidor público, antes de tomar posesión de su cargo protestará guardar
 
 ###### Artículo 175.
 
-*REFORMADO, P.O. 16 DE MARZO DE 2017*
-
-*ADICIONADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2017*
-
 Para los efectos de las responsabilidades a que alude este Título, se consideran servidores públicos a los representantes de elección popular; a los miembros del Poder Judicial del Estado y de los órganos constitucionales autónomos; los integrantes de los concejos municipales; y en general, a toda persona que desempeñe un empleo, cargo o comisión de cualquier naturaleza en las dependencias, entidades y organismos en los poderes públicos, en los municipios y en los órganos constitucionales autónomos. Dichos servidores públicos serán responsables por el manejo indebido de recursos públicos y la deuda pública.
+
+*PARRAFO ADICIONADO POR DEC. 164, P.O. 52 DE FECHA 29 DE JUNIO DE 2017.*
 
 Son principios rectores que rigen el servicio público los siguientes: legalidad, objetividad, profesionalismo, honradez, lealtad, imparcialidad, eficiencia, eficacia, equidad, transparencia, economía, integridad y competencia por mérito.
 
-Se sancionará administrativamente a los servidores públicos por los actos (sic) omisiones que afecten la legalidad, honradez, imparcialidad y eficiencia que deben observar en el desempeño de su empleo, cargo o comisión; dichas sanciones consistirán en amonestación, suspensión, destitución e inhabilitación, así como en sanciones económicas y deberán imponerse de acuerdo con los beneficios económicos que en su caso haya obtenido el responsable y con los daños y perjuicios patrimoniales causados por los actos u omisiones. La ley establecerá los procedimientos para la investigación y sanción de dichos actos u omisiones.
+Se sancionará administrativamente a los servidores públicos por los actos omisiones que afecten la legalidad, honradez, imparcialidad y eficiencia que deben observar en el desempeño de su empleo, cargo o comisión; dichas sanciones consistirán en amonestación, suspensión, destitución e inhabilitación, así como en sanciones económicas y deberán imponerse de acuerdo con los beneficios económicos que en su caso haya obtenido el responsable y con los daños y perjuicios patrimoniales causados por los actos u omisiones. La ley establecerá los procedimientos para la investigación y sanción de dichos actos u omisiones.
 
 Los entes públicos estatales y municipales, tendrán órganos internos de control, con las facultades que determine la Ley, para prevenir, corregir e investigar actos u omisiones que pudieran constituir responsabilidades administrativas y para sancionar aquellas distintas a las que son competencia del Tribunal de Justicia Administrativa; así como presentar las denuncias por hechos u omisiones que pudieran ser constitutivos de delito ante la Fiscalía Especializada en Combate a la Corrupción a qué se refiere esta Constitución.
 
 En el cumplimiento de sus obligaciones, las autoridades responsables de la investigación y sanción de las responsabilidades administrativas y hechos de corrupción no les serán oponibles las disposiciones dirigidas a proteger la secrecía de la información en materia fiscal o la relacionada con operaciones de depósito, administración, ahorro o inversión de recursos monetarios. La ley establecerá los procedimientos para que les sea entregada dicha información.
 
-*REFORMADO, P.O. 12 DE SEPTIEMBRE DE 2024*
-
 Las faltas administrativas graves serán investigadas y sustanciadas por la Auditoría Superior del Estado y los órganos internos de control, según corresponda y serán resueltas por el Tribunal de Justicia Administrativa.
 
-La ley establecerá los supuestos y procedimientos para la (sic) impugnar la determinación judicial con relación a los delitos derivados de las faltas administrativas graves en materia de corrupción y enriquecimiento inexplicable.
+*REFORMADO POR DEC. 30 P.O. 17 DEL 28 DE FEBRERO DE 2019.*
+
+La ley establecerá los supuestos y procedimientos para la impugnar la determinación judicial con relación a los delitos derivados de las faltas administrativas graves en materia de corrupción y enriquecimiento inexplicable.
 
 La Ley señalara los casos de prescripción de la responsabilidad administrativa tomando en cuenta la naturaleza y consecuencias de los actos y omisiones y cuando sean graves, los plazos de prescripción no serán inferiores a siete años.
 
-*REFORMADO, P.O. 12 DE SEPTIEMBRE DE 2024*
+Para la investigación, substanciación y sanción de las responsabilidades administrativas de los integrantes del Poder Judicial del Estado, los órganos responsables serán el Tribunal de Disciplina Judicial y el Órgano de Administración del Poder Judicial, de conformidad con lo dispuesto en los artículos 124 y 129 Bis, de esta Constitución, sin perjuicio de las atribuciones de la Auditoría Superior del Estado, en materia de fiscalización sobre el manejo, la custodia y aplicación de recursos públicos, así como las facultades del Congreso en materia de responsabilidades.
 
-Para la investigación, substanciación y sanción de las responsabilidades administrativas de los integrantes del Poder Judicial del Estado conocerá el Consejo de la Judicatura, sin perjuicio de las atribuciones de la Auditoría Superior del Estado, en materia de fiscalización sobre el manejo, la custodia y aplicación de recursos públicos, así como las facultades del Congreso en materia de responsabilidades.
+*REFORMADO POR DEC. 119 P.O. 22 DEL 16 DE MARZO DE 2017*
+
+*ARTÍCULO REFORMADO POR DEC. 585, P. O. 73 BIS DEL 12 DE SEPTIEMBRE DE 2024.*
+
+*ARTÍCULO REFORMADO POR DEC. 522, P. O. 95 BIS DEL 26 DE NOVIEMBRE DE 2026.*
 
 ###### Artículo 176.
 
@@ -5705,3 +5662,29 @@ El porcentaje establecido en el último párrafo del artículo 66 del presente d
 **Transitorio CUARTO.**
 
 Se derogan las disposiciones que se opongan al presente decreto.
+
+DECRETO 522 LXX LEGISLATURA, PERIODICO OFICIAL No. 95 BIS DE FECHA 26 DE NOVIEMBRE DE 2026.
+
+ARTÍCULO ÚNICO: Se reforman el contenido del artículo 59; artículo 82, 107 108, 124, 125, 129 bis y 175, y se reforma la denominación de la sección séptima, del capítulo séptimo, del título cuarto todos de la Constitución Política del Estado Libre y Soberano de Durango.
+
+**TRANSITORIOS**
+
+ARTÍCULO PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
+
+ARTÍCULO SEGUNDO. Los cargos de personas juzgadoras del Poder Judicial que no hayan sido objeto de renovación en la elección judicial del año 2025 así como las vacantes correspondientes se elegirán sin excepción en la elección judicial local del año 2028, conforme a lo previsto en este decreto.
+
+Las personas juzgadoras que concluirían su encargo en el año 2027 permanecerán en funcionas hasta el año 2028, concluyendo su encargo en la fecha en que tomen protesta las personas que emanen de la elección judicial respectiva.
+
+ARTÍCULO TERCERO. Las personas juzgadoras que resulten electas en la elección judicial de 2028 tomarán protesta el 1 de septiembre del año 2028 ante el Pleno del Congreso del Estado.
+
+ARTÍCULO CUARTO. En un plazo que no exceda de 60 días, el Congreso del Estado deberá realizar las adecuaciones que correspondan a fin de dar cumplimiento al presente Decreto.
+
+ARTÍCULO QUINTO. En lo relativo a lo establecido en el artículo 129 bis del presente Decreto, y en términos de lo ordenado por la Suprema Corte de Justicia de la Nación, al resolver las Acciones de Inconstitucionalidad 95/2025 y su acumulada 102/2025, en sesión pública de fecha 23 de marzo de 2026, las personas que actualmente ocupan las Magistraturas del Tribunal de Disciplina Judicial, continuarán en sus cargos hasta la conclusión de los períodos para los cuales fueron electos; y será a partir de los procesos electorales siguientes, en los que se ajustarán los períodos por los que contenderán las personas que busquen ser electos en estos cargos, así como los períodos de duración de la presidencia de dicho órgano.
+
+ARTÍCULO SEXTO. Se derogan todas aquellas disposiciones que se opongan al presente Decreto.
+
+El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se publique, circule y observe.
+
+Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (25) veinticinco días del mes de noviembre del año (2026) dos mil veintiséis.
+
+DIP. OTNIEL GARCÍA NAVARRO, PRESIDENTE. DIP. VERÓNICA GONZÁLEZ OLGUÍN, SECRETARIA. DIP. IVÁN SOTO MENDÍA, SECRETARIO.

@@ -7,16 +7,16 @@ jurisdiction: Sinaloa
 published: '1973-09-22'
 last_reform: '1992-01-17'
 articles: 50
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=13717&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-10'
+source: https://gaceta.congresosinaloa.gob.mx:3001/pdfs/leyes/Leyword_134.docx
+publisher: H. Congreso del Estado de Sinaloa
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley sobre el Régimen de Propiedad en Condominio de Inmuebles para el Estado de Sinaloa
 
-#### Capítulo PRIMERO · Del Régimen de la Propiedad en Condominio
+#### CAPÍTULO PRIMERO · DEL RÉGIMEN DE LA PROPIEDAD EN CONDOMINIO
 
 ###### Artículo 1o.
 
@@ -38,7 +38,7 @@ Para la constitución del régimen de la propiedad en condominio, el propietario
 
 I. La constancia de haber obtenido declaración de la Dirección de Obras Públicas Municipales, en el sentido de ser realizable el proyecto del condominio, en virtud de ajustarse a las disposiciones legales sobre desarrollo y planificación urbanos y prestación de servicios públicos, así como de los permisos de construcción y salubridad, que requiérase este tipo de obras;
 
-II. La situación, dimensiones y linderos del terreno que corresponda al condominio de que se trate, con especificación precisa de su separación del resto del área, si está ubicado dentro de un conjunto o unidad habitacional. Asimismo, cuando se trate de construcciones vastas (sic), los límites de los edificios o de las alas o secciones que de por sí deban constituir condominios independientes, en virtud de que la ubicación y número de co-propiedades origine la separación de los condominios en grupos distintos;
+II. La situación, dimensiones y linderos del terreno que corresponda al condominio de que se trate, con especificación precisa de su separación del resto del área, si está ubicado dentro de un conjunto o unidad habitacional. Asimismo, cuando se trate de construcciones vastas, los límites de los edificios o de las alas o secciones que de por sí deban constituir condominios independientes, en virtud de que la ubicación y número de co-propiedades origine la separación de los condominios en grupos distintos;
 
 III. La descripción general de las construcciones y de la calidad de los materiales empleados o que vayan a emplearse;
 
@@ -50,7 +50,7 @@ VI. El destino general del condominio y en especial de cada departamento, vivien
 
 VII. Los bienes de propiedad común y su destino, con la especificación y detalles necesarios y, en su caso, su situación, medidas, partes de que se compongan, características y demás datos necesarios para su identificación;
 
-VIII. Las características de la póliza de fianza que deben exhibir los obligados, para responder de la construcción de la obra, así como de sus vicios. El monto de la fianza y su término serán fijados por las autoridades que expidan las licencias o permisos de construcción; y,
+VIII. Las características de la póliza de fianza que deben exhibir los obligados, para responder de la construcción de la obra, así como de sus vicios. El monto de la fianza y su término serán fijados por las autoridades que expidan licencias o permisos de construcción; y,
 
 IX. Los casos y condiciones en que pueda ser modificada la propia escritura.
 
@@ -64,17 +64,17 @@ La escritura constitutiva del régimen de propiedad en condominio de inmuebles, 
 
 ###### Artículo 5o.
 
-En todo contrato para la adquisición de derechos sobre los departamentos, viviendas, casas o locales sujetos al régimen de propiedad en condominio, se insertarán las declaraciones y cláusulas conducentes de la escritura constitutiva, haciéndose constar, además, que se entrega al interesado una copia del Reglamento del Condominio, certificada por Notario Público.
+En todo contrato para la adquisición de derechos sobre los departamentos, viviendas, casas o locales sujetos al régimen de propiedad en condominio, se insertarán las declaraciones y cláusulas conducentes de la escritura constitutiva, haciéndose constar, además, que se entrega al interesado una copia del Reglamento del Condominio, certificada por el Notario Público.
 
 ###### Artículo 6o.
 
 La extinción voluntaria del régimen de propiedad en condominio requerirá el acuerdo unánime de los condóminos.
 
-#### Capítulo I BIS · DE LOS DESARROLLOS URBANOS INTEGRALES O TURÍSTICOS EN CONDOMINIO.
+#### CAPÍTULO I BIS · DE LOS DESARROLLOS URBANOS INTEGRALES O TURÍSTICOS EN CONDOMINIO
 
-###### Artículo 6o. Bis-A.
+(Adic. por Decreto No. 358, publicado en el P. O. No. 8 de 17 de enero de 1992).
 
-*ADICIONADO, P.O. 17 DE ENERO DE 1992*
+###### Artículo 6o. BIS-A.
 
 Se considerarán desarrollos urbanos integrales o turísticos en condominio, la división en lotes, vías de acceso y áreas recreativas de uso común, que realicen los propietarios pro-indiviso de un lote de terreno, aunque posteriormente se delimite el mismo en unidades para cada uno de los propietarios o bien la división con las obras mencionadas que realicen los propietarios de terrenos, que en conjunto formen una sola unidad topográfica.
 
@@ -82,39 +82,29 @@ El desarrollo urbano integral o turístico en condominio, podrá constituirse ta
 
 Los desarrollos urbanos turísticos en condominio se caracterizarán por su ubicación en lugares que la autoridad determine como zona apta para el turismo.
 
-###### Artículo 6o. Bis-B.
-
-*ADICIONADO, P.O. 17 DE ENERO DE 1992*
+###### Artículo 6o. BIS-B.
 
 Los Condominios en desarrollos urbanos o turísticos, tendrán el derecho de propiedad de su porción de terreno y el de co-propiedad sobre los lugares y áreas de uso común del predio, con las limitaciones que les imponga el pacto constitutivo del régimen en condominio.
 
-###### Artículo 6o. Bis-C.
+###### Artículo 6o. BIS-C.
 
-*ADICIONADO, P.O. 17 DE ENERO DE 1992*
+El equipamiento de los desarrollo urbanos (sic) consistente en dotación de agua mediante tomas domiciliarias, red de alcantarillado, red de electrificación, guarniciones, andadores peatonales, alumbrado, estacionamientos, parques, jardines y arborización, serán a cargo de quien hubiere promovido la construcción del desarrollo. La operación y mantenimiento de los servicios de alumbrado, de vigilancia, aseo y limpia, parques y jardines, fuentes y áreas recreativas, serán a cargo de los condominios.
 
-El equipamiento de los desarrollo (sic) urbanos consistente en dotación de agua mediante tomas domiciliarias, red de alcantarillado, red de electrificación, guarniciones, andadores peatonales, alumbrado, estacionamientos, parques, jardines y arborización, serán a cargo de quien hubiere promovido la construcción del desarrollo. La operación y mantenimiento de los servicios de alumbrado, de vigilancia, aseo y limpia, parques y jardines, fuentes y áreas recreativas, serán a cargo de los condominios.
-
-###### Artículo 6o. Bis-D.
-
-*ADICIONADO, P.O. 17 DE ENERO DE 1992*
+###### Artículo 6o. BIS-D.
 
 Antes de aprobar la constitución de un desarrollo urbano integral o turístico en condominio, la autoridad competente se cerciorará de que con la obra se provea el óptimo aprovechamiento de las superficies por urbanizar, el establecimiento y uso apropiado de los servicios, la seguridad del inmueble y de los condominios, el respeto de la posesión pacífica y las medidas necesarias para la conservación ecológica y de la salud, teniendo siempre como objetivo el darle a la propiedad función social.
 
 Del total de la superficie del terreno el promotor del desarrollo urbano integral o turístico deberá destinar por lo menos el 15% del terreno para jardines y áreas de uso común.
 
-En lo aplicable se seguirá lo ordenado por los Artículos 3°, 4°, 5° y 6°. de esta Ley.
+En lo aplicable se seguirá lo ordenado por los Artículos 3o., 4o., 5o. y 6o. de esta Ley.
 
-###### Artículo 6o Bis-E.
-
-*ADICIONADO, P.O. 17 DE ENERO DE 1992*
+###### Artículo 6o BIS-E.
 
 Los promotores de la construcción de desarrollos urbanos, tendrán la obligación de realizarlos de conformidad con los proyectos aprobados por la autoridad, así como de proporcionar los documentos e informes que se les requieran, debiendo ajustarse al Plan Estatal de Desarrollo Urbano y al Municipal de ubicación de la obra, así como cubrir los impuestos y derechos que se establezcan en las leyes correspondientes.
 
 Igualmente tendrán la obligación de organizar asociaciones de vecinos que colaboren coordinadamente con las autoridades federales, estatales y municipales para la seguridad, salud y el mejoramiento del desarrollo urbano.
 
-###### Artículo 6o. Bis-F.
-
-*ADICIONADO, P.O. 17 DE ENERO DE 1992*
+###### Artículo 6o. BIS-F.
 
 Presentado el proyecto definitivo de un desarrollo urbano o turístico en condominio y una vez aprobado por la autoridad competente, el acuerdo respectivo deberá contener:
 
@@ -132,21 +122,21 @@ VI. La autorización para iniciar las obras e instalaciones de servicios, dentro
 
 VII. La autorización para iniciar la venta de los lotes resultantes del desarrollo a terceras personas, y la forma de garantizar la ejecución de las obras y servicios correspondientes.
 
-###### Artículo 6o. Bis-G.
-
-*ADICIONADO, P.O. 17 DE ENERO DE 1992*
+###### Artículo 6o. BIS-G.
 
 En los desarrollos urbanos en condominios no podrán establecerse, ni aún con el consentimiento de los condóminos negocios o actividades de giro comercial de los que requieren autorización o concesión de la Autoridad Administrativa, sin que previamente se hayan autorizado en los términos de la Ley o Reglamento correspondiente.
 
-###### Artículo 6o. Bis-H.
-
-*ADICIONADO, P.O. 17 DE ENERO DE 1992*
+###### Artículo 6o. BIS-H.
 
 Las autoridades podrán intervenir en cualquier tiempo, en la inspección y vigilancia de los desarrollos urbanos integrales o turísticos a fin de verificar si se están cumpliendo las disposiciones legales administrativas.
 
 Los condóminos, sus representantes legales, los encargados de la vigilancia y administradores tienen la obligación de permitir el acceso a los representantes de la autoridad cuando así sean requeridos, y de proporcionar los documentos e información que éstos soliciten en relación con el objeto de la visita.
 
-#### Capítulo SEGUNDO · De las Disposiciones Relativas a los Condominios y de los Bienes de Propiedad Individual y Común
+#### CAPÍTULO SEGUNDO · DE LAS DISPOSICIONES RELATIVAS A LOS CONDOMINIOS
+
+Y DE LOS BIENES DE PROPIEDAD
+
+INDIVIDUAL Y COMÚN
 
 ###### Artículo 7o.
 
@@ -194,7 +184,7 @@ Cada condómino podrá servirse de los bienes comunes y disfrutar de los servici
 
 ###### Artículo 14.
 
-El condómino de un departamento, vivienda, casa o local, puede usar y disponer de él, con las limitaciones y prohibiciones que establecen esta Ley, la escritura constitutiva y el Reglamento del Condominio; pero no podrán ser objeto de venta o arrenadmiento (sic), partes de los mismos, tales como piezas o recámaras y cuartos de servicio, con excepción de los lugares destinados al estacionamiento de vehículos, que podrán ser arrendados a otro condómino.
+El condómino de un departamento, vivienda, casa o local, puede usar y disponer de él, con las limitaciones y prohibiciones que establecen esta Ley, la escritura constitutiva y el Reglamento del Condominio; pero no podrán ser objeto de venta o arrenadmiento (sic arrendamiento?), partes de los mismos, tales como piezas o recámaras y cuartos de servicio, con excepción de los lugares destinados al estacionamiento de vehículos, que podrán ser arrendados a otro condómino.
 
 El condómino, su arrendatario o cualquier otro cesionario del uso tienen las mismas obligaciones ante los demás condóminos y arreglarán entre sí en qué caso el usuario tendrá la representación del condómino en las Asambleas. En todo caso el condómino es solidario de las obligaciones contraídas por el usuario. Ambos harán oportunamente las notificaciones del caso al Administrador, para los efectos que procedan.
 
@@ -234,7 +224,9 @@ IV. Las reparaciones urgentes en los bienes comunes e instalaciones generales, p
 
 En ningún caso se realizarán obras que puedan poner en peligro la estabilidad y conservación o que afecten la seguridad o comodidad del condominio, así como que impidan permanentemente el uso de una parte o servicio común, aunque sea a un solo dueño, ni que demeriten cualquier departamento, vivienda, casa o local. En los dos últimos casos, las obras podrán llevarse a cabo, sin embargo, si existe acuerdo unánime entre los condóminos y en el último, además, si se indemniza al afectado a su plena satisfacción.
 
-#### Capítulo TERCERO · De los Condominios Construídos por Organismos Públicos
+#### CAPÍTULO TERCERO · DE LOS CONDOMINIOS CONSTRUÍDOS POR
+
+ORGANISMOS PÚBLICOS
 
 ###### Artículo 20.
 
@@ -260,9 +252,9 @@ I. El derecho al tanto se establece exclusivamente, en primer lugar, a favor del
 
 II. La notificación de enajenación al inquilino, o en su caso, a los organismos públicos, lo hará el condómino por medio del Administrador del inmueble, Notario Público o judicialmente, con expresión del precio ofrecido y demás condiciones de la operación, a efecto de que, dentro de los diez días siguientes, manifieste si hace uso del derecho del tanto; y
 
-III. Si el departamento, vivienda, casa o local, se enajenare con infracción a lo dispuesto en las fracciones anteriores, el inquilino o los organismos públicos podrán subrogarse en los derechos del adquirente, con las mismas condiciones estipuladas en el contrato de compra-venta, siempre que hagan uso del derecho de retracto, con exhibición del precio, dentro de los quince días siguientes al en que hayan tenido conocimiento de la enajenación. Los Notarios o quienes hagan sus veces, se abstendrán de autorizar una escritura de compra-venta si antes no se cercioran de que el vendedor ha respetado el derecho del tanto. En caso de que la notificación se haya hecho por el Administrador del condominio, él mismo deberá comprobar ante el Notario o funcionario autorizado para dar fe, en forma indubitable, el día y hora en que hizo la notificación a que se refiere la fracción anterior.
+III. Si el departamento, vivienda, casa o local, se enajenare con infracción a lo dispuesto en las fracciones anteriores, el inquilino o los organismos públicos podrán subrogarse en los derechos del adquirente, con las mismas condiciones estipuladas en el contrato de compra-venta, siempre que hagan uso del derecho de retracto, con exhibición del precio, dentro de los quince días siguientes al en que (sic) hayan tenido conocimiento de la enajenación. Los Notarios o quienes hagan sus veces, se abstendrán de autorizar una escritura de compra-venta si antes no se cercioran de que el vendedor ha respetado el derecho del tanto. En caso de que la notificación se haya hecho por el Administrador del condominio, él mismo deberá comprobar ante el Notario o funcionario autorizado para dar fe, en forma indubitable, el día y hora en que hizo la notificación a que se refiere la fracción anterior.
 
-#### Capítulo CUARTO · De las Asambleas
+#### CAPÍTULO CUARTO · DE LAS ASAMBLEAS
 
 ###### Artículo 25.
 
@@ -278,9 +270,7 @@ IV. La votación será personal, nominal y directa, pudiéndose delegar la repre
 
 V. Las resoluciones de la Asamblea se tomarán por mayoría simple de votos, excepto en los casos en que esta Ley y el Reglamento del Condominio prescriba una mayoría especial;
 
-(F. DE E., P.O. 27 DE SEPTIEMBRE DE 1973)
-
-VI. Cuando un solo condómino represente más del 50% de los votos, se requerirá, además, el 50% de los votos restantes, para que sean válidos los acuerdos;
+VI. Cuando un solo condómino represente más del 50% de los votos, se requerirá, además, el 50% de los votos restantes, para que sean válidos los acuerdos; (Fe de erratas publicada en el P.O. No. 116 de 27 de septiembre de 1973).
 
 VII. Las Asambleas serán presididas por quien designe el Reglamento del Condominio. El Administrador fungirá como Secretario si es persona física y en caso de ser persona moral, por un representante de ésta;
 
@@ -310,7 +300,7 @@ V. Examinar y aprobar el estado de cuenta anual que presente el Administrador;
 
 VI. Discutir y aprobar el presupuesto de gastos para cada año;
 
-VII. Establecer las cuotas a cargo de los condóminos para constituir un fondo destinado a los gastos de mantenimiento y administración, y otro fondo de reserva, para la adquisición o reparación de implementes (sic) y maquinaria con que deba contar el condominio. El pago podrá dividirse en mensualidades, que deberán cubrirse por adelantado. El monto de estos fondos se integrará en proporción al valor de cada departamento, vivienda, casa o local, de acuerdo con lo dispuesto por el Artículo 3o., Fracción V de esta Ley. Las primeras aportaciones para la constitución de ambos fondos, serán determinadas en el Reglamento del Condominio. El fondo de mantenimiento y administración deberá ser suficiente para contar anticipadamente con el numerario que cubra los gastos de tres meses. El fondo de reserva, mientras no se aplique, deberá invertirse en valores de renta fija, redimibles a la vista;
+VII. Establecer las cuotas a cargo de los condóminos para constituir un fondo destinado a los gastos de mantenimiento y administración, y otro fondo de reserva, para la adquisición o reparación de implementos y maquinaria con que deba contar el condominio. El pago podrá dividirse en mensualidades, que deberán cubrirse por adelantado. El monto de estos fondos se integrará en proporción al valor de cada departamento, vivienda, casa o local, de acuerdo con lo dispuesto por el Artículo 3o., Fracción V de esta Ley. Las primeras aportaciones para la constitución de ambos fondos, serán determinadas en el Reglamento del Condominio. El fondo de mantenimiento y administración deberá ser suficiente para contar anticipadamente con el numerario que cubra los gastos de tres meses. El fondo de reserva, mientras no se aplique, deberá invertirse en valores de renta fija, redimibles a la vista;
 
 VIII. Promover lo procedente ante las autoridades competentes, cuando el Administrador infrinja esta Ley, la escritura constitutiva, el Reglamento del Condominio, así como cualquier disposición legal aplicable;
 
@@ -320,7 +310,7 @@ X. Modificar la escritura constitutiva y el Reglamento del Condominio, en los ca
 
 XI. Las demás que le confiera esta Ley, la escritura constitutiva, el Reglamento del Condominio y demás preceptos legales aplicables.
 
-#### Capítulo QUINTO · Del Administrador
+#### CAPÍTULO QUINTO · DEL ADMINISTRADOR
 
 ###### Artículo 28.
 
@@ -332,7 +322,7 @@ El Administrador del condominio tendrá las siguientes facultades y obligaciones
 
 I. Llevar debidamente autorizados por la Secretaría del Ayuntamiento del Municipio donde se encuentre ubicado el condominio, un libro de actas de las Asambleas y un libro de registro de los acreedores que manifiesten, dentro del primer mes de constituidos los créditos, o en el de enero de cada año, su decisión de concurrir a las Asambleas. En este registro se anotarán la conformidad de acreedor y deudor, sobre los saldos pendientes de cubrirse y en caso de discrepancia o de renuncia del deudor a expresar su voluntad se asentarán los saldos que determine el Comité de Vigilancia, indicándose la proporción correspondiente al acreedor y al deudor, respecto de los votos atribuidos al departamento, vivienda, casa o local de que se trate. Para los efectos de votación previstos en esta fracción, estas inscripciones sólo tendrán validez por el trimestre en que se practiquen, de los cuales el Administrador expedirá constancia al acreedor interesado;
 
-II. Cuidar y vigilar los bienes del condominio y los servicios comunes, promoviendo la integración, organización y desarrollo de la comunidad. Entre los servicios comunes están comprendidos los que a su vez sean comunes con otros condóminos o con vecinos de casas unifamiliares, cuando estén ubicados dentro de un conjunto o unidad urbana habitacional, o constituyan edificios, alas o secciones de una construcción vasta (sic);
+II. Cuidar y vigilar los bienes del condominio y los servicios comunes, promoviendo la integración, organización y desarrollo de la comunidad. Entre los servicios comunes están comprendidos los que a su vez sean comunes con otros condóminos o con vecinos de casas unifamiliares, cuando estén ubicados dentro de un conjunto o unidad urbana habitacional, o constituyan edificios, alas o secciones de una construcción vasta;
 
 III. Llevar y conservar los libros y documentación relacionados con el condominio, los cuales en todo tiempo deberán estar a disposición de los condóminos y acreedores registrados, para su consulta;
 
@@ -350,11 +340,11 @@ IX. Otorgar recibo a cada uno de los condóminos por las cantidades que hayan ap
 
 X. Entregar mensualmente a cada condómino, recabando constancia de quien lo reciba, un estado de cuenta que comprenda:
 
-a). - Relación pormenorizada de los gastos del mes anterior, efectuados con cargo al fondo de mantenimiento y administración;
+a). Relación pormenorizada de los gastos del mes anterior, efectuados con cargo al fondo de mantenimiento y administración;
 
-b). - Estado consolidado que muestre los montos de las aportaciones y cuotas pendientes de cubrirse. El Administrador tendrá a disposición de los condóminos que quieran consultarlo, una relación del mismo en que consten las cantidades que cada uno aportó para los fondos de mantenimiento y administración, y de reserva, con expresión de saldos de cuotas pendientes de cubrirse; y,
+b). Estado consolidado que muestre los montos de las aportaciones y cuotas pendientes de cubrirse. El Administrador tendrá a disposición de los condóminos que quieran consultarlo, una relación del mismo en que consten las cantidades que cada uno aportó para los fondos de mantenimiento y administración, y de reserva, con expresión de saldos de cuotas pendientes de cubrirse; y,
 
-c). - Saldo del fondo de mantenimiento y administración y fines para el que se destinará en el mes subsiguiente o, en su caso, monto y relación de adeudos por cubrirse.
+c). Saldo del fondo de mantenimiento y administración y fines para el que se destinará en el mes subsiguiente o, en su caso, monto y relación de adeudos por cubrirse.
 
 El condómino tendrá un plazo de cinco días contados a partir de la fecha de entrega de dicha documentación, para formular las observaciones u objeciones que considere pertinentes. Transcurrido dicho plazo, se considerará que está de acuerdo con la misma, a reserva de la aprobación por parte de la Asamblea;
 
@@ -374,7 +364,7 @@ En relación a los bienes comunes, el Administrador tendrá las facultades y obl
 
 Las medidas que adopte y disposiciones que dicte el Administrador dentro de sus atribuciones y con base en la Ley y el Reglamento del Condominio, serán obligatorias para todos los condóminos. La Asamblea, por mayoría que fije el Reglamento, podrá modificarlas y revocarlas.
 
-#### Capítulo SEXTO · Del Comité de Vigilancia
+#### CAPÍTULO SEXTO · DEL COMITÉ DE VIGILANCIA
 
 ###### Artículo 31.
 
@@ -396,7 +386,7 @@ VII. Convocar a Asamblea de condóminos cuando a su requerimiento al Administrad
 
 VIII. Las demás que deriven de esta Ley, la escritura constitutiva y el Reglamento del Condominio.
 
-#### Capítulo SEPTIMO · Del Reglamento del Condominio
+#### CAPÍTULO SÉPTIMO · DEL REGLAMENTO DEL CONDOMINIO
 
 ###### Artículo 32.
 
@@ -416,11 +406,13 @@ VI. Forma de designar el Comité de Vigilancia, los requisitos que deban reunir 
 
 VII. Las materias que le reserven la escritura constitutiva y la presente Ley.
 
-#### Capítulo OCTAVO · De los Gastos, Obligaciones Fiscales y Controversias
+#### CAPÍTULO OCTAVO · DE LOS GASTOS, OBLIGACIONES FISCALES Y
+
+CONTROVERSIAS
 
 ###### Artículo 33.
 
-Cuando un condominio conste de diferentes partes y comprenda varias escaleras, patios, jardines, obras e instalaciones, tales como ascensores, montacargas y otros elementos o aparatos destinadas (sic) a servir únicamente a una parte del conjunto, los gastos especiales relativos, serán a cargo del grupo de condóminos beneficiados. El Reglamento del Condominio establecerá las normas específicas para el reparto de este tipo de gastos.
+Cuando un condominio conste de diferentes partes y comprenda varias escaleras, patios, jardines, obras e instalaciones, tales como ascensores, montacargas y otros elementos o aparatos destinadas (sic destinados?) a servir únicamente a una parte del conjunto, los gastos especiales relativos, serán a cargo del grupo de condóminos beneficiados. El Reglamento del Condominio establecerá las normas específicas para el reparto de este tipo de gastos.
 
 ###### Artículo 34.
 
@@ -444,7 +436,7 @@ Los condóminos cubrirán el impuesto sobre Propiedad Raíz de su propiedad excl
 
 Las controversias que se susciten con motivo de la interpretación y aplicación de esta Ley, de la escritura constitutiva, de la traslativa de dominio, del Reglamento del Condominio, así como de las demás disposiciones legales aplicables, serán sometidas a arbitraje, si lo prevee el Reglamento y en su defecto, a los tribunales del fuero común.
 
-#### Capítulo NOVENO · De los Gravámenes
+#### CAPÍTULO NOVENO · DE LOS GRAVÁMENES
 
 ###### Artículo 39.
 
@@ -454,11 +446,13 @@ Cada uno de los condóminos responderá sólo del gravamen que corresponda a su 
 
 ###### Artículo 40.
 
-Los créditos que se originen por las obligaciones contenidas en la escritura constitutiva, y de traslación de dominio, por el Reglamento del Condominio, por esta Ley y demás disposiciones legales aplicables, gozan de garantía real sobre los departamentos, viviendas, casas o locales, aún cuando se trasmitan a terceros.
+Los créditos que se originen por las obligaciones contenidas en la escritura constitutiva, y de traslación de dominio, por el Reglamento del Condominio, por esta Ley y demás disposiciones legales aplicables, gozan de garantía real sobre los departamentos, viviendas, casas o locales, aún cuando se trasmitan (sic transmitan?) a terceros.
 
 La inscripción de este gravamen en el Registro Público de la Propiedad, da derecho a todo interesado para obtener del Administrador y de cualquier acreedor, una liquidación de los adeudos pendientes. La liquidación del Administrador sólo surtirá efectos legales si va suscrita por el Presidente del Comité de Vigilancia o quien lo sustituya.
 
-#### Capítulo DECIMO · De la Destrucción, Ruina y Reconstrucción del Condominio
+#### CAPÍTULO DÉCIMO · DE LA DESTRUCCIÓN, RUINA Y RECONSTRUCCIÓN
+
+DEL CONDOMINIO
 
 ###### Artículo 41.
 
@@ -470,33 +464,27 @@ Si en ambos casos a que se refieren los párrafos anteriores, el acuerdo es por 
 
 ###### Artículo 42.
 
-En caso de ruina o vetuztes (sic) del condominio, una mayoría especial del 51% de los condóminos podrá resolver, previo dictamen de las autoridades competentes, la reconstrucción o demolición y división de los bienes comunes, o en su caso, la venta; siguiéndose en adelante las prevenciones del artículo anterior.
+En caso de ruina o vetuztes del condominio, una mayoría especial del 51% de los condóminos podrá resolver, previo dictamen de las autoridades competentes, la reconstrucción o demolición y división de los bienes comunes, o en su caso, la venta; siguiéndose en adelante las prevenciones del artículo anterior.
 
 ## TRANSITORIOS
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. Se abroga la Ley Sobre el Régimen de Propiedad y Condominio, Reglamentaria del Artículo 949 reformado del Código Civil del Estado de Sinaloa, expedida mediante Decreto número 25 de 23 de marzo de 1972, publicada en el ejemplar número 46 del Periódico Oficial "El Estado de Sinaloa" de 15 de abril de 1972 y se derogan las demás disposiciones que se opongan a la presente Ley.
 
-Se abroga la Ley Sobre el Régimen de Propiedad y Condominio, Reglamentaria del Artículo 949 reformado del Código Civil del Estado de Sinaloa, expedida mediante Decreto número 25 de 23 de marzo de 1972, publicada en el ejemplar número 46 del Periódico Oficial "El Estado de Sinaloa" de 15 de abril de 1972 y se derogan las demás disposiciones que se opongan a la presente Ley.
+ARTÍCULO SEGUNDO. Los copropietarios en condominios constituidos con anterioridad a la vigencia de esta Ley, podrán, en cualquier tiempo, otorgar o ajustar a las disposiciones de la misma, las escrituras constitutivas y de traslación de dominio, así como los respectivos Reglamentos de los condominios.
 
-**Artículo SEGUNDO.**
+ARTÍCULO TERCERO. La presente Ley entrará en vigor tres días después de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
-Los copropietarios en condominios constituidos con anterioridad a la vigencia de esta Ley, podrán, en cualquier tiempo, otorgar o ajustar a las disposiciones de la misma, las escrituras constitutivas y de traslación de dominio, así como los respectivos Reglamentos de los condominios.
+Es dado en el Palacio del Poder Legislativo del Estado, en la ciudad de Culiacán Rosales, Sinaloa, a los treinta y un días del mes de julio de mil novecientos setenta y tres.
 
-**Artículo TERCERO.**
-
-La presente Ley entrará en vigor tres días después de su publicación en el Periódico Oficial "El Estado de Sinaloa".
-
-Es dado en el Palacio del Poder Legislativo del Estado, en la Ciudad de Culiacán Rosales, Sinaloa, a los treinta y un días del mes de julio de mil novecientos setenta y tres.
-
-Ricardo A. Urquijo Monterde
+RICARDO A. URQUIJO MONTERDE
 
 Diputado Presidente
 
-Ma. Dolores Mundo Rivera
+MA. DOLORES MUNDO RIVERA
 
 Diputado Secretario
 
-Profr. Armando Domínguez Thomas
+PROFR. ARMANDO DOMÍNGUEZ THOMAS
 
 Diputado Secretario
 
@@ -506,20 +494,12 @@ Es dado en el Palacio del Poder Ejecutivo del Estado, en la ciudad de Culiacán 
 
 El Gobernador Constitucional del Estado
 
-Lic. Alfredo Valdés Montoya
+LIC. ALFREDO VALDÉS MONTOYA
 
 El Secretario General de Gobierno
 
-Lic. Francisco Rodolfo Alvarez Fárber
+LIC. FRANCISCO RODOLFO ÁLVAREZ FÁRBER
 
 El Secretario de Finanzas del Estado
 
-Lic. Raúl Ibáñez Villegas
-
-N. DE E. A CONTINUACION SE TRANSCRIBEN LOS ARTICULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS A LA PRESENTE LEY.
-
-P.O. 17 DE ENERO DE 1992.
-
-**Artículo UNICO.**
-
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial "El Estado de Sinaloa".
+LIC. RAÚL IBÁÑEZ VILLEGAS

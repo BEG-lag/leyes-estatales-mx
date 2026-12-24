@@ -7,18 +7,18 @@ jurisdiction: Hidalgo
 published: '2012-08-27'
 last_reform: '2024-04-18'
 articles: 86
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=89282&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-10'
+source: https://www.congreso-hidalgo.gob.mx/biblioteca_legislativa/leyes_cintillo/Ley%20de%20Propiedad%20en%20Condominio%20de%20Inmuebles%20para%20el%20Estado.doc
+publisher: H. Congreso del Estado de Hidalgo
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley de Propiedad en Condominio de Inmuebles para el Estado de Hidalgo
 
-### Título PRIMERO · DE LA PROPIEDAD EN CONDOMINIO DE INMUEBLES
+### TÍTULO PRIMERO · DE LA PROPIEDAD EN CONDOMINIO DE INMUEBLES
 
-#### Capítulo I · De las Disposiciones Generales
+#### CAPÍTULO I · De las Disposiciones Generales
 
 ###### Artículo 1.
 
@@ -84,11 +84,13 @@ REGLAMENTO GENERAL.- El conjunto de normas de observancia obligatoria para los c
 
 SANCIÓN.- Pena o multa que está obligado a cubrir el condómino y/o posesionario del inmueble, por infringir esta Ley, el Código Civil para el Estado de Hidalgo, la escritura constitutiva, el contrato de traslación de dominio, el reglamento general, el reglamento de organización vecinal y otras disposiciones legales y administrativas de aplicación en la materia;
 
-SECRETARÍA.- La Secretaría de Obras Públicas y Ordenamiento Territorial del Estado de Hidalgo; y
+SECRETARIA.- La Secretaria de Obras Públicas y Ordenamiento Territorial del Estado de Hidalgo; y
 
 UNIDAD DE PROPIEDAD EXCLUSIVA.- El piso, departamento, vivienda, local, nave o terreno, sujeta a un derecho de propiedad y uso exclusivo.
 
-#### Capítulo II · De la Constitución, Modalidades y Extinción del Régimen de Propiedad Condominal
+#### CAPÍTULO II · De la Constitución, Modalidades y Extinción del Régimen de Propiedad
+
+Condominal
 
 ###### Artículo 6.
 
@@ -122,25 +124,25 @@ Los condominios de acuerdo con sus características de estructura y uso, podrán
 
 I. Por su estructura:
 
-a). - Condominio vertical.- Se establece en aquel inmueble edificado en varios niveles en un terreno común, con unidades de propiedad exclusiva y derechos de copropiedad sobre el suelo y demás elementos y partes comunes del inmueble para su uso y disfrute;
+a) Condominio vertical.- Se establece en aquel inmueble edificado en varios niveles en un terreno común, con unidades de propiedad exclusiva y derechos de copropiedad sobre el suelo y demás elementos y partes comunes del inmueble para su uso y disfrute;
 
-b). - Condominio horizontal.- Se constituye en inmuebles con construcción horizontal donde el condómino tiene derecho de uso exclusivo de parte de un terreno y es propietario de la edificación establecida en el mismo, pudiendo compartir o no su estructura y medianería, siendo titular de un derecho de copropiedad para el uso y disfrute de las áreas del terreno, construcciones e instalaciones destinadas al uso común; y
+b) Condominio horizontal.- Se constituye en inmuebles con construcción horizontal donde el condómino tiene derecho de uso exclusivo de parte de un terreno y es propietario de la edificación establecida en el mismo, pudiendo compartir o no su estructura y medianería, siendo titular de un derecho de copropiedad para el uso y disfrute de las áreas del terreno, construcciones e instalaciones destinadas al uso común; y
 
-c). - Condominio mixto.- Es aquel formado por condominios verticales y horizontales, que pueden estar constituidos en grupos de unidades de propiedad exclusiva como: edificios, cuerpos, torres, manzanas, secciones o zonas.
+c) Condominio mixto.- Es aquel formado por condominios verticales y horizontales, que pueden estar constituidos en grupos de unidades de propiedad exclusiva como: edificios, cuerpos, torres, manzanas, secciones o zonas.
 
 II. Por su uso:
 
-a). - Habitacional.- Son aquellos en los que las unidades de propiedad exclusiva están destinadas a la vivienda;
+a) Habitacional.- Son aquellos en los que las unidades de propiedad exclusiva están destinadas a la vivienda;
 
-b). - Comercial o de servicios.- Son aquellos en los que las unidades de propiedad exclusivas están destinadas al giro o servicio que corresponda según su actividad;
+b) Comercial o de servicios.- Son aquellos en los que las unidades de propiedad exclusivas están destinadas al giro o servicio que corresponda según su actividad;
 
-c). - Industrial.- Son aquellos en donde las unidades de propiedad exclusiva se destinan a actividades propias del ramo; y
+c) Industrial.- Son aquellos en donde las unidades de propiedad exclusiva se destinan a actividades propias del ramo; y
 
-d). - Mixtos.- Son aquellos en donde las unidades de propiedad exclusiva se destinan a dos o más de los usos señalados en los incisos anteriores.
+d) Mixtos.- Son aquellos en donde las unidades de propiedad exclusiva se destinan a dos o más de los usos señalados en los incisos anteriores.
 
 ###### Artículo 10.
 
-Para constituir el régimen de propiedad en condominio, el propietario o propietarios deberán manifestar su voluntad en escritura pública, en la cual harán constar adicionalmente al cumplimiento de los requisitos señalados en el segundo párrafo del Artículo 7 de esta Ley:
+Para constituir el régimen de propiedad en condominio, el propietario o propietarios deberán manifestar su voluntad en escritura pública, en la cual harán constar adicionalmente al cumplimiento de los requisitos señalados en el segundo párrafo del artículo 7 de esta ley:
 
 I. La ubicación, dimensiones, medidas, linderos y colindancias del inmueble que se sujetará al régimen; si éste se ubica dentro de un conjunto o unidad habitacional deberán precisar su separación del resto de las áreas. Asimismo, cuando se trate de un conjunto condominal deberán precisarse los límites de los edificios o de las alas, secciones, zonas o manzanas de los regímenes de condominio que lo integran;
 
@@ -178,27 +180,29 @@ Las modificaciones a la escritura constitutiva del régimen y el o los reglament
 
 Las modificaciones a la escritura constitutiva y la extinción del régimen de propiedad en condominio deberán constar en escritura pública, e inscribirse en el Registro Público de la Propiedad.
 
-### Título SEGUNDO · DE LA CALIDAD DE CONDÓMINO Y DE LOS BIENES DE PROPIEDAD EXCLUSIVA Y LOS DE USO COMÚN
+### TÍTULO SEGUNDO · DE LA CALIDAD DE CONDÓMINO Y DE LOS BIENES DE PROPIEDAD
 
-#### Capítulo I · Del Condómino y su Propiedad Exclusiva
+EXCLUSIVA Y LOS DE USO COMÚN
+
+#### CAPÍTULO I · Del Condómino y su Propiedad Exclusiva
 
 ###### Artículo 13.
 
-En el régimen de propiedad en condominio, cada titular disfrutará de sus derechos en calidad de copropietario en los términos previstos en la legislación civil del Estado de Hidalgo. Por tal razón, podrá venderlo, darlo en arrendamiento, hipotecarlo, gravarlo y celebrar, respecto de la unidad de propiedad exclusiva, todos los contratos a los que se refiere el derecho común, con las limitaciones y modalidades que establecen las Leyes.
+En el régimen de propiedad en condominio, cada titular disfrutará de sus derechos en calidad de copropietario en los términos previstos en la legislación civil del Estado de Hidalgo. Por tal razón, podrá venderlo, darlo en arrendamiento, hipotecarlo, gravarlo y celebrar, respecto de la unidad de propiedad exclusiva, todos los contratos a los que se refiere el derecho común, con las limitaciones y modalidades que establecen las leyes.
 
-El derecho de copropiedad sobre los elementos comunes del condominio y del conjunto urbano condominal, en su caso, es accesorio e indivisible del derecho de propiedad exclusiva, por lo que no podrá ser enajenable, gravable o embargable separadamente de la misma unidad. Tratándose de condominios concesionados, la propiedad de los inmuebles que lo constituyan no se afecta y sus propietarios sólo son corresponsables de los derechos y obligaciones derivados de las condiciones que se establezcan en la concesión correspondiente.
+El derecho de copropiedad sobre los elementos comunes del condominio y del conjunto urbano condominal, en su caso, es accesorio e indivisible del derecho de propiedad exclusiva, por lo que no podrá ser enajenable, gravable o embargable separadamente de la misma unidad. Tratándose de condóminios concesionados, la propiedad de los inmuebles que lo constituyan no se afecta y sus propietarios sólo son corresponsables de los derechos y obligaciones derivados de las condiciones que se establezcan en la concesión correspondiente.
 
 ###### Artículo 14.
 
 Se considerarán como parte integrante del derecho de propiedad y de uso exclusivo del condómino, los elementos anexos que le correspondan, tales como cajones de estacionamientos reglamentarios, bodegas, cuartos de servicio, jaulas de tendido, lavaderos o cualquier otro que no sean elementos comunes y que se les haya asignado formando parte de su unidad de propiedad exclusiva, según la escritura constitutiva
 
-El condómino tendrá derecho singular exclusivo de su unidad de propiedad exclusiva, la que usarán en forma ordenada y tranquila. No podrán, en consecuencia, destinarla a usos contrarios a su destino, ni hacerla servir a otros objetos que los contenidos expresamente en su escritura constitutiva.
+El condómino tendrá derecho singular exclusivo de su unidad de propiedad exclusiva, la que usaran en forma ordenada y tranquila. No podrán, en consecuencia, destinarla a usos contrarios a su destino, ni hacerla servir a otros objetos que los contenidos expresamente en su escritura constitutiva.
 
 Así mismo, tendrá derechos de copropiedad sobre los elementos y partes del condominio que en la escritura constitutiva se consideren comunes y que será proporcional al indiviso de su propiedad exclusiva, fijada en dicha escritura.
 
 ###### Artículo 15.
 
-Cada condómino, y en generarlos habitantes del condominio, podrán usar todos los bienes comunes y gozar de los servicios e instalaciones generales conforme a su naturaleza y destino originales, sin restringir o hacer más oneroso el derecho de los demás, pues de lo contrario se hará acreedor a las sanciones previstas en esta Ley, sin perjuicio de las responsabilidades del orden civil o penal en que pueda incurrir.
+Cada condómino, y en general los habitantes del condominio, podrán usar todos los bienes comunes y gozar de los servicios e instalaciones generales conforme a su naturaleza y destino originales, sin restringir o hacer más oneroso el derecho de los demás, pues de lo contrario se hará acreedor a las sanciones previstas en esta Ley, sin perjuicio de las responsabilidades del orden civil o penal en que pueda incurrir.
 
 ###### Artículo 16.
 
@@ -242,13 +246,13 @@ II. En caso de que existieran dos o más copropietarios con la misma antigüedad
 
 En caso de que no existiera interés por parte de los copropietarios de la unidad condominal, y una vez vencido el término de 15 días a partir de la notificación para ejercitar ese derecho, pasará este beneficio al arrendatario debiéndose estar a lo siguiente:
 
-a). - Si la unidad de propiedad exclusiva está destinada a un uso distinto al habitacional, se estará lo dispuesto por el Código Civil y demás disposiciones relacionadas, en cuanto no contravengan las disposiciones de esta Ley;
+a) Si la unidad de propiedad exclusiva está destinada a un uso distinto al habitacional, se estará lo dispuesto por el Código Civil y demás disposiciones relacionadas, en cuanto no contravengan las disposiciones de esta Ley;
 
-b). - Si la unidad de propiedad exclusiva está destinada a casa habitación se estará a los siguientes términos:
+b) Si la unidad de propiedad exclusiva está destinada a casa habitación se estará a los siguientes términos:
 
 1.- En todos los casos el condómino deberá dar aviso por escrito al arrendatario de su deseo de vender su unidad de propiedad exclusiva, precisando el precio, términos, condiciones y modalidades de la venta;
 
-2.- El arrendatario dispondrá de quince días naturales para dar aviso por escrito al arrendador de su voluntad de ejercitar el derecho de preferencia que se consigna en este artículo en los términos y condiciones de la oferta, exhibiendo para ello las cantidades exigibles al momento de la aceptación de la oferta, conforme a las condiciones señaladas en esta Ley;
+2.- El arrendatario dispondrá de quince días naturales para dar aviso por escrito al arrendador de su voluntad de ejercitar el derecho de preferencia que se consigna en este articulo en los términos y condiciones de la oferta, exhibiendo para ello las cantidades exigibles al momento de la aceptación de la oferta, conforme a las condiciones señaladas en esta ley;
 
 3.- En caso de que el arrendador cambie cualquiera de los términos de la oferta inicial, estará obligado a dar un nuevo aviso por escrito al arrendatario, quien a partir de ese momento dispondrá de un nuevo plazo de quince días naturales. Si el cambio se refiere al precio, el arrendador sólo estará obligado a dar este nuevo aviso cuando el incremento o decremento del mismo sea de más de un diez por ciento;
 
@@ -258,7 +262,7 @@ Las acciones de nulidad y de responsabilidad notarial, prescriben a los tres mes
 
 El comprador de buena fe tendrá el derecho de demandar daños y perjuicios contra el vendedor que haya actuado ocultando el arrendamiento.
 
-El derecho del arrendatario precluirá cuando éste no cumpla con las condiciones establecidas en los numerales 2 y 3 del inciso b) fracción II de este artículo.
+El derecho del arrendatario precluirá cuando éste no cumpla con las condiciones establecidas en los numerales 2 y 3 del inciso b) fracción II de este articulo.
 
 ###### Artículo 21.
 
@@ -320,7 +324,7 @@ La realización de las obras que requieran los entrepisos, suelos, pavimentos u 
 
 En los condominios de construcción vertical, las obras que requieran los techos en su parte exterior y los sótanos serán por cuenta de todos los condóminos, así como la reparación de desperfectos ocasionados por sismos, hundimientos diferenciales o por cualquier otro fenómeno natural.
 
-#### Capítulo II · De los Bienes Considerados de Propiedad Común
+#### CAPÍTULO II · De los Bienes Considerados de Propiedad Común
 
 ###### Artículo 27.
 
@@ -342,15 +346,15 @@ VII. Entre las unidades de propiedades exclusivas colindantes, los entrepisos, m
 
 VIII. Cualesquiera otras partes o instalaciones del condominio o del conjunto urbano condominal, en su caso, que se establezcan con tal carácter en la escritura constitutiva o por acuerdo unánime de los condóminos.
 
-En caso de condóminos concesionados no hay propiedad común, únicamente los derechos y obligaciones que establezca la concesión sobre el dominio de las vías y áreas concesionadas;
+En caso de condominios concesionados no hay propiedad común, únicamente los derechos y obligaciones que establezca la concesión sobre el dominio de las vías y áreas concesionadas;
 
 ###### Artículo 28.
 
 En los conjuntos urbanos condominales, el mantenimiento de los bienes, áreas y vías generales de uso común y de la infraestructura hidráulica, sanitaria, eléctrica y de cualquier otra naturaleza, estará a cargo de todos los condóminos de los condominios que lo integren, de manera proporcional.
 
-*ADICIONADO, P.O. 19 DE ENERO DE 2024*
-
 Cuando se trate de un condominio nuevo, la persona o personas propietarias que hayan otorgado las escrituras constitutivas del condominio deberán pagar el mantenimiento del mismo hasta en tanto se formalice totalmente la entrega recepción del inmueble.
+
+*Párrafo adicionado, P.O. Alcance tres del 19 de enero de 2024.*
 
 ###### Artículo 29.
 
@@ -366,7 +370,7 @@ Cuando este fondo no baste o sea preciso efectuar obras no previstas, el adminis
 
 II. Tratándose de construcciones nuevas, el desarrollador del condominio será responsable por los defectos o vicios ocultos de las construcciones, extinguiéndose las acciones correspondientes en términos de la póliza de garantía otorgada en la entrega del área;
 
-III. Para realizar obras nuevas, excepto en áreas verdes, que no impliquen la modificación de la escritura constitutiva y se traduzcan en mejor aspecto o mayor comodidad, se requerirá acuerdo aprobatorio de la asamblea general extraordinaria con la asistencia de los condóminos y por un mínimo de votos que represente el 51 % del valor total del condominio;
+III. Para realizar obras nuevas, excepto en áreas verdes, que no impliquen la modificación de la escritura constitutiva y se traduzcan en mejor aspecto o mayor comodidad, se requerirá acuerdo aprobatorio de la asamblea general extraordinaria con la asistencia de los condóminos y por un mínimo de votos que represente el 51% del valor total del condominio;
 
 IV. En caso de falta de administrador, las reparaciones o reposiciones urgentes en los bienes y servicios comunes podrán ser efectuados por cualquiera de los condóminos, los gastos que haya realizado serán reembolsados repartiendo el costo en partes iguales entre todos los condóminos, previa autorización del comité de vigilancia;
 
@@ -378,11 +382,11 @@ VII. Tratándose de los gastos que se originen por la prestación del servicio d
 
 ###### Artículo 31.
 
-Se podrán celebrar convenios con las autoridades competentes para establecer servicios de control y vigilancia en los jardines, parques, vialidades, plazas, estacionamientos y demás áreas que formen parte de las zonas y elementos de uso común, previo acuerdo aprobatorio de la Asamblea General, sin que ello impida que la misma Asamblea contrate servicios profesionales pará estos fines.
+Se podrán celebrar convenios con las autoridades competentes para establecer servicios de control y vigilancia en los jardines, parques, vialidades, plazas, estacionamientos y demás áreas que formen parte de las zonas y elementos de uso común, previo acuerdo aprobatorio de la Asamblea General, sin que ello impida que la misma Asamblea contrate servicios profesionales para estos fines.
 
-### Título TERCERO · DE LA ORGANIZACIÓN Y ADMINISTRACIÓN DE LOS CONDOMINIOS
+### TÍTULO TERCERO · DE LA ORGANIZACIÓN Y ADMINISTRACIÓN DE LOS CONDOMINIOS
 
-#### Capítulo I · De la Supremacía y Atribuciones de la Asamblea
+#### CAPÍTULO I · De la Supremacía y Atribuciones de la Asamblea
 
 ###### Artículo 32.
 
@@ -394,13 +398,13 @@ I. Las asambleas generales ordinarias se celebrarán cada seis meses teniendo co
 
 II. Las asambleas generales extraordinarias se celebrarán cuando haya asuntos de carácter urgente que atender y cuando se trate de los siguientes asuntos conforme a lo establecido en esta Ley:
 
-a). - Cualquier modificación a la escritura constitutiva del régimen o del reglamento correspondiente;
+a) Cualquier modificación a la escritura constitutiva del régimen o del reglamento correspondiente;
 
-b). - Para la extinción voluntaria del régimen;
+b) Para la extinción voluntaria del régimen;
 
-c). - Para realizar obras nuevas; y
+c) Para realizar obras nuevas; y
 
-d). - Para acordar lo conducente en caso de destrucción, ruina o reconstrucción.
+d) Para acordar lo conducente en caso de destrucción, ruina o reconstrucción.
 
 ###### Artículo 33.
 
@@ -410,7 +414,7 @@ I. Las de administradores, que se celebrarán en el caso de un conjunto condomin
 
 II. Las de sección o grupo, que se celebrarán cuando el condominio se compone de diferentes edificios, alas, secciones, zonas, manzanas, entradas y áreas en donde se tratarán asuntos de áreas internas en común que sólo dan servicio o sirven a las mismas; serán convocadas de acuerdo a lo establecido en el Artículo 35 de esta Ley y sus determinaciones en ningún caso podrán contravenir o afectar las decisiones de la asamblea general del condominio; y
 
-III. Las asambleas generales de condóminos del conjunto condominal, las cuales serán opcionales a las asambleas de administradores. En dichas asambleas se podrá elegir el comité de administración y el consejo de vigilancia del conjunto condominal De igual modo, se podrá tratar cualquier asunto relacionado con las áreas comunes del conjunto condominal y serán convocadas en los términos del Artículo 35 de esta Ley.
+III. Las asambleas generales de condóminos del conjunto condominal, las cuales serán opcionales a las asambleas de administradores. En dichas asambleas se podrá elegir el comité de administración y el consejo de vigilancia del conjunto condominal. De igual modo, se podrá tratar cualquier asunto relacionado con las áreas comunes del conjunto condominal y serán convocadas en los términos del Artículo 35 de esta Ley.
 
 Sin perjuicio de las disposiciones aplicables a las asambleas de condóminos, éstos podrán acordar otros mecanismos y formas para tomar decisiones y acuerdos para la mejor administración de los condominios.
 
@@ -442,17 +446,15 @@ Las convocatorias para la celebración de asambleas generales se harán de acuer
 
 I. La convocatoria deberá indicar el tipo de asamblea de que se trate, lugar en donde se realizará dentro del condominio, o en su caso el establecido por el reglamento correspondiente, así como la fecha y hora en que se celebrará, incluyendo el orden del día y quien convoca;
 
-*REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2021*
-
 II. Los condóminos o sus representantes serán notificados mediante la entrega de la convocatoria respectiva en la unidad de propiedad exclusiva o mediante correo electrónico o medio digital que haya indicado. Además, el convocante colocará la convocatoria en uno o más lugares visibles del condominio, en las páginas electrónicas oficiales si las tuvieren, o en los establecidos en el reglamento de que se trate;
 
 III. Podrán convocar a asamblea de acuerdo a lo que establece esta Ley:
 
-a). - El administrador,
+a) El administrador,
 
-b). - El comité de vigilancia, o
+b) El comité de vigilancia, o
 
-c). - Cuando menos el 25% del total de los condóminos.
+c) Cuando menos el 25% del total de los condóminos.
 
 Los condóminos morosos e incumplidos según informe de la administración no tendrán derecho de convocar.
 
@@ -514,7 +516,7 @@ III. Cuando por sentencia judicial o laudo administrativo debidamente ejecutoria
 
 En estos supuestos no serán considerados para el quórum de instalación de la asamblea.
 
-#### Capítulo II · De la Administración
+#### CAPÍTULO II · De la Administración
 
 ##### Sección Primera · Del Nombramiento y Facultades de los Administradores
 
@@ -560,9 +562,9 @@ IV. Recabar y conservar los libros y la documentación relacionada con el condom
 
 V. Atender la operación adecuada y eficiente de las instalaciones y servicios generales;
 
-*ADICIONADA, P.O. 4 DE ABRIL DE 2024*
+V Bis. Revisar de manera periódica la situación de riesgo del condominio e informar de ellos a los condóminos a efecto de tomar las medidas conducentes;
 
-V Bis. Revisar de manera periódica la situación de riesgo del condominio e informar de ellos (sic) a los condóminos a efecto de tomar las medidas conducentes;
+*Fracción adicionada, P.O. Alcance cuatro del 4 de abril de 2024.*
 
 VI. Realizar todos los actos de administración y conservación que el condominio requiera en sus áreas comunes; así como contratar el suministro de la energía eléctrica, agua y otros bienes necesarios para los servicios, instalaciones y áreas comunes, dividiendo el importe del consumo de acuerdo a lo establecido en esta Ley;
 
@@ -578,15 +580,15 @@ XI. Otorgar recibo por cualquier pago que reciba;
 
 XII. Entregar mensualmente a cada condómino, recabando constancia de quien lo reciba, un estado de cuenta del condominio que muestre:
 
-a). - Relación pormenorizada de ingresos y egresos del mes anterior;
+a) Relación pormenorizada de ingresos y egresos del mes anterior;
 
-b). - Detalle de las aportaciones y cuotas pendientes. El administrador tendrá a disposición de los condóminos que lo soliciten, una relación pormenorizada de los mismos.
+b) Detalle de las aportaciones y cuotas pendientes. El administrador tendrá a disposición de los condóminos que lo soliciten, una relación pormenorizada de los mismos.
 
-c). - Saldo y fines para los que se destinarán los fondos el mes siguiente;
+c) Saldo y fines para los que se destinarán los fondos el mes siguiente;
 
-d). - Saldo de las cuentas bancarias, de los recursos en inversiones, con mención de intereses; y
+d) Saldo de las cuentas bancarias, de los recursos en inversiones, con mención de intereses; y
 
-e). - Relación o detallada de las cuotas por pagar a los proveedores de bienes y/o servicios del condominio.
+e) Relación detallada de las cuotas por pagar a los proveedores de bienes y/o servicios del condominio.
 
 El condómino tendrá un plazo de cinco días hábiles contados a partir de la entrega de dicha documentación para formular las observaciones u objeciones que considere pertinentes.
 
@@ -674,7 +676,7 @@ IX. Convocar a asamblea general, cuando los condóminos lo hayan requerido al ad
 
 Asimismo, cuando a su juicio sea necesario informar a la asamblea general de irregularidades en que haya incurrido el administrador, con notificación a éste para que comparezca a la asamblea relativa;
 
-X. Solicitar la presencia de un representante de la Secretaría, del Municipio correspondiente o de un notario público en los casos previstos en esta Ley.
+X. Solicitar la presencia de un representante de la Secretaría, del municipio correspondiente o de un notario público en los casos previstos en esta Ley.
 
 El presidente del comité de vigilancia, de manera mancomunada con el administrador, podrá aperturar cuentas de cheques, librar cheques y cuando así lo acuerde la asamblea general, designar firmas autorizadas para el manejo de dichas cuentas; y
 
@@ -690,9 +692,11 @@ La integración del comité de vigilancia de los conjuntos condominales y la ele
 
 Las funciones del comité de vigilancia del conjunto condominal serán las que establece el Artículo 49 de esta Ley referidas al ámbito de la administración y las áreas comunes del conjunto condominal.
 
-### Título CUARTO · DE LAS OBLIGACIONES Y DERECHOS DERIVADOS DEL RÉGIMEN CONDOMINAL
+### TÍTULO CUARTO · DE LAS OBLIGACIONES Y DERECHOS DERIVADOS DEL RÉGIMEN
 
-#### Capítulo I · Del Reglamento del Condominio
+CONDOMINAL
+
+#### CAPÍTULO I · Del Reglamento del Condominio
 
 ###### Artículo 52.
 
@@ -740,15 +744,17 @@ XVI. La determinación de criterios para asuntos que requieran una mayoría espe
 
 XVII. Las bases para la integración del programa interno de protección civil. Así como la conformación de comités de protección civil y de seguridad pública estableciendo las bases de coordinación con las autoridades competentes;
 
-*REFORMADA, P.O. 4 DE ABRIL DE 2024*
-
 XVIII. La tabla de valores e indivisos del condominio; cuando dichos valores o indivisos se modifiquen por reformas a la escritura constitutiva, la mencionada tabla deberá actualizarse;
 
-*ADICIONADA, P.O. 4 DE ABRIL DE 2024*
+*Fracción reformada, P.O. Alcance cuatro del 4 de abril de 2024.*
 
 XIX. La obligación de los condóminos de notificar a la persona titular de la administración del condominio sobre la existencia de alguna situación de riesgo en su propiedad, y
 
+*Fracción adicionada, P.O. Alcance cuatro del 4 de abril de 2024.*
+
 XX. Las demás que le reserven la escritura constitutiva y la presente Ley.
+
+*Fracción recorrida, P.O. Alcance cuatro del 4 de abril de 2024.*
 
 ###### Artículo 54.
 
@@ -756,7 +762,7 @@ En el caso de los conjuntos condominales, el reglamento correspondiente será el
 
 ###### Artículo 55.
 
-El reglamento de organización vecinal y en su caso, del conjunto condominal deberá de formar parte del apéndice de la escritura conforme a lo establecido en el último párrafo del Artículo 12 de esta Ley, e inscribirse en el Registro Público de la Propiedad del Estado.
+El reglamento de organización vecinal y en su caso, del conjunto condominal deberá de formar parte del apéndice de la escritura conforme a lo establecido en el último párrafo del artículo 12 de esta Ley, e inscribirse en el Registro Público de la Propiedad del Estado.
 
 Asimismo deberá ser registrado ante el municipio, el que revisará que no contravenga las disposiciones de la presente Ley.
 
@@ -780,13 +786,13 @@ VII. Especificaciones sobre el suministro de servicios públicos Municipales; y
 
 VIII. Las causas y condiciones bajo las cuales procederá la remoción del administrador o comité de administración del condominio.
 
-#### Capítulo II · De las Cuotas Previstas para Gastos y Obligaciones Comunes
+#### CAPÍTULO II · De las Cuotas Previstas para Gastos y Obligaciones Comunes
 
 ###### Artículo 57.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE ENERO DE 2024*
-
 Cada condómino, incluyendo a las personas propietarias que hayan otorgado las escrituras constitutivas del condominio en términos del segundo párrafo del artículo 28 de la presente ley, o en general los habitantes del condominio en su caso, están obligados a cubrir puntualmente las cuotas que se señalan en este capítulo, y se establecerán para:
+
+*Párrafo reformado, P.O. Alcance tres del 19 de enero de 2024.*
 
 I. Constituir el fondo de administración y mantenimiento destinado a cubrir el gasto corriente que se genere en la administración, operación y servicios no individualizados de las áreas comunes del condominio. El importe de las cuotas a cargo de cada condómino, se establecerá distribuyendo los gastos en proporción al porcentaje de indiviso que represente cada unidad de propiedad exclusiva;
 
@@ -794,9 +800,9 @@ II. Constituir el fondo de reserva destinado a cubrir los gastos de adquisición
 
 III. Para gastos extraordinarios las cuales procederán cuando:
 
-a). - El fondo de administración y mantenimiento no sea suficiente para cubrir un gasto corriente extraordinario. El importe de la cuota se establecerá, en proporción al porcentaje de indiviso que represente cada unidad de propiedad exclusiva; o
+a) El fondo de administración y mantenimiento no sea suficiente para cubrir un gasto corriente extraordinario. El importe de la cuota se establecerá, en proporción al porcentaje de indiviso que represente cada unidad de propiedad exclusiva; o
 
-b). - El fondo de reserva no sea suficiente para cubrir la compra de alguna herramienta, material, implemento, maquinaria y mano de obra para la oportuna y adecuada realización de obras, mantenimiento y reparaciones mayores. El importe de la cuota se distribuirá conforme a lo establecido para el fondo de reserva.
+b) El fondo de reserva no sea suficiente para cubrir la compra de alguna herramienta, material, implemento, maquinaria y mano de obra para la oportuna y adecuada realización de obras, mantenimiento y reparaciones mayores. El importe de la cuota se distribuirá conforme a lo establecido para el fondo de reserva.
 
 ###### Artículo 58.
 
@@ -812,9 +818,9 @@ La asamblea general determinará anualmente el porcentaje de los frutos o utilid
 
 ###### Artículo 61.
 
-*REFORMADO, P.O. 18 DE ABRIL DE 2024*
-
 Las cuotas para gastos comunes que se generen a cargo de cada unidad de propiedad exclusiva y que los condóminos no cubran oportunamente en las fechas y bajo las formalidades establecidas en asamblea general o en el reglamento del condominio que se trate, causarán intereses al tipo que se hayan fijado en asamblea o en el reglamento correspondiente. Cuando los servicios que se disfrutan en áreas privativas sean pagados con recursos del Fondo de Mantenimiento y Administración o del Fondo de Reserva del Condominio, la persona administradora podrá suspender los mismos al condómino que no cumpla oportunamente con el pago de las cuotas de mantenimiento y administración o el de reserva, excepto cuando se trate del servicio de agua; lo cual siempre se realizará previa autorización del Comité de Vigilancia y de la acreditación por parte de la persona administradora de haber concluido un procedimiento interno de mediación o conciliación, y haber realizado requerimientos, pláticas, notificaciones, exhortos, invitaciones y/o propuestas de convenio. Lo anterior, independientemente de las sanciones a que se hagan acreedores los condóminos por motivo de su incumplimiento en el pago.
+
+*Artículo reformado, P.O. Alcance dos del 18 de abril de 2024.*
 
 ###### Artículo 62.
 
@@ -822,9 +828,9 @@ Trae aparejada ejecución en la vía ejecutiva civil, el estado de liquidación 
 
 ###### Artículo 63.
 
-*REFORMADO, P.O. 16 DE ABRIL DE 2024*
-
 Cuando se celebre un contrato traslativo de dominio con relación a una unidad de propiedad exclusiva, la o el notario público que elabore la escritura respectiva deberá exigir a la parte vendedora una constancia de no adeudo, entre otros, del pago de cuotas de mantenimiento y administración y el de reserva, así como de cuotas extraordinarias en su caso, expedida y debidamente firmada por el administrador del condominio.
+
+*Artículo reformado, P.O. Alcance uno del 16 de abril de 2024.*
 
 ###### Artículo 64.
 
@@ -836,11 +842,11 @@ El adquirente de cualquier unidad de propiedad exclusiva se constituye en obliga
 
 ###### Artículo 66.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2024*
-
 Los condóminos y/o las personas propietarias que hayan otorgado las escrituras constitutivas del condominio en términos del segundo párrafo del artículo 28 de la presente ley, deberán pagar las contribuciones locales y federales que les corresponda, tanto por lo que hace a su propiedad exclusiva, como a la parte proporcional que le corresponda sobre los bienes y áreas comunes.
 
-#### Capítulo III · De los Gravámenes al Condominio
+*Artículo reformado, P.O. Alcance tres del 19 de enero de 2024.*
+
+#### CAPÍTULO III · De los Gravámenes al Condominio
 
 ###### Artículo 67.
 
@@ -852,9 +858,11 @@ Cada uno de los condóminos responderá sólo por el gravamen que corresponda a 
 
 Toda cláusula o prevención que establezca la obligación solidaria de los propietarios de los bienes comunes, para responder de un gravamen, se tendrá por no puesta.
 
-### Título QUINTO · DE LOS CONDOMINIOS DESTINADOS A LA VIVIENDA ECONÓMICA Y POPULAR
+### TÍTULO QUINTO · DE LOS CONDOMINIOS DESTINADOS A LA VIVIENDA
 
-#### Capítulo ÚNICO · Capítulo ÚNICO
+ECONÓMICA Y POPULAR
+
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 69.
 
@@ -882,9 +890,9 @@ La administración pública estatal y los municipios podrán adoptar las medidas
 
 En las asambleas, cada condómino gozará de un voto por la unidad de propiedad exclusiva de la que sea propietario, de igual manera las cuotas se fijarán en base al número de unidades de propiedad exclusiva de que se componga el condominio, con independencia de los indivisos.
 
-### Título SEXTO · DE LA CULTURA CONDOMINAL
+### TÍTULO SEXTO · DE LA CULTURA CONDOMINAL
 
-#### Capítulo ÚNICO · Capítulo ÚNICO
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 73.
 
@@ -908,21 +916,21 @@ La Secretaria y los municipios coadyuvarán y asesorarán en la creación y func
 
 ###### Artículo 77 Bis.
 
-*ADICIONADO, P.O. 19 DE ENERO DE 2024*
-
 La Secretaría y las autoridades municipales fomentarán la solución pacífica de los conflictos que se susciten entre los habitantes y los administradores de inmuebles bajo el régimen de propiedad en condominio, por conducto de las instancias competentes, y a través de cualquiera de los mecanismos de solución alternativa de controversias que sean permitidos en la materia.
 
-### Título SÉPTIMO · DE LA DESTRUCCIÓN, RUINA Y RECONSTRUCCIÓN DEL CONDOMINIO
+*Artículo adicionado, P.O. Alcance tres del 19 de enero de 2024.*
 
-#### Capítulo ÚNICO · Capítulo ÚNICO
+### TÍTULO SÉPTIMO · DE LA DESTRUCCIÓN, RUINA Y RECONSTRUCCIÓN DEL CONDOMINIO
+
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 78.
 
 Si el inmueble sujeto al régimen de propiedad en condominio estuviera en estado ruinoso o se destruyera en su totalidad o en una proporción que represente más del 35% de su valor, sin considerar el valor del terreno y según peritaje practicado por la Secretaria o por una institución financiera autorizada, se podrá acordar en asamblea general extraordinaria con la asistencia de mayoría calificada de condóminos que represente el 75 por ciento del indiviso del condominio:
 
-a). - La reconstrucción de las partes comunes o su venta, de conformidad con lo establecido en este Título, las disposiciones legales sobre desarrollo urbano y otras que fueren aplicables; y
+a) La reconstrucción de las partes comunes o su venta, de conformidad con lo establecido en este Título, las disposiciones legales sobre desarrollo urbano y otras que fueren aplicables; y
 
-b). - La destrucción total del inmueble.
+b) La destrucción total del inmueble.
 
 En el caso de que la decisión sea por la reconstrucción del inmueble, cada condómino estará obligado a costear la reparación que corresponda a su unidad de propiedad exclusiva y todos ellos se obligarán a pagar la reparación de las partes comunes, en la proporción que al indiviso que les corresponda de su unidad de propiedad exclusiva.
 
@@ -934,9 +942,9 @@ La asamblea general podrá acordar la compraventa de derechos de propiedad y cop
 
 De conformidad con las disposiciones de este Título si se optare por la extinción total del régimen, se deberá asimismo decidir sobre la división de los bienes comunes o su venta en proporción al indiviso que le corresponda de su unidad de propiedad exclusiva.
 
-### Título OCTAVO · DE LAS SANCIONES Y MEDIOS DE DEFENSA
+### TÍTULO OCTAVO · DE LAS SANCIONES Y MEDIOS DE DEFENSA
 
-#### Capítulo ÚNICO · Capítulo ÚNICO
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 80.
 
@@ -946,29 +954,17 @@ Las violaciones a lo establecido por la presente Ley y demás disposiciones que 
 
 La contravención a las disposiciones de esta Ley serán sancionadas con multas establecidas en la presente Ley, su Reglamento, Escritura Constitutiva y Reglamento Interno que se aplicará de acuerdo con los siguientes criterios:
 
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2016*
-
-l.- Por faltas que afecten la tranquilidad o la comodidad de la vida condominal, se aplicará multa por el equivalente de diez a cincuenta veces la Unidad de Medida y Actualización;
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2016*
+I. Por faltas que afecten la tranquilidad o la comodidad de la vida condominal, se aplicará multa por el equivalente de diez a cincuenta veces la Unidad de Medida y Actualización;
 
 II. Por faltas que afecten el estado físico del inmueble sin que esto signifique poner en riesgo la seguridad de los demás condóminos, que impidan u obstaculicen el uso adecuado de las instalaciones y áreas comunes, o que afecten el funcionamiento del condominio, se aplicará multa por el equivalente de cincuenta y uno a cien veces la Unidad de Medida y Actualización;
 
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2016*
-
 III. Por aquellas faltas que provoquen un daño patrimonial o pongan en riesgo la seguridad del inmueble o las personas, se aplicará multa por el equivalente de cincuenta y uno a cien veces la Unidad de Medida y Actualización;
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2016*
 
 IV. Por incumplimiento en el pago oportuno de las cuotas ordinarias, extraordinarias, de servicio, de mantenimiento y las correspondientes al fondo de reserva, se aplicará multa que no podrá ser mayor de diez a cien veces la Unidad de Medida y Actualización por cada incumplimiento;
 
 V. Los administradores o comités de vigilancia que a juicio de la asamblea general, no hagan un buen manejo o vigilancia de las cuotas de servicios, mantenimiento, para el fondo de reserva y/o extraordinarias, así como por el abuso de su cargo o incumplimiento de sus funciones, estarán sujetos a las sanciones establecidas en las fracciones I, II, III y IV de este Artículo, aumentando un 50% la sanción que corresponda, independientemente de las responsabilidades o sanciones a que haya lugar, contempladas en otras Leyes. Lo anterior será determinado por la Asamblea;
 
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2016*
-
 VI. Se aplicará multa de cincuenta veces la Unidad de Medida y Actualización al Administrador o persona que tenga bajo su custodia el libro de Actas debidamente autorizado y que habiendo sido notificado de la realización de una Asamblea legalmente constituida, no lo presente para el desahogo de la misma; y
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2016*
 
 VII. Se aplicará multa de cincuenta a trescientas veces la Unidad de Medida y Actualización por incumplimiento a lo dispuesto en el Artículo 44 de la presente Ley.
 
@@ -986,8 +982,6 @@ Para la imposición de las sanciones y para emitir sus resoluciones, las autorid
 
 La Asamblea podrá resolver en una reunión especial convocada para tal efecto, y por acuerdo de quienes representen un mínimo del 51% del valor del inmueble, que se tomen las siguientes medidas:
 
-*REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2021*
-
 I. Acudir a la justicia Alternativa o Iniciar directamente las acciones civiles correspondientes para exigir al condómino que incumpla con las obligaciones establecidas en la presente Ley, o las contenidas en la Escritura Constitutiva o en los acuerdos de la propia Asamblea, el cumplimiento forzoso de dichas obligaciones;
 
 II. En caso de que dicho incumplimiento sea reiterado o grave, se podrá demandar ante Juez Civil, la imposición de las sanciones pecuniarias que se hubieren previsto, las cuales podrán llegar incluso hasta la enajenación del inmueble y la rescisión del contrato que le permite ser condómino; y
@@ -1002,94 +996,68 @@ En contra de las resoluciones y actos administrativos que dicten o ejecuten las 
 
 ## TRANSITORIOS
 
-**Transitorio PRIMERO.**
+PRIMERO.- La presente Ley entrará en vigor el día siguiente de su Publicación en el Periódico Oficial del Estado de Hidalgo.
 
-La presente Ley entrará en vigor el día siguiente de su Publicación en el Periódico Oficial del Estado de Hidalgo.
+SEGUNDO.- Se abroga la Ley sobre el Régimen de Propiedad en Condominio de Inmuebles para el Estado de Hidalgo, Publicada en el Periódico Oficial del Estado de Hidalgo de fecha 8 de diciembre de 1979, así como todas las disposiciones que se opongan a lo dispuesto en esta Ley.
 
-**Transitorio SEGUNDO.**
+TERCERO.- Los regímenes de propiedad en condominio constituidos con anterioridad a la vigencia de la presente Ley seguirán rigiéndose por la Ley que se deroga, su escritura constitutiva y su reglamento, pero las modificaciones que a partir de la vigencia del presente Decreto se den a éstos deberán ajustarse a lo previsto por esta Ley.
 
-Se abroga la Ley sobre el Régimen de Propiedad en Condominio de Inmuebles para el Estado de Hidalgo, Publicada en el Periódico Oficial del Estado de Hidalgo de fecha 8 de diciembre de 1979, así como todas las disposiciones que se opongan a lo dispuesto en esta Ley.
-
-**Transitorio TERCERO.**
-
-Los regímenes de propiedad en condominio constituidos con anterioridad a la vigencia de la presente Ley seguirán rigiéndose por la Ley que se deroga, su escritura constitutiva y su reglamento, pero las modificaciones que a partir de la vigencia del presente Decreto se den a éstos deberán ajustarse a lo previsto por esta Ley.
-
-AL EJECUTIVO DE LA ENTIDAD PARA LOS EFECTOS DEL ARTÍCULO 51 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE HIDALGO.- DADO EN LA SALA DE SESIONES DEL CONGRESO DEL ESTADO, EN LA CIUDAD DE PACHUCA DE SOTO, HIDALGO, A LOS VEINTISÉIS DÍAS DEL MES DE JULIO DEL AÑO DOS MIL DOCE.
+AL EJECUTIVO DE LA ENTIDAD PARA LOS EFECTOS DEL ARTÍCULO 51 DE LA CONSTITUCION POLÍTICA DEL ESTADO DE HIDALGO.- DADO EN LA SALA DE SESIONES DEL CONGRESO DEL ESTADO, EN LA CIUDAD DE PACHUCA DE SOTO, HIDALGO, A LOS VEINTISÉIS DÍAS DEL MES DE JULIO DEL AÑO DOS MIL DOCE.
 
 PRESIDENTA
 
 DIP. ELBA LETICIA CHAPA GUERRERO.
 
-SECRETARIO
+SECRETARIO | | SECRETARIA
 
-DIP. CARLOS ALBERTO ANAYA DE LA PEÑA.
+DIP. CARLOS ALBERTO ANAYA DE LA PEÑA. | | DIP. HEMEREGILDA ESTRADA DÍAZ.
 
-SECRETARIA
-
-DIP. HERMENEGILDA ESTRADA DÍAZ.
-
-EN USO DE LAS FACULTADES QUE ME CONFIERE EL ARTÍCULO 71 FRACCIÓN DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO, TENGO A BIEN PROMULGAR EL PRESENTE DECRETO, POR LO TANTO, MANDO SE IMPRIMA, PUBLIQUE Y CIRCULE PARA SU EXACTA OBSERVANCIA Y DEBIDO CUMPLIMIENTO.
+EN USO DE LAS FACULTADES QUE ME CONFIERE EL ARTÍCULO 71 FRACCIÓN I DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO, TENGO A BIEN PROMULGAR EL PRESENTE DECRETO, POR LO TANTO, MANDO SE IMPRIMA, PUBLIQUE Y CIRCULE PARA SU EXACTA OBSERVANCIA Y DEBIDO CUMPLIMIENTO.
 
 DADO EN LA RESIDENCIA DEL PODER EJECUTIVO DEL ESTADO LIBRE Y SOBERANO DE HIDALGO, A LOS VEINTIDÓS DÍAS DEL MES DE AGOSTO DEL AÑO DOS MIL DOCE.
 
-EL GOBERNADOR CONSTITUCIONAL DEL ESTADO DE HIDALGO
+EL GOBERNADOR CONSTITUCIONAL
 
-LIC. JOSÉ FRANCISCO OLVERA RUIZ
+DEL ESTADO DE HIDALGO
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+LIC. JOSÉ FRANCISCO OLVERA RUÍZ.
 
-P.O. 31 DE DICIEMBRE DE 2016.
+*N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS A LA PRESENTE LEY.*
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚM. 2 POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LEYES DEL ESTADO DE HIDALGO, EN MATERIA DE DESINDEXACIÓN DEL SALARIO”.]*
+P.O. ALCANCE, VOLUMEN II, 31 DE DICIEMBRE DE 2016.
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación, en el Periódico Oficial del Estado de Hidalgo.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación, en el Periódico Oficial del Estado de Hidalgo.
+SEGUNDO.- Todas las referencias a la Unidad de Medida y Actualización del presente Decreto, se entenderán por el equivalente al valor diario que para tal efecto designe el Instituto Nacional de Estadística y Geografía, salvo disposición expresa en otro sentido.
 
-**Transitorio SEGUNDO.**
-
-Todas las referencias a la Unidad de Medida y Actualización del presente Decreto, se entenderán por el equivalente al valor diario que para tal efecto designe el Instituto Nacional de Estadística y Geografía, salvo disposición expresa en otro sentido.
-
-**Transitorio TERCERO.**
-
-El valor de la Unidad de Medida y Actualización será determinado conforme el Decreto por el que se declara (sic) reformadas y adicionadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de desindexación del salario mínimo, publicado en el Diario Oficial de la Federación, el 27 de enero de 2016 y, en su caso, por otras disposiciones aplicables.
+TERCERO.- El valor de la Unidad de Medida y Actualización será determinado conforme el Decreto por el que se declara reformadas y adicionadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de desindexación del salario mínimo, publicado en el Diario Oficial de la Federación, el 27 de enero de 2016 y, en su caso, por otras disposiciones aplicables.
 
 P.O. 13 DE SEPTIEMBRE DE 2021.
 
-*[N. DE E. TRANSITORIO DEL "DECRETO NUM. 753 QUE REFORMA LA FRACCIÓN II DEL ARTÍCULO 35 Y LA FRACCIÓN I DEL ARTÍCULO 84; DE LA LEY DE PROPIEDAD EN CONDOMINIO DE INMUEBLES PARA EL ESTADO DE HIDALGO".]*
+ALCANCE UNO.
 
-**Transitorio ÚNICO.**
+ÚNICO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Hidalgo.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Hidalgo.
+P. O. 19 DE ENERO DE 2024.
 
-P.O. 19 DE ENERO DE 2024.
+ALCANCE TRES.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO NUM. 620 POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE PROPIEDAD EN CONDOMINIO DE INMUEBLES PARA EL ESTADO DE HIDALGO”.]*
+ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Hidalgo.
 
-**Transitorio ÚNICO.**
+P.O. 04 DE ABRIL DE 2024.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Hidalgo.
+ALCANCE CUATRO.
 
-P.O. 4 DE ABRIL DE 2024.
-
-*[N. DE E. TRANSITORIO DEL "DECRETO NÚM. 825 POR EL QUE SE REFORMAN Y ADICIONAN DIVERSOS ARTÍCULOS DE LA LEY DE PROPIEDAD EN CONDOMINIO DE INMUEBLES PARA EL ESTADO DE HIDALGO".]*
-
-**Transitorio ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Hidalgo.
+ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Hidalgo.
 
 P.O. 16 DE ABRIL DE 2024.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 835 POR EL QUE SE REFORMA EL ARTÍCULO 63 DE LA LEY DE PROPIEDAD EN CONDOMINIO DE INMUEBLES PARA EL ESTADO DE HIDALGO”.]*
+ALCANCE UNO.
 
-**Transitorio ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Hidalgo.
+ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Hidalgo.
 
 P.O. 18 DE ABRIL DE 2024.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO NUM. 858 POR EL QUE SE REFORMA EL ARTÍCULO 61 DE LA LEY DE PROPIEDAD EN CONDOMINIO DE INMUEBLES PARA EL ESTADO DE HIDALGO”.]*
+ALCANCE DOS.
 
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor al día siguiente a su publicación en el Periódico Oficial del Estado de Hidalgo.
+ÚNICO. El presente decreto entrará en vigor al día siguiente a su publicación en el Periódico Oficial del Estado de Hidalgo.

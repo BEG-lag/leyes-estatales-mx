@@ -7,16 +7,16 @@ jurisdiction: Puebla
 published: '2011-08-10'
 last_reform: '2021-01-07'
 articles: 67
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=82715&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-10'
+source: https://ojp.puebla.gob.mx/media/k2/attachments/Ley_que_Regula_el_Regimen_de_Propiedad_en_Condominio_para_el_Estado_de_Puebla_7ene2021.pdf
+publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley que Regula el Régimen de Propiedad en Condominio para el Estado de Puebla
 
-#### Capítulo PRIMERO · DISPOSICIONES GENERALES
+#### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 ###### Artículo 1.
 
@@ -42,9 +42,9 @@ VI. Reglamento Interno: Conjunto de acuerdos de observancia obligatoria por los 
 
 VII. Residente: Persona que en calidad de poseedor por cualquier título legal, aproveche en su beneficio una unidad de propiedad exclusiva; y
 
-VIII. Unidad de propiedad exclusiva: El piso, departamento, vivienda, local, áreas y naves sobre las que se tiene derecho de propiedad y uso exclusivos (sic), y cualquier otro elemento que no sea área o bien de uso común.
+VIII. Unidad de propiedad exclusiva: El piso, departamento, vivienda, local, áreas y naves sobre las que se tiene derecho de propiedad y uso exclusivos; y cualquier otro elemento que no sea área o bien de uso común.
 
-#### Capítulo SEGUNDO · DEL RÉGIMEN DE PROPIEDAD EN CONDOMINIO
+#### CAPÍTULO SEGUNDO · DEL RÉGIMEN DE PROPIEDAD EN CONDOMINIO
 
 ###### Artículo 3.
 
@@ -60,7 +60,7 @@ El régimen de propiedad en condominio se constituye:
 
 I. Cuando los diferentes pisos, departamentos, viviendas, locales, áreas o naves de que conste un inmueble, o que hubieran sido construidos dentro de un inmueble con partes de uso común pertenezcan a distintos propietarios o siendo del mismo propietario, se les dé un uso diferente o privado a cada uno;
 
-II. Cuando los diferentes pisos departamentos, viviendas, locales, áreas o naves que se construyan dentro de un inmueble, y que cuente éste con elementos comunes e indivisibles, cuya propiedad privada se reserve en los términos del artículo anterior, se destinen a la enajenación de personas distintas;
+II. Cuando los diferentes pisos, departamentos, viviendas, locales, áreas o naves que se construyan dentro de un inmueble, y que cuente éste con elementos comunes e indivisibles, cuya propiedad privada se reserve en los términos del artículo anterior, se destinen a la enajenación de personas distintas;
 
 III. Cuando el propietario o propietarios de un inmueble lo dividan en diferentes pisos, departamentos, viviendas, locales, áreas o naves, y que entre otros le dé un uso habitacional, de abasto, comercio o servicios, industrial o agroindustrial o mixtos, para enajenarlos a distintas personas, siempre que exista un elemento común de propiedad privada indivisible; y
 
@@ -86,7 +86,7 @@ b) Condominio horizontal.- Es aquél que se construye con elementos horizontales
 
 c) Condominio mixto.- Es aquel que se conforma por condominios verticales y horizontales.
 
-II. Atendiendo a su uso, podrán ser:
+II.- Atendiendo a su uso, podrán ser:
 
 a) Habitacional.- Son aquéllos inmuebles en los que la unidad de propiedad exclusiva están destinadas a la vivienda;
 
@@ -112,31 +112,23 @@ V. El destino general del edificio, terreno o predio y el especial de cada local
 
 VI. Los bienes de propiedad común, su destino con la especificación y detalles necesarios y, en su caso, su situación, medidas, partes de que se compongan, características y demás datos necesarios para su identificación;
 
-*REFORMADA, P.O. 28 DE MARZO DE 2019*
-
 VII. Los casos y condiciones en que puede ser modificada la escritura constitutiva;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 7 DE ENERO DE 2021*
+VIII.- El establecimiento de zonas, instalaciones o adecuaciones en el inmueble, con el fin de cumplir las normas para facilitar la accesibilidad a las personas con discapacidad o personas adultas mayores;
 
-VIII. El establecimiento de zonas, instalaciones o adecuaciones en el inmueble, con el fin de cumplir las normas para facilitar la accesibilidad a las personas con discapacidad o personas adultas mayores;
+IX.- Constancia de las autoridades competentes en materia de construcciones urbanas, de que el edificio construido o el terreno materia del régimen, reúne los requisitos que deben tener este tipo de construcciones; y
 
-*REFORMADA, P.O. 7 DE ENERO DE 2021*
-
-IX. Constancia de las autoridades competentes en materia de construcciones urbanas, de que el edificio construido o el terreno materia del régimen, reúne los requisitos que deben tener este tipo de construcciones; y
-
-*ADICIONADA [N. DE E. REUBICADA], P.O. 7 DE ENERO DE 2021*
-
-X. El reglamento interno del condominio certificado por el Notario Público, su elaboración será propuesta por quienes otorguen la escritura constitutiva, por el desarrollador, el constructor o por la asamblea constituida legalmente.
+X.- El reglamento interno del condominio certificado por el Notario Público, su elaboración será propuesta por quienes otorguen la escritura constitutiva, por el desarrollador, el constructor o por la asamblea constituida legalmente.
 
 ###### Artículo 9.
 
 A la escritura constitutiva se agregarán:
 
-I. El plano general;
+I.- El plano general;
 
-II. Los planos correspondientes a cada uno de los locales; y
+II.- Los planos correspondientes a cada uno de los locales; y
 
-III. Los planos de las áreas comunes.
+III.- Los planos de las áreas comunes.
 
 ###### Artículo 10.
 
@@ -144,9 +136,17 @@ La escritura constitutiva del régimen de propiedad en condominio del edificio, 
 
 ###### Artículo 11.
 
-(F. DE E., P.O. 26 DE OCTUBRE DE 2011)
-
 En todo contrato de adquisición de derechos sobre un piso, departamento, vivienda, local, área o nave, sujeto al régimen de propiedad en condominio, se insertarán las declaraciones y cláusulas conducentes de la escritura constitutiva que prevé el artículo 8 de esta Ley, y se hará constar que se entrega al interesado una copia del reglamento interior.
+
+*Fracción reformada el 28/mar/2019.*
+
+*Fracción reformada el 28/mar/2019 y el 7/ene/2021.*
+
+*Fracción adicionada el 28/mar/2019 y el 7/ene/2021.*
+
+*Fracción adicionada el 7/ene/2021.*
+
+*Nota aclaratoria del día 26/oct/2011.*
 
 ###### Artículo 12.
 
@@ -156,8 +156,6 @@ Para la modificación se observará el mismo procedimiento que para su constituc
 
 ###### Artículo 13.
 
-(F. DE E., P.O. 26 DE OCTUBRE DE 2011)
-
 La declaración de voluntad que exige el artículo 8, podrá hacerse también, llenando los requisitos establecidos en él, por el propietario de un terreno que quiera construir un edificio dividido en locales, y se considerará constituido el régimen de propiedad en condominio, desde que el terreno y el edificio por construir, se hipotequen total o parcialmente o se venda cualquiera de las divisiones proyectadas.
 
 ###### Artículo 14.
@@ -166,29 +164,31 @@ En los testimonios de las escrituras a que se refiere el artículo anterior, se 
 
 ###### Artículo 14 Bis.
 
-*ADICIONADO, P.O. 28 DE MARZO DE 2019*
-
 El Reglamento Interno del Condominio deberá contener las disposiciones que por las características específicas del condominio se consideren necesarias, refiriéndose, por lo menos, a lo siguiente:
 
-I. Los derechos, obligaciones y limitaciones de los condóminos referente a los bienes de uso común, especificando estos últimos, la limitación a que queda sujeto el ejercicio del derecho de usar tales bienes y los propios; así como las sanciones que procedan imponerse a los condóminos;
+I.- Los derechos, obligaciones y limitaciones de los condóminos referente a los bienes de uso común, especificando estos últimos, la limitación a que queda sujeto el ejercicio del derecho de usar tales bienes y los propios; así como las sanciones que procedan imponerse a los condóminos;
 
-II. El cobro de las cuotas del condominio, en caso de aprobarse, no podrán sufrir incrementos superiores al porcentaje establecido como inflación anual por la autoridad competente;
+II.- El cobro de las cuotas del condominio, en caso de aprobarse, no podrán sufrir incrementos superiores al porcentaje establecido como inflación anual por la autoridad competente;
 
-III. La periodicidad y el procedimiento del cobro de las cuotas;
+III.- La periodicidad y el procedimiento del cobro de las cuotas;
 
-IV. Las disposiciones necesarias que propicien la integración, organización, operación y desarrollo de los condóminos;
+IV.- Las disposiciones necesarias que propicien la integración, organización, operación y desarrollo de los condóminos;
 
-V. Las formas de convocar a las asambleas de condóminos y personas que las presidirán;
+*Nota aclaratoria del día 26/oct/2011.*
 
-VI. Los requisitos, forma de designación y facultades de la administración, en caso de aprobarse;
+*Artículo adicionado el 28/mar/2019.*
 
-VII. La facultad de la asamblea para remunerar, en su caso, a la administración;
+V.- Las formas de convocar a las asambleas de condóminos y personas que las presidirán;
 
-VIII. Casos en que proceda la remoción de la administración;
+VI.- Los requisitos, forma de designación y facultades de la administración, en caso de aprobarse;
 
-IX. El establecimiento de medidas provisionales en los casos de ausencia temporal del administrador; y
+VII.- La facultad de la asamblea para remunerar, en su caso, a la administración;
 
-X. Las bases para la modificación del reglamento interior conforme a lo establecido en la escritura constitutiva.
+VIII.- Casos en que proceda la remoción de la administración;
+
+IX.- El establecimiento de medidas provisionales en los casos de ausencia temporal del administrador; y
+
+X.- Las bases para la modificación del reglamento interior conforme a lo establecido en la escritura constitutiva.
 
 ###### Artículo 15.
 
@@ -198,7 +198,7 @@ Solamente por acuerdo unánime de los condóminos, se podrán modificar en escri
 
 Establecido el Régimen de Propiedad en Condominio, sólo se podrá extinguir por acuerdo unánime de los condóminos o en los casos previstos por el Capítulo Sexto de esta Ley.
 
-#### Capítulo TERCERO · DE LOS BIENES DE PROPIEDAD EXCLUSIVA Y DE LOS BIENES DE PROPIEDAD COMÚN
+#### CAPÍTULO TERCERO · DE LOS BIENES DE PROPIEDAD EXCLUSIVA Y DE LOS BIENES DE PROPIEDAD COMÚN
 
 ###### Artículo 17.
 
@@ -208,7 +208,7 @@ El derecho de copropiedad sobre los elementos comunes del inmueble es accesorio 
 
 ###### Artículo 18.
 
-El condómino tendrá derecho exclusivo sobre la unidad de propiedad exclusiva y sus accesorios, así como la (sic) condueño de los elementos y partes del edificio, terreno o predio que se consideren comunes del condominio.
+El condómino tendrá derecho exclusivo sobre la unidad de propiedad exclusiva y sus accesorios, así como el condueño de los elementos y partes del edificio, terreno o predio que se consideren comunes del condominio.
 
 Los condóminos y residentes del condominio usarán las unidades exclusivas de propiedad de acuerdo a lo contenido expresamente en la escritura constitutiva.
 
@@ -230,11 +230,13 @@ III. Usar y disfrutar en igualdad de circunstancias y en forma ordenada, las ár
 
 IV. Formar parte de la administración y de la mesa directiva del condominio;
 
-*REFORMADA, P.O. 8 DE DICIEMBRE DE 2020*
-
 V. Recibir bimestralmente de la administración, Comité de Administración, o de la mesa directiva, información respecto al estado que guardan los fondos de mantenimiento y administración y de reserva;
 
-VI. Acudir ante la Sindicatura a efecto de excusarse del pago de cuotas, cuando éstas no sean fijadas en asamblea por mayoría de los condóminos o se demuestre que resultan excesivas para el fin que se pretenden destinar; y
+VI. Acudir ante la Sindicatura a efecto de excusarse del pago de cuotas, cuando éstas no sean fijadas en asamblea por mayoría de los
+
+*Fracción reformada el 8/dic/2020.*
+
+condóminos o se demuestre que resultan excesivas para el fin que se pretenden destinar; y
 
 VII. Acudir a la Sindicatura a solicitar su intervención por violaciones a la presente Ley, o al reglamento interior, por autoridades o particulares.
 
@@ -306,13 +308,11 @@ Para la ejecución de obras en los bienes comunes e instalaciones generales, se 
 
 I. Las obras necesarias para mantener la seguridad, estabilidad y conservación del condominio y para el funcionamiento normal y eficaz de los servicios, así como las obras de carácter urgente, se efectuarán por la administración, bastando la comunicación a la mesa directiva, con cargo al presupuesto de gastos de mantenimiento y administración.
 
-Cuando el presupuesto resulte insuficiente o sea necesario efectuar obras no previstas, el administrador convocará a asamblea de condóminos a fin de que resuelvan lo conducente.
-
-Las reparaciones o reposiciones urgentes en los bienes comunes o instalaciones generales, podrán ser efectuadas por los condóminos a falta de administrador;
+Cuando el presupuesto resulte insuficiente o sea necesario efectuar obras no previstas, el administrador convocará a asamblea de condóminos a fin de que resuelvan lo conducente. Las reparaciones o reposiciones urgentes en los bienes comunes o instalaciones generales, podrán ser efectuadas por los condóminos a falta de administrador;
 
 II. Para realizar obras que se traduzcan en mejor aspecto o mayor comodidad, que no aumenten el valor del condominio u obras que sin ser necesarias si lo aumenten, se requerirá el voto aprobatorio de las dos terceras partes de los condóminos;
 
-III. Los condóminos podrá (sic) proceder a la reparación de los vicios de construcción en la proporción que cada uno represente sobre el valor total del condominio, quedando a salvo sus derechos sobre saneamiento en caso de evicción; y
+III. Los condóminos podrá proceder a la reparación de los vicios de construcción en la proporción que cada uno represente sobre el valor total del condominio, quedando a salvo sus derechos sobre saneamiento en caso de evicción; y
 
 IV. Para emprender obras distintas de las previstas en las fracciones anteriores, se requerirá el voto aprobatorio de la unanimidad de los condóminos.
 
@@ -340,7 +340,7 @@ Cada condómino tendrá los mismos derechos y usará su local o unidad de propie
 
 Los condóminos del último piso, o de los locales situados en él, costearán las obras de los techos en su parte interior; y los condóminos del piso bajo o primero o de los locales que formen parte de él, las obras que necesiten los suelos en la parte de su propiedad.
 
-#### Capítulo CUARTO · DE LA ADMINISTRACIÓN DE LOS CONDOMINIOS
+#### CAPÍTULO CUARTO · DE LA ADMINISTRACIÓN DE LOS CONDOMINIOS
 
 ###### Artículo 33.
 
@@ -350,27 +350,25 @@ I. Las generales se celebrarán por lo menos cada seis meses y tanto éstas como
 
 II. Cada condómino gozará de un voto por unidad de propiedad exclusiva del total del bien condominal;
 
-*REFORMADA, P.O. 2 DE OCTUBRE DE 2020*
-
 III. La votación será nominal y directa, la cual podrá delegarse a un representante que se acreditará mediante carta poder firmada por el mandante y dos testigos. En ningún caso una sola persona podrá representar a más de tres condóminos;
 
 IV. Las resoluciones de la Asamblea, se tomarán por mayoría simple de los condóminos, cuando a ésta asistan el 50% más uno de los condóminos o de sus representantes, en términos de la presente Ley, excepto en los casos en que la Ley y el reglamento interior establezcan una mayoría especial;
 
-*REFORMADA, P.O. 2 DE OCTUBRE DE 2020*
-
 V. De las sesiones se llevará un libro de actas que deberá contener al menos: lugar, fecha, hora de inicio y de cierre, orden del día, firmas de los participantes, lista de asistentes, acuerdos y desarrollo de la Asamblea; para su validez el acta deberá presentarse y registrarse ante la autoridad municipal competente en un término no mayor de diez días después de celebrada la Asamblea;
-
-*REFORMADA, P.O. 2 DE OCTUBRE DE 2020*
 
 VI. La convocatoria deberá realizarse con diez días de anticipación para el caso de asambleas generales, y cinco para las asambleas extraordinarias, debiendo incluirse en ella el lugar, día y hora de celebración, así como el orden del día;
 
-*REFORMADA, P.O. 2 DE OCTUBRE DE 2020*
+VII. Para declarar válida una asamblea celebrada en primera convocatoria, deberá contarse cuando menos con la asistencia de más del cincuenta por ciento de los condóminos o sus representantes en
 
-VII. Para declarar válida una asamblea celebrada en primera convocatoria, deberá contarse cuando menos con la asistencia de más del cincuenta por ciento de los condóminos o sus representantes en términos de la presente Ley, en caso de una segunda convocatoria se declarará válida con los asistentes;
+*Fracción reformada el 2/oct/2020.*
 
-*ADICIONADA, P.O. 2 DE OCTUBRE DE 2020*
+*Fracción reformada el 2/oct/2020.*
 
-VIII. Podrán convocar a Asamblea General de acuerdo a lo que establece esta Ley:
+*Fracción reformada el 2/oct/2020.*
+
+términos de la presente Ley, en caso de una segunda convocatoria se declarará válida con los asistentes;
+
+VIII.- Podrán convocar a Asamblea General de acuerdo a lo que establece esta Ley:
 
 a) El Administrador o Comité de Administración,
 
@@ -378,15 +376,9 @@ b) La Mesa Directiva,
 
 c) Cuando menos el 40% del total de los condóminos acreditando la convocatoria ante la Administración y la Mesa Directiva del Condominio;
 
-*ADICIONADA, P.O. 2 DE OCTUBRE DE 2020*
+IX.- Cuando por la importancia del o los asuntos a tratar en la Asamblea se considere necesario, se podrá solicitar la presencia de un Notario Público; y
 
-IX. Cuando por la importancia del o los asuntos a tratar en la Asamblea se considere necesario, se podrá solicitar la presencia de un Notario Público; y
-
-*ADICIONADA, P.O. 2 DE OCTUBRE DE 2020*
-
-X. Las reglas para la convocatoria, organización y desahogo de las Asambleas se sujetarán a lo previsto en esta Ley, la escritura constitutiva y su reglamento interior.
-
-*ADICIONADO [N. DE E. REPUBLICADO], P.O. 2 DE OCTUBRE DE 2020*
+X.- Las reglas para la convocatoria, organización y desahogo de las Asambleas se sujetarán a lo previsto en esta Ley, la escritura constitutiva y su reglamento interior.
 
 Las determinaciones y acuerdos tomados por la asamblea obligan a todos los condóminos, incluyendo a los ausentes y residentes.
 
@@ -399,6 +391,16 @@ I. Nombrar y remover al administrador o al comité de administración en los té
 II. Establecer las responsabilidades del administrador o del comité de administración y las que corran a cargo de los condóminos, por actos de aquél, ejecutados con motivo del desempeño de su cargo;
 
 III. Resolver, en su caso, sobre el tipo y monto de la garantía que deba otorgar el administrador respecto al desempeño de su función y al manejo de los fondos bajo su cuidado, para el mantenimiento, administración y reserva para la reposición de implementos;
+
+*Fracción reformada el 2/oct/2020.*
+
+*Fracción adicionada el 2/oct/2020.*
+
+*Fracción adicionada el 2/oct/2020.*
+
+*Fracción adicionada el 2/oct/2020.*
+
+*Párrafo adicionada el 2/oct/2020.*
 
 IV. Revisar y, en su caso, aprobar el estado de cuenta anual que presente el administrador o el comité de administración, pudiendo ser en otro plazo, previo acuerdo;
 
@@ -420,13 +422,13 @@ XI. Nombrar y remover un representante por manzana, lote, cerrada, privada, clau
 
 Los condominios serán administrados por un Comité de Administración o por un administrador que designará la Asamblea General, por el tiempo que ésta determine, salvo cuando la designación recaiga en un condómino, en cuyo caso durará en el cargo de uno a tres años, según lo disponga la asamblea.
 
-En el caso de que se opte por un administrador, éste podrá ser o no alguno de los condóminos. Si lo es, quedará exceptuado por acuerdo de la asamblea de otorgar la garantía a que se refiere la fracción III del artículo 34. Si la administración recae en un comité, éste tomará sus resoluciones por acuerdo de por lo menos las dos terceras partes de sus miembros, en caso de desacuerdo, someterá el asunto a la asamblea.
+En el caso de que se opte por un administrador, éste podrá ser o no alguno de los condóminos. Si lo es, quedará exceptuado por acuerdo de la asamblea de otorgar la garantía a que se refiere la fracción III del
+
+artículo 34. Si la administración recae en un comité, éste tomará sus resoluciones por acuerdo de por lo menos las dos terceras partes de sus miembros, en caso de desacuerdo, someterá el asunto a la asamblea.
 
 El comité de administración o el administrador designará a la persona a cuyo cargo estará la ejecución material de los actos de administración.
 
-Cuando el pago de las cuotas o aportaciones se divida en mensualidades, éstas habrán de cubrirse por adelantado. El monto de los fondos se integrará en proporción al valor de cada unidad de propiedad exclusiva, según lo establecido en la escritura constitutiva.
-
-Las primeras aportaciones para la constitución de ambos fondos, serán determinadas en la escritura constitutiva. El fondo de reserva en tanto no se use deberá invertirse en valores de renta fija redimibles a la vista. El fondo destinado al mantenimiento y administración será bastante para contar anticipadamente con el numerario que cubra los gastos de tres meses.
+Cuando el pago de las cuotas o aportaciones se divida en mensualidades, éstas habrán de cubrirse por adelantado. El monto de los fondos se integrará en proporción al valor de cada unidad de propiedad exclusiva, según lo establecido en la escritura constitutiva. Las primeras aportaciones para la constitución de ambos fondos, serán determinadas en la escritura constitutiva. El fondo de reserva en tanto no se use deberá invertirse en valores de renta fija redimibles a la vista. El fondo destinado al mantenimiento y administración será bastante para contar anticipadamente con el numerario que cubra los gastos de tres meses.
 
 Las decisiones respecto a asuntos de convivencia cotidiana, serán facultad de la asamblea, incluyendo las modificaciones a la propiedad en condominio, excluyendo los cambios de uso del suelo, de densidad e intensidad de su aprovechamiento y de altura máxima permitida.
 
@@ -445,8 +447,6 @@ IV. Recabar y conservar los libros y la documentación relacionada con el condom
 V. Ejecutar los acuerdos de la asamblea de condóminos, salvo los casos en que la ejecución se encomiende a otra persona;
 
 VI. Efectuar los gastos de mantenimiento y administración del condominio, con cargo al fondo correspondiente, en los términos del reglamento interior;
-
-*REFORMADA, P.O. 8 DE DICIEMBRE DE 2020*
 
 VII. Recaudar las aportaciones de los condóminos para los fondos de mantenimiento y administración y reserva, debiendo otorgar el recibo correspondiente y entregar obligatoriamente a cada condómino bimestralmente el estado de cuenta del condominio;
 
@@ -468,15 +468,19 @@ I. Verificar que el administrador o comité de administración cumpla los acuerd
 
 II. Determinar lo procedente en caso de incumplimiento por parte del administrador o Comité de Administración;
 
-*REFORMADA, P.O. 8 DE DICIEMBRE DE 2020*
-
 III. Verificar los estados de cuenta bimestrales que debe rendir el administrador o Comité de Administración ante la asamblea y, en su caso, dar cuenta a ésta de las observaciones encontradas;
 
 IV. Coadyuvar con el administrador o Comité de Administración a fomentar entre los condóminos el respeto y conservación de las áreas comunes, así como el cumplimiento de las obligaciones económicas y aportaciones que fije la asamblea; y
 
-V. A través de su secretario, llevar un libro de actas en el que constarán los acuerdos tomados en las asambleas, que tendrá a la vista de los condóminos y de los acreedores registrados en el mismo, debiendo informarles por escrito a cada uno de los condóminos, las resoluciones que adopte la asamblea.
+V. A través de su secretario, llevar un libro de actas en el que constarán los acuerdos tomados en las asambleas, que tendrá a la vista de los condóminos y de los acreedores registrados en el mismo,
 
-#### Capítulo QUINTO · DE LOS GASTOS, GRAVAMENES Y CONTRIBUCIONES
+*Fracción reformada el 8/dic/2020.*
+
+*Fracción reformada el 8/dic/2020.*
+
+debiendo informarles por escrito a cada uno de los condóminos, las resoluciones que adopte la asamblea.
+
+#### CAPÍTULO QUINTO · DE LOS GASTOS, GRAVAMENES Y CONTRIBUCIONES
 
 ###### Artículo 38.
 
@@ -488,9 +492,7 @@ Cuando un condominio conste de diferentes partes y comprenda diversas áreas de 
 
 ###### Artículo 40.
 
-Las cuotas para gastos comunes que los condóminos no cubran puntualmente, causarán intereses moratorios al tipo legal o al que fije el reglamento interior, pudiendo hacerse efectivo a través del administrador o Comité de Administración por acuerdo de la asamblea o en su caso, por la Sindicatura, siempre que la promoción sea suscrita por el administrador o por el presidente de la mesa directiva, acompañada de los recibos pendientes de pago, así como copia del acta de asamblea en que se hayan determinado las cuotas.
-
-Las cuotas o aportaciones fijadas por la asamblea, constituyen obligaciones de carácter civil, por lo tanto, podrán ser exigibles por la vía judicial correspondiente.
+Las cuotas para gastos comunes que los condóminos no cubran puntualmente, causarán intereses moratorios al tipo legal o al que fije el reglamento interior, pudiendo hacerse efectivo a través del administrador o Comité de Administración por acuerdo de la asamblea o en su caso, por la Sindicatura, siempre que la promoción sea suscrita por el administrador o por el presidente de la mesa directiva, acompañada de los recibos pendientes de pago, así como copia del acta de asamblea en que se hayan determinado las cuotas. Las cuotas o aportaciones fijadas por la asamblea, constituyen obligaciones de carácter civil, por lo tanto, podrán ser exigibles por la vía judicial correspondiente.
 
 Se podrá solicitar el embargo precautorio de bienes para asegurar el pago de las obligaciones respectivas, en términos de la legislación civil aplicable.
 
@@ -504,7 +506,7 @@ Cada uno de los condóminos responderá sólo del gravamen fiscal que correspond
 
 Si quien incumple con las obligaciones fuese un residente, el administrador notificará dicha situación al propietario y si después de transcurridos quince días contados a partir de la fecha de notificación no obtuviere una respuesta, el administrador demandará a ambos en los términos establecidos en la presente Ley.
 
-#### Capítulo SEXTO · DESTRUCCIÓN, RUINA Y RECONSTRUCCIÓN DE LOS BIENES EN CONDOMINIO
+#### CAPÍTULO SEXTO · DESTRUCCIÓN, RUINA Y RECONSTRUCCIÓN DE LOS BIENES EN CONDOMINIO
 
 ###### Artículo 43.
 
@@ -518,7 +520,7 @@ En los casos a que se refieren los párrafos anteriores, si el acuerdo es por la
 
 En caso de ruina del condominio, la mayoría del total de los condóminos podrá acordar, previo dictamen de las autoridades competentes, la reconstrucción o la demolición y división de los bienes comunes, o en su caso la venta, observando las prevenciones del artículo anterior.
 
-#### Capítulo SÉPTIMO · DE LAS AUTORIDADES
+#### CAPÍTULO SÉPTIMO · DE LAS AUTORIDADES
 
 ###### Artículo 45.
 
@@ -538,43 +540,43 @@ Los Ayuntamientos por conducto de las dependencias competentes, realizarán camp
 
 El Síndico Municipal, será competente para conocer de los procedimientos arbitrales para resolver controversias en materia de propiedad en condominio.
 
-#### Capítulo OCTAVO · DE LAS CONTROVERSIAS
+#### CAPÍTULO OCTAVO · DE LAS CONTROVERSIAS
 
-##### Sección PRIMERA · DE LAS SANCIONES
+##### SECCIÓN PRIMERA · DE LAS SANCIONES
 
 ###### Artículo 49.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE DICIEMBRE DE 2020*
-
 Los condóminos, residentes, administradores o Comité de Administración, que incumplan con las obligaciones que les son impuestas por la presente Ley, serán sancionados en los casos siguientes:
 
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2017*
-
-l.- Del equivalente a la cantidad de una a diez veces el valor diario de la Unidad-de Medida y Actualización, así como a cubrir el costo que se genere por la reparación o restablecimiento de los bienes, servicios o áreas de uso común cuando se hubiesen dañado por un mal uso o negligencia;
-
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2017*
+I. Del equivalente a la cantidad de una a diez veces el valor diario de la Unidad de Medida y Actualización, así como a cubrir el costo que se genere por la reparación o restablecimiento de los bienes, servicios o áreas de uso común cuando se hubiesen dañado por un mal uso o negligencia;
 
 II. Del equivalente a la cantidad de diez a veinte veces el valor diario de la Unidad de Medida y Actualización, más el pago de intereses moratorios en los términos que establezca el reglamento interior y la restricción del derecho de voto en las asambleas, cuando no cumplan en el plazo establecido con las cuotas fijadas por la asamblea, relativa a los fondos de mantenimiento y administración y de reserva;
 
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2017*
-
 III. Del equivalente a la cantidad de quince a treinta veces el valor diario de la Unidad de Medida y Actualización, cuando incumplan con las prohibiciones señaladas en las fracciones II, III, IV y V del artículo 24 de esta Ley;
-
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2017*
 
 IV. Del equivalente a la cantidad de veinte a treinta veces el valor diario de la Unidad de Medida y Actualización, por la inobservancia de lo establecido en las fracciones X y XI del artículo 24 de esta Ley;
 
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2017*
+V. Del equivalente a la cantidad de veinte a cuarenta veces el valor diario de la Unidad de Medida y Actualización, independientemente de la demolición de las obras realizadas, cuando contravengan lo
 
-V. Del equivalente a la cantidad de veinte a cuarenta veces el valor diario de la Unidad de Medida y Actualización, independientemente de la demolición de las obras realizadas, cuando contravengan lo dispuesto en las fracciones VI y VII del artículo 24 y el 26 de la presente Ley; y
+Acápite reformado 8/dic/2020.
 
-*REFORMADA, P.O. 8 DE DICIEMBRE DE 2020*
+*Fracción reformada el día 29/dic/2017.*
+
+*Fracción reformada el día 29/dic/2017.*
+
+*Fracción reformada el día 29/dic/2017.*
+
+*Fracción reformada el día 29/dic/2017.*
+
+dispuesto en las fracciones VI y VII del artículo 24 y el 26 de la presente Ley; y
 
 VI. Del equivalente a la cantidad de cincuenta a ciento cincuenta veces el valor diario de la Unidad de Medida y Actualización, cuando se transgreda lo estipulado en las fracciones I, VIII y IX del artículo 24 y la fracción VII del artículo 36 de la presente Ley.
 
 ###### Artículo 50.
 
-Las sanciones señaladas en el artículo que antecede, serán substanciadas por el Síndico Municipal, las cuales por la vía administrativa correspondiente las harán valer a favor de la hacienda pública municipal. Las sanciones establecidas en la presente Ley se aplicarán independientemente de las que se impongan por la violación de otras disposiciones aplicables.
+Las sanciones señaladas en el artículo que antecede, serán substanciadas por el Síndico Municipal, las cuales por la vía administrativa correspondiente las harán valer a favor de la hacienda pública municipal.
+
+Las sanciones establecidas en la presente Ley se aplicarán independientemente de las que se impongan por la violación de otras disposiciones aplicables.
 
 El administrador, condómino o cualquier poseedor podrá solicitar la intervención del Síndico Municipal para que éste pueda adoptar el procedimiento de verificación e inspección a fin de emitir sus resoluciones en términos de la Ley Orgánica Municipal y del reglamento de esta Ley que al efecto emitan los Municipios.
 
@@ -586,9 +588,13 @@ En contra de las resoluciones implementadas por el Síndico Municipal, los afect
 
 ###### Artículo 52.
 
-Las controversias que se susciten con motivo del incumplimiento de las obligaciones por parte de los condóminos, de los administradores o del Comité de Administración, Mesa Directiva; o por violaciones al reglamento interior o al Acta Constitutiva del condominio, serán resueltas a través del procedimiento de arbitraje, en los términos de la presente Ley.
+Las controversias que se susciten con motivo del incumplimiento de las obligaciones por parte de los condóminos, de los administradores o del Comité de Administración, Mesa Directiva, o por violaciones al reglamento interior o al Acta Constitutiva del condominio, serán resueltas a través del procedimiento de arbitraje, en los términos de la presente Ley.
 
-##### Sección SEGUNDA · DEL PROCEDIMIENTO DE ARBITRAJE
+*Fracción reformada el día 29/dic/2017.*
+
+*Fracción reformada el día 29/dic/2017 y el 8/dic/2020.*
+
+##### SECCIÓN SEGUNDA · DEL PROCEDIMIENTO DE ARBITRAJE
 
 ###### Artículo 53.
 
@@ -634,7 +640,7 @@ IV. Convenio celebrado vía mediación judicial.
 
 Terminada la instrucción del procedimiento, la unidad encargada dictará el laudo que resuelva la controversia. En caso de que alguna de las partes o ambas consideren que el laudo no es claro en alguno de sus contenidos, podrán solicitar, dentro de los tres días siguientes a la notificación, se aclare o corrija. La interpretación que se emita formará parte del laudo.
 
-##### Sección TERCERA · DE LA MEDIACIÓN Y CONCILIACIÓN
+##### SECCIÓN TERCERA · DE LA MEDIACIÓN Y CONCILIACIÓN
 
 ###### Artículo 61.
 
@@ -648,7 +654,7 @@ La mediación o conciliación tienen el carácter de voluntarias y suspenden el 
 
 Los convenios suscritos en vía de mediación o conciliación, gozarán de las características que la misma ley les envista.
 
-#### Capítulo NOVENO · DE LA CULTURA CONDOMINAL
+#### CAPÍTULO NOVENO · DE LA CULTURA CONDOMINAL
 
 ###### Artículo 64.
 
@@ -664,86 +670,70 @@ El Ayuntamiento coadyuvará y asesorará en la creación y funcionamiento de aso
 
 ## TRANSITORIOS
 
-**Artículo PRIMERO.**
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY QUE REGULA EL RÉGIMEN DE PROPIEDAD EN CONDOMINIO PARA EL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el miércoles 10 de agosto de 2011, Número 5, Segunda Sección, Tomo CDXXXVI).**
 
-La presente Ley entrará en vigor a los ciento ochenta días hábiles de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO PRIMERO.- La presente Ley entrará en vigor a los ciento ochenta días hábiles de su publicación en el Periódico Oficial del Estado.
 
-**Artículo SEGUNDO.**
+ARTÍCULO SEGUNDO.- Se derogan todas las disposiciones que se opongan a la presente Ley.
 
-Se derogan todas las disposiciones que se opongan a la presente Ley.
+ARTÍCULO TERCERO.- Los regímenes de propiedad en condominio existentes en el Estado de Puebla, a la fecha de la publicación de la presente, contarán con un plazo de seis meses para constituirse en asamblea para elegir administradores, así como para aprobar en su caso, su respectivo reglamento interior.
 
-**Artículo TERCERO.**
-
-Los regímenes de propiedad en condominio existentes en el Estado de Puebla, a la fecha de la publicación de la presente, contarán con un plazo de seis meses para constituirse en asamblea para elegir administradores, así como para aprobar en su caso, su respectivo reglamento interior.
-
-**Artículo CUARTO.**
-
-Los Ayuntamientos contarán con ciento ochenta días hábiles a partir de la publicación de la presente Ley para emitir su Reglamento.
+ARTÍCULO CUARTO.- Los Ayuntamientos contarán con ciento ochenta días hábiles a partir de la publicación de la presente Ley para emitir su Reglamento.
 
 Los Ayuntamientos realizarán las previsiones presupuestarias y administrativas conducentes en términos de esta Ley.
 
-EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Heroica Ciudad de Puebla de Zaragoza, a los veintidós días del mes de julio de dos mil once.- Diputado Presidente.- ELÍAS ABAID KURI.- Rúbrica.- Diputado Vicepresidente.- HÉCTOR EDUARDO ALONSO GRANADOS.- Rúbrica.- Diputada Secretaria.- MYRIAM GALINDO PETRIZ.- Rúbrica.- Diputada Secretaria.- ELVIA SUÁREZ RAMÍREZ.- Rúbrica.
+EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Heroica Ciudad de Puebla de Zaragoza, a los veintidós días del mes de julio de dos mil once.- Diputado Presidente.- ELÍAS ABAID KURI.- Rúbrica.- Diputado Vicepresidente.- HÉCTOR EDUARDO ALONSO GRANADOS.- Rúbrica.- Diputada Secretaria.- MYRIAM GALINDO PETRIZ.-Rúbrica.- Diputada Secretaria.- ELVIA SUÁREZ RAMÍREZ.- Rúbrica.
 
-Por lo tanto mando se imprima, publique y circule para sus efectos.- Dado en el Palacio del Poder Ejecutivo, en la Heroica Puebla de Zaragoza, a los dos días del mes de agosto de dos mil once.- El Gobernador Constitucional de Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. FERNANDO LUIS MANZANILLA PRIETO.- Rúbrica.
+Por lo tanto mando se imprima, publique y circule para sus efectos.- Dado en el Palacio del Poder ejecutivo, en la heroica Puebla de Zaragoza, a los dos días del mes de agosto de dos mil once.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. FERNANDO LUIS MANZANILLA PRIETO.- Rúbrica.
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).**
 
-P.O. 29 DE DICIEMBRE DE 2017.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO DEL HONORABLE CONGRESO DEL ESTADO, POR EL QUE REFORMA Y DEROGA DISTINTAS DISPOSICIONES DE DIVERSOS ORDENAMIENTOS, EN MATERIA DE DESINDEXACIÓN DEL SALARIO MÍNIMO".]*
+SEGUNDO. Se derogan todas aquellas disposiciones que contravengan lo dispuesto por el presente Decreto.
 
-**Transitorio PRIMERO.**
+EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los quince días del mes de diciembre de dos mil diecisiete. Diputado Presidente. CUPERTINO ALEJO DOMÍNGUEZ. Rúbrica. Diputada Vicepresidenta. CAROLINA BEAUREGARD MARTÍNEZ. Rúbrica. Diputado Secretario. FRANCISCO JAVIER JIMÉNEZ HUERTA. Rúbrica. Diputado Secretario. CARLOS IGNACIO MIER BAÑUELOS. Rúbrica.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los quince días del mes de diciembre de dos mil diecisiete. El Gobernador Constitucional del Estado. C. JOSÉ ANTONIO GALI FAYAD. Rúbrica. El Secretario General de Gobierno.
 
-**Transitorio SEGUNDO.**
+C. DIÓDORO HUMBERTO CARRASCO ALTAMIRANO. Rúbrica. El Encargado de Despacho de la Secretaría de Finanzas y Administración. C. ENRIQUE ROBLEDO RUBIO. Rúbrica. El Secretario de Competitividad, Trabajo y Desarrollo Económico. C. MICHEL CHAÍN CARRILLO. Rúbrica. El Secretario de Desarrollo Rural, Sustentabilidad y Ordenamiento Territorial. C. RODRIGO RIESTRA PIÑA. Rúbrica. El Secretario de Desarrollo Social. C. GERARDO ISLAS MALDONADO. Rúbrica. La Secretaria de Infraestructura, Movilidad y Transportes. C. MARTHA VÉLEZ XAXALPA. Rúbrica.
 
-Se derogan todas aquellas disposiciones que contravengan lo dispuesto por el presente Decreto.
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones VII y VIII del artículo 8, y adiciona la fracción IX al artículo 8, y el artículo 14 Bis, todos de la Ley que Regula el Régimen de Propiedad en Condominio para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 28 de marzo de 2019, Número 19, Cuarta Sección, Tomo DXXVII).**
 
-P.O. 28 DE MARZO DE 2019.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO DEL HONORABLE CONGRESO DEL ESTADO, POR EL QUE REFORMA LAS FRACCIONES VII Y VIII DEL ARTÍCULO 8, Y ADICIONA LA FRACCIÓN IX AL ARTÍCULO 8, Y EL ARTÍCULO 14 BIS, TODOS DE LA LEY QUE REGULA EL RÉGIMEN DE PROPIEDAD EN CONDOMINIO PARA EL ESTADO DE PUEBLA”.]*
+SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio PRIMERO.**
+EL GOBERNADOR INTERINO hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los cuatro días del mes de marzo de dos mil diecinueve. Diputado Presidente. HÉCTOR EDUARDO ALONSO GRANADOS. Rúbrica. Diputada Vicepresidenta. NORA YESSICA MERINO ESCAMILLA. Rúbrica. Diputada Secretaria. JOSEFINA GARCÍA HERNÁNDEZ. Rúbrica. Diputada Secretaria. MARÍA DEL CARMEN CABRERA CAMACHO. Rúbrica.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los once días del mes de marzo de dos mil diecinueve. El Gobernador Interino del Estado Libre y Soberano de Puebla. C. GUILLERMO PACHECO PULIDO. Rúbrica. El Secretario General de Gobierno. C. FERNANDO LUIS MANZANILLA PRIETO. Rúbrica.
 
-**Transitorio SEGUNDO.**
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones III, V, VI y VII del artículo 33 y adiciona las fracciones VIII, IX, X y un último párrafo al 33 de la Ley que Regula el Régimen de Propiedad en Condominio para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 2 de octubre de 2020, Número 2, Vigésima Octava Sección, Tomo DXLVI).**
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-P.O. 2 DE OCTUBRE DE 2020.
+SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO DEL HONORABLE CONGRESO DEL ESTADO, POR EL QUE REFORMA LAS FRACCIONES III, V, VI Y VII DEL ARTÍCULO 33 Y ADICIONA LAS FRACCIONES VIII, IX, X Y UN ÚLTIMO PÁRRAFO AL 33 DE LA LEY QUE REGULA EL RÉGIMEN DE PROPIEDAD EN CONDOMINIO PARA EL ESTADO DE PUEBLA".]*
+EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintiocho días del mes de septiembre de dos mil veinte. Diputada Presidenta. NORA YESSICA MERINO ESCAMILLA. Rúbrica. Diputado Vicepresidente. RAYMUNDO ATANACIO LUNA. Rúbrica. Diputada Secretaria. NANCY JIMÉNEZ MORALES. Rúbrica. Diputada Secretaria. LILIANA LUNA AGUIRRE. Rúbrica.
 
-**Transitorio PRIMERO.**
+Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, el primer día del mes de octubre de dos mil veinte. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. El Secretario de Gobernación. CIUDADANO DAVID MÉNDEZ MÁRQUEZ. Rúbrica.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción V del artículo 20, la VII del 36, la III del 37, el acápite y la fracción VI del 49, de la Ley que Regula el Régimen de Propiedad en Condominio para el Estado de Puebla, publicado en el Periódico Oficial del Estado, el martes 8 de diciembre de 2020, Número 6, Tercera Sección, Tomo DXLVIII).**
 
-**Transitorio SEGUNDO.**
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-P.O. 8 DE DICIEMBRE DE 2020.
+EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro veces Heroica Puebla de Zaragoza, a los diez días del mes de noviembre de dos mil veinte. Diputada Presidenta. NORA YESSICA MERINO ESCAMILLA. Rúbrica. Diputado Vicepresidente. NIBARDO HERNÁNDEZ SÁNCHEZ. Rúbrica. Diputado Vicepresidente. RAYMUNDO ATANACIO LUNA. Rúbrica. Diputada Secretaria. LILIANA LUNA AGUIRRE. Diputada Secretaria. NANCY JIMÉNEZ MORALES. Rúbrica.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO DEL HONORABLE CONGRESO DEL ESTADO, POR EL QUE REFORMA LA FRACCIÓN V DEL ARTÍCULO 20, LA VII DEL 36, LA III DEL 37, EL ACÁPITE Y LA FRACCIÓN VI DEL 49, DE LA LEY QUE REGULA EL RÉGIMEN DE PROPIEDAD EN CONDOMINIO PARA EL ESTADO DE PUEBLA”.]*
+Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla; artículo 26 segundo párrafo de la Ley Orgánica de la Administración Pública del Estado, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los trece días del mes de noviembre de dos mil veinte. El Secretario de Gobernación. CIUDADANO DAVID MÉNDEZ MÁRQUEZ. Rúbrica.
 
-**Transitorio PRIMERO.**
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones VIII y IX, y adiciona la fracción X al artículo 8 de la Ley que Regula el Régimen de Propiedad en Condominio para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 7 de enero de 2021, Número 4, Segunda Sección, Tomo DXLIX).**
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio SEGUNDO.**
+SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los diez días del mes de diciembre de dos mil veinte. Diputada Presidenta. NORA YESSICA MERINO ESCAMILLA. Rúbrica. Diputado Vicepresidente. NIBARDO HERNÁNDEZ SÁNCHEZ. Rúbrica. Diputado Vicepresidente. RAYMUNDO ATANACIO LUNA. Rúbrica. Diputada Secretaria. NANCY JIMÉNEZ MORALES. Rúbrica. Diputada Secretaria. LILIANA LUNA AGUIRRE.
 
-P.O. 7 DE ENERO DE 2021.
-
-*[N. DE E. TRANSITORIOS DEL "DECRETO DEL HONORABLE CONGRESO DEL ESTADO, POR EL QUE REFORMA LAS FRACCIONES VIII Y IX, Y ADICIONA LA FRACCIÓN X AL ARTÍCULO 8 DE LA LEY QUE REGULA EL RÉGIMEN DE PROPIEDAD EN CONDOMINIO PARA EL ESTADO DE PUEBLA".]*
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
-
-**Transitorio SEGUNDO.**
-
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla; artículo 26 segundo párrafo de la Ley Orgánica de la Administración Pública del Estado, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los dieciséis días del mes de diciembre de dos mil veinte. El Secretario de Gobernación. CIUDADANO DAVID MÉNDEZ MÁRQUEZ. Rúbrica. El Secretario de Salud. CIUDADANO JOSÉ ANTONIO MARTÍNEZ GARCÍA. Rúbrica.

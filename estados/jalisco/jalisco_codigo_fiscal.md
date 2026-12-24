@@ -7,18 +7,18 @@ jurisdiction: Jalisco
 published: '1997-12-16'
 last_reform: '2026-05-14'
 articles: 227
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=12023&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-10-13'
+source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/C%C3%B3digos/C%C3%B3digo%20Fiscal%20del%20Estado%20de%20Jalisco-220726.doc
+publisher: H. Congreso del Estado de Jalisco
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Código Fiscal del Estado de Jalisco
 
-### Título PRIMERO · LA LEGISLACION FISCAL DEL ESTADO
+### TITULO PRIMERO · LA LEGISLACIÓN FISCAL DEL ESTADO
 
-#### Capítulo I · De la Legislación Fiscal
+#### CAPITULO I · De la Legislación Fiscal
 
 ###### Artículo 1.
 
@@ -26,15 +26,13 @@ Legislación fiscal, es el conjunto de leyes que norman la Hacienda Pública Est
 
 ###### Artículo 2.
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
-
 Son leyes fiscales del Estado de Jalisco:
 
 I. La Ley de Hacienda del Estado de Jalisco;
 
-II. La Ley de Ingresos del Estado de Jalisco que para cada Ejercicio Fiscal apruebe el Congreso del Estado:
+II. La Ley de Ingresos del Estado de Jalisco que para cada Ejercicio Fiscal apruebe el Congreso del Estado;
 
-III El presente Código;
+III. El presente Código;
 
 IV. Ley de Coordinación Fiscal del Estado de Jalisco con sus Municipios;
 
@@ -44,15 +42,15 @@ VI. El Presupuesto anual de Egresos del Estado que para cada Ejercicio Fiscal ap
 
 VII. Ley de Deuda Pública y Disciplina Financiera del Estado de Jalisco y sus Municipios;
 
-VII. Ley de Catastro Municipal del Estado de Jalisco;
+VIII. Ley de Catastro Municipal del Estado de Jalisco;
 
 IX. Ley del Servicio Estatal Tributario de Jalisco; y
 
 X. Las demás leyes estatales de carácter hacendario.
 
-La aplicación de las disposiciones a que se refiere este artículo, le corresponder' al Titular del Poder Ejecutivo del Estado. a la Secretaría de la Hacienda Pública y al Servicio Estatal Tributario de Jalisco en el ámbito de sus competencias acorde a sus Reglamentos Internos, así como a las demás autoridades administrativas que prevengan las leyes.
+La aplicación de las disposiciones a que se refiere este artículo, le corresponder (sic)· al Titular del Poder Ejecutivo del Estado, a la Secretaría de la Hacienda Pública y al Servicio Estatal Tributario de Jalisco en el ámbito de sus competencias acorde a sus Reglamentos Internos, así como a las demás autoridades administrativas que prevengan (sic) las leyes.
 
-#### Capítulo II · De la Hacienda Pública
+#### CAPITULO II · De la Hacienda Pública
 
 ###### Artículo 3.
 
@@ -86,29 +84,21 @@ IV. Aprovechamientos.- Los recargos, las multas y los demás ingresos de Derecho
 
 V. Participaciones.- Las cantidades que el Estado de Jalisco, tiene derecho a percibir de los ingresos federales, conforme a las leyes respectivas y a los convenios de coordinación que se hayan suscrito o se suscriban para tales efectos.
 
-#### Capítulo III · Disposiciones Generales
+#### CAPITULO III · Disposiciones Generales
 
 ###### Artículo 8.
 
 Ningún ingreso podrá recaudarse si no está previsto en la Ley de Ingresos del Estado de Jalisco, que para el Ejercicio Fiscal respectivo apruebe el Congreso del Estado.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 5 DE JULIO DE 2008*
+Asimismo, deberá contemplar la obligación únicamente a los servidores públicos que ejerzan o controlen fondos públicos, de otorgar caución a favor de la entidad a la que laboren, las cuales no podrán ser liberadas en tanto no sea aprobada la cuenta pública o no exista liberación de responsabilidad por parte de la Auditoría Superior.
 
-Asimismo, deberá contemplar la obligación únicamente a los servidores públicos que ejerzan o controlen fondos públicos, de otorgar caución a favor de la entidad a la que laboren, las cuales no podrán ser liberadas en tanto no sea aprobada la cuenta pública o no exista liberación de responsabilidad por parte de la Auditoria Superior.
-
-*REFORMADO, P.O. 5 DE JULIO DE 2008*
-
-Si por cualquier circunstancia el Congreso del Estado, no aprobara la Ley de Ingresos respectiva, se tendrá como ley de ingresos aprobada para ese determinado ejercicio fiscal, la ley de ingresos que se hubiere aprobado para el ejercicio fiscal inmediato anterior.
+Si por cualquier circunstancia el Congreso del Estado, no aprobara la Ley de Ingresos respectiva, se tendrá como ley de ingresos aprobada para ese determinad (sic) ejercicio fiscal, la ley de ingresos que se hubiere aprobado para el ejercicio fiscal inmediato anterior.
 
 ###### Artículo 9.
-
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
 
 Corresponde a la persona titular del Gobierno del Estado, la aplicación administrativa de las leyes u ordenamientos de carácter fiscal por conducto de la Secretaría de la Hacienda Pública a través de su órgano desconcentrado el Servicio Estatal Tributario de Jalisco, el que, con el objeto de simplificar las obligaciones de los contribuyentes, de facilitar la recaudación de los ingresos y de hacer más efectivos y prácticos los sistemas de control fiscal, podrá dictar acuerdos de carácter administrativo necesarios para modificar o adicionar el control, forma de pago y procedimiento, sin variar en ninguna forma las relativas al sujeto, objeto, cuota, tasa o tarifa del gravamen, ni las infracciones, multas o sanciones.
 
 ###### Artículo 10.
-
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
 
 El Servicio Estatal Tributario de Jalisco, o en su caso la Secretaría de la Hacienda Pública, en el ámbito de sus competencias acorde a sus Reglamentos Internos, podrán encomendar la recepción de pago de los ingresos a otros organismos públicos, a instituciones de crédito o a organizaciones privadas autorizadas para tal efecto.
 
@@ -146,11 +136,7 @@ II. Que la vigencia y exigibilidad por cantidad líquida del derecho del crédit
 
 ###### Artículo 17.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 1 DE FEBRERO DE 2019*
-
 Las obligaciones y los créditos fiscales a que este Código se refiere, podrán garantizarse en algunas de las formas siguientes:
-
-*REFORMADA, P.O. 1 DE FEBRERO DE 2019*
 
 I. Depósito en efectivo, en la Secretaría de la Hacienda Pública;
 
@@ -165,8 +151,6 @@ V. Por obligación solidaria asumida por tercero que compruebe su solvencia econ
 La garantía deberá comprender, además de los gastos de ejecución, las contribuciones adeudadas actualizadas, todos los conceptos que incluyan los accesorios causados, así como los que se causen en los tres meses inmediatos siguientes a su otorgamiento. Al terminar este período y en tanto no se pague el crédito, deberá actualizarse su importe cada año y ampliarse la garantía para que cubra el crédito actualizado y el importe de los recargos, incluso los correspondientes a los tres meses inmediatos siguientes.
 
 ###### Artículo 18.
-
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
 
 El Servicio Estatal Tributario de Jalisco, dictará las reglas sobre los requisitos que deban reunir las garantías; vigilará que sean suficientes tanto en el momento de su aceptación como con posterioridad y si no lo fueren, exigirá su ampliación o procederá al embargo de otros bienes.
 
@@ -194,13 +178,13 @@ Los actos y resoluciones de las autoridades fiscales se presumirán legales. Sin
 
 El personal oficial que intervenga en los diversos trámites relativos a la aplicación de las disposiciones fiscales, estará obligado a guardar absoluta reserva en lo concerniente a las declaraciones y datos suministrados por los contribuyentes o por terceros con ellos relacionados. Dicha reserva no comprenderá los casos que señalen las leyes fiscales y aquellos en que deban suministrarse datos a los servidores públicos encargados de la administración y de la defensa de los intereses fiscales del Estado, a las autoridades judiciales en procesos del orden penal o a los tribunales competentes que conozcan de pensiones alimenticias.
 
-### Título SEGUNDO · DE LAS AUTORIDADES FISCALES, SUS FACULTADES Y COMPETENCIAS
+### TITULO SEGUNDO · DE LAS AUTORIDADES FISCALES, SUS
 
-#### Capítulo UNICO · De las Autoridades Fiscales
+FACULTADES Y COMPETENCIAS
+
+#### CAPITULO ÚNICO · De las Autoridades Fiscales
 
 ###### Artículo 22.
-
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
 
 Son autoridades fiscales del Estado, las siguientes:
 
@@ -262,9 +246,7 @@ Las personas titulares de la Secretaría de Administración y de la Dirección G
 
 ###### Artículo 23.
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
-
-Las autoridades fiscales del Estado, para el cumplimiento de sus funciones y el ejercicio de sus facultades, podrán delegarlas, siempre que no contravengan las disposiciones establecidas por este Código, por la Ley Orgánica del Poder Ejecutivo, el Reglamento Interno de la Secretaría de la Hacienda Pública. y por el Reglamento Interno del Servicio Estatal Tributario de Jalisco; así como por las demás leyes fiscales del Estado y se cumplan las formalidades que para tal efecto se señalen.
+Las autoridades fiscales del Estado, para el cumplimiento de sus funciones y el ejercicio de sus facultades, podrán delegarlas, siempre que no contravengan las disposiciones establecidas por este Código, por la Ley Orgánica del Poder Ejecutivo, el Reglamento Interno de la Secretaría de la Hacienda Pública, y por el Reglamento Interno del Servicio Estatal Tributario de Jalisco; así como por las demás leyes fiscales del Estado y se cumplan las formalidades que para tal efecto se señalen.
 
 ###### Artículo 24.
 
@@ -272,11 +254,7 @@ Las autoridades fiscales solicitarán, siempre que lo consideren necesario para 
 
 ###### Artículo 25.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE FEBRERO DE 2024*
-
 El Servicio Estatal Tributario de Jalisco o en su caso la Secretaría de la Hacienda Pública promoverá la colaboración de los contribuyentes, de las organizaciones a que éstos pertenezcan y de los Colegios de Profesionistas, con las autoridades fiscales; para tal efecto podrán:
-
-*REFORMADA, P.O. 1 DE FEBRERO DE 2019*
 
 I. Evaluar sugerencias en materia fiscal sobre la adición o modificación de las leyes, disposiciones reglamentarias o acuerdos de carácter administrativo que la propia Secretaría de la Hacienda Pública dicte a sus dependencias para la aplicación de las disposiciones fiscales;
 
@@ -286,35 +264,25 @@ III. Celebrar reuniones o audiencias con dichas organizaciones, para tratar prob
 
 IV. Promover la actividad de las organizaciones mencionadas para divulgar las normas sobre deberes fiscales y para la mejor orientación de los contribuyentes.
 
-##### Sección PRIMERA · De las Facultades
+##### SECCIÓN PRIMERA · De las Facultades
 
 ###### Artículo 26.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 1 DE FEBRERO DE 2019*
-
 Son facultades de las autoridades fiscales:
-
-*REFORMADA, P.O. 25 DE DICIEMBRE DE 2014*
 
 I. Practicar auditorías en el domicilio de los sujetos pasivos, de los responsables solidarios y de los responsables objetivos; revisar su contabilidad, libros, documentos y correspondencia que tengan relación con las obligaciones fiscales, así como los estados de cuenta bancarios o cualquier otro medio procesable de almacenamiento de datos que tenga el contribuyente, y en su caso asegurarlos dejando en calidad de depositario al auditado, previo inventario que al efecto se formule;
 
 II. Proceder a la verificación física, clasificación y valuación de toda clase de bienes;
 
-*REFORMADA, P.O. 25 DE DICIEMBRE DE 2014*
-
 III. Solicitar de los servidores públicos, de los fedatarios, de los sujetos pasivos, responsables solidarios y responsables objetivos, su contabilidad, libros, documentos, correspondencia, datos o informes, que tengan relación con el cumplimiento de las disposiciones fiscales, así como los estados de cuenta bancarios o cualquier otro medio procesable de almacenamiento de datos que tenga el contribuyente;
 
 IV. Emplear cualquiera de los siguientes medios de apremio para hacer cumplir sus determinaciones:
-
-*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
 
 a) La multa de 20 a 40 veces el valor diario de la Unidad de Medida y Actualización, la cual se duplicará en caso de reincidencia;
 
 b) El auxilio de la fuerza pública; y
 
 c) La denuncia ante el Ministerio Público, para la consignación respectiva por desobediencia a un mandato legítimo de autoridad competente;
-
-*REFORMADA, P.O. 24 DE FEBRERO DE 2024*
 
 V. Allegarse las pruebas necesarias para denunciar ante Ministerio Público la posible comisión de delitos fiscales, o en su caso, para formular la querella respectiva. Las actuaciones que practique el personal autorizado del Servicio Estatal Tributario de Jalisco, así como el personal autorizado de la Secretaría de la Hacienda Pública, tendrán el mismo valor probatorio que el que se le concede a las actas de la Policía Judicial; el Servicio Estatal Tributario de Jalisco, así como la Secretaría de la Hacienda Pública, a través de los servidores públicos que designen, serán coadyuvantes del Ministerio Público, en los términos del Código de Procedimientos Penales del Estado;
 
@@ -332,8 +300,6 @@ c) Que la información escrita o documentos de terceros relacionados con el cont
 
 3\. Cuando se refiera a cobros o pagos efectuados por el contribuyente, o por su cuenta, por persona interpósita o ficticia;
 
-*REFORMADA, P.O. 24 DE FEBRERO DE 2024*
-
 VII. Determinar el monto de los ingresos, en el caso de que los contribuyentes no puedan comprobar los correspondientes al período objeto de revisión. En este caso, se presumirá que el ingreso es igual al resultado de alguna de las siguientes operaciones:
 
 a) Si con base en la contabilidad y documentación del contribuyente o información de terceros pudieran reconstruirse las operaciones normales correspondientes cuando menos a treinta días, el ingreso diario promedio que resulte se multiplicará por el número de días que corresponda al período objeto de revisión; y
@@ -348,43 +314,27 @@ VIII. Verificar los lugares, bienes o mercancías, de conformidad con los sistem
 
 IX. Tratándose de la omisión en la presentación de una declaración para el pago de impuestos, podrán hacer efectiva al sujeto pasivo o responsable solidario que haya incurrido en la omisión, una cantidad igual al impuesto que hubiere determinado en la última, o en cualquiera de las seis últimas declaraciones de que se trate, o en la que resulte para dichos períodos, de la determinación formulada por la autoridad, según corresponda, cuando haya omitido presentar oportunamente alguna declaración subsecuente para el pago de impuestos propios o retenidos. Este impuesto provisional podrá ser rectificado por las propias autoridades fiscales y su pago no libera a los obligados de presentar la declaración omitida.
 
-*REFORMADO [N. DE E. REPUBLICADO ESTE PÁRRAFO], P.O. 24 DE FEBRERO DE 2024*
-
 X. Determinar presuntivamente las erogaciones realizadas por los contribuyentes dedicados al ramo de la construcción de bienes inmuebles, en favor de sus trabajadores por concepto de remuneraciones al trabajo personal subordinado bajo la subordinación de personas físicas o personas jurídicas con carácter de patrón, tomando como base los hechos que se conozcan con motivo del ejercicio de las facultades de comprobación previstas en este Código, o en las leyes fiscales, o bien que consten en los expedientes, documentos o bases de datos que lleven, tengan acceso o en su poder las autoridades fiscales, así como aquellos proporcionados por otras autoridades de administración tributaria federales o municipales, cualquier otra autoridad o tercero.
-
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
 
 Para efecto de lo señalado en el párrafo anterior, el Servicio Estatal Tributario de Jalisco o en su caso la Secretaría de la Hacienda Pública, podrán emitir disposiciones de carácter general para dar a conocer las bases para la determinación presuntiva del Impuesto Sobre Nóminas que se causen en el pago de las erogaciones a los trabajadores del ramo de la construcción de inmuebles.
 
-*ADICIONADO, P.O. 14 DE DICIEMBRE DE 2013*
-
-En las reglas de referencia, se darán a conocer los costos de mano de obra por metro cuadrado para la obra privada, así como los factores de mano de obra de los contratos de obra pública que rigen las diversas leyes sobre la materia, acorde con la determinación de salarios mínimos que emite la Comisión Nacional de Salarios Mínimos.
-
-*ADICIONADO, P.O. 14 DE DICIEMBRE DE 2013*
+En las reglas de referencia, se darán a conocer los costos de mano de obra por metro cuadrado para la obra privada, así como los factores de obra de los contratos de obra pública que rigen las diversas leyes sobre la materia, acorde con la determinación de salarios mínimos que emite la Comisión Nacional de Salarios Mínimos.
 
 Las facultades de determinación presuntiva, se ejercerán por las autoridades fiscales, en el caso en que el sujeto obligado se encuentre en cualquiera de los siguientes supuestos:
 
 1\. No se encuentre inscrito en el padrón estatal de contribuyentes.
 
-2\. No cubra oportunamente el importe del Impuesto Sobre Nóminas
+2\. No cubra oportunamente el importe del Impuesto Sobre Nóminas.
 
 3\. Pague este impuesto de forma incorrecta.
 
-*ADICIONADA, P.O. 14 DE DICIEMBRE DE 2013*
-
 XI. Expedir y publicar las resoluciones que establezcan disposiciones de carácter general, que faciliten a los contribuyentes el cumplimiento de sus obligaciones fiscales, sin variar en ninguna forma las relativas al sujeto, objeto, cuota, tasa o tarifa del gravamen, ni las infracciones, multas o sanciones, las resoluciones que se emitan conforme a este inciso, no generarán obligaciones o cargas adicionales a las establecidas en las propias leyes fiscales.
-
-*ADICIONADO, P.O. 25 DE DICIEMBRE DE 2014*
 
 Cuando se comprueben hechos diferentes o discrepancias la autoridad fiscal podrá volver a revisar los mismos rubros o conceptos específicos de una contribución o aprovechamiento por el mismo periodo y en su caso, determinar contribuciones o aprovechamientos omitidos que deriven de dichos hechos.
 
-*ADICIONADO, P.O. 25 DE DICIEMBRE DE 2014*
-
 La comprobación de hechos diferentes o discrepancias deberá estar sustentada en información, datos o documentos de terceros; en los datos aportados por los particulares en las declaraciones complementarias que se presenten, o en la documentación aportada por los contribuyentes en los medios de defensa que promuevan y que no hubiera sido exhibida ante las autoridades fiscales durante el ejercicio de las facultades de comprobación previstas en las disposiciones fiscales, a menos que en este último supuesto la autoridad no haya objetado de falso el documento en el medio de defensa correspondiente, pudiendo haberlo hecho o bien, cuando habiéndolo objetado, el incidente respectivo haya sido declarado improcedente.
 
-###### Artículo 26 A.
-
-*ADICIONADO, P.O. 25 DE DICIEMBRE DE 2014*
+###### Artículo 26-A.
 
 Las autoridades fiscales podrán solicitar a los contribuyentes, responsables solidarios o terceros, datos, informes o documentos adicionales, que consideren necesarios para aclarar la información asentada en las declaraciones. Las personas antes mencionadas deberán proporcionar la información solicitada dentro de los quince días siguientes a la fecha en la que surta efectos la notificación de la solicitud correspondiente.
 
@@ -416,15 +366,9 @@ La sustitución de los testigos no invalida los resultados de la auditoría.
 
 ###### Artículo 28.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE DICIEMBRE DE 2014*
-
 El contribuyente, sus representantes, o la persona con quien se entienda la auditoría en el domicilio fiscal, están obligados a permitir a los auditores designados por las autoridades, el acceso al lugar o lugares objeto de la misma, así como mantener a su disposición la contabilidad y demás papeles que acrediten el cumplimiento de las disposiciones fiscales de los que los auditores podrán sacar copias para que previo cotejo con las originales se certifiquen por éstos y sean anexados a las actas finales o parciales que levanten con motivo de la auditoría. También deberán permitir la verificación de los documentos, estados de cuenta bancarios, discos, cintas o cualquier otro medio procesable de almacenamiento de datos que tenga el contribuyente en los lugares auditados.
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
-
 Cuando los contribuyentes lleven su contabilidad o parte de ella con el sistema de registro electrónico, o microfilmen o graben en discos ópticos o en cualquier otro medio que autorice el Servicio Estatal Tributario de Jalisco o en su caso la Secretaría de la Hacienda Pública, mediante reglas de carácter general, deberán poner a disposición de los auditores el equipo de cómputo y sus operadores, para que los auxilien en el desarrollo de la auditoría.
-
-(REPUBLICADO, P.O. 14 DE DICIEMBRE DE 2013)
 
 Los auditores podrán obtener copia de la contabilidad y demás papeles relacionados con el cumplimiento de las disposiciones fiscales y certificarlas, cuando se dé uno de los siguientes supuestos:
 
@@ -462,7 +406,7 @@ II. Si la auditoría se realiza simultáneamente en uno o más lugares, en cada 
 
 III. Durante el desarrollo de la visita domiciliaria, los auditores a fin de asegurar la contabilidad, correspondencia o bienes que no estén registrados en la contabilidad, podrán indistintamente, sellar o colocar marcas en dichos documentos, bienes o en muebles, archiveros u oficinas donde se encuentren, así como dejarlos en calidad de depósito al contribuyente o a la persona con quien se entienda la diligencia, previo inventario que para tal efecto formulen, siempre que dicho aseguramiento no impida la realización de las actividades del contribuyente. Para efectos de esta fracción, se considera que no se impide la realización de actividades cuando se asegure contabilidad o correspondencia no relacionada con las actividades del mes en curso y los dos anteriores. En el caso de que algún documento que se encuentre en los muebles, archiveros u oficinas que se sellen, sea necesario al contribuyente para realizar sus actividades, se le permitirá extraerlo ante la presencia de los auditores, quienes podrán sacar copia del mismo;
 
-IV. Con las mismas formalidades a que se refieren las fracciones anteriores, se podrán levantar actas parciales o complementarias en las que se hagan constar hechos, omisiones o circunstancias de carácter concreto, de los que se tenga conocimiento en el desarrollo de una auditoría. Una vez levantada una acta final, no se podrán levantar actas complementarias sin que exista una nueva orden de auditoría.
+IV. Con las mismas formalidades a que se refieren las fracciones anteriores, se podrán levantar actas parciales o complementarias en las que se hagan constar hechos, omisiones o circunstancias de carácter concreto, de los que se tenga conocimiento en el desarrollo de una auditoría. Una vez levantada una acta final, no se podrán levantar actas complementarías (sic) sin que exista una nueva orden de auditoría.
 
 Cuando en el desarrollo de una auditoría las autoridades fiscales conozcan hechos u omisiones que puedan entrañar incumplimiento de las disposiciones fiscales, los consignarán en forma circunstanciada en actas parciales. También se consignarán en dichas actas los hechos u omisiones que se conozcan de terceros. En la última acta parcial que al efecto se levante se hará mención expresa de tal circunstancia y entre ésta y el acta final, deberán transcurrir cuando menos quince días por cada ejercicio revisado o fracción de éste, sin que en su conjunto exceda, para todos los ejercicios revisados, de un máximo de cuarenta y cinco días, durante los cuales el contribuyente podrá presentar los documentos, libros o registros que desvirtúen los hechos u omisiones.
 
@@ -476,8 +420,6 @@ VII. Las actas parciales se entenderá que forman parte integrante del acta fina
 
 ###### Artículo 30.
 
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2013*
-
 Las autoridades fiscales deberán concluir la auditoría o la revisión a que se refiere la fracción III del artículo 26 de este Código, dentro de un plazo máximo de 12 meses contados a partir de que se notifique al contribuyente el inicio de las facultades de comprobación.
 
 Los plazos para concluir las auditorías o las revisiones de gabinete a que se refiere el primer párrafo de este artículo, se suspenderán en los casos de:
@@ -486,7 +428,7 @@ I. Huelga, a partir de que se suspenda temporalmente el trabajo y hasta que term
 
 II. Fallecimiento del contribuyente, hasta en tanto se designe al representante legal de la sucesión.
 
-III. Cuando el contribuyente desocupe su domicilio sin haber presentado el aviso de cambio correspondiente o cuando no se le localice en el que haya señalado, hasta que se le localice.
+III. Cuando el contribuyente desocupe su domicilio sin haber presentado el aviso de cambio correspondiente o cuando no se localice en el que haya señalado, hasta que se le localice.
 
 IV. Cuando el contribuyente no atienda el requerimiento de datos, informes o documentos solicitados por las autoridades fiscales para verificar el cumplimiento de sus obligaciones fiscales, durante el periodo que transcurra entre el día del vencimiento del plazo otorgado en el requerimiento y hasta el día en que conteste o atienda el requerimiento, sin que la suspensión pueda exceder de seis meses. En el caso de dos o más solicitudes de información, se sumarán los distintos periodos de suspensión y en ningún caso el periodo de suspensión podrá exceder de un año.
 
@@ -516,13 +458,9 @@ VII. Dentro del plazo para desvirtuar los hechos u omisiones a que se refiere la
 
 VIII. Cuando el contribuyente no corrija totalmente su situación fiscal conforme al oficio de observaciones o no desvirtúe los hechos consignados en dicho documento, se emitirá la resolución que determine las contribuciones omitidas, la cual se deberá notificar al contribuyente.
 
-*ADICIONADO, P.O. 25 DE DICIEMBRE DE 2014*
-
 Para los efectos del primer párrafo de este artículo, se considera como parte de la documentación o información que pueden solicitar las autoridades fiscales, la relativa a las cuentas bancarias del contribuyente.
 
-###### Artículo 31 A.
-
-*ADICIONADO, P.O. 14 DE DICIEMBRE DE 2013*
+###### Artículo 31-A.
 
 En el caso de que con motivo de sus facultades de comprobación, las autoridades fiscales soliciten datos, informes o documentos del contribuyente, responsable solidario o tercero, se tendrán los siguientes plazos para su presentación:
 
@@ -532,9 +470,7 @@ b) Diez días contados a partir del día siguiente a aquel en que surta efectos 
 
 Los plazos a que se refiere este inciso, se podrán ampliar por las autoridades fiscales, a solicitud del contribuyente; por diez días más, cuando se trate de informes cuyo contenido sea difícil de proporcionar o de difícil obtención.
 
-###### Artículo 31 B.
-
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
+###### Artículo 31-B.
 
 Los hechos que se conozcan con motivo del ejercicio de las facultades de comprobación previstas en este Código, o en las leyes fiscales, o bien que consten en los expedientes, documentos o bases de datos que lleven, tengan acceso o en su poder las autoridades fiscales, así como aquellos proporcionados por otras autoridades de administración tributaria federales o municipales, cualquier otra autoridad o tercero, podrán servir para motivar las resoluciones del Servicio Estatal Tributario de Jalisco.
 
@@ -542,9 +478,7 @@ Cuando otras autoridades en términos de la Colaboración Administrativa con la 
 
 ###### Artículo 31 C.
 
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2016*
-
-Las autoridades fiscales que al practicar visitas a los contribuyentes o al ejercer las facultades de comprobación, conozcan de hechos u omisiones que entrañen incumplimiento de las disposiciones fiscales, determinarán las contribuciones omitidas mediante resolución que se notificará personalmente al contribuyente, dentro de un plazo máximo de seis meses contado a partir de la fecha en que se levante el acta final de la visita o, tratándose de la revisión de la contabilidad de los contribuyentes que se efectúe en las oficinas de las autoridades fiscales, a partir de la fecha en que concluya el plazo señalado en la fracción VI del artículo 31 de este Código.
+Las autoridades fiscales que al practicar visitas a los contribuyentes o al ejercer las facultades de comprobación, conozcan de hechos u omisiónes que entrañen incumplimiento de las disposiciones fiscales, determinarán las contribuciones omitidas mediante resolución que se notificará personalmente al contribuyente, dentro de un plazo máximo de seis meses contado a partir de la fecha en que se levante el acta final de la visita o, tratándose de la revisión de la contabilidad de los contribuyentes que se efectúe en las oficinas de las autoridades fiscales, a partir de la fecha en que concluya el plazo señalado en la fracción VI del artículo 31 de este Código.
 
 El plazo para emitir la resolución a que se refiere este artículo se suspenderá en los casos previstos en las fracciones I, II y III del artículo 30 de este Código.
 
@@ -556,8 +490,6 @@ En dicha resolución deberán señalarse los plazos en que la misma puede ser im
 
 ###### Artículo 32.
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
-
 La determinación y pago de las obligaciones fiscales corresponde a los sujetos pasivos, salvo disposición expresa en contrario.
 
 Para los efectos del párrafo anterior, los sujetos pasivos informarán a las autoridades fiscales, de la realización de los hechos que hubieren dado nacimiento a la obligación fiscal y los que sean pertinentes para el pago del crédito en los términos que establezcan las disposiciones relativas y en su defecto, por escrito, dentro de los quince días siguientes al nacimiento de la obligación fiscal. Los responsables solidarios proporcionarán, a solicitud de las autoridades, la información que tengan a su disposición.
@@ -566,8 +498,6 @@ El pago de las contribuciones se acreditará con el comprobante expedido por la 
 
 ###### Artículo 33.
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
-
 Los hechos afirmados en los dictámenes que formulen los contadores públicos sobre el cumplimiento de las obligaciones fiscales, así como las opiniones que dichos contadores formulen respecto de sus dictámenes, se presumirán ciertos, salvo prueba en contrario, si se reúnen los siguientes requisitos:
 
 I. Que el Contador esté autorizado para emitir dictámenes en materia de impuestos federales por la Secretaría de Hacienda y Crédito Público y esté registrado con autorización ante el Servicio Estatal Tributario de Jalisco; y que tenga nacionalidad mexicana; y
@@ -575,8 +505,6 @@ I. Que el Contador esté autorizado para emitir dictámenes en materia de impues
 II. Que el dictamen se formule de acuerdo a las normas y procedimientos de auditoría generalmente aceptados. El Servicio Estatal Tributario de Jalisco podrá cerciorarse mediante revisión y pruebas selectivas del cumplimiento de esta fracción. Las opiniones o interpretaciones contenidas en los dictámenes, no obligan a las autoridades fiscales, las que podrán ejercer directamente sus facultades de vigilancia y comprobación sobre los sujetos pasivos, responsables objetivos o responsables solidarios y expedir las liquidaciones de impuestos omitidos que correspondan.
 
 ###### Artículo 34.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE FEBRERO DE 2024*
 
 El Contador Público que desee obtener la autorización a que se refiere la fracción I del artículo 33, deberá presentar solicitud en la Dirección General de Fiscalización del Servicio Estatal Tributario de Jalisco, con la que acompañará copia certificada de los siguientes documentos:
 
@@ -588,27 +516,17 @@ III. Escrito en el que exprese, bajo protesta de decir verdad, que no está suje
 
 ###### Artículo 35.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE FEBRERO DE 2024*
-
 Los contribuyentes o retenedores de los impuestos que deseen dictaminar sus operaciones para efectos fiscales estatales, deberán presentar un aviso a la Dirección General de Fiscalización del Servicio Estatal Tributario de Jalisco, dentro de los tres meses siguientes a la fecha de terminación del período que para fines de impuestos federales comprenda su ejercicio fiscal, observando las siguientes reglas:
 
 I. El aviso deberá ser suscrito tanto por el contribuyente como por el contador público que vaya a dictaminar; y
 
-*REFORMADA [N. DE E. REPUBLICADA], P.O. 1 DE FEBRERO DE 2019*
-
 II. El dictamen se referirá invariablemente a las obligaciones fiscales del último ejercicio fiscal.
-
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
 
 El contribuyente podrá renunciar a la presentación del dictamen o substituir al Contador Público originalmente designado, siempre que lo comunique a la Dirección General de Fiscalización del Servicio Estatal Tributario de Jalisco, dentro de los tres meses siguientes a la presentación del aviso, justificando los motivos que tuviere.
 
 ###### Artículo 36.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE FEBRERO DE 2024*
-
 El contribuyente que hubiese dado el aviso a que se refiere el artículo anterior, estará obligado a presentar ante la Dirección General de Fiscalización del Servicio Estatal Tributario de Jalisco, dictamen relativo al cumplimiento de obligaciones fiscales estatales dentro de los cinco meses siguientes a la terminación del ejercicio fiscal federal de que se trate; acompañando los documentos que enseguida se señalan:
-
-*REFORMADO [N. DE E. ADICIONADO ESTE PÁRRAFO], P.O. 24 DE FEBRERO DE 2024*
 
 El dictamen y los documentos citados que se presenten fuera de los plazos que prevé este artículo, no surtirán efecto fiscal alguno, a menos que la Dirección General de Fiscalización del Servicio Estatal Tributario de Jalisco considere que existen razones para admitir tales documentos, caso en el cual deberá comunicar tal hecho al contribuyente, con copia al Contador Público.
 
@@ -618,7 +536,7 @@ a) Se cumplieron;
 
 b) Se encontraban suspendidas, por efectos de la adhesión del Estado de Jalisco al Sistema Nacional de Coordinación Fiscal; o
 
-c) Se afirme que los recursos obtenidos no se encontraban afectos al cumplimiento de obligaciones fiscales del Estado;
+b) Se afirme que los recursos obtenidos no se encontraban afectos al cumplimiento de obligaciones fiscales del Estado;
 
 II. Estado de resultados, respecto del cual, el Contador Público autorizado para dictaminar certifique que las obligaciones fiscales, en materia estatal derivadas de las adquisiciones, gastos o erogaciones:
 
@@ -628,37 +546,21 @@ b) Se encontraban suspendidas por efectos de la adhesión del Estado de Jalisco,
 
 c) Se afirme que las adquisiciones, gastos o erogaciones no se encontraron afectos al cumplimiento de obligaciones fiscales del Estado; y
 
-*REFORMADA [N. DE E. REPUBLICADA], P.O. 1 DE FEBRERO DE 2019*
-
 III. Salvedades o anexos de aclaraciones a los estados a que se refieren las fracciones anteriores.
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
-
 El dictamen y los documentos citados que se presenten fuera de los plazos que prevé este artículo, no surtirán efecto fiscal alguno, a menos que la Dirección General de Fiscalización del Servicio Estatal Tributario de Jalisco considere que existen razones para admitir tales documentos, caso en el cual deberá comunicar tal hecho al contribuyente, con copia al Contador Público.
-
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
 
 La Dirección General de Fiscalización del Servicio Estatal Tributario de Jalisco efectuará revisión del dictamen y estados a que se refiere este artículo y, en su caso, podrá solicitar al Contador Público cualquiera información, documentos o anexos relacionados con el contenido del dictamen.
 
 ###### Artículo 37.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE FEBRERO DE 2024*
-
 El Servicio Estatal Tributario de Jalisco suspenderá o cancelará el registro otorgado al Contador Público, de acuerdo con lo siguiente:
-
-*REFORMADO ESTE PÁRRAFO [N. DE E. REPUBLICADO], P.O. 1 DE FEBRERO DE 2019*
 
 I. La suspensión procederá cuando:
 
-*REFORMADO ESTE PÁRRAFO [N. DE E. REPUBLICADO], P.O. 1 DE FEBRERO DE 2019*
-
 a) El Contador Público acumule tres amonestaciones. En este caso, la suspensión podrá ser hasta por un año. Se amonestará al Contador Público cuando:
 
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 1 DE FEBRERO DE 2019*
-
 1\. Se presenten incompletos los documentos e informes que está obligado a presentar; y
-
-*REFORMADO, P.O. 1 DE FEBRERO DE 2019*
 
 2\. No cumpla con los requerimientos que le formule la Secretaría de la Hacienda Pública;
 
@@ -666,7 +568,7 @@ b) No formule el dictamen, debiendo hacerlo. En este caso, la suspensión será 
 
 c) Formule el dictamen en contravención a lo dispuesto por este código. En este caso, la suspensión será hasta por dos años; y
 
-d) El Contador Público esté sujeto a proceso por presunta comisión de un delito de carácter fiscal o doloso de naturaleza patrimonial, que amerite pena corporal. En este caso, la suspensión durará hasta la resolución definitiva de la causa; y
+c) El Contador Público esté sujeto a proceso por presunta comisión de un delito de carácter fiscal o doloso de naturaleza patrimonial, que amerite pena corporal. En este caso, la suspensión durará hasta la resolución definitiva de la causa; y
 
 II. La cancelación procederá cuando:
 
@@ -676,8 +578,6 @@ b) El Contador Público hubiese sido declarado culpable de haber participado en 
 
 ###### Artículo 38.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE FEBRERO DE 2019*
-
 Cuando la Secretaría de la Hacienda Pública ejercite las facultades a que se refiere el artículo anterior, se observará el siguiente procedimiento:
 
 I. Determinada la irregularidad, se hará del conocimiento del Contador Público, por escrito, concediéndole un plazo de quince días, a efecto de que manifieste lo que a su derecho convenga y ofrezca las pruebas documentales pertinentes, mismas que deberá acompañar a su escrito; y
@@ -686,21 +586,15 @@ II. Agotada la fase anterior, con vista en los elementos que obren en el expedie
 
 ###### Artículo 39.
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
-
 Las autoridades fiscales competentes impondrán las sanciones por infracción a las leyes y disposiciones fiscales, para su notificación y ejecución.
 
 Se exceptúa de lo dispuesto en el párrafo anterior, la imposición de las sanciones que por acuerdo de la persona titular del Servicio Estatal Tributario de Jalisco hayan sido delegadas a los Titulares de las Oficinas de Recaudación Fiscal.
 
 ###### Artículo 40.
 
-*REFORMADO, P.O. 1 DE FEBRERO DE 2019*
-
 Los servidores públicos, que en ejercicio de sus funciones conozcan los hechos u omisiones que puedan entrañar infracciones a las leyes y disposiciones fiscales, los comunicarán a la Secretaría de la Hacienda Pública, dentro de los diez días siguientes a la fecha en que tengan conocimiento de tales hechos u omisiones.
 
 ###### Artículo 41.
-
-*REFORMADO, P.O. 25 DE DICIEMBRE DE 2014*
 
 Las facultades de las autoridades fiscales para determinar las contribuciones o aprovechamientos omitidos y sus accesorios, así como para imponer sanciones por infracciones a las disposiciones fiscales, se extinguen en el término de cinco años. Dicho término empezará a correr a partir:
 
@@ -712,8 +606,6 @@ III. Al día siguiente al en que se cometió la infracción a las leyes y dispos
 
 El plazo a que se refiere este artículo será de diez años, cuando el contribuyente no haya presentado su solicitud en el Registro Estatal de Contribuyentes, no lleve contabilidad o no la conserve durante el plazo que establece este Código.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2016*
-
 En los casos de responsabilidad solidaria a que se refiere el artículo 45 y de responsabilidad objetiva a que refiere el artículo 46 de este Código, el plazo será de cinco años a partir de que la autoridad se encuentre impedida por cualquier causa para hacer efectivo el crédito al responsable directo del mismo.
 
 El plazo señalado en este artículo no está sujeto a interrupción y sólo se suspenderá cuando se ejerzan las facultades de comprobación de las autoridades fiscales a que se refieren las fracciones I, III, VI, IX y X del artículo 26 de este Código; cuando se interponga algún recurso administrativo o juicio; o cuando las autoridades fiscales no puedan iniciar el ejercicio de sus facultades de comprobación en virtud de que el contribuyente hubiera desocupado su domicilio sin haber presentado el aviso correspondiente o cuando hubiere señalado de manera incorrecta su domicilio. En estos dos últimos casos, se reiniciará el cómputo del plazo de caducidad a partir de la fecha en la que se localice al contribuyente. Asimismo, el plazo a que hace referencia este artículo se suspenderá en los casos de huelga, a partir de que se suspenda temporalmente el trabajo y hasta que termine la huelga y en el de fallecimiento del contribuyente, hasta en tanto se designe al representante legal de la sucesión.
@@ -722,13 +614,9 @@ El plazo de caducidad que se suspende con motivo del ejercicio de las facultades
 
 ###### Artículo 42.
 
-*REFORMADO, P.O. 1 DE FEBRERO DE 2019*
-
 Las facultades de la Secretaría de la Hacienda Pública para investigar hechos constitutivos de delitos en materia fiscal, no se extinguirán conforme al artículo anterior.
 
-###### Artículo 42 A.
-
-*ADICIONADO, P.O. 14 DE DICIEMBRE DE 2013*
+###### Artículo 42-A.
 
 Para la comprobación de los ingresos por los que se deban pagar contribuciones estatales, las autoridades fiscales presumirán, salvo prueba en contrario, que los depósitos en la cuenta bancaria del contribuyente, son ingresos por los que se deban pagar contribuciones, cuando el contribuyente:
 
@@ -740,27 +628,23 @@ III. No atienda el requerimiento de datos, informes o documentos solicitados por
 
 IV. No se encuentre registrado en los padrones del Estado, estando obligado a ello conforme a las disposiciones fiscales.
 
-##### Sección SEGUNDA · De la Competencia
+##### SECCIÓN SEGUNDA · De la Competencia
 
 ###### Artículo 43.
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
-
 La competencia de las autoridades fiscales, en cuanto a sus funciones, facultades y competencia territorial, se determinará por las leyes fiscales, por las disposiciones que de éstas se deriven, el Reglamento Interno de la Secretaría de la Hacienda Pública, y por el Reglamento Interno del Servicio Estatal Tributario de Jalisco.
 
-### Título TERCERO · DE LOS SUJETOS
+### TITULO TERCERO · DE LOS SUJETOS
 
-#### Capítulo I · De los Sujetos Pasivos
+#### CAPITULO I · De los Sujetos Pasivos
 
 ###### Artículo 44.
 
 Sujeto pasivo de un crédito fiscal es la persona física o jurídica que, de acuerdo con las leyes, está obligado al pago de una determinada contribución al fisco del Estado.
 
-##### Sección PRIMERA · De la Responsabilidad Solidaria
+##### SECCIÓN PRIMERA · De la Responsabilidad Solidaria
 
 ###### Artículo 45.
-
-*REFORMADO [N. DE E. REPUBLICADO PRIMER PÁRRAFO], P.O. 24 DE FEBRERO DE 2024*
 
 Para efectos fiscales, son responsables solidarios:
 
@@ -768,23 +652,15 @@ I. Quienes en los términos de las leyes están obligados al pago de una contrib
 
 II. Quienes manifiesten su voluntad de asumir responsabilidad solidaria;
 
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2016*
-
 III. Los copropietarios, los coposeedores o los partícipes en derechos mancomunados, respecto de las contribuciones derivadas del bien o derecho en común y hasta el monto del valor de éstas. Por el excedente de las contribuciones cada uno quedará obligado en la proporción que le corresponde en el bien o derecho mancomunado;
 
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2016*
-
-IV. Las personas a quienes se imponga la obligación de retener o recaudar contribuciones a cargo de los contribuyentes, hasta por el monto de dichas contribuciones.
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2016*
+IV. Las personas a quienes se imponga la obligación de retener o recaudar contribuciones a cargo de los contribuyentes, hasta por el monto de dichas contribuciones;
 
 V. Los legatarios y donatarios a título particular respecto de las contribuciones que se hubieren causado en relación con los bienes legados o donados, hasta por el monto de éstos;
 
 VI. Los servidores públicos, así como los notarios y corredores públicos que autoricen algún acto jurídico, expidan testimonio o den trámite a algún documento en que se consignen actos, convenios, contratos u operaciones de naturaleza mercantil, según corresponda, si no se cercioran de que se han pagado total o parcialmente los impuestos y derechos respectivos, o no dan cumplimiento a las disposiciones correspondientes que regulen el pago de gravámenes, independientemente de que se hagan acreedores a la imposición de sanciones previstas por este código, por las infracciones en que hubieran incurrido;
 
 VII. Los terceros que para garantizar obligaciones fiscales de otros, constituyan depósito, prenda o hipoteca o permitan el embargo de bienes de su propiedad hasta por el valor de los otorgados en garantía, sin que en ningún caso su responsabilidad exceda del monto del interés garantizado;
-
-*REFORMADO [N. DE E. REPUBLICADO ESTE PÁRRAFO], P.O. 24 DE FEBRERO DE 2024*
 
 VIII. Respecto del pago de créditos fiscales derivados de la propiedad o posesión de bienes muebles o de operaciones de cualquier naturaleza relativas a los mismos:
 
@@ -796,19 +672,13 @@ c) Los nudo-propietarios;
 
 d) Los fiduciarios; y
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
-
 e) Los propietarios, cuando otorguen el uso temporal de bienes inmuebles para explotación de espectáculos públicos, salvo que den aviso al Servicio Estatal Tributario de Jalisco de la celebración del contrato respectivo;
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2016*
 
 IX. Los comisionistas, respecto de las contribuciones a cargo de sus comitentes, derivados de operaciones motivo del contrato de comisión y los comitentes por las contribuciones a cargo de los comisionistas, por las operaciones relativas al mismo contrato;
 
 X. Quienes adquieran por cualquier título, establecimientos comerciales o industriales afectos al pago de impuestos estatales; y
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 31 DE DICIEMBRE DE 2016*
-
-XI. Los liquidadores y síndicos por las contribuciones que debieron pagar a cargo de la sociedad en la liquidación o quiebra, así como de aquellas que se causaron durante su gestión.
+XI. Los liquidadores y síndicos por las contribuciones que debieron pagas a cargo de la sociedad en la liquidación o quiebra, así como de aquellas que se causaron durante su gestión.
 
 La persona o personas cualquiera que sea el nombre con que se les designe, que tengan conferida la dirección general, la gerencia general, o la administración única de las personas morales, serán responsables solidarios por las contribuciones causadas o no retenidas por dichas personas morales durante su gestión, así como por las que debieron pagarse o enterarse durante la misma, cuando dicha persona moral incurra en cualquiera de los siguientes supuestos:
 
@@ -820,15 +690,11 @@ c) No lleve contabilidad, la oculte o la destruya.
 
 d) Desocupe el local donde tenga su domicilio fiscal, sin presentar el aviso de cambio de domicilio en los términos de este Código.
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 31 DE DICIEMBRE DE 2016*
-
 XII. Quienes ejerzan la patria potestad o la tutela, por las contribuciones a cargo de su representado.
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 31 DE DICIEMBRE DE 2016*
+XIII. Los socios o accionistas, respecto de las contribuciones que se hubieran causado en relación con las actividades realizadas por la sociedad cuando tenía tal calidad, exclusivamente en los casos en que dicha sociedad incurra en cualquiera de los supuestos a que se refieren los incisos a), b), c y d) de la fracción XI de este artículo, sin que la responsabilidad exceda de la participación que tenía en el capital social de la sociedad durante el período o a la fecha de que se trate.
 
-XIII. Los socios o accionistas, respecto de las contribuciones que se hubieran causado en relación con las actividades realizadas por la sociedad cuando tenía tal calidad, exclusivamente en los casos en que dicha sociedad incurra en cualquiera de los supuestos a que se refieren los incisos a), b), c) y d) de la fracción XI de este artículo, sin que la responsabilidad exceda de la participación que tenía en el capital social de la sociedad durante el período o a la fecha de que se trate.
-
-La responsabilidad solidaria a que se refiere el párrafo anterior se calculará multiplicando el porcentaje de participación que haya tenido el socio o accionista en el capital social suscrito al momento de la causación, por la contribución omitida.
+La responsabilidad solidaria a que se refiere el párrafo anterior se calculará multiplicando el porcentaje de participación que haya tenido el socio o accionista en el capital social suscrito al momento de la causación por la contribución omitida.
 
 La responsabilidad a que se refiere esta fracción únicamente será aplicable a los socios o accionistas que tengan o hayan tenido el control efectivo de la sociedad, respecto de las contribuciones que se hubieran causado en relación con las actividades realizadas por la sociedad cuando tenían tal calidad.
 
@@ -840,23 +706,15 @@ b) Mantener la titularidad de derechos que permitan ejercer el voto respecto de 
 
 c) Dirigir la administración, la estrategia o las principales políticas de una persona moral, ya sea a través de la propiedad de valores, por contrato o de cualquier otra forma.
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 31 DE DICIEMBRE DE 2016*
-
 XIV. Las sociedades escindidas, por las contribuciones causadas en relación con la transmisión de los activos, pasivos y de capital transmitidos por la escindente, así como por las contribuciones causadas por esta última con anterioridad a la escisión, sin que la responsabilidad exceda del valor del capital de cada una de ellas al momento de la escisión.
-
-*REFORMADA [N. DE E. ADICIONADA], P.O. 31 DE DICIEMBRE DE 2016*
 
 XV. Los albaceas o representantes de la sucesión, por las contribuciones que se causaron o se debieron pagar durante el período de su encargo, y
 
-*REFORMADA [N. DE E. Y REUBICADA], P.O. 31 DE DICIEMBRE DE 2016*
-
 XVI. Las demás personas que señalen las leyes u otras disposiciones de carácter fiscal o hacendario.
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2016*
 
 En los casos de responsabilidad solidaria, los responsables quedan obligados al pago de la totalidad de los créditos fiscales incluyendo sus accesorios con excepción de las multas, y por lo tanto, las autoridades, pueden exigir de cualquiera de ellos, simultánea o separadamente, el cumplimiento de las obligaciones fiscales. Lo dispuesto en éste párrafo no impide que los responsables solidarios puedan ser sancionados por los actos u omisiones propios.
 
-##### Sección SEGUNDA · De la Responsabilidad Objetiva
+##### SECCIÓN SEGUNDA · De la Responsabilidad Objetiva
 
 ###### Artículo 46.
 
@@ -880,13 +738,11 @@ e) La que se realice a través de fideicomiso; y
 
 f) La cesión de derechos derivados del fideicomiso; y
 
-IV. Las demás personas que señalen las leyes fiscales.
+IV. Las demás personas que señalen las leyes fiscales;
 
-##### Sección TERCERA · Del Domicilio
+##### SECCIÓN TERCERA · Del Domicilio
 
 ###### Artículo 47.
-
-*REFORMADO [N. DE E. REPUBLICADO PRIMER PÁRRAFO], P.O. 24 DE FEBRERO DE 2024*
 
 Para los efectos fiscales se considera domicilio de los sujetos pasivos, responsables solidarios o responsables objetivos, el que establezcan las leyes fiscales y a falta de disposición en dichas leyes, los siguientes:
 
@@ -906,27 +762,19 @@ b) Si existen varios establecimientos, en donde se encuentre la administración 
 
 c) A falta de los anteriores, el lugar en que se hubiere realizado el hecho generador de la obligación fiscal;
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2016*
-
 Si no fuera posible la localización del contribuyente en los domicilios citados en los incisos anteriores, por haber desocupado o desaparecido de su domicilio sin haber presentado el aviso correspondiente, se ignore su domicilio, las autoridades fiscales podrán considerar como domicilio del contribuyente, el proporcionado a las Instituciones que integran el Sistema Financiero Mexicano o a las autoridades de administración tributaria federales o municipales en los términos del presente artículo.
-
-*REFORMADA, P.O. 24 DE FEBRERO DE 2024*
 
 III. Si se trata de sucursales o agencias cuyas matrices no se encuentren en el Estado, el lugar donde se establezcan; pero si varias dependen de una misma negociación, deberán señalar a una de ellas para que haga las veces de casa matriz y, de no hacerlo en un plazo de quince días a partir de la fecha en que presenten su aviso de iniciación de operaciones, lo determinará el Servicio Estatal Tributario de Jalisco; y
 
 IV. Tratándose de personas físicas o jurídicas, residentes fuera del Estado, que realicen actividades gravadas dentro del territorio del mismo a través de representantes, se considerará como su domicilio el del representante.
 
-#### Capítulo II · De los Derechos y Obligaciones de los Sujetos
+#### CAPITULO II · De los Derechos y Obligaciones de los Sujetos
 
 ###### Artículo 48.
-
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
 
 Los interesados directamente en situaciones reales y concretas que planteen consultas sobre la aplicación de las leyes y disposiciones fiscales, tendrán derecho a que las autoridades que al efecto señale el Reglamento Interno del Servicio Estatal Tributario de Jalisco o en su caso el Reglamento Interno de la Secretaría de la Hacienda Pública dicten resolución sobre tales consultas. Si no se plantean situaciones reales y concretas, las autoridades se abstendrán de resolver las consultas relativas a la aplicación e interpretación general, abstracta e impersonal de las leyes fiscales.
 
 ###### Artículo 49.
-
-(REPUBLICADO PRIMER PÁRRAFO, P.O. 14 DE DICIEMBRE DE 2013)
 
 Las promociones o solicitudes que se formulen a las autoridades fiscales deberán reunir los siguientes requisitos:
 
@@ -942,8 +790,6 @@ V. Que exprese el número de la Oficina de Recaudación Fiscal en la que esté r
 
 En el supuesto de que las promociones no reúnan los requisitos anteriores, la autoridad fiscal requerirá al promovente para que, en un término de diez días, subsane la omisión, apercibiéndolo de que, en caso de no hacerlo, se tendrá por no presentada.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 14 DE DICIEMBRE DE 2013*
-
 Así mismo las autoridades fiscales podrán requerir a los promoventes todos aquellos datos, información y documentación que sea necesaria para emitir la resolución correspondiente, la cual deberá presentarse en los términos establecidos en el párrafo anterior, si (sic) que con ello implique el inicio de facultades de comprobación.
 
 Dichas promociones deberán ser resueltas en los términos que la ley fije, o, a falta de término establecido, dentro de los tres meses siguientes. El silencio de las autoridades fiscales se considerará como resolución negativa, cuando no den respuesta en el término que corresponda.
@@ -958,35 +804,21 @@ Las personas físicas o jurídicas, cuando efectúen el pago de los créditos fi
 
 Los contribuyentes que se encuentran inscritos en dicho registro, están obligados a tener a disposición de las autoridades fiscales, en su domicilio fiscal, los registros y documentos relativos a su negociación; tendrán igualmente la obligación de citar el número de registro que les sea asignado en la documentación comprobatoria que expidan, así como en cada declaración, avisos de modificación al Registro Estatal, promoción, solicitud o gestión que hagan ante cualquier Oficina de Recaudación Fiscal o autoridad, y a colocar su comprobante de registro en lugar visible del establecimiento, sucursal, agencia o dependencia.
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
-
 Cuando los contribuyentes inscritos en el Registro Estatal, dejen de realizar sus actividades y den aviso de suspensión de actividades o cancelación si presentaren adeudos, estarán obligados a garantizar el interés fiscal, mediante reglas de carácter general que expida el Servicio Estatal Tributario de Jalisco o en su caso la Secretaría de la Hacienda Pública.
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
-
-Solo se tramitarán los avisos de suspensión de actividades y cancelación de aquellos contribuyentes que se encuentren al corriente en el cumplimiento de sus obligaciones fiscales. En caso de existir adeudos deberá garantizarse el interés fiscal, mediante reglas de carácter general que expida el Servicio Estatal Tributario de Jalisco o en su caso la Secretaría de la Hacienda Pública, los contribuyentes que reanuden actividades gravadas, deberán presentar ante la Oficina de Recaudación Fiscal que tramitó la suspensión, el aviso de dicha recaudación dentro del mes siguiente a la fecha en que reiniciaron la actividad.
-
-*ADICIONADO, P.O. 16 DE DICIEMBRE DE 1999*
+Sólo se tramitarán los avisos de suspensión de actividades y cancelación de aquellos contribuyentes que se encuentren al corriente en el cumplimiento de sus obligaciones fiscales. En caso de existir adeudos deberá garantizarse el interés fiscal, mediante reglas de carácter general que expida el Servicio Estatal Tributario de Jalisco o en su caso la Secretaría de la Hacienda Pública, los contribuyentes que reanuden actividades gravadas, deberán presentar ante la Oficina de Recaudación Fiscal que tramitó la suspensión, el aviso de dicha recaudación dentro del mes siguiente a la fecha en que reiniciaron la actividad.
 
 El aviso de reanudación no implica nueva inscripción al padrón estatal de contribuyentes.
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
-
 Los fedatarios públicos exigirán a los otorgantes de las escrituras públicas en que se haga constar actas constitutivas, de fusión, escisión o de liquidación de personas jurídicas, que comprueben dentro del mes siguiente a la firma, que han presentado el aviso respectivo, según sea el caso, en el registro estatal de contribuyentes, de la persona jurídica de que se trate, debiendo asentar en su protocolo la fecha de su presentación; en caso contrario, el fedatario deberá informar de dicha omisión al Servicio Estatal Tributario de Jalisco dentro del mes siguiente a la autorización de la escritura.
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
-
-El Servicio Estatal Tributario de Jalisco podrá inscribir de oficio a las personas físicas y jurídicas que hubieran sido omisas en inscribirse al Registro Estatal de Contribuyentes teniendo obligación de hacerlo, en cuyo caso, notificará al contribuyente que ha sido inscrito en el Registro Estatal de Contribuyentes, debiendo proporcionarle el número de registro estatal asignado y otorgándole un término de 10 días hábiles contados a partir de que surta efectos la notificación de la resolución, para que manifieste lo que a su derecho convenga. El Servicio Estatal Tributario de Jalisco valorará los documentos y argumentos aportados por el particular, y emitirá resolución definitiva
-
-*ADICIONADO, P.O. 25 DE DICIEMBRE DE 2014*
+El Servicio Estatal Tributario de Jalisco podrá inscribir de oficio a las personas físicas y jurídicas que hubieran sido omisas en inscribirse al Registro Estatal de Contribuyentes teniendo obligación de hacerlo, en cuyo caso, notificará al contribuyente que ha sido inscrito en el Registro Estatal de Contribuyentes, debiendo proporcionarle el número de registro estatal asignado y otorgándole un término de 10 días hábiles contados a partir de que surta efectos la notificación de la resolución, para que manifieste lo que a su derecho convenga. El Servicio Estatal Tributario de Jalisco valorará los documentos y argumentos aportados por el particular, y emitirá resolución definitiva.
 
 Vencido el término a que se refiere el párrafo anterior, sin que el contribuyente hubiese efectuado manifestaciones al respecto, el registro asignado será definitivo. El contribuyente podrá interponer los medios de defensa que establece este Código.
 
 ###### Artículo 51.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE FEBRERO DE 2024*
-
-Los particulares inscritos en el Registro Estatal de Contribuyentes, en los términos del artículo 50 de este Código deberán presentar, en las formas aprobadas, su solicitud de inscripción en el Registro Estatal o, en la Oficina de Recaudación Fiscal que corresponda a su jurisdicción o ante aquella que, mediante reglas de carácter general, señale el Servicio Estatal Tributario de Jalisco y, en su caso, los siguientes avisos de modificación:
+Los particulares inscritos en el Registro Estatal de Contribuyentes, en los términos del artículo 50 de este Código, deberán presentar, en las formas aprobadas, su solicitud de inscripción en el Registro Estatal o, en la Oficina de Recaudación Fiscal que corresponda a su jurisdicción o ante aquella que, mediante reglas de carácter general, señale el Servicio Estatal Tributario de Jalisco y, en su caso, los siguientes avisos de modificación:
 
 I. Aviso de cambio:
 
@@ -996,19 +828,13 @@ b) Denominación o razón social; y
 
 c) De domicilio; y
 
-II. Aviso de suspensión de actividades.
-
-*ADICIONADA, P.O. 16 DE DICIEMBRE DE 1999*
+II. Aviso de suspensión de actividades;
 
 III. Cancelación.
-
-*ADICIONADA, P.O. 16 DE DICIEMBRE DE 1999*
 
 IV. Reanudación de actividades
 
 ###### Artículo 52.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE FEBRERO DE 2024*
 
 La solicitud de inscripción deberá presentarse ante la autoridad fiscal competente o ante aquella que, mediante reglas de carácter general, señale el Servicio Estatal Tributario de Jalisco o en su caso la Secretaría de la Hacienda Pública dentro del mes siguiente al día en que se realicen los hechos que a continuación se señalan:
 
@@ -1026,8 +852,6 @@ Para los efectos del artículo 51 de este Código, se considera que cambia el no
 
 Se entiende que cambia la denominación o razón social de las personas jurídicas, cuando así se haga constar en escritura pública, debidamente registrada.
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
-
 El aviso de cambio de nombre, denominación o razón social, deberá presentarse ante la autoridad fiscal competente, o ante aquella que, mediante reglas de carácter general, señale el Servicio Estatal Tributario de Jalisco, dentro del mes siguiente al día en que tenga lugar el hecho de que se trate.
 
 ###### Artículo 54.
@@ -1040,15 +864,9 @@ El aviso de cambio de domicilio deberá presentarse dentro del mes siguiente al 
 
 ###### Artículo 55.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE FEBRERO DE 2024*
-
 Los avisos de suspensión y de cancelación de actividades deberán presentarse ante la autoridad fiscal competente, o ante aquella que, mediante reglas de carácter general, señale el Servicio Estatal Tributario de Jalisco, dentro del mes siguiente al día en que se dé alguna de las situaciones que enseguida se mencionan:
 
-*REFORMADA, P.O. 16 DE DICIEMBRE DE 1999*
-
 I. En el caso de aviso de suspensión de actividades, a partir del día en que se suspenda actividades o dejen de realizar la actividad gravada;
-
-*REFORMADA, P.O. 16 DE DICIEMBRE DE 1999*
 
 II. Para el aviso de cancelación de actividades:
 
@@ -1058,9 +876,7 @@ b) Las personas jurídicas cuando entren en liquidación, a partir de la fecha d
 
 c) Tratándose de asociaciones y sociedades civiles, a partir de la fecha en que se protocolice el acta de asamblea en la cual se acuerde la disolución.
 
-###### Artículo 55 A.
-
-*ADICIONADO, P.O. 25 DE DICIEMBRE DE 2014*
+###### Artículo 55-A.
 
 Los avisos a que se refieren los artículos 50 y 51 de este Código, que se presenten en forma extemporánea, surtirán sus efectos a partir de la fecha en que sean presentados.
 
@@ -1084,25 +900,15 @@ II. En los avisos de cambio de nombre, denominación o razón social, de domicil
 
 Las resoluciones favorables a los particulares no podrán ser revocadas o nulificadas por las autoridades administrativas.
 
-*REFORMADO, P.O. 1 DE FEBRERO DE 2019*
-
 Cuando deban ser nulificadas, será necesario promover juicio ante el Tribunal de Justicia Administrativa del Estado.
-
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
 
 La persona Titular de la Secretaría de la Hacienda Pública, el Jefe o la Jefa del Servicio Estatal Tributario de Jalisco, la persona Titular de la Dirección General de Fiscalización, la persona Titular de la Dirección General de Orientación y Servicios; así como la persona Titular de la Dirección General de Recaudación, podrán revisar las resoluciones administrativas de carácter individual no favorables a un particular emitidas por sus subordinados jerárquicamente y, en el supuesto de que se demuestre fehacientemente que las mismas se hubieran emitido en contravención a las disposiciones fiscales, podrán, por una sola vez, modificarlas o revocarlas en beneficio del contribuyente, siempre y cuando éstos no hubieren interpuesto medios de defensa y hubieren transcurrido los plazos para presentarlos, y sin que haya prescrito el crédito fiscal.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 31 DE DICIEMBRE DE 2016*
-
 Así mismo, las citadas autoridades podrán dejar sin efecto resoluciones de sus subordinados, cuando los montos determinados no rebasen de 100 veces el valor diario de la Unidad de Medida y Actualización y el contribuyente hubiese demostrado plenamente que fue dictada en contravención con las disposiciones debidas.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 31 DE DICIEMBRE DE 2016*
 
 Lo señalado en el párrafo anterior, no constituirá instancia y las resoluciones que se dicten al respecto, no podrán ser impugnadas por los contribuyentes.
 
 ###### Artículo 60.
-
-*REFORMADO, P.O. 25 DE DICIEMBRE DE 2014*
 
 Los sujetos que de acuerdo con las disposiciones fiscales estén obligados a llevar contabilidad, estarán a lo siguiente:
 
@@ -1115,8 +921,6 @@ III. Deberán conservar la documentación comprobatoria de los registros respect
 Los registros o asientos que integran la contabilidad podrán llevarse en forma manual, mecánica o en medios electrónicos. La documentación comprobatoria de dichos registros o asientos deberá estar disponible en el domicilio fiscal del contribuyente.
 
 ###### Artículo 60 A.
-
-*ADICIONADO, P.O. 25 DE DICIEMBRE DE 2014*
 
 Los sistemas y registros contables deberán satisfacer como mínimo los requisitos que permitan:
 
@@ -1133,8 +937,6 @@ V. Comprobar el cumplimiento de los requisitos relativos al otorgamiento de est�
 Lo dispuesto en este artículo no libera a los contribuyentes de la obligación de contar con los controles o libros que establezcan las leyes o reglamentos.
 
 ###### Artículo 61.
-
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
 
 Los sujetos pasivos y los responsables solidarios, en los casos que establezcan las leyes fiscales, tendrán obligación de presentar declaraciones, manifestaciones o avisos en las formas que al efecto apruebe el Servicio Estatal Tributario de Jalisco y de proporcionar los datos que en dichas formas se requieran.
 
@@ -1162,7 +964,7 @@ a) Nombre, denominación o razón social del contribuyente;
 
 b) Domicilio;
 
-c) (DEROGADO, P.O. 16 DE DICIEMBRE DE 1999)
+c) Se deroga;
 
 d) Registro Federal de Contribuyentes;
 
@@ -1170,11 +972,9 @@ e) Número de folio impreso y lugar de expedición;
 
 f) Fecha y valor de la operación, especificada en moneda nacional; y
 
-g) Cantidad y clase de mercancías, o descripción del servicio que amparen;
+g) Cantidad y clase de mercancías, o descripción del servicio que amparen.
 
 II. Cuando se utilice únicamente máquina registradora y se expida una fracción de la tira como comprobante, dicho comprobante deberá contener los requisitos mencionados en la fracción I de este artículo;
-
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
 
 III. Cuando no se utilice máquina registradora, o ésta no expida comprobante al cliente y el monto de la operación sea superior a dos veces el valor diario de la Unidad de Medida y Actualización, la expedición de comprobantes fiscales o notas de ventas con los requisitos mencionados en la fracción I, será obligatoria.
 
@@ -1188,9 +988,11 @@ VI. Las sucursales o dependencias de empresas del interior del país, que realic
 
 Es obligación de las personas que obtengan los bienes o servicios consignados en este Código, recabar los documentos correspondientes que deberán reunir los requisitos antes mencionados.
 
-### Título CUARTO · DE LOS CREDITOS FISCALES
+### TITULO CUARTO · DE LOS CRÉDITOS FISCALES
 
-#### Capítulo I · Del Nacimiento, Extinción y Determinación de los Créditos Fiscales
+#### CAPITULO I · Del Nacimiento, Extinción y Determinación
+
+de los Créditos Fiscales
 
 ###### Artículo 65.
 
@@ -1206,8 +1008,6 @@ A falta de disposición legal expresa, el pago deberá hacerse:
 
 I. Si le corresponde a las autoridades formular la liquidación, dentro de los quince días siguientes a la fecha en que haya surtido efecto la notificación de la misma;
 
-*REFORMADA, P.O. 16 DE DICIEMBRE DE 1999*
-
 II. Si les corresponde hacer la determinación a los sujetos pasivos, responsables solidarios o responsables objetivos, dentro de los quince días siguientes al nacimiento de la obligación fiscal; y
 
 III. Si se trata de obligaciones derivadas de contratos o concesiones que no señalen la fecha de pago, éste deberá hacerse dentro de los quince días siguientes a la fecha de su celebración u otorgamiento.
@@ -1218,13 +1018,9 @@ Se consideran créditos fiscales, los que tenga derecho a percibir el Estado que
 
 La falta de pago de un crédito fiscal en la fecha o plazo establecido en las leyes fiscales respectivas, determinan que el crédito sea exigible.
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
-
 Las autoridades que remitan créditos fiscales al Servicio Estatal Tributario de Jalisco para su cobro, deberán cumplir con los requisitos que mediante reglas de carácter general que establezca el Servicio Estatal Tributario de Jalisco o en su caso la Secretaría de la Hacienda Pública.
 
 ###### Artículo 68.
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2016*
 
 El monto de las contribuciones, aprovechamientos, así como de las devoluciones a cargo del fisco estatal, se actualizará por el transcurso del tiempo y con motivo de los cambios de precios en el país, para lo cual se aplicará el factor de actualización a las cantidades que se deban actualizar. Dicho factor se obtendrá dividiendo el Índice Nacional de Precios al Consumidor del mes anterior al más reciente del periodo entre el citado índice correspondiente al mes anterior al más antiguo de dicho periodo. Las contribuciones, los aprovechamientos, así como las devoluciones a cargo del fisco estatal no se actualizarán por fracciones de mes.
 
@@ -1237,8 +1033,6 @@ Tratándose del caso de devoluciones a cargo del fisco el factor de actualizaci�
 Las cantidades actualizadas, conservarán la naturaleza jurídica que tenían antes de la actualización.
 
 ###### Artículo 69.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE FEBRERO DE 2024*
 
 El Servicio Estatal Tributario de Jalisco o en su caso la Secretaría de la Hacienda Pública podrá conceder prórroga para el pago de los créditos fiscales, para que los mismos se realicen en parcialidades. La prórroga o el plazo dentro del cual deban pagarse las parcialidades no excederá de un año, salvo que se trate de adeudos cuantiosos correspondientes a ejercicios fiscales anteriores, casos en los que el plazo podrá ser hasta de tres años, el procedimiento para ambos casos es el siguiente:
 
@@ -1254,7 +1048,7 @@ c) Los recargos y algún otro concepto distinto a los señalados, excepto los ga
 
 La actualización que corresponda al periodo mencionado se efectuará conforme a lo previsto por el artículo 68 de este Código;
 
-II. El saldo que se utilizará para el cálculo de las parcialidades restantes, será el resultado de restar la primera parcialidad al saldo del adeudo inicial al que se refiere la fracción primera de este artículo;
+II. El saldo que se utilizará para el cálculo de las parcialidades restantes, será el resultado de restar la primera parcialidad al saldo del adeudo inicial al que se refiere la fracción primera de este artículo; y
 
 III. La segunda y siguientes parcialidades se calcularán tomando en consideración el saldo a que se refiere la fracción anterior y la tasa de recargos por prórroga determinada conforme a la Ley de Ingresos del Estado.
 
@@ -1292,19 +1086,13 @@ Cuando el saldo a favor del contribuyente se hubiera originado con posterioridad
 
 ###### Artículo 72.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE FEBRERO DE 2024*
-
 El pago de los créditos fiscales deberá hacerse en efectivo, con cheque certificado, cheque de caja o cualquier otro medio que autorice el Servicio Estatal Tributario de Jalisco o en su caso la Secretaría de la Hacienda Pública.
 
 Se considera como no pagado un crédito fiscal, cuando éste sea efectuado mediante cheque con cargo a una cuenta otorgada por una Institución Bancaria y el cheque sea devuelto por ésta.
 
-*REFORMADO, P.O. 16 DE DICIEMBRE DE 1999*
-
-El cheque recibido por las autoridades estatales que sea presentado en tiempo y no sea pagado dará lugar al cobro del monto del cheque y una indemnización que será siempre del 20% del valor de éste, y se exigirá independientemente de los demás conceptos a que se refiere este artículo. Para tal efecto, la autoridad requerirá al librador del cheque para que dentro de un plazo de tres días, efectúe el pago junto con la mencionada indemnización del 20%, o bien, acredite fehacientemente, con las pruebas documentales procedentes, que se realizó el pago o que dicho pago no se realizó por causas exclusivamente imputables a la institución de crédito. Transcurrido el plazo señalado sin que se obtenga el pago o se demuestre cualquiera de los extremos antes señalados, la autoridad requerirá y cobrará el monto del cheque, la indemnización mencionada y los demás accesorios que correspondan, mediante el procedimiento administrativo de ejecución, sin perjuicio de la responsabilidad que en su caso procediere.
+El cheque recibido por las autoridades estatales que sea presentado en tiempo y no sea pagado dará lugar al cobro del monto del cheque y una indemnización que será siempre del 20% del valor de éste, y se exigirá independientemente de los demás conceptos a que se refiere este artículo. Para tal efecto, la autoridad requerirá al librador del cheque para que dentro de un plazo de tres días, efectúe el pago junto con la mencionada indemnización del 20%, o bien acredite fehacientemente, con las pruebas documentales procedentes, que se realizó el pago o que dicho pago no se realizó por causas exclusivamente imputables a la institución de crédito. Transcurrido el plazo señalado sin que se obtenga el pago o se demuestre cualquiera de los extremos antes señalados, la autoridad requerirá y cobrará el monto del cheque, la indemnización mencionada y los demás accesorios que correspondan, mediante el procedimiento administrativo de ejecución, sin perjuicio de la responsabilidad que en su caso procediere.
 
 ###### Artículo 73.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE FEBRERO DE 2024*
 
 En los casos en que un contribuyente demuestre que la falta de pago de un crédito fiscal, obedece a causas imputables al Servicio Estatal Tributario de Jalisco, no habrá lugar a la causación de recargos.
 
@@ -1322,89 +1110,51 @@ III. Los impuestos, derechos, productos y aprovechamientos distintos de los señ
 
 ###### Artículo 75.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE FEBRERO DE 2024*
-
 Las autoridades fiscales devolverán las cantidades que hubiesen sido pagadas indebidamente o las que procedan conforme a las leyes fiscales, de acuerdo a las reglas que siguen:
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2016*
 
 I. Cuando el pago, se hubiere efectuado en cumplimiento de resolución de autoridad que determine la existencia de un crédito fiscal; el derecho a la devolución nace cuando dicha resolución hubiere quedado insubsistente;
 
 II. Tratándose de créditos fiscales cuyo importe hubiere sido efectivamente retenido a los sujetos pasivos, el derecho a la devolución sólo corresponderá a éstos; y
 
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2016*
-
 III. En los casos no previstos en las fracciones anteriores, tendrán derecho a la devolución, quienes hubieren efectuado el entero respectivo.
 
 ###### Artículo 76.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE FEBRERO DE 2024*
-
 Para que se haga la devolución de cantidades pagadas indebidamente o las que procedan conforme a la ley, será necesario que se dicte el acuerdo por la autoridad fiscal competente o el servidor público autorizado conforme al Reglamento Interno del Servicio Estatal Tributario de Jalisco, y/o el Reglamento Interno de la Secretaría de la Hacienda Pública, cada una en el ámbito de sus competencias.
-
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 31 DE DICIEMBRE DE 2016*
 
 La devolución se hará de oficio, o a petición del interesado, en cuyo caso se realizará dentro del plazo de los tres meses siguientes a la fecha en que se presente la solicitud ante la autoridad competente con todos los datos, informes y documentos que comprueben la procedencia.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2016*
-
 Las autoridades fiscales, para verificar la procedencia de la devolución requerirán al contribuyente, en un plazo no mayor de veinte días posteriores a la presentación de la solicitud de devolución, los datos, informes, o documentos que consideren necesarios y que estén relacionados con la misma.
-
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2013*
 
 Para efecto de lo dispuesto en el párrafo anterior las autoridades fiscales, requerirán al promovente, a fin de que en un plazo no mayor de quince días, cumpla con lo solicitado, apercibido, que de no hacerlo en dicho plazo, se le tendrá por desistido de la solicitud de devolución correspondiente.
 
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2013*
-
 El plazo citado en el párrafo que antecede podrá prorrogarse hasta por 10 días más a solicitud del promovente.
-
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2013*
 
 Las autoridades fiscales solo podrán efectuar un nuevo requerimiento, dentro de los diez días siguientes a la fecha en la que se haya cumplido el primer requerimiento, cuando se refiera a datos, informes o documentos que hayan sido aportados por el contribuyente al atender dicho requerimiento. Para el cumplimiento del segundo requerimiento el contribuyente contará con un plazo de diez días y le será aplicable el apercibimiento a que se refiere el párrafo cuarto del presente artículo. Cuando la autoridad requiera datos, informes o documentos, antes señalados, el período transcurrido entre la fecha en que se hubiera notificado el requerimiento de los mismos y la fecha en que estos sean proporcionados en su totalidad por el contribuyente, no se computará en la determinación del plazo para la devolución señalado en el párrafo segundo del presente artículo.
 
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2013*
-
 No se considerará que las autoridades fiscales inician el ejercicio de sus facultades de comprobación, cuando, soliciten los datos, informes y documentos a que se refieren los párrafos tercero y quinto, pudiendo ejercerlas en cualquier momento.
-
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2013*
 
 Solo procederá la devolución de pago de lo indebido, a los sujetos pasivos de la relación tributaria, en los términos que establece el presente código.
 
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2013*
-
 Las autoridades fiscales, deberán pagar la devolución que proceda, actualizada conforme a lo previsto en el artículo 68, de este Código, desde el mes en que se presentó la solicitud hasta aquél en que la devolución se efectúe. Si la devolución no se hubiera efectuado en el plazo de tres meses, las autoridades fiscales pagarán intereses que se calcularán a partir del día siguiente al del vencimiento de dicho plazo, conforme a una tasa que se aplicará sobre la devolución actualizada, y que será igual a la prevista para los recargos, en los términos del artículo 71 de este Código.
-
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2013*
 
 En ningún caso, los intereses a cargo del fisco estatal excederán de los que se generen en cinco años.
 
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2013*
-
 Si la devolución se hubiera efectuado y no procediera, se causarán recargos en los términos del artículo 71, de este Código, sobre las cantidades actualizadas tanto por las devueltas indebidamente como por la de los posibles intereses pagados por las autoridades fiscales, a partir de la fecha de la devolución.
-
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2013*
 
 La obligación de devolver prescribe en los mismos términos y condiciones que el crédito fiscal.
 
 ###### Artículo 76 Bis.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE FEBRERO DE 2024*
-
 Las autoridades fiscales estarán obligadas a devolver las cantidades que hubiesen sido depositadas para garantizar las resultas de un juicio, cuando el Tribunal respectivo ordene expresamente la devolución de las cantidades, por no ser necesaria la fianza.
-
-*ADICIONADO, P.O. 4 DE NOVIEMBRE DE 2017*
 
 La devolución de las cantidades a que se refiere el párrafo anterior deberá realizarse en un plazo máximo de diez días hábiles.
 
-*ADICIONADO, P.O. 4 DE NOVIEMBRE DE 2017*
-
 Sólo deberá requerirse el billete de depósito en original y el acuerdo del Tribunal en que se autorice la cancelación del billete y la devolución del numerario. El billete de depósito deberá señalar el beneficiario de la devolución del numerario.
 
-##### Sección PRIMERA · De la Compensación
+##### SECCIÓN PRIMERA · De la Compensación
 
 ###### Artículo 77.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2016*
 
 Los contribuyentes obligados a presentar declaración, podrán optar por compensar las cantidades que tengan a su favor, contra las que estén obligados a pagar por adeudo propio o por retención a terceros, incluyendo sus accesorios.
 
@@ -1420,19 +1170,13 @@ Se entenderá que es una misma contribución si se trata del mismo impuesto o de
 
 ###### Artículo 78.
 
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2013*
-
-La compensación entre la Hacienda del Estado y la de los Municipios podrá operar, respecto de cualquier clase de créditos o deudas, si unos y otras son líquidos y exigibles, y exista acuerdo al respecto entre ambas partes.
-
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
+La compensación entre la Hacienda del Estado y la de los municipios podrá operar, respecto de cualquier clase de créditos o deudas, si unos y otras son líquidos y exigibles, y exista acuerdo al respecto entre ambas partes.
 
 La compensación será declarada por el Servicio Estatal Tributario de Jalisco o en su caso la Secretaría de la Hacienda, previo acuerdo, a petición del Municipio interesado.
 
-##### Sección SEGUNDA · De las Exenciones
+##### SECCIÓN SEGUNDA · De las Exenciones
 
 ###### Artículo 79.
-
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2013*
 
 Estarán exentos del pago de impuestos, salvo lo que las leyes fiscales determinen:
 
@@ -1442,15 +1186,11 @@ II. Las demás que señalen las leyes fiscales del Estado.
 
 ###### Artículo 80.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE FEBRERO DE 2024*
-
 La persona titular del Gobierno del Estado, la persona Titular de la Secretaría de la Hacienda Pública y persona titular del Servicio Estatal Tributario de Jalisco, previo acuerdo administrativo, podrán conceder plazos para el pago de créditos fiscales, condonar total o parcialmente los recargos y los accesorios, así como conceder autorizaciones sobre situaciones reales y concretas, especialmente, cuando por causas graves o calamidades públicas se afecte la situación de alguna región o rama de actividad económica del Estado.
 
 Asimismo, el Gobernador del Estado, estará facultado para que, mediante acuerdo que dicte, otorgue estímulos fiscales a los contribuyentes, para apoyar el desarrollo de las distintas ramas de la actividad económica en la entidad.
 
 Los acuerdos que al respecto se dicten, determinarán los sujetos que gozarán de los estímulos, la región o las ramas de actividades favorecidas, así como los requisitos que deban satisfacerse y el período de vigencia del beneficio.
-
-*REFORMADO [N. DE E ADICIONADO], P.O. 7 DE OCTUBRE DE 2023*
 
 El Secretario de Administración previo acuerdo administrativo, podrá conceder plazos para el pago de créditos fiscales, condonar total o parcialmente los recargos y los accesoriosde (sic) los adeudos que se generen por servicio de guarda y custodia de vehículos, mercancía u objetos varios que se encuentren bajo su resguardo en los depósitos administrados y autorizados por la Secretaría de Administración.
 
@@ -1458,35 +1198,23 @@ El Secretario de Administración previo acuerdo administrativo, podrá conceder 
 
 La solicitud de condonación de multas, que no tendrá el carácter de recurso, sólo podrá hacerse valer cuando las resoluciones que las impongan, sean definitivas.
 
-##### Sección TERCERA · De las Cancelaciones
+##### SECCIÓN TERCERA · De las Cancelaciones
 
 ###### Artículo 82.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE FEBRERO DE 2024*
-
 El Servicio Estatal Tributario de Jalisco podrá cancelar créditos fiscales por incosteabilidad en el cobro o por insolvencia del deudor o de los responsables solidarios.
-
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2021*
 
 Se consideran créditos de cobro incosteable, aquéllos cuyo importe sea inferior o igual al equivalente en moneda nacional a 200 unidades de inversión, aquéllos cuyo importe sea inferior o igual al equivalente en moneda nacional a 20,000 unidades de inversión y cuyo costo de recuperación rebase el 75% del importe del crédito, así como aquéllos cuyo costo de recuperación sea igual o mayor a su importe.
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2021*
-
 Se consideran insolventes los deudores o los responsables solidarios cuando no tengan bienes embargables para cubrir el crédito o éstos ya se hubieran realizado, cuando no se puedan localizar o cuando hubieran fallecido sin dejar bienes que puedan ser objeto del procedimiento administrativo de ejecución.
-
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2021*
 
 Cuando el deudor tenga dos o más créditos a su cargo, todos ellos se sumarán para determinar si se cumplen los requisitos señalados. Los importes a que se refiere el segundo párrafo de este artículo, se determinarán de conformidad con las disposiciones aplicables.
 
 ###### Artículo 83.
 
-*REFORMADO, P.O. 1 DE FEBRERO DE 2019*
-
 Las resoluciones favorables a los particulares, no podrán ser revocadas, modificadas o nulificadas, salvo que así lo resuelva el Tribunal de Justicia Administrativa del Estado de Jalisco.
 
 ###### Artículo 84.
-
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
 
 La cancelación de los créditos fiscales se sujetará a las reglas de carácter general que dicte para tal efecto el Servicio Estatal Tributario de Jalisco.
 
@@ -1494,43 +1222,29 @@ La cancelación de los créditos fiscales se sujetará a las reglas de carácter
 
 Las multas cuya imposición hubiere quedado firme, deberán ser condonadas totalmente si, por pruebas diversas de las presentadas ante las autoridades correspondientes, se demuestra que no se cometió la infracción o que la persona a que se atribuye no es la responsable.
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
-
 Las multas por infracciones a diversas disposiciones y reglamentos no fiscales, cuyo cobro se realice por conducto del Servicio Estatal Tributario de Jalisco, así como las multas por infracciones a las leyes fiscales, podrán ser condonadas por la persona Titular de la Secretaría de la Hacienda Pública, persona titular del Servicio Estatal Tributario de Jalisco, o el servidor público que conforme al Reglamento Interno Servicio Estatal Tributario de Jalisco, quienes apreciarán la gravedad de las mismas y las demás circunstancias del caso.
 
 ###### Artículo 86.
-
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
 
 El Servicio Estatal Tributario de Jalisco rectificará, en cualquier momento, de oficio o a instancia del interesado, los errores materiales o de hecho y, en su caso, los aritméticos, que contengan las declaraciones de los contribuyentes o las determinaciones o liquidaciones practicadas por las Unidades Administrativas y Unidades de Organización del Servicio Estatal Tributario de Jalisco, siempre que no hubiesen transcurrido más de cinco años desde la fecha en que se presentó la declaración o se notificó la liquidación, según se trate.
 
 ###### Artículo 87.
 
-*REFORMADO, P.O. 1 DE FEBRERO DE 2019*
-
 Cuando la situación económica de los contribuyentes sea insuficiente para pagar en su totalidad, los impuestos, derechos, recargos y multas que adeuden, el Gobernador del Estado por conducto de la Secretaría de la Hacienda Pública, podrá celebrar convenio con aquellos, respecto del pago de dichos créditos fiscales, mismos que se suscribirán en los términos que fije el Gobernador, de acuerdo a la legislación común y del presente Código.
 
 ###### Artículo 88.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE OCTUBRE DE 2021*
-
 Se extinguirán los créditos fiscales transcurridos cinco años contados a partir de que se haya realizado el registro como incobrables.
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2021*
-
 Se consideran créditos incobrables, cuando exista imposibilidad práctica de cobro. Para estos efectos, existe imposibilidad práctica de cobro, cuando los deudores no tengan bienes embargables, cuando no se tengan datos suficientes de identificación del deudor o de ubicación de su posible domicilio, el deudor hubiera fallecido o desaparecido sin dejar bienes a su nombre o cuando por sentencia firme hubiera sido declarado en quiebra por falta de activo.
-
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
 
 La persona titular del Servicio Estatal Tributario de Jalisco o en su caso la persona titular de la Secretaría de la Hacienda Pública, podrán autorizar cancelaciones de créditos fiscales, por cantidades mayores de manera discrecional, tomando en cuenta las causas que lo justifiquen.
 
 ###### Artículo 89.
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2021*
-
 La cancelación de créditos fiscales en las cuentas públicas, por incosteabilidad en el cobro, por insolvencia del sujeto pasivo o por considerarse como incobrable, no libera a los responsables solidarios u objetivos de su obligación.
 
-##### Sección CUARTA · De la Prescripción
+##### SECCIÓN CUARTA · De la Prescripción
 
 ###### Artículo 90.
 
@@ -1538,25 +1252,19 @@ Las obligaciones ante la Hacienda del Estado y los créditos a favor de éste, p
 
 La prescripción del crédito principal extingue simultáneamente los recargos, sanciones y gastos de ejecución.
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
-
 La prescripción se inicia a partir de la fecha en que el crédito o el cumplimiento de la obligación pudieron ser legalmente exigidos y será reconocida o declarada por el Servicio Estatal Tributario de Jalisco, a petición de cualquier interesado.
 
-###### Artículo 90 A.
-
-*ADICIONADO, P.O. 14 DE DICIEMBRE DE 2013*
+###### Artículo 90-A.
 
 El plazo para que se configure la prescripción no podrá exceder de diez años contados a partir de que el crédito fiscal pudo ser legalmente exigido, salvo que dicho plazo se encuentre suspendido porque el contribuyente hubiere desocupado su domicilio fiscal, sin haber presentado el aviso correspondiente, o en su caso por los supuestos señalados en los artículos 191 y 192 de este Código.
 
 ###### Artículo 91.
 
-*REFORMADO, P.O. 29 DE OCTUBRE DE 2011*
-
 La prescripción se interrumpe:
 
 I. Con cada gestión de cobro notificada en los términos del artículo 94 de este Código, dentro del procedimiento administrativo de ejecución;
 
-II. Por el reconocimiento expreso o tácito del deudor, respecto de la existencia de la obligación de que se trate, o
+II. Por el reconocimiento expreso o tácito del deudor, respecto de la existencia de la obligación de que se trate; o
 
 III. Cuando el contribuyente desocupe su domicilio fiscal sin presentar el aviso de cambio correspondiente o cuando señale de manera incorrecta su domicilio fiscal, así como cuando no dé el aviso correspondiente de cambio de nombre, razón o denominación social.
 
@@ -1566,7 +1274,7 @@ De los requisitos señalados en las fracciones I y II del presente artículo deb
 
 Los particulares podrán solicitar que se declare que ha prescrito algún crédito fiscal a su cargo, o que se han extinguido las facultades de las autoridades, para determinarlo o liquidarlo.
 
-#### Capítulo II · Del Trámite Administrativo y Notificación
+#### CAPITULO II · Del Trámite Administrativo y Notificación
 
 ###### Artículo 93.
 
@@ -1578,15 +1286,9 @@ Los interesados podrán autorizar por escrito, en cada caso, a persona que en su
 
 ###### Artículo 94.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2016*
-
 Las notificaciones de los citatorios, requerimientos, emplazamientos, solicitudes de informes o documentos y las de acuerdos o resoluciones administrativas que puedan ser recurridas, se harán:
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 26 DE OCTUBRE DE 2021*
-
 I. Personalmente, por correo certificado con acuse de recibo o por mensaje de datos, ambos con acuse de recibo físico o en el buzón tributario respectivamente.
-
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
 
 La notificación electrónica de documentos digitales se realizará en el buzón tributario. Que para tales efectos el Servicio Estatal Tributario de Jalisco podrá establecer reglas de carácter general.
 
@@ -1612,39 +1314,23 @@ II. Por correo ordinario o por telegrama, cuando se trate de actos distintos se�
 
 III. Por edictos, en el caso de que la persona a quien deba notificarse hubiera fallecido y no se conozca al representante de la sucesión;
 
-*REFORMADA, P.O. 26 DE OCTUBRE DE 2021*
-
 IV. Por estrados, cuando la persona a quien deba notificarse, desocupe, desaparezca o no sea localizable en el domicilio que hubiere señalado para efectos del Registro Estatal de Contribuyentes, se ignore su domicilio o el de su representante, así mismo si el contribuyente o su representante legal se oponen a la diligencia, debiendo levantar acta circunstanciada de dicha oposición y en los demás casos que señalan las leyes fiscales y éste Código; o
 
-V. Por instructivo, en los casos a que se refiere el artículo 96 de este Código.
+V. Por Instructivo, en los casos a que se refiere el artículo 96 de este Código.
 
 ###### Artículo 95.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE FEBRERO DE 2024*
-
 Las personas físicas y morales inscritas en el Registro Estatal de Contribuyentes tendrán asignado un buzón tributario, consistente en un sistema de comunicación electrónico ubicado en la página de Internet del Servicio Estatal Tributario de Jalisco, a través del cual:
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2016*
 
 La autoridad fiscal realizará la notificación de cualquier acto o resolución administrativa que emita, en documentos digitales, incluyendo cualquiera que pueda ser recurrido.
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
-
 Las personas físicas y morales que tengan asignado un buzón tributario deberán consultarlo dentro de los tres días siguientes a aquél en que reciban un aviso electrónico enviado por el Servicio Estatal Tributario de Jalisco, mediante los mecanismos de comunicación que el contribuyente elija de entre los que se den a conocer a través de reglas de carácter general.
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2016*
 
 La autoridad enviará por única ocasión, por medio del mecanismo elegido, un aviso de confirmación que servirá para corroborar la autenticidad y correcto funcionamiento de éste.
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
-
 Para los efectos mencionados en el párrafo anterior, se deberá contar con un certificado que confirme el vínculo entre un firmante y los datos de creación de una firma electrónica avanzada, expedido por el Servicio Estatal Tributario de Jalisco.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2016*
-
 En los documentos digitales, una firma electrónica avanzada amparada por un certificado vigente sustituirá a la firma autógrafa del firmante, garantizará la integridad del documento y producirá los mismos efectos que las leyes otorgan a los documentos con firma autógrafa, teniendo el mismo valor probatorio.
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2016*
 
 Se entiende por documento digital todo mensaje de datos que contiene información o escritura generada, enviada, recibida o archivada por medios electrónicos, ópticos o de cualquier otra tecnología.
 
@@ -1652,35 +1338,19 @@ Se entiende por documento digital todo mensaje de datos que contiene informació
 
 Las notificaciones personales se harán en el domicilio de la persona, a quien se deba notificar, y que haya señalado ante las autoridades fiscales, en el procedimiento administrativo de que se trate, a falta de señalamiento, se estará a las reglas del artículo 47 de este código. Dichas notificaciones podrán practicarse en las oficinas de las autoridades fiscales, si las personas a quienes deba notificarse se presentan, por cualquier circunstancia en ellas, o en el lugar en que se encuentren, previa identificación.
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2021*
-
 Las notificaciones se entenderán con la persona que debe ser notificada o su representante legal; a falta de ambos, el notificador, cerciorado de que sea el domicilio fiscal, dejará citatorio con cualquier persona que se encuentre en el domicilio, para que se le espere, a una hora fija del día hábil siguiente.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 26 DE OCTUBRE DE 2021*
 
 Si el domicilio se encontrare cerrado, el citatorio se dejará con el vecino más próximo.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 26 DE OCTUBRE DE 2021*
-
 Ante la negativa de terceros en el domicilio al momento de que sea necesario dejar citatorio, la cita se hará por instructivo fijándolo en el acceso principal del domicilio, levantando constancia.
-
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2021*
 
 Si la persona a quien haya de notificarse no atendiere el citatorio, la notificación se realizará con cualquier persona que se encuentre en el domicilio en que se realice la diligencia.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 26 DE OCTUBRE DE 2021*
-
 Si la persona que se encuentra en el domicilio se negare a recibir la diligencia o el domicilio se encontrare cerrado, la notificación se realizará por instructivo que se fijará en la puerta del domicilio.
-
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 26 DE OCTUBRE DE 2021*
 
 En el momento de la notificación se entregará al notificado o a la persona con quien se entienda la diligencia, copia del documento a que se refiere la notificación.
 
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 26 DE OCTUBRE DE 2021*
-
 De las diligencias en que conste la notificación o cita, el notificador levantará acta circunstanciada por escrito.
-
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 26 DE OCTUBRE DE 2021*
 
 Si las notificaciones se refieren a requerimientos para el cumplimiento de obligaciones no satisfechas dentro de los plazos legales, se causarán gastos de ejecución, a cargo de quien incurrió en el incumplimiento de la obligación.
 
@@ -1690,19 +1360,13 @@ Las notificaciones por oficio o telegrama se harán en el domicilio que el inter
 
 ###### Artículo 98.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2016*
-
 Las notificaciones por edictos se realizarán, haciendo publicaciones que contendrán un resumen de las resoluciones por notificar; dichas publicaciones deberán efectuarse por tres veces consecutivas en el Periódico Oficial El Estado de Jalisco, en uno de los diarios de mayor circulación en la entidad con cargo al contribuyente o en la página electrónica que al efecto establezcan las autoridades fiscales. Se tendrá como fecha de notificación la de la última publicación.
 
 ###### Artículo 99.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2016*
-
-Para las notificaciones por estrados se harán fijando durante cinco días el documento que se pretenda notificar en un sitio abierto al público, en las oficinas de la autoridad que efectúe la notificación o en la página electrónica que al efecto establezcan las autoridades fiscales; dicho plazo se contará a partir del día siguiente a aquél en que el documento fue fijado o publicado según corresponda; la autoridad dejará constancia de ello en el expediente respectivo. En estos casos, se tendrá como fecha de notificación, la del sexto día hábil, contado a partir del día siguiente a aquél en que se hubiera fijado o publicado el documento.
+Para las notificaciones por estrados se harán fijando durante cinco días el documento que se pretenda notificar en un sitio abierto al público, en las oficinas de la autoridad que efectúe la notificación o en la página electrónica que al efecto establezcan las autoridades fiscales; dicho plazo se contará a partir del día siguiente a aquél en que el documento fue fijado o publicado según corresponda; la autoridad dejará constancia de ello en el expediente respectivo. En estos casos, se tendrá como fecha de notificación la del sexto día hábil, contado a partir del día siguiente a aquél en que se hubiera fijado o publicado el documento.
 
 ###### Artículo 100.
-
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 1 DE FEBRERO DE 2019*
 
 Los actos administrativos que se deban notificar deberán contener, por lo menos, los siguientes requisitos:
 
@@ -1712,11 +1376,7 @@ II. La autoridad que lo emite;
 
 III. Deberá estar fundado y motivado, y expresar la resolución, objeto o propósito de que se trate; y
 
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2016*
-
 IV. La firma del servidor público que lo dicte y, en su caso, el nombre o nombres de las personas a las que vaya dirigido. Cuando se ignore el nombre de la persona a la que va dirigido, se señalarán los datos suficientes que permitan su identificación. En el caso de resoluciones administrativas que consten en documentos digitales, deberán tener la firma electrónica avanzada del funcionario competente, la que tendrá el mismo valor que la firma autógrafa.
-
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
 
 Para la emisión y regulación de la firma electrónica avanzada de los funcionarios pertenecientes a la Secretaría de la Hacienda Pública y al Servicio Estatal Tributario de Jalisco, serán aplicables las disposiciones previstas en la Ley de Firma Electrónica Avanzada para el Estado de Jalisco y sus Municipios.
 
@@ -1724,11 +1384,7 @@ En caso de resoluciones administrativas que consten en documentos impresos, el f
 
 Para dichos efectos, la impresión de caracteres consistente en el sello resultado del acto de firmar con la firma electrónica avanzada amparada por un certificado vigente a la fecha de la resolución, que se encuentre contenida en el documento impreso, producirá los mismos efectos que las Leyes otorgan a los documentos con firma autógrafa, teniendo el mismo valor probatorio.
 
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 31 DE DICIEMBRE DE 2016*
-
 Si se trata de resoluciones administrativas que determinen la responsabilidad solidaria se señalará, además, la causa legal de la responsabilidad.
-
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 31 DE DICIEMBRE DE 2016*
 
 Las notificaciones surtirán sus efectos el día hábil siguiente al que fueron hechas.
 
@@ -1748,23 +1404,13 @@ No obstante lo dispuesto en los párrafos anteriores, si el último día del pla
 
 ###### Artículo 103.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE DICIEMBRE DE 2014*
-
-Para los efectos de cómputos de plazos fiscales, son días inhábiles el 1° de enero, el primer lunes de febrero en conmemoración del 5 de febrero, el tercer lunes de marzo en conmemoración del 21 de marzo, 1° y 5 de mayo, 16 y 28 de septiembre, 12 de octubre, 2 y tercer lunes de noviembre en conmemoración del 20 de noviembre, 25 de diciembre, el día correspondiente a la transmisión del Poder Ejecutivo Federal y los sábados y domingos.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 31 DE DICIEMBRE DE 2016*
+Para los efectos de cómputos de plazos fiscales, son días inhábiles el 1º de enero, el primer lunes de febrero en conmemoración del 5 de febrero, el tercer lunes de marzo en conmemoración del 21 de marzo, 1º y 5 de mayo, 16 y 28 de septiembre, 12 de octubre, 2 y tercer lunes de noviembre en conmemoración del 20 de noviembre, 25 de diciembre, el día correspondiente a la transmisión del Poder Ejecutivo Federal y los sábados y domingos.
 
 También son días inhábiles aquellos en que tengan vacaciones generales las autoridades fiscales.
 
-*REFORMADO, P.O. 16 DE DICIEMBRE DE 1999) (REFORMADO [N. DE E. REPUBLICADO Y REUBICADO], P.O. 31 DE DICIEMBRE DE 2016*
-
 La presencia de personal de guardia por vacaciones generales, no habilita los días en que se suspendan las labores.
 
-*REFORMADO [N. DE E. Y REUBICADO], P.O. 31 DE DICIEMBRE DE 2016*
-
 La práctica de diligencias por las autoridades fiscales deberá efectuarse en días y horas hábiles, que son las comprendidas de lunes a viernes, de 7:30 a 18:00 horas. Una diligencia de notificación iniciada en horas hábiles podrá concluirse en hora inhábil sin afectar su validez. Las autoridades fiscales, para la práctica de auditoría (sic) domiciliarias, del procedimiento administrativo de ejecución, de notificaciones y de embargos precautorios, podrán habilitar los días y horas inhábiles, cuando la persona con quien se va a practicar la diligencia realice las actividades por las que deba pagar contribuciones en días u horas inhábiles, esta circunstancia deberá comunicarse a los particulares y no alterará el cálculo de plazos.
-
-*REFORMADO [N. DE E. REPUBLICADO Y REUBICADO], P.O. 31 DE DICIEMBRE DE 2016*
 
 También se podrá continuar en días u horas inhábiles una diligencia iniciada en días y horas hábiles, cuando la continuación tenga por objeto el aseguramiento de contabilidad o de bienes del particular, debiendo de asentarse en las actas parciales y en el acta final.
 
@@ -1772,9 +1418,9 @@ También se podrá continuar en días u horas inhábiles una diligencia iniciada
 
 Salvo que las leyes fiscales o resoluciones señalen una fecha determinada para la iniciación de los términos, éstos se computarán a partir del día hábil siguiente al en que surta sus efectos la notificación o en que se realicen los actos que las disposiciones legales o resoluciones administrativas prevengan.
 
-### Título QUINTO · DE LAS INFRACCIONES Y SANCIONES
+### TITULO QUINTO · DE LAS INFRACCIONES Y SANCIONES
 
-#### Capítulo I · De las Reglas de Aplicación
+#### CAPITULO I · De las Reglas de Aplicación
 
 ###### Artículo 105.
 
@@ -1786,17 +1432,11 @@ La aplicación de las sanciones administrativas que procedan, se harán sin perj
 
 ###### Artículo 106.
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
-
 Los servidores públicos ante quienes, con motivo de sus funciones se presente algún libro, objeto o documento que carezca total o parcialmente de los requisitos exigidos por las leyes fiscales, harán la denuncia respectiva a la autoridad competente para no incurrir en responsabilidades.
 
 ###### Artículo 107.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 1 DE FEBRERO DE 2019*
-
 En cada infracción de las señaladas en este Código o en las leyes de carácter fiscal, se aplicarán las sanciones correspondientes, conforme a las reglas siguientes:
-
-*REFORMADA, P.O. 25 DE DICIEMBRE DE 2014*
 
 I. Las autoridades fiscales al imponer las sanciones que correspondan, tomarán en cuenta la importancia de la infracción, la reincidencia en la comisión de infracciones, si es conducta agravada, las condiciones del contribuyente y la conveniencia de destruir prácticas establecidas, tanto para evadir el pago de créditos fiscales, como para infringir en cualquier otra forma las disposiciones legales o reglamentarias;
 
@@ -1812,151 +1452,81 @@ VI. Cuando las infracciones se estimen leves y consistan en hechos, omisiones o 
 
 VII. Cuando se estime que la infracción cometida es leve y que no ha tenido como consecuencia la evasión del impuesto, se impondrá el mínimo de la sanción que corresponda, apercibiéndose al infractor de que se le castigará como reincidente si vuelve a incurrir en la infracción;
 
-*ADICIONADO, P.O. 25 DE DICIEMBRE DE 2014*
-
 Se considera agravante, la omisión en el entero de contribuciones que se hayan retenido o recaudado de los contribuyentes, por lo que la multa se aumentará de un 50% a un 75% del importe de las contribuciones retenidas o recaudadas y no enteradas.
 
 VIII. Cuando se omita el pago de un crédito fiscal, que corresponda a los actos o contratos que se hagan constar en escrituras públicas o minutas extendidas ante fedatario público, la sanción se impondrá exclusivamente a los notarios o corredores y los otorgantes sólo quedarán obligados a pagar los impuestos omitidos. Si la infracción se cometiere por inexactitud o falsedad de los datos proporcionados por los interesados, la sanción se aplicará a los sujetos del contrato;
 
 IX. Cuando la liquidación de algún crédito fiscal, esté encomendada a servidores públicos del Estado o de los municipios, éstos serán responsables de las infracciones que cometan y se les aplicarán las sanciones que correspondan, quedando únicamente obligados los contribuyentes a pagar el crédito fiscal omitido, excepto en los casos en que este código o alguna ley fiscal disponga que no se podrá exigir al contribuyente dicho pago;
 
-*REFORMADA, P.O. 24 DE FEBRERO DE 2024*
-
 X. El Servicio Estatal Tributario de Jalisco no impondrá multas cuando se cumplan en forma espontánea las obligaciones fiscales fuera de los plazos señalados por las leyes fiscales o cuando se haya incurrido en infracción por causa de fuerza mayor o de caso fortuito. No se considerará que el pago es espontáneo, cuando medie requerimiento, auditoría, excitativa o cualquiera otra gestión de cobro efectuada por las autoridades fiscales; y
-
-*REFORMADA, P.O. 25 DE DICIEMBRE DE 2014*
 
 XI. Cuando las multas impuestas por las autoridades fiscales, se paguen dentro del plazo de 10 días hábiles siguientes contados a partir de que surta efectos su notificación, la sanción se reducirá en un 30 por ciento de su monto, sin necesidad de que la autoridad que la impuso dicte nueva resolución.
 
 ###### Artículo 108.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2016*
-
 Son infracciones cuya responsabilidad recae sobre los sujetos pasivos de la relación jurídico tributaria, las que a continuación se indican, debiéndose aplicar las sanciones siguientes:
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2016*
 
 I. No cumplir con las obligaciones que señalan las leyes fiscales, de inscribirse o registrarse, ante el Registro Estatal de Contribuyentes o ante cualquier padrón a que se encuentren obligados los sujetos pasivos en términos de las leyes respectivas, o hacerlo fuera de los plazos legales; multa de 50 a 100 veces el valor diario de Unidad de Medida y Actualización.
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
-
 I. BIS. No incluir en las manifestaciones para su inscripción al Registro Estatal de Contribuyentes todas las actividades por las que sea contribuyente habitual, o no expresar su número de registro estatal, en las declaraciones, manifestaciones, promociones solicitudes o gestiones que hagan ante cualquier oficina o autoridad, multa de 5 a 10 veces el valor diario de la Unidad de Medida y Actualización;
-
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
 
 II. Manifestar, mediante interpósita persona, negociaciones propias, o recibir ingresos gravables, dejando de pagar total o parcialmente los impuestos correspondientes, multas de 10 a 100 veces el valor diario de la Unidad de Medida y Actualización;
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
-
 III. No obtener oportunamente los permisos, comprobantes de registro, libros, resellos o cualquier otro documento exigido por las leyes fiscales; no tenerlos en los lugares señalados, o no devolverlos oportunamente dentro del plazo establecido, multas de 1 a 20 veces el valor diario de la Unidad de Medida y Actualización;
-
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
 
 IV. Iniciar cualquier actividad económica sin cumplir con los requisitos exigidos por las distintas leyes fiscales, multas de 1 a 10 veces el valor diario de la Unidad de Medida y Actualización;
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
-
 V. No llevar los libros de contabilidad que requieran las leyes fiscales; llevarlos en forma distinta a como éstas establezcan; no hacer los registros correspondientes a las operaciones efectuadas o hacerlos incompletos, inexactos o fuera de los plazos respectivos, multas de 10 a 100 veces el valor diario de la Unidad de Medida y Actualización;
-
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
 
 VI. Llevar doble juego de libros, multas de 20 a 200 veces el valor diario de la Unidad de Medida y Actualización;
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
-
 VII. Hacer, mandar hacer o permitir, en su contabilidad, anotaciones, registros, cuentas, nombres, cantidades o datos falsos; alterar, raspar o tachar, en perjuicio del fisco, cualquiera anotación, registro o constancia hecha en la contabilidad; o mandar o consentir que hagan esas alteraciones, raspaduras o tachaduras, multas de 20 a 200 veces el valor diario de la Unidad de Medida y Actualización;
-
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
 
 VIII. Destruir, inutilizar o no conservar los libros, archivos y documentación comprobatoria, cuando no haya transcurrido el plazo de 5 años, multas de 20 a 200 veces el valor diario de la Unidad de Medida y Actualización;
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
-
 IX. No presentar o hacerlo de manera extemporánea, los libros, boletos, billetes y contraseñas o sistemas de contabilidad, para su autorización o resello, cuando así lo exijan las leyes fiscales, multas de 10 a 100 veces el valor diario de la Unidad de Medida y Actualización;
-
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
 
 X. No devolver oportunamente, a las autoridades, los comprobantes de pago de las obligaciones fiscales, cuando lo exijan las leyes relativas, multas de 10 a 100 veces el valor diario de la Unidad de Medida y Actualización;
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016) (F. DE E., P.O. 11 DE OCTUBRE DE 2016*
-
 XI. Faltar a la obligación de expedir recibos, comprobantes fiscales, notas de venta o cualesquiera otros documentos que señalen las leyes fiscales, o expedirlos sin que reúnan los requisitos correspondientes; no exigirlos cuando tengan obligación de hacerlo. No consignar por escrito los actos, convenios o contratos que, de acuerdo con las leyes fiscales, deban constar en esa forma, multa de 20 a 200 veces el valor diario de la Unidad de Medida y Actualización;
-
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
 
 XII. No presentar, o hacer extemporáneamente, los avisos, declaraciones, contratos, solicitudes, datos, informes, copias, libros o documentos que exijan las leyes fiscales, así como no presentarlos o aclararlos, cuando las autoridades fiscales lo soliciten, multa de 10 a 100 veces el valor diario de la Unidad de Medida y Actualización; tratándose de la no presentación o presentación extemporánea de declaraciones o avisos exigidos por las disposiciones fiscales, la multa se impondrá por cada declaración o aviso no presentado o presentado en forma extemporánea;
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
-
 XII BIS. No presentar o hacerlo extemporáneamente, el aviso de cambio de domicilio o de propietario en el padrón de vehículos a que se refiere el artículo 70 fracción II último párrafo de la Ley de Hacienda del Estado de Jalisco, multa de 20 a 50 veces el valor diario de la Unidad de Medida y Actualización. La multa tendrá carácter incondonable;
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2016*
 
 XIII. Presentar los avisos, declaraciones, solicitudes, datos, informes, copias, libros y documentos que exijan las leyes fiscales, incompletos o con errores que traigan consigo la evasión de un crédito fiscal, multas de 10 a 100 veces el valor diario de la Unidad de Medida y Actualización; cuando no pueda precisarse el monto del crédito fiscal omitido. De lo contrario, la multa será hasta de tres tantos del importe de dicha contribución;
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
-
 XIV. Presentar los avisos, declaraciones, datos, informes, copias, libros y documentos a que se refieren las dos fracciones anteriores, alterados o falsificados, multas de 10 a 100 veces el valor diario de la Unidad de Medida y Actualización;
-
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
 
 XV. Declarar ingresos menores de los percibidos; ocultar u omitir bienes o existencias que deban figurar en los inventarios, o listarlos a precios inferiores de los reales; no practicar los inventarios y balances que prevengan las leyes fiscales, o hacerlo fuera de los plazos que éstas dispongan, multa por el equivalente de 10 a 100 veces el valor diario de la Unidad de Medida y Actualización;
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
-
 XVI. No pagar en forma total o parcial los impuestos o derechos en los plazos señalados por las leyes fiscales, con multas de 10 a 100 veces el valor diario de la Unidad de Medida y Actualización;
-
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
 
 XVII. Evadir el pago de las obligaciones fiscales, como consecuencia de inexactitudes, simulaciones, falsificaciones y otras maniobras, o beneficiarse de un estímulo fiscal, sin tener derecho a ello, multa por el equivalente de 20 a 200 veces el valor diario de la Unidad de Medida y Actualización cuando no pueda precisarse el monto del crédito fiscal omitido o del estímulo fiscal indebidamente aprovechado. De lo contrario, la multa será hasta de tres tantos del importe de dicha contribución, o estímulo fiscal;
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
-
 XVIII. Oponerse, por cualquier medio, al ejercicio de facultades de comprobación previstas en el artículo 26 de este Código; no proporcionar alguno de los datos, libros, registros que formen parte de la contabilidad, informes o documentos que legalmente puedan exigir los auditores; no mostrar los libros de contabilidad, documentos, registros, o impedir el acceso a los almacenes, depósitos, bodegas, oficinas o cualquiera otra dependencia y, en general, negarse a proporcionar alguno de los documentos o elementos que se requieran para comprobar la situación fiscal del auditado, en relación con el objeto de la revisión o auditoría, multas de 150 a 300 veces el valor diario de la Unidad de Medida y Actualización;
-
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
 
 XIX. No presentar ante las autoridades fiscales, cuando éstas lo soliciten, los comprobantes fiscales, recibos, nota de venta y otros comprobantes de las compras efectuadas, multas de 10 a 100 veces el valor diario de la Unidad de Medida y Actualización;
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
-
 XX. Ejercer el comercio sin cumplir con los requisitos que establecen las leyes fiscales, multas de 10 a 100 veces el valor diario de la Unidad de Medida y Actualización;
-
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
 
 XXI. Presentar los avisos, declaraciones, contratos, solicitudes, datos e informes, que exijan las leyes fiscales; con datos incompletos o erróneos, multas de 3 a 15 veces el valor diario de la Unidad de Medida y Actualización;
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
-
 XXII. Señalar como domicilio para efectos del registro estatal de contribuyentes, un lugar distinto al que corresponda conforme a este Código o leyes fiscales, multa de 20 a 50 veces el valor diario de la Unidad de Medida y Actualización;
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2016*
 
 XXIII. No cumplir con la obligación de retener y enterar o de recaudar y enterar las contribuciones que establecen las disposiciones legales correspondientes o hacerlo a requerimiento de la autoridad, por cada periodo omitido, multa de 50 a 100 veces el valor diario de la Unidad de Medida y Actualización; La multa establecida en esta fracción se aplicará también a quien retenga o recaude y no entere las contribuciones a que se encuentra obligado;
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
-
 XXIV. No proporcionar información solicitada por las autoridades fiscales, respecto de retenciones a que obligan las disposiciones fiscales, multa de 50 a 100 veces el valor diario de la Unidad de Medida y Actualización.
 
-###### Artículo 108 A.
-
-*ADICIONADO, P.O. 14 DE DICIEMBRE DE 2013*
+###### Artículo 108-A.
 
 Cuando la comisión de una o varias infracciones origine la omisión total o parcial en el pago de contribuciones, incluyendo las retenidas o recaudadas, y sea descubierta por las autoridades fiscales mediante el ejercicio de sus facultades, se aplicará una multa del 55% al 75% de las contribuciones omitidas.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 31 DE DICIEMBRE DE 2016*
-
 Se considera agravante el hecho de que el infractor sea reincidente. Se da la reincidencia cuando tratándose de infracciones que tengan como consecuencia la omisión en el pago de contribuciones, incluyendo las retenidas o recaudadas, la segunda o posteriores veces que se sancione al infractor por la comisión de una infracción que tenga esa consecuencia.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 31 DE DICIEMBRE DE 2016*
 
 En este caso, además de la multa precisada en este artículo, se impondrá al infractor una multa de 20% a 30% del monto de las contribuciones omitidas.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 31 DE DICIEMBRE DE 2016*
-
 También se considera agravante, la omisión en el entero de contribuciones que se hubieren retenido o recaudado de los contribuyentes.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 31 DE DICIEMBRE DE 2016*
 
 En este supuesto, además de la multa precisada en el primer párrafo de este artículo, se impondrá al infractor una multa de 50% a 75% del importe de las contribuciones retenidas o recaudadas y no enteradas.
 
@@ -1964,127 +1534,69 @@ En este supuesto, además de la multa precisada en el primer párrafo de este ar
 
 Son infracciones cuya responsabilidad corresponde a los jueces, encargados de los registros públicos, notarios, corredores y en general a los servidores que certifican y dan fe pública, las que a continuación se indican, debiendo aplicarse las sanciones correspondientes:
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
-
 I. No hacer la manifestación de las escrituras, minutas o cualesquiera actos o contratos que se otorguen ante su fe o efectuarla sin sujetarse a lo previsto por las leyes fiscales, multas de 2 a 20 veces el valor diario de la Unidad de Medida y Actualización;
-
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
 
 II. Expedir testimonio de escrituras, documentos o minutas cuando no estén pagados los impuestos correspondientes por cada una, multas de 10 a 100 veces el valor diario de la Unidad de Medida y Actualización;
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
-
 III. No consignar a las autoridades fiscales los documentos que se les presenten cuando no estén pagados los impuestos correspondientes, por cada una, multas de 2 a 20 veces el valor diario de la Unidad de Medida y Actualización;
-
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
 
 IV. No expedir las notas de liquidación de alguna contribución fiscal, o expedirlas en forma que dé lugar a evasión parcial o total del gravamen, por cada una, multas de 2 a 20 veces el valor diario de la Unidad de Medida y Actualización;
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
-
 V. Autorizar actos o contratos por los que se cause algún crédito fiscal a favor del Estado o que estén relacionados con fuentes de ingresos gravados por la ley, sin cerciorarse previamente de que están al corriente de las obligaciones fiscales, relacionadas con éstos, por cada uno, multas de 2 a 20 veces el valor diario de la Unidad de Medida y Actualización;
-
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
 
 VI. Inscribir o registrar documentos, instrumentos o libros que carezcan de la comprobación o constancia de haberse pagado los gravámenes correspondientes, multas de 2 a 20 veces el valor diario de la Unidad de Medida y Actualización;
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
-
 VII. No proporcionar, o presentar incompletos los informes o datos, o no exhibir documentos cuando deban hacerlo en el plazo que fijen las leyes fiscales, o cuando lo exijan las autoridades competentes, multas de 5 a 50 veces el valor diario de la Unidad de Medida y Actualización;
-
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
 
 VIII. Proporcionar los informes, datos o documentos a que se refiere la fracción anterior, alterados o falsificados, multas de 10 a 100 veces el valor diario de la Unidad de Medida y Actualización;
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
-
 IX. Extender constancia de haber cumplido con las obligaciones fiscales en los actos en que intervenga, cuando no proceda su otorgamiento, multas de 2 a 20 veces el valor diario de la Unidad de Medida y Actualización;
-
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
 
 X. Cooperar o facilitar a los infractores, en cualquier forma la omisión total o parcial de gravámenes, multas de 2 a 20 veces el valor diario de la Unidad de Medida y Actualización; y
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
-
 XI. No enterar, dentro del plazo legal, los créditos fiscales correspondientes a los actos en que intervengan, multa de 2 a 20 veces el valor diario de la Unidad de Medida y Actualización.
 
-XII. El Notario, Corredor o servidor público, podrá librarse de la sanción, dando aviso de la celebración del acto, dentro del plazo, para que la autoridad fiscal, proceda a la ejecución;
+El Notario, Corredor o servidor público, podrá librarse de la sanción, dando aviso de la celebración del acto, dentro del plazo, para que la autoridad fiscal, proceda a la ejecución;
 
 ###### Artículo 110.
 
 Son infracciones cuya responsabilidad corresponde a los servidores públicos, las que a continuación se indican, señalándose las sanciones correspondientes:
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE OCTUBRE DE 2016*
-
 I. Dar entrada o curso, a documentos o libros que carezcan en todo o en parte de los requisitos exigidos por las leyes fiscales y en general no cuidar el cumplimiento de las mismas. Multas de 5 a 50 veces el valor diario de la Unidad de Medida y Actualización;
 
 Esta sanción se aplicará, aún cuando los servidores públicos no hayan intervenido directamente en el trámite o resolución respectiva, si les correspondía hacerlo por razón de su cargo;
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
-
 II. Extender actas, expedir certificados, legalizar firmas, autorizar documentos o libros e inscribirlos o registrarlos, sin que exista constancia de pago de los créditos fiscales correspondientes, multas de 2 a 20 veces el valor diario de la Unidad de Medida y Actualización;
-
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
 
 III. Recibir el pago de un crédito fiscal y no contabilizar o enterar su importe en el plazo legal, multas de 2 a 20 veces el valor diario de la Unidad de Medida y Actualización;
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
-
 IV. No presentar ni proporcionar, o hacerlo extemporáneamente, los informes, avisos, datos o documentos que exijan las leyes fiscales, o presentarlos incompletos o inexactos; y no prestar auxilio a las autoridades fiscales para la determinación y cobro de las contribuciones fiscales, multas de 2 a 20 veces el valor diario de la Unidad de Medida y Actualización;
-
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
 
 V. Presentar los informes, avisos, datos o documentos a que se refiere la fracción anterior, alterados o falsificados, multas de 2 a 20 veces el valor diario de la Unidad de Medida y Actualización;
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
-
 VI. Alterar documentos fiscales que tengan en su poder, multas de 2 a 20 veces el valor diario de la Unidad de Medida y Actualización;
-
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
 
 VII. Asentar falsamente que se ha dado cumplimiento a las leyes fiscales o que se practicaron revisiones o auditorías, o incluir, en las actas relativas, datos falsos, multas de 2 a 20 veces el valor diario de la Unidad de Medida y Actualización;
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
-
 VIII. No practicar la revisión o auditorías cuando tengan obligación de hacerlo, multas de 2 a 20 veces el valor diario de la Unidad de Medida y Actualización;
-
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
 
 IX. Intervenir en la tramitación o resolución de algún asunto cuando tengan impedimento, de acuerdo con las leyes fiscales, multas de 2 a 20 veces el valor diario de la Unidad de Medida y Actualización;
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
-
 X. Faltar a la obligación de guardar secreto respecto de los asuntos que conozcan; revelar los datos declarados por los contribuyentes o aprovecharse de ellos, multas de 2 a 20 veces el valor diario de la Unidad de Medida y Actualización;
-
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
 
 XI. Facilitar o permitir la alteración de las declaraciones, avisos o cualquier otro documento; cooperar en cualquier forma para evadir el pago de las contribuciones fiscales, multas de 5 a 50 veces el valor diario de la Unidad de Medida y Actualización;
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
-
 XII. Resistirse por cualquier medio a las visitas de inspección o auditorías, o no suministrar los datos, informes que legalmente puedan exigir los inspectores, visitadores o auditores, multa de 10 a 100 veces el valor diario de la Unidad de Medida y Actualización;
-
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
 
 XIII. Exigir o recibir bajo cualquier título, el pago por cualquier contribución que no esté expresamente prevista en la ley, aún cuando se aplique a la realización de las funciones propias de su cargo, multas de 2 a 20 veces el valor diario de la Unidad de Medida y Actualización;
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
-
 XIV. Exigir el pago de las contribuciones fiscales, recaudar, permitir u ordenar que se recaude algún crédito fiscal sin cumplir con las disposiciones aplicables y en perjuicio del control e interés del fisco, multas de 2 a 20 veces el valor diario de la Unidad de Medida y Actualización;
-
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
 
 XV. Traficar con los documentos o comprobantes de pago de contribuciones fiscales, o hacer uso indebido de ellos, multas de 2 a 20 veces el valor diario de la Unidad de Medida y Actualización;
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
-
 XVI. Adquirir los bienes objeto de un remate efectuado por el fisco estatal, por sí o por medio de interpósita persona, siempre y cuando estas autoridades sean los jefes de las oficinas ejecutoras o las encargadas de llevar a cabo el procedimiento administrativo de ejecución, multas de 2 a 20 veces el valor diario de la Unidad de Medida y Actualización;
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
-
 XVII. Otorgar beneficios o estímulos fiscales a los contribuyentes, sin estar legalmente facultado para ello, multa de 10 a 100 veces el valor diario de la Unidad de Medida y Actualización, a menos que los hechos constituyan delito, en cuyo caso, se hará la denuncia correspondiente; y
-
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
 
 XVIII. Realizar ilegalmente notificaciones en forma dolosa o culposa, si como consecuencia de ese dolo o culpa se deja sin efectos la notificación. Multa de una a diez veces el valor diario de la Unidad de Medida y Actualización.
 
@@ -2092,83 +1604,51 @@ XVIII. Realizar ilegalmente notificaciones en forma dolosa o culposa, si como co
 
 Son infracciones cuya responsabilidad corresponde a terceros, las que a continuación se indican, señalándose las sanciones correspondientes:
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
-
 I. Consentir o tolerar que se inscriban a su nombre en dicho registro negociaciones ajenas; percibir a nombre propio ingresos gravables que correspondan a otra persona, cuando esto traiga como consecuencia la omisión de una obligación fiscal, multa de 2 a 20 veces el valor diario de la Unidad de Medida y Actualización;
-
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
 
 II. No proporcionar avisos, informes, datos o documentos, o no exhibirlos en el plazo fijado por las leyes fiscales, o cuando las autoridades los exijan con apoyo en sus facultades legales. No aclararlos cuando las mismas autoridades lo soliciten, multas de 2 a 20 veces el valor diario de la Unidad de Medida y Actualización;
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
-
 III. Presentar los avisos, informes, datos y documentos a que se refiere la fracción anterior, incompletos o inexactos, multas de 2 a 20 veces el valor diario de la Unidad de Medida y Actualización;
-
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
 
 IV. Proporcionar los avisos, informes, datos y documentos a que se refieren las fracciones anteriores, alterados o falsificados, multas de 2 a 20 veces el valor diario de la Unidad de Medida y Actualización;
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
-
 V. Autorizar o hacer constar documentos, inventarios, estados financieros, registros o datos falsos, cuando actúen como contadores, comisarios, peritos o testigos, multas de 2 a 20 veces el valor diario de la Unidad de Medida y Actualización;
-
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
 
 VI. Contribuir a la alteración, inscripción de cuentas, registros o datos falsos en los libros de contabilidad o en los documentos que se expidan, o en algún hecho preparatorio de los apuntados, multas de 2 a 20 veces el valor diario de la Unidad de Medida y Actualización;
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
-
 VII. Cooperar o participar en cualquier forma, en la comisión de infracciones fiscales, multas de 2 a 20 veces el valor diario de la Unidad de Medida y Actualización;
-
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
 
 VIII. Enterar fuera de los plazos que establezcan las disposiciones legales, parcial o totalmente, las contribuciones fiscales retenidas, recaudadas o que debieron retener o recaudar, multa hasta por el equivalente a 20 veces el valor diario de la Unidad de Medida y Actualización, por cada infracción, y los accesorios legales correspondientes.
 
 Cuando la comisión de una o varias infracciones origine la omisión total o parcial de contribuciones retenidas o que se debieron retener, multa por el equivalente de 1 a 100 veces el valor diario de la Unidad de Medida y Actualización;
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
-
 IX. Presentar los documentos relativos al pago de las contribuciones retenidas, alterados, falsificados, incompletos o con errores que conlleven a la evasión parcial o total de las mismas contribuciones, multas de 2 a 20 veces el valor diario de la Unidad de Medida y Actualización, cuando no pueda precisarse el monto de la contribución omitida, en caso contrario hasta tres tantos;
-
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
 
 X. Adquirir, ocultar, enajenar o ser propietario de productos, mercancías o artículos a sabiendas de que no se cubrieron los impuestos que en relación con los mismos se debieran pagar, multas de 2 a 20 veces el valor diario de la Unidad de Medida y Actualización;
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
-
 XI. Hacer pagos y aceptar documentos que no reúnan los requisitos señalados por las leyes fiscales, multas de 2 a 20 veces el valor diario de la Unidad de Medida y Actualización;
-
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
 
 XII. No prestar a las autoridades fiscales el auxilio necesario para la determinación y cobro de una contribución fiscal, en los casos en que tengan obligación de hacerlo, de acuerdo con las leyes fiscales, multas de 2 a 20 veces el valor diario de la Unidad de Medida y Actualización;
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
-
 XIII. Impedir, por cualquier medio, la revisión y auditoría, no suministrar los datos e informes que legalmente puedan exigir los auditores; no mostrar los libros, documentos, registros, bodegas, depósitos, locales o cajas de valores y en general, negarse a proporcionar los elementos que se requieran para comprobar la situación fiscal del auditado o la de los contribuyentes con quienes hayan efectuado operaciones, en relación con el objeto de la revisión o auditoría, multas de 2 a 20 veces el valor diario de la Unidad de Medida y Actualización; y
-
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
 
 XIV. Traficar con los documentos o comprobantes de pago de créditos fiscales o hacer uso indebido de ellos, multas de 2 a 20 veces el valor diario de la Unidad de Medida y Actualización.
 
-##### Sección PRIMERA · Del Destino de las Multas
+##### SECCIÓN PRIMERA · Del Destino de las Multas
 
 ###### Artículo 112.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE DICIEMBRE DE 2013*
 
 Los ingresos que el Estado obtenga efectivamente de multas por infracción a las leyes fiscales, se destinarán a la formación de un fondo único general para el otorgamiento de estímulos y recompensas por productividad del personal que ejerza las facultades de comprobación, determinación, notificación, ejecución y defensa de créditos fiscales relativos a dichas disposiciones y al programa de capacitación permanente, así como apoyo a Instituciones Públicas del Sector Salud.
 
 Ingresará al citado fondo único general solamente el importe de las multas efectivamente pagadas y que hubieren quedado firmes, salvo que por ley estén destinados a otros fines. La distribución del fondo general se hará en los términos que señale el artículo 113 de este código.
 
-##### Sección SEGUNDA · De la Forma de Constituir y Distribuir las Multas por Infracción a las Leyes Fiscales
+##### SECCIÓN SEGUNDA · De la Forma de Constituir y Distribuir las Multas
+
+por Infracción a las Leyes Fiscales
 
 ###### Artículo 113.
 
-*REFORMADO [N. DE E. REPUBLICADO PRIMER PÁRRAFO], P.O. 24 DE FEBRERO DE 2024*
-
 La distribución del fondo único general a que se refiere el artículo anterior se hará de conformidad con lo siguiente:
-
-*REFORMADA, P.O. 24 DE FEBRERO DE 2024*
 
 I. El 48% del fondo único general se distribuirá de manera equitativa entre los servidores públicos de la Secretaría de la Hacienda Pública, de conformidad con lo siguiente:
 
@@ -2182,9 +1662,9 @@ Las cantidades individualizadas que perciban los servidores públicos en base a 
 
 En la distribución no participarán las autoridades fiscales a que se refiere el artículo 22 fracciones I, II, III, IV, V, VI y VII de este Código.
 
-II. El 25% del fondo único general se destinará al organismo público descentralizado denominado Servicios de Salud Jalisco, el cual deberá destinar los recursos que se perciban por este concepto en los siguientes porcentajes, única y exclusivamente a:
+II. el (sic) 25% del fondo único general se destinará al organismo público descentralizado denominado Servicios de Salud Jalisco, el cual deberá destinar los recursos que se perciban por este concepto en los siguientes porcentajes, única y exclusivamente a:
 
-a) El 40% de lo citado en la fracción II se destinará a programas de prevención de enfermedades y campañas de vacunación en el Estado.
+a) El 40% de lo citado en la fracción II se destinará a programas de prevención de enfermedades y campañas de vacunación en el Estado;
 
 b) El restante 60% de lo citado en la fracción II se destinará a equipamiento médico, adquisición de medicamentos e insumos de los hospitales regionales.
 
@@ -2194,11 +1674,7 @@ Dicho organismo deberá rendir un informe por escrito en el cual señalará punt
 
 El citado organismo ejercerá los recursos que perciba por dicho concepto sin menoscabo a lo programado en el presupuesto de egresos.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE ENERO DE 2007*
-
-III. el 25% del fondo único general le corresponderá directamente al Organismo Público Descentralizado denominado Hospital Civil de Guadalajara, el cual deberá destinarlo independientemente de lo programado en su presupuesto de egresos, exclusivamente a lo siguiente:
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 4 DE ENERO DE 2007*
+III. El 25% del fondo único general le corresponderá directamente al Organismo Público Descentralizado denominado Hospital Civil de Guadalajara, el cual deberá destinarlo independientemente de lo programado en su presupuesto de egresos, exclusivamente a lo siguiente:
 
 Del fondo descrito en el párrafo anterior, el 50% se destinará a la adquisición de medicamentos e insumos. El 25% a la partida presupuestal “aportaciones patronales para pensiones” correspondiente al 5%, y el restante 25% para infraestructura.
 
@@ -2206,19 +1682,15 @@ Dichas acciones se aplicarán de conformidad al programa de trabajo que para tal
 
 De igual manera el citado organismo deberá rendir u (sic) informe por escrito en el cual señalarán puntualmente el destino de los mismos, ante la Comisión de Hacienda y Presupuestos del Congreso del Estado dentro de los 60 días naturales posteriores a la conclusión del ejercicio fiscal en que recibió el recurso.
 
-*REFORMADA, P.O. 24 DE FEBRERO DE 2024*
-
 IV. Con el 2% del restante de fondo único general, se formará el fondo de capacitación para todos los servidores públicos de la Secretaría de la Hacienda Pública, incluyendo a su órgano desconcentrado el Servicio Estatal Tributario de Jalisco, mismo que se aplicará a los programas que dicha Secretaría formule para tal efecto.
 
 V. Para el caso de los señalados en las fracciones II y III el ejercicio de los recursos que perciban por dicho concepto, no lo podrán destinar al capítulo de recursos humanos, así mismo dichos recursos formarán parte de su cuenta pública.
-
-*REFORMADA, P.O. 1 DE FEBRERO DE 2019*
 
 VI. La distribución de los recursos que conforman fondo único general a que se refiere el artículo 112 de este Código, se hará de manera trimestral, mediante acuerdo del Secretario de la Hacienda Pública, el cual señalará de manera puntual el total de lo percibido por dicho concepto, así como el monto a distribuir para cada uno de los beneficiados. Dicho acuerdo se remitirá de manera inmediata a su expedición a la Comisión de Hacienda y Presupuestos del Congreso del Estado, así como a la Auditoría Superior del Estado.
 
 Para los efectos del artículo 112 y 113 de este código, queda estrictamente prohibido formar otro tipo de fondo o similar, así como destinar los recursos a otros fines que no sean los señalados en dichos artículos.
 
-#### Capítulo II · De la Clausura
+#### CAPITULO II · De la Clausura
 
 ###### Artículo 114.
 
@@ -2234,8 +1706,6 @@ La clausura se hará sin perjuicio de la aplicación de las sanciones por las in
 
 ###### Artículo 115.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE FEBRERO DE 2024*
-
 Sin perjuicio de las facultades que otorga este Código la Autoridad Fiscal competente para la aplicación de sanciones, éste podrá clausurar temporal o definitivamente los giros mercantiles o industriales en los casos siguientes:
 
 I. Cuando el contribuyente omita el pago de sus impuestos en tres ocasiones consecutivas; y
@@ -2244,63 +1714,65 @@ II. Cuando el contribuyente no se inscriba en tiempo y forma para efectos de alg
 
 Para efectuar las clausuras que señala este artículo y el anterior, deberá requerirse previamente al contribuyente, concediéndosele un término de tres días, para que cumpla con las obligaciones fiscales que se le imputan, o bien, presente prueba suficiente, en la que demuestre que ha satisfecho los requisitos fiscales correspondientes.
 
-#### Capítulo III · De los Delitos
+#### CAPITULO III · De los Delitos
 
 ###### Artículo 116.
 
-(DEROGADO, P.O. 12 DE JUNIO DE 2003)
+Se deroga.
 
 ###### Artículo 117.
 
-(DEROGADO, P.O. 12 DE JUNIO DE 2003)
+Se deroga.
 
 ###### Artículo 118.
 
-(DEROGADO, P.O. 12 DE JUNIO DE 2003)
+Se deroga.
 
 ###### Artículo 119.
 
-(DEROGADO, P.O. 12 DE JUNIO DE 2003)
+Se deroga.
 
 ###### Artículo 120.
 
-(DEROGADO, P.O. 12 DE JUNIO DE 2003)
+Se deroga.
 
 ###### Artículo 121.
 
-(DEROGADO, P.O. 12 DE JUNIO DE 2003)
+Se deroga.
 
 ###### Artículo 122.
 
-(DEROGADO, P.O. 12 DE JUNIO DE 2003)
+Se deroga.
 
 ###### Artículo 123.
 
-(DEROGADO, P.O. 12 DE JUNIO DE 2003)
+Se deroga.
 
 ###### Artículo 124.
 
-(DEROGADO, P.O. 12 DE JUNIO DE 2003)
+Se deroga.
 
 ###### Artículo 125.
 
-(DEROGADO, P.O. 12 DE JUNIO DE 2003)
+Se deroga.
 
 ###### Artículo 126.
 
-(DEROGADO, P.O. 12 DE JUNIO DE 2003)
+Se deroga.
 
 ###### Artículo 127.
 
-(DEROGADO, P.O. 12 DE JUNIO DE 2003)
+Se deroga.
 
 ###### Artículo 128.
 
-(DEROGADO, P.O. 12 DE JUNIO DE 2003)
+Se deroga.
 
-### Título SEXTO · DEL PROCEDIMIENTO ADMINISTRATIVO DE EJECUCION
+### TITULO SEXTO · DEL PROCEDIMIENTO ADMINISTRATIVO DE
 
-#### Capítulo I · Disposiciones Generales
+EJECUCIÓN
+
+#### CAPITULO I · Disposiciones Generales
 
 ###### Artículo 129.
 
@@ -2308,9 +1780,7 @@ No satisfecho un crédito fiscal dentro del plazo que para el efecto señalen la
 
 ###### Artículo 129 Bis.
 
-*ADICIONADO, P.O. 7 DE OCTUBRE DE 2023*
-
-El procedimiento administrativo de ejecución previsto en este Título respecto de los adeudos generados por la prestación del servicio de guarda y custodia de vehículos, mercancía u objetos varios, que se encuentren en los depósitos vehiculares a cargo de la Secretaría de Administración, será desahogado por ésta a través de la Dirección General de Deposito y Custodia Vehicular.
+El procedimiento administrativo de ejecución previsto en este Título respecto de los adeudos generados por la prestación del servicio de guarda y custodia de vehículos, mercancía u objetos varios, que se encuentren en los depósitos vehiculares a cargo de la Secretaria de Administración, será desahogado por ésta a través de la Dirección General de Deposito y Custodia Vehicular.
 
 ###### Artículo 130.
 
@@ -2324,9 +1794,7 @@ El ejecutor entregará copia del mandamiento de ejecución a la persona con quie
 
 ###### Artículo 132.
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
-
-El procedimiento exactivo se radicará en la Oficina de Recaudación Fiscal donde debió hacerse el pago, pero el Servicio Estatal Tributario de Jalisco podrá trasladarlo a cualquiera otra demarcación para la práctica de una, algunas o de la totalidad de las diligencias.
+El procedimiento exactivo (sic) se radicará en la Oficina de Recaudación Fiscal donde debió hacerse el pago, pero el Servicio Estatal Tributario de Jalisco podrá trasladarlo a cualquiera otra demarcación para la práctica de una, algunas o de la totalidad de las diligencias.
 
 ###### Artículo 133.
 
@@ -2340,15 +1808,13 @@ III. Los motivos y fundamentos por los que se les considera responsables del cr�
 
 IV. El plazo para el pago, que será de quince días, salvo que la ley señale otro.
 
-#### Capítulo II · Del Embargo Administrativo
+#### CAPITULO II · Del Embargo Administrativo
 
 ###### Artículo 134.
 
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2013*
-
 El procedimiento administrativo de ejecución procede cuando vencido el plazo establecido por las leyes fiscales, el contribuyente no hubiere pagado o garantizado el monto total del crédito fiscal.
 
-Se podrá practicar embargo precautorio, sobre los bienes o la negociación del contribuyente, dinero, metales preciosos, depósitos bancarios o cualquier otro depósito en moneda nacional o extranjera que se realicen en cualquier tipo de cuenta que tenga a su nombre el contribuyente en alguna de las entidades financieras o sociedades cooperativas de ahorro y préstamo, para asegurar el interés fiscal, cuando el crédito fiscal no sea exigible pero haya sido determinado por el contribuyente o por la autoridad en el ejercicio de sus facultades de comprobación, cuando a juicio de ésta exista peligro inminente de que el obligado realice cualquier maniobra tendiente a evadir su cumplimiento. En este caso, la autoridad trabará el embargo.
+Se podrá practicar embargo precautorio, sobre los bienes o la negación del contribuyente, dinero, metales preciosos, depósitos bancarios o cualquier otro depósito en moneda nacional o extranjera que se realicen en cualquier tipo de cuenta que tenga a su nombre el contribuyente en alguna de las entidades financieras o sociedades cooperativas de ahorro y préstamo, para asegurar el interés fiscal, cuando el crédito fiscal no sea exigible pero haya sido determinado por el contribuyente o por la autoridad en el ejercicio de sus facultades de comprobación, cuando a juicio de ésta exista peligro inminente de que el obligado realice cualquier maniobra tendiente a evadir su cumplimiento. En este caso, la autoridad trabará el embargo.
 
 La autoridad que practique el embargo precautorio levantará acta circunstanciada en la que precise las razones del embargo.
 
@@ -2360,9 +1826,7 @@ Si el particular garantiza el interés fiscal en los términos del artículo 17 
 
 Son aplicables al embargo precautorio a que se refiere este artículo, las disposiciones establecidas para el embargo y para la intervención en el procedimiento administrativo de ejecución que, conforme a su naturaleza, le sean aplicables.
 
-###### Artículo 134 A.
-
-*ADICIONADO, P.O. 14 DE DICIEMBRE DE 2013*
+###### Artículo 134-A.
 
 Las autoridades fiscales podrán decretar el aseguramiento de los bienes o la negociación del contribuyente, dinero, metales preciosos, depósitos bancarios o cualquier otro depósito en moneda nacional o extranjera que se realicen en cualquier tipo de cuenta que tenga a su nombre el contribuyente en alguna de las entidades financieras o sociedades cooperativas de ahorro y préstamo, cuando:
 
@@ -2372,13 +1836,13 @@ II. Después de iniciadas las facultades de comprobación, el contribuyente desa
 
 III. El contribuyente se niegue a proporcionar la contabilidad que acredite el cumplimiento de las disposiciones fiscales, a que se está obligado.
 
-IV. Se realicen auditorias a contribuyentes con locales, puestos fijos o semifijos en la vía pública y dichos contribuyentes no puedan demostrar que se encuentran inscritos en el registro estatal de contribuyentes, ni exhibir los comprobantes que amparen la legal posesión o propiedad de las mercancías que vendan en esos lugares. Una vez inscrito el contribuyente en el citado registro y acreditada la posesión o propiedad de la mercancía, se levantará el aseguramiento realizado.
+IV. Se realicen auditorias (sic) a contribuyentes con locales, puestos fijos o semifijos en la vía pública y dichos contribuyentes no puedan demostrar que se encuentran inscritos en el registro estatal de contribuyentes, ni exhibir los comprobantes que amparen la legal posesión o propiedad de las mercancías que vendan en esos lugares. Una vez inscrito el contribuyente en el citado registro y acreditada la posesión o propiedad de la mercancía, se levantará el aseguramiento realizado.
 
 En los casos anteriores, la autoridad que practique el aseguramiento deberá levantar acta circunstanciada en la que precise las razones para hacerlo.
 
 El aseguramiento precautorio se practicará hasta por el monto de la determinación provisional de adeudos fiscales presuntos que, únicamente para estos efectos, la autoridad fiscal efectúe cuando el contribuyente se ubique en alguno de los supuestos establecidos en este artículo. Para determinar provisionalmente el adeudo fiscal, la autoridad podrá utilizar cualquiera de los procedimientos establecidos en este Código.
 
-El aseguramiento precautorio quedará sin efectos si la autoridad no emite dentro de los plazos a los que se refiere el artículo 30, de esta legislación, resolución en la que determine un crédito fiscal. Si dentro de los plazos señalados la autoridad determina el crédito fiscal correspondiente, dejará de surtir efectos el aseguramiento precautorio y se proseguirá el procedimiento administrativo de ejecución conforme a las disposiciones del Titulo Sexto de este Código, debiendo dejar constancia de la resolución y de la notificación de la misma en el expediente de ejecución.
+El aseguramiento precautorio quedará sin efectos si la autoridad no emite dentro de los plazos a los que se refiere el artículo 30, de esta legislación, resolución en la que determine un fiscal. Si dentro de los plazos señalados la autoridad determina el crédito fiscal correspondiente, dejará de surtir efectos el aseguramiento precautorio y se proseguirá el procedimiento administrativo de ejecución conforme a las disposiciones del Titulo Sexto de este Código, debiendo dejar constancia de la resolución y de la notificación de la misma en el expediente de ejecución.
 
 Los bienes o la negociación del contribuyente, dinero, metales preciosos, depósitos bancarios o cualquier otro depósito en moneda nacional o extranjera que se realicen en cualquier tipo de cuenta que tenga a su nombre el contribuyente en alguna de las entidades financieras o sociedades cooperativas de ahorro y préstamo, que sean asegurados conforme a lo dispuesto por este artículo podrán, desde el momento en que se notifique el aseguramiento y hasta que el mismo se levante, dejarse en posesión del contribuyente, siempre que para esos efectos se actúe como depositario de los mismos en los términos establecidos en el artículo 150 de este Código.
 
@@ -2398,11 +1862,7 @@ El deudor, o en su defecto, la persona con quien se entienda la diligencia, tend
 
 ###### Artículo 137.
 
-(REPUBLICADO PRIMER PÁRRAFO, P.O. 14 DE DICIEMBRE DE 2013)
-
 El ejecutor podrá hacer la designación de bienes que deban embargarse o asegurarse, si el deudor no lo hace o si los señalados no son suficientes para garantizar el crédito fiscal, debiendo de sujetarse al siguiente orden:
-
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2013*
 
 a) Dinero, metales preciosos, depósitos bancarios o cualquier otro depósito en moneda nacional o extranjera que se realicen en cualquier tipo de cuenta que tenga a su nombre el contribuyente en alguna de las entidades financieras o sociedades cooperativas de ahorro y préstamo.
 
@@ -2418,19 +1878,13 @@ f) Bienes inmuebles; y
 
 g) Créditos o derechos no comprendidos en el inciso b).
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 14 DE DICIEMBRE DE 2013*
-
 h) Negociaciones con todo lo que de hecho y derecho corresponda.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 14 DE DICIEMBRE DE 2013*
 
 Para dichos efectos se entenderá por negociación el conjunto de bienes organizados en una unidad económica de producción y distribución de bienes y servicios ofrecidos al mercado, con el fin de realizar actividades comerciales, industriales, agrícolas, ganaderas, pesqueras o silvícolas, el embargo de dicha negociación comprenderá todos los bienes de que dispone la unidad económica de que se trate.
 
 Si al estarse practicando la diligencia de embargo, el deudor hiciere pago del crédito y de los accesorios causados, el ejecutor suspenderá dicha diligencia, haciendo constar el pago en el acta, entregándole copia para constancia.
 
 ###### Artículo 137-A.
-
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
 
 La inmovilización que proceda como consecuencia del embargo de depósitos a que se refiere el artículo anterior, derivado de créditos firmes, dará lugar a que la autoridad fiscal ordene a la entidad financiera o sociedades cooperativas de ahorro y préstamo, la transferencia de los recursos hasta por el monto del crédito fiscal a favor del Servicio Estatal Tributario de Jalisco a través de la Secretaría de la Hacienda Pública. En el caso de que los recursos transferidos sean por el total del crédito fiscal, se habrá de ordenar la liberación del embargo en el término de tres días a partir de realizada la transferencia.
 
@@ -2480,15 +1934,11 @@ XV. Las servidumbres, cuando no se embargue también el predio dominante.
 
 ###### Artículo 141.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2016*
-
 Cuando se embarguen negociaciones comerciales, industriales, agrícolas y ganaderas y se practique intervención con cargo a la caja de dichas negociaciones, las autoridades correspondientes podrán ordenar que se retenga hasta el 25% por ciento de los ingresos diarios percibidos en efectivo, mediante transferencia electrónica o depósitos a través de instituciones del sistema financiero, y enterarlos en la caja de la oficina ejecutora diariamente o a medida que se efectúe la recaudación, a fin de garantizar el importe del crédito fiscal reclamado.
 
 Los movimientos de las cuentas bancarias y de inversiones de la negociación intervenida, por conceptos distintos a los señalados en el párrafo anterior, que impliquen retiros, traspasos, transferencias, pagos, reembolsos, deberán ser aprobados previamente por el interventor, quien además llevará un control de dichos movimientos.
 
 ###### Artículo 142.
-
-*REFORMADO, P.O. 14 DE MAYO DE 2026*
 
 El ejecutor trabará ejecución en bienes bastantes para garantizar el crédito fiscal pendiente de pago, los gastos de ejecución y los vencimientos futuros, poniendo todo lo embargado, previa identificación, bajo la guarda del o de los depositarios que fueren necesarios y que, salvo cuando los hubiere designado anticipadamente la oficina exactora, nombrará el ejecutor en el mismo acto de la diligencia. El nombramiento de depositario podrá recaer en el ejecutado. El embargo de toda clase de negociaciones se regirá por lo establecido en este código, y en su defecto, por las disposiciones vigentes del Código Nacional de Procedimientos Civiles y Familiares.
 
@@ -2518,11 +1968,7 @@ Si el deudor o cualquier otra persona impidiere materialmente al ejecutor el acc
 
 Si durante el embargo administrativo, la persona con quien se entienda la diligencia no abriere las puertas de las construcciones, edificio, o casas que se embarguen o donde se presuma que existen bienes muebles embargables, el ejecutor, previo acuerdo fundado, por escrito, del Jefe de la Oficina Ejecutora, hará que ante dos testigos, sean rotas las cerraduras que fueren necesarias, según el caso, para que el depositario tome posesión del inmueble o para que continúe la secuela de la diligencia.
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
-
 En igual forma procederá el ejecutor cuando la persona con quien se entienda la diligencia, no abriere los muebles que aquél suponga guarden dinero, alhajas, objetos de arte u otros bienes embargables; pero si no fuere factible romper o forzar las cerraduras, el mismo ejecutor trabará embargo en los muebles cerrados y en su contenido y los sellará y enviará en depósito a la oficina ejecutora, donde serán abiertos en el término de tres días por el deudor o por su representante legal y, en caso contrario, por un experto designado por la oficina en la forma que determine el Servicio Estatal Tributario de Jalisco.
-
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
 
 Para el caso de que los bienes embargados se trataren de objetos unidos a un inmueble o fueran de difícil transportación y no fuere posible forzar o romper la cerradura de los mismos, el ejecutor trabará embargo sobre ellos y su contenido y los sellará; para su apertura se trasladará al domicilio donde estuviere ubicado, un experto designado por el Servicio Estatal Tributario de Jalisco.
 
@@ -2556,8 +2002,6 @@ VIII. El depositario interventor que tuviere conocimiento de irregularidades en 
 
 ###### Artículo 151.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2016*
-
 Si las medidas urgentes que dicten los depositarios interventores en los casos previstos en la fracción VIII del artículo anterior, no fueren acatadas por el deudor o el personal de la negociación sujeta a embargo, la oficina ejecutora ordenará de plano que el depositario interventor con cargo a caja se convierta en interventor con carácter de administrador, quien tendrá todas las facultades que correspondan a la administración de la sociedad y plenos poderes con potestades que requieran cláusula especial conforme a la Ley, para ejercer actos de dominio y de administración, para pleitos y cobranzas, otorgar o suscribir títulos de crédito, presentar denuncias, querellas y desistir de éstas últimas, previo acuerdo de la oficina ejecutora, así como para otorgar los poderes generales o especiales que juzgue conveniente, revocar los otorgados por la sociedad intervenida y los que él mismo hubiere conferido.
 
 El interventor con carácter de administrador, no quedará supeditada su actuación al consejo de administración, asamblea de accionistas, socios o partícipes.
@@ -2570,19 +2014,11 @@ La inscripción en las direcciones de catastro municipales, se harán siempre y 
 
 ###### Artículo 153.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE FEBRERO DE 2024*
-
 El Servicio Estatal Tributario de Jalisco, podrá ampliar el embargo en cualquier momento del procedimiento de ejecución, cuando:
-
-*REFORMADA, P.O. 14 DE DICIEMBRE DE 2013*
 
 I. Una vez rematado el bien secuestrado resulte insuficiente para cubrir el crédito fiscal.
 
-*REFORMADA, P.O. 14 DE DICIEMBRE DE 2013*
-
 II. Se embarguen bienes insuficientes por no tenerlos el deudor y después aparezcan o los adquiera.
-
-*REFORMADA, P.O. 14 DE DICIEMBRE DE 2013*
 
 III. En los casos en los que exista resolución firme emitida por la autoridad fiscal, en la que se declare la procedencia de la tercería.
 
@@ -2604,8 +2040,6 @@ III. Cualquier otro gasto o erogación que extraordinariamente se efectúe duran
 
 Los gastos de ejecución, se harán efectivos por las oficinas de recaudación fiscal, en su caso, conjuntamente con el crédito fiscal, conforme a lo siguiente:
 
-*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
-
 I. Por las notificaciones de requerimientos para el cumplimiento de obligaciones fiscales no cubiertas dentro de los plazos legales, se cobrará, a quien incurrió en el incumplimiento, una cantidad equivalente a seis veces el valor diario de la Unidad de Medida y Actualización, por cada requerimiento;
 
 II. Cuando sea necesario emplear el procedimiento administrativo de ejecución para hacer efectivo un crédito fiscal, las personas físicas y las jurídicas estarán obligadas a pagar el 2% por ciento del crédito fiscal por concepto de gastos de ejecución, por cada una de las diligencias que a continuación se indican:
@@ -2616,11 +2050,7 @@ b) Por la diligencia de embargo a que se refiere el artículo 134 de este Códig
 
 c) Por la diligencia de remate, enajenación fuera de remate o adjudicación a la Hacienda del Estado.
 
-*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
-
 Cuando en los casos de los incisos anteriores, el 2% del crédito sea inferior a seis veces el valor diario de la Unidad de Medida y Actualización, se cobrará esta cantidad en lugar del 2% del crédito.
-
-*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
 
 En ningún caso, los gastos de ejecución, por cada una de las diligencias a que se refiere esta fracción, excluyendo las erogaciones extraordinarias, podrán exceder de la cantidad equivalente a 1.5 veces el valor diario de la Unidad de Medida y Actualización, elevado al año; y
 
@@ -2632,27 +2062,19 @@ Todos los gastos de ejecución son a cargo del contribuyente y, en ningún caso,
 
 Cuando las diligencias practicadas resultaren improcedentes, porque ya estuviera cumplida la obligación o ésta hubiese quedado insubsistente por resolución de autoridad competente, no procederá el cobro de gastos de ejecución.
 
-#### Capítulo III · De los Remates
+#### CAPÍTULO III · De los Remates
 
 ###### Artículo 157.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 1 DE FEBRERO DE 2019*
-
 Las autoridades fiscales procederán al remate de los bienes embargados:
 
-*REFORMADA, P.O. 1 DE FEBRERO DE 2019*
-
 I. Al quedar firme la resolución confirmatoria del acto impugnado, recaído en los medios de defensa que se hubieren hecho valer; o
-
-*REFORMADA, P.O. 26 DE OCTUBRE DE 2021*
 
 II. A partir del día hábil siguiente a aquél en que se hubiese fijado la base en los términos del artículo 161 de este Código.
 
 ###### Artículo 158.
 
 Salvo los casos que este código autoriza, toda venta se hará en subasta pública que se celebrará en el local de la oficina ejecutora.
-
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
 
 El Servicio Estatal Tributario de Jalisco, con el objeto de obtener un mayor rendimiento, podrá designar otro lugar para la venta u ordenar que los bienes embargados se vendan en lotes o fracciones o en piezas sueltas.
 
@@ -2662,61 +2084,41 @@ Las autoridades no fiscales del Estado, en ningún caso podrán sacar a remate b
 
 Los remates que se celebren en contravención a lo dispuesto en el párrafo anterior, serán nulos de pleno derecho y las adjudicaciones que se hagan como consecuencia de ellos, carecerán de todo valor y eficacia jurídica.
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
-
 Sin embargo, las autoridades no fiscales mencionadas podrán embargar el remanente que resultare del remate administrativo para los efectos del artículo 180 de este Código, salvo que se garantice el interés fiscal a satisfacción del Servicio Estatal Tributario de Jalisco.
 
 ###### Artículo 160.
 
 La base para el remate de los bienes embargados, será la que resulte del avalúo pericial.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 26 DE OCTUBRE DE 2021*
-
 Los avalúos que se practiquen para efectos fiscales tendrán vigencia de doce meses, contados a partir de la fecha en que se emitan, los cuales se podrán actualizar cuando la autoridad fiscal así lo determine.
+
+*REPUBLICADO PRIMER PÁRRAFO, P.O. 14 DE DICIEMBRE DE 2013*
 
 ###### Artículo 161.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 1 DE FEBRERO DE 2019*
-
 Al practicarse el avalúo pericial, se observarán las reglas siguientes:
-
-*REFORMADA, P.O. 26 DE OCTUBRE DE 2021*
 
 I. La Dirección de Notificación y Ejecución Fiscal nombrará un perito para la emisión del avalúo correspondiente.
 
-*REFORMADA, P.O. 26 DE OCTUBRE DE 2021*
-
 II. El avalúo debe notificarse al interesado de conformidad al artículo 94 de este Código, cuando el embargado o tercero interesado no manifieste en tiempo y forma no estar de acuerdo con el valor señalado como base para el remate de bienes, o haciéndolo no designe valuador o incluso habiéndolo designado éste no rinda su dictamen en el plazo señalado, se tendrá por aceptado el valor determinado conforme al primer párrafo de este artículo.
 
-*[N. DE E. DEL ANÁLISIS AL DECRETO 29526/LXIII/24 PUBLICADO EN EL P.O. DE 24 DE FEBRERO DE 2024, SE ADVIERTE QUE EL CONTENIDO DE ESTA FRACCIÓN ES IDÉNTICO AL DE LA FRACCIÓN III DEL ARTÍCULO 162.]*
-
-*REFORMADA, P.O. 24 DE FEBRERO DE 2024*
-
 III. En caso de discrepancia de más del 10% del valor total del bien señalado en los avalúos practicados por los dos peritos, el Servicio Estatal Tributario de Jalisco, dentro de un término de cinco días hábiles, posteriores a la fecha en que se actualice la discrepancia, hará el nombramiento de un perito tercero valuador.
-
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2021*
 
 En todos los casos a que se refieren las fracciones que anteceden, los peritos deberán rendir su dictamen en un plazo de cinco días hábiles si se trata de bienes muebles, diez días hábiles para bienes inmuebles y quince días hábiles cuando sean negociaciones, a partir de la fecha de su aceptación.
 
 ###### Artículo 162.
 
-*[N. DE E. VÉASE LITERALIDAD DEL DECRETO 29526/LXIII/24 PUBLICADO EN EL P.O. 24 DE FEBRERO DE 2024, PÁGINA 74.]*
-
 Para proceder al remate de bienes inmuebles, derechos reales o posesorios y de negociaciones embargadas, se obtendrá del Registro Público de la Propiedad y del Comercio, y de las direcciones de catastro Estatal o Municipales, según el caso, un certificado a fin de acreditar que los bienes son propiedad o tiene derechos adquiridos sobre ellos el deudor y conocer en su caso los gravámenes registrados.
 
-I y II [...] (SIC)
+I. La Dirección de Notificación y Ejecución Fiscal nombrará un perito para la emisión del avalúo correspondiente.
 
-*[N. DE E. DEL ANÁLISIS AL DECRETO 29526/LXIII/24 PUBLICADO EN EL P.O. DE 24 DE FEBRERO DE 2024, SE ADVIERTE QUE EL CONTENIDO DE ESTA FRACCIÓN ES IDÉNTICO AL DE LA FRACCIÓN III DEL ARTÍCULO 161.]*
-
-*REFORMADA, P.O. 24 DE FEBRERO DE 2024*
+II. El avalúo debe notificarse al interesado de conformidad al artículo 94 de este Código, cuando el embargado o tercero interesado no manifieste en tiempo y forma no estar de acuerdo con el valor señalado como base para el remate de bienes, o haciéndolo no designe valuador o incluso habiéndolo designado éste no rinda su dictamen en el plazo señalado, se tendrá por aceptado el valor determinado conforme al primer párrafo de este artículo.
 
 III. En caso de discrepancia de más del 10% del valor total del bien señalado en los avalúos practicados por los dos peritos, el Servicio Estatal Tributario de Jalisco, dentro de un término de cinco días hábiles, posteriores a la fecha en que se actualice la discrepancia, hará el nombramiento de un perito tercero valuador.
 
-[...] (SIC)
+En todos los casos a que se refieren las fracciones que anteceden, los peritos deberán rendir su dictamen en un plazo de cinco días hábiles si se trata de bienes muebles, diez días hábiles para bienes inmuebles y quince días hábiles cuando sean negociaciones, a partir de la fecha de su aceptación.
 
 ###### Artículo 163.
-
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2021*
 
 El remate o la enajenación fuera de remate deberá ser convocado al día hábil siguiente, en que surtió efectos la notificación del avalúo, para que tenga verificativo dentro de los veinte días hábiles siguientes. La convocatoria se hará cuando menos diez días antes a la fecha del remate.
 
@@ -2725,8 +2127,6 @@ La convocatoria se publicará y permanecerá diez días hábiles antes del remat
 La convocatoria podrá ser modificada durante los cinco días siguientes a la fecha de publicación.
 
 ###### Artículo 164.
-
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 1 DE FEBRERO DE 2019*
 
 La convocatoria de remate contendrá:
 
@@ -2740,21 +2140,15 @@ IV. Postura legal;
 
 V. El importe del adeudo y sus accesorios; y
 
-*REFORMADA, P.O. 1 DE FEBRERO DE 2019*
-
 VI. Nombre de los acreedores que hayan aparecido del certificado de gravámenes a que se refiere el artículo siguiente, si por carecer de sus domicilios la Dirección de Notificación y Ejecución Fiscal no pudo notificarlos personalmente.
 
 ###### Artículo 165.
-
-*REFORMADO, P.O. 1 DE FEBRERO DE 2019*
 
 Los acreedores que aparezcan en los certificados de gravámenes serán citados para el acto del remate, en forma personal si la Dirección de Notificación y Ejecución Fiscal conoce sus domicilios, en caso contrario, se tendrá como citación la que se haga en las convocatorias en que se anuncie el remate, en las que deberá expresarse el nombre de los acreedores.
 
 Los acreedores citados, tendrán derecho a concurrir al remate y hacer las observaciones que estimen pertinentes, que serán resueltas por la Dirección de Notificación y Ejecución Fiscal en el acto de la diligencia.
 
 ###### Artículo 166.
-
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2021*
 
 Mientras no se finque el remate, el deudor puede librarse de la ejecución haciendo el pago de las cantidades reclamadas, de los vencimientos ocurridos y de los gastos ya causados, o en su caso proponiendo un comprador que cubra en una sola exhibición el monto total del crédito.
 
@@ -2764,8 +2158,6 @@ En el supuesto de que el comprador propuesto por el contribuyente, haya cubierto
 
 ###### Artículo 167.
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2021*
-
 Es postura legal la que cubra dos terceras partes del valor señalado como base para el remate.
 
 ###### Artículo 168.
@@ -2773,8 +2165,6 @@ Es postura legal la que cubra dos terceras partes del valor señalado como base 
 Para tener derecho a comparecer como postor en un remate, deberá formularse escrito en el que se haga la postura, debiendo hacer depósitos por el importe de cuando menos el 10 por ciento de la postura legal de los bienes fijada en la convocatoria, en las oficinas de recaudación fiscal correspondientes.
 
 El importe de los depósitos que se constituyan, servirá de garantía para el cumplimiento de las obligaciones que contraigan los postores para las adjudicaciones que se les hagan de los bienes rematados.
-
-*REFORMADO, P.O. 1 DE FEBRERO DE 2019*
 
 Inmediatamente después de fincado el remate, previa orden de la Dirección de Notificación y Ejecución Fiscal, se devolverán los certificados de depósito a los postores excepto el que corresponde al postor admitido, cuyo valor continuará como garantía del cumplimiento de su obligación y, en su caso, como parte del precio de venta.
 
@@ -2804,17 +2194,11 @@ Si en la última postura se ofrece igual suma por dos o más licitantes, se desi
 
 ###### Artículo 172.
 
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2021*
-
 La subasta podrá ser cancelada con motivo del pago del adeudo fiscal, por resolución favorable de autoridad competente, por venta fuera de remate, así como por cualquier otra causa prevista en la legislación aplicable, haciendo del conocimiento de los postores participante dicha situación para reintegrar el depósito dentro de los tres días siguientes a su notificación.
 
 ###### Artículo 173.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE OCTUBRE DE 2021*
-
 Fincado y aprobado el remate, se aplicará el depósito constituido y el postor, dentro de los diez días hábiles siguientes a la fecha del remate, enterará en la caja de la Oficina de Recaudación Fiscal el saldo de la cantidad de contado ofrecida en su postura o mejoras y constituirá las garantías a que se hubiere obligado por la parte del precio que quedare adeudando en los términos de esta ley.
-
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2021*
 
 Hecho el pago a que se refiere el párrafo anterior y cuando proceda, designado el Notario por el postor, se citará al deudor para que, dentro del plazo de tres días hábiles, otorgue y firme la escritura de venta correspondiente, apercibido de que si no lo hace, el Director de Notificación y Ejecución Fiscal lo hará en su rebeldía.
 
@@ -2824,15 +2208,11 @@ El deudor, aún en el caso de rebeldía, responde por el saneamiento para el cas
 
 ###### Artículo 174.
 
-*REFORMADO, P.O. 1 DE FEBRERO DE 2019*
-
 Los bienes pasarán a ser propiedad del comprador libres de todo gravamen fiscal y a fin de que se cancelen los que reportaren los inmuebles, el Director de Notificación y Ejecución Fiscal, deberá comunicar al Registro Público de la Propiedad y del Comercio, la transmisión de dominio de los mismos.
 
 Los encargados del Registro Público de la Propiedad y del Comercio, deberán inscribir las transmisiones de dominio de los bienes inmuebles, que resulten de los remates celebrados por la Dirección de Notificación y Ejecución Fiscal y procederán a hacer las cancelaciones de gravámenes, que sean procedentes como consecuencia de la transmisión o adjudicación.
 
 ###### Artículo 175.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE FEBRERO DE 2019*
 
 Inmediatamente que se hubiera otorgado y firmado la escritura en que conste la adjudicación de un inmueble, el Director de Notificación y Ejecución Fiscal dispondrá que se entregue al adquirente, dando las órdenes necesarias, aún las de desocupación, si estuviere habitado por el deudor o por terceros que no tuvieren contrato para acreditar legalmente su uso.
 
@@ -2840,13 +2220,9 @@ Si el adquirente lo solicita, se le dará a conocer como dueño del inmueble, a 
 
 ###### Artículo 176.
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
-
 Si el remate fuere de bienes muebles, el Servicio Estatal Tributario de Jalisco, a través de la Secretaría de la Hacienda Pública, otorgará la factura correspondiente una vez satisfecho el precio.
 
 ###### Artículo 176-Bis.
-
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2021*
 
 En el caso en que los bienes rematados no puedan ser entregados al postor a cuyo favor se hubiera fincado el remate, por existir impedimento debidamente acreditado, aquél podrá, en un plazo de seis meses contados a partir de la fecha de emisión del acta fincamiento de remate, solicitar a la autoridad fiscal la entrega del monto pagado por la adquisición de dichos bienes.
 
@@ -2868,7 +2244,7 @@ I. Gastos de ejecución;
 
 II. Los recargos y las multas; y
 
-III. Los impuestos, derechos, productos y aprovechamientos que dieron lugar al embargo.
+III .Los impuestos, derechos, productos y aprovechamientos que dieron lugar al embargo.
 
 Cuando hubiere varios créditos en un mismo procedimiento de ejecución la aplicación se hará por orden de antigüedad.
 
@@ -2880,23 +2256,17 @@ Si hubiere otros acreedores, los derechos de la hacienda del Estado se determina
 
 El fisco del Estado tendrá preferencia para adjudicarse, en cualquier almoneda, los bienes ofrecidos en remate:
 
-*REFORMADA, P.O. 26 DE OCTUBRE DE 2021*
-
 I. A falta de postores; por la base de la postura legal que habría de servir para la almoneda siguiente;
 
 II. A falta de pujas, por la base de la postura legal o no mejorada;
 
 III. En caso de posturas o pujas iguales, por la cantidad en que se haya producido el empate; y
 
-IV. (DEROGADA, P.O. 1 DE FEBRERO DE 2019)
-
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
+IV. Se deroga
 
 La adjudicación regulada en este artículo, sólo será válida si es aprobada por el Servicio Estatal Tributario de Jalisco.
 
 ###### Artículo 181.
-
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2021*
 
 Cuando no se hubiere fincado el remate en la primera almoneda, se fijará nueva fecha y hora para que, dentro de los diez días siguientes, se lleve a cabo la segunda almoneda, cuya convocatoria se hará en los términos de esta ley, con la salvedad de que se fijará y permanecerá en los estrados de la Oficina Ejecutora y/o en la página electrónica de las autoridades fiscales por un lapso de cinco días hábiles antes del remate.
 
@@ -2907,8 +2277,6 @@ Si no se finca el remate en la segunda almoneda, se convocará a una tercera, co
 La base para el remate en la tercera almoneda, será fijada deduciendo un 20% por ciento a la base de la segunda.
 
 ###### Artículo 182.
-
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2021*
 
 Las oficinas ejecutoras podrán enajenar fuera de remate, cuando:
 
@@ -2924,17 +2292,13 @@ V. Bienes muebles cuyo costo de recuperación valor sea equivalente o superior a
 
 VI. Cuando se trate de bienes que hubieren causado abandono a favor del fisco estatal.
 
-VII. (DEROGADA, P.O. 21 DE ABRIL DE 2022)
+VII. (Derogado)
 
 ###### Artículo 182-A.
-
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
 
 Tratándose de vehículos automotores cuyo estatus legal y/o físico y mecánico impliquen que los mismos ya no son aptos para circular y por lo tanto deban ser compactados, al contar con el estatus de dichos bienes, la autoridad fiscal responsable de su guarda y custodia procederá a su venta fuera de remate.
 
 ###### Artículo 183.
-
-*REFORMADO, P.O. 26 DE OCTUBRE DE 2021*
 
 Las cantidades excedentes después de haber hecho la aplicación del producto del remate, o venta fuera de subasta o adjudicación de los bienes sujetos a embargo, en caso de que el contribuyente deudor tuviera más créditos fiscales firmes pendientes de cobro en diverso Procedimiento Administrativo de Ejecución se aplicará a estos.
 
@@ -2945,8 +2309,6 @@ De no contar con más créditos firmes, el excedente se entregará a quien fue e
 En caso de conflicto, el remanente permanecerá en depósito en la Secretaría de la Hacienda Pública, en tanto resuelven los tribunales competentes.
 
 ###### Artículo 183-A.
-
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2021*
 
 Causarán abandono en favor del fisco estatal los bienes embargados, en depósito o en poder de la autoridad fiscal, en los siguientes casos:
 
@@ -2968,8 +2330,6 @@ En los casos en que no se hubiera señalado domicilio o el señalado no correspo
 
 ###### Artículo 183-B.
 
-*ADICIONADO, P.O. 26 DE OCTUBRE DE 2021*
-
 Los plazos de abandono a que se refiere el artículo 183-A de este Código se interrumpirán en los siguientes casos:
 
 I. Por la interposición del recurso administrativo o la presentación de la demanda en el juicio que proceda.
@@ -2978,37 +2338,39 @@ El recurso o la demanda sólo interrumpirán los plazos aludidos, cuando la reso
 
 II. Por consulta entre autoridades, si de dicha consulta depende la entrega de los bienes a los interesados.
 
-#### Capítulo IV · De las Tercerías
+#### CAPÍTULO IV · De las Tercerías
 
 ###### Artículo 184.
 
-(DEROGADO, P.O. 14 DE DICIEMBRE DE 2013)
+Derogado.
 
 ###### Artículo 185.
 
-(DEROGADO, P.O. 14 DE DICIEMBRE DE 2013)
+Derogado.
 
 ###### Artículo 186.
 
-(DEROGADO, P.O. 14 DE DICIEMBRE DE 2013)
+Derogado.
 
 ###### Artículo 187.
 
-(DEROGADO, P.O. 14 DE DICIEMBRE DE 2013)
+Derogado.
 
 ###### Artículo 188.
 
-(DEROGADO, P.O. 14 DE DICIEMBRE DE 2013)
+Derogado.
 
 ###### Artículo 189.
 
-(DEROGADO, P.O. 14 DE DICIEMBRE DE 2013)
+Derogado.
 
 ###### Artículo 190.
 
-(DEROGADO, P.O. 14 DE DICIEMBRE DE 2013)
+Derogado.
 
-#### Capítulo V · De la Suspensión del Procedimiento Administrativo de Ejecución
+#### CAPÍTULO V · De la Suspensión del Procedimiento
+
+Administrativo de Ejecución
 
 ###### Artículo 191.
 
@@ -3024,19 +2386,15 @@ No se exigirá garantía adicional si en el procedimiento administrativo de ejec
 
 ###### Artículo 194.
 
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
-
 En caso de negativa o violación a la suspensión del procedimiento administrativo de ejecución, los interesados podrán ocurrir a la Jefa o Jefe del Servicio Estatal Tributario de Jalisco si se está tramitando el recurso de revocación, o ante el Tribunal de Justicia Administrativa del Estado si ya se ha iniciado el procedimiento contencioso. La Jefa o Jefe del Servicio Estatal Tributario de Jalisco o el Presidente del Tribunal de Justicia Administrativa del Estado, pedirán a la autoridad ejecutora un informe que deberá rendir en un plazo de tres días y deberá resolverse de inmediato.
 
-#### Capítulo VI · Del Recurso de Revocación
+#### CAPÍTULO VI · Del Recurso de Revocación
 
 ###### Artículo 195.
 
 Contra los actos administrativos dictados en materia fiscal, podrá interponerse el recurso administrativo de revocación.
 
 ###### Artículo 196.
-
-(REPUBLICADO PRIMER PÁRRAFO, P.O. 14 DE DICIEMBRE DE 2013)
 
 El recurso de revocación procederá contra:
 
@@ -3048,8 +2406,6 @@ b) Nieguen la devolución de cantidades que procedan conforme a lo dispuesto por
 
 c) Cualquier resolución de carácter definitivo que cause agravio al particular en materia fiscal;
 
-*REFORMADO ESTE PÁRRAFO [N. DE E. REPUBLICADO], P.O. 1 DE FEBRERO DE 2019*
-
 II. Los actos de autoridades fiscales estatales que:
 
 a) Exijan el pago de créditos fiscales, cuando se alegue que éstos se han extinguido por cualquiera de los medios que para el efecto establezca este Código;
@@ -3058,25 +2414,17 @@ b) El monto del crédito sea inferior al exigido;
 
 c) Los bienes embargados estén exceptuados de embargo;
 
-d) Se dicten en el procedimiento administrativo de ejecución, cuando se alegue que éste no se ha ajustado a la Ley; y
-
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2013*
+d) Se dicten en el procedimiento administrativo de ejecución, cuando se alegue que éste no se ha ajustado a la Ley;
 
 e) Afecten al interés jurídico de terceros, en los casos a que se refiere el artículo 197, de este Código.
 
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2013*
-
-f). En los casos en que las notificaciones se hicieren en contravención a las disposiciones legales comprendidas en el capítulo II del Título Cuarto, de este Código.
+f) En los casos en que las notificaciones se hicieren en contravención a las disposiciones legales comprendidas en el capítulo II del Título Cuarto, de este Código.
 
 La declaratoria de nulidad de notificaciones, traerá como consecuencia la de las actuaciones posteriores a la notificación anulada y que tenga relación con ella.
-
-*REFORMADO, P.O. 1 DE FEBRERO DE 2019*
 
 Cuando ya se haya iniciado juicio ante el Tribunal de Justicia Administrativa del Estado, será improcedente la solicitud de la nulidad de las notificaciones ante la autoridad fiscal administrativa y se hará valer mediante la ampliación de la demanda respectiva.
 
 ###### Artículo 197.
-
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2013*
 
 El tercero que afirme ser propietario de los bienes o negociaciones, o titular de los derechos embargados, podrá hacer valer el recurso de revocación en cualquier tiempo antes de que se finque el remate, se enajenen fuera del remate o se adjudiquen los bienes a favor del fisco estatal.
 
@@ -3086,17 +2434,11 @@ Al establecer la preferencia de los créditos en las tercerías se estará a lo 
 
 ###### Artículo 198.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE FEBRERO DE 2019*
-
-La interposición del recurso de revocación será obligatorio para el interesado antes de acudir al Tribunal de Justicia Administrativa del Estado.
-
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2013*
+La interposición del recurso de revocación será obligatorio para el interesado antes de acudir al Tribunal de Justicia Administrativa del Estado
 
 Cuando el recurso se interponga ante autoridad fiscal incompetente, ésta la turnará a la que sea competente.
 
 ###### Artículo 199.
-
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2013*
 
 El escrito de interposición del recurso, deberá presentarse ante la autoridad que emitió o ejecutó el acto impugnado, dentro de los veinte días siguientes a aquél en que haya surtido efectos su notificación.
 
@@ -3104,11 +2446,9 @@ El escrito de interposición del recurso, podrá enviarse a la autoridad compete
 
 Si el particular afectado por un acto o resolución administrativa fallece durante el plazo a que se refiere este artículo, se suspenderá hasta un año, si antes no se hubiere aceptado el cargo de representante de la sucesión.
 
-En los casos de incapacidad o declaración de ausencia, decretados por autoridad judicial, cuando el particular se encuentre afectado por un acto o resolución administrativa, se suspenderá el plazo para interponer el recurso de revocación hasta por un año. La suspensión cesará, cuando se acredite que se ha aceptado el cargo de tutor del incapaz o representante legal del ausente, siendo en perjuicio del particular si durante el plazo antes mencionado no se provee sobre su representación.
+En los casos de incapacidad o declaración de ausencia, decretados por autoridad judicial, cuando el particular se encuentre afectado por un acto o resolución administrativa, se suspenderá el plazo para interponer el recurso de revocación hasta por un año. La suspensión cesará cuando se acredite que se ha aceptado el cargo de tutor del incapaz o representante legal del ausente, siendo en perjuicio del particular si durante el plazo antes mencionado no se provee sobre su representación.
 
 ###### Artículo 200.
-
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2013*
 
 El escrito de interposición del recurso de revocación deberá satisfacer los siguientes requisitos:
 
@@ -3120,13 +2460,11 @@ III. Los agravios que le cause la resolución o el acto que se impugna; y
 
 IV. Las pruebas y los hechos controvertidos de que se trate.
 
-Cuando no se expresen agravios, no se señale la resolución o el acto que se impugna, los hechos controvertidos o no se ofrezcan las pruebas, la autoridad fiscal requerirá al promovente para que dentro del plazo de cinco días cumpla con esos requisitos. Si dentro de dicho plazo no se expresan los agravios que le cause la resolución o acto impugnado, la autoridad fiscal desechará de plano el recurso; Si no se señala el acto que se impugna, se tendrá por no presentado el recurso; si el requerimiento que se incumple se refiere al señalamiento de los hechos controvertidos o al ofrecimiento de pruebas, el promovente perderá el derecho a señalar los citados hechos y se tendrán por no ofrecidas las pruebas, respectivamente.
+Cuando no se expresen agravios, no se señale la resolución o el acto que se impugna, los hechos controvertidos o no se ofrezcan las pruebas, la autoridad fiscal requerirá al promovente para que dentro del plazo de cinco días cumpla con esos requisitos. Si dentro de dicho plazo no se expresan los agravios que le cause la resolución o acto impugnado, la autoridad fiscal desechará de plano el recurso; Si no se señala el acto que se impugna se tendrá por no presentado el recurso; si el requerimiento que se incumple se refiere al señalamiento de los hechos controvertidos o al ofrecimiento de pruebas, el promovente perderá el derecho a señalar los citados hechos y se tendrán por no ofrecidas las pruebas, respectivamente.
 
 Cuando no se gestione en nombre propio, la representación legal de las personas físicas o jurídicas, deberá acreditarse en los términos que establece el artículo 93 de este Código.
 
 ###### Artículo 201.
-
-*REFORMADO Y REUBICADO [ANTES EN LA SECCIÓN PRIMERA], P.O. 14 DE DICIEMBRE DE 2013*
 
 El promovente deberá acompañar al escrito en que se interponga el recurso:
 
@@ -3138,15 +2476,13 @@ III. Constancia de notificación del acto impugnado, excepto cuando el promovent
 
 IV. Las pruebas documentales que ofrezca y el dictamen pericial, en su caso.
 
-Cuando no se acompañe alguno de los documentos a que se refieren las fracciones anteriores, la autoridad fiscal requerirá al promovente para que los presente dentro del término de cinco días.
+Cuando no se acompañe alguno de los documentos a que se refieren las fracciones anteriores la autoridad fiscal requerirá al promovente para que los presente dentro del término de cinco días.
 
 Si el promovente no los presentare dentro de dicho término y se trate de los documentos a que se refieren las fracciones I y II de este artículo, se tendrá por no interpuesto el recurso; si se trata de las pruebas a que se refieren las fracciones III y IV, las mismas se tendrán por no ofrecidas.
 
-##### Sección PRIMERA · De la Impugnación de las Notificaciones
+##### SECCIÓN PRIMERA · De la Impugnación de las Notificaciones
 
 ###### Artículo 202.
-
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2013*
 
 Cuando se alegue que un acto administrativo no fue notificado o que fue hecho en forma ilegal, siempre que se trate de los que establece el artículo 196 de este Código, se estará a las reglas siguientes:
 
@@ -3164,45 +2500,33 @@ IV. Si se resuelve que no hubo notificación o que fue ilegal, se tendrá al rec
 
 Si se resuelve que la notificación fue legalmente practicada, y como consecuencia de ello, la impugnación contra el acto se interpuso extemporáneamente, se desechará de plano dicho recurso.
 
-##### Sección SEGUNDA · De las Pruebas
+##### SECCIÓN SEGUNDA · De las Pruebas
 
 ###### Artículo 203.
 
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2013*
-
 En el recurso de revocación se admitirán toda clase de pruebas, excepto la testimonial y la confesión de las autoridades mediante absolución de posiciones. No se considerará comprendida en esta prohibición, la petición de informes a las autoridades fiscales, respecto de hechos que consten en sus expedientes o de documentos agregados a ellos.
 
-Las pruebas que ofrezca el recurrente, deberá relacionarlas con cada uno de los hechos controvertidos. Sin el cumplimiento de este requisito, serán desechadas de plano.
+Las pruebas que ofrezca el recurrente deberá relacionarlas con cada uno de los hechos controvertidos. Sin el cumplimiento de este requisito, serán desechadas de plano.
 
 ###### Artículo 204.
-
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2013*
 
 Las pruebas supervenientes podrán presentarse siempre que no se haya dictado resolución al recurso.
 
 ###### Artículo 205.
 
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2013*
-
 Harán prueba plena, la confesión expresa del recurrente, las presunciones legales que no admitan prueba en contrario, así como los hechos legalmente afirmados por autoridad en documentos públicos, pero si en estos últimos se contienen declaraciones de verdad o manifestaciones de hechos particulares, los documentos sólo prueban plenamente que ante la autoridad que los expidió se hicieron tales declaraciones o manifestaciones, pero no prueban la verdad de lo declarado o manifestado. Las pruebas periciales quedarán a la prudente apreciación de la autoridad.
 
 ###### Artículo 206.
-
-*REFORMADO, P.O. 24 DE FEBRERO DE 2024*
 
 La autoridad encargada de resolver el recurso, acordará lo que proceda sobre su admisión y la de las pruebas que el recurrente hubiere ofrecido, que fueren pertinentes e idóneas para dilucidar las cuestiones controvertidas ordenando su desahogo dentro del improrrogable plazo de quince días; una vez transcurrido, el Servicio Estatal Tributario de Jalisco dictará resolución en un término que no excederá de tres meses.
 
 ###### Artículo 207.
 
-*REFORMADO, P.O. 14 DE MAYO DE 2026*
-
 En la tramitación y substanciación del recurso, será aplicable supletoriamente el Código Nacional de Procedimientos Civiles y Familiares.
 
-##### Sección TERCERA · De las Causas de Improcedencia
+##### SECCIÓN TERCERA · De las Causas de Improcedencia
 
 ###### Artículo 208.
-
-*REFORMADO Y REUBICADO [ANTES EN LA SECCIÓN CUARTA], P.O. 14 DE DICIEMBRE DE 2013*
 
 Es improcedente el recurso, cuando se haga valer contra actos administrativos:
 
@@ -3214,23 +2538,17 @@ III. Que se interpongan sobre resoluciones de carácter no definitivo;
 
 IV. Que sean resoluciones dictadas en recurso administrativo o en cumplimiento de éstas o de sentencias;
 
-*REFORMADA, P.O. 1 DE FEBRERO DE 2019*
-
 V. Que hayan sido impugnadas ante el Tribunal de Justicia Administrativa del Estado;
 
 VI. Que se haya consentido, entendiéndose por consentimiento el de aquellos contra los que no se promovió el recurso en el plazo señalado al efecto;
-
-*REFORMADA, P.O. 1 DE FEBRERO DE 2019*
 
 VII. Que sean conexos a otro que haya sido impugnado por medio de recurso administrativo o juicio de nulidad ante el Tribunal de Justicia Administrativa del Estado; y
 
 VIII. Cuando ya hayan sido revocados los actos por la autoridad.
 
-##### Sección CUARTA · Del Principio de Legalidad de la Resolución de los Recursos
+##### SECCIÓN CUARTA · Del Principio de Legalidad de la Resolución de los Recursos
 
 ###### Artículo 209.
-
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2013*
 
 La resolución del recurso se fundará en derecho y examinará todos y cada uno de los agravios hechos valer por el recurrente, teniendo la autoridad, la facultad de invocar hechos notorios; pero cuando uno de los agravios sea suficiente para desvirtuar la validez del acto impugnado, bastará con el examen de dicho punto.
 
@@ -3243,8 +2561,6 @@ No se podrán revocar o modificar los actos administrativos en la parte no impug
 La resolución expresará con claridad los actos que se modifiquen y si la modificación es parcial, se indicará el monto del crédito fiscal correspondiente.
 
 ###### Artículo 210.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 14 DE DICIEMBRE DE 2013*
 
 La resolución que ponga fin al recurso, podrá:
 
@@ -3262,33 +2578,21 @@ V. Dejar sin efectos el acto impugnado.
 
 ## TRANSITORIOS
 
-**Transitorio PRIMERO.**
+PRIMERO.- Este Código entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
 
-Este Código entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+SEGUNDO.- Los procedimientos de determinación, liquidación y apremio ya iniciados, continuarán ventilándose conforme a las disposiciones vigentes de su tiempo.
 
-**Transitorio SEGUNDO.**
+TERCERO.- Los recursos que antes de entrar en vigor del presente ordenamiento, se hubieren interpuesto contra el procedimiento o las resoluciones dictadas por las autoridades fiscales, se tramitarán y resolverán, conforme a las leyes fiscales vigentes al iniciarse el recurso.
 
-Los procedimientos de determinación, liquidación y apremio ya iniciados, continuarán ventilándose conforme a las disposiciones vigentes de su tiempo.
+CUARTO.- Tratándose de las obligaciones, infracciones y multas a que se refiere este Código, no se aplicarán en lo que contravengan a los convenios de coordinación fiscal celebrados entre el Estado de Jalisco y la Secretaría de Hacienda y Crédito Público
 
-**Transitorio TERCERO.**
+QUINTO.- Se derogan las disposiciones que se opongan a la aplicación y cumplimiento del presente Código Fiscal.
 
-Los recursos que antes de entrar en vigor del presente ordenamiento, se hubieren interpuesto contra el procedimiento o las resoluciones dictadas por las autoridades fiscales, se tramitarán y resolverán, conforme a las leyes fiscales vigentes al iniciarse el recurso.
-
-**Transitorio CUARTO.**
-
-Tratándose de las obligaciones, infracciones y multas a que se refiere este Código, no se aplicarán en lo que contravengan a los convenios de coordinación fiscal celebrados entre el Estado de Jalisco y la Secretaría de Hacienda y Crédito Público.
-
-**Transitorio QUINTO.**
-
-Se derogan las disposiciones que se opongan a la aplicación y cumplimiento del presente Código Fiscal.
-
-**Transitorio SEXTO.**
-
-Se abroga el contenido del decreto número 9832 que contiene el Código Fiscal del Estado de Jalisco, publicado en el Periódico Oficial "El Estado de Jalisco", con fecha 28 de diciembre de 1978.
+SEXTO.- Se abroga el contenido del decreto número 9832 que contiene el Código Fiscal del Estado de Jalisco, publicado en el Periódico Oficial "El Estado de Jalisco", con fecha 28 de diciembre de 1978.
 
 Salón de Sesiones del Congreso del Estado
 
-Guadalajara, Jal., 25 de noviembre de 1997.
+Guadalajara, Jalisco, a 25 de noviembre de 1997
 
 Diputado Presidente
 
@@ -3314,337 +2618,157 @@ El C. Secretario General de Gobierno
 
 Lic. Raúl Octavio Espinoza Martínez
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+**ARTICULOS TRANSITORIOS DEL DECRETO 20438**
 
-P.O. 19 DE FEBRERO DE 1998.
+PRIMERO. La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-**Transitorio ÚNICO.**
+SEGUNDO. Las percepciones de las personas que se autorizan en el presente decreto, no deberán contravenir las recomendaciones emitidas por el Comité Técnico de Valoración Salarial del Estado y sus Municipios, y el Artículo Noveno transitorio del diverso que contiene el Presupuesto de Egresos del Estado de Jalisco, para el ejercicio fiscal 2004.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 21691**
 
-P.O. 16 DE DICIEMBRE DE 1999.
+PRIMERO. En lo que se refiere al artículo 113 fracción III el 25% a que se hace referencia de la aportación al capítulo de pensionados y jubilados de los organismos públicos Hospitales Civiles de Guadalajara, no podrá ser menor a \$10’000,000.00 (diez millones de pesos 00/100 M. N.) por lo que en el supuesto de que el 25% no represente dicha cantidad, se harán los ajustes correspondientes dentro del fondo en referencia.
 
-**Transitorio ÚNICO.**
+SEGUNDO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 22221**
 
-P.O. 21 DE JULIO DE 2001.
-
-**Transitorio ÚNICO.**
-
-Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 12 DE JUNIO DE 2003.
-
-**Transitorio PRIMERO.**
-
-Este decreto entrará en vigor a los treinta días siguientes de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-**Transitorio SEGUNDO.**
-
-Las disposiciones relativas a la responsabilidad patrimonial del Estado, entrarán en vigor el 1º de Enero del 2004, previa vigencia de la Ley de Responsabilidad Patrimonial del Estado de Jalisco.
-
-P.O. 10 DE FEBRERO DE 2004.
-
-**Transitorio PRIMERO.**
-
-La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-**Transitorio SEGUNDO.**
-
-Las percepciones de las personas que se autorizan en el presente decreto, no deberán contravenir las recomendaciones emitidas por el Comité técnico de Valoración Salarial del Estado y sus Municipios, y el Artículo Noveno Transitorio del diverso que contiene el Presupuesto de Egresos del Estado de Jalisco, para el ejercicio fiscal 2004.
-
-P.O. 30 DE NOVIEMBRE DE 2004.
-
-**Transitorio ÚNICO.**
-
-el presente decreto entrará en vigor al día 1 de enero del año 2005, previa su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 4 DE ENERO DE 2007.
-
-**Transitorio PRIMERO.**
-
-En lo que se refiere al artículo 113 fracción III el 25% a que se hace referencia de la aportación al capítulo de pensionados y jubilados de los organismos públicos Hospitales Civiles de Guadalajara, no podrá ser menor a \$10´000,000.00 (diez millones de pesos 00/100 M.N.) por lo que en el supuesto de que el 25% no represente dicha cantidad, se harán los ajustes correspondientes dentro del fondo en referencia.
-
-**Transitorio SEGUNDO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 5 DE JULIO DE 2008.
-
-**Transitorio Primero.**
-
-El presente decreto entrará en vigor al día 1.° de enero de 2009 en lo conducente, salvo lo establecido en el artículo tercero transitorio, mismo que entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+Primero. El presente decreto entrará en vigor al día 1°. de enero de 2009 en lo conducente, salvo lo establecido en el artículo tercero transitorio, mismo que entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
 Envíese la minuta correspondiente al Poder Ejecutivo del Estado, para los efectos del artículo 31 de la Constitución Política del estado de Jalisco, una vez que haya entrado en vigor la reforma constitucional contenida en la minuta de decreto 22222.
 
-**Transitorio Segundo.**
+Segundo. Se abroga la Ley de Fiscalización Superior del Estado de Jalisco publicada en el periódico oficial El Estado de Jalisco, el 30 de diciembre de 2003 y sus respectivas reformas; asimismo, se derogan todas las disposiciones legales que se opongan al presente decreto.
 
-Se abroga la Ley de Fiscalización Superior del Estado de Jalisco publicada en el periódico oficial El Estado de Jalisco, el 30 de diciembre de 2003 y sus respectivas reformas; asimismo, se derogan todas las disposiciones legales que se opongan al presente decreto.
+Tercero. El actual Auditor Superior del Estado, durará en el cargo hasta el 31 de julio de 2008, al término del cual podrá ser nuevamente designado. Para lo cual deberán observarse los requisitos y procedimientos establecidos en los artículos 29, 30 y 31 de la Ley de Fiscalización y Auditoría Pública del Estado de Jalisco y sus Municipios.
 
-**Transitorio Tercero.**
+Cuarto. En caso de no haber designación de Auditor Superior del Estado al día primero de agosto de 2008, el actual titular continuará en el cargo, en tanto no sea electo uno nuevo o no sea aprobado el actual conforme los procedimientos establecidos en la ley.
 
-El actual Auditor Superior del Estado, durará en el cargo hasta el 31 de julio de 2008, al término del cual podrá ser nuevamente designado. Para lo cual deberán observarse los requisitos y procedimientos establecidos en los artículos 29, 30 y 31 de la Ley de Fiscalización y Auditoría Pública del Estado de Jalisco y sus Municipios.
+Quinto. Los sujetos auditables podrán acogerse a los procedimientos y disposiciones que establece la presente ley en la revisión de las cuentas públicas o estados financieros correspondientes a los ejercicios fiscales que no se hubieren dictaminado por la Auditoría Superior del Estado, mediante solicitud dirigida al Auditor Superior del Estado de Jalisco.
 
-**Transitorio Cuarto.**
+La Auditoría Superior del Estado, en las revisiones a que se refiere el párrafo anterior, tendrá todas las atribuciones previstas en esta ley y en la reforma constitucional que le da fundamento, debiendo observar los principios rectores de la fiscalización superior de legalidad, certeza, independencia, objetividad, imparcialidad, posterioridad, anualidad y profesionalismo; de la misma forma, los servidores públicos de la Auditoría Superior deberán cumplir con las obligaciones que les impone esta ley.
 
-En caso de no haber designación de Auditor Superior del Estado al día primero de agosto de 2008, el actual titular continuará en el cargo, en tanto no sea electo uno nuevo o no sea aprobado el actual conforme los procedimientos establecidos en la ley.
-
-**Transitorio Quinto.**
-
-Los sujetos auditables podrán acogerse a los procedimientos y disposiciones que establece la presente ley en la revisión de las cuentas públicas o estados financieros correspondientes a los ejercicios fiscales que no se hubieren dictaminado por la Auditoría Superior del Estado, mediante solicitud dirigida al Auditor Superior del Estado de Jalisco. La Auditoria Superior del Estado, en las revisiones a que se refiere el párrafo anterior, tendrá todas las atribuciones previstas en esta ley y en la reforma constitucional que le da fundamento, debiendo observar los principios rectores de la fiscalización superior de legalidad, certeza, independencia, objetividad, imparcialidad, posterioridad, anualidad y profesionalismo; de la misma forma, los servidores públicos de la Auditoría Superior deberán cumplir con las obligaciones que les impone esta ley. Los sujetos auditables y fiscalizables que soliciten la revisión prevista en el presente artículo tendrán un término de quince días a partir de la entrega de su solicitud para proporcionar el domicilio al que se refiere el artículo 5 de esta ley.
+Los sujetos auditables y fiscalizables que soliciten la revisión prevista en el presente artículo tendrán un término de quince días a partir de la entrega de su solicitud para proporcionar el domicilio al que se refiere el artículo 5 de esta ley.
 
 En caso que los sujetos auditables que no se acojan a este decreto, la revisión de sus cuentas se harán con las disposiciones de la Ley de Fiscalización Superior del Estado de Jalisco, vigente en el ejercicio fiscal de su gestión, es decir, 2006, 2007 y 2008.
 
-**Transitorio Sexto.**
+Sexto. En tanto se establece la infraestructura y el procedimiento necesario para la utilización de la firma electrónica por las entidades auditables y la Auditoría Superior, las entidades auditables que opten en enviar su documentación justificativa y comprobatoria de las cuentas públicas y de los informes de avance de gestión financiera en medios magnéticos o electrónicos las enviarán conforme al procedimiento estipulado por los acuerdos del Auditor Superior relativos a la presentación de las cuentas públicas por estos medios.
 
-En tanto se establece la infraestructura y el procedimiento necesario para la utilización de la firma electrónica por las entidades auditables y la Auditoría Superior, las entidades auditables que opten en enviar su documentación justificativa y comprobatoria de las cuentas públicas y de los informes de avance de gestión financiera en medios magnéticos o electrónicos las enviarán conforme al procedimiento estipulado por los acuerdos del Auditor Superior relativos a la presentación de las cuentas públicas por estos medios.
+Séptimo. Los recursos materiales, técnicos y financieros que actualmente están afectos o destinados a la Auditoría Superior, pasarán a formar parte del patrimonio del órgano dotado con autonomía técnica y de gestión denominado Auditoría Superior.
 
-**Transitorio Séptimo.**
+Octavo. Todos los recursos humanos asignados a la actual Auditoría Superior pasarán a formar parte de la plantilla de personal del órgano dotado con autonomía técnica y de gestión denominado Auditoría Superior. Por lo cual, deberán respetarse los derechos laborales de los servidores públicos de la Auditoría Superior, y las Condiciones Generales para los Trabajadores al Servicio del Poder Legislativo del Estado de Jalisco, incluso ante la reestructuración administrativa.
 
-Los recursos materiales, técnicos y financieros que actualmente están afectos o destinados a la Auditoría Superior, pasarán a formar parte del patrimonio del órgano dotado con autonomía técnica y de gestión denominado Auditoría Superior.
+Noveno. El Poder Legislativo, en conjunto con la Auditoría Superior del Estado de Jalisco y el Poder Ejecutivo, llevarán a cabo las adecuaciones presupuestales necesarias para el debido cumplimiento del presente decreto.
 
-**Transitorio Octavo.**
+Para tal efecto, una vez designado el Auditor Superior, deberá presentar a la Junta de Coordinación Política, así como a la Comisión de Hacienda y Presupuestos del Congreso del Estado, el anteproyecto de presupuesto de la Auditoría Superior del Estado.
 
-Todos los recursos humanos asignados a la actual Auditoría Superior pasarán a formar parte de la plantilla de personal del órgano dotado con autonomía técnica y de gestión denominado Auditoría Superior. Por lo cual, deberán respetarse los derechos laborales de los servidores públicos de la Auditoría Superior, y las Condiciones Generales para los Trabajadores al Servicio del Poder Legislativo del Estado de Jalisco, incluso ante la reestructuración administrativa.
+Décimo. Dentro del término de sesenta días naturales, contados a partir de la entrada en vigor del presente decreto, el Auditor Superior del Estado deberá expedir el reglamento interno de la Auditoría Superior de Jalisco, conforme a esta ley y las disposiciones aplicables para el Congreso del Estado.
 
-**Transitorio Noveno.**
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25291/LX/14**
 
-El Poder Legislativo, en conjunto con la Auditoría Superior del Estado de Jalisco y el Poder Ejecutivo, llevarán a cabo las adecuaciones presupuestales necesarias para el debido cumplimiento del presente decreto. Para tal efecto, una vez designado el Auditor Superior, deberá presentar a la Junta de Coordinación Política, así como a la Comisión de Hacienda y Presupuestos del Congreso del Estado, el anteproyecto de presupuesto de la Auditoria Superior del Estado.
+**TRANSITORIOS**
 
-**Transitorio Décimo.**
+PRIMERO. El presente decreto entrará en vigor, al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
-Dentro del término de sesenta días naturales, contados a partir de la entrada en vigor del presente decreto, el Auditor Superior del Estado deberá expedir el reglamento interno de la Auditoría Superior de Jalisco, conforme a esta ley y las disposiciones aplicables para el Congreso del Estado.
+SEGUNDO. Las reformas contenidas en este Decreto, se aplicarán a partir de su entrada en vigor. El ejercicio de facultades de comprobación iniciadas con anterioridad a la entrada en vigor del presente Decreto, serán concluidos conforme a las disposiciones aplicables en el momento de su inicio.
 
-P.O. 29 DE OCTUBRE DE 2011.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 26181/LXI/16**
 
-**Transitorio ÚNICO.**
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+SEGUNDO. Todos los procedimientos que a la fecha de entrada en vigor del presente Decreto se encuentren en proceso, serán tramitados hasta su conclusión en los términos de las disposiciones del Código Fiscal vigente en su inicio.
 
-P.O. 14 DE DICIEMBRE DE 2013.
+TERCERO. Se derogan las disposiciones que se opongan a la aplicación y cumplimiento del presente Decreto.
 
-**Transitorio ÚNICO.**
+CUARTO. Las reformas a las disposiciones relativas a las notificaciones mediante buzón tributario, previstas en los artículos 94 fracción I y 95 de este Código, entrarán en vigor a partir del 02 de enero de 2018. El diferimiento en la aplicación de la norma, no incluye las demás modalidades de notificación previstas en el numeral 94 de referencia. La Secretaría de Planeación, Administración y Finanzas, podrá emitir reglas de carácter general, par facilitar y precisar los procedimientos relativos al buzón tributario enunciado en los artículos ya mencionados, incluso para postergar el inicio de vigencia de las reformas a dichos preceptos.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27229/LXII/19**
 
-P.O. 25 DE DICIEMBRE DE 2014.
+PRIMERO. El presente decreto entrará en vigor el día de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-**Transitorio PRIMERO.**
+SEGUNDO. Se abroga el Código de Asistencia Social contenido en el Decreto número 17002, así como sus modificaciones.
 
-El presente decreto entrará en vigor, al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+TERCERO. Se derogan todas las disposiciones legales que se opongan al presente Decreto.
 
-**Transitorio SEGUNDO.**
-
-Las reformas contenidas en este Decreto, se aplicarán a partir de su entrada en vigor. El ejercicio de facultades de comprobación iniciadas con anterioridad a la entrada en vigor del presente Decreto, serán concluidos conforme a las disposiciones aplicables en el momento de su inicio.
-
-P.O. 11 DE OCTUBRE DE 2016.
-
-*[N. DE E. TRANSITORIO DEL DECRETO 25840/LXI/16 POR EL QUE "SE REFORMAN DIVERSOS ARTÍCULOS DEL CÓDIGO CIVIL DEL ESTADO DE JALISCO; CÓDIGO DE ASISTENCIA SOCIAL DEL ESTADO DE JALISCO; CÓDIGO DE PROCEDIMIENTOS CIVILES DEL ESTADO DE JALISCO; CÓDIGO ELECTORAL Y DE PARTICIPACIÓN SOCIAL DEL ESTADO DE JALISCO; CÓDIGO FISCAL DEL ESTADO DE JALISCO; CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO; CÓDIGO URBANO PARA EL ESTADO DE JALISCO; DECRETO QUE CREA EL CONSEJO ESTATAL PARA EL DESARROLLO TURÍSTICO; LEY CONTRA LA DELINCUENCIA ORGANIZADA DEL ESTADO DE JALISCO; LEY DE ACUACULTURA Y PESCA PARA EL ESTADO DE JALISCO Y SUS MUNICIPIOS; LEY DE ATENCIÓN A VÍCTIMAS DEL ESTADO DE JALISCO; LEY DE AUSTERIDAD Y AHORRO DEL ESTADO DE JALISCO Y SUS MUNICIPIOS; LEY DE CATASTRO MUNICIPAL DEL ESTADO DE JALISCO; LEY DE CIENCIA, DESARROLLO TECNOLÓGICO E INNOVACIÓN DEL ESTADO DE JALISCO; LEY DE CULTURA FÍSICA Y DEPORTE DEL ESTADO DE JALISCO; LEY DE EDUCACIÓN DEL ESTADO DE JALISCO; LEY DE FISCALIZACIÓN SUPERIOR Y AUDITORÍA PÚBLICA DEL ESTADO DE JALISCO Y SUS MUNICIPIOS; LEY DE FOMENTO APÍCOLA Y PROTECCIÓN DE AGENTES POLINIZADORES DEL ESTADO (SIC) JALISCO; LEY DE FOMENTO Y DESARROLLO PECUARIO DEL ESTADO DE JALISCO; LEY DE GESTIÓN INTEGRAL DE LOS RESIDUOS DEL ESTADO DE JALISCO; LEY DE HACIENDA MUNICIPAL DEL ESTADO DE JALISCO; LEY DE JUSTICIA ADMINISTRATIVA DEL ESTADO DE JALISCO; LEY DE JUSTICIA ALTERNATIVA DEL ESTADO DE JALISCO; LEY DE LIBRE CONVIVENCIA DEL ESTADO DE JALISCO; LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES EN EL ESTADO DE JALISCO; LEY DE LOS SÍMBOLOS OFICIALES DEL ESTADO DE JALISCO; LEY DE MOVILIDAD Y TRANSPORTE DEL ESTADO DE JALISCO; LEY DE OBRA PÚBLICA DEL ESTADO DE JALISCO; LEY DE PROTECCIÓN CIVIL DEL ESTADO DE JALISCO; LEY DE PROTECCIÓN CONTRA LA EXPOSICIÓN AL HUMO DE TABACO PARA EL ESTADO DE JALISCO; LEY DE PROTECCIÓN Y CUIDADO DE LOS ANIMALES DEL ESTADO DE JALISCO; LEY DE PROYECTOS DE INVERSIÓN Y DE PRESTACIÓN DE SERVICIOS DEL ESTADO DE JALISCO Y SUS MUNICIPIOS; LEY DE RESPONSABILIDAD PATRIMONIAL DEL ESTADO DE JALISCO Y SUS MUNICIPIOS; LEY DE RESPONSABILIDADES DE LOS SERVIDORES PÚBLICOS DEL ESTADO DE JALISCO; LEY DE SALUD DEL ESTADO DE JALISCO; LEY DE SUJETOS PROTEGIDOS PARA EL ESTADO DE JALISCO; LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL ESTADO DE JALISCO Y SUS MUNICIPIOS; LEY QUE REGULA LOS CENTROS DE ATENCIÓN INFANTIL EN EL ESTADO DE JALISCO; LEY PARA REGULAR LA VENTA Y EL CONSUMO DE BEBIDAS ALCOHÓLICAS DEL ESTADO DE JALISCO; LEY PARA LOS SERVIDORES PÚBLICOS DEL ESTADO DE JALISCO Y SUS MUNICIPIOS; LEY PARA LA PROMOCIÓN DE INVERSIONES EN EL ESTADO DE JALISCO; LEY PARA LA PREVENCIÓN Y ATENCIÓN DE LA VIOLENCIA INTRAFAMILIAR DEL ESTADO DE JALISCO; LEY PARA LA OPERACIÓN DE ALBERGUES DEL ESTADO DE JALISCO; LEY PARA LA INTEGRACIÓN Y DESARROLLO INTEGRAL DE PERSONAS CON DISCAPACIDAD DEL ESTADO DE JALISCO; LEY PARA EL EJERCICIO DE LAS ACTIVIDADES PROFESIONALES DEL ESTADO DE JALISCO; LEY PARA EL DESARROLLO INTEGRAL DEL ADULTO MAYOR DEL ESTADO DE JALISCO; LEY PARA EL DESARROLLO ECONÓMICO DEL ESTADO DE JALISCO; LEY ORGÁNICA DEL PODER JUDICIAL DEL ESTADO DE JALISCO; LEY ORGÁNICA DE LA PROCURADURÍA SOCIAL; LEY ESTATAL DEL EQUILIBRIO ECOLÓGICO Y LA PROTECCIÓN AL AMBIENTE; LEY DEL SISTEMA DE SEGURIDAD PÚBLICA PARA EL ESTADO DE JALISCO; LEY DEL REGISTRO CIVIL DEL ESTADO DE JALISCO; LEY DEL NOTARIADO DEL ESTADO DE JALISCO; LEY DEL GOBIERNO Y LA ADMINISTRACIÓN PÚBLICA MUNICIPAL DEL ESTADO DE JALISCO; LEY DEL AGUA PARA EL ESTADO DE JALISCO Y SUS MUNICIPIOS Y LEY DE VIVIENDA DEL ESTADO DE JALISCO, EN MATERIA DE DESINDEXACIÓN DEL SALARIO MÍNIMO".]*
-
-(F. DE E., P.O. 11 DE OCTUBRE DE 2016)
-
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
-
-P.O. 31 DE DICIEMBRE DE 2016.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO 26209/LXI/16 QUE REFORMA LOS ARTÍCULOS 22, 41, 45, 47, 59, 68, 75, 76, 77, 94, 95, 98, 99, 100, 103, 108, 108 A, 141, Y 151; Y SE ADICIONA EL ARTÍCULO 31 C, AL CÓDIGO FISCAL DEL ESTADO DE JALISCO”.]*
-
-**Transitorio PRIMERO.**
-
-El presente decreto, entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
-
-**Transitorio SEGUNDO.**
-
-Todos los procedimientos que a la fecha de entrada en vigor del presente Decreto se encuentren en proceso, serán tramitados hasta su conclusión en los términos de las disposiciones del Código Fiscal vigente en su inicio.
-
-**Transitorio TERCERO.**
-
-Se derogan las disposiciones que se opongan a la aplicación y cumplimiento del presente Decreto.
-
-**Transitorio CUARTO.**
-
-Las reformas a las disposiciones relativas a las notificaciones mediante buzón tributario, previstas en los artículos 94 fracción I y 95 de éste Código, entrarán en vigor a partir del 02 de Enero de 2018. El diferimiento en la aplicación de la norma, no incluye las demás modalidades de notificación previstas en el numeral 94 de referencia. La Secretaría de Planeación, Administración y Finanzas, podrá emitir reglas de carácter general, para facilitar y precisar los procedimientos relativos al buzón tributario enunciado en los artículos ya mencionados, incluso para postergar el inicio de vigencia de las reformas a dichos preceptos.
-
-P.O. 4 DE NOVIEMBRE DE 2017.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO 26441/LXI/17 QUE ADICIONA EL ARTÍCULO 76 BIS DEL CÓDIGO FISCAL DEL ESTADO DE JALISCO”.]*
-
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
-
-P.O. 1 DE FEBRERO DE 2019.
-
-*[N. DE E. TRANSITORIOS DEL "DECRETO 27229/LXII/19 QUE EXPIDE EL CÓDIGO DE ASISTENCIA SOCIAL; REFORMA DIVERSOS ARTÍCULOS DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES EN EL ESTADO DE JALISCO, DE LA LEY DE INGRESOS DEL ESTADO DE JALISCO PARA EL EJERCICIO FISCAL 2019, DEL CÓDIGO FISCAL DEL ESTADO DE JALISCO Y DE LA LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE JALISCO; Y ESTABLECE LAS BASES PARA LA LIQUIDACIÓN Y EXTINCIÓN DEL ORGANISMO PÚBLICO DESCENTRALIZADO DENOMINADO INSTITUTO JALISCIENSE DE ASISTENCIA SOCIAL".]*
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor el día de su publicación en el periódico oficial "El Estado de Jalisco".
-
-**Transitorio SEGUNDO.**
-
-Se abroga el Código de Asistencia Social contenido en el Decreto número 17002, así como sus modificaciones.
-
-**Transitorio TERCERO.**
-
-Se derogan todas las disposiciones legales que se opongan al presente Decreto.
-
-**Transitorio CUARTO.**
-
-Las funciones del Instituto Jalisciense de Asistencia Social (IJAS) relacionadas con las labores de asistencia social y beneficencia, serán asumidas por la Secretaría del Sistema de Asistencia Social.
+CUARTO. Las funciones del Instituto Jalisciense de Asistencia Social (IJAS) relacionadas con las labores de asistencia social y beneficencia, serán asumidas por la Secretaría del Sistema de Asistencia Social.
 
 Las funciones relacionadas con los depósitos vehiculares y administración de bienes serán absorbidas por la Secretaría de Administración y la captación de recursos estará a cargo de la Secretaría de la Hacienda Pública.
 
 La titularidad, administración y funciones de las dependencias directas del Instituto Jalisciense de Asistencia Social pasarán al Sistema Estatal para el Desarrollo Integral de la Familia conforme a la tabla siguiente:
 
-Dependencia Directa Entidad que se hará cargo de las funciones
+Dependencia Directa | Entidad que se hará cargo de las funciones
 
-Unidad Asistencial para Indigentes (UAPI)
+Unidad Asistencial para Indigentes (UAPI) | Sistema Estatal para el Desarrollo Integral de la Familia (DIF)
 
-Centro de Terapias Especiales
+Centro de Terapias Especiales |
 
-Recintos Funerarios Sistema Estatal para el Desarrollo
+Recintos Funerarios |
 
-Centros de Capacitación para el Trabajo Integral de la
+Centros de Capacitación para el Trabajo |
 
-Familia (DIF)
-
-Asilo Leónidas K. Demus
+Asilo Leónidas K. Demus |
 
 Los asuntos en trámite relacionados con las funciones sustantivas del Instituto Jalisciense de Asistencia Social que se extingue y sus dependencias directas, pasarán a las secretarías y entidades señaladas en este artículo, de conformidad con el presente Decreto o en los términos que establezca el Gobernador del Estado.
 
 El Poder Ejecutivo, a través de las Secretarías del Sistema de Asistencia Social, de Administración y de la Hacienda Pública, así como del Sistema Estatal para el Desarrollo Integral de la Familia, todos del Estado de Jalisco, según corresponda, adoptarán las medidas jurídicas, administrativas, financieras y operativas necesarias para que las labores de asistencia social y beneficencia; las funciones relacionadas con los depósitos vehiculares y administración de bienes; así como los servicios y funciones de las dependencias directas; se presten en forma ininterrumpida.
 
-**Transitorio QUINTO.**
+QUINTO. Se autoriza al Poder Ejecutivo, a través de la Secretaría de la Hacienda Pública o la dependencia que corresponda conforme a sus facultades, para llevar a cabo las adecuaciones administrativas, programáticas, presupuestarias y de plantilla de personal necesarias, a fin de darle certeza jurídica al ejercicio presupuestal, conforme a lo establecido en el artículo quinto transitorio del Presupuesto de Egresos del Estado de Jalisco para el periodo comprendido del 1° de enero al 31 de diciembre del año 2019.
 
-Se autoriza al Poder Ejecutivo, a través de la Secretaría de la Hacienda Pública o la dependencia que corresponda conforme a sus facultades, para llevar a cabo las adecuaciones administrativas, programáticas, presupuestarias y de plantilla de personal necesarias, a fin de darle certeza jurídica al ejercicio presupuestal, conforme a lo establecido en el artículo quinto transitorio del Presupuesto de Egresos del Estado de Jalisco para el periodo comprendido del 1° de enero al 31 de diciembre del año 2019.
-
-**Transitorio SEXTO.**
-
-Se autoriza al Poder Ejecutivo del Estado para que, a través de la Secretaría de Administración, realice la liquidación del organismo público descentralizado denominado Instituto Jalisciense de Asistencia Social (IJAS), facultándola para desempeñar actos de administración, dominio y pleitos y cobranzas, así como para suscribir u otorgar títulos de crédito, incluyendo aquellas facultades que, en cualquier materia, requieran poder o cláusula especial, y para realizar cualquier acción que coadyuve a la conclusión del proceso de liquidación del citado organismo, incluidos los procesos jurisdiccionales que se encuentren en trámite.
+SEXTO. Se autoriza al Poder Ejecutivo del Estado para que, a través de la Secretaría de Administración, realice la liquidación del organismo público descentralizado denominado Instituto Jalisciense de Asistencia Social (IJAS), facultándola para desempeñar actos de administración, dominio y pleitos y cobranzas, así como para suscribir u otorgar títulos de crédito, incluyendo aquellas facultades que, en cualquier materia, requieran poder o cláusula especial, y para realizar cualquier acción que coadyuve a la conclusión del proceso de liquidación del citado organismo, incluidos los procesos jurisdiccionales que se encuentren en trámite.
 
 La Secretaría de Administración, por conducto del liquidador que designe, intervendrá de inmediato para tomar el control y disponer del patrimonio del organismo público descentralizado denominado Instituto Jalisciense de Asistencia Social (IJAS).
 
-**Transitorio SÉPTIMO.**
+SÉPTIMO. Los recursos económicos y materiales, así como los derechos, valores, fondos y obligaciones del organismo público descentralizado denominado Instituto Jalisciense de Asistencia Social (IJAS), pasarán a las dependencias que, en su caso, determine el Gobernador del Estado, garantizando el cumplimiento de las obligaciones contraídas previo al inicio del procedimiento de liquidación.
 
-Los recursos económicos y materiales, así como los derechos, valores, fondos y obligaciones del organismo público descentralizado denominado Instituto Jalisciense de Asistencia Social (IJAS), pasarán a las dependencias que, en su caso, determine el Gobernador del Estado, garantizando el cumplimiento de las obligaciones contraídas previo al inicio del procedimiento de liquidación.
+OCTAVO. Las relaciones laborales que tenga el Instituto Jalisciense de Asistencia Social (IJAS) con su personal, serán liquidadas conforme a lo que corresponda a cada trabajador, en términos de la Ley para los Servidores Públicos del Estado de Jalisco y sus Municipios, tomando en consideración que los empleados de dicho organismo son servidores públicos como lo prevé la Constitución Política del Estado de Jalisco.
 
-**Transitorio OCTAVO.**
+NOVENO. Se autoriza al Poder Ejecutivo del Estado para que, a través de la Secretaría de la Hacienda Pública, realice las adecuaciones administrativas y presupuestales a efecto de registrar contablemente, en su caso, la inviabilidad o quebranto financiero respecto de las cantidades que pudiera adeudar el Instituto Jalisciense de Asistencia Social.
 
-Las relaciones laborales que tenga el Instituto Jalisciense de Asistencia Social (IJAS) con su personal, serán liquidadas conforme a lo que corresponda a cada trabajador, en términos de la Ley para los Servidores Públicos del Estado de Jalisco y sus Municipios, tomando en consideración que los empleados de dicho organismo son servidores públicos como lo prevé la Constitución Política del Estado de Jalisco.
+DÉCIMO. La Contraloría del Estado deberá realizar una auditoría al organismo público descentralizado denominado Instituto Jalisciense de Asistencia Social, y en caso de encontrar alguna responsabilidad, deberá ejercer las acciones correspondientes ante las autoridades competentes.
 
-**Transitorio NOVENO.**
+DÉCIMO PRIMERO. Las facultades, derechos y obligaciones establecidos a cargo del organismo público descentralizado denominado Instituto Jalisciense de Asistencia Social que se extingue, o de sus titulares, en cualquier ordenamiento legal o reglamentario, así como en contratos, convenios o acuerdos celebrados con dependencias o entidades de Gobierno del Estado o con dependencias o entidades de la Administración Pública Federal, y de los municipios, así como con cualquier persona física o jurídica, con excepción de las relaciones laborales, serán asumidos por las Secretarías del Sistema de Asistencia Social, de Administración y de la Hacienda Pública, conforme a la siguiente tabla:
 
-Se autoriza al Poder Ejecutivo del Estado para que, a través de la Secretaría de la Hacienda Pública, realice las adecuaciones administrativas y presupuestales a efecto de registrar contablemente, en su caso, la inviabilidad o quebranto financiero respecto de las cantidades que pudiera adeudar el Instituto Jalisciense de Asistencia Social.
+ANTERIOR | NUEVO
 
-**Transitorio DÉCIMO.**
+Organismo Público Descentralizado “Instituto Jalisciense de Asistencia Social” (En materia de las labores de asistencia social y/o beneficencia) | Secretaría del Sistema de Asistencia Social
 
-La Contraloría del Estado deberá realizar una auditoría al organismo público descentralizado denominado Instituto Jalisciense de Asistencia Social, y en caso de encontrar alguna responsabilidad, deberá ejercer las acciones correspondientes ante las autoridades competentes.
+Organismo Público Descentralizado “Instituto Jalisciense de Asistencia Social” (En materia de depósitos vehiculares y administración de bienes) | Secretaría de Administración
 
-**Transitorio DÉCIMO PRIMERO.**
+Organismo Público Descentralizado “Instituto Jalisciense de Asistencia Social” (En materia de captación de recursos) | Secretaría de la Hacienda Pública
 
-Las facultades, derechos y obligaciones establecidos a cargo del organismo público descentralizado denominado Instituto Jalisciense de Asistencia Social que se extingue, o de sus titulares, en cualquier ordenamiento legal o reglamentario, así como en contratos, convenios o acuerdos celebrados con dependencias o entidades de Gobierno del Estado o con dependencias o entidades de la Administración Pública Federal, y de los municipios, así como con cualquier persona física o jurídica, con excepción de las relaciones laborales, serán asumidos por las Secretarías del Sistema de Asistencia Social, de Administración y de la Hacienda Pública, conforme a la siguiente tabla:
+DÉCIMO SEGUNDO. Las disposiciones reglamentarias vigentes seguirán aplicándose en tanto no se opongan al presente decreto.
 
-ANTERIOR NUEVO
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28297/LXII/21**
 
-Organismo Público Descentralizado
+PRIMERO. El presente decreto entrará en vigor a partir del día siguiente al de su publicación en el periódico oficial "El Estado de Jalisco".
 
-"Instituto Jalisciense de Asistencia Social"
+SEGUNDO. Se derogan las disposiciones que se opongan a la aplicación y cumplimiento del presente decreto.
 
-(En materia de las labores de Secretaría del Sistema de asistencia social y/o beneficencia) Asistencia Social
+**ARTÍCULOS TRANSITORIOS AL DECRETO 28495/LXII/2021**
 
-Organismo Público Descentralizado
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 
-"Instituto Jalisciense de Asistencia Social"
+SEGUNDO. A partir de la entrada en vigor del presente decreto, será aplicable lo dispuesto en los artículos 182 fracción IV y VII para aquellos vehículos que ya se encuentren en guarda y custodia y hayan sido dictaminados no aptos para circulación en términos del diverso 182-A.
 
-(En materia de depósitos vehiculares Secretaría de Administración y administración de bienes)
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29178/LXIII/23**
 
-Organismo Público Descentralizado
+ARTÍCULO PRIMERO. El presente decreto entrará en vigor el 1 de enero de 2024, previa su publicación en el periódico oficial “El Estado de Jalisco”.
 
-"Instituto Jalisciense de Asistencia Social"
+ARTÍCULO SEGUNDO. El Gobernador Constitucional del Estado de Jalisco deberá expedir el Reglamento Interior del Servicio Estatal Tributario de Jalisco dentro de los ciento ochenta días posteriores a la fecha en que entre en vigor el presente decreto.
 
-(En materia de captación de recursos) Secretaría de la Hacienda Pública
+ARTÍCULO TERCERO. El Gobernador Constitucional del Estado de Jalisco designará a la persona titular del Servicio Estatal Tributario de Jalisco conforme a lo previsto en el artículo 15 de la Ley del Servicio Estatal Tributario de Jalisco , al día siguiente en que entre en vigor el presente decreto.
 
-**Transitorio DÉCIMO SEGUNDO.**
+ARTÍCULO CUARTO. El Gobernador Constitucional del Estado de Jalisco publicará en el periódico oficial “El Estado de Jalisco”, el Estatuto del Servicio Fiscal de Carrera de dicho órgano, que deberá entrar en vigor el mismo día en que el presente decreto inicie su vigencia.
 
-Las disposiciones reglamentarias vigentes seguirán aplicándose en tanto no se opongan al presente decreto.
+ARTÍCULO QUINTO. Las referencias que se hacen y atribuciones que se otorgan en otras leyes, reglamentos y demás disposiciones a la Secretaría de la Hacienda Pública o a cualquiera de sus unidades administrativas, se entenderán hechas al Servicio Estatal Tributario de Jalisco , cuando se trate de atribuciones vinculadas con la materia objeto de la Ley del Servicio Estatal Tributario de Jalisco, el Reglamento Interno del Servicio Estatal Tributario de Jalisco o cualquier otra disposición jurídica que emane de ellos.
 
-P.O. 20 DE FEBRERO DE 2021.
+ARTÍCULO SEXTO. Toda mención que se haga a la autoridad fiscal o tributaria del Estado de Jalisco en cualquier ordenamiento jurídico o administrativo, federal o estatal, se entenderá hecha al Servicio Estatal Tributario de Jalisco.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 28297/LXII/21 QUE MODIFICA LOS ARTÍCULOS 22 Y 59 DEL CÓDIGO FISCAL DEL ESTADO DE JALISCO”.]*
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor a partir del día siguiente al de su publicación en el periódico oficial "El Estado de Jalisco".
-
-**Transitorio SEGUNDO.**
-
-Se derogan las disposiciones que se opongan a la aplicación y cumplimiento del presente decreto.
-
-P.O. 26 DE OCTUBRE DE 2021.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO 28495/LXII/21 QUE MODIFICAN (SIC) LOS ARTÍCULOS 67, 82, 88, 89, 94, 96, 157, 160, 161, 163, 166, 167, 172, 173, 173 BIS, 180, 181, 182, Y ADICIONA LOS ARTÍCULOS 182A, 183A Y 183B DEL CÓDIGO FISCAL DEL ESTADO DE JALISCO”.]*
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
-
-**Transitorio SEGUNDO.**
-
-A partir de la entrada en vigor del presente decreto, será aplicable lo dispuesto en los artículos 182 fracción IV y VII para aquellos vehículos que ya se encuentren en guarda y custodia y hayan sido dictaminados no aptos para circulación en términos del diverso 182-A.
-
-P.O. 21 DE ABRIL DE 2022.
-
-*[N. DE E. TRANSITORIO DEL "DECRETO 28757/LXIII/22 DEL CONGRESO DEL ESTADO QUE DEROGA UNA FRACCIÓN VII CORRESPONDIENTE AL ARTÍCULO 182 DEL CÓDIGO FISCAL DEL ESTADO DE JALISCO".]*
-
-**Transitorio Único.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
-
-P.O. 10 DE JUNIO DE 2023.
-
-*[N. DE E. TRANSITORIOS DEL "DECRETO 29178/LXIII/23 QUE REFORMA LA LEY DE COORDINACIÓN FISCAL DEL ESTADO DE JALISCO CON SUS MUNICIPIOS Y EL CÓDIGO FISCAL DEL ESTADO DE JALISCO; Y EXPIDE LA LEY DEL SERVICIO ESTATAL TRIBUTARIO DE JALISCO".]*
-
-**Artículo PRIMERO.**
-
-El presente decreto entrará en vigor el 1 de enero de 2024, previa su publicación en el periódico oficial “El Estado de Jalisco”.
-
-**Artículo SEGUNDO.**
-
-El Gobernador Constitucional del Estado de Jalisco deberá expedir el Reglamento Interior del Servicio Estatal Tributario de Jalisco dentro de los ciento ochenta días posteriores a la fecha en que entre en vigor el presente decreto.
-
-**Artículo TERCERO.**
-
-El Gobernador Constitucional del Estado de Jalisco designará a la persona titular del Servicio Estatal Tributario de Jalisco conforme a lo previsto en el artículo 15 de la Ley del Servicio Estatal Tributario de Jalisco, al día siguiente en que entre en vigor el presente decreto.
-
-**Artículo CUARTO.**
-
-El Gobernador Constitucional del Estado de Jalisco publicará en el periódico oficial “El Estado de Jalisco”, el Estatuto del Servicio Fiscal de Carrera de dicho órgano, que deberá entrar en vigor el mismo día en que el presente decreto inicie su vigencia.
-
-**Artículo QUINTO.**
-
-Las referencias que se hacen y atribuciones que se otorgan en otras leyes, reglamentos y demás disposiciones a la Secretaría de la Hacienda Pública o a cualquiera de sus unidades administrativas, se entenderán hechas al Servicio Estatal Tributario de Jalisco, cuando se trate de atribuciones vinculadas con la materia objeto de la Ley del Servicio Estatal Tributario de Jalisco, el Reglamento Interno del Servicio Estatal Tributario de Jalisco o cualquier otra disposición jurídica que emane de ellos.
-
-**Artículo SEXTO.**
-
-Toda mención que se haga a la autoridad fiscal o tributaria del Estado de Jalisco en cualquier ordenamiento jurídico o administrativo, federal o estatal, se entenderá hecha al Servicio Estatal Tributario de Jalisco.
-
-**Artículo SÉPTIMO.**
-
-Los asuntos que, a la fecha de entrada en vigor de la presente Ley, se encuentren en trámite ante la Procuraduría Fiscal, la Subsecretaría de Ingresos o en cualquier unidad administrativa de la Secretaría de la Hacienda Pública, se seguirán tramitando hasta su total conclusión ante el Servicio Estatal Tributario de Jalisco.
+ARTÍCULO SÉPTIMO. Los asuntos que, a la fecha de entrada en vigor de la presente Ley, se encuentren en trámite ante la Procuraduría Fiscal, la Subsecretaría de Ingresos o en cualquier unidad administrativa de la Secretaría de la Hacienda Pública, se seguirán tramitando hasta su total conclusión ante el Servicio Estatal Tributario de Jalisco.
 
 Las solicitudes de devolución de cantidades a favor de las personas contribuyentes que, a la fecha de entrada en vigor del presente Decreto, se encuentren en trámite ante la Secretaría de la Hacienda Pública, seguirán su trámite ante el Servicio Estatal Tributario de Jalisco, para lo cual dicho órgano desconcentrado, en el primer acto de autoridad, requerimiento o aviso relacionado con la solicitud de devolución, notificará al particular la sustitución de autoridad.
 
-**Artículo OCTAVO.**
+ARTÍCULO OCTAVO. Los recursos y juicios interpuestos en contra de actos o resoluciones de la Procuraduría Fiscal del Estado de Jalisco, la Subsecretaría de Ingresos o de cualquier unidad administrativa de la Secretaría de la Hacienda Pública del Gobierno del Estado de Jalisco, que a la fecha de entrada en vigor del presente Decreto, se encuentren en trámite y representación de dicha Procuraduría Fiscal, vinculados con la materia objeto de la presente Ley se seguirán tramitando por la citada Procuraduría Fiscal hasta su total conclusión.
 
-Los recursos y juicios interpuestos en contra de actos o resoluciones de la Procuraduría Fiscal del Estado de Jalisco, la Subsecretaría de Ingresos o de cualquier unidad administrativa de la Secretaría de la Hacienda Pública del Gobierno del Estado de Jalisco, que a la fecha de entrada en vigor del presente Decreto, se encuentren en trámite y representación de dicha Procuraduría Fiscal, vinculados con la materia objeto de la presente Ley se seguirán tramitando por la citada Procuraduría Fiscal hasta su total conclusión.
-
-**Artículo NOVENO.**
-
-Las unidades administrativas que con la emisión de la Ley del Servicio Estatal Tributario de Jalisco resulten competentes, notificarán por escrito a las personas contribuyentes de la sustitución de autoridad, para tal efecto se estará a lo siguiente:
+ARTÍCULO NOVENO. Las unidades administrativas que con la emisión de la Ley del Servicio Estatal Tributario de Jalisco resulten competentes, notificarán por escrito a las personas contribuyentes de la sustitución de autoridad, para tal efecto se estará a lo siguiente:
 
 a) Tratándose del ejercicio de las facultades de comprobación, la autoridad que resulte competente notificará por escrito al contribuyente del cambio de autoridad, así como del aumento o sustitución de auditores, antes de continuar con el desahogo de los procedimientos inherentes al acto de fiscalización.
 
@@ -3652,50 +2776,82 @@ b) Tratándose de actos distintos a los actos de fiscalización, dicha notificac
 
 En todo caso, los actos y resoluciones deberán estar debidamente fundados y motivados conforme a lo establecido en la Ley del Servicio Estatal Tributario de Jalisco.
 
-**Artículo DÉCIMO.**
-
-La Secretaría de la Hacienda Pública del Gobierno del Estado de Jalisco, coordinará las acciones necesarias para que los archivos y expedientes vinculados con la materia objeto de la Ley del Servicio Estatal Tributario de Jalisco y cualquier otra disposición jurídica que de ellos emane, pasen a formar parte del inventario del Servicio Estatal Tributario de Jalisco.
+ARTÍCULO DÉCIMO. La Secretaría de la Hacienda Pública del Gobierno del Estado de Jalisco, coordinará las acciones necesarias para que los archivos y expedientes vinculados con la materia objeto de la Ley del Servicio Estatal Tributario de Jalisco y cualquier otra disposición jurídica que de ellos emane, pasen a formar parte del inventario del Servicio Estatal Tributario de Jalisco.
 
 Para efectos de lo dispuesto en el presente transitorio se deberán realizar las actas de entrega-recepción, con todas las formalidades y requisitos previstos en las disposiciones jurídicas aplicables.
 
-**Artículo DÉCIMO PRIMERO.**
+ARTÍCULO DÉCIMO PRIMERO. El Gobernador Constitucional del Estado de Jalisco, a través de la Secretaría de la Hacienda Pública, dispondrá lo conducente a fin de que a partir de la entrada en vigor del presente Decreto se lleve a cabo la asignación de los recursos materiales y financieros que requiera el Servicio Estatal Tributario de Jalisco para el correcto ejercicio de las atribuciones objeto de la Ley del Servicio Estatal Tributario de Jalisco.
 
-El Gobernador Constitucional del Estado de Jalisco, a través de la Secretaría de la Hacienda Pública, dispondrá lo conducente a fin de que a partir de la entrada en vigor del presente Decreto se lleve a cabo la asignación de los recursos materiales y financieros que requiera el Servicio Estatal Tributario de Jalisco para el correcto ejercicio de las atribuciones objeto de la Ley del Servicio Estatal Tributario de Jalisco.
+ARTÍCULO DÉCIMO SEGUNDO. La Secretaría de la Hacienda Pública conforme a lo dispuesto en la Ley del Servicio Estatal Tributario de Jalisco, transferirá al personal que formarán parte del Servicio Estatal Tributario de Jalisco, de entre los que se encuentren prestando servicios en las diferentes áreas de la referida Secretaría. Para este objeto, el Servicio Estatal Tributario de Jalisco, proporcionará capacitación al personal que opte por someterse a las pruebas de selección contempladas en el Estatuto del Servicio Fiscal de Carrera.
 
-**Artículo DÉCIMO SEGUNDO.**
+La asignación de personal que integre el Servicio Estatal Tributario de Jalisco, deberá concluir en un plazo no mayor a un año conforme a lo establecido en el Estatuto del Servicio Fiscal de Carrera. En tanto este proceso no concluya, las áreas o unidades de la Subsecretaría de Ingresos encargadas de las funciones de la administración tributaria del Estado Jalisco, deberán seguir desarrollando las mismas en el marco de las facultades que tiene a su cargo y que les otorga la Ley, hasta que sean sustituidas por el Servicio Estatal Tributario de Jalisco.
 
-La Secretaría de la Hacienda Pública conforme a lo dispuesto en la Ley del Servicio Estatal Tributario de Jalisco, transferirá al personal que formarán parte del Servicio Estatal Tributario de Jalisco, de entre los que se encuentren prestando servicios en las diferentes áreas de la referida Secretaría. Para este objeto, el Servicio Estatal Tributario de Jalisco, proporcionará capacitación al personal que opte por someterse a las pruebas de selección contempladas en el Estatuto del Servicio Fiscal de Carrera.
+ARTÍCULO DÉCIMO TERCERO. Las personas servidoras públicas de base que se encuentran prestando servicios en la Subsecretaría de Ingresos, cuyas atribuciones sean asumidas por el Servicio Estatal Tributario de Jalisco a la entrada en vigor del presente decreto, en ninguna forma resultarán afectados en los derechos adquiridos con motivo de su relación laboral, conservando ante su transición al nuevo órgano desconcentrado la misma calidad, sus derechos en los términos de la normatividad aplicable, subrogándose al Servicio Estatal Tributario de Jalisco, como nuevo empleador en todos los derechos y obligaciones derivados de esa relación laboral y aquellos consagrados en el Apartado B del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos y su Ley Reglamentaria, o en las Condiciones Generales de Trabajo establecidas en las condiciones generales de trabajo.
 
-La asignación de personal que integre el Servicio Estatal Tributario de Jalisco, deberá concluir en un plazo no mayor a un año conforme a lo establecido en el Estatuto del Servicio Fiscal de Carrera. En tanto este proceso no concluya, las áreas o unidades de la Subsecretaría de Ingresos encargadas de las funciones de la administración tributaria del Estado (sic) Jalisco, deberán seguir desarrollando las mismas en el marco de las facultades que tiene a su cargo y que les otorga la Ley, hasta que sean sustituidas por el Servicio Estatal Tributario de Jalisco.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29252/LXIII/23**
 
-**Artículo DÉCIMO TERCERO.**
+Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco."
 
-Las personas servidoras públicas de base que se encuentran prestando servicios en la Subsecretaría de Ingresos, cuyas atribuciones sean asumidas por el Servicio Estatal Tributario de Jalisco a la entrada en vigor del presente decreto, en ninguna forma resultarán afectados en los derechos adquiridos con motivo de su relación laboral, conservando ante su transición al nuevo órgano desconcentrado la misma calidad, sus derechos en los términos de la normatividad aplicable, subrogándose al Servicio Estatal Tributario de Jalisco, como nuevo empleador en todos los derechos y obligaciones derivados de esa relación laboral y aquellos consagrados en el Apartado B del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos y su Ley Reglamentaria, o en las Condiciones Generales de Trabajo establecidas en las condiciones generales de trabajo.
+Segundo. La Secretaría de Administración, a través de la Dirección General de Depósito y Custodia Vehicular, deberá emitir la Norma Técnica para la implementación de las reformas a la Ley Orgánica del Poder Ejecutivo del Estado de Jalisco, en un plazo no mayor a ciento ochenta días naturales contados a partir de la entrada en vigor del presente decreto.
 
-P.O. 7 DE OCTUBRE DE 2023.
+TABLA DE REFORMAS Y ADICIONES
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 29252/LXIII/23 DEL CONGRESO DEL ESTADO QUE REFORMA DIVERSOS ARTÍCULOS DE LA LEY ORGÁNICA DEL PODER EJECUTIVO; DEL CÓDIGO FISCAL DEL ESTADO DE JALISCO, ASÍ COMO DE LA LEY DE INGRESOS DEL ESTADO DE JALISCO PARA EL EJERCICIO FISCAL 2023”.]*
+17193.- Se reforma el art. 8º del Código Fiscal del Estado.- Feb. 19 de 1998.
 
-**Transitorio Primero.**
+18172.- Se reforman los artículos 50 último párrafo, 52, 66 frac. II, 68, 69, 72 último párrafo, 103 primer párrafo; se adicionan a los arts. 51 una frac. III, al 69 tres fracciones, al 108 la frac. XXI, al 110 la frac. XII, al 156 un penúltimo párrafo al inciso c) de la frac. II; y se deroga el inciso c) frac. I del art. 64.-Dic.16 de 1999. Sec. II.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco."
+*Fe de erratas al decreto 18172.- Mar. 16 de 2000.*
 
-**Transitorio Segundo.**
+Fe de Erratas.- Jul.27 de 2000. Sec. IV.
 
-La Secretaría de Administración, a través de la Dirección General de Depósito y Custodia Vehicular, deberá emitir la Norma Técnica para la implementación de las reformas a la Ley Orgánica del Poder Ejecutivo del Estado de Jalisco, en un plazo no mayor a ciento ochenta días naturales contados a partir de la entrada en vigor del presente decreto.
+19104.- Deroga el último párrafo del art. 100; se adiciona una fracción al art. 110 y se reforma el art. 197.-Jul.21 de 2001. Sec. III.
 
-P.O. 24 DE FEBRERO DE 2024.
+19997.- Se derogan los artículos 116 al 128.-Jun.12 de 2003. Sec. IV.
 
-*[N. DE E. TRANSITORIO DEL "DECRETO 29526/LXIII/24 DEL CONGRESO DEL ESTADO MEDIANTE EL CUAL SE REFORMA EL CÓDIGO FISCAL DEL ESTADO DE JALISCO, LA LEY DE HACIENDA DEL ESTADO DE JALISCO, ASÍ COMO LA LEY DE INGRESOS DEL ESTADO DE JALISCO PARA EL EJERCICIO FISCAL 2024".]*
+20438.- Se modifica el art. 113 frac. II segundo párrafo.-Feb. 10 de 2004. Sec. II.
 
-**Transitorio Único.**
+20789.- Reforma los arts. 112 y 113.-Nov.30 de 2004. Sec. VI.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+21691/LVII/06.- Reforma el artículo 113 del Código Fiscal del Estado de Jalisco (fondo de pensionados y jubilados de los Hospitales Civiles de Guadalajara).-Ene. 4 de 2007. Sec. II.
 
-P.O. 14 DE MAYO DE 2026.
+21790.- Adiciona el artículo 48-Bis del Código Fiscal del Estado.-VETADO.
 
-*[N. DE E. TRANSITORIO DEL "DECRETO 30147/LXIV/26 DEL CONGRESO DEL ESTADO QUE REFORMA EL ARTÍCULO 19 DE LA LEY QUE DIVIDE LOS BIENES PERTENECIENTES AL ESTADO EN BIENES DE DOMINIO PÚBLICO Y BIENES DE DOMINIO PRIVADO, ASÍ COMO LOS ARTÍCULOS 142 Y 207 DEL CÓDIGO FISCAL DEL ESTADO DE JALISCO".]*
+22221/LVIII/08.- Se reforma el artículo 8 del Código Fiscal del Estado de Jalisco.-Jul. 5 de 2008. Sec. IV.
 
-**Transitorio ÚNICO.**
+23622/LIX/11.- Reforma el artículo 91 del Código Fiscal del estado de Jalisco.- Oct. 29 de 2011. Sec. III.
 
-El presente Decreto entrará en vigor de conformidad con la declaratoria de incorporación del Código Nacional de Procedimientos Civiles y Familiares al orden jurídico del Estado de Jalisco que al efecto emita el Congreso del Estado de Jalisco, previa su publicación en el Periódico Oficial "El Estado de Jalisco".
+24804/LX/13.- Se adicionan los arts. 26 en sus fracs. X y XI, 31-A, 31-B, 42-A, 90-A, 108-A, 134-A y 137-A; se derogan los arts. 184, 185, 186, 187, 188, 189 y 190; se reforman los arts. 2º., 9º., 10, 17, 18, 22, 23, 25, 26, 28, 30, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 45, 47, 48, 49, 50, 51, 52, 53, 55, 61, 69, 72, 73, 75, 76, 78, 79, 80, 82, 84, 85, 86, 87, 88, 90, 106, 107, 108, 112, 113, 115, 132, 134, 137, 147, 153, 156, 158, 159, 161, 172, 180, 182, 183, 194, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209 y 210.- Dic. 14 de 2013. Sec. II.
+
+25291/LX/14.- Se adiciona el artículo 26 con un penúltimo y último párrafos, el artículo 26-A, el artículo 31 con un último párrafo, el artículo 32 con un último párrafo, el artículo 50 con párrafos séptimo, octavo y noveno, el artículo 55-A, el artículo 60-A, el artículo 107 con un segundo párrafo a su fracción VII y el artículo 108 con sus fracciones XXIII y XXIV; se reforman los artículos 10, 26 fracción I y III, 28, 31-B segundo párrafo, 41, 60, 103 primer párrafo, 107 fracción I y fracción XI, 108 fracción XII, XVIII, XXI y XXII, todos del Código Fiscal del Estado de Jalisco.- Dic. 25 de 2014. sec. II
+
+25840/LXI/16.- Artículo quinto se reforman los artículos 26, 64, 82, 88, 108, 109, 110, 111, 156, 163 y 172 del Código Fiscal del Estado de Jalisco.- Oct. 11 de 2016 sec. V.
+
+AL-757-LXI-16 que aprueba la aclaración de error de la minuta de decreto 25840/LXI/16.- Oct. 11 de 2016 sec. VI.
+
+26209/LXI/16.- Se reforman los artículos 22, 41, 45, 47, 59, 68, 75, 76, 77, 94, 95, 98, 99, 100, 103, 108, 108 A, 141 y 151; y se adiciona el artículo 31 C, del Código Fiscal del Estado de Jalisco.- Dic. 31 de 2016 sec. VI.
+
+26441/LXI/17.- Se adiciona el artículo 76 Bis del Código Fiscal del Estado de Jalisco.- Nov. 4 de 2017 sec. III
+
+27229/LXII/19.- Se reforman los artículos 2°, 9°, 10, 17, 18, 22, 23, 25, 26, 28, 31-B, 32, 33, 34, 35, 36, 37, 38, 39, 40, 42, 43, 45, 47, 48, 50, 51, 52, 53, 55, 59, 61, 69, 72, 73, 75, 76, 76 BIS, 78, 80, 82, 83, 84, 85, 86, 87, 88, 90, 94, 95, 100, 106, 107, 113, 115, 132, 137-A, 147, 153, 157, 158, 159, 161, 163, 164, 165, 168, 172, 173, 174, 175, 176, 180, 181, 182, 183, 194, 196, 198, 206 y 208 del Código Fiscal del Estado de Jalisco.- Feb. 1 de 2019 sec. BIS Ed. Especial.
+
+28297/LXII/21.- Se reforman los artículos 22 y 59 del Código Fiscal del Estado de Jalisco.- Feb. 20 de 2021 sec. III.
+
+28495/LXII/21.- Que modifican los artículos 67,82,88,89,94, 96, 157,160, 161,163,166,167,172,173,173 Bis,180,181,182 y adiciona los artículos 182A, 183A y 183B del Código Fiscal de Estado de Jalisco. Octubre 26 de 2021. Sec. IV.
+
+28757/LXIII/22.- Se deroga una fracción VII correspondiente al artículo 182 del Código Fiscal del Estado de Jalisco.- Abr. 21 de 2022, sec. IV.
+
+29178/LXIII/23.- Se reforman las fracciones XIX y XX; y se adiciona la fracción XXI al artículo 22 del Código Fiscal del Estado de Jalisco.- Jun. 10 de 2023, sec. VI.
+
+29252/LXIII/23.- Se reforman las fracciones IV, XII y XVII del artículo 22, el artículo 80 y se adiciona la fracción XVII Bis al artículo 22 del Código Fiscal del Estado de Jalisco.- Oct. 7 de 2023, sec. VI.
+
+29526/LXIII/24.- Se reforman los artículos 2, 9, 10, 18, 22, 23, 25, 26, 28, 31-B, 32, 33, 34, 35, 36, 37, 39, 43,45, 47, 48, 50, 51, 52, 53, 55, 59, 61, 67, 69, 72, 73, 75, 76, 76 BIS, 78, 80, 82, 84, 85, 86, 88, 90, 94, 95, 100, 106, 107, 113, 115, 132, 137-A, 147, 153, 158, 159, 161, 162, 176, 180, 182-A, 194 y 206 del Código Fiscal del Estado de Jalisco.- Feb. 24 de 2024, sec. V.
+
+30147/LXIV/26.- Se reforman los artículos 142 y 207 del Código Fiscal del Estado de Jalisco.- May. 14 de 2026, sec. III.
+
+CODIGO FISCAL DEL ESTADO DE JALISCO.
+
+APROBACION: 25 DE NOVIEMBRE DE 1997
+
+PUBLICACION: 16 DE DICIEMBRE DE 1997. SEC. III.
+
+VIGENCIA: 17 DE DICIEMBRE DE 1997.

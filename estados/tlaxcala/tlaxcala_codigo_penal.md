@@ -7,20 +7,20 @@ jurisdiction: Tlaxcala
 published: '2013-05-31'
 last_reform: '2026-06-05'
 articles: 483
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=94534&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-10-15'
+source: https://congresodetlaxcala.gob.mx/archivo/leyes2020/doc/4_codigo_penal_par.docx
+publisher: H. Congreso del Estado de Tlaxcala
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Código Penal para el Estado Libre y Soberano de Tlaxcala
 
-## Libro PRIMERO · DISPOSICIONES GENERALES
+## LIBRO PRIMERO · DISPOSICIONES GENERALES
 
-### Título · PRELIMINAR
+### TÍTULO PRELIMINAR
 
-#### Capítulo ÚNICO · DE LOS PRINCIPIOS Y GARANTÍAS PENALES
+#### CAPÍTULO ÚNICO · DE LOS PRINCIPIOS Y GARANTÍAS PENALES
 
 ###### Artículo 1.
 
@@ -88,9 +88,9 @@ Al presente Código le son aplicables enunciativamente los principios establecid
 
 Queda prohibido todo acto u omisión, en cualquier fase del procedimiento, que vulnere la dignidad humana de la víctima o de la persona imputada. La infracción a este principio será sancionada con arreglo al ordenamiento jurídico aplicable.
 
-### Título PRIMERO · LA LEY PENAL
+### TÍTULO PRIMERO · LA LEY PENAL
 
-#### Capítulo I · APLICACIÓN ESPACIAL
+#### CAPÍTULO I · APLICACIÓN ESPACIAL
 
 ###### Artículo 7.
 
@@ -112,7 +112,7 @@ III. Por los delitos permanentes o continuados y se sigan cometiendo dentro del 
 
 En los casos comprendidos en las fracciones II y III de este artículo se aplicará el código cuando el imputado se encuentre en el territorio del mismo o no se haya ejercitado en su contra acción penal en otra entidad federativa cuyos tribunales sean competentes, por disposiciones análogas a las de este código, para conocer del delito.
 
-#### Capítulo II · APLICACIÓN TEMPORAL
+#### CAPÍTULO II · APLICACIÓN TEMPORAL
 
 ###### Artículo 9.
 
@@ -134,7 +134,7 @@ Si una nueva ley deja de considerar una conducta como delito, se sobreseerán lo
 
 En caso de haberse cubierto la reparación del daño no habrá lugar a solicitar la devolución de la misma.
 
-#### Capítulo III · APLICACIÓN PERSONAL DE LA LEY
+#### CAPÍTULO III · APLICACIÓN PERSONAL DE LA LEY
 
 ###### Artículo 11.
 
@@ -148,7 +148,7 @@ A las personas menores de dieciocho años (sic) edad que realicen una conducta a
 
 Este código se aplicará, por igual a todos los responsables de los delitos, sean nacionales o extranjeros, con la salvedad, por lo que hace a estos últimos, de las excepciones reconocidas en los tratados celebrados por el Estado Mexicano con otras naciones y en el derecho de reciprocidad.
 
-#### Capítulo IV · CONCURSO APARENTE DE NORMAS
+#### CAPÍTULO IV · CONCURSO APARENTE DE NORMAS
 
 ###### Artículo 12.
 
@@ -162,7 +162,7 @@ II. La de mayor protección al bien jurídico absorberá a la de menor alcance, 
 
 III. La principal excluirá a la subsidiaria.
 
-#### Capítulo V · LEYES ESPECIALES
+#### CAPÍTULO V · LEYES ESPECIALES
 
 ###### Artículo 13.
 
@@ -170,9 +170,9 @@ Aplicación supletoria del código penal.
 
 Cuando se cometa un delito no previsto por este código, pero sí en una ley especial del Estado, se aplicará esta última y sólo en lo no previsto por la misma se aplicarán las disposiciones de este ordenamiento.
 
-### Título SEGUNDO · EL DELITO
+### TÍTULO SEGUNDO · EL DELITO
 
-#### Capítulo I · FORMAS DE COMISIÓN
+#### CAPÍTULO I · FORMAS DE COMISIÓN
 
 ###### Artículo 14.
 
@@ -232,7 +232,7 @@ El delito es doloso cuando se causa un resultado querido o aceptado, o cuando el
 
 El delito es culposo cuando se causa el resultado por negligencia, imprevisión, imprudencia, impericia, falta de aptitud, de reflexión o de cuidado.
 
-#### Capítulo II · TENTATIVA
+#### CAPÍTULO II · TENTATIVA
 
 ###### Artículo 19.
 
@@ -246,7 +246,7 @@ Desistimiento y arrepentimiento.
 
 Si el sujeto se desiste voluntariamente o de propio impulso de la ejecución o impide la consumación del delito, no se impondrá pena o medida de seguridad alguna por lo que a éste se refiere, sin perjuicio de aplicar la que corresponda a actos ejecutados u omitidos que constituyan por sí mismos delitos.
 
-#### Capítulo III · AUTORÍA Y PARTICIPACIÓN
+#### CAPÍTULO III · AUTORÍA Y PARTICIPACIÓN
 
 ###### Artículo 21.
 
@@ -318,7 +318,7 @@ Responsabilidad de las personas morales.
 
 Para los efectos de este código, sólo pueden ser penalmente responsables las personas físicas; sin embargo, cuando un miembro o representante de una persona moral, con excepción de las Entidades del Estado, cometa algún delito con los medios que para tal objeto la misma entidad le proporciona de modo que resulte cometido a nombre, bajo el amparo o en beneficio de ésta, la autoridad judicial impondrá en la sentencia con audiencia e intervención de representante legal, las consecuencias previstas por este código para las personas jurídicas colectivas, sin perjuicio de la responsabilidad en que hubieren incurrido las personas físicas.
 
-#### Capítulo IV · CAUSAS QUE EXCLUYEN EL DELITO
+#### CAPÍTULO IV · CAUSAS QUE EXCLUYEN EL DELITO
 
 ###### Artículo 28.
 
@@ -380,7 +380,7 @@ Las causas que excluyen el delito se resolverán de oficio, en cualquier estado 
 
 Si en los casos de las fracciones IV, V y VI de este artículo el sujeto se excediere, se estará a lo previsto en el artículo 89 de este código.
 
-#### Capítulo V · CONCURSO DE DELITOS
+#### CAPÍTULO V · CONCURSO DE DELITOS
 
 ###### Artículo 29.
 
@@ -402,7 +402,7 @@ II. Si uno o varios delitos constituyen un grado o grados de otro, o medio de ej
 
 III. Si un delito constituye un elemento de otro delito o una circunstancia agravante de su penalidad. En este caso se aplicará la disposición que castigue este último delito.
 
-#### Capítulo VI · REINCIDENCIA Y HABITUALIDAD
+#### CAPÍTULO VI · REINCIDENCIA Y HABITUALIDAD
 
 ###### Artículo 30.
 
@@ -420,9 +420,9 @@ Las disposiciones del presente Capítulo serán aplicables aún en el caso de te
 
 No se aplicarán los artículos anteriores tratándose de delitos políticos.
 
-### Título TERCERO · PENAS Y MEDIDAS DE SEGURIDAD Y CONSECUENCIAS JURÍDICAS ACCESORIAS PARA LAS PERSONAS MORALES
+### TÍTULO TERCERO · PENAS Y MEDIDAS DE SEGURIDAD Y CONSECUENCIAS JURÍDICAS ACCESORIAS PARA LAS PERSONAS MORALES
 
-#### Capítulo ÚNICO · REGLAS GENERALES
+#### CAPÍTULO ÚNICO · REGLAS GENERALES
 
 ###### Artículo 34.
 
@@ -482,9 +482,9 @@ Imposición de las penas, medidas de seguridad y consecuencias jurídicas de las
 
 Las penas, las medidas de seguridad y las consecuencias jurídicas para las personas morales, se entienden impuestas en los términos y con las modalidades señaladas por este código y por la autoridad ejecutora de las sanciones penales en el Estado y serán ejecutadas por las autoridades competentes con los propósitos previstos por el artículo 18 de la Constitución Política de los Estados Unidos Mexicanos, ajustándose a la resolución judicial respectiva.
 
-### Título CUARTO · DE LAS PENAS
+### TÍTULO CUARTO · DE LAS PENAS
 
-#### Capítulo I · PRISIÓN
+#### CAPÍTULO I · PRISIÓN
 
 ###### Artículo 38.
 
@@ -500,7 +500,7 @@ Tratándose del delito de homicidio doloso en perjuicio de mujeres o menores de 
 
 Cuando varios delitos dolosos sean cometidos por miembros de corporaciones policíacas, autoridades ministeriales, judiciales o de ejecución de penas y medidas judiciales, en cualquier grado de participación, deberá imponérseles la pena que corresponda para cada uno de ellos, pudiendo aumentarse a la suma total de la pena impuesta, de una a dos terceras partes de aquélla, aun cuando con ello se exceda el máximo de la pena de prisión.
 
-#### Capítulo II · TRATAMIENTO EN LIBERTAD DE IMPUTABLES
+#### CAPÍTULO II · TRATAMIENTO EN LIBERTAD DE IMPUTABLES
 
 ###### Artículo 39.
 
@@ -518,7 +518,7 @@ En todo caso pena y medida deberán garantizar la dignidad y la libertad de conc
 
 Esta medida no se concederá a los sentenciados por los delitos considerados como graves en el artículo 434 del presente Código ni en los delitos que ameritan prisión preventiva oficiosa en términos del Código Nacional de Procedimientos Penales.
 
-#### Capítulo III · TRATAMIENTO EN SEMILIBERTAD
+#### CAPÍTULO III · TRATAMIENTO EN SEMILIBERTAD
 
 ###### Artículo 40.
 
@@ -542,7 +542,7 @@ Podrá imponerse como pena autónoma o como sustitutiva de la pena de prisión, 
 
 Esta medida no se concederá a los sentenciados por los delitos considerados como graves en el artículo 434 del presente Código ni en los delitos que ameritan prisión preventiva oficiosa en términos del Código Nacional de Procedimientos Penales.
 
-#### Capítulo IV · SANCIÓN PECUNIARIA
+#### CAPÍTULO IV · SANCIÓN PECUNIARIA
 
 ###### Artículo 41.
 
@@ -736,7 +736,7 @@ Obligación mancomunada y solidaria.
 
 Cuando sean varios los responsables del delito, éstos están obligados mancomunada y solidariamente a cubrir el importe de la reparación del daño.
 
-#### Capítulo V · TRABAJO EN FAVOR DE LA COMUNIDAD
+#### CAPÍTULO V · TRABAJO EN FAVOR DE LA COMUNIDAD
 
 ###### Artículo 57.
 
@@ -758,7 +758,7 @@ Este beneficio no se concederá a los sentenciados por los delitos considerados 
 
 Tratándose de persona perteneciente a una comunidad étnica indígena, la autoridad ejecutora respetando la libre determinación, tomará en cuenta los usos y costumbres de la comunidad correspondiente; con base en ello determinará el trabajo a desempeñar, atendiendo en todo momento su condición étnica, preferentemente el trabajo deberá ser en la comunidad del sentenciado.
 
-#### Capítulo VI · TRABAJO OBLIGATORIO PARA LA REPARACIÓN DEL DAÑO
+#### CAPÍTULO VI · TRABAJO OBLIGATORIO PARA LA REPARACIÓN DEL DAÑO
 
 ###### Artículo 58.
 
@@ -766,7 +766,7 @@ Concepto y duración.
 
 El trabajo obligatorio como pena tiene como objeto la reparación del daño a la víctima, ofendido o quien tenga derecho a la reparación del daño. Tendrá lugar como sanción sustitutiva a la privativa de libertad, cuando el sentenciado acredite que con su empleo podrá cubrir el importe decretado por la autoridad judicial, en la forma y términos establecidos en la ley.
 
-#### Capítulo VII · CONFINAMIENTO
+#### CAPÍTULO VII · CONFINAMIENTO
 
 ###### Artículo 59.
 
@@ -774,7 +774,7 @@ Concepto y duración.
 
 El confinamiento consiste en la obligación de residir en determinada circunscripción territorial y no salir de ella. La autoridad judicial hará la designación de la circunscripción y fijará el término de su duración, que no excederá de cinco años conciliando las exigencias de la tranquilidad pública y de la víctima, ofendido, o quien tenga derecho a la reparación del daño, con las circunstancias personales del sentenciado.
 
-#### Capítulo VIII · DECOMISO, DESTRUCCIÓN Y APLICACIÓN DE LOS INSTRUMENTOS Y OBJETOS RELACIONADOS CON EL DELITO
+#### CAPÍTULO VIII · DECOMISO, DESTRUCCIÓN Y APLICACIÓN DE LOS INSTRUMENTOS Y OBJETOS RELACIONADOS CON EL DELITO
 
 ###### Artículo 60.
 
@@ -798,7 +798,7 @@ Los productos, rendimientos o beneficios obtenidos por los sujetos activos o por
 
 En lo no previsto en el presente Código en materia de decomiso, se estará a lo establecido en la Legislación correspondiente.
 
-#### Capítulo IX · SUSPENSIÓN, PRIVACIÓN E INHABILITACIÓN DE DERECHOS Y FUNCIONES
+#### CAPÍTULO IX · SUSPENSIÓN, PRIVACIÓN E INHABILITACIÓN DE DERECHOS Y FUNCIONES
 
 ###### Artículo 61.
 
@@ -826,7 +826,7 @@ La inhabilitación consiste en la incapacidad temporal o definitiva para obtener
 
 Son aplicables a la inhabilitación las disposiciones contenidas en este artículo.
 
-#### Capítulo X · DESTITUCIÓN
+#### CAPÍTULO X · DESTITUCIÓN
 
 ###### Artículo 62.
 
@@ -834,9 +834,9 @@ Concepto de la sanción.
 
 La destitución consiste en la separación del cargo, función o empleo cuando el sentenciado tenga el carácter de servidor público en los casos que prevengan las leyes correspondientes.
 
-### Título QUINTO · DE LAS MEDIDAS DE SEGURIDAD
+### TÍTULO QUINTO · DE LAS MEDIDAS DE SEGURIDAD
 
-#### Capítulo I · VIGILANCIA DE LA AUTORIDAD
+#### CAPÍTULO I · VIGILANCIA DE LA AUTORIDAD
 
 ###### Artículo 63.
 
@@ -854,7 +854,7 @@ III. Aquellos casos en que la autoridad judicial lo considere conveniente.
 
 En el primer caso la duración de la vigilancia será señalada en la sentencia; en el segundo, la vigilancia comenzará a partir del momento en que el sentenciado extinga la pena de prisión, respecto del tercer caso, se estará al criterio del órgano judicial; lo señalado por las fracciones I y II de este artículo, no podrá exceder de un lapso de cinco años.
 
-#### Capítulo II · TRATAMIENTO DE INIMPUTABLES O DE IMPUTABLES DISMINUIDOS
+#### CAPÍTULO II · TRATAMIENTO DE INIMPUTABLES O DE IMPUTABLES DISMINUIDOS
 
 ###### Artículo 64.
 
@@ -892,7 +892,7 @@ La duración del tratamiento para el inimputable, en ningún caso excederá del 
 
 Concluido el tiempo del tratamiento, la autoridad competente entregará al inimputable a sus familiares para que se hagan cargo de él o a las autoridades de salud o institución asistencial, para que procedan conforme a las leyes aplicables.
 
-#### Capítulo III · TRATAMIENTO DE DESHABITUACIÓN O DESINTOXICACIÓN
+#### CAPÍTULO III · TRATAMIENTO DE DESHABITUACIÓN O DESINTOXICACIÓN
 
 ###### Artículo 68.
 
@@ -900,7 +900,7 @@ Aplicación y alcances.
 
 Cuando el sujeto haya sido sentenciado por un delito cuya comisión haya sido determinada por la adicción en el uso de bebidas alcohólicas, estupefacientes, psicotrópicos o sustancias que produzcan efectos similares, independientemente de la pena que corresponda, se le aplicará tratamiento de deshabituación o desintoxicación, el cual no podrá exceder del término de la pena impuesta por el delito cometido, ni ser inferior a un año.
 
-#### Capítulo IV · PROHIBICIÓN DE IR A UNA CIRCUNSCRIPCIÓN TERRITORIAL DETERMINADA O DE RESIDIR EN ELLA
+#### CAPÍTULO IV · PROHIBICIÓN DE IR A UNA CIRCUNSCRIPCIÓN TERRITORIAL DETERMINADA O DE RESIDIR EN ELLA
 
 ###### Artículo 69.
 
@@ -908,7 +908,7 @@ Concepto y duración.
 
 La autoridad judicial, tomando en cuenta las circunstancias del delito y las propias del sentenciado, podrá disponer que éste no vaya a una circunscripción territorial determinada o que no resida en ella, esta prohibición no excederá de cinco años.
 
-#### Capítulo V · SUSPENSIÓN, DISOLUCIÓN, PROHIBICIÓN DE REALIZAR DETERMINADAS OPERACIONES, REMOCIÓN E INTERVENCIÓN DE PERSONAS MORALES
+#### CAPÍTULO V · SUSPENSIÓN, DISOLUCIÓN, PROHIBICIÓN DE REALIZAR DETERMINADAS OPERACIONES, REMOCIÓN E INTERVENCIÓN DE PERSONAS MORALES
 
 ###### Artículo 70.
 
@@ -926,9 +926,9 @@ IV. Remoción: Consiste en la sustitución de los administradores por uno design
 
 V. Intervención: Consiste en la vigilancia de las funciones que realizan los órganos de representación de la persona moral, hasta por tres años.
 
-### Título SEXTO · APLICACIÓN DE PENAS Y MEDIDAS DE SEGURIDAD
+### TÍTULO SEXTO · APLICACIÓN DE PENAS Y MEDIDAS DE SEGURIDAD
 
-#### Capítulo I · REGLAS GENERALES
+#### CAPÍTULO I · REGLAS GENERALES
 
 ###### Artículo 71.
 
@@ -1052,7 +1052,7 @@ Se exceptúa la reparación del daño y la sanción económica, por lo que no se
 
 IV. Haya cometido el delito durante el lapso en que sufriere en su persona una prolongada violencia de género producida por la víctima, que pusiere en serio peligro la integridad física del sujeto activo.
 
-#### Capítulo II · PUNIBILIDAD DE LA TENTATIVA
+#### CAPÍTULO II · PUNIBILIDAD DE LA TENTATIVA
 
 ###### Artículo 79.
 
@@ -1062,7 +1062,7 @@ La punibilidad aplicable a la tentativa, será de entre una tercera parte de la 
 
 En la aplicación de las penas o medidas de seguridad a que se refiere este artículo, la autoridad judicial tendrá en cuenta, además de lo previsto en el artículo 71 de este código, el mayor o menor grado de aproximación a la consumación del delito y la magnitud del peligro en que se puso al bien jurídico protegido.
 
-#### Capítulo III · CASOS DE COMPLICIDAD, AUXILIO EN CUMPLIMIENTO DE PROMESA ANTERIOR Y AUTORÍA INDETERMINADA
+#### CAPÍTULO III · CASOS DE COMPLICIDAD, AUXILIO EN CUMPLIMIENTO DE PROMESA ANTERIOR Y AUTORÍA INDETERMINADA
 
 ###### Artículo 80.
 
@@ -1076,7 +1076,7 @@ Punibilidad de la autoría indeterminada.
 
 Para el caso previsto en el artículo 26 de este código, la penalidad será de las tres cuartas partes del mínimo a las tres cuartas partes del máximo de las penas o medidas de seguridad correspondientes para el delito cometido, según su modalidad.
 
-#### Capítulo IV · PUNIBILIDAD DE LOS DELITOS CULPOSOS
+#### CAPÍTULO IV · PUNIBILIDAD DE LOS DELITOS CULPOSOS
 
 ###### Artículo 82.
 
@@ -1136,7 +1136,7 @@ Excusa absolutoria.
 
 No se impondrá pena ni medida de seguridad alguna a quien por culpa ocasione lesiones u homicidio a su ascendiente, descendiente, hermano, cónyuge, concubina o concubinario, adoptante y adoptado, o persona con la que esté unida por amor o amistad, siempre y cuando el imputado no se encuentre al momento de cometer el delito, en estado de ebriedad o bajo los efectos de estupefacientes, psicotrópicos, sustancias volátiles inhalables o cualquier otra que produzca efectos análogos y que haya sido administrada sin prescripción médica o sin la intención de provocar la alteración de la personalidad, con los resultados descritos.
 
-#### Capítulo V · PUNIBILIDAD EN EL CASO DE CONCURSO DE DELITOS Y DELITO CONTINUADO
+#### CAPÍTULO V · PUNIBILIDAD EN EL CASO DE CONCURSO DE DELITOS Y DELITO CONTINUADO
 
 ###### Artículo 86.
 
@@ -1152,7 +1152,7 @@ Punibilidad del delito continuado.
 
 En caso de delito continuado, se aumentarán en una mitad las penas que la ley prevea para el delito cometido.
 
-#### Capítulo VI · ERROR VENCIBLE EN LAS CAUSAS DE LICITUD
+#### CAPÍTULO VI · ERROR VENCIBLE EN LAS CAUSAS DE LICITUD
 
 ###### Artículo 88.
 
@@ -1160,7 +1160,7 @@ Punibilidad en el caso de error vencible.
 
 En caso de que sea vencible el error a que se refiere el inciso a), fracción VIII del artículo 28 de este código, la penalidad será la del delito culposo, si el hecho de que se trata admite dicha forma de realización. Si el error vencible es el previsto en el inciso b) de la misma fracción, la penalidad será de una tercera parte del delito que se trate.
 
-#### Capítulo VII · PUNIBILIDAD PARA EL EXCESO EN LAS CAUSAS DE LICITUD
+#### CAPÍTULO VII · PUNIBILIDAD PARA EL EXCESO EN LAS CAUSAS DE LICITUD
 
 ###### Artículo 89.
 
@@ -1172,7 +1172,7 @@ Al que incurra en exceso, en los casos previstos en las fracciones IV, V y VI de
 
 En caso de actualizarse exceso en la legítima defensa para repeler acciones de violencia física, sexual o feminicida, en términos de la Ley que Garantiza el Acceso a las Mujeres a una Vida Libre de Violencia para el Estado de Tlaxcala, la persona juzgadora podrá imponer tratamiento psicológico a la persona que haya incurrido en el mismo, así como la protección a su familia, en caso necesario.
 
-#### Capítulo VIII · SUSTITUCIÓN DE PENAS
+#### CAPÍTULO VIII · SUSTITUCIÓN DE PENAS
 
 ###### Artículo 90.
 
@@ -1234,7 +1234,7 @@ En este último caso, se estará a lo dispuesto en el artículo anterior.
 
 En caso de muerte o insolvencia del fiador, el sentenciado deberá poner el hecho en conocimiento de la autoridad judicial, para los efectos que se expresan en el párrafo que precede.
 
-#### Capítulo IX · SUSPENSIÓN CONDICIONAL DE LA CONDENA
+#### CAPÍTULO IX · SUSPENSIÓN CONDICIONAL DE LA CONDENA
 
 ###### Artículo 95.
 
@@ -1306,7 +1306,7 @@ A los sentenciados a quienes se conceda el beneficio de la suspensión condicion
 
 Condiciones a cumplir por el beneficiado.
 
-Las autoridades encargadas de la ejecución de penas y medidas de seguridad, señalarán las demás condiciones que el beneficiado debe cumplir durante el término de la suspensión.
+Las autoridades encargadas de la ejecución de penas y medidas de seguridad, señalarán la demás condiciones que el beneficiado debe cumplir durante el término de la suspensión.
 
 ###### Artículo 103.
 
@@ -1318,11 +1318,11 @@ Si transcurrido el término de la suspensión y el sentenciado no ha cometido un
 
 Derecho a recurrir.
 
-El sentenciado que considere que al dictarse el fallo definitivo, en el que no hubo pronunciamiento sobre la conmutación o suspensión condicional de la condena reunía las condiciones fijadas para su obtención y que está en aptitud de cumplir con los requisitos para su otorgamiento, podrá promover el recurso respectivo ante la autoridad judicial.
+El sentenciado que considere que al dictarse el fallo definitivo, en el que no hubo pronunciamiento sobre la cstá en aptitud de cumplir con los requisitos para su otorgamiento, podrá promover el recurso respectivo ante la autoridad judicial.onmutación o suspensión condicional de la condena reunía las condiciones fijadas para su obtención y que e
 
-### Título SÉPTIMO · EXTINCIÓN DE LA PRETENSIÓN PUNITIVA Y DE LA POTESTAD DE EJECUTAR LAS PENAS Y MEDIDAS DE SEGURIDAD
+### TÍTULO SÉPTIMO · EXTINCIÓN DE LA PRETENSIÓN PUNITIVA Y DE LA POTESTAD DE EJECUTAR LAS PENAS Y MEDIDAS DE SEGURIDAD
 
-#### Capítulo I · REGLAS GENERALES
+#### CAPÍTULO I · REGLAS GENERALES
 
 ###### Artículo 105.
 
@@ -1370,7 +1370,7 @@ Alcances de la extinción.
 
 La extinción que se produzca en los términos del artículo 105 de este código no abarca el decomiso de instrumentos, objetos y productos del delito.
 
-#### Capítulo II · CUMPLIMIENTO DE LA PENA O MEDIDA DE SEGURIDAD
+#### CAPÍTULO II · CUMPLIMIENTO DE LA PENA O MEDIDA DE SEGURIDAD
 
 ###### Artículo 108.
 
@@ -1380,7 +1380,7 @@ La potestad para ejecutar la pena o la medida de seguridad impuesta, se extingue
 
 Asimismo, la sanción que se hubiese suspendido se extinguirá por el cumplimiento de los requisitos establecidos para el otorgamiento de la suspensión, en los términos y dentro de los plazos legalmente aplicables.
 
-#### Capítulo III · MUERTE DEL IMPUTADO, ACUSADO O SENTENCIADO
+#### CAPÍTULO III · MUERTE DEL IMPUTADO, ACUSADO O SENTENCIADO
 
 ###### Artículo 109.
 
@@ -1388,7 +1388,7 @@ Extinción por muerte.
 
 La muerte del imputado o acusado extingue la pretensión punitiva; la del sentenciado, las penas o las medidas de seguridad impuestas, a excepción del decomiso de instrumentos, objetos y productos del delito y la reparación del daño.
 
-#### Capítulo IV · RECONOCIMIENTO DE INOCENCIA
+#### CAPÍTULO IV · RECONOCIMIENTO DE INOCENCIA
 
 ###### Artículo 110.
 
@@ -1400,7 +1400,7 @@ El reconocimiento de inocencia produce la extinción de las penas o medidas de s
 
 El reconocimiento de inocencia del sentenciado extingue la obligación de reparar el daño.
 
-#### Capítulo V · PERDÓN QUE OTORGA LA VÍCTIMA U OFENDIDO
+#### CAPÍTULO V · PERDÓN QUE OTORGA LA VÍCTIMA U OFENDIDO
 
 ###### Artículo 111.
 
@@ -1466,7 +1466,7 @@ XIV. Falsificación o alteración y uso indebido de documento, previsto en el ar
 
 XV. Delitos contra el trabajo y la previsión social, previsto en los artículos 410 ó 411.
 
-#### Capítulo VI · REHABILITACIÓN
+#### CAPÍTULO VI · REHABILITACIÓN
 
 ###### Artículo 112.
 
@@ -1474,7 +1474,7 @@ Objeto de la rehabilitación.
 
 La rehabilitación tiene por objeto reintegrar al sentenciado en el goce de los derechos, funciones o empleo de cuyo ejercicio se le hubiere suspendido o inhabilitado en virtud de sentencia firme.
 
-#### Capítulo VII · CONCLUSIÓN DEL TRATAMIENTO DE INIMPUTABLES
+#### CAPÍTULO VII · CONCLUSIÓN DEL TRATAMIENTO DE INIMPUTABLES
 
 ###### Artículo 113.
 
@@ -1484,7 +1484,7 @@ La potestad para la ejecución de las medidas de tratamiento a inimputables, se 
 
 Si el inimputable sujeto a una medida de seguridad se encontrare prófugo y posteriormente fuere detenido, la potestad para la ejecución de dicha medida se considerará extinguida, si se acredita que las condiciones personales del sujeto que dieron origen a su imposición, ya han cesado.
 
-#### Capítulo VIII · INDULTO
+#### CAPÍTULO VIII · INDULTO
 
 ###### Artículo 114.
 
@@ -1494,7 +1494,7 @@ El indulto extingue la potestad de ejecutar las penas y las medidas de seguridad
 
 Es facultad discrecional del Titular del Ejecutivo conceder el indulto.
 
-#### Capítulo IX · AMNISTÍA
+#### CAPÍTULO IX · AMNISTÍA
 
 ###### Artículo 115.
 
@@ -1502,7 +1502,7 @@ Extinción por amnistía.
 
 La amnistía extingue la pretensión punitiva o la potestad de ejecutar las penas y medidas de seguridad impuestas, en los términos de la ley que se dictare concediéndola, con excepción de la reparación del daño, el decomiso de los instrumentos con que se cometió el delito y de las cosas que sean objeto o producto de éste.
 
-#### Capítulo X · CADUCIDAD Y PRESCRIPCIÓN
+#### CAPÍTULO X · CADUCIDAD Y PRESCRIPCIÓN
 
 ###### Artículo 116.
 
@@ -1654,7 +1654,7 @@ Plazos para la prescripción de la pretensión punitiva.
 
 Si durante la ejecución de las penas o medidas de seguridad se advierte que se había extinguido la pretensión punitiva o la potestad de ejecutarlas, tales circunstancias se plantearán ante la autoridad judicial de ejecución, de conformidad con la ley de la materia.
 
-#### Capítulo XI · SUPRESIÓN DEL TIPO PENAL
+#### CAPÍTULO XI · SUPRESIÓN DEL TIPO PENAL
 
 ###### Artículo 132.
 
@@ -1662,7 +1662,7 @@ Extinción por supresión del tipo penal.
 
 Cuando la ley suprima un tipo penal se extinguirá la potestad punitiva respectiva o la de ejecutar las penas o medidas de seguridad impuestas, se pondrá en absoluta e inmediata libertad al imputado o al sentenciado y cesarán de derecho todos los efectos del procedimiento penal o de la sentencia.
 
-#### Capítulo XII · EXISTENCIA DE UNA SENTENCIA ANTERIOR DICTADA EN PROCESO SEGUIDO POR LOS MISMOS HECHOS
+#### CAPÍTULO XII · EXISTENCIA DE UNA SENTENCIA ANTERIOR DICTADA EN PROCESO SEGUIDO POR LOS MISMOS HECHOS
 
 ###### Artículo 133.
 
@@ -1678,11 +1678,11 @@ II. Una sentencia y un procedimiento distinto, se archivará o se sobreseerá de
 
 III. Dos sentencias, dictadas en procesos distintos, se hará la declaratoria de nulidad de la sentencia que corresponda al proceso que se inició en segundo término y se extinguirán sus efectos.
 
-## Libro SEGUNDO · DE LOS DELITOS
+## LIBRO SEGUNDO · DE LOS DELITOS
 
-### Título PRIMERO · DELITOS CONTRA LA SEGURIDAD DEL ESTADO
+### TÍTULO PRIMERO · DELITOS CONTRA LA SEGURIDAD DEL ESTADO
 
-#### Capítulo I · TERRORISMO
+#### CAPÍTULO I · TERRORISMO
 
 ###### Artículo 134.
 
@@ -1702,7 +1702,7 @@ A quien administre dinero o bienes relacionados con terroristas se le impondrán
 
 Se considera terrorista y se sancionará como tal a quien haga señales de voces de alarma o provoque estruendos por los medios idóneos, simulando la posible existencia de alguno de los actos considerados por el delito de terrorismo, con el fin de suscitar tumultos, desórdenes, alarma o zozobra aun cuando éstos no se produzcan.
 
-#### Capítulo II · SABOTAJE
+#### CAPÍTULO II · SABOTAJE
 
 ###### Artículo 137.
 
@@ -1722,7 +1722,7 @@ IV. Vías de comunicación del Estado.
 
 A quien teniendo conocimiento de las actividades de un saboteador y su identidad no lo haga saber a las autoridades, se le impondrá de seis meses a tres años de prisión y multa de treinta y seis a doscientas dieciséis veces el valor de la Unidad de Medida y Actualización.
 
-#### Capítulo III · REBELIÓN
+#### CAPÍTULO III · REBELIÓN
 
 ###### Artículo 138.
 
@@ -1774,7 +1774,7 @@ Se impondrá de quince a cincuenta años de prisión y multa de mil ochenta a tr
 
 No se impondrá pena a los que depongan las armas antes de ser tomados prisioneros si no hubiesen cometido algún otro delito además del de rebelión.
 
-#### Capítulo IV · SEDICIÓN
+#### CAPÍTULO IV · SEDICIÓN
 
 ###### Artículo 143.
 
@@ -1784,7 +1784,7 @@ Se impondrá de seis meses a ocho años de prisión y multa de treinta y seis a 
 
 Se impondrá de dos a doce años de prisión y multa de ciento cuarenta y cuatro a ochocientas sesenta y cuatro veces el valor de la Unidad de Medida y Actualización, a los autores intelectuales, a quienes dirijan, organicen, inciten, compelan o patrocinen económicamente a otros para cometer este delito.
 
-#### Capítulo V · CONSPIRACIÓN
+#### CAPÍTULO V · CONSPIRACIÓN
 
 ###### Artículo 144.
 
@@ -1792,7 +1792,7 @@ Se impondrá de dos a doce años de prisión y multa de ciento cuarenta y cuatro
 
 Siempre que dos o más personas resuelvan cometer alguno de los delitos de que tratan los capítulos tercero, cuarto y sexto de este título y acuerden los medios para producirlos, se les impondrá de uno a siete años de prisión y multa de setenta y dos a quinientas cuatro veces el valor de la Unidad de Medida y Actualización, y suspensión de sus derechos políticos hasta por dos años.
 
-#### Capítulo VI · MOTÍN
+#### CAPÍTULO VI · MOTÍN
 
 ###### Artículo 145.
 
@@ -1802,7 +1802,7 @@ Se impondrá de seis meses a siete años de prisión y multa de treinta y seis a
 
 Se impondrá de uno a diez años de prisión y multa de setenta y dos a setecientas veces el valor de la Unidad de Medida y Actualización, a los autores intelectuales, a quienes dirijan, organicen, inciten, compelan o patrocinen económicamente a otros para cometer este delito.
 
-#### Capítulo VII · FALSIFICACIÓN, COMERCIO Y USO DE UNIFORMES, INSIGNIAS, MATERIAL Y ACCESORIOS DE LAS CORPORACIONES DE SEGURIDAD PÚBLICA
+#### CAPÍTULO VII · FALSIFICACIÓN, COMERCIO Y USO DE UNIFORMES, INSIGNIAS, MATERIAL Y ACCESORIOS DE LAS CORPORACIONES DE SEGURIDAD PÚBLICA
 
 ###### Artículo 146.
 
@@ -1820,9 +1820,11 @@ IV. Sin autorización acceda o utilice las radiofrecuencias, bases de datos o ar
 
 Cuando el sujeto activo tenga el carácter de servidor público la pena de prisión será aumentada en una mitad y además será separado de su cargo e inhabilitación del servicio público por el término de diez años.
 
-### Título SEGUNDO · DELITOS POR HECHOS DE CORRUPCIÓN
+### TÍTULO SEGUNDO · DELITOS POR HECHOS DE CORRUPCIÓN
 
-#### Capítulo I · INTIMIDACIÓN
+*REFORMADA SU DENOMINACIÓN, P.O. 12 DE ABRIL DE 2018*
+
+#### CAPÍTULO I · INTIMIDACIÓN
 
 ###### Artículo 147.
 
@@ -1834,7 +1836,7 @@ I. Por sí o por interpósita persona, utilizando la violencia inhiba o intimide
 
 II. Por sí o por interpósita persona, ejerza represalia contra persona que ha formulado denuncia o querella o aportado información o pruebas sobre la probable comisión de un delito o sobre la posible comisión de algún servidor público en una conducta sancionada por la legislación penal o por la Ley de Responsabilidades de los Servidores Públicos para el Estado de Tlaxcala o ejerza cualquier represalia contra persona ligada por vínculo afectivo o de negocios con el denunciante, querellante o informante.
 
-#### Capítulo II · ENRIQUECIMIENTO ILÍCITO
+#### CAPÍTULO II · ENRIQUECIMIENTO ILÍCITO
 
 ###### Artículo 148.
 
@@ -1868,7 +1870,9 @@ III. Cuando el monto a que ascienda el enriquecimiento ilícito exceda del equiv
 
 (DEROGADO, P.O. 12 DE ABRIL DE 2018)
 
-#### Capítulo III · EJERCICIO ILÍCITO Y ABUSIVO DE SERVICIO PÚBLICO
+#### CAPÍTULO III · EJERCICIO ILÍCITO Y ABUSIVO DE SERVICIO PÚBLICO
+
+*REFORMADA SU DENOMINACIÓN, P.O. 12 DE ABRIL DE 2018*
 
 ###### Artículo 151.
 
@@ -1932,7 +1936,9 @@ Cuando la cuantía a que asciendan las operaciones a que hace referencia este ar
 
 (DEROGADO, P.O. 12 DE ABRIL DE 2018)
 
-#### Capítulo IV · ABUSO DE AUTORIDAD
+#### CAPÍTULO IV · ABUSO DE AUTORIDAD
+
+*REFORMADA SU DENOMINACIÓN, P.O. 12 DE ABRIL DE 2018*
 
 ###### Artículo 157.
 
@@ -1980,7 +1986,7 @@ A quien cometa el delito de abuso de autoridad en los términos previstos por la
 
 (DEROGADO, P.O. 12 DE ABRIL DE 2018)
 
-#### Capítulo V · COALICIÓN DE SERVIDORES PÚBLICOS
+#### CAPÍTULO V · COALICIÓN DE SERVIDORES PÚBLICOS
 
 ###### Artículo 159.
 
@@ -1990,7 +1996,9 @@ A las y los servidores públicos que, con el fin de impedir o suspender las func
 
 No cometen este delito las y los trabajadores que se coaliguen en ejercicio de sus derechos constitucionales o hagan uso del derecho de huelga.
 
-#### Capítulo VI · USO ILÍCITO DE ATRIBUCIONES Y FACULTADES
+#### CAPÍTULO VI · USO ILÍCITO DE ATRIBUCIONES Y FACULTADES
+
+*REFORMADA SU DENOMINACIÓN, P.O. 12 DE ABRIL DE 2018*
 
 ###### Artículo 160.
 
@@ -2048,13 +2056,13 @@ II. Cuando estando legalmente obligado a entregar a una autoridad información s
 
 A quien cometa el delito a que se refiere el presente artículo, se le impondrán de tres meses a nueve años de prisión y multa de treinta a cien veces el valor de la Unidad de Medida y Actualización.
 
-#### Capítulo VII · NEGACIÓN DEL SERVICIO PÚBLICO
+#### CAPÍTULO VII · NEGACIÓN DEL SERVICIO PÚBLICO
 
 ###### Artículo 162.
 
 (DEROGADO, P.O. 12 DE ABRIL DE 2018)
 
-#### Capítulo VIII · TRÁFICO DE INFLUENCIA
+#### CAPÍTULO VIII · TRÁFICO DE INFLUENCIA
 
 ###### Artículo 163.
 
@@ -2074,7 +2082,7 @@ IV. Al particular que, sin estar autorizado legalmente para intervenir en un neg
 
 A la o el que cometa el delito de tráfico de influencias, se le impondrán de dos años a seis años de prisión y multa de treinta a cien veces el valor de la Unidad de Medida y Actualización.
 
-#### Capítulo IX · COHECHO
+#### CAPÍTULO IX · COHECHO
 
 ###### Artículo 164.
 
@@ -2108,7 +2116,7 @@ II. Cuando la cantidad o el valor de la dádiva, los bienes, promesa o prestaci�
 
 En ningún caso se devolverá a las y los responsables del delito de cohecho, el dinero o dádivas entregadas, las mismas se aplicarán en beneficio del Estado.
 
-#### Capítulo X · PECULADO
+#### CAPÍTULO X · PECULADO
 
 ###### Artículo 165.
 
@@ -2134,7 +2142,7 @@ I. Cuando el monto de lo distraído o de los fondos utilizados indebidamente no 
 
 II. Cuando el monto de lo distraído o de los fondos utilizados indebidamente exceda de quinientas veces el valor diario de la Unidad de Medida y Actualización en el momento de cometerse el delito, se impondrán de dos años a catorce años de prisión y multa de cien a ciento cincuenta veces el valor de la Unidad de Medida y Actualización.
 
-#### Capítulo XI · CONCUSIÓN
+#### CAPÍTULO XI · CONCUSIÓN
 
 ###### Artículo 166.
 
@@ -2152,7 +2160,7 @@ I. Cuando la cantidad o el valor de lo exigido indebidamente no exceda del equiv
 
 II. Cuando la cantidad o el valor de lo exigido indebidamente exceda de quinientas días de Unidades de Medida y Actualización en el momento de cometerse el delito, se impondrán de dos años a doce años de prisión y multa de cien a ciento cincuenta veces el valor de la Unidad de Medida y Actualización.
 
-#### Capítulo XII · DISPOSICIONES GENERALES
+#### CAPÍTULO XII · DISPOSICIONES GENERALES
 
 ###### Artículo 167.
 
@@ -2198,9 +2206,9 @@ Cuando los delitos a que se refieren los artículos 147, 157 y 164 del presente 
 
 (DEROGADO, P.O. 12 DE ABRIL DE 2018)
 
-### Título TERCERO · DELITOS CONTRA EL SERVICIO PÚBLICO COMETIDOS POR PARTICULARES
+### TÍTULO TERCERO · DELITOS CONTRA EL SERVICIO PÚBLICO COMETIDOS POR PARTICULARES
 
-#### Capítulo I · USURPACIÓN DE FUNCIONES PÚBLICAS, PROMOCIÓN DE CONDUCTAS ILÍCITAS, COHECHO Y DISTRACCIÓN DE RECURSOS PÚBLICOS
+#### CAPÍTULO I · USURPACIÓN DE FUNCIONES PÚBLICAS, PROMOCIÓN DE CONDUCTAS ILÍCITAS, COHECHO Y DISTRACCIÓN DE RECURSOS PÚBLICOS
 
 ###### Artículo 171.
 
@@ -2250,7 +2258,7 @@ Al particular que estando obligado legalmente a la custodia, depósito o adminis
 
 Se le impondrán la mitad de las penas previstas para el delito de enriquecimiento ilícito, al que haga figurar como suyos, bienes que un servidor público adquiera o haya adquirido en contravención de lo dispuesto en la legislación sobre responsabilidades de los servidores públicos.
 
-#### Capítulo II · DESOBEDIENCIA Y RESISTENCIA DE PARTICULARES
+#### CAPÍTULO II · DESOBEDIENCIA Y RESISTENCIA DE PARTICULARES
 
 ###### Artículo 176.
 
@@ -2280,7 +2288,7 @@ Las penas serán de uno a cinco años de prisión y multa de setenta y dos a tre
 
 Cuando la ley autorice el empleo de medios de apremio para hacer efectivos los mandatos de la autoridad, la consumación de los delitos de desobediencia y resistencia de particulares, se producirá en el momento en que se agote el empleo de tales medios de apremio.
 
-#### Capítulo III · OPOSICIÓN A QUE SE EJECUTE ALGUNA OBRA O TRABAJOS PÚBLICOS
+#### CAPÍTULO III · OPOSICIÓN A QUE SE EJECUTE ALGUNA OBRA O TRABAJOS PÚBLICOS
 
 ###### Artículo 181.
 
@@ -2294,7 +2302,7 @@ En caso de existir violencia, la pena será de uno a cuatro años de prisión y 
 
 Se impondrá de dos a seis años de prisión y multa de ciento cuarenta y cuatro a cuatrocientas treinta y dos veces el valor de la Unidad de Medida y Actualización, a los autores intelectuales o a quiénes dirijan, organicen, inciten, compelan o patrocinen económicamente a otros, para cometer el delito de oposición a la ejecución de obras o trabajos públicos.
 
-#### Capítulo IV · QUEBRANTAMIENTO DE SELLOS
+#### CAPÍTULO IV · QUEBRANTAMIENTO DE SELLOS
 
 ###### Artículo 182.
 
@@ -2304,13 +2312,15 @@ A quien quebrante, los sellos puestos por orden de la autoridad competente, se l
 
 Se sancionará con las mismas penas, al titular, propietario o responsable de un establecimiento mercantil o de la construcción de obra que se encuentre en estado de clausura, que realice actos de comercio, construcción o prestación de un servicio, aun cuando los sellos permanezcan intactos.
 
-#### Capítulo V · ULTRAJES A LA AUTORIDAD
+#### CAPÍTULO V · ULTRAJES A LA AUTORIDAD
+
+*DEROGADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 4 DE ABRIL DE 2023*
 
 ###### Artículo 183.
 
 (DEROGADO, P.O. 4 DE ABRIL DE 2023)
 
-#### Capítulo VI · EJERCICIO INDEBIDO DEL PROPIO DERECHO
+#### CAPÍTULO VI · EJERCICIO INDEBIDO DEL PROPIO DERECHO
 
 ###### Artículo 184.
 
@@ -2318,7 +2328,7 @@ Se sancionará con las mismas penas, al titular, propietario o responsable de un
 
 A quien para hacer efectivo un derecho o pretendido derecho, que deba ejercitar, empleare violencia, se le impondrá de tres meses a un año de prisión o multa de dieciocho a setenta y dos veces el valor de la Unidad de Medida y Actualización.
 
-#### Capítulo VII · COACCIÓN
+#### CAPÍTULO VII · COACCIÓN
 
 ###### Artículo 185.
 
@@ -2326,7 +2336,7 @@ A quien para hacer efectivo un derecho o pretendido derecho, que deba ejercitar,
 
 Se impondrá de seis meses a un año de prisión y multa de treinta y seis a setenta y dos veces el valor de la Unidad de Medida y Actualización, a quien coaccione a la autoridad por medio de la violencia, para obligarla a que ejecute un acto oficial, sin los requisitos legales u otro que no esté en sus atribuciones.
 
-#### Capítulo VIII · DISPOSICIONES COMUNES PARA LOS DELITOS DE ESTE TÍTULO
+#### CAPÍTULO VIII · DISPOSICIONES COMUNES PARA LOS DELITOS DE ESTE TÍTULO
 
 ###### Artículo 186.
 
@@ -2336,9 +2346,9 @@ Al que cometa un delito en contra de un servidor público o agente de la autorid
 
 Cuando las conductas a que se refiere este artículo, sean cometidas en contra de cualquier servidor público, que en términos de la Ley de la materia, participe en la prestación de servicios de salud, ya sea que forme parte de las dependencias y entidades que constituyen el Sistema Estatal de Salud o de los Municipios, durante el período que comprenda alguna epidemia, riesgo o emergencia sanitaria, la pena de prisión deberá aumentarse tres años más, además de la que le corresponda por el delito cometido. En este supuesto el delito se investigará de oficio.
 
-### Título CUARTO · DELITOS CONTRA LA ADECUADA IMPARTICIÓN, PROCURACIÓN Y ADMINISTRACIÓN DE JUSTICIA COMETIDOS POR SERVIDORES PÚBLICOS
+### TÍTULO CUARTO · DELITOS CONTRA LA ADECUADA IMPARTICIÓN, PROCURACIÓN Y ADMINISTRACIÓN DE JUSTICIA COMETIDOS POR SERVIDORES PÚBLICOS
 
-#### Capítulo I · DELITOS COMETIDOS EN CONTRA DE LA ADECUADA IMPARTICIÓN DE JUSTICIA
+#### CAPÍTULO I · DELITOS COMETIDOS EN CONTRA DE LA ADECUADA IMPARTICIÓN DE JUSTICIA
 
 ###### Artículo 187.
 
@@ -2392,7 +2402,7 @@ Se impondrá de tres a ocho años de prisión y multa de treinta a mil cien vece
 
 Se impondrá de cuatro a diez años de prisión y de cien a ciento cincuenta veces el valor de la Unidad de Medida y Actualización, a los imputados de los delitos previstos en las fracciones IX a la XVIII de este artículo.
 
-#### Capítulo II · DELITOS COMETIDOS EN PERJUICIO DE LA PROCURACIÓN DE JUSTICIA
+#### CAPÍTULO II · DELITOS COMETIDOS EN PERJUICIO DE LA PROCURACIÓN DE JUSTICIA
 
 ###### Artículo 188.
 
@@ -2426,7 +2436,7 @@ X. Perturbe el lugar de los hechos relacionado con un hecho delictivo o el proce
 
 XI. Oculte a la o el imputado el nombre de quien lo acusa, salvo en los casos previstos en la ley, no darle a conocer el delito que se le atribuye o no realizar el descubrimiento probatorio.
 
-#### Capítulo III · TORTURA
+#### CAPÍTULO III · TORTURA
 
 ###### Artículo 189.
 
@@ -2446,7 +2456,7 @@ En delitos de tortura, se observará lo previsto en la Ley General para Prevenir
 
 (DEROGADO, P.O. 25 DE AGOSTO DE 2020)
 
-#### Capítulo IV · DELITOS COMETIDOS EN EL ÁMBITO DE LA ADMINISTRACIÓN DE JUSTICIA
+#### CAPÍTULO IV · DELITOS COMETIDOS EN EL ÁMBITO DE LA ADMINISTRACIÓN DE JUSTICIA
 
 ###### Artículo 193.
 
@@ -2492,7 +2502,7 @@ X. Desviar u obstaculizar la investigación del hecho delictuoso de que se trate
 
 Se impondrán de cuatro a diez años de prisión y multa de cien a ciento cincuenta veces el valor de la Unidad de Medida y Actualización, al servidor público que por sí o por interpósita persona durante el desarrollo de un proceso utilice la violencia contra una persona, para evitar que ésta o un tercero aporte pruebas relativas a la comisión de un delito.
 
-#### Capítulo V · OMISIÓN DE INFORMES MÉDICOS FORENSES
+#### CAPÍTULO V · OMISIÓN DE INFORMES MÉDICOS FORENSES
 
 ###### Artículo 195.
 
@@ -2536,7 +2546,7 @@ Se impondrán de tres meses a tres años de prisión y multa de dieciocho a dosc
 
 Se impondrá de seis meses a un año de prisión y multa de treinta y seis a setenta y dos veces el valor de la Unidad de Medida y Actualización, al profesional en medicina, técnico o práctico que con motivo de su profesión o actividad, tenga conocimiento del estado de abandono de un recién nacido, persona menor de edad o que no tenga la capacidad de comprender el significado del hecho o adulto mayor y omita dar aviso inmediato a la Procuraduría de la Defensa del Menor, la Mujer y la Familia del Sistema para el Desarrollo Integral de la Familia o a la autoridad que exista en el lugar, quedando bajo la responsabilidad de esta última el informar a la autoridad competente.
 
-#### Capítulo VI · DELITOS COMETIDOS EN EL ÁMBITO DE LA EJECUCIÓN PENAL
+#### CAPÍTULO VI · DELITOS COMETIDOS EN EL ÁMBITO DE LA EJECUCIÓN PENAL
 
 ###### Artículo 199.
 
@@ -2552,7 +2562,7 @@ III. Permita ilegalmente la salida de personas privadas de su libertad como proc
 
 IV. Permita o introduzca objetos de los prohibidos en el reglamento interior de los centros de reclusión o internamiento.
 
-#### Capítulo VII · EVASIÓN DE PRESOS
+#### CAPÍTULO VII · EVASIÓN DE PRESOS
 
 ###### Artículo 200.
 
@@ -2590,7 +2600,7 @@ Al sujeto activo no se le impondrá pena o medida de seguridad alguna, salvo que
 
 Cuando un particular cometa o participe en alguno de los delitos previsto en este capítulo, se le impondrá la mitad de las penas establecidas.
 
-#### Capítulo VIII · QUEBRANTAMIENTO DE PENAS NO PRIVATIVAS DE LA LIBERTAD Y MEDIDAS DE SEGURIDAD
+#### CAPÍTULO VIII · QUEBRANTAMIENTO DE PENAS NO PRIVATIVAS DE LA LIBERTAD Y MEDIDAS DE SEGURIDAD
 
 ###### Artículo 205.
 
@@ -2624,9 +2634,9 @@ II. A aquél a quien se hubiere prohibido ir a determinado lugar o residir en é
 
 Se impondrá de dieciocho a cuatrocientas treinta veces el valor de la Unidad de Medida y Actualización al condenado suspendido o inhabilitado en su profesión u oficio o suspendido o inhabilitado para ejercer, que quebrante su condena.
 
-### Título QUINTO · DELITOS CONTRA LA PROCURACIÓN Y ADMINISTRACIÓN DE JUSTICIA COMETIDOS POR PARTICULARES
+### TÍTULO QUINTO · DELITOS CONTRA LA PROCURACIÓN Y ADMINISTRACIÓN DE JUSTICIA COMETIDOS POR PARTICULARES
 
-#### Capítulo I · FRAUDE PROCESAL
+#### CAPÍTULO I · FRAUDE PROCESAL
 
 ###### Artículo 210.
 
@@ -2638,7 +2648,7 @@ Si el beneficio es de carácter económico, se impondrán las penas previstas pa
 
 Si el delito lo comete un Licenciado en Derecho, además de las penas señaladas, se le suspenderá en el ejercicio profesional, por un término igual al de la prisión impuesta.
 
-#### Capítulo II · FALSEDAD ANTE AUTORIDADES
+#### CAPÍTULO II · FALSEDAD ANTE AUTORIDADES
 
 ###### Artículo 211.
 
@@ -2682,7 +2692,7 @@ Se impondrá de seis meses a dos años de prisión y multa de cien a trescientas
 
 La pena se incrementará en una mitad cuando la persona denunciada sea servidora pública o trabajadora de la educación y con motivo de la misma sea suspendida o cesada de su cargo o comisión.
 
-#### Capítulo III · VARIACIÓN DEL NOMBRE, DOMICILIO O NACIONALIDAD
+#### CAPÍTULO III · VARIACIÓN DEL NOMBRE, DOMICILIO O NACIONALIDAD
 
 ###### Artículo 217.
 
@@ -2696,7 +2706,7 @@ II. Al que para eludir la práctica de una diligencia judicial o una notificaci�
 
 III. Al que ante la autoridad, diere una nacionalidad falsa o que sin derecho para ello se haga pasar como mexicano o extranjero en cualquier documento público.
 
-#### Capítulo IV · SIMULACIÓN DE PRUEBAS
+#### CAPÍTULO IV · SIMULACIÓN DE PRUEBAS
 
 ###### Artículo 218.
 
@@ -2704,7 +2714,7 @@ III. Al que ante la autoridad, diere una nacionalidad falsa o que sin derecho pa
 
 A quien con el propósito de inculpar a alguien como responsable de un delito ante la autoridad judicial, simule en su contra la existencia de pruebas, se le impondrán de uno a cinco años de prisión y multa de setenta y dos a trescientas sesenta veces el valor de la Unidad de Medida y Actualización.
 
-#### Capítulo V · DELITOS DE ABOGADOS, PATRONOS Y LITIGANTES
+#### CAPÍTULO V · DELITOS DE ABOGADOS, PATRONOS Y LITIGANTES
 
 ###### Artículo 219.
 
@@ -2726,7 +2736,7 @@ VI. Como defensor de un imputado, acusado o sentenciado se concrete a aceptar el
 
 VII. Teniendo a su cargo la custodia de documentos los extravíe por negligencia inexcusable.
 
-#### Capítulo VI · ENCUBRIMIENTO POR FAVORECIMIENTO
+#### CAPÍTULO VI · ENCUBRIMIENTO POR FAVORECIMIENTO
 
 ###### Artículo 220.
 
@@ -2772,9 +2782,9 @@ Estará exento de las penas previstas para los encubridores, quien oculte al aut
 
 Lo dispuesto en el párrafo anterior no será aplicable cuando se trate de los delitos de homicidio doloso o feminicidio, previstos y sancionados en los artículos 224, 228, 229, 229 Bis y 229 Ter del presente Código.
 
-### Título SEXTO · DELITOS CONTRA LA VIDA Y LA INTEGRIDAD CORPORAL
+### TÍTULO SEXTO · DELITOS CONTRA LA VIDA Y LA INTEGRIDAD CORPORAL
 
-#### Capítulo I · HOMICIDIO
+#### CAPÍTULO I · HOMICIDIO
 
 ###### Artículo 224.
 
@@ -2926,7 +2936,7 @@ Las penas previstas en los artículos 229 párrafos segundo y séptimo, 229 Bis 
 
 Cuando se cometa el homicidio de una persona trabajadora de la educación, y el delito se haya consumado en el ejercicio de sus funciones o con motivo de ellas, la pena impuesta se incrementará en un tercio.
 
-#### Capítulo II · LESIONES
+#### CAPÍTULO II · LESIONES
 
 ###### Artículo 232.
 
@@ -3014,7 +3024,7 @@ III. La inutilización permanente o la pérdida de cualquier órgano, extremidad
 
 Cuando las lesiones sean cometidas en contra de persona trabajadora de la educación, en el ejercicio de sus funciones o con motivo de ellas, se incrementará en un tercio la pena impuesta.
 
-#### Capítulo III · REGLAS COMUNES PARA LOS DELITOS DE HOMICIDIO Y LESIONES
+#### CAPÍTULO III · REGLAS COMUNES PARA LOS DELITOS DE HOMICIDIO Y LESIONES
 
 ###### Artículo 238.
 
@@ -3054,23 +3064,29 @@ XI. Existe odio cuando el sujeto activo lo comete por prejuicio, por uno o más 
 
 (DEROGADO, P.O. 28 DE NOVIEMBRE DE 2014)
 
-#### Capítulo IV · ABORTO
+#### CAPÍTULO IV · ABORTO
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA EL CÓDIGO.*
 
 ###### Artículo 241.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA EL CÓDIGO.
 
 *REFORMADO, P.O. 5 DE DICIEMBRE DE 2013*
 
 El aborto es la expulsión del producto de la preñez antes del tiempo en que el feto puede vivir.
 
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA EL CÓDIGO.*
+
 ###### Artículo 242.
+
+*REFORMADO, P.O. 5 DE DICIEMBRE DE 2013*
 
 *NOTA: EL 2 DE DICIEMBRE DE 2025, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VII, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 89/2024, DECLARÓ LA INVALIDEZ DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 11 DE OCTUBRE DE 2022, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 116 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA https://www.scjn.gob.mx/).*
 
+Se impondrá de quince días a dos meses de prisión y multa de dieciocho a treinta y seis días de salario, a la madre que voluntariamente procure el aborto o consienta en que otro la haga abortar.
+
 *REFORMADO PRIMER PÁRRAFO, P.O. 10 DE OCTUBRE DE 2022*
 
-Se impondrá de quince días a dos meses de prisión y multa de dieciocho a treinta y seis veces el valor de la Unidad de Medida y Actualización, a la madre que voluntariamente procure el aborto o consienta en que otro la haga abortar.
+Artículo 242. Se impondrá de quince días a dos meses de prisión y multa de dieciocho a treinta y seis veces el valor de la Unidad de Medida y Actualización, a la madre que voluntariamente procure el aborto o consienta en que otro la haga abortar.
 
 *REFORMADO, P.O. 5 DE DICIEMBRE DE 2013*
 
@@ -3086,9 +3102,9 @@ Si el aborto lo causare un médico, cirujano, comadrón o partera, además de la
 
 ###### Artículo 243.
 
-*NOTA: EL 2 DE DICIEMBRE DE 2025, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VII, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 89/2024, DECLARÓ LA INVALIDEZ DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 25 DE ABRIL DE 2015, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 105 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA https://www.scjn.gob.mx/).*
-
 *REFORMADO, P.O. 24 DE ABRIL DE 2015*
+
+*NOTA: EL 2 DE DICIEMBRE DE 2025, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VII, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 89/2024, DECLARÓ LA INVALIDEZ DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 25 DE ABRIL DE 2015, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 105 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA https://www.scjn.gob.mx/).*
 
 No ameritará responsabilidad la interrupción del embarazo en los supuestos siguientes:
 
@@ -3108,7 +3124,7 @@ El médico que practique la interrupción del embarazo conforme a los supuestos 
 
 El tratamiento de los expedientes formados por tal razón se regirá por lo previsto en la Ley de Acceso a la Información Pública para el Estado de Tlaxcala.
 
-#### Capítulo V · AYUDA O INDUCCIÓN AL SUICIDIO
+#### CAPÍTULO V · AYUDA O INDUCCIÓN AL SUICIDIO
 
 ###### Artículo 244.
 
@@ -3146,15 +3162,15 @@ Si el suicidio no se consuma por causas ajenas a la voluntad del que induce o ay
 
 Si la persona a quien se induce o ayuda al suicidio fuere menor de edad o no tuviere capacidad de comprender el significado del hecho, se impondrán al homicida o inductor las penas señaladas al homicidio o lesiones calificadas, según corresponda.
 
-### Título SÉPTIMO · DELITOS CONTRA LA LIBERTAD Y SEGURIDAD PERSONAL
+### TÍTULO SÉPTIMO · DELITOS CONTRA LA LIBERTAD Y SEGURIDAD PERSONAL
 
-#### Capítulo I · DESAPARICIÓN FORZADA DE PERSONAS
+#### CAPÍTULO I · DESAPARICIÓN FORZADA DE PERSONAS
 
 ###### Artículo 249.
 
-*NOTA: EL 24 DE MARZO DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VIII ASÍ COMO EN EL RESOLUTIVO CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 67/2025, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE ESTE ARTÍCULO, LA CUAL SURTIRÁ SUS EFECTOS RETROACTIVOS A LA ENTRADA EN VIGOR DE LA LEY GENERAL EN MATERIA DE DESAPARICIÓN FORZADA DE PERSONAS, DESAPARICIÓN COMETIDA POR PARTICULARES Y DEL SISTEMA NACIONAL DE BÚSQUEDA DE PERSONAS, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
-
 *REFORMADO PRIMER PÁRRAFO, P.O. 10 DE OCTUBRE DE 2022*
+
+*NOTA: EL 24 DE MARZO DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VIII ASÍ COMO EN EL RESOLUTIVO CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 67/2025, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE ESTE ARTÍCULO, LA CUAL SURTIRÁ SUS EFECTOS RETROACTIVOS A LA ENTRADA EN VIGOR DE LA LEY GENERAL EN MATERIA DE DESAPARICIÓN FORZADA DE PERSONAS, DESAPARICIÓN COMETIDA POR PARTICULARES Y DEL SISTEMA NACIONAL DE BÚSQUEDA DE PERSONAS, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
 
 Al servidor público que con motivo de sus atribuciones, prive de su libertad personal y mantenga oculta a una o varias personas o bien autorice, apoye o consienta que otros lo hagan sin reconocer la existencia de tal privación o niegue información sobre su paradero, impidiendo con ello el ejercicio de los recursos legales y las garantías procesales procedentes, se le sancionará con prisión de diez a treinta años y multa de setecientas veinte a dos mil ciento sesenta veces el valor de la Unidad de Medida y Actualización, destitución e inhabilitación para el desempeño de cualquier cargo, empleo o comisión hasta por diez años.
 
@@ -3162,7 +3178,7 @@ Las mismas penas se impondrán al particular que por orden, autorización o con 
 
 Las penas previstas en los párrafos precedentes se disminuirán en una tercera parte, cuando el sujeto activo suministre información que permita esclarecer los hechos y en una mitad, cuando contribuya a lograr la aparición con vida de la víctima.
 
-#### Capítulo II · TRÁFICO DE MENORES
+#### CAPÍTULO II · TRÁFICO DE MENORES
 
 ###### Artículo 250.
 
@@ -3200,7 +3216,7 @@ Si espontáneamente se devuelve al menor dentro de las veinticuatro horas siguie
 
 A los sujetos activos que proporcionen datos con los que se logre la recuperación de la víctima, se les reducirá la pena de prisión en una mitad.
 
-#### Capítulo III · PRIVACIÓN DE LA LIBERTAD PERSONAL
+#### CAPÍTULO III · PRIVACIÓN DE LA LIBERTAD PERSONAL
 
 ###### Artículo 258.
 
@@ -3216,7 +3232,7 @@ La pena de prisión se aumentará en una mitad, cuando la privación de la liber
 
 (DEROGADO, P.O. 18 DE DICIEMBRE DE 2025)
 
-#### Capítulo IV · RETENCIÓN O SUSTRACCIÓN DE MENORES O INCAPACES
+#### CAPÍTULO IV · RETENCIÓN O SUSTRACCIÓN DE MENORES O INCAPACES
 
 ###### Artículo 261.
 
@@ -3244,7 +3260,7 @@ Si el sujeto activo es familiar del menor o del incapaz, pero no ejerce la patri
 
 Cuando el sujeto activo devuelva espontáneamente al menor o al incapaz, dentro de las veinticuatro horas siguientes a la comisión del delito, se le impondrá una tercera parte de las penas antes señaladas.
 
-#### Capítulo V · PRIVACIÓN DE LA LIBERTAD CON FINES SEXUALES
+#### CAPÍTULO V · PRIVACIÓN DE LA LIBERTAD CON FINES SEXUALES
 
 ###### Artículo 266.
 
@@ -3258,7 +3274,7 @@ A quien prive a otro de su libertad personal, con el propósito de realizar un a
 
 Si dentro de las veinticuatro horas siguientes, el sujeto activo pone en libertad a la víctima, sin haber practicado el acto sexual, la pena será de seis meses a tres años de prisión y multa de treinta y seis a doscientas dieciséis veces el valor de la Unidad de Medida y Actualización.
 
-#### Capítulo VI · EXTORSIÓN
+#### CAPÍTULO VI · (DEROGADO, P.O. 18 DE DICIEMBRE DE 2025)
 
 ###### Artículo 268.
 
@@ -3280,7 +3296,7 @@ Si dentro de las veinticuatro horas siguientes, el sujeto activo pone en liberta
 
 (DEROGADO, P.O. 18 DE DICIEMBRE DE 2025)
 
-#### Capítulo VII · ASALTO
+#### CAPÍTULO VII · ASALTO
 
 ###### Artículo 271.
 
@@ -3300,7 +3316,7 @@ Si en la comisión del delito, intervienen dos o más personas, se impondrá de 
 
 La pena será de diez a treinta años de prisión y multa de setecientas veinte a dos mil ciento sesenta días de salario, para el que en caminos o carreteras haga uso de la violencia en contra de los ocupantes de un vehículo, ya sea de transporte público o particular. Si los sujetos activos atacaren una población se aplicarán de quince a veinte de prisión y multa de mil ochenta a mil cuatrocientas cuarenta días de salario, a los que dirijan la ejecución de la conducta típica y de veinte a treinta años de prisión y multa de mil cuatros cientos cuarenta a dos mil ciento sesenta veces el valor de la Unidad de Medida y Actualización a los demás.
 
-#### Capítulo VIII · ALLANAMIENTO DE MORADA, DESPACHO, OFICINA O ESTABLECIMIENTO MERCANTIL
+#### CAPÍTULO VIII · ALLANAMIENTO DE MORADA, DESPACHO, OFICINA O ESTABLECIMIENTO MERCANTIL
 
 ###### Artículo 274.
 
@@ -3324,7 +3340,7 @@ III. Se haga uso de la violencia.
 
 Las mismas penas previstas en los artículos anteriores se impondrán, a quién se introduzca sin orden de autoridad competente o sin permiso de la persona autorizada para ello, en el domicilio de una persona moral pública o privada, despacho profesional, establecimiento mercantil o local abierto al público fuera del horario laboral que corresponda.
 
-#### Capítulo IX · REVELACIÓN DE SECRETOS
+#### CAPÍTULO IX · REVELACIÓN DE SECRETOS
 
 ###### Artículo 277.
 
@@ -3346,7 +3362,7 @@ II. Reproduzca dichos documentos u objetos, y
 
 III. Utilice medios técnicos para escuchar, observar, transmitir, grabar o reproducir la imagen o el sonido.
 
-#### Capítulo X · AMENAZAS
+#### CAPÍTULO X · AMENAZAS
 
 ###### Artículo 279.
 
@@ -3372,7 +3388,7 @@ I. Si lo que exigió y recibió fue dinero o algún documento o cosa estimable e
 
 II. Si exigió que el sujeto pasivo cometiera un delito, se acumulará a las penas del delito de amenazas, la que corresponda por su participación en el delito o delitos que resulten.
 
-#### Capítulo XI · USURPACIÓN DE IDENTIDAD
+#### CAPÍTULO XI · USURPACIÓN DE IDENTIDAD
 
 ###### Artículo 282.
 
@@ -3398,13 +3414,15 @@ I. A quien obtenga, trasfiera o utilice por cualquier medio informático, telem�
 
 II. A quien asuma, se apropie o utilice, a través de internet, o cualquier sistema informático o medio de comunicación, elementos que constituyan la identidad o información de una persona física o moral para ostentarse como tal sin consentimiento de ésta, ya sea para la realización de alguna conducta ilícita en beneficio propio, de un tercero o para afectar la integridad o reputación de la persona suplantada.
 
-#### Capítulo XII · SECUESTRO
+#### CAPÍTULO XII · SECUESTRO
 
 ###### Artículo 283.
 
 En lo referente a los delitos en materia de secuestro, se estará a lo previsto en la Ley General para Prevenir y Sancionar los Delitos en Materia de Secuestro, reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.
 
-#### Capítulo XIII · REQUERIMIENTO EXTRAJUDICIAL ILÍCITO DE PAGO
+#### CAPÍTULO XIII · REQUERIMIENTO EXTRAJUDICIAL ILÍCITO DE PAGO
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 18 DE JUNIO DE 2015*
 
 ###### Artículo 283 Bis.
 
@@ -3422,7 +3440,7 @@ A quien cometa el delito de requerimiento extrajudicial ilícito de pago se le i
 
 ###### Artículo 283 Ter 1.
 
-*ADICIONADO, P.O. 7 DE ABRIL DE 2025*
+*ADICIONADO, P.O. 07 DE ABRIL DE 2025*
 
 A quien utilice medios ilícitos o efectúe actos de hostigamiento para lograr el cobro de una deuda civil o mercantil propia, de un tercero o de quien funja como endosatario, se le impondrá de uno a cuatro años de prisión y multa de dos mil a tres mil veces el valor de la Unidad de Medida y Actualización; con independencia de las sanciones que correspondan si para tal efecto se emplearon documentación, sellos falsos o se usurparon funciones públicas o de profesión.
 
@@ -3434,7 +3452,9 @@ A quien, sin contar con autorización de las autoridades financieras conforme a 
 
 Las penas establecidas en el presente artículo se incrementarán hasta en un tercio cuando se realice ejerciendo medios coactivos o amenazas.
 
-#### Capítulo XIV · DISPARO DE ARMA DE FUEGO
+#### CAPÍTULO XIV · DISPARO DE ARMA DE FUEGO
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 25 DE AGOSTO DE 2020*
 
 ###### Artículo 283 Quater.
 
@@ -3446,17 +3466,17 @@ A quien, sin causa justificada, realice disparo de arma de fuego, se le impondr�
 
 Para efectos del presente artículo, se entenderá por causa justificada, todas aquellas circunstancias en las que se ponga en riesgo la vida, la integridad física o el patrimonio, propio o de cualquier otra persona.
 
-### Título OCTAVO · TRATA DE PERSONAS
+### TÍTULO OCTAVO · TRATA DE PERSONAS
 
-#### Capítulo I · DELITO DE TRATA DE PERSONAS
+#### CAPÍTULO I · DELITO DE TRATA DE PERSONAS
 
 ###### Artículo 284.
 
 En lo referente a los delitos en materia de trata de personas, se estará a lo previsto en la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos.
 
-### Título NOVENO · DELITOS CONTRA LA LIBERTAD Y LA SEGURIDAD SEXUAL Y EL NORMAL DESARROLLO PSICOSEXUAL
+### TÍTULO NOVENO · DELITOS CONTRA LA LIBERTAD Y LA SEGURIDAD SEXUAL Y EL NORMAL DESARROLLO PSICOSEXUAL
 
-#### Capítulo I · VIOLACIÓN
+#### CAPÍTULO I · VIOLACIÓN
 
 ###### Artículo 285.
 
@@ -3524,7 +3544,7 @@ IX. Introduzca por vía anal o vaginal cualquier elemento, instrumento o cualqui
 
 Si se ejerciera violencia, las penas previstas se aumentarán en un tercio.
 
-#### Capítulo II · ABUSO SEXUAL
+#### CAPÍTULO II · ABUSO SEXUAL
 
 ###### Artículo 290.
 
@@ -3534,7 +3554,9 @@ Comete el delito de abuso sexual quien sin el consentimiento de la víctima y si
 
 Se entiende por acto de naturaleza sexual las acciones no consentidas como tocamientos, caricias, roces corporales, exhibiciones o representaciones sexuales explícitas o cuando se obligue a la víctima a exhibir su cuerpo.
 
-Para los efectos del presente artículo no se considera consentimiento cuando la voluntad de la persona haya sido anulada o viciada por violencia, intimidación, engaño, amenaza, abuso de confianza, autoridad o situación de vulnerabilidad. El consentimiento no podrá presumirse del silencio, la pasividad o por la falta de resistencia física de la víctima.
+Para los efectos del presente artículo no se considera consentimiento cuando la voluntad de la persona haya sido anulada o viciada por violencia, intimidación, engaño, amenaza, abuso de confianza, autoridad o situación de vulnerabilidad.
+
+El consentimiento no podrá presumirse del silencio, la pasividad o por la falta de resistencia física de la víctima.
 
 A quien cometa este delito se le impondrá una pena de tres a siete años de prisión y multa de doscientas a quinientas veces el valor de la Unidad de Medida y Actualización. Asimismo, se impondrá la obligación de acudir a talleres reeducativos con perspectiva de género y no violencia contra las mujeres y/o prestar servicio social en favor del Estado o de instituciones de beneficencia pública, a fin de favorecer medidas de no repetición y promover un cambio cultural a favor de la igualdad sustantiva entre mujeres y hombres.
 
@@ -3608,7 +3630,7 @@ VIII. En el interior de centros educativos, culturales, deportivos, religiosos, 
 
 IX. En contra de la víctima por su condición de género, preferencia sexual, y/o identidad sexual.
 
-#### Capítulo III · ESTUPRO
+#### CAPÍTULO III · ESTUPRO
 
 ###### Artículo 293.
 
@@ -3622,7 +3644,7 @@ II. A quien introduzca por vía oral, vaginal o anal cualquier parte del cuerpo 
 
 Este delito se perseguirá por querella de la víctima o parte ofendida.
 
-#### Capítulo IV · HOSTIGAMIENTO SEXUAL
+#### CAPÍTULO IV · HOSTIGAMIENTO SEXUAL
 
 ###### Artículo 294.
 
@@ -3638,7 +3660,9 @@ La pena prevista para el delito de hostigamiento sexual, se aumentarán en dos t
 
 Si el sujeto activo es servidor público y se aprovechare de esa circunstancia, además de las penas previstas en el artículo anterior, se le destituirá de su cargo.
 
-#### Capítulo IV BIS · ACOSO SEXUAL
+#### CAPÍTULO IV BIS · ACOSO SEXUAL
+
+*ADICIONADO, P.O. 12 DE JULIO DE 2017*
 
 ###### Artículo 294 Bis.
 
@@ -3660,7 +3684,9 @@ En estos casos se impondrán penas de un año a cuatro años de prisión y de ci
 
 (DEROGADO, P.O. 24 DE DICIEMBRE DE 2019)
 
-#### Capítulo V · VIOLACIÓN A LA INTIMIDAD SEXUAL
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 24 DE DICIEMBRE DE 2019*
+
+#### CAPÍTULO V · VIOLACIÓN A LA INTIMIDAD SEXUAL
 
 ###### Artículo 295 Bis.
 
@@ -3686,7 +3712,9 @@ Este delito se perseguirá por querella.
 
 Para la investigación de este delito, el Ministerio Público deberá ordenar el retiro inmediato de la publicación que se realizó sin consentimiento de la víctima, al administrador o titular de la plataforma digital, medio de comunicación, red social o cualquier otro medio que la contenga.
 
-#### Capítulo VI · VIOLACION A LA IDENTIDAD SEXUAL
+#### CAPÍTULO VI · VIOLACION A LA IDENTIDAD SEXUAL
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 10 DE MAYO DE 2021*
 
 ###### Artículo 295 Ter.
 
@@ -3696,7 +3724,9 @@ Se le impondrá a quien obligue a otro a recibir una terapia de conversión sexu
 
 Se entiende por terapias de conversión sexual, aquellas prácticas en las que se emplea violencia física, moral o psicoemocional, mediante tratos crueles, inhumanos o degradantes que atenten contra la dignidad humana, consistentes en sesiones psicológicas, psiquiátricas, métodos o tratamientos que tengan por objeto anular, obstaculizar, modificar o menoscabar la expresión o identidad de género, así como la orientación sexual de la persona.
 
-#### Capítulo VII · PEDERASTIA
+#### CAPÍTULO VII · PEDERASTIA
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 10 DE MAYO DE 2021*
 
 ###### Artículo 295 Quáter.
 
@@ -3714,9 +3744,9 @@ Además de las anteriores penas, el autor del delito perderá, en su caso, la pa
 
 Cuando el delito fuere cometido por un servidor público o un profesionista en ejercicio de sus funciones o con motivo de ellas, además de la pena de prisión antes señalada, será inhabilitado, destituido o suspendido, de su empleo público o profesión por un término igual a la pena impuesta.
 
-### Título DÉCIMO · PROCREACIÓN ASISTIDA, INSEMINACIÓN ARTIFICIAL Y MANIPULACIÓN GENÉTICA
+### TÍTULO DÉCIMO · PROCREACIÓN ASISTIDA, INSEMINACIÓN ARTIFICIAL Y MANIPULACIÓN GENÉTICA
 
-#### Capítulo I · PROCREACIÓN ASISTIDA E INSEMINACIÓN ARTIFICIAL
+#### CAPÍTULO I · PROCREACIÓN ASISTIDA E INSEMINACIÓN ARTIFICIAL
 
 ###### Artículo 296.
 
@@ -3746,7 +3776,7 @@ Además de las penas previstas, se impondrá suspensión para ejercer la profesi
 
 Si resultan hijos a consecuencia de la comisión de alguno de los delitos previstos en el presente capítulo, la reparación del daño comprenderá además, el pago de alimentos para éstos, para la madre y el padre, en los términos que fija la legislación familiar, civil y tratados internacionales en su caso.
 
-#### Capítulo II · MANIPULACIÓN GENÉTICA
+#### CAPÍTULO II · MANIPULACIÓN GENÉTICA
 
 ###### Artículo 301.
 
@@ -3760,9 +3790,9 @@ II. Fecunden óvulos humanos con cualquier fin distinto al de la procreación hu
 
 III. Realicen procedimientos de ingeniería genética con fines ilícitos.
 
-### Título DÉCIMO PRIMERO · DELITOS DE PELIGRO CONTRA LAS PERSONAS
+### TÍTULO DÉCIMO PRIMERO · DELITOS DE PELIGRO CONTRA LAS PERSONAS
 
-#### Capítulo I · PELIGRO DE CONTAGIO
+#### CAPÍTULO I · PELIGRO DE CONTAGIO
 
 ###### Artículo 302.
 
@@ -3772,7 +3802,7 @@ A quien sabiendo que padece una enfermedad grave en periodo infectante, ponga en
 
 En caso de que se trate de una enfermedad incurable, se le impondrá una pena de tres a diez años de prisión y multa de doscientas dieciséis a setecientas veinte veces el valor de la Unidad de Medida y Actualización.
 
-#### Capítulo II · OMISIÓN DE CUIDADO
+#### CAPÍTULO II · OMISIÓN DE CUIDADO
 
 ###### Artículo 303.
 
@@ -3788,7 +3818,7 @@ Si el sujeto activo ejerce la patria potestad o tutela del pasivo, se le sancion
 
 Si el sujeto activo fuere descendiente de la víctima, se le privará del derecho de heredar respecto a la persona abandonada.
 
-#### Capítulo III · OMISIÓN DE AUXILIO
+#### CAPÍTULO III · OMISIÓN DE AUXILIO
 
 ###### Artículo 304.
 
@@ -3796,7 +3826,7 @@ Si el sujeto activo fuere descendiente de la víctima, se le privará del derech
 
 Se impondrá de tres a seis meses de prisión y multa de dieciocho a treinta y seis veces el valor de la Unidad de Medida y Actualización, a quien omita auxiliar a una persona que, por cualquier circunstancia, estuviese amenazada de un peligro, cuando pudiera hacerlo sin riesgo alguno o a quien no estando en condiciones de llevarlo a cabo no diere inmediato aviso a la autoridad.
 
-#### Capítulo IV · OMISIÓN DE AUXILIO A LESIONADOS
+#### CAPÍTULO IV · OMISIÓN DE AUXILIO A LESIONADOS
 
 ###### Artículo 305.
 
@@ -3804,7 +3834,7 @@ Se impondrá de tres a seis meses de prisión y multa de dieciocho a treinta y s
 
 A quien después de lesionar a una persona, culposa o fortuitamente, no le preste auxilio o no solicite la asistencia que requiere pudiendo hacerlo, se le impondrá de tres a seis meses de prisión y multa de dieciocho a treinta y seis veces el valor de la Unidad de Medida y Actualización.
 
-#### Capítulo V · EXPOSICIÓN DE INCAPACES O MENORES DE EDAD
+#### CAPÍTULO V · EXPOSICIÓN DE INCAPACES O MENORES DE EDAD
 
 ###### Artículo 306.
 
@@ -3820,17 +3850,17 @@ Los ascendientes o tutores que entreguen en una casa de expósitos a un menor de
 
 No se impondrá pena alguna a los padres que entreguen a su hijo o hijos a otras personas para su cuidado, manutención y educación por ignorancia, extrema pobreza o por otras razones que así lo justifiquen.
 
-### Título DÉCIMO SEGUNDO · DELITOS CONTRA LA SALUD EN SU MODALIDAD DE NARCOMENUDEO
+### TÍTULO DÉCIMO SEGUNDO · DELITOS CONTRA LA SALUD EN SU MODALIDAD DE NARCOMENUDEO
 
-#### Capítulo ÚNICO · NARCOMENUDEO
+#### CAPÍTULO ÚNICO · NARCOMENUDEO
 
 ###### Artículo 309.
 
 Para los efectos de este capítulo, son punibles las conductas que se relacionan con los estupefacientes, psicotrópicos y demás sustancias previstos en el Capítulo VII del Título Octavo de la Ley General de Salud y que se cometan en el territorio del Estado en su modalidad de narcomenudeo, con las penas, procedimientos, supuestos y parámetros establecidos en los artículos del 473 a 482 del referido ordenamiento legal federal y no existan elementos suficientes para presumir delincuencia organizada.
 
-### Título DÉCIMO TERCERO · DELITOS CONTRA LA SEGURIDAD DE LA COMUNIDAD
+### TÍTULO DÉCIMO TERCERO · DELITOS CONTRA LA SEGURIDAD DE LA COMUNIDAD
 
-#### Capítulo I · CONTRA LA SEGURIDAD DE LA COMUNIDAD
+#### CAPÍTULO I · CONTRA LA SEGURIDAD DE LA COMUNIDAD
 
 ###### Artículo 310.
 
@@ -3858,7 +3888,7 @@ Al responsable del delito contra la seguridad de la comunidad, se le impondrán 
 
 Las anteriores penas se aumentarán hasta en una mitad, cuando en la ejecución del delito se utilice uno o varios menores de edad o cuando el sujeto activo sea un servidor público vinculado a la seguridad pública, al ejército o a la armada o haya tenido tal carácter en los cinco años anteriores a la ejecución de la conducta típica o haya utilizado vehículos automotores con vidrios polarizados.
 
-#### Capítulo II · PORTACIÓN, FABRICACIÓN E IMPORTACIÓN DE OBJETOS APTOS PARA AGREDIR
+#### CAPÍTULO II · PORTACIÓN, FABRICACIÓN E IMPORTACIÓN DE OBJETOS APTOS PARA AGREDIR
 
 ###### Artículo 311.
 
@@ -3868,7 +3898,7 @@ A quien porte, fabrique, importe o acopie sin un fin lícito instrumentos que pu
 
 Los servidores públicos podrán portar las armas necesarias para el ejercicio de su cargo, sujetándose a la reglamentación de las leyes respectivas.
 
-#### Capítulo III · PANDILLA Y ASOCIACIÓN DELICTUOSA
+#### CAPÍTULO III · PANDILLA Y ASOCIACIÓN DELICTUOSA
 
 ###### Artículo 312.
 
@@ -3894,9 +3924,9 @@ Cuando los miembros de una pandilla o asociación delictuosa utilicen para delin
 
 Se presumirá que existe asociación delictuosa cuando las mismas tres o más personas tengan alguna forma de autoría o participación conjunta en dos o más delitos.
 
-### Título DÉCIMO CUARTO · DELITOS CONTRA LA SEGURIDAD EN LOS MEDIOS INFORMÁTICOS
+### TÍTULO DÉCIMO CUARTO · DELITOS CONTRA LA SEGURIDAD EN LOS MEDIOS INFORMÁTICOS
 
-#### Capítulo ÚNICO · CONTRA LA SEGURIDAD EN LOS MEDIOS INFORMÁTICOS
+#### CAPÍTULO ÚNICO · CONTRA LA SEGURIDAD EN LOS MEDIOS INFORMÁTICOS
 
 ###### Artículo 316.
 
@@ -3954,9 +3984,9 @@ I. Sistema informático: todo dispositivo o grupo de elementos relacionados que,
 
 II. Dato informático o información: toda representación de hechos, manifestaciones o conceptos, contenidos en un formato que puede ser tratado por un sistema informático.
 
-### Título DÉCIMO QUINTO · DELITOS CONTRA EL PATRIMONIO
+### TÍTULO DÉCIMO QUINTO · DELITOS CONTRA EL PATRIMONIO
 
-#### Capítulo I · ROBO
+#### CAPÍTULO I · ROBO
 
 ###### Artículo 321.
 
@@ -4092,7 +4122,9 @@ Se aumentará hasta en una mitad de la pena de prisión impuesta, si quien comet
 
 Se aplicará la mitad de las penas que correspondan, a quien de acuerdo con las circunstancias en que adquiera o reciba, debió suponer la procedencia ilegítima de los vehículos.
 
-#### Capítulo II · ROBO DE GANADO, DE MAGUEY Y PRODUCTOS AGRÍCOLAS
+#### CAPÍTULO II · ROBO DE GANADO, DE MAGUEY Y PRODUCTOS AGRÍCOLAS
+
+*REFORMADA DENOMINACION, P.O. 19 DE MARZO DE 2025*
 
 ###### Artículo 331.
 
@@ -4140,13 +4172,13 @@ IV. Extraer los dispositivos electrónicos de identificación, y
 
 V. Al que se apodere de una o más cabezas de ganado propio que se halle en poder de otro, en virtud de una relación contractual o por mandato de autoridad.
 
-N. DE E. VÉASE LITERALIDAD DEL DECRETO PUBLICADO EN EL NÚMERO EXTRAORDINARIO DEL P.O. DE 28 DE NOVIEMBRE DE 2014, PÁGINA 2.
+*N. DE E. VÉASE LITERALIDAD DEL DECRETO PUBLICADO EN EL NÚMERO EXTRAORDINARIO DEL P.O. DE 28 DE NOVIEMBRE DE 2014, PÁGINA 2.*
 
 *ADICIONADA, P.O. 28 DE NOVIEMBRE DE 2014*
 
 VI. A quien sin haber tomado las medidas necesarias para cerciorarse de su procedencia legítima, compre, venda, cambie o transporte ganado robado, carne o pieles u otros derivados de igual procedencia productos del robo de ganado, y
 
-N. DE E. VÉASE LITERALIDAD DEL DECRETO PUBLICADO EN EL NÚMERO EXTRAORDINARIO DEL P.O. DE 28 DE NOVIEMBRE DE 2014, PÁGINA 2.
+*N. DE E. VÉASE LITERALIDAD DEL DECRETO PUBLICADO EN EL NÚMERO EXTRAORDINARIO DEL P.O. DE 28 DE NOVIEMBRE DE 2014, PÁGINA 2.*
 
 *ADICIONADA, P.O. 28 DE NOVIEMBRE DE 2014*
 
@@ -4168,7 +4200,7 @@ Cuando el robo se cometa por la noche, en lugar cerrado destinado a la casa habi
 
 También se impondrán las sanciones previstas en el artículo 323 de este Código a quien se apodere de productos agrícolas desprendidos del suelo dejados por su propietario o posesionario en campo raso o lugares abiertos.
 
-#### Capítulo III · ABUSO DE CONFIANZA
+#### CAPÍTULO III · ABUSO DE CONFIANZA
 
 ###### Artículo 335.
 
@@ -4202,7 +4234,7 @@ III. Se le haya dado la cosa en guarda y custodia y no la devuelve a pesar de se
 
 Se impondrán de dos a ocho años de prisión y multa de ciento cuarenta y cuatro a quinientas setenta y seis veces el valor de la Unidad de Medida y Actualización, a quien disponga indebidamente o se niegue sin justificación a entregar un vehículo recibido en depósito de autoridad competente o, bien, éste se encuentre relacionado con delitos por tránsito de vehículos, habiendo sido requerido por autoridad que conozca o siga conociendo del caso.
 
-#### Capítulo IV · FRAUDE
+#### CAPÍTULO IV · FRAUDE
 
 ###### Artículo 338.
 
@@ -4292,13 +4324,13 @@ Se equipara al delito de fraude y se sancionará con prisión de dos a ocho año
 
 A quien obtenga un lucro indebido para sí o para un tercero o genere un daño patrimonial, valiéndose del uso de algún medio informático, telemático, electrónico o cualquier medio de comunicación, mediante la obtención o uso no autorizado de datos personales que no le pertenecen valiéndose de alguna manipulación informática o intercepción de datos de envío, se le impondrá prisión de tres meses a tres años y multa de dieciocho a doscientas dieciséis veces el valor de la Unidad de Medida y Actualización.
 
-#### Capítulo V · ADMINISTRACIÓN FRAUDULENTA
+#### CAPÍTULO V · ADMINISTRACIÓN FRAUDULENTA
 
 ###### Artículo 342.
 
 A quien por cualquier motivo, teniendo a su cargo la administración, de hecho o de derecho, de bienes de ajenos, con ánimo de lucro, perjudique al titular de éstos, alterando las cuentas o condiciones de los contratos, haciendo aparecer operaciones o gastos inexistentes o exagerando los reales, ocultando o reteniendo valores o empleándolos indebidamente, o a sabiendas, realice operaciones perjudiciales al patrimonio del titular en beneficio propio o de un tercero, se le impondrán las penas previstas para el delito de fraude.
 
-#### Capítulo VI · INSOLVENCIA FRAUDULENTA EN PERJUICIO DE ACREEDORES
+#### CAPÍTULO VI · INSOLVENCIA FRAUDULENTA EN PERJUICIO DE ACREEDORES
 
 ###### Artículo 343.
 
@@ -4306,7 +4338,7 @@ A quien por cualquier motivo, teniendo a su cargo la administración, de hecho o
 
 A quien se coloque en estado de insolvencia, con el objeto de eludir las obligaciones a su cargo con respecto a sus acreedores, se le impondrán de seis meses a cuatro años de prisión y multa de treinta y seis a doscientas ochenta y ocho veces el valor de la Unidad de Medida y Actualización.
 
-#### Capítulo VII · USURA
+#### CAPÍTULO VII · USURA
 
 ###### Artículo 344.
 
@@ -4328,7 +4360,7 @@ III. A quien disimule o encubra el interés o lucro mediante títulos de crédit
 
 Para los efectos de los artículos que anteceden se entenderá que las comisiones, réditos y lucros son usurarios si su importe global, anualizado, excede de sesenta por ciento del valor real que el sujeto pasivo haya recibido con motivo de la transacción de la que derive la ganancia. Para valorar este porcentaje se aplicará, en su caso, la legislación supletoria que corresponda.
 
-#### Capítulo VIII · DESPOJO
+#### CAPÍTULO VIII · DESPOJO
 
 ###### Artículo 346.
 
@@ -4350,7 +4382,7 @@ Se impondrán de seis a doce años de prisión y multa de cuatrocientas treinta 
 
 Las anteriores penas serán aplicables aunque el derecho a la posesión sea dudoso o esté sujeto a litigio.
 
-#### Capítulo X · DAÑOS
+#### CAPÍTULO X · DAÑOS
 
 ###### Artículo 348.
 
@@ -4396,7 +4428,7 @@ Si este delito se comete en bienes de dominio público o que por su valor histó
 
 Las penas señaladas en este capítulo se aumentarán hasta en una mitad más, cuando los daños en los bienes se causen con motivo u ocasión de un espectáculo deportivo, profesional, taurino, artístico u otros similares en que tiene lugar o en sus inmediaciones, antes, durante o después de su desarrollo.
 
-#### Capítulo XI · ENCUBRIMIENTO POR RECEPTACIÓN
+#### CAPÍTULO XI · ENCUBRIMIENTO POR RECEPTACIÓN
 
 ###### Artículo 352.
 
@@ -4408,9 +4440,9 @@ A quien, con ánimo de lucro, después de la ejecución de un delito y sin haber
 
 Además de las sanciones que correspondan conforme al artículo anterior, la prisión se aumentará de seis meses a tres años, cuando quien adquiera o reciba la cosa se dedique en forma permanente o habitual a la compraventa de objetos, accesorios, partes o cosas producto del delito.
 
-### Título DÉCIMO SEXTO · OPERACIONES CON RECURSOS DE PROCEDENCIA ILÍCITA
+### TÍTULO DÉCIMO SEXTO · OPERACIONES CON RECURSOS DE PROCEDENCIA ILÍCITA
 
-#### Capítulo ÚNICO · OPERACIONES CON RECURSOS DE PROCEDENCIA ILÍCITA
+#### CAPÍTULO ÚNICO · OPERACIONES CON RECURSOS DE PROCEDENCIA ILÍCITA
 
 ###### Artículo 354.
 
@@ -4422,9 +4454,9 @@ Las penas previstas en el párrafo anterior serán aumentadas en una mitad cuand
 
 Para efectos de este artículo se entiende que proceden o representan el producto de una actividad ilícita, los recursos, derechos o bienes de cualquier naturaleza, sobre los que se acredite su ilegítima procedencia o exista certeza de que provienen directa o indirectamente de la comisión de algún delito o representan las ganancias derivadas de éste.
 
-### Título DÉCIMO SÉPTIMO · DELITOS CONTRA EL LIBRE DESARROLLO DE LA PERSONALIDAD
+### TÍTULO DÉCIMO SÉPTIMO · DELITOS CONTRA EL LIBRE DESARROLLO DE LA PERSONALIDAD
 
-#### Capítulo I · DELITOS CONTRA LA FORMACIÓN DE LAS PERSONAS MENORES DE EDAD Y PROTECCIÓN INTEGRAL DE PERSONAS QUE NO TIENEN LA CAPACIDAD PARA COMPRENDER EL SIGNIFICADO DEL HECHO
+#### CAPÍTULO I · DELITOS CONTRA LA FORMACIÓN DE LAS PERSONAS MENORES DE EDAD Y PROTECCIÓN INTEGRAL DE PERSONAS QUE NO TIENEN LA CAPACIDAD PARA COMPRENDER EL SIGNIFICADO DEL HECHO
 
 ###### Artículo 355.
 
@@ -4460,7 +4492,9 @@ Las penas que señalan los artículos anteriores, se duplicarán cuando el culpa
 
 Además, perderá la patria potestad respecto de todos sus descendientes, el derecho a alimentos que le correspondieran por su relación con la víctima y el derecho que pudiera tener respecto a los bienes de ésta.
 
-#### Capítulo I BIS · MALTRATO CONTRA PERSONAS MENORES DE EDAD
+#### CAPÍTULO I BIS · MALTRATO CONTRA PERSONAS MENORES DE EDAD
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 25 DE AGOSTO DE 2020*
 
 ###### Artículo 358 Bis.
 
@@ -4486,7 +4520,9 @@ I. El sujeto pasivo tenga una discapacidad, y
 
 II. El sujeto activo utilice contra el menor de edad algún arma, instrumento u objeto punzocortante.
 
-#### Capítulo I TER · PORNOGRAFÍA DE PERSONAS MENORES DE DIECIOCHO AÑOS DE EDAD O DE PERSONAS QUE NO TIENEN CAPACIDAD PARA COMPRENDER EL SIGNIFICADO DEL HECHO O DE PERSONAS QUE NO TIENEN CAPACIDAD PARA RESISTIRLO
+#### CAPÍTULO I TER · PORNOGRAFÍA DE PERSONAS MENORES DE DIECIOCHO AÑOS DE EDAD O DE PERSONAS QUE NO TIENEN CAPACIDAD PARA COMPRENDER EL SIGNIFICADO DEL HECHO O DE PERSONAS QUE NO TIENEN CAPACIDAD PARA RESISTIRLO
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 26 DE ABRIL DE 2023*
 
 ###### Artículo 358 Quáter.
 
@@ -4508,7 +4544,7 @@ La misma pena se impondrá a quien reproduzca, almacene, distribuya, venda, expo
 
 Quien compre, transmita o arriende el material a que se refieren los artículos anteriores, sin fines de comercialización o distribución se le impondrán de uno a cinco años de prisión y multa de cien a quinientas veces el valor de la Unidad de medida y Actualización vigente al momento de la comisión del delito.
 
-#### Capítulo II · PROVOCACIÓN DE UN DELITO Y APOLOGÍA DE ESTE O DE ALGÚN VICIO
+#### CAPÍTULO II · PROVOCACIÓN DE UN DELITO Y APOLOGÍA DE ESTE O DE ALGÚN VICIO
 
 ###### Artículo 359.
 
@@ -4518,7 +4554,7 @@ Se impondrá de tres a seis meses de prisión y multa de dieciocho a treinta y s
 
 En caso contrario, se impondrá la pena que le corresponda como instigador del delito cometido.
 
-#### Capítulo III · ULTRAJES A LA MORAL PÚBLICA
+#### CAPÍTULO III · ULTRAJES A LA MORAL PÚBLICA
 
 ###### Artículo 360.
 
@@ -4532,11 +4568,11 @@ II. Al que ejecute o haga ejecutar por otro, en público exhibiciones obscenas.
 
 ###### Artículo 360 Bis.
 
-*ADICIONADO, P.O. 7 DE ABRIL DE 2025*
+*ADICIONADO, P.O. 07 DE ABRIL DE 2025*
 
 A la autoridad, propietario, titular, responsable o encargado de una unidad económica que autorice o permita el baile de hombres y/o mujeres desnudos y/o semidesnudos con mensaje explícito de carácter erótico y/o sexual para el público asistente, se le impondrá de seis a doce años de prisión y multa de cinco mil a siete mil veces el valor de la Unidad de Medida y Actualización, con independencia de la clausura definitiva del establecimiento.
 
-#### Capítulo IV · DISPOSICIONES COMUNES
+#### CAPÍTULO IV · DISPOSICIONES COMUNES
 
 ###### Artículo 361.
 
@@ -4546,9 +4582,9 @@ Si en la comisión de los delitos previstos en este título el sujeto se valiese
 
 Las penas que se señalan en este título se aumentarán en una mitad, cuando el delito sea cometido por una asociación delictuosa.
 
-### Título DÉCIMO OCTAVO · DELITOS CONTRA LA FILIACIÓN Y LA INSTITUCIÓN DEL MATRIMONIO
+### TÍTULO DÉCIMO OCTAVO · DELITOS CONTRA LA FILIACIÓN Y LA INSTITUCIÓN DEL MATRIMONIO
 
-#### Capítulo I · DELITOS CONTRA EL ESTADO CIVIL
+#### CAPÍTULO I · DELITOS CONTRA EL ESTADO CIVIL
 
 ###### Artículo 363.
 
@@ -4586,7 +4622,7 @@ Además de las penas señaladas en el artículo anterior, el autor o los autores
 
 Se impondrá de tres meses a dos años de prisión y multa de dieciocho a ciento cuarenta y cuatro veces el valor de la Unidad de Medida y Actualización, a quién contraiga o autorice matrimonio con conocimiento de la existencia de un impedimento o sin que hayan transcurrido los términos suspensivos para contraer matrimonio que señala la legislación civil.
 
-#### Capítulo II · BIGAMIA
+#### CAPÍTULO II · BIGAMIA
 
 ###### Artículo 366.
 
@@ -4602,9 +4638,9 @@ Se impondrán hasta la mitad de las penas previstas en el artículo anterior, a 
 
 Iguales penas se impondrán a quienes ejerzan la patria potestad o la tutela que, a sabiendas de la existencia de ese impedimento, dieron su consentimiento para la celebración del nuevo matrimonio.
 
-### Título DÉCIMO NOVENO · DELITOS CONTRA LA FAMILIA
+### TÍTULO DÉCIMO NOVENO · DELITOS CONTRA LA FAMILIA
 
-#### Capítulo I · INCUMPLIMIENTO DE LA OBLIGACIÓN ALIMENTARIA
+#### CAPÍTULO I · INCUMPLIMIENTO DE LA OBLIGACIÓN ALIMENTARIA
 
 ###### Artículo 368.
 
@@ -4634,7 +4670,9 @@ Para el caso de que la persona legitimada para ello otorgue el perdón, sólo pr
 
 Si la omisión en el cumplimiento de las obligaciones alimentarias, ocurre en desacato de una resolución judicial, las sanciones se incrementarán en una mitad.
 
-#### Capítulo II · VIOLENCIA FAMILIAR Y DE GÉNERO
+#### CAPÍTULO II · VIOLENCIA FAMILIAR Y DE GÉNERO
+
+*REFORMADA SU DENOMINACIÓN, P.O. 12 DE JULIO DE 2017*
 
 ###### Artículo 372.
 
@@ -4682,7 +4720,7 @@ Si el servidor público que conoce del asunto retarda o entorpece maliciosamente
 
 En cualquier momento, el Ministerio Público podrá solicitar a la autoridad judicial, la aplicación de medidas de protección para la víctima y esta última resolverá sin dilación.
 
-#### Capítulo III · INCESTO
+#### CAPÍTULO III · INCESTO
 
 ###### Artículo 374.
 
@@ -4690,13 +4728,13 @@ En cualquier momento, el Ministerio Público podrá solicitar a la autoridad jud
 
 La cópula entre ascendientes y descendientes consanguíneos en línea recta o entre hermanos se sancionará con prisión de uno a seis años y multa de setenta y dos a cuatrocientas treinta y dos veces el valor de la Unidad de Medida y Actualización.
 
-### Título VIGÉSIMO · DELITOS CONTRA LA DIGNIDAD DE LAS PERSONAS
+### TÍTULO VIGÉSIMO · DELITOS CONTRA LA DIGNIDAD DE LAS PERSONAS
 
-#### Capítulo ÚNICO · DISCRIMINACIÓN
+#### CAPÍTULO ÚNICO · DISCRIMINACIÓN
 
 ###### Artículo 375.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE JUNIO DE 2026*
+*REFORMADO PRIMER PÁRRAFO, P.O. 05 DE JUNIO DE 2026*
 
 Se impondrán de uno a tres años de prisión y multa de cien a trescientas veces el valor diario de la Unidad de Medida y Actualización, a quien atente en contra de la dignidad humana, ya sea por su origen étnico, nacionalidad, género, embarazo, el puerperio, edad, discapacidades, condición social, condiciones de salud, religión, opiniones, orientación sexual, estado civil, o cualquier otra que tenga por objeto anular, restringir o menoscabar los derechos y libertades de las personas:
 
@@ -4704,7 +4742,7 @@ I. Provoque o incite al odio o a la violencia;
 
 II. Veje, injurie o excluya a alguna persona o grupo de personas;
 
-*REFORMADA, P.O. 5 DE JUNIO DE 2026*
+*REFORMADA, P.O. 05 DE JUNIO DE 2026*
 
 III. Niegue o restrinja derechos laborales en el acceso, permanencia o ascenso a un puesto, cargo o comisión, y
 
@@ -4716,9 +4754,9 @@ Iguales penas se impondrá al servidor público que niegue o retarde a una perso
 
 Cuando las conductas a que se refiere este artículo sean cometidas en contra de cualquier persona que en términos de la Ley de la materia, participe o se dedique a la prestación de servicios de salud, durante el período que comprenda alguna epidemia, riesgo o emergencia sanitaria, la pena de prisión se incrementará en una mitad y la multa hasta cuatrocientas veces el valor diario de la Unidad de Medida y Actualización.
 
-### Título VIGÉSIMO · PRIMERO
+### TÍTULO VIGÉSIMO PRIMERO · DELITOS CONTRA EL RESPETO A LOS CADÁVERES O RESTOS HUMANOS
 
-#### Capítulo ÚNICO · VIOLACIÓN A LAS LEYES DE INHUMACIÓN Y EXHUMACIÓN
+#### CAPÍTULO ÚNICO · VIOLACIÓN A LAS LEYES DE INHUMACIÓN Y EXHUMACIÓN
 
 ###### Artículo 376.
 
@@ -4744,9 +4782,9 @@ III. Al que profane un cadáver o restos humanos con actos de vilipendio, mutila
 
 Si los actos de necrofilia consisten en la introducción del miembro viril por vía anal o vaginal, se impondrá de cuatro a ocho años de prisión y multa de doscientas ochenta y ocho a quinientas setenta y seis veces el valor de la Unidad de Medida y Actualización.
 
-### Título VIGÉSIMO · SEGUNDO
+### TÍTULO VIGÉSIMO SEGUNDO · DELITOS COMETIDOS EN EL EJERCICIO DE LA PROFESIÓN
 
-#### Capítulo I · RESPONSABILIDAD PROFESIONAL Y TÉCNICA
+#### CAPÍTULO I · RESPONSABILIDAD PROFESIONAL Y TÉCNICA
 
 ###### Artículo 378.
 
@@ -4756,7 +4794,7 @@ Los profesionistas, artistas o técnicos y sus auxiliares, serán responsables d
 
 Además de las sanciones fijadas para los delitos que resulten consumados, se les impondrá de tres meses a dos años de prisión y multa de dieciocho a ciento cuarenta y cuatro veces el valor de la Unidad de Medida y Actualización, así como suspensión de un mes a dos años en el ejercicio de la profesión o definitiva en caso de reiteración y estarán obligados a la reparación del daño por sus propios actos y los de sus auxiliares, cuando éstos actúen de acuerdo con las instrucciones de aquellos.
 
-#### Capítulo II · USURPACIÓN DE PROFESIÓN
+#### CAPÍTULO II · USURPACIÓN DE PROFESIÓN
 
 ###### Artículo 379.
 
@@ -4764,7 +4802,7 @@ Además de las sanciones fijadas para los delitos que resulten consumados, se le
 
 A quien se atribuya el carácter de profesionista u ostente algún posgrado o especialidad, sin haber cursado los estudios para obtener el título o certificación expedida por autoridades u organismos legalmente facultados para ello y ofrezca o desempeñe sus servicios bajo ese carácter, se le impondrá de seis meses a cuatro años de prisión y multa de treinta y seis a doscientas ochenta y ocho veces el valor de la Unidad de Medida y Actualización.
 
-#### Capítulo III · ABANDONO, NEGACIÓN Y PRÁCTICA INDEBIDA DEL SERVICIO MÉDICO
+#### CAPÍTULO III · ABANDONO, NEGACIÓN Y PRÁCTICA INDEBIDA DEL SERVICIO MÉDICO
 
 ###### Artículo 380.
 
@@ -4796,7 +4834,7 @@ III. Sin autorización del paciente o de la persona que ante la imposibilidad o 
 
 IV. Practique esterilización con fines de infecundidad, sin la voluntad del paciente o ejerza presión para que éste la admita.
 
-#### Capítulo IV · RESPONSABILIDAD DE DIRECTORES, ENCARGADOS, ADMINISTRADORES O EMPLEADOS DE CENTROS DE SALUD Y AGENCIAS FUNERARIAS
+#### CAPÍTULO IV · RESPONSABILIDAD DE DIRECTORES, ENCARGADOS, ADMINISTRADORES O EMPLEADOS DE CENTROS DE SALUD Y AGENCIAS FUNERARIAS
 
 ###### Artículo 383.
 
@@ -4812,7 +4850,7 @@ IV. Retarden o nieguen la entrega de un cadáver, excepto cuando se requiera ord
 
 La misma pena se impondrá a los directores, encargados, administradores o empleados de agencias funerarias que retarden o nieguen indebidamente la entrega de un cadáver.
 
-#### Capítulo V · PRESCRIPCIÓN O SUMINISTRO DE MEDICINAS NOCIVAS O INAPROPIADAS
+#### CAPÍTULO V · PRESCRIPCIÓN O SUMINISTRO DE MEDICINAS NOCIVAS O INAPROPIADAS
 
 ###### Artículo 384.
 
@@ -4826,7 +4864,7 @@ Al médico o enfermero que prescriba o suministre un medicamento evidentemente i
 
 A los encargados, empleados o dependientes de una farmacia, que al surtir una receta sustituyan la medicina específicamente señalada por otra que ponga en peligro la salud o cause daño o sea evidentemente inapropiada al padecimiento para el que se prescribió, se les impondrán de tres meses a dos años de prisión y multa de dieciocho a ciento cuarenta y cuatro veces el valor de la Unidad de Medida y Actualización.
 
-#### Capítulo VI · RESPONSABILIDAD DE LOS DIRECTORES RESPONSABLES DE OBRA O CORRESPONSABLES
+#### CAPÍTULO VI · RESPONSABILIDAD DE LOS DIRECTORES RESPONSABLES DE OBRA O CORRESPONSABLES
 
 ###### Artículo 386.
 
@@ -4834,9 +4872,9 @@ A los encargados, empleados o dependientes de una farmacia, que al surtir una re
 
 Al Director Responsable de Obra y a quien la ejecute en su nombre que permita del desarrollo de dicha obra, sin apego a la licencia, autorización, permiso, registro o conforme a las disposiciones aplicables, se le impondrá de tres meses a un año de prisión y multa de doscientas a cuatrocientas veces el valor de la Unidad de Medida y Actualización, así como suspensión para desempeñar profesión u oficio hasta por un periodo igual a la pena de prisión impuesta.
 
-### Título VIGÉSIMO · TERCERO
+### TÍTULO VIGÉSIMO TERCERO · DELITOS CONTRA LA SEGURIDAD DE LAS VÍAS Y MEDIOS DE COMUNICACIÓN Y DE TRANSPORTE
 
-#### Capítulo I · ATAQUES A LAS VÍAS Y MEDIOS DE COMUNICACIÓN Y DE TRANSPORTE
+#### CAPÍTULO I · ATAQUES A LAS VÍAS Y MEDIOS DE COMUNICACIÓN Y DE TRANSPORTE
 
 ###### Artículo 387.
 
@@ -4868,7 +4906,9 @@ Se impondrá de quince a treinta años de prisión y multa de mil ochenta a dos 
 
 Si alguno de los hechos a que se refieren los artículos de este capítulo, se ejecuta por medio de violencia, la pena se aumentara en dos tercios.
 
-#### Capítulo I BIS · DELITOS CONTRA LOS SERVICIOS DE EMERGENCIA
+#### CAPÍTULO I BIS · DELITOS CONTRA LOS SERVICIOS DE EMERGENCIA
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 25 DE AGOSTO DE 2020*
 
 ###### Artículo 391 Bis.
 
@@ -4892,7 +4932,7 @@ En delitos contra los servicios de emergencia cometidos por adolescentes, se obs
 
 Las conductas señaladas en el presente Capítulo, se perseguirán de oficio.
 
-#### Capítulo II · VIOLACIÓN DE LA COMUNICACIÓN PRIVADA
+#### CAPÍTULO II · VIOLACIÓN DE LA COMUNICACIÓN PRIVADA
 
 ###### Artículo 392.
 
@@ -4920,7 +4960,7 @@ A quien intervenga comunicaciones privadas sin mandato de autoridad judicial com
 
 A quien revele, divulgue, utilice indebidamente o en perjuicio de otro, información o imágenes obtenidas en una intervención de comunicación privada, se le impondrán de tres a doce años de prisión y multa de doscientas dieciséis a ochocientas sesenta y cuatro veces el valor de la Unidad de Medida y Actualización.
 
-#### Capítulo III · DELITO CONTRA LA PRESTACIÓN DEL SERVICIO PÚBLICO DE TRANSPORTE
+#### CAPÍTULO III · DELITO CONTRA LA PRESTACIÓN DEL SERVICIO PÚBLICO DE TRANSPORTE
 
 ###### Artículo 396.
 
@@ -4940,9 +4980,9 @@ Quien conduzca un vehículo que preste servicio público de transporte con una s
 
 Las penas aplicables a que se refiere el artículo anterior, se aumentarán de una a dos terceras partes a quien obtenga y/o utilice indebidamente cualquier documento, tarjeta o placa de circulación y engomado que corresponda al que identifique las unidades que presten el servicio público de transporte.
 
-### Título VIGÉSIMO · CUARTO
+### TÍTULO VIGÉSIMO CUARTO · DELITOS CONTRA LA FE PÚBLICA
 
-#### Capítulo I · FALSIFICACIÓN O ALTERACIÓN DE TÍTULOS AL PORTADOR Y DOCUMENTOS DE CRÉDITO PÚBLICO
+#### CAPÍTULO I · FALSIFICACIÓN O ALTERACIÓN DE TÍTULOS AL PORTADOR Y DOCUMENTOS DE CRÉDITO PÚBLICO
 
 ###### Artículo 398.
 
@@ -4976,7 +5016,7 @@ VII. Utilice indebidamente información confidencial o reservada de la instituci
 
 Si el sujeto activo es empleado o dependiente de la víctima u ofendido, las penas se aumentarán en una mitad.
 
-#### Capítulo II · FALSIFICACIÓN DE SELLOS, MARCAS, LLAVES, CUÑOS, TROQUELES, CONTRASEÑAS Y OTROS
+#### CAPÍTULO II · FALSIFICACIÓN DE SELLOS, MARCAS, LLAVES, CUÑOS, TROQUELES, CONTRASEÑAS Y OTROS
 
 ###### Artículo 400.
 
@@ -4990,7 +5030,7 @@ II. Use o enajene los objetos falsificados o alterados señalados en la fracció
 
 Las penas se aumentarán en una mitad, cuando el objeto falsificado o alterado sea oficial.
 
-#### Capítulo III · ELABORACIÓN O ALTERACIÓN Y USO INDEBIDO DE PLACAS, ENGOMADOS Y DOCUMENTOS DE IDENTIFICACIÓN DE VEHÍCULOS AUTOMOTORES
+#### CAPÍTULO III · ELABORACIÓN O ALTERACIÓN Y USO INDEBIDO DE PLACAS, ENGOMADOS Y DOCUMENTOS DE IDENTIFICACIÓN DE VEHÍCULOS AUTOMOTORES
 
 ###### Artículo 401.
 
@@ -5000,7 +5040,7 @@ A quien elabore o altere sin permiso de la autoridad competente una placa, el en
 
 Las mismas penas se impondrán al que posea, utilice, adquiera o enajene, cualquiera de los objetos a que se refiere el párrafo anterior, con conocimiento de que son falsificados o que fueron obtenidos indebidamente.
 
-#### Capítulo IV · FALSIFICACIÓN O ALTERACIÓN Y USO INDEBIDO DE DOCUMENTOS
+#### CAPÍTULO IV · FALSIFICACIÓN O ALTERACIÓN Y USO INDEBIDO DE DOCUMENTOS
 
 ###### Artículo 402.
 
@@ -5058,13 +5098,11 @@ II. La protocolización de documentos;
 
 III. Cuando presten servicios a causa de la excusa de los notarios pertenecientes a la demarcación territorial para realizar una gestión;
 
-IV. Por la autenticación de hechos, y
+IV. Por la autenticación de hechos, y V. Cuando exista autorización para prestar servicios fuera de la demarcación por la persona titular de la Dirección de Notarias y Registros Públicos del Estado de Tlaxcala.
 
-V. Cuando exista autorización para prestar servicios fuera de la demarcación por la persona titular de la Dirección de Notarias y Registros Públicos del Estado de Tlaxcala.
+### TÍTULO VIGÉSIMO QUINTO · DELITOS CONTRA LA ECONOMÍA PÚBLICA ESTATAL
 
-### Título VIGÉSIMO · QUINTO
-
-#### Capítulo I · DELITOS CONTRA EL CONSUMO
+#### CAPÍTULO I · DELITOS CONTRA EL CONSUMO
 
 ###### Artículo 406.
 
@@ -5094,7 +5132,7 @@ I. Al que elabore o comercie con comestibles, bebidas o medicinas de tal modo qu
 
 II. Al que oculte, sustraiga, venda o compre efectos que la autoridad competente haya mandado destruir por ser nocivos a la salud.
 
-#### Capítulo II · DELITOS CONTRA EL TRABAJO Y LA PREVISIÓN SOCIAL
+#### CAPÍTULO II · DELITOS CONTRA EL TRABAJO Y LA PREVISIÓN SOCIAL
 
 ###### Artículo 410.
 
@@ -5124,9 +5162,9 @@ VIII. No proporcione a sus trabajadores la capacitación y adiestramiento, una v
 
 Se impondrá de uno a cinco años de prisión y multa de setenta y dos a trescientas sesenta veces el valor de la Unidad de Medida y Actualización, al patrón que con el solo propósito de eludir el cumplimiento de las obligaciones que le impone la Ley Federal del Trabajo, impute indebidamente a uno o más de sus trabajadores, la comisión de un delito o falta.
 
-### Título VIGÉSIMO · SEXTO
+### TÍTULO VIGÉSIMO SEXTO · DE LOS DELITOS CONTRA EL MEDIO AMBIENTE
 
-#### Capítulo ÚNICO · DELITOS CONTRA EL AMBIENTE
+#### CAPÍTULO ÚNICO · DELITOS CONTRA EL AMBIENTE
 
 ###### Artículo 412.
 
@@ -5242,9 +5280,9 @@ En caso de concurso de delitos, en lo referente a la reparación del daño, tien
 
 Cuando en la comisión de un delito previsto en este capítulo, intervenga un servidor público en ejercicio, con motivo de sus funciones o aprovechándose de su calidad de servidor, la pena de prisión se aumentará en una mitad y se le inhabilitará para ocupar cargo, empleo o comisión, por el mismo término de la pena privativa de libertad.
 
-### Título VIGÉSIMO · SÉPTIMO
+### TÍTULO VIGÉSIMO SÉPTIMO · DE LOS DELITOS CONTRA EL SISTEMA ELECTORAL
 
-#### Capítulo ÚNICO · DELITOS ELECTORALES
+#### CAPÍTULO ÚNICO · DELITOS ELECTORALES
 
 ###### Artículo 425.
 
@@ -5470,7 +5508,7 @@ XV. Feminicidio previsto en los artículos 229, 229 bis y 229 ter;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2025*
 
-XVI. Extorsión previsto en la Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos;
+XVI. Extorsión previsto en la Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos;;
 
 XVII. Robo Calificado previsto en los artículos 328, 329 fracción VI y 330;
 
@@ -5478,9 +5516,13 @@ XVIII. Robo de Ganado previsto en los artículos 331 al 334, y
 
 XIX. Daños previstos en los artículos 349 y 350 párrafo segundo.
 
-### Título VIGÉSIMO · OCTAVO
+### TÍTULO VIGÉSIMO OCTAVO · DE LOS DELITOS COMETIDOS EN CONTRA DE LOS ANIMALES
 
-#### Capítulo ÚNICO · DE LOS DELITOS CONTRA LA VIDA, LA INTEGRIDAD Y LA DIGNIDAD DE LOS ANIMALES
+*ADICIONADO CON EL CAPÍTULO Y ARTÍCULOS QUE LO INTEGRAN, P.O. 30 DE DICIEMBRE DE 2022*
+
+#### CAPÍTULO ÚNICO · DE LOS DELITOS CONTRA LA VIDA, LA INTEGRIDAD Y LA DIGNIDAD DE LOS ANIMALES
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 30 DE DICIEMBRE DE 2022*
 
 ###### Artículo 435.
 
@@ -5588,35 +5630,23 @@ A quien sustraiga o retenga cualquier animal, con el propósito de obtener resca
 
 ## TRANSITORIOS
 
-**Artículo PRIMERO.**
+*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2014*
 
-El presente Código deberá publicarse en el Periódico Oficial del Gobierno del Estado de Tlaxcala y entrará en vigor el día treinta y uno de diciembre de dos mil catorce en todo el territorio del Estado de Tlaxcala, salvo en lo que se refiere a los Delitos contra la Salud en su modalidad de Narcomenudeo previstos en el artículo 309 de este ordenamiento, el cual entrará en vigor el día treinta y uno de diciembre de dos mil quince.
+ARTÍCULO PRIMERO. El presente Código deberá publicarse en el Periódico Oficial del Gobierno del Estado de Tlaxcala y entrará en vigor el día treinta y uno de diciembre de dos mil catorce en todo el territorio del Estado de Tlaxcala, salvo en lo que se refiere a los Delitos contra la Salud en su modalidad de Narcomenudeo previstos en el artículo 309 de este ordenamiento, el cual entrará en vigor el día treinta y uno de diciembre de dos mil quince.
 
 Una vez que entre en vigor el presente Código, sé abrogará el Código Penal para el Estado Libre y Soberano de Tlaxcala, contenido en el Decreto número 108, publicado en el Periódico Oficial del Gobierno del Estado, Tomo LXXIV, Número 1, de fecha dos de enero de mil novecientos ochenta.
 
-**Artículo SEGUNDO.**
+ARTÍCULO SEGUNDO. En los delitos cometidos con anterioridad a la vigencia del presente código, si los responsables tenían derecho a la libertad provisional bajo caución, seguirán gozando de dicho beneficio.
 
-En los delitos cometidos con anterioridad a la vigencia del presente código, si los responsables tenían derecho a la libertad provisional bajo caución, seguirán gozando de dicho beneficio.
+ARTÍCULO TERCERO. La modificación o reubicación de cualquier tipo penal a que se refiere este decreto, no implicará la libertad de los responsables por los delitos cometidos con anterioridad a su vigencia, siempre que los hechos se sigan comprendiendo en los tipos modificados.
 
-**Artículo TERCERO.**
+ARTÍCULO CUARTO. Se derogan los artículos 2, 6, 13 y 14 de la Ley para Prevenir y Sancionar la Tortura para el Estado de Tlaxcala, publicada, mediante Decreto número 68, en el Periódico Oficial del Gobierno del Estado de Tlaxcala, Tomo LXXXII, Segunda Época, No. Extraordinario, de fecha 11 de diciembre del 2003.
 
-La modificación o reubicación de cualquier tipo penal a que se refiere este decreto, no implicará la libertad de los responsables por los delitos cometidos con anterioridad a su vigencia, siempre que los hechos se sigan comprendiendo en los tipos modificados.
+ARTÍCULO QUINTO. Se abroga la Ley para Prevenir y Sancionar la Usura en el Estado de Tlaxcala, publicada, mediante Decreto número 233, en el Periódico Oficial del Gobierno del Estado, Tomo LXXIX, Segunda Época, No. 43, Segunda Sección, de fecha 25 de octubre de 1995.
 
-**Artículo CUARTO.**
+ARTÍCULO SEXTO. Las disposiciones contenidas en el Título Vigésimo Séptimo de este código, denominado "DE LOS DELITOS CONTRA EL SISTEMA ELECTORAL", entrarán en vigor a partir del mes de enero del año 2014.
 
-Se derogan los artículos 2, 6, 13 y 14 de la Ley para Prevenir y Sancionar la Tortura para el Estado de Tlaxcala, publicada, mediante Decreto número 68, en el Periódico Oficial del Gobierno del Estado de Tlaxcala, Tomo LXXXII, Segunda Época, No. Extraordinario, de fecha 11 de diciembre del 2003.
-
-**Artículo QUINTO.**
-
-Se abroga la Ley para Prevenir y Sancionar la Usura en el Estado de Tlaxcala, publicada, mediante Decreto número 233, en el Periódico Oficial del Gobierno del Estado, Tomo LXXIX, Segunda Época, No. 43, Segunda Sección, de fecha 25 de octubre de 1995.
-
-**Artículo SEXTO.**
-
-Las disposiciones contenidas en el Título Vigésimo Séptimo de este código, denominado "DE LOS DELITOS CONTRA EL SISTEMA ELECTORAL", entrarán en vigor a partir del mes de enero del año 2014.
-
-**Artículo SÉPTIMO.**
-
-Las disposiciones relativas a la ejecución de penas, medidas de seguridad, medidas cautelares y las condiciones impuestas en la suspensión del proceso a prueba, respecto de los procedimientos penales, anteriores y posteriores a la entrada en vigor del presente decreto, serán ejercidas por los Jueces de Ejecución, sin perjuicio de la coordinación que deban mantener con las dependencias del Ejecutivo competentes en materia de reinserción social, ejecución de penas y medidas de seguridad.
+ARTÍCULO SÉPTIMO. Las disposiciones relativas a la ejecución de penas, medidas de seguridad, medidas cautelares y las condiciones impuestas en la suspensión del proceso a prueba, respecto de los procedimientos penales, anteriores y posteriores a la entrada en vigor del presente decreto, serán ejercidas por los Jueces de Ejecución, sin perjuicio de la coordinación que deban mantener con las dependencias del Ejecutivo competentes en materia de reinserción social, ejecución de penas y medidas de seguridad.
 
 AL EJECUTIVO PARA QUE LO SANCIONE Y MANDE PUBLICAR
 
@@ -5642,121 +5672,77 @@ MIGUEL MOCTEZUMA DOMÍNGUEZ
 
 Rúbrica y sello
 
-N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.
+*N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.*
 
 P.O. 5 DE DICIEMBRE DE 2013.
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor en el momento en que cobre vigencia el nuevo Código Penal y de Procedimientos Penales para el Estado Libre y Soberano de Tlaxcala, en los términos del Artículo Primero Transitorio del Decreto Número 175, publicado en el Periódico Oficial del Gobierno del Estado el día 29 de mayo de 2013.
+ARTÍCULO ÚNICO. El presente Decreto entrará en vigor en el momento en que cobre vigencia el nuevo Código Penal y de Procedimientos Penales para el Estado Libre y Soberano de Tlaxcala, en los términos del Artículo Primero Transitorio del Decreto Número 175, publicado en el Periódico Oficial del Gobierno del Estado el día 29 de mayo de 2013.
 
 P.O. 28 DE NOVIEMBRE DE 2014.
 
 DECRETO No. 54 POR EL QUE SE REFORMA EL ARTÍCULO 229, SE ADICIONAN LOS ARTÍCULOS 229 BIS Y 229 TER Y SE DEROGA EL NUMERAL 240 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA, CONTENIDO EN EL DECRETO NÚMERO 161 EMITIDO POR EL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE TLAXCALA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO EL TREINTA Y UNO DE MAYO DEL AÑO DOS MIL TRECE.
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor, simultáneamente al Código Penal para el Estado Libre y Soberano de Tlaxcala, contenido en el Decreto número 161, publicado en el Periódico Oficial del Gobierno del Estado, el día treinta y uno de mayo del año dos mil trece.
+ARTÍCULO ÚNICO. El presente Decreto entrará en vigor, simultáneamente al Código Penal para el Estado Libre y Soberano de Tlaxcala, contenido en el Decreto número 161, publicado en el Periódico Oficial del Gobierno del Estado, el día treinta y uno de mayo del año dos mil trece.
 
 P.O. 28 DE NOVIEMBRE DE 2014.
 
 DECRETO No. 58 POR EL QUE SE REFORMAN LA FRACCIÓN I DEL ARTICULO 16; EL PÁRRAFO SEXTO DEL ARTICULO 39; PÁRRAFO ULTIMO DEL ARTICULO 40; LOS PÁRRAFOS PRIMERO Y TERCERO DEL ARTICULO 55; EL PÁRRAFO ULTIMO DEL ARTICULO 57; LA FRACCIÓN II DEL ARTÍCULO 63; EL PÁRRAFO TERCERO DEL ARTICULO 106; 177, LA FRACCIÓN V DEL ARTÍCULO 193, LA FRACCIÓN III DEL ARTÍCULO 220 Y ARTÍCULO PRIMERO TRANSITORIO Y SE ADICIONAN UN PÁRRAFO CUARTO AL ARTÍCULO 5; LOS ARTÍCULOS 6 BIS Y 6 TER; UN PÁRRAFO SEGUNDO RECORRIÉNDOSE EL SUBSECUENTE AL ARTÍCULO 11; UNA FRACCIÓN III AL ARTÍCULO 49; UNA FRACCIÓN V AL ARTÍCULO 50; UN PÁRRAFO NOVENO AL ARTÍCULO 60; UNA FRACCIÓN X AL ARTÍCULO 188; LAS FRACCIONES VI Y VII AL ARTÍCULO 334, Y UN ARTICULO 434, TODOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA, EXPEDIDO MEDIANTE DECRETO NÚMERO 161, PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO, NUMERO 2 EXTRAORDINARIO, SEGUNDA ÉPOCA, TOMO XCII, DE FECHA TREINTA Y UNO DE MAYO DE DOS MIL TRECE.
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala, a excepción de la reforma al artículo 93 del Código de Procedimientos Penales para el Estado Libre y Soberano de Tlaxcala, publicado en el Periódico Oficial del Gobierno del Estado el dos de enero de mil novecientos ochenta, la cual entrará en vigor el día treinta y uno de diciembre de dos mil catorce de manera simultánea con el nuevo Código Penal para el Estado Libre y Soberano de Tlaxcala publicado en el Periódico Oficial del Gobierno del Estado el treinta y uno de mayo de dos mil trece.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala, a excepción de la reforma al artículo 93 del Código de Procedimientos Penales para el Estado Libre y Soberano de Tlaxcala, publicado en el Periódico Oficial del Gobierno del Estado el dos de enero de mil novecientos ochenta, la cual entrará en vigor el día treinta y uno de diciembre de dos mil catorce de manera simultánea con el nuevo Código Penal para el Estado Libre y Soberano de Tlaxcala publicado en el Periódico Oficial del Gobierno del Estado el treinta y uno de mayo de dos mil trece.
-
-**Artículo SEGUNDO.**
-
-Cuando las leyes, reglamentos o cualquier ordenamiento de observancia general vigente en el Estado de Tlaxcala se refieran al Código de Procedimientos Penales del Estado de Tlaxcala, se entenderá que se refieren al Código Nacional de Procedimientos Penales publicado en el Diario Oficial de la Federación del cinco de marzo de dos mil catorce, conforme a las reglas de vigencia establecidas en el artículo transitorio anterior y a la Declaratoria expedida por el Congreso del Estado con fecha veintidós de octubre de dos mil catorce y publicada en el Periódico Oficial del Gobierno del Estado de fecha veintitrés de octubre del año en curso.
+ARTÍCULO SEGUNDO. Cuando las leyes, reglamentos o cualquier ordenamiento de observancia general vigente en el Estado de Tlaxcala se refieran al Código de Procedimientos Penales del Estado de Tlaxcala, se entenderá que se refieren al Código Nacional de Procedimientos Penales publicado en el Diario Oficial de la Federación del cinco de marzo de dos mil catorce, conforme a las reglas de vigencia establecidas en el artículo transitorio anterior y a la Declaratoria expedida por el Congreso del Estado con fecha veintidós de octubre de dos mil catorce y publicada en el Periódico Oficial del Gobierno del Estado de fecha veintitrés de octubre del año en curso.
 
 P.O. 24 DE ABRIL DE 2015.
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
+ARTÍCULO SEGUNDO. Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
 
 P.O. 18 DE JUNIO DE 2015.
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
+ARTÍCULO SEGUNDO. Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
 
 P.O. 19 DE MAYO DE 2016.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NO. 223.- POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTÍCULO ÚNICO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 12 DE JULIO DE 2017.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NO. 20.- SE ADICIONAN Y REFORMAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA".]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto iniciará su vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto iniciará su vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTÍCULO SEGUNDO. Se derogan las disposiciones que se opongan al contenido del presente Decreto.
 
-**Artículo SEGUNDO.**
-
-Se derogan las disposiciones que se opongan al contenido del presente Decreto.
-
-**Artículo TERCERO.**
-
-Las indagatorias penales y/o carpetas de investigaciones que se inicien y los procesos penales que se instruyan con motivo de hechos probablemente constitutivos de delito, ocurridos previamente a la entrada en vigor del presente Decreto se regirán por las disposiciones del Código Penal para el Estado Libre y Soberano de Tlaxcala vigentes en el momento en que acontecieron.
+ARTÍCULO TERCERO. Las indagatorias penales y/o carpetas de investigaciones que se inicien y los procesos penales que se instruyan con motivo de hechos probablemente constitutivos de delito, ocurridos previamente a la entrada en vigor del presente Decreto se regirán por las disposiciones del Código Penal para el Estado Libre y Soberano de Tlaxcala vigentes en el momento en que acontecieron.
 
 P.O. 12 DE ABRIL DE 2018.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NO. 131.- POR EL QUE SE REFORMAN, DEROGAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DEL PODER JUDICIAL DEL ESTADO DE TLAXCALA, DE LA LEY ORGÁNICA DE LA INSTITUCIÓN DEL MINISTERIO PÚBLICO DEL ESTADO DE TLAXCALA Y DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
+ARTÍCULO SEGUNDO. Las reformas y adiciones previstas en el artículo primero del presente Decreto, entrarán en vigor una vez que esté instalado y entre en funciones el Tribunal de Justicia Administrativa.
 
-**Artículo SEGUNDO.**
+ARTÍCULO TERCERO. El Tribunal de Justicia Administrativa deberá crearse en un plazo no mayor a ciento ochenta días naturales a partir de la publicación del presente Decreto.
 
-Las reformas y adiciones previstas en el artículo primero del presente Decreto, entrarán en vigor una vez que esté instalado y entre en funciones el Tribunal de Justicia Administrativa.
+ARTÍCULO CUARTO. Para la instalación y funcionamiento de la Fiscalía Especializada en Personas Desaparecidas y No Localizadas se estará a lo dispuesto en el Reglamento de la Ley Orgánica de la Institución del Ministerio Público del Estado de Tlaxcala.
 
-**Artículo TERCERO.**
+ARTÍCULO QUINTO. A partir de la entrada en vigor de las reformas y adiciones a la Ley Orgánica de la Institución del Ministerio Público del Estado de Tlaxcala, el Ejecutivo del Estado deberá realizar las adecuaciones reglamentarias correspondientes.
 
-El Tribunal de Justicia Administrativa deberá crearse en un plazo no mayor a ciento ochenta días naturales a partir de la publicación del presente Decreto.
+ARTÍCULO SEXTO. Se instruye al Procurador General de Justicia del Estado a efecto de que instrumente las medidas necesarias para dar debido cumplimiento al presente Decreto.
 
-**Artículo CUARTO.**
+ARTÍCULO SÉPTIMO. En un plazo de sesenta días naturales posteriores a la entrada en vigor del presente Decreto, el Procurador General de Justicia del Estado deberá nombrar a los titulares de la Fiscalía Especializada en Combate a la Corrupción, de la Fiscalía Especializada para la Investigación y Persecución de los Delitos en Materia de Trata de Personas, y de la Fiscalía Especializada en Personas Desaparecidas y No Localizadas.
 
-Para la instalación y funcionamiento de la Fiscalía Especializada en Personas Desaparecidas y No Localizadas se estará a lo dispuesto en el Reglamento de la Ley Orgánica de la Institución del Ministerio Público del Estado de Tlaxcala.
+ARTÍCULO OCTAVO. La Subprocuraduría, departamentos y unidades administrativas que tengan conocimiento de investigaciones en procesos relacionados con hechos que la ley considera como delitos en materia de corrupción las remitirá a la Fiscalía Especializada en Combate a la Corrupción para su conocimiento y atención.
 
-**Artículo QUINTO.**
+ARTÍCULO NOVENO. La instancia del Gobierno del Estado encargada de la aprobación del Presupuesto de Egresos del Poder Ejecutivo, realizará las acciones necesarias para proveer de recursos a la Fiscalía Especializada en Combate a la Corrupción. El presupuesto aprobado deberá cubrir los capítulos de servicios personales, materiales y suministros, así como de servicios generales necesarios para cumplir con sus funciones.
 
-A partir de la entrada en vigor de las reformas y adiciones a la Ley Orgánica de la Institución del Ministerio Público del Estado de Tlaxcala, el Ejecutivo del Estado deberá realizar las adecuaciones reglamentarias correspondientes.
-
-**Artículo SEXTO.**
-
-Se instruye al Procurador General de Justicia del Estado a efecto de que instrumente las medidas necesarias para dar debido cumplimiento al presente Decreto.
-
-**Artículo SÉPTIMO.**
-
-En un plazo de sesenta días naturales posteriores a la entrada en vigor del presente Decreto, el Procurador General de Justicia del Estado deberá nombrar a los titulares de la Fiscalía Especializada en Combate a la Corrupción, de la Fiscalía Especializada para la Investigación y Persecución de los Delitos en Materia de Trata de Personas, y de la Fiscalía Especializada en Personas Desaparecidas y No Localizadas.
-
-**Artículo OCTAVO.**
-
-La Subprocuraduría, departamentos y unidades administrativas que tengan conocimiento de investigaciones en procesos relacionados con hechos que la ley considera como delitos en materia de corrupción las remitirá a la Fiscalía Especializada en Combate a la Corrupción para su conocimiento y atención.
-
-**Artículo NOVENO.**
-
-La instancia del Gobierno del Estado encargada de la aprobación del Presupuesto de Egresos del Poder Ejecutivo, realizará las acciones necesarias para proveer de recursos a la Fiscalía Especializada en Combate a la Corrupción. El presupuesto aprobado deberá cubrir los capítulos de servicios personales, materiales y suministros, así como de servicios generales necesarios para cumplir con sus funciones.
-
-**Artículo DÉCIMO.**
-
-A partir de la entrada en vigor de este Decreto, para el caso en que las reformas contenidas en el mismo, contemplen una descripción legal de una conducta delictiva que en los artículos reformados se contemplaban como delito y por virtud de las presentes reformas, se denomina, penaliza o agrava de forma diversa, siempre y cuando las conductas y los hechos respondan a la descripción que ahora se establecen, se estará a lo siguiente:
+ARTÍCULO DÉCIMO. A partir de la entrada en vigor de este Decreto, para el caso en que las reformas contenidas en el mismo, contemplen una descripción legal de una conducta delictiva que en los artículos reformados se contemplaban como delito y por virtud de las presentes reformas, se denomina, penaliza o agrava de forma diversa, siempre y cuando las conductas y los hechos respondan a la descripción que ahora se establecen, se estará a lo siguiente:
 
 I. En los casos de hechos que constituyan alguno de los delitos reformados por el presente Decreto, cuando se tenga conocimiento de los mismos, el Ministerio Público iniciará la investigación de conformidad con la traslación del tipo que resulte;
 
@@ -5770,426 +5756,278 @@ V. La autoridad ejecutora al aplicar alguna modalidad de beneficio para el sente
 
 Las personas sentenciadas continuarán cumpliendo la pena de conformidad con lo establecido en la legislación vigente en el momento en que la misma haya quedado firme.
 
-**Artículo DÉCIMO PRIMERO.**
-
-Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
+ARTÍCULO DÉCIMO PRIMERO. Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
 
 P.O. 30 DE AGOSTO DE 2018.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO No. 154.- POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA Y LA LEY MUNICIPAL DEL ESTADO DE TLAXCALA”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto iniciará su vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto iniciará su vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo SEGUNDO.**
-
-Se derogan las disposiciones que se opongan al contenido de este Decreto.
+ARTÍCULO SEGUNDO. Se derogan las disposiciones que se opongan al contenido de este Decreto.
 
 P.O. 24 DE DICIEMBRE DE 2019.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NO. 187.- POR EL QUE SE ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO DE TLAXCALA; Y DE LA LEY QUE GARANTIZA EL ACCESO A LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA EN EL ESTADO DE TLAXCALA”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
+ARTÍCULO SEGUNDO. Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
 
 P.O. 27 DE ABRIL DE 2020.
 
 *[N. DE E. DECRETO NO. 204.- POR EL QUE SE REFORMAN EL ARTÍCULO 186 Y EL PRIMER PÁRRAFO DEL ARTÍCULO 375, SE ADICIONA UN TERCER PÁRRAFO AL ARTÍCULO 375; TODOS DE CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas aquellas disposiciones que se opongan al contenido de este Decreto.
+ARTÍCULO SEGUNDO. Se derogan todas aquellas disposiciones que se opongan al contenido de este Decreto.
 
 P.O. 17 DE AGOSTO DE 2020.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO No. 209.- SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY QUE GARANTIZA EL ACCESO A LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA, DE LA LEY DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES, SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE MEDIOS DE IMPUGNACIÓN EN MATERIA ELECTORAL, SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE PARTIDOS POLÍTICOS, DEL CÓDIGO PENAL, DE LA LEY ORGÁNICA DE LA INSTITUCIÓN DEL MINISTERIO PÚBLICO Y DE LA LEY ORGÁNICA DEL TRIBUNAL ELECTORAL, TODAS DEL ESTADO DE TLAXCALA”.]*
+[N. DE E. TRANSITORIOS DEL “DECRETO No. 209.- SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY QUE GARANTIZA EL ACCESO A LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA, DE LA LEY DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES, SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE MEDIOS DE IMPUGNACIÓN EN MATERIA ELECTORAL, SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE PARTIDOS POLÍTICOS, DEL CÓDIGO PENAL, DE LA LEY ORGÁNICA DE LA INSTITUCIÓN DEL MINISTERIO PÚBLICO Y DE LA LEY ORGÁNICA DEL TRIBUNAL ELECTORAL, TODAS DEL ESTADO DE TLAXCALA”.]
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
-
-**Artículo SEGUNDO.**
-
-Se derogan las disposiciones que se opongan al contenido de este Decreto.
+ARTÍCULO SEGUNDO. Se derogan las disposiciones que se opongan al contenido de este Decreto.
 
 P.O. 25 DE AGOSTO DE 2020.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NO. 212.- SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO DE TLAXCALA".]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+ARTÍCULO SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 P.O. 10 DE MAYO DE 2021.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 331.- SE ADICIONAN UN PÁRRAFO CUARTO AL ARTÍCULO 116, EL CAPÍTULO VI DENOMINADO "VIOLACIÓN A LA IDENTIDAD SEXUAL", CON SU RESPECTIVO ARTÍCULO 295 TER, Y EL CAPÍTULO VII DENOMINADO "PEDERASTIA", CON SU RESPECTIVO ARTÍCULO 295 QUÁTER, AMBOS AL TÍTULO NOVENO "DELITOS CONTRA LA LIBERTAD Y LA SEGURIDAD SEXUAL Y EL NORMAL DESARROLLO PSICOSEXUAL'', TODOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA”.]*
+[N. DE E. TRANSITORIOS DEL “DECRETO NO. 331.- SE ADICIONAN UN PÁRRAFO CUARTO AL ARTÍCULO 116, EL CAPÍTULO VI DENOMINADO "VIOLACIÓN A LA IDENTIDAD SEXUAL", CON SU RESPECTIVO ARTÍCULO 295 TER, Y EL CAPÍTULO VII DENOMINADO "PEDERASTIA", CON SU RESPECTIVO ARTÍCULO 295 QUÁTER, AMBOS AL TÍTULO NOVENO "DELITOS CONTRA LA LIBERTAD Y LA SEGURIDAD SEXUAL Y EL NORMAL DESARROLLO PSICOSEXUAL'', TODOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA”.]
 
-**Transitorio Primero.**
+Primero. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
-
-**Transitorio Segundo.**
-
-Quedan derogadas todas las normas que se opongan al presente Decreto.
+Segundo. Quedan derogadas todas las normas que se opongan al presente Decreto.
 
 P.O. 13 DE SEPTIEMBRE DE 2021.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NO. 354.- SE REFORMA EL PÁRRAFO PRIMERO DEL ARTÍCULO 239, Y SE ADICIONA LA FRACCIÓN XI AL ARTÍCULO 239, DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA”.]*
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo Segundo.**
-
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Artículo Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 P.O. 10 DE OCTUBRE DE 2022.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NO. 116.- POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
+ARTÍCULO SEGUNDO. Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
 
 P.O. 26 DE OCTUBRE DE 2022.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NO. 120.- SE REFORMAN LAS FRACCIONES V Y VI, Y SE ADICIONAN LAS FRACCIONES VII, VIII Y IX AL ARTÍCULO 292 DEL CÓDIGO PENAL PARA EL ESTADO DE TLAXCALA”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
+ARTÍCULO SEGUNDO. Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
 
 P.O. 22 DE DICIEMBRE DE 2022.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NO. 161.- SE REFORMAN, ADICIONA Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO DE TLAXCALA".]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
+ARTÍCULO SEGUNDO. Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
 
 P.O. 30 DE DICIEMBRE DE 2022.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NO. 160.- SE ADICIONAN UN TÍTULO VIGÉSIMO OCTAVO, DENOMINADO "DE LOS DELITOS COMETIDOS EN CONTRA DE LOS ANIMALES", CON UN CAPÍTULO ÚNICO, LLAMADO "DE LOS DELITOS CONTRA LA VIDA, LA INTEGRIDAD Y LA DIGNIDAD DE LOS ANIMALES", INTEGRADO POR LOS ARTÍCULOS 435, 436, 437, 438, 439, 440, 441 Y 442, AL LIBRO SEGUNDO DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
 
-El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
+ARTÍCULO SEGUNDO. Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
 
 P.O. 24 DE FEBRERO DE 2023.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NO. 209.- SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE ATENCIÓN Y PROTECCIÓN A VÍCTIMAS Y OFENDIDOS DEL DELITO PARA EL ESTADO DE TLAXCALA”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
+ARTÍCULO SEGUNDO. Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
 
 P.O. 2 DE MARZO DE 2023.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NO. 210.- SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA".]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
+ARTÍCULO SEGUNDO. Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
 
 P.O. 4 DE ABRIL DE 2023.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO No. 214.- SE DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL DEL ESTADO".]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
+ARTÍCULO SEGUNDO. Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
 
 P.O. 26 DE ABRIL DE 2023.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NO. 218.- SE REFORMAN, DEROGAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL, DE LA LEY QUE GARANTIZA EL ACCESO A LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA, DE LA LEY DE ATENCIÓN Y PROTECCIÓN A VÍCTIMAS Y OFENDIDOS DEL DELITO, DE LA LEY DE JUSTICIA PARA ADOLESCENTES Y DE LA LEY DE LOS DERECHOS DE LAS NIÑAS, NIÑOS Y ADOLESCENTES DEL ESTADO DE TLAXCALA”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas las disposiciones legales que se opongan al contenido del presente Decreto.
+ARTÍCULO SEGUNDO. Se derogan todas las disposiciones legales que se opongan al contenido del presente Decreto.
 
 P.O. 26 DE ABRIL DE 2023.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NO. 219.- SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL Y DE LA LEY QUE GARANTIZA EL ACCESO A LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA EN EL ESTADO DE TLAXCALA".]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas las disposiciones legales que se opongan al contenido del presente Decreto.
+ARTÍCULO SEGUNDO. Se derogan todas las disposiciones legales que se opongan al contenido del presente Decreto.
 
 P.O. 3 DE MAYO DE 2023.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO No. 221.- SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO CIVIL Y DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
+ARTÍCULO SEGUNDO. En un plazo de ciento veinte días naturales, el Tribunal Superior de Justicia del Estado, realizará las adecuaciones respectivas en su Reglamento en lo conducente a la sistematización del Padrón de Agresores Familiares, que refiere el presente decreto.
 
-**Artículo SEGUNDO.**
-
-En un plazo de ciento veinte días naturales, el Tribunal Superior de Justicia del Estado, realizará las adecuaciones respectivas en su Reglamento en lo conducente a la sistematización del Padrón de Agresores Familiares, que refiere el presente decreto.
-
-**Artículo TERCERO.**
-
-Se derogan todas las disposiciones legales que se opongan al contenido que refiere el presente Decreto.
+ARTÍCULO TERCERO. Se derogan todas las disposiciones legales que se opongan al contenido que refiere el presente Decreto.
 
 P.O. 16 DE NOVIEMBRE DE 2023.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NO. 249.- SE REFORMA EL ARTÍCULO 223, Y SE ADICIONA UN PÁRRAFO SEGUNDO AL ARTÍCULO 220, AMBOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA".]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
-
-**Artículo SEGUNDO.**
-
-Se derogan las disposiciones que se opongan al contenido de este Decreto.
+ARTÍCULO SEGUNDO. Se derogan las disposiciones que se opongan al contenido de este Decreto.
 
 P.O. 23 DE FEBRERO DE 2024.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NO. 326.- SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO CIVIL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA, Y DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto iniciará su vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
 
-El presente Decreto iniciará su vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
-
-**Artículo SEGUNDO.**
-
-Se derogan las disposiciones que se opongan al presente Decreto.
+ARTÍCULO SEGUNDO. Se derogan las disposiciones que se opongan al presente Decreto.
 
 P.O. 21 DE MAYO DE 2024.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NO. 324.- SE REFORMAN Y ADICIONA DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA Y DE LA LEY DE LOS DERECHOS DE LAS NIÑAS, NIÑOS Y ADOLESCENTES DEL ESTADO DE TLAXCALA”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
+ARTÍCULO SEGUNDO. Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
 
 P.O. 13 DE DICIEMBRE DE 2024.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NO. 111.- SE REFORMA LA FRACCIÓN I DEL PÁRRAFO PRIMERO DEL ARTÍCULO 164, EL PÁRRAFO PRIMERO Y LA FRACCIÓN I DEL ARTÍCULO 173 Y SE DEROGA LA FRACCIÓN II DEL PÁRRAFO PRIMERO DEL ARTÍCULO 164, TODOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA".]*
+*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 111.- SE REFORMAN LA FRACCIÓN I DEL PÁRRAFO PRIMERO DEL ARTÍCULO 164, EL PÁRRAFO PRIMERO Y LA FRACCIÓN I DEL ARTÍCULO 173, Y SE DEROGA LA FRACCIÓN II DEL PÁRRAFO PRIMERO DEL ARTÍCULO 164, TODOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA”]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
+ARTÍCULO SEGUNDO. Los delitos cometidos con anterioridad a la publicación del presente Decreto serán sancionados conforme a lo establecido en el momento de cometerse, observando el principio de irretroactividad de la Ley.
 
-**Artículo SEGUNDO.**
-
-Los delitos cometidos con anterioridad a la publicación del presente Decreto serán sancionados conforme a lo establecido en el momento de cometerse, observando el principio de irretroactividad de la Ley.
-
-**Artículo TERCERO.**
-
-Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
+ARTÍCULO TERCERO. Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
 
 P.O. 19 DE MARZO DE 2025.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 135.- SE REFORMA LA DENOMINACIÓN DEL CAPÍTULO II INTITULADO "ROBO DE GANADO", PARA QUEDAR COMO "ROBO DE GANADO, DE MAGUEY Y PRODUCTOS AGRÍCOLAS" DEL TÍTULO DÉCIMO QUINTO DEL LIBRO SEGUNDO Y SE ADICIONAN UNA FRACCIÓN VII BIS AL ARTÍCULO 111 BIS Y UN ARTÍCULO 334 BIS, TODOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA”.]*
+*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 135.- SE REFORMA LA DENOMINACIÓN DEL CAPÍTULO II INTITULADO “ROBO DE GANADO”, PARA QUEDAR COMO “ROBO DE GANADO, DE MAGUEY Y PRODUCTOS AGRÍCOLAS” DEL TÍTULO DÉCIMO QUINTO DEL LIBRO SEGUNDO, SE ADICIONAN UNA FRACCIÓN VII BIS AL ARTÍCULO 111 BIS Y UN ARTÍCULO 334 BIS, TODOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA”]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
+ARTÍCULO SEGUNDO. Se derogan todas aquellas disposiciones que se oponga al contenido del presente Decreto
 
-**Artículo SEGUNDO.**
+P.O. 07 DE ABRIL DE 2025.
 
-Se derogan todas aquellas disposiciones que se oponga al contenido del presente Decreto
+*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 143.- SE ADICIONAN LOS ARTÍCULOS 270 BIS, 270 TER Y 283 TER 1, TODOS AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA”]*
 
-P.O. 7 DE ABRIL DE 2025.
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 144.- SE ADICIONA EL ARTÍCULO 360 BIS AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA”.]*
+ARTÍCULO SEGUNDO. Los procedimientos penales que se hayan iniciado antes de la entrada en vigor del presente Decreto deberán concluirse aplicando la legislación penal vigente en el momento de la comisión del delito.
 
-**Artículo PRIMERO.**
+ARTÍCULO TERCERO. Se derogan todas aquellas disposiciones que se opongan al contenido de este Decreto.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
+P.O. 07 DE ABRIL DE 2025.
 
-**Artículo SEGUNDO.**
+*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 144.- SE ADICIONA EL ARTÍCULO 360 BIS AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA”]*
 
-Se derogan todas aquellas disposiciones que se opongan al contenido del presente este Decreto.
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
 
-P.O. 7 DE ABRIL DE 2025.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO 143.- POR EL QUE SE ADICIONAN LOS ARTÍCULOS 270 BIS, 270 TER Y 283 TER 1, TODOS AL CÓDIGO PENAL”.]*
-
-**Artículo PRIMERO.**
-
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
-
-**Artículo SEGUNDO.**
-
-Los procedimientos penales que se hayan iniciado antes de la entrada en vigor del presente Decreto deberán concluirse aplicando la legislación penal vigente en el momento de la comisión del delito.
-
-**Artículo TERCERO.**
-
-Se derogan todas aquellas disposiciones que se opongan al contenido de este Decreto.
+ARTÍCULO SEGUNDO. Se derogan todas aquellas disposiciones que se opongan al contenido del presente este Decreto.
 
 P.O. 30 DE ABRIL DE 2025.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 136.- SE REFORMA, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DEL NOTARIADO Y DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA”.]*
+*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 136.- SE ADICIONAN LOS ARTÍCULOS 171 BIS Y 405 BIS AMBOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA”]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
+ARTÍCULO SEGUNDO. Hasta en tanto se declare la aplicación del Código Nacional de Procedimientos Civiles y Familiares, será aplicable el Código de Procedimientos Civiles para el Estado Libre y Soberano de Tlaxcala, en lo que respecta al Artículo Primero del presente Decreto
 
-**Artículo SEGUNDO.**
-
-Hasta en tanto se declare la aplicación del Código Nacional de Procedimientos Civiles y Familiares, será aplicable el Código de Procedimientos Civiles para el Estado Libre y Soberano de Tlaxcala, en lo que respecta al Artículo Primero del presente Decreto
-
-**Artículo TERCERO.**
-
-Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
+ARTÍCULO TERCERO. Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
 
 P.O. 12 DE MAYO DE 2025.
 
-*[N. DE E. TRANSITORIOS DEL “ACUERDO 146.- SE REFORMA LA FRACCIÓN I DEL ARTÍCULO 289 Y EL ARTÍCULO 293, AMBOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO”.]*
+*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 146.- SE REFORMAN LA FRACCIÓN I DEL ARTÍCULO 289 Y EL ARTÍCULO 293, AMBOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA”]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
+ARTÍCULO SEGUNDO. Los procedimientos penales que se hayan iniciado antes de la entrada en vigor del presente Decreto, deberán concluirse aplicando la legislación penal vigente en el momento de la comisión del delito.
 
-**Artículo SEGUNDO.**
+ARTÍCULO TERCERO. Se derogan todas aquellas disposiciones que se opongan al contenido
 
-Los procedimientos penales que se hayan iniciado antes de la entrada en vigor del presente Decreto, deberán concluirse aplicando la legislación penal vigente en el momento de la comisión del delito.
-
-**Artículo TERCERO.**
-
-Se derogan todas aquellas disposiciones que se opongan al contenido de este Decreto.
+de este Decreto.
 
 P.O. 17 DE OCTUBRE DE 2025.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO No. 170.- SE ADICIONAN LOS ARTÍCULOS 216 BIS, 231 TER Y 237 QUATER, TODOS AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA”.]*
+*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 170.- SE ADICIONAN LOS ARTÍCULOS 216 BIS, 231 TER Y 237 QUATER, TODOS AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA”]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
+ARTÍCULO SEGUNDO. Los procedimientos penales que se hayan iniciado antes de la entrada en vigor del presente Decreto, deberán concluirse aplicando la legislación penal vigente en el momento de la comisión del delito.
 
-**Artículo SEGUNDO.**
-
-Los procedimientos penales que se hayan iniciado antes de la entrada en vigor del presente Decreto, deberán concluirse aplicando la legislación penal vigente en el momento de la comisión del delito.
-
-**Artículo TERCERO.**
-
-Se derogan todas aquellas disposiciones que se opongan al contenido de este Decreto.
+ARTÍCULO TERCERO. Se derogan todas aquellas disposiciones que se opongan al contenido de este Decreto.
 
 P.O. 18 DE DICIEMBRE DE 2025.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NO. 252.- SE REFORMA, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA Y LA LEY ORGÁNICA DE LA FGJE".]*
+*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 252.- SE REFORMA LA FRACCIÓN XVI DEL ARTÍCULO 434; SE ADICIONA EL ARTÍCULO 283 TER 2, Y SE DEROGAN EL ARTÍCULO 260, EL CAPÍTULO VI DENOMINADO “EXTORSIÓN” DEL TÍTULO SÉPTIMO, LIBRO SEGUNDO, Y LOS ARTÍCULOS 268, 269, 270, 270 BIS Y 270 TER, TODOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA”]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decretoentrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
+ARTÍCULO SEGUNDO. Dentro de los noventa días hábiles siguientes a la entrada en vigor del presente Decreto, la titular de la Fiscalía General de Justicia del Estado, deberá crear la Unidad Especializada de Atención a los Delitos de Extorsión adscrita a la Fiscalía General de Justicia del Estado de Tlaxcala.
 
-**Artículo SEGUNDO.**
+ARTÍCULO TERCERO. Dentro de los noventa días hábiles siguientes a la entrada en vigor del presente Decreto, la titular de la Fiscalía General de Justicia del Estado, deberá expedir las adecuaciones necesarias a su Reglamento Interno para la operación y funcionamiento de la Unidad Especializada de Atención a los Delitos de Extorsión.
 
-Dentro de los noventa días hábiles siguientes a la entrada en vigor del presente Decreto, la titular de la Fiscalía General de Justicia del Estado, deberá crear la Unidad Especializada de Atención a los Delitos de Extorsión adscrita a la Fiscalía General de Justicia del Estado de Tlaxcala.
+ARTÍCULO CUARTO. Hasta en tanto entra en funciones la Unidad Especializada de Atención a los Delitos de Extorsión, la atención de los delitos previstos en la Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, se realizará a través de la Fiscalía Especializada en el Combate al Secuestro.
 
-**Artículo TERCERO.**
-
-Dentro de los noventa días hábiles siguientes a la entrada en vigor del presente Decreto, la titular de la Fiscalía General de Justicia del Estado, deberá expedir las adecuaciones necesarias a su Reglamento Interno para la operación y funcionamiento de la Unidad Especializada de Atención a los Delitos de Extorsión.
-
-**Artículo CUARTO.**
-
-Hasta en tanto entra en funciones la Unidad Especializada de Atención a los Delitos de Extorsión, la atención de los delitos previstos en la Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, se realizará a través de la Fiscalía Especializada en el Combate al Secuestro.
-
-**Artículo QUINTO.**
-
-Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
+ARTÍCULO QUINTO. Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
 
 P.O. 27 DE MARZO DE 2026.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 265.- SEREFORMAELARTÍCULO 295BIS DEL CÓDIGO PENAL PARAEL ESTADO LIBRE Y SOBERANO DE TLAXCALA”.]*
+*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 265.- SE REFORMA EL ARTÍCULO 295 BIS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA“]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
+ARTÍCULO SEGUNDO. Los procedimientos penales que se hayan iniciado antes de la entrada en vigor del presente Decreto, deberán concluirse aplicando la legislación penal vigente en el momento de la comisión del delito.
 
-**Artículo SEGUNDO.**
-
-Los procedimientos penales que se hayan iniciado antes de la entrada en vigor del presente Decreto, deberán concluirse aplicando la legislación penal vigente en el momento de la comisión del delito.
-
-**Artículo TERCERO.**
-
-Se derogan todas aquellas disposiciones que se opongan al contenido de este Decreto.
+ARTÍCULO TERCERO. Se derogan todas aquellas disposiciones que se opongan al contenido de este Decreto.
 
 P.O. 12 DE MAYO DE 2026.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO No. 269.- SE REFORMAN LOS ARTÍCULOS 290, 291 Y 292, DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA".]*
+*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 269.- SE REFORMAN LOS ARTÍCULOS 290, 291 Y 292, TODOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA”]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
+ARTÍCULO SEGUNDO. Los procedimientos penales que se hayan iniciado antes de la entrada en vigor del presente Decreto, deberán concluirse aplicando la legislación penal vigente en el momento de la comisión del delito, o en su caso aplicando en todo momento la ley penal que resulte más favorable al imputado.
 
-**Artículo SEGUNDO.**
+ARTÍCULO TERCERO. En cumplimiento con la agenda de homologación nacional, la Fiscalía General de Justicia del Estado deberá adecuar la normatividad interna y de procedimientos en un plazo no mayor a sesenta días naturales a partir de la entrada en vigor del presente Decreto, para garantizar la aplicación inmediata de la persecución de oficio del delito previsto en el artículo 290 del Código Penal para el Estado Libre y Soberano de Tlaxcala.
 
-Los procedimientos penales que se hayan iniciado antes de la entrada en vigor del presente Decreto, deberán concluirse aplicando la legislación penal vigente en el momento de la comisión del delito, o en su caso aplicando en todo momento la ley penal que resulte más favorable al imputado.
+ARTÍCULO CUARTO. Se derogan todas aquellas disposiciones que se opongan al contenido de este Decreto.
 
-**Artículo TERCERO.**
+P.O. 05 DE JUNIO DE 2026.
 
-En cumplimiento con la agenda de homologación nacional, la Fiscalía General de Justicia del Estado deberá adecuar la normatividad interna y de procedimientos en un plazo no mayor a sesenta días naturales a partir de la entrada en vigor del presente Decreto, para garantizar la aplicación inmediata de la persecución de oficio del delito previsto en el artículo 290 del Código Penal para el Estado Libre y Soberano de Tlaxcala.
+*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 281.- SE REFORMA EL PÁRRAFO PRIMERO DEL ARTÍCULO 375 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA”]*
 
-**Artículo CUARTO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
 
-Se derogan todas aquellas disposiciones que se opongan al contenido de este Decreto.
-
-P.O. 5 DE JUNIO DE 2026.
-
-*[N. DE E. TRANSITORIOS DEL "DECRETO NO. 281.- SE REFORMA EL PÁRRAFO PRIMERO DEL ARTÍCULO 375 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA".]*
-
-**Artículo PRIMERO.**
-
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas aquellas disposiciones que se opongan al contenido de este Decreto.
+ARTÍCULO SEGUNDO. Se derogan todas aquellas disposiciones que se opongan al contenido de este Decreto.

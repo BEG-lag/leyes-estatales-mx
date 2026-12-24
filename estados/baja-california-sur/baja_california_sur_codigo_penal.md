@@ -7,18 +7,18 @@ jurisdiction: Baja California Sur
 published: '2014-11-30'
 last_reform: '2026-10-28'
 articles: 440
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=103894&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-11-18'
+source: https://www.cbcs.gob.mx/LEYES-BCS/CPenalBCS.doc
+publisher: H. Congreso del Estado de Baja California Sur
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Código Penal para el Estado Libre y Soberano de Baja California Sur
 
-## Libro PRIMERO · PARTE GENERAL
+## LIBRO PRIMERO · PARTE GENERAL
 
-### Título PRIMERO · DE LOS DERECHOS HUMANOS Y LAS GARANTÍAS PENALES
+### TÍTULO PRIMERO · DE LOS DERECHOS HUMANOS Y LAS GARANTÍAS PENALES
 
 ###### Artículo 1.
 
@@ -40,11 +40,9 @@ Principio de bien jurídico. Únicamente puede ser constitutiva de delito la acc
 
 ###### Artículo 5.
 
-Principios de culpabilidad, proporcionalidad y presunción de inocencia.
+Principios de culpabilidad, proporcionalidad y presunción de inocencia. No podrá imponerse pena alguna, ni declararse penalmente responsable a una persona, si la acción u omisión no han sido realizadas culpablemente. La medida de la pena estará en relación directa con el grado de culpabilidad de la persona respecto del hecho cometido, así como de la gravedad de éste. En ningún caso podrá imponerse pena alguna que sea mayor al grado de culpabilidad.
 
-No podrá imponerse pena alguna, ni declararse penalmente responsable a una persona, si la acción u omisión no han sido realizadas culpablemente. La medida de la pena estará en relación directa con el grado de culpabilidad de la persona respecto del hecho cometido, así como de la gravedad de éste. En ningún caso podrá imponerse pena alguna que sea mayor al grado de culpabilidad.
-
-Igualmente se requerirá la acreditación de la culpabilidad de la persona para la aplicación de una medida de seguridad, sí ésta se impone accesoriamente a la pena y su duración estará en relación directa con el grado de culpabilidad. Para la imposición de cualquiera de las restantes consecuencias jurídicas será necesaria la existencia, al menos, de un hecho típico y antijurídico, siempre que de acuerdo con las circunstancias personales del sujeto activo, hubiera merecimiento, necesidad racional e idoneidad de su aplicación en atención a los fines de prevención especial del delito y de reinserción social que con aquéllas pudieran alcanzarse.
+Igualmente se requerirá la acreditación de la culpabilidad de la persona para la aplicación de una medida de seguridad, si ésta se impone accesoriamente a la pena y su duración estará en relación directa con el grado de culpabilidad. Para la imposición de cualquiera de las restantes consecuencias jurídicas será necesaria la existencia, al menos, de un hecho típico y antijurídico, siempre que de acuerdo con las circunstancias personales del sujeto activo, hubiera merecimiento, necesidad racional e idoneidad de su aplicación en atención a los fines de prevención especial del delito y de reinserción social que con aquéllas pudieran alcanzarse.
 
 Todo imputado será tenido como inocente mientras no se pruebe que se cometió el delito que se le imputa y que él lo perpetró o participó en su comisión.
 
@@ -70,9 +68,9 @@ Toda determinación deberá fundamentarse en el hecho cometido y en el grado de 
 
 Principio de dignidad de la persona humana. Queda prohibido todo acto u omisión, en cualquier fase del procedimiento y del proceso, que vulnere la dignidad humana de la víctima u ofendido, o la dignidad humana de la persona imputada. La infracción a este principio será sancionada con arreglo al ordenamiento jurídico aplicable.
 
-### Título SEGUNDO · LA LEY PENAL
+### TÍTULO SEGUNDO · LA LEY PENAL
 
-#### Capítulo I · APLICACIÓN ESPACIAL DE LA LEY
+#### CAPÍTULO I · APLICACIÓN ESPACIAL DE LA LEY
 
 ###### Artículo 11.
 
@@ -88,7 +86,7 @@ I. Produzcan efectos dentro del territorio del Estado de Baja California Sur; o
 
 II. Sean permanentes o continuados y se sigan cometiendo en el territorio del Estado de Baja California Sur.
 
-#### Capítulo II · APLICACIÓN TEMPORAL DE LA LEY
+#### CAPÍTULO II · APLICACIÓN TEMPORAL DE LA LEY
 
 ###### Artículo 13.
 
@@ -108,7 +106,7 @@ En caso de cambiarse la naturaleza de la sanción, se sustituirá en lo posible,
 
 Momento y lugar del delito. Para determinar la competencia territorial y temporal de la aplicación de la ley penal se estará al momento y lugar de realización del delito.
 
-#### Capítulo III · APLICACIÓN PERSONAL DE LA LEY
+#### CAPÍTULO III · APLICACIÓN PERSONAL DE LA LEY
 
 ###### Artículo 16.
 
@@ -116,7 +114,7 @@ Principios de igualdad y edad penal. Las penas y medidas de seguridad contemplad
 
 A las personas menores de dieciocho años de edad que realicen una conducta activa u omisiva prevista en algún tipo penal, se les aplicarán las disposiciones contenidas en las leyes correspondientes, por los órganos especializados destinados a ello y según las normas de procedimiento que las mismas establezcan.
 
-#### Capítulo IV · CONCURSO APARENTE DE NORMAS
+#### CAPÍTULO IV · CONCURSO APARENTE DE NORMAS
 
 ###### Artículo 17.
 
@@ -128,7 +126,7 @@ II. La de mayor protección al bien jurídico absorberá a la de menor alcance; 
 
 III. La principal excluirá a la subsidiaria.
 
-#### Capítulo V · ACERCA DE LAS LEYES ESPECIALES
+#### CAPÍTULO V · ACERCA DE LAS LEYES ESPECIALES
 
 ###### Artículo 18.
 
@@ -136,9 +134,9 @@ Aplicación subsidiaria del Código Penal. Cuando se cometa un delito no previst
 
 Cuando se realice una conducta tipificada penalmente por otra ley y que deban aplicar los tribunales del Estado, será ésa la que se aplique, observándose, en su caso, las disposiciones generales de este Código en lo no previsto por aquélla.
 
-### Título TERCERO · EL DELITO
+### TÍTULO TERCERO · EL DELITO
 
-#### Capítulo I · FORMAS DE COMISIÓN E IMPUTACIÓN SUBJETIVA
+#### CAPÍTULO I · FORMAS DE COMISIÓN E IMPUTACIÓN SUBJETIVA
 
 ###### Artículo 19.
 
@@ -186,7 +184,7 @@ II. Culpa. Actúa culposamente quien produce el resultado típico, que no previ�
 
 Principio de incriminación cerrada para la punibilidad de los delitos culposos. Las acciones y omisiones culposas sólo serán punibles en los casos expresamente determinados por la ley.
 
-#### Capítulo II · FORMAS DE TENTATIVA
+#### CAPÍTULO II · FORMAS DE TENTATIVA
 
 ###### Artículo 24.
 
@@ -200,13 +198,13 @@ II. Tentativa inacabada. Existe tentativa inacabada cuando la resolución de com
 
 Desistimiento y arrepentimiento en la tentativa.
 
-I. Desistimiento. Si el sujeto activo desiste espontáneamente de la ejecución ya iniciado del (sic) delito, no se le impondrá consecuencia jurídica alguna, ni pena ni medida de seguridad, por lo que a éste se refiere.
+I. Desistimiento. Si el sujeto activo desiste espontáneamente de la ejecución ya iniciado del delito, no se le impondrá consecuencia jurídica alguna, ni pena ni medida de seguridad, por lo que a éste se refiere.
 
 II. Arrepentimiento. Si el sujeto activo impide la consumación del delito, no se le aplicará consecuencia jurídica alguna, ni pena ni medida de seguridad, por lo que a éste se refiere.
 
 Lo anterior sin perjuicio de aplicar la consecuencia jurídica que corresponda a los actos ejecutados u omitidos que constituyan por sí mismos delitos.
 
-#### Capítulo III · AUTORÍA Y PARTICIPACIÓN
+#### CAPÍTULO III · AUTORÍA Y PARTICIPACIÓN
 
 ###### Artículo 26.
 
@@ -254,9 +252,9 @@ Autoría indeterminada. Cuando varias personas intervengan en la comisión de un
 
 ###### Artículo 29.
 
-De las personas jurídicas. Cuando un miembro o representante de una persona jurídica, con excepción de las instituciones públicas del Estado, cometa algún delito con los medios que para tal objeto la misma persona jurídica le proporcione, de modo que resulte cometido a nombre, bajo el amparo o en beneficio de ésta, el juez impondrá en la sentencia, previo juicio correspondiente y con la intervención del representante de la persona jurídica, las consecuencias jurídicas accesorias previstas en los artículos 70 y 71 de este Código, sin perjuicio de las responsabilidad (sic) en que hubieren incurrido las personas físicas.
+De las personas jurídicas. Cuando un miembro o representante de una persona jurídica, con excepción de las instituciones públicas del Estado, cometa algún delito con los medios que para tal objeto la misma persona jurídica le proporcione, de modo que resulte cometido a nombre, bajo el amparo o en beneficio de ésta, el juez impondrá en la sentencia, previo juicio correspondiente y con la intervención del representante de la persona jurídica, las consecuencias jurídicas accesorias previstas en los artículos 70 y 71 de este Código, sin perjuicio de las responsabilidad en que hubieren incurrido las personas físicas.
 
-#### Capítulo IV · CONCURSO DE DELITOS
+#### CAPÍTULO IV · CONCURSO DE DELITOS
 
 ###### Artículo 30.
 
@@ -268,13 +266,11 @@ No existirá concurso de delitos cuando las conductas constituyan un delito cont
 
 En caso de concurso de delitos se estará a lo dispuesto en el artículo 82 de este Código.
 
-#### Capítulo V · CAUSAS DE EXCLUSIÓN DEL DELITO
+#### CAPÍTULO V · CAUSAS DE EXCLUSIÓN DEL DELITO
 
 ###### Artículo 31.
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 31 DE MAYO DE 2026*
-
-Causas de exclusión del delito. El delito se excluye cando (sic):
+Causas de exclusión del delito. El delito se excluye cuando:
 
 I. Ausencia de conducta como una causa de atipicidad. La actividad o la inactividad se realicen sin intervención de la voluntad del agente;
 
@@ -302,13 +298,11 @@ VI. Legítima defensa como causa de justificación. Se repela una agresión real
 
 Se presume que existe legítima defensa, salvo prueba en contrario, cuando se cause un daño a quien por cualquier medio trate de penetrar o penetre, sin derecho, al lugar en que habite de forma temporal o permanente el que se defiende, al de su familia o al de cualquier persona respecto de las que el agente tenga la obligación de defender, a sus dependencias o al sitio donde se encuentren bienes propios o ajenos respecto de los que exista la misma obligación. Igual presunción existirá cuando el daño se cause a un intruso al momento de sorprenderlo en alguno de los lugares antes citados en circunstancias tales que revelen la posibilidad de una agresión.
 
-*ADICIONADO, B.O. 31 DE MAYO DE 2026*
-
 También se presumirá la legítima defensa, salvo prueba en contrario, en caso de que la mujer sea víctima de violencia física, sexual o feminicida, o en el hecho haya estado en peligro de serlo y repela la agresión. En estos casos el Ministerio Publico o el órgano jurisdiccional, según corresponda, deberán actuar con perspectiva de género para determinar la procedencia de la legítima defensa. Mismo criterio se aplicará cuando una tercera persona actúe en defensa de ella.
 
-En los casos de agresiones provenientes de menores de 18 años se evitará lesionar al agresor y sólo se ejercerá la defensa necesaria ante ataques graves. La contravención a esta disposición será considerada un exceso en la legítima defensa conforme a lo dispuesto en el artículo 87 de este Código;
+*Párrafo adicionado BOGE 31-05-2026*
 
-*ADICIONADA, B.O. 31 DE MAYO DE 2026*
+En los casos de agresiones provenientes de menores de 18 años se evitará lesionar al agresor y sólo se ejercerá la defensa necesaria ante ataques graves. La contravención a esta disposición será considerada un exceso en la legítima defensa conforme a lo dispuesto en el artículo 87 de este Código;
 
 VI Bis. Legítima defensa como causa de justificación en mujeres víctimas de violencia doméstica o familiar. Es obligación de las juezas y jueces y de las magistradas y magistrados de juzgar con perspectiva de género los casos de lesiones o privación de la vida de los sujetos pasivos de estos delitos, aun en grado de tentativa, cometidos por mujeres víctimas de violencia doméstica o familiar tomando en consideración los indicios que se desprendieron de las pruebas y el contexto de violencia doméstica que padeció la quejosa, generada por el violentador, además, del contexto y circunstancias en el que se presentan la agresión y la respuesta.
 
@@ -318,13 +312,15 @@ a) Se repela una agresión. Debe considerarse que la violencia de género es, po
 
 b) La agresión sea real, actual o inminente. La violencia contra la mujer tiene un carácter continuo y cíclico; por tanto, puede acontecer en cualquier momento, más aún en el ámbito doméstico. Debe considerarse que la víctima viva con el constante temor y preocupación de que en cualquier momento sufrirá agresiones, por eso los ataques hacia su persona son un mal inminente que amerita emplear la defensa;
 
-c) En defensa de bienes jurídicos propios o ajenos. Debe considerarse que la repulsa que resulta de la agresión injusta debe ser en defensa de bienes jurídicos propios o ajenos. Es válido pues, no sólo justificar que una mujer se defienda por sí misma de su agresor, sino también que una tercera persona actúe en su defensa para repeler la agresión de la que es víctima;
+c) En la defensa de bienes jurídicos propios o ajenos. Debe considerarse que la repulsa que resulta de la agresión injusta debe ser en defensa de bienes jurídicos propios o ajenos. Es válido pues, no sólo justificar que una mujer se defienda por sí misma de su agresor, sino también que una tercera persona actúe en su defensa para repeler la agresión de la que es víctima;
 
 d) Que exista la necesidad racional y proporcional de la defensa empleada. La necesidad de la defensa debe evaluarse en orden a la situación particular de la mujer, por un lado y, por otro, al contexto generalizado de violencia. En este sentido, la necesidad de la defensa está asociada a la agresión misma, en la medida en que la defensa es necesaria, porque responde a un hecho continuado que supone ser víctima de violencia. la mujer no está obligada a soportar malos tratos.
 
 En cambio, la proporcionalidad de los medios empleados, bajo un enfoque de género, debe entenderse en un sentido amplio y no estricto. Es preciso considerar factores como las condiciones físicas del agresor (que generalmente lo favorecen), la situación de vulnerabilidad de la víctima, el constante peligro en que se encuentra, entre otros; y,
 
 e) No medie provocación dolosa, suficiente e inmediata por parte del agredido o de su defensor. Al analizarse este elemento, debe despejarse cualquier estereotipo de género, pues no en pocas ocasiones la violencia que sufren las mujeres se convierte en una situación revictimizante, cuando se considera que ella provocó que la agredieran, sea por su comportamiento, por su vestimenta, por estar sola en la noche, entre muchos otros factores.
+
+*Fracción adicionada BOGE 31-05-2026*
 
 VII. Estado de necesidad justificante. Se obre por la necesidad de salvaguardar un bien jurídico propio o ajeno, de un peligro real, actual o inminente, no ocasionado dolosamente por el agente, lesionando otro bien de menor valor que el salvaguardado, siempre que el peligro no sea evitable por otros medios y el agente no tuviere el deber jurídico de afrontarlo;
 
@@ -342,13 +338,13 @@ XI. Inexigibilidad de otra conducta como causa de inculpabilidad. En atención a
 
 Las causas de exclusión del delito se resolverán de oficio en cualquier etapa del procedimiento.
 
-*REFORMADO, B.O. 31 DE MAYO DE 2026*
-
 Si en los casos de las fracciones VI, VI BIS, VII, VIII y X de este artículo la persona se excediere, se atenderá a lo previsto en el artículo 87 de este Código.
 
-### Título CUARTO · CONSECUENCIAS JURÍDICAS DEL DELITO
+*Párrafo reformado BOGE 31-05-2026*
 
-#### Capítulo I · PENAS, MEDIDAS DE SEGURIDAD Y CONSECUENCIAS JURÍDICAS ACCESORIAS PARA LAS PERSONAS JURÍDICAS
+### TÍTULO CUARTO · CONSECUENCIAS JURÍDICAS DEL DELITO
+
+#### CAPÍTULO I · PENAS, MEDIDAS DE SEGURIDAD Y CONSECUENCIAS JURÍDICAS ACCESORIAS PARA LAS PERSONAS JURÍDICAS
 
 ###### Artículo 32.
 
@@ -388,9 +384,9 @@ III. Tratamiento de inimputables o imputables disminuidos; y
 
 IV. Tratamiento de deshabituación o desintoxicación.
 
-*ADICIONADA, B.O. 16 DE DICIEMBRE DE 2019*
-
 V. Tratamiento psicológico especializado tratándose de sujetos activos cuyas conductas se hubieran cometido con violencia.
+
+*Fracción adicionada BOGE 16-12-2019*
 
 ###### Artículo 34.
 
@@ -404,13 +400,13 @@ III. Prohibición de realizar determinadas operaciones; e
 
 IV. Intervención.
 
-#### Capítulo II · PRISIÓN
+#### CAPÍTULO II · PRISIÓN
 
 ###### Artículo 35.
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 10 DE ABRIL DE 2019*
-
 Concepto y duración. La prisión consiste en la privación de la libertad personal. Su duración no será menor de seis meses ni mayor de ochenta años.
+
+*Párrafo reformado BOGE 10-04-2019*
 
 En toda pena de prisión que se imponga se computará el tiempo de la detención.
 
@@ -418,7 +414,7 @@ Cuando un sentenciado deba cumplir más de una sanción privativa de libertad, p
 
 Los imputados sujetos a prisión preventiva los sentenciados por delitos políticos, o que pertenezcan o hayan sido miembros de alguna institución de seguridad pública, procuración de justicia o administración de justicia, serán recluidos en establecimientos o áreas diversas a las comunes.
 
-#### Capítulo III · TRATAMIENTO EN LIBERTAD DE IMPUTABLES
+#### CAPÍTULO III · TRATAMIENTO EN LIBERTAD DE IMPUTABLES
 
 ###### Artículo 36.
 
@@ -426,7 +422,7 @@ Concepto y duración. El tratamiento en libertad de imputables consiste en la ap
 
 Esta consecuencia jurídica podrá imponerse como pena autónoma o sustitutiva de la prisión, sin que su duración pueda exceder de la correspondiente a la pena de prisión sustituida.
 
-#### Capítulo IV · SEMILIBERTAD
+#### CAPÍTULO IV · SEMILIBERTAD
 
 ###### Artículo 37.
 
@@ -442,7 +438,7 @@ IV. Libertad nocturna con reclusión diurna.
 
 La semilibertad podrá imponerse como pena autónoma o como sustitutiva de la prisión. En este último caso, la duración no podrá exceder de la que corresponda a la pena de prisión sustituida.
 
-#### Capítulo V · TRABAJO A FAVOR DE LA VÍCTIMA O DE LA COMUNIDAD
+#### CAPÍTULO V · TRABAJO A FAVOR DE LA VÍCTIMA O DE LA COMUNIDAD
 
 ###### Artículo 38.
 
@@ -466,7 +462,7 @@ IV. Ambas consecuencias jurídicas podrán imponerse como pena autónoma o susti
 
 V. Cada día de prisión o cada día multa será sustituido por una jornada de trabajo a favor de la víctima o de la comunidad.
 
-#### Capítulo VI · SANCIÓN PECUNIARIA
+#### CAPÍTULO VI · SANCIÓN PECUNIARIA
 
 ###### Artículo 41.
 
@@ -486,9 +482,9 @@ I. Los mínimos y máximos de la multa atenderán a cada delito en particular, l
 
 II. El día multa equivale a la percepción neta diaria del imputado en el momento de cometer el delito;
 
-*REFORMADA, B.O. 31 DE OCTUBRE DE 2016*
-
 III. El límite inferior del día multa será equivalente al valor diario de la Unidad de Medida y Actualización al momento de cometerse el delito;
+
+*Fracción reformada BOGE 31-10-2016*
 
 IV. Para determinar el día multa se tomará en cuenta:
 
@@ -518,7 +514,7 @@ Reparación del daño. La reparación del daño comprende, según la naturaleza 
 
 I. El restablecimiento de las cosas al estado en que se encontraban antes de cometer el delito;
 
-II. La restitución de la cosa obtenida por el delito, incluyendo sus frutos y accesorios y, si no fuese posible, el pago de su valor actualizado que se determinará por el juez o Tribunal al momento que emita la resolución, atendiendo a las pruebas aportadas para demostrar su cuantía el cual se actualizará por el transcurso del tiempo y con motivo de los cambios de precios en el país, para lo cual se aplicará el factor de actualización a las cantidades que se deban actualizar. Si se trata de bienes fungibles, el juzgador podrá condenar a la entrega de un objeto igual al que fuese materia del delito;
+II. La restitución de la cosa obtenida por el delito, incluyendo sus frutos y accesorios y, si no fuese posible, el pago de su valor actualizado que se determinará por el juez o Tribunal al momento que emita la resolución, atendiendo a las pruebas aportadas para demostrar su cuantía, el cual se actualizará por el transcurso del tiempo y con motivo de los cambios de precios en el país, para lo cual se aplicará el factor de actualización a las cantidades que se deban actualizar. Si se trata de bienes fungibles, el juzgador podrá condenar a la entrega de un objeto igual al que fuese materia del delito;
 
 III. La reparación del daño sufrido en la integridad física de la víctima;
 
@@ -580,7 +576,9 @@ Cuando sean varios los ofendidos y no resulte posible satisfacer los derechos de
 
 Sanción económica. En los delitos cometidos por servidores públicos, la sanción económica consistirá en la aplicación de hasta tres tantos del lucro obtenido y de los daños y perjuicios causados.
 
-#### Capítulo VII · DECOMISO DE INSTRUMENTOS, OBJETOS Y PRODUCTOS DEL DELITO
+#### CAPÍTULO VII · DECOMISO DE INSTRUMENTOS, OBJETOS
+
+Y PRODUCTOS DEL DELITO
 
 ###### Artículo 54.
 
@@ -596,7 +594,7 @@ Destino de los objetos decomisados. La autoridad competente determinará el dest
 
 Si las cosas aseguradas o decomisadas son sustancias nocivas o peligrosas, la autoridad competente ordenará de inmediato las medidas de cuidado debidas, incluida su destrucción o conservación para fines de docencia o investigación. Si se trata de material pornográfico se ordenará su inmediata destrucción.
 
-#### Capítulo VIII · SUSPENSIÓN DE DERECHOS, DESTITUCIÓN E INHABILITACIÓN PARA EL DESEMPEÑO DE CARGOS, COMISIONES O EMPLEOS
+#### CAPÍTULO VIII · SUSPENSIÓN DE DERECHOS, DESTITUCIÓN E INHABILITACIÓN PARA EL DESEMPEÑO DE CARGOS, COMISIONES O EMPLEOS
 
 ###### Artículo 56.
 
@@ -626,13 +624,13 @@ Suspensión de derechos como consecuencia de la pena de prisión. La pena de pri
 
 Destitución. La destitución se hará efectiva a partir del día en que cause ejecutoria la sentencia.
 
-#### Capítulo IX · AMONESTACIÓN
+#### CAPÍTULO IX · AMONESTACIÓN
 
 ###### Artículo 60.
 
 Amonestación. La amonestación consiste en la advertencia que el órgano jurisdiccional hace al sentenciado en Audiencia Pública, explicándole las consecuencias del delito que cometió, exhortándolo a la enmienda y previniéndole de las consecuencias en caso de cometer otro delito.
 
-#### Capítulo X · CAUCIÓN DE NO OFENDER
+#### CAPÍTULO X · CAUCIÓN DE NO OFENDER
 
 ###### Artículo 61.
 
@@ -642,13 +640,13 @@ Si desde que cause ejecutoria la sentencia que impuso la caución transcurre un 
 
 Si el sentenciado no puede otorgar la garantía, ésta será sustituida por vigilancia de la autoridad durante un lapso que no excederá de tres años.
 
-#### Capítulo XI · REMOCIÓN
+#### CAPÍTULO XI · REMOCIÓN
 
 ###### Artículo 62.
 
 Concepto, aplicación y duración. Consiste en la sustitución del órgano de administración y/o de vigilancia total o parcialmente, sustituyéndose por otro designado por el juzgador durante un periodo máximo de cinco años. Para realizar la designación, el juzgador deberá atender la propuesta que formulen los socios o asociados que no hubiesen tenido participación en el delito.
 
-#### Capítulo XII · SUPERVISIÓN DE LA AUTORIDAD
+#### CAPÍTULO XII · SUPERVISIÓN DE LA AUTORIDAD
 
 ###### Artículo 63.
 
@@ -656,7 +654,7 @@ Concepto, aplicación y duración. La supervisión de la autoridad consiste en l
 
 El Juez de Ejecución de Sanciones Penales correspondiente deberá disponer esta supervisión en los casos en que sustituya la pena de prisión por otra sanción o conceda la suspensión condicional de la ejecución de la sentencia. Su duración no deberá exceder de la correspondiente a la pena o medida de seguridad impuesta.
 
-#### Capítulo XIII · PROHIBICIÓN DE IR A UN LUGAR DETERMINADO O RESIDIR EN ÉL
+#### CAPÍTULO XIII · PROHIBICIÓN DE IR A UN LUGAR DETERMINADO O RESIDIR EN ÉL
 
 ###### Artículo 64.
 
@@ -668,7 +666,9 @@ En el caso señalado en el párrafo anterior, la medida de seguridad únicamente
 
 La persona que se vea afectada por el quebrantamiento de la medida de seguridad decretada por el Juez, podrá requerir el auxilio y colaboración de la fuerza pública, sin perjuicio de que la persona imputada pueda ser detenida en flagrancia por el delito de desobediencia de particulares.
 
-#### Capítulo XIV · TRATAMIENTO DE PERSONAS INIMPUTABLES O DE PERSONAS IMPUTABLES DISMINUIDAS
+#### CAPÍTULO XIV · TRATAMIENTO DE PERSONAS INIMPUTABLES
+
+O DE PERSONAS IMPUTABLES DISMINUIDAS
 
 ###### Artículo 65.
 
@@ -696,7 +696,7 @@ Al agente que, encontrándose en el supuesto previsto en el último párrafo de 
 
 Si la imposición de una pena privativa de libertad se considera perjudicial para el debido tratamiento del agente por mediar circunstancias patológicas, se aplicará solamente una medida de seguridad curativa.
 
-#### Capítulo XV · TRATAMIENTO DE DESHABITUACIÓN O DESINTOXICACIÓN
+#### CAPÍTULO XV · TRATAMIENTO DE DESHABITUACIÓN O DESINTOXICACIÓN
 
 ###### Artículo 69.
 
@@ -704,15 +704,19 @@ Aplicación y alcances. Cuando la persona haya sido sentenciada por un delito cu
 
 Cuando se trate de penas no privativas o restrictivas de libertad, el tratamiento no excederá de seis meses.
 
-#### Capítulo XV BIS · TRATAMIENTO PSICOLÓGICO ESPECIALIZADO TRATÁNDOSE DE AGRESORES DE VIOLENCIA
+#### CAPÍTULO XV BIS · TRATAMIENTO PSICOLÓGICO ESPECIALIZADO
 
-###### Artículo 69 BIS.
+TRATÁNDOSE DE AGRESORES DE VIOLENCIA.
 
-*ADICIONADO, B.O. 16 DE DICIEMBRE DE 2019*
+*Capítulo adicionado BOGE 16-12-2019*
+
+###### Artículo 69 Bis.
 
 Aplicación y alcances. Cuando la persona haya sido sentenciada por un delito cuya comisión obedezca al ejercicio de algún tipo de violencia, independientemente de la pena que corresponda por el delito cometido, se le sujetará a tratamiento psicológico especializado, cuya duración será la que determine el especialista correspondiente. Cuando se trate de penas no privativas o restrictivas de libertad, el tratamiento no excederá de seis meses.
 
-#### Capítulo XVI · SUSPENSIÓN, DISOLUCIÓN, PROHIBICIÓN DE REALIZAR DETERMINADAS OPERACIONES, REMOCIÓN E INTERVENCIÓN DE PERSONAS JURÍDICAS
+*Artículo adicionado BOGE 16-12-2019*
+
+#### CAPÍTULO XVI · SUSPENSIÓN, DISOLUCIÓN, PROHIBICIÓN DE REALIZAR DETERMINADAS OPERACIONES, REMOCIÓN E INTERVENCIÓN DE PERSONAS JURÍDICAS
 
 ###### Artículo 70.
 
@@ -732,9 +736,9 @@ Salvaguarda de derechos. Al imponer las consecuencias jurídicas accesorias prev
 
 Estos derechos quedan a salvo aun cuando el juzgador no tome las medidas a que se refiere el párrafo anterior.
 
-### Título QUINTO · APLICACIÓN DE PENAS Y MEDIDAS DE SEGURIDAD
+### TÍTULO QUINTO · APLICACIÓN DE PENAS Y MEDIDAS DE SEGURIDAD
 
-#### Capítulo I · REGLAS GENERALES
+#### CAPÍTULO I · REGLAS GENERALES
 
 ###### Artículo 72.
 
@@ -782,7 +786,7 @@ d) Los vínculos de parentesco, amistad o relación que guarde con la víctima u
 
 e) La edad, el nivel educativo, las costumbres, condiciones sociales y culturales del sentenciado; y
 
-f) Las demás circunstancias especiales del sentenciado, victima u ofendido siempre que resulten relevantes para la individualización de la sanción.
+f) Las demás circunstancias especiales del sentenciado, víctima u ofendido siempre que resulten relevantes para la individualización de la sanción.
 
 Cuando el sentenciado pertenezca a un grupo étnico o pueblo indígena, se tomarán en cuenta además, sus usos y costumbres;
 
@@ -808,27 +812,27 @@ c) Padezca enfermedad grave e incurable en fase terminal o precario estado salud
 
 Se exceptúa la reparación del daño y la sanción económica, por lo que no se podrá prescindir de su imposición.
 
-#### Capítulo II · PUNIBILIDAD DE LOS DELITOS CULPOSOS
+#### CAPÍTULO II · PUNIBILIDAD DE LOS DELITOS CULPOSOS
 
 ###### Artículo 78.
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 10 DE ABRIL DE 2019*
-
 Punibilidad del delito culposo. En los casos de delitos culposos, se impondrá al sujeto activo del delito desde una cuarta parte del mínimo y hasta la mitad del máximo de las sanciones aplicables al delito doloso correspondiente, con excepción de aquellos para los cuales la ley señale una pena específica. Además impondrá en su caso, la suspensión de derechos para ejercer profesión, oficio, autorización, licencia o permiso.
+
+*Párrafo reformado BOGE 10-04-2019*
 
 Siempre que al delito doloso corresponda sanción alternativa que incluya una pena no privativa de libertad, aprovechará esta situación al responsable del delito culposo.
 
-*ADICIONADO, B.O. 10 DE ABRIL DE 2019*
-
 En el caso de homicidio culposo la pena será de dos a seis años de prisión y multa de cien a quinientas veces la Unidad de Medida y Actualización.
 
-*REFORMADO, B.O. 10 DE ABRIL DE 2019*
+*Párrafo adicionado BOGE 10-04-2019*
 
 Cuando el delito se cometa en la conducción de vehículo de motor en virtud de la prestación del servicio de transporte público de pasajeros, de personal, de escolares, de turismo o de personas, las sanciones se podrán aumentar hasta en una mitad del mínimo y máximo de las sanciones correspondientes a las del delito culposo, en términos de lo establecido en los párrafos que anteceden.
 
+*Párrafo reformado BOGE 10-04-2019*
+
 ###### Artículo 79.
 
-Incriminación cerrada para la punibilidad de los delitos culposos o sistema de números clausus. Sólo se sancionarán como delitos culposos los siguientes: homicidio regulado en el artículo 128; lesiones reguladas en artículo 136; lesiones por contagio, regulado en el artículo 168, daños regulado en el artículo 252; ejercicio indebido del servicio público a que se refieren las fracciones IV y V del artículo 270 en las siguientes hipótesis: destruir, alterar o inutilizar información o documentación bajo su custodia o a la cual tenga acceso de la fracción IV, y propicie daños, pérdida o sustracción de objetos de la fracción V; evasión de presos, a que se refieren el artículo 316; suministro de medicinas nocivas o inapropiadas, contemplados en los artículos 345 y 346; ataques a las vías y a los medios de comunicación, regulados en los artículos 348, a excepción de la fracción II y 349 fracción I; delitos contra el ambiente, regulado en el artículo 367, y los demás casos señalados específicamente en el presente Código y otras disposiciones legales.
+Incriminación cerrada para la punibilidad de los delitos culposos o sistema de números clausus. Sólo se sancionarán como delitos culposos los siguientes: homicidio regulado en el artículo 128; lesiones reguladas en artículo 136; lesiones por contagio, regulado en el artículo 168; daños regulado en el artículo 252; ejercicio indebido del servicio público a que se refieren las fracciones IV y V del artículo 270 en las siguientes hipótesis: destruir, alterar o inutilizar información o documentación bajo su custodia o a la cual tenga acceso de la fracción IV, y propicie daños, pérdida o sustracción de objetos de la fracción V; evasión de presos, a que se refieren el artículo 316; suministro de medicinas nocivas o inapropiadas, contemplados en los artículos 345 y 346; ataques a las vías y a los medios de comunicación, regulados en los artículos 348, a excepción de la fracción II y 349 fracción I; delitos contra el ambiente, regulado en el artículo 367, y los demás casos señalados específicamente en el presente Código y otras disposiciones legales.
 
 ###### Artículo 80.
 
@@ -842,7 +846,7 @@ III. El tiempo del que dispuso para desplegar la acción cuidadosa necesaria de 
 
 IV. El estado del equipo, vías y demás condiciones de funcionamiento mecánico, tratándose de infracciones cometidas en los servicios de transporte y, en general, por conductores de vehículos.
 
-#### Capítulo III · PUNIBILIDAD DE LA TENTATIVA
+#### CAPÍTULO III · PUNIBILIDAD DE LA TENTATIVA
 
 ###### Artículo 81.
 
@@ -850,11 +854,13 @@ Punibilidad de la tentativa. A quien resulte responsable de la comisión de un d
 
 En la aplicación de las consecuencias jurídicas señaladas en este artículo, el juez o Tribunal de Enjuiciamiento tomará en consideración, además de lo previsto en el artículo 74 de este Código, el mayor o menor grado de aproximación a la consumación del delito y la magnitud del peligro al que fue expuesto el bien jurídico.
 
-*ADICIONADO, B.O. 10 DE SEPTIEMBRE DE 2025*
-
 A quien resulte responsable del delito de feminicidio en grado de tentativa, además de las penas que le correspondan, perderá la patria potestad sobre los descendientes que en común tenga con la víctima.
 
-#### Capítulo IV · PUNIBILIDAD EN LOS CASOS DE CONCURSO DE DELITOS Y DELITO CONTINUADO
+*Párrafo adicionado BOGE 10-09-2025*
+
+#### CAPÍTULO IV · PUNIBILIDAD EN LOS CASOS DE CONCURSO DE DELITOS
+
+Y DELITO CONTINUADO
 
 ###### Artículo 82.
 
@@ -868,7 +874,7 @@ II. Punibilidad del concurso real. En caso de concurso real se impondrá la sanc
 
 Punibilidad del delito continuado. En caso de delito continuado, se aumentará la sanción hasta en una mitad de la correspondiente al máximo del delito cometido.
 
-#### Capítulo V · PUNIBILIDAD PARA LA COMPLICIDAD, AUXILIO EN CUMPLIMIENTO DE PROMESA ANTERIOR Y AUTORÍA INDETERMINADA
+#### CAPÍTULO V · PUNIBILIDAD PARA LA COMPLICIDAD, AUXILIO EN CUMPLIMIENTO DE PROMESA ANTERIOR Y AUTORÍA INDETERMINADA
 
 ###### Artículo 84.
 
@@ -878,7 +884,9 @@ Punibilidad de la complicidad. Para los casos señalados en el inciso b) de la f
 
 Punibilidad de la autoría indeterminada. Para el caso previsto en el artículo 28 de este Código, se impondrán las tres cuartas partes de la pena o medida de seguridad señaladas para el delito cometido.
 
-#### Capítulo VI · PUNIBILIDAD PARA LOS CASOS DE ERROR VENCIBLE Y EXCESO EN LAS CAUSAS DE JUSTIFICACIÓN
+#### CAPÍTULO VI · PUNIBILIDAD PARA LOS CASOS DE ERROR VENCIBLE Y EXCESO
+
+EN LAS CAUSAS DE JUSTIFICACIÓN
 
 ###### Artículo 86.
 
@@ -890,23 +898,23 @@ Si el error vencible es el previsto en el inciso b) de la misma fracción, se im
 
 Exceso en las causas de justificación y de inculpabilidad. A quien incurra en exceso en los casos previstos en las fracciones VI, VII, VIII y X del artículo 31 de este Código, se le impondrá la cuarta parte de la pena o medida de seguridad correspondiente al delito de que se trate, siempre que con relación al exceso no se actualice otra causa de exclusión del delito.
 
-*ADICIONADO, B.O. 31 DE MAYO DE 2026*
+No se considerará exceso en la legítima defensa cuando la mujer sea víctima de violencia física, sexual o feminicida, o en el hecho haya estado en peligro de serlo y al momento en que ésta se concretice acredite haber estado en un estado miedo o terror o se encuentren en un estado de confusión que afecte su capacidad para determinar el límite adecuado de su respuesta o la racionalidad de los medios empleados.
 
-No se considerará exceso en la legítima defensa cuando la mujer sea víctima de violencia física, sexual o feminicida, o en el hecho haya estado en peligro de serlo y al momento en que ésta se concretice acredite haber estado en un estado (sic) miedo o terror o se encuentren en un estado de confusión que afecte su capacidad para determinar el límite adecuado de su respuesta o la racionalidad de los medios empleados.
+*Párrafo adicionado BOGE 31-05-2026*
 
-#### Capítulo VII · SUSTITUCIÓN DE PENAS
+#### CAPÍTULO VII · SUSTITUCIÓN DE PENAS
 
 ###### Artículo 88.
 
 Sustitución de la prisión. El juez, considerando lo dispuesto en el artículo 74 de este Código, podrá sustituir la pena de prisión en los términos siguientes:
 
-*REFORMADA, B.O. 16 DE DICIEMBRE DE 2019*
-
 I. Por multa, trabajo a favor de la víctima u ofendido, o a renuncia expresa o falta de estos a favor del Estado cuando no exceda de un año; o
 
-*REFORMADA, B.O. 16 DE DICIEMBRE DE 2019*
+*Fracción reformada BOGE 16-12-2019*
 
 II. Por tratamiento en libertad o semilibertad cuando no exceda de dos años.
+
+*Fracción reformada BOGE 16-12-2019*
 
 La equivalencia de la multa sustitutiva de la pena de prisión será en razón de un día multa por un día de prisión y de acuerdo con las posibilidades económicas de la persona sentenciada.
 
@@ -940,15 +948,15 @@ Cuando el fiador tenga motivos para no continuar en su desempeño, los expondrá
 
 En caso de muerte o insolvencia del fiador, el sentenciado deberá poner el hecho en conocimiento del juez para los efectos señalados en el párrafo anterior.
 
-#### Capítulo VIII · SUSPENSIÓN CONDICIONAL DE LA EJECUCIÓN DE LA PENA
+#### CAPÍTULO VIII · SUSPENSIÓN CONDICIONAL DE LA EJECUCIÓN DE LA PENA
 
 ###### Artículo 93.
 
 Requisitos para la procedencia de la suspensión. El juez o Tribunal, al dictar sentencia condenatoria, suspenderá motivadamente la ejecución de las penas, de oficio o a petición de parte, siempre que concurran los siguientes requisitos:
 
-*REFORMADA, B.O. 16 DE DICIEMBRE DE 2019*
-
 I. Que la duración de la pena impuesta no exceda de dos años de prisión;
+
+*Fracción reformada BOGE 16-12-2019*
 
 II. Que en atención al delito cometido no haya necesidad de sustituir las penas en función del fin para el que fueron impuestas; y
 
@@ -958,7 +966,7 @@ III. Que no se trate de un delito doloso cometido en contra de una persona menor
 
 Requisitos para obtener la suspensión condicional de la ejecución de la pena. Para obtener el beneficio a que se refiere el artículo anterior, la persona sentenciada deberá:
 
-I. Acreditar que se ha cubierto la reparación del daño pudiendo el Juez fijar plazos para ello, de acuerdo a la situación económica del sentenciado;
+I. Acreditar que se ha cubierto la reparación del daño, pudiendo el Juez fijar plazos para ello, de acuerdo a la situación económica del sentenciado;
 
 II. Otorgar la garantía o sujetarse a las medidas que se fijen para asegurar su comparecencia ante la autoridad, cada vez que sea requerida por ésta;
 
@@ -976,7 +984,9 @@ Una vez transcurrida ésta, se considerará extinguida la pena impuesta, siempre
 
 Los hechos que originan el nuevo proceso interrumpen el plazo de la suspensión, tanto si se trata de delito doloso como imprudente, hasta que se dicte sentencia ejecutoria. Si la persona sentenciada falta al cumplimiento de las obligaciones contraídas, el juez o tribunal podrá hacer efectiva la pena suspendida o apercibirla de que si vuelve a infringir alguna de las condiciones fijadas, se hará efectiva dicha pena.
 
-#### Capítulo IX · REGLAS GENERALES PARA LA SUSTITUCIÓN Y SUSPENSIÓN DE LAS CONSECUENCIAS JURÍDICAS DEL DELITO
+#### CAPÍTULO IX · REGLAS GENERALES PARA LA SUSTITUCIÓN Y SUSPENSIÓN
+
+DE LAS CONSECUENCIAS JURÍDICAS DEL DELITO
 
 ###### Artículo 96.
 
@@ -986,9 +996,13 @@ Promoción de la suspensión. La persona sentenciada que considere que al dictar
 
 Jurisdicción y supervisión. La autoridad judicial conservará jurisdicción para conocer las cuestiones relativas al cumplimiento, revocación y modificación de la sustitución o suspensión de sanciones y supervisará su cumplimiento.
 
-### Título SEXTO · EXTINCIÓN DE LA PRETENSIÓN PUNITIVA Y DE LA POTESTAD DE EJECUTAR LAS PENAS Y MEDIDAS DE SEGURIDAD
+### TÍTULO SEXTO · EXTINCIÓN DE LA PRETENSIÓN PUNITIVA
 
-#### Capítulo I · REGLAS GENERALES
+Y DE LA POTESTAD DE EJECUTAR LAS PENAS
+
+Y MEDIDAS DE SEGURIDAD
+
+#### CAPÍTULO I · REGLAS GENERALES
 
 ###### Artículo 98.
 
@@ -1026,19 +1040,19 @@ Procedencia de la extinción. La resolución acerca de la extinción punitiva se
 
 Alcances de la extinción. La extinción que se produzca en los términos del artículo 98 no abarca el decomiso de instrumentos, objetos y productos del delito, salvo disposición legal expresa o cuando la potestad para ejecutar dicha sanción pecuniaria se extinga por alguna causa. Ninguna de las hipótesis anteriores tendrá como consecuencia la devolución de la reparación del daño que ya hubiese sido pagada.
 
-#### Capítulo II · CUMPLIMIENTO DE LA PENA O MEDIDA DE SEGURIDAD
+#### CAPÍTULO II · CUMPLIMIENTO DE LA PENA O MEDIDA DE SEGURIDAD
 
 ###### Artículo 101.
 
 Efectos del cumplimiento. La potestad para ejecutar la pena o medida de seguridad impuesta, se extingue por cumplimiento de las mismas o de las penas por las que se hubiesen sustituido o conmutado. Así mismo, la sanción que se hubiese suspendido, se extinguirá por el cumplimiento de los requisitos establecidos para el otorgamiento de la suspensión, en los términos y dentro de los plazos legalmente aplicables.
 
-#### Capítulo III · MUERTE DE LA PERSONA IMPUTADA O SENTENCIADA
+#### CAPÍTULO III · MUERTE DE LA PERSONA IMPUTADA O SENTENCIADA
 
 ###### Artículo 102.
 
 Extinción por muerte. La muerte de la persona imputada extingue la pretensión punitiva; la del sentenciado extingue a su vez las penas o medidas de seguridad impuestas, a excepción del decomiso y la reparación del daño.
 
-#### Capítulo IV · ABSOLUCIÓN O ANULACIÓN DE LA SENTENCIA
+#### CAPÍTULO IV · ABSOLUCIÓN O ANULACIÓN DE LA SENTENCIA
 
 ###### Artículo 103.
 
@@ -1046,7 +1060,7 @@ Pérdida del efecto de la sentencia por absolución por reconocimiento de inocen
 
 La absolución por reconocimiento de inocencia o anulación de la sentencia ejecutoria produce la extinción de cualquier consecuencia jurídica del delito.
 
-#### Capítulo V · PERDÓN DEL OFENDIDO EN DELITOS DE QUERELLA
+#### CAPÍTULO V · PERDÓN DEL OFENDIDO EN DELITOS DE QUERELLA
 
 ###### Artículo 104.
 
@@ -1054,19 +1068,19 @@ Extinción por perdón del ofendido. El perdón del ofendido o del legitimado pa
 
 El perdón sólo beneficia al imputado en cuyo favor se otorga. Cuando sean varios los ofendidos y cada uno pueda ejercer separadamente la facultad de perdonar al responsable del delito, el perdón sólo surtirá efectos por lo que hace a quien lo otorga.
 
-#### Capítulo VI · REHABILITACIÓN
+#### CAPÍTULO VI · REHABILITACIÓN
 
 ###### Artículo 105.
 
 Objeto de la rehabilitación. La rehabilitación tiene por objeto reintegrar a la persona sentenciada en el goce de los derechos, funciones o empleo de cuyo ejercicio se le hubiere suspendido o inhabilitado en virtud de sentencia firme.
 
-#### Capítulo VII · CONCLUSIÓN DE TRATAMIENTO DE PERSONAS INIMPUTABLES
+#### CAPÍTULO VII · CONCLUSIÓN DE TRATAMIENTO DE PERSONAS INIMPUTABLES
 
 ###### Artículo 106.
 
 Extinción de las medidas de tratamiento. La potestad para la ejecución de las medidas de tratamiento a personas inimputables se considerará extinguida si se acredita que la persona ya no necesita tratamiento. Si la persona inimputable se encontrara prófuga y posteriormente fuese detenida, la potestad para la ejecución de dicha medida se considerará extinguida, siempre que se acredite que las condiciones personales del sujeto que dieron origen a su imposición ya han cesado.
 
-#### Capítulo VIII · INDULTO
+#### CAPÍTULO VIII · INDULTO
 
 ###### Artículo 107.
 
@@ -1076,13 +1090,13 @@ El Titular del Ejecutivo podrá otorgar el indulto respecto al fallo ejecutoriad
 
 No podrá otorgarse el indulto a los sentenciados por los delitos de violación, homicidio doloso en cualquiera de sus modalidades, lesiones calificadas, tráfico de personas menores de edad, corrupción de personas menores de edad o de quienes no tengan la capacidad para comprender el significado del hecho, pornografía infantil, lenocinio con personas menores de edad y de aquellos delitos que atenten contra el libre desarrollo de la personalidad.
 
-#### Capítulo IX · AMNISTÍA
+#### CAPÍTULO IX · AMNISTÍA
 
 ###### Artículo 108.
 
 Efectos y procedencia de la amnistía. La amnistía puede ser concedida por el Titular del Poder Ejecutivo y extingue la acción penal, así como las sanciones impuestas, excepto la reparación del daño.
 
-#### Capítulo X · PRESCRIPCIÓN
+#### CAPÍTULO X · PRESCRIPCIÓN
 
 ###### Artículo 109.
 
@@ -1094,9 +1108,9 @@ El peculado, el cohecho y el enriquecimiento ilícito prescribirán en un térmi
 
 ###### Artículo 109 Bis.
 
-*ADICIONADO, B.O. 30 DE JUNIO DE 2026*
-
 Tratándose de los delitos previstos en el Título Cuarto del Libro Segundo de este Código, relativos a los delitos contra el libre desarrollo de la personalidad, la acción penal y las sanciones serán imprescriptibles.
+
+*Artículo adicionado BOGE 30-06-2026*
 
 ###### Artículo 110.
 
@@ -1107,8 +1121,6 @@ Promoción de la prescripción. La resolución respecto de la prescripción se d
 Duplicación de plazos. Los plazos para que opere la prescripción se duplicarán respecto de quienes se encuentren fuera del territorio del Estado por haberse sustraído a la acción de la justicia, siempre y cuando persista esta condición, y que por esa circunstancia no sea posible concluir la investigación, el proceso o la ejecución de la sentencia.
 
 ###### Artículo 112.
-
-*[N. DE E. VÉASE LA LITERALIDAD DE LA PUBLICACIÓN DEL DECRETO 340, B.O. 31 DE MAYO DE 2024, PÁGINA 11.]*
 
 Plazos. Los plazos para la prescripción de la pretensión punitiva serán continuos; en ellos se considerará el delito con sus modalidades y se contarán a partir de:
 
@@ -1124,9 +1136,11 @@ V. El día en que se libró la orden de aprehensión, comparecencia, reaprehensi
 
 VI. Los demás señalados en el Código Nacional de Procedimientos Penales.
 
-*REFORMADO, B.O. 31 DE MAYO DE 2024*
-
 No prescribirá la acción penal de los delitos contra la libertad sexual y el normal desarrollo psicosexual.
+
+*Párrafo reformado BOGE 31-05-2024*
+
+*Artículo reformado BOGE 24-04-2023*
 
 ###### Artículo 113.
 
@@ -1148,9 +1162,7 @@ II. En un año, si el delito se sanciona con pena no privativa de la libertad.
 
 ###### Artículo 116.
 
-Prescripción de la pretensión punitiva en caso de concurso de delitos.
-
-En caso de concurso de delitos se estará a la prescripción del delito que merezca pena mayor.
+Prescripción de la pretensión punitiva en caso de concurso de delitos. En caso de concurso de delitos se estará a la prescripción del delito que merezca pena mayor.
 
 ###### Artículo 117.
 
@@ -1200,13 +1212,15 @@ La declaración de extinción de la potestad de ejecutar las penas y medidas de 
 
 Facultad jurisdiccional en la ejecución. Si durante la ejecución de las penas o medidas de seguridad se advierte que se había extinguido la pretensión punitiva o la potestad de ejecutarlas, tales circunstancias se plantearán por la vía incidental ante el juez de ejecución de sanciones penales y éste resolverá lo procedente.
 
-#### Capítulo XI · SUPRESIÓN DEL TIPO PENAL
+#### CAPÍTULO XI · SUPRESIÓN DEL TIPO PENAL
 
 ###### Artículo 125.
 
 Extinción por supresión del tipo penal. Cuando la ley suprima un tipo penal, se extinguirá la potestad punitiva respectiva o la de ejecutar las penas o medidas de seguridad impuestas, se pondrá en absoluta e inmediata libertad a la persona imputada o sentenciada y cesarán todos los efectos del procedimiento penal o de la sentencia.
 
-#### Capítulo XII · EXISTENCIA DE UNA SENTENCIA ANTERIOR DICTADA EN PROCESO SEGUIDO POR LOS MISMOS HECHOS
+#### CAPÍTULO XII · EXISTENCIA DE UNA SENTENCIA ANTERIOR
+
+DICTADA EN PROCESO SEGUIDO POR LOS MISMOS HECHOS
 
 ###### Artículo 126.
 
@@ -1220,17 +1234,21 @@ II. Una sentencia y un procedimiento distinto, se archivará o sobreseerá de of
 
 III. Dos sentencias, dictadas en procesos distintos, se hará la declaratoria de nulidad de la sentencia que corresponda al proceso que se inició en segundo término y se extinguirán sus efectos.
 
-#### Capítulo XIII · APLICACIÓN DE LOS CRITERIOS DE OPORTUNIDAD, CUMPLIMIENTO DE LOS ACUERDOS REPARATORIOS, O DE LAS CONDICIONES IMPUESTAS EN LA SUSPENSIÓN CONDICIONAL DEL PROCESO
+#### CAPÍTULO XIII · APLICACIÓN DE LOS CRITERIOS DE OPORTUNIDAD, CUMPLIMIENTO DE LOS ACUERDOS REPARATORIOS, O DE LAS CONDICIONES IMPUESTAS EN LA SUSPENSIÓN CONDICIONAL DEL PROCESO
 
 ###### Artículo 127.
 
 Cumplimiento en las soluciones alternas del procedimiento o de la aplicación de un criterio de oportunidad. La potestad para ejercer la acción penal, se extingue en los casos de la aplicación de un criterio de oportunidad, así como el cumplimiento de un acuerdo reparatorio o de las condiciones impuestas en la suspensión condicional del proceso, en las formas previstas en el Código Nacional de Procedimientos Penales.
 
-## Libro SEGUNDO · PARTE ESPECIAL
+## LIBRO SEGUNDO
 
-### Título PRIMERO · DELITOS CONTRA LA VIDA Y LA INTEGRIDAD CORPORAL
+## PARTE ESPECIAL
 
-#### Capítulo I · HOMICIDIO
+### TÍTULO PRIMERO · DELITOS CONTRA LA VIDA Y
+
+LA INTEGRIDAD CORPORAL
+
+#### CAPÍTULO I · HOMICIDIO
 
 ###### Artículo 128.
 
@@ -1244,7 +1262,9 @@ Si en la comisión de este delito concurre alguna circunstancia agravante de las
 
 ###### Artículo 130.
 
-(DEROGADO, B.O. 10 DE ABRIL DE 2019)
+Se deroga.
+
+*Artículo derogado BOGE 10-04-2019*
 
 ###### Artículo 131.
 
@@ -1274,7 +1294,7 @@ Acerca de cuándo una lesión es mortal. Se tendrá como mortal una lesión, cua
 
 Cuando concurran estas circunstancias, se tendrá como mortal una lesión, aunque se pruebe que se hubiera evitado la muerte con auxilio oportuno o que la lesión no hubiera sido mortal en otra persona.
 
-#### Capítulo II · LESIONES
+#### CAPÍTULO II · LESIONES
 
 ###### Artículo 136.
 
@@ -1298,33 +1318,35 @@ Las lesiones que ponen en peligro la vida son aquellas que en algún momento de 
 
 ###### Artículo 136 Bis.
 
-*ADICIONADO, B.O. 14 DE MAYO DE 2026*
-
 Cuando las lesiones sean cometidas en contra de persona trabajadora de la educación, en el ejercicio de sus funciones o por motivo de ellas, se incrementará en un tercio de la pena impuesta conforme el artículo antecesor.
+
+*Artículo adicionado BOGE 14-05-2026*
 
 ###### Artículo 137.
 
-Lesiones en razón de relación. A quien cause lesiones a una persona con la cual tenga una relación de (sic) sentimental o de pareja sin cohabitar con ésta, se le incrementará en una mitad la pena que corresponda por las lesiones inferidas.
+Lesiones en razón de relación. A quien cause lesiones a una persona con la cual tenga una relación de sentimental o de pareja sin cohabitar con ésta, se le incrementará en una mitad la pena que corresponda por las lesiones inferidas.
 
 ###### Artículo 138.
 
-Lesiones por razones de odio o discriminación. Cuando en las lesiones concurra alguna de las siguientes circunstancias donde al (sic) activo se vea motivado por odio o discriminación hacia el pasivo que lo lleven a perpetrar la conducta, se le incrementará en una tercera parte de la pena que corresponda por las lesiones inferidas:
+Lesiones por razones de odio o discriminación. Cuando en las lesiones concurra alguna de las siguientes circunstancias donde al activo se vea motivado por odio o discriminación hacia el pasivo que lo lleven a perpetrar la conducta, se le incrementará en una tercera parte de la pena que corresponda por las lesiones inferidas:
 
 I. Que la conducta sea ejecutada dolosamente sobre un menor de 18 años;
 
-II. (DEROGADA, B.O. 16 DE DICIEMBRE DE 2019)
+II. Se deroga
 
-*REFORMADA, B.O. 10 DE ABRIL DE 2019*
+*Fracción derogada BOGE 16-12-2019*
 
 III. Que la conducta sea ejecutada dolosamente en razón de la preferencia sexual, el color o cualquier otra característica genética, procedencia étnica, lengua, religión, ideología, nacionalidad o lugar de origen, condición social o económica, ocupación o actividad, vinculación, pertenencia o relación con un grupo social definido, discapacidad, características físicas o estado de salud de la víctima.
 
-###### Artículo 138 Bis.
+*Fracción reformada BOGE 10-04-2019*
 
-*ADICIONADO, B.O. 5 DE FEBRERO DE 2026*
+###### Artículo 138 Bis.
 
 Lesiones causadas por ataque de un animal. De las lesiones que causa a una persona algún animal, será responsable el que con esa intención lo azuce o lo suelte o haga esto último por descuido o el que ostente la posición de garante del animal, a quien se le aplicaran, cuando las lesiones se cometan culposamente las penas previstas en el artículo 78 de este Código y cuando sean dolosas se aplicaran las penas previstas en el artículo 136, las cuales se incrementaran según corresponda, si concurren las circunstancias previstas en los artículos 137, 138 y 140 de este Capítulo.
 
-En el caso que las lesiones causen la muerte de la persona, cuando sean culposas estas se aumentaran en una mitad del mínimo y máximo de las penas previstas en el artículo 78 de este Código y en caso de ser dolosas, se aplicaran según corresponda las penas previstas en los artículos 128, 129, 131, 132 y 134 del Capítulo de homicidio (sic) este Código.
+En el caso que las lesiones causen la muerte de la persona, cuando sean culposas estas se aumentaran en una mitad del mínimo y máximo de las penas previstas en el artículo 78 de este Código y en caso de ser dolosas, se aplicaran según corresponda las penas previstas en los artículos 128, 129, 131, 132 y 134 del Capítulo de homicidio este Código.
+
+*Artículo adicionado BOGE 05-02-2026*
 
 ###### Artículo 139.
 
@@ -1342,7 +1364,9 @@ I. Que el conductor hubiese realizado la conducta en estado de ebriedad, bajo el
 
 II. Que el conductor haya abandonado a la víctima o no le haya prestado auxilio o solicitado la asistencia pertinente.
 
-#### Capítulo III · REGLAS COMUNES PARA LOS DELITOS DE HOMICIDIO Y LESIONES
+#### CAPÍTULO III · REGLAS COMUNES PARA LOS DELITOS
+
+DE HOMICIDIO Y LESIONES
 
 ###### Artículo 142.
 
@@ -1350,7 +1374,7 @@ Homicidio o lesiones por emoción violenta. A quien en estado de emoción violen
 
 Existe emoción violenta, cuando en virtud de las circunstancias que desencadenaron el delito, se atenúa en forma considerable y transitoria la capacidad del sujeto activo para comprender el significado del hecho y conducirse de acuerdo con esa comprensión.
 
-No se tendrá como emoción violenta aquella conducta desplegada por el activo que siendo cónyuge, concubino o detente cualquier otra relación de hecho con la víctima, esta se vea motivada por vindicación próxima de una ofensa grave de honor.
+No se tendrá como emoción violenta aquella conducta desplegada por el activo que siendo cónyuge, concubino o detente cualquier otra relación de hecho con la víctima, ésta se vea motivada por vindicación próxima de una ofensa grave de honor.
 
 ###### Artículo 143.
 
@@ -1358,9 +1382,9 @@ Riña. La riña es la contienda de obra y no sólo de palabra entre dos o más p
 
 ###### Artículo 144.
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 30 DE NOVIEMBRE DE 2022*
-
 Circunstancias calificativas. El homicidio y las lesiones son calificadas cuando se cometen con premeditación, ventaja, traición, alevosía, retribución, por el medio empleado, saña o en estado de alteración voluntaria o cuando se cometan en contra de periodistas en los términos que se precisan en la fracción IX de este artículo.
+
+*Párrafo reformado BOGE 30-11-2022*
 
 I. Existe premeditación: Cuando se ejecuta la conducta después de haber reflexionado sobre el delito que se va a cometer.
 
@@ -1380,17 +1404,17 @@ IV. Existe alevosía: Cuando el agente realiza el hecho sorprendiendo intenciona
 
 V. Existe retribución: Cuando el agente comete el hecho por pago prometido o cumplido.
 
-*REFORMADA, B.O. 5 DE FEBRERO DE 2026*
-
 VI. Por los medios empleados: Se causen por inundación, incendio, minas, bombas o explosivos, o bien por envenenamiento, asfixia, tortura o por medio del suministro de cualquier otra sustancia nociva para la salud o se cause utilizando el sujeto activo como instrumento un animal.
+
+*Fracción reformada BOGE 05-02-2026*
 
 VII. Existe saña: Cuando el sujeto activo actúa con crueldad o bien aumente deliberadamente el dolor o sufrimiento de la víctima; o
 
 VIII. Existe estado de alteración voluntaria: Cuando el sujeto activo comete el hecho colocándose deliberadamente en estado de ebriedad o bajo el influjo de estupefacientes o psicotrópicos u otras sustancias que produzcan efectos similares.
 
-*ADICIONADA, B.O. 30 DE NOVIEMBRE DE 2022*
-
 IX. Se cometan en agravio de periodistas, de su cónyuge, de sus hijos o de sus parientes en línea recta o colateral hasta el cuarto grado, si tuvieren como finalidad obstaculizar o impedir el ejercicio de la libertad de expresión del ofendido, o en razón del desempeño de su profesión.
+
+*Fracción adicionada BOGE 30-11-2022*
 
 ###### Artículo 145.
 
@@ -1398,15 +1422,15 @@ Excusa absolutoria en delitos imprudenciales. No se impondrá pena o medida de s
 
 ###### Artículo 146.
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 10 DE ABRIL DE 2019*
-
 Homicidio o lesiones culposas con motivo de tránsito vehicular. Cuando el homicidio o las lesiones se cometan culposamente con motivo del tránsito vehicular, se aumentará en una mitad del mínimo y máximo de las penas previstas en los artículos 78 respectivamente, según se adecuen a los siguientes casos:
+
+*Párrafo reformado BOGE 10-04-2019*
 
 I. Cuando el sujeto activo conduzca en estado de ebriedad o bajo el influjo de estupefacientes o psicotrópicos u otras sustancias que produzcan efectos similares; o
 
 II. No auxilie a la víctima del delito o se dé a la fuga.
 
-#### Capítulo IV · AYUDA E INDUCCIÓN AL SUICIDIO
+#### CAPÍTULO IV · AYUDA E INDUCCIÓN AL SUICIDIO
 
 ###### Artículo 147.
 
@@ -1422,83 +1446,87 @@ En caso de que no se cause lesión alguna, la pena será la correspondiente a su
 
 ###### Artículo 149.
 
-Inducción o ayuda al suicidio de persona menor de edad. Si la persona a quien se induce o ayuda al suicidio fuere menor de dieciocho años de edad o no tuviere capacidad para comprender el significado el (sic) hecho, se impondrán al sujeto activo las consecuencias jurídicas señaladas para el homicidio calificado o las lesiones calificadas en caso de que ocurriese la muerte del pasivo o se ocasionasen sólo lesiones en la víctima, derivadas de esta conducta.
+Inducción o ayuda al suicidio de persona menor de edad. Si la persona a quien se induce o ayuda al suicidio fuere menor de dieciocho años de edad o no tuviere capacidad para comprender el significado el hecho, se impondrán al sujeto activo las consecuencias jurídicas señaladas para el homicidio calificado o las lesiones calificadas en caso de que ocurriese la muerte del pasivo o se ocasionasen sólo lesiones en la víctima, derivadas de esta conducta.
 
 ###### Artículo 150.
 
 Punibilidad específica atendiendo a la calidad de garante. Si el responsable es ascendiente o descendiente, consanguíneo en línea recta, hermano, adoptante o adoptado, cónyuge, concubina o concubinario de la víctima, y con conocimiento de esta relación, ejecute alguna de las conductas prevista en el presente capítulo, la pena que corresponda se aumentará hasta en una mitad y se le impondrá la pérdida de los derechos que tenga con respecto a la víctima, incluidos los de carácter sucesorio.
 
-#### Capítulo V · ABORTO
+#### CAPÍTULO V · ABORTO
 
 ###### Artículo 151.
 
-*REFORMADO, B.O. 14 DE JUNIO DE 2022*
-
 Aborto es la interrupción del embarazo después de la decimosegunda semana de gestación.
+
+*Artículo reformado BOGE 14-06-2022*
 
 ###### Artículo 152.
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 14 DE JUNIO DE 2022*
-
 Se impondrán como máximo dos meses o sesenta días de trabajo a favor de la comunidad, a la mujer o persona con capacidad de gestar que voluntariamente procure su aborto o consienta en que otro le haga abortar, después de la decimosegunda semana de gestación. En este caso, el delito de aborto sólo se sancionará cuando se haya consumado.
 
-*ADICIONADO, B.O. 14 DE JUNIO DE 2022*
+*Párrafo reformado BOGE 14-06-2022*
 
 A quien hiciere abortar a una mujer o persona con capacidad de gestar, después de la decimosegunda semana de gestación, con el consentimiento de ésta, se le impondrá una penalidad consistente en hasta sesenta días de trabajo a favor de la comunidad.
 
-###### Artículo 153.
+*Párrafo adicionado BOGE 14-06-2022*
 
-*REFORMADO, B.O. 14 DE JUNIO DE 2022*
+###### Artículo 153.
 
 Aborto forzado es la interrupción del embarazo, en cualquier momento, sin el consentimiento de la mujer embarazada o persona embarazada. Para efectos de este artículo, al que hiciere abortar a una mujer o persona con capacidad de gestar, por cualquier medio sin su consentimiento, se le impondrá de tres a cinco años de prisión. Si mediare violencia física, emocional, psicológica o moral, se impondrá de ocho a diez años de prisión.
 
-###### Artículo 154.
+*Artículo reformado BOGE 14-06-2022*
 
-*REFORMADO, B.O. 14 DE JUNIO DE 2022*
+###### Artículo 154.
 
 Si el aborto forzado lo causare un médico cirujano, comadrón o partera, enfermero o practicante, además de las sanciones que le correspondan conforme a este capítulo, se le suspenderá en el ejercicio de su profesión u oficio por un tiempo igual al de la pena de prisión impuesta.
 
+*Artículo reformado BOGE 14-06-2022*
+
 ###### Artículo 155.
 
-(DEROGADO, B.O. 14 DE JUNIO DE 2022)
+Se deroga.
+
+*Artículo derogado BOGE 14-06-2022*
 
 ###### Artículo 156.
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 14 DE JUNIO DE 2022*
-
 Se consideran como excluyentes de responsabilidad penal en el delito de aborto:
 
-*REFORMADA, B.O. 14 DE JUNIO DE 2022*
+*Párrafo reformado BOGE 14-06-2022*
 
 I. Cuando el embarazo sea resultado de una violación o de una inseminación artificial no consentida, independientemente de que exista, o no, causa penal sobre estos delitos;
 
-*REFORMADA, B.O. 14 DE JUNIO DE 2022*
+*Fracción reformada BOGE 14-06-2022*
 
 II. Cuando de no provocarse el aborto, la mujer o persona gestante corra peligro de muerte o de afectación grave a su salud a juicio del médico que la asista;
 
-*REFORMADA, B.O. 14 DE JUNIO DE 2022*
+*Fracción reformada BOGE 14-06-2022*
 
 III. Cuando a juicio de un médico especialista exista razón suficiente para diagnosticar que el producto presenta alteraciones genéticas o congénitas que puedan dar como resultado daños físicos o mentales, siempre que se tenga el consentimiento de la mujer o persona embarazada;
 
-*REFORMADA, B.O. 14 DE JUNIO DE 2022*
+*Fracción reformada BOGE 14-06-2022*
 
 IV. Que sea resultado de una conducta culposa de la mujer o persona gestante;
 
-*ADICIONADA, B.O. 14 DE JUNIO DE 2022*
+*Fracción reformada BOGE 14-06-2022*
 
 V. Cuando una autoridad le hubiese negado previamente la posibilidad de interrumpir su embarazo dentro del plazo de las primeras doce semanas de gestación;
 
-*REFORMADO, B.O. 14 DE JUNIO DE 2022*
+*Fracción adicionada BOGE 14-06-2022*
 
 En los casos contemplados en las fracciones I, II y III, los médicos tienen la obligación de proporcionar información objetiva, veraz, suficiente y oportuna sobre los procedimientos, riesgos, consecuencias y efectos a las mujeres y personas gestantes; así como de los apoyos y alternativas existentes, para que puedan tomar la decisión de manera libre, informada y responsable.
 
-*DEROGADO TERCER PÁRRAFO, B.O. 14 DE JUNIO DE 2022*
+*Párrafo reformado BOGE 14-06-2022*
 
-#### Capítulo VI · VIOLENCIA OBSTÉTRICA
+Se deroga.
+
+*Párrafo derogado BOGE 14-06-2022*
+
+#### CAPÍTULO VI · VIOLENCIA OBSTÉTRICA
+
+*Capítulo adicionado BOGE 11-07-2024*
 
 ###### Artículo 156 Bis.
-
-*ADICIONADO, B.O. 11 DE JULIO DE 2024*
 
 Violencia obstétrica. Comete el delito de violencia obstétrica el personal médico, paramédico, de enfermería y administrativo de las instituciones de salud, públicas o privadas, que, en el ejercicio de las funciones de su profesión u oficio y durante el embarazo, parto, puerperio o en emergencias obstétricas de las niñas, adolescentes o mujeres:
 
@@ -1518,13 +1546,13 @@ Al que cometa cualquiera de las conductas señaladas en las fracciones I, II, II
 
 ###### Artículo 156 Ter.
 
-*ADICIONADO, B.O. 11 DE JULIO DE 2024*
-
 Violencia obstétrica equiparada. A quien, sin ser personal médico, paramédico, de enfermería y administrativo de las instituciones de salud, públicas o privadas, por razones de género, mediante acto u omisión, impida u obstaculice la atención oportuna y eficaz en el embarazo, parto, puerperio o en emergencias obstétricas, o altere sus procesos reproductivos sin obtener el consentimiento libre, voluntario, expreso e informado de la mujer, se le sancionará con prisión de uno a dos años y de cien a ciento cincuenta días multa y la reparación del daño.
 
-### Título SEGUNDO · PROCREACIÓN ASISTIDA, INSEMINACIÓN ARTIFICIAL Y MANIPULACIÓN GENÉTICA
+### TÍTULO SEGUNDO · PROCREACIÓN ASISTIDA, INSEMINACIÓN ARTIFICIAL
 
-#### Capítulo I · PROCREACIÓN ASISTIDA E INSEMINACIÓN ARTIFICIAL
+Y MANIPULACIÓN GENÉTICA
+
+#### CAPÍTULO I · PROCREACIÓN ASISTIDA E INSEMINACIÓN ARTIFICIAL
 
 ###### Artículo 157.
 
@@ -1550,7 +1578,7 @@ Punibilidad para agentes cualificados. Además de las penas previstas en este ca
 
 Persecución por querella. Cuando entre los sujetos, activo y pasivo, exista una relación de matrimonio, concubinato, o relación de pareja, los delitos previstos en los artículos anteriores se perseguirán por querella.
 
-#### Capítulo II · MANIPULACIÓN GENÉTICA
+#### CAPÍTULO II · MANIPULACIÓN GENÉTICA
 
 ###### Artículo 162.
 
@@ -1566,9 +1594,11 @@ III. Genere seres humanos por clonación o realice procedimientos de ingeniería
 
 Punibilidad específica. Si de la comisión de alguno de los delitos previstos en este título resultaren hijos, la reparación del daño comprenderá, además, el pago de alimentos para éstos y para la madre conforme a la legislación civil.
 
-### Título TERCERO · DELITOS DE PELIGRO PARA LA VIDA O LA SALUD DE LAS PERSONAS
+### TÍTULO TERCERO · DELITOS DE PELIGRO PARA LA VIDA O LA SALUD
 
-#### Capítulo I · OMISIÓN DE AUXILIO O DE CUIDADO
+DE LAS PERSONAS
+
+#### CAPÍTULO I · OMISIÓN DE AUXILIO O DE CUIDADO
 
 ###### Artículo 164.
 
@@ -1582,15 +1612,15 @@ Si por la comisión de este delito se cometiera algún otro, se aplicarán las r
 
 ###### Artículo 165.
 
-Omisión de auxilio o solicitud de asistencia. A quien después de lesionar a una persona, imprudente o fortuitamente, no le preste auxilio o no solicite la asistencia que requiere pudiendo hacerlo, se le impondrán (sic) multa de cuarenta a cien días, independientemente de la pena que proceda por el delito cometido.
+Omisión de auxilio o solicitud de asistencia. A quien después de lesionar a una persona, imprudente o fortuitamente, no le preste auxilio o no solicite la asistencia que requiere pudiendo hacerlo, se le impondrán multa de cuarenta a cien días, independientemente de la pena que proceda por el delito cometido.
 
 Si del abandono se pone en situación de peligro la integridad física y moral del abandonado, se le impondrá una pena de seis meses a dos años de prisión, y si resultare algún otro delito, se aplicarán las reglas de la acumulación.
 
 ###### Artículo 166.
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 16 DE DICIEMBRE DE 2019*
+Omisión de cuidado. A quien abandone en una institución, o ante cualquier persona, a un ser humano que no tenga la capacidad para valerse por sí mismo, respecto del cual tenga la obligación de cuidado o se encuentre legalmente a su cargo, se le impondrán uno a dos años de prisión.
 
-Omisión de cuidado. A quien abandone en una institución, o ante cualquier persona, a un ser humano que no tenga la capacidad para valerse por sí mismo, respecto del cual tenga la obligación de cuidado o se encuentre legalmente a su cargo, se le impondrán (sic) uno a dos años de prisión.
+*Párrafo reformado BOGE 16-12-2019*
 
 Los ascendientes o tutores que entreguen en una casa de asistencia o beneficencia a una persona menor de doce años de edad que esté bajo su potestad o custodia, perderán por ese sólo hecho los derechos que tengan sobre la persona y bienes de la persona entregada.
 
@@ -1602,37 +1632,41 @@ Omisión de auxilio impropio. Al que encuentre abandonada o perdida a una person
 
 ###### Artículo 167 Bis.
 
-*ADICIONADO, B.O. 21 DE JULIO DE 2023*
-
 Requisitos de Procedibilidad y Pena Adicional. Tratándose de Personas Adultas Mayores, cuando los sujetos activos de los delitos previstos en el Capítulo I de este Título Tercero, sean descendientes directos o tengan parentesco por consanguinidad, afinidad o por adopción con la víctima, se perseguirán de oficio. Así mismo, además de la pena señalada en el delito que corresponda, se les impondrá la pérdida de los derechos sucesorios.
 
-#### Capítulo II · PELIGRO DE CONTAGIO
+*Artículo adicionado BOGE 21-07-2023*
+
+#### CAPÍTULO II · PELIGRO DE CONTAGIO
 
 ###### Artículo 168.
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 15 DE DICIEMBRE DE 2023*
-
 Peligro de contagio. A quien con conocimiento de que padece una enfermedad grave y transmisible, ponga en peligro de contagio la salud de alguien, por cualquier medio transmisible, siempre que la víctima no tenga conocimiento de esa circunstancia, se le impondrá de uno a cuatro años de prisión y multa de cincuenta a trescientos días. Si la enfermedad fuera incurable la pena que se impondrá será de dos a diez años de prisión.
+
+*Párrafo reformado BOGE 15-12-2023*
 
 Este delito se perseguirá por querella de la víctima u ofendido.
 
-#### Capítulo III · DISPARO DE ARMA DE FUEGO
+#### CAPÍTULO III · DISPARO DE ARMA DE FUEGO
+
+*Capítulo adicionado BOGE 20-06-2019*
 
 ###### Artículo 168 Bis.
 
-*ADICIONADO, B.O. 20 DE JUNIO DE 2019*
-
 Disparo de Arma de Fuego. Se impondrá prisión de un año a dos años y hasta cien días multa, al que dispare un arma de fuego, sin ánimo lesivo, poniendo en peligro la vida o la integridad corporal de alguna persona.
 
-###### Artículo 168 Ter.
-
-*ADICIONADO, B.O. 20 DE JUNIO DE 2019*
+###### Artículo 168 TER.
 
 Agravantes. Cuando el delito al que se refiere el presente capítulo, sea cometido en estado de embriaguez o bajo el influjo de estupefacientes, psicotrópicos o cualquier otra substancia que afecte las facultades psicomotrices, se le impondrán de dos a tres años de prisión y hasta quinientos días multa.
 
-### Título CUARTO · DELITOS CONTRA EL LIBRE DESARROLLO DE LA PERSONALIDAD
+### TÍTULO CUARTO · DELITOS CONTRA EL LIBRE DESARROLLO
 
-#### Capítulo I · CORRUPCIÓN DE PERSONAS MENORES DE EDAD O DE QUIENES NO TIENEN CAPACIDAD PARA COMPRENDER EL SIGNIFICADO DEL HECHO
+DE LA PERSONALIDAD
+
+#### CAPÍTULO I · CORRUPCIÓN DE PERSONAS MENORES DE EDAD
+
+O DE QUIENES NO TIENEN CAPACIDAD
+
+PARA COMPRENDER EL SIGNIFICADO DEL HECHO
 
 ###### Artículo 169.
 
@@ -1658,7 +1692,11 @@ Corrupción de personas menores en centros de vicio. A quien a sabiendas o sin c
 
 Venta ilegal de bebidas embriagantes o tabaco. Se aplicará prisión de seis meses a cinco años y multa de cien a doscientos días, así como la cancelación de la licencia, a quien venda bebidas alcohólicas o tabaco a menores de edad o a personas con discapacidad mental.
 
-#### Capítulo II · PORNOGRAFÍA DE PERSONAS MENORES DE EDAD Y DE QUIENES QUE (SIC) NO TIENEN CAPACIDAD PARA COMPRENDER EL SIGNIFICADO DEL HECHO
+#### CAPÍTULO II · PORNOGRAFÍA DE PERSONAS MENORES DE EDAD Y
+
+DE QUIENES QUE NO TIENEN CAPACIDAD PARA COMPRENDER
+
+EL SIGNIFICADO DEL HECHO
 
 ###### Artículo 173.
 
@@ -1672,11 +1710,11 @@ II. Fije, grabe, audiograbe, videograbe, fotografíe, filme o describa actos de 
 
 Punibilidad específica. A los sujetos activos de los delitos previstos en los Capítulos I y II de este Título Cuarto, cuando sean ascendientes, o tenga parentesco por consanguinidad, afinidad o por adopción con la víctima, se le aumentará un tercio del mínimo y el máximo de la pena de prisión previstas en el tipo penal que corresponda, asimismo se les impondrá la pérdida del derecho a ejercer la patria potestad, la tutela o curatela, según el caso, incluyendo los derechos sucesorios.
 
-#### Capítulo II BIS · COHABITACIÓN FORZADA DE PERSONAS MENORES DE EDAD
+#### CAPÍTULO II BIS · COHABITACIÓN FORZADA DE PERSONAS MENORES DE EDAD
+
+*Capítulo adicionado BOGE 30-06-2026*
 
 ###### Artículo 174 Bis.
-
-*ADICIONADO, B.O. 30 DE JUNIO DE 2026*
 
 Cohabitación forzada de personas menores de edad. Comete el delito de cohabitación forzada de personas menores de dieciocho años de edad o de personas que no tienen capacidad para comprender el significado del hecho o de personas que no tienen capacidad para resistirlo, quien obligue, coaccione, induzca, solicite, gestione u oferte a una o varias de estas personas a unirse informal o consuetudinariamente, con o sin su consentimiento, con alguien de su misma condición o con persona mayor de dieciocho años de edad, con el fin de convivir en forma constante y equiparable a la de un matrimonio. Al responsable de este delito se le impondrá de ocho a quince años de prisión y de dos mil a cuatro mil días multa.
 
@@ -1684,7 +1722,7 @@ Para efectos de este artículo, se entenderá por unión informal o consuetudina
 
 Para efectos de este artículo, el consentimiento de la persona menor de edad no excluye la responsabilidad penal, ni será causa de justificación la existencia de usos, costumbres, prácticas comunitarias, religiosas o culturales.
 
-#### Capítulo III · LENOCINIO
+#### CAPÍTULO III · LENOCINIO
 
 ###### Artículo 175.
 
@@ -1700,7 +1738,7 @@ IV. Quien oculte, concierte o permita el comercio carnal de una persona.
 
 El delito de lenocinio se sancionará con prisión de dos a siete años y multa de quinientos a dos mil días. Para los efectos de las hipótesis contempladas en este Título, el consentimiento no excluye la responsabilidad penal.
 
-#### Capítulo IV · APOLOGÍA DE UN DELITO O DE UN VICIO
+#### CAPÍTULO IV · APOLOGÍA DE UN DELITO O DE UN VICIO
 
 ###### Artículo 176.
 
@@ -1708,11 +1746,11 @@ Apología de un delito o de un vicio. A quien públicamente, en forma directa o 
 
 Así mismo a quien en forma pública provoque o recomiende la realización de conductas viciosas, se le aplicará de diez a cincuenta jornadas de trabajo a favor de la comunidad o, en su caso, multa de diez a cincuenta días.
 
-#### Capítulo V · AGRAVANTES DE DELITOS CONTRA EL LIBRE DESARROLLO DE LA PERSONALIDAD
+#### CAPÍTULO V · AGRAVANTES DE DELITOS CONTRA EL LIBRE DESARROLLO DE LA PERSONALIDAD
+
+*Capítulo adicionado BOGE 30-06-2026*
 
 ###### Artículo 176 Bis.
-
-*ADICIONADO, B.O. 30 DE JUNIO DE 2026*
 
 Las penas previstas en los delitos de este Título se aumentarán hasta en una mitad cuando:
 
@@ -1742,9 +1780,11 @@ Asimismo, si el sujeto activo del delito fuere persona servidora pública o pers
 
 En todos los casos, la persona juzgadora acordará las medidas pertinentes para que se le prohíba permanentemente al ofensor tener cualquier tipo de contacto o relación con la víctima.
 
-### Título QUINTO · DELITOS CONTRA LA LIBERTAD SEXUAL Y EL NORMAL DESARROLLO PSICOSEXUAL
+### TÍTULO QUINTO · DELITOS CONTRA LA LIBERTAD SEXUAL
 
-#### Capítulo I · VIOLACIÓN
+Y EL NORMAL DESARROLLO PSICOSEXUAL
+
+#### CAPÍTULO I · VIOLACIÓN
 
 ###### Artículo 177.
 
@@ -1758,27 +1798,27 @@ Si entre los sujetos activo y pasivo de la violación existiera un vínculo matr
 
 ###### Artículo 178.
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 16 DE DICIEMBRE DE 2019*
-
 Violación equiparada. Se equipara a la violación y se sancionará de quince a veintidós años y multa de cien a quinientos días, a quien:
 
-*REFORMADA, B.O. 20 DE MAYO DE 2025*
+*Párrafo reformado BOGE 16-12-2019*
 
 I. Realice cópula con persona menor de quince años de edad o con persona que no tenga capacidad para comprender el significado del hecho o por cualquier causa no pueda resistirla; o
 
-*REFORMADA, B.O. 20 DE MAYO DE 2025*
+*Fracción reformada BOGE 20-05-2025*
 
 II. Introduzca por vía anal o vaginal cualquier elemento, instrumento o cualquier parte del cuerpo humano distinto del pene en una persona menor de quince años de edad o persona que no tenga capacidad para comprender el significado del hecho, o que por cualquier causa no pueda resistirlo.
 
+*Fracción reformada BOGE 20-05-2025*
+
 Si se ejerciera violencia física o moral, la pena prevista se aumentará en una tercera parte.
 
-#### Capítulo II · ABUSO SEXUAL
+#### CAPÍTULO II · ABUSO SEXUAL
 
 ###### Artículo 179.
 
-*REFORMADO, B.O. 5 DE FEBRERO DE 2026*
-
 Abuso sexual. Comete el delito de abuso sexual quien sin consentimiento de la víctima y sin el propósito de llegar a la cópula, realice en el ámbito público o privado, cualquier acto de naturaleza sexual, la obligue a observarlo, o la haga ejecutarlo sobre si, para un tercero o para el propio sujeto activo. También se considera abuso sexual cuando se obligue a la víctima a exhibir su cuerpo.
+
+*Párrafo reformado BOGE 16-12-2019*
 
 Se entiende por acto sexual los tocamientos, caricias, roces corporales, exhibiciones o representaciones sexuales explícitas.
 
@@ -1792,15 +1832,19 @@ Además de las sanciones previstas en el presente artículo, se impondrá al suj
 
 Este delito se perseguirá de oficio.
 
-###### Artículo 180.
+*Artículo reformado BOGE 05-02-2026*
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 20 DE MAYO DE 2025*
+###### Artículo 180.
 
 Abuso sexual de personas menores de edad. A quien sin propósito de llegar a la cópula ejecute un acto sexual en una persona menor de quince años de edad o persona que no tenga capacidad para comprender el significado del hecho o que por cualquier causa no pueda resistirlo o la haga observar o ejecutar dicho acto, se le impondrán de cuatro a doce años de prisión y multa de doscientos a quinientos días.
 
+*Párrafo reformado BOGE 16-12-2019, 20-05-2025*
+
 Si se hiciera uso de la violencia física o moral la pena prevista se aumentará en una mitad.
 
-#### Capítulo III · AGRAVANTES PARA LOS DELITOS DE VIOLACIÓN Y ABUSO SEXUAL
+#### CAPÍTULO III · AGRAVANTES PARA LOS DELITOS
+
+DE VIOLACIÓN Y ABUSO SEXUAL
 
 ###### Artículo 181.
 
@@ -1808,59 +1852,59 @@ Agravantes. Las penas previstas para la violación y el abuso sexual se aumentar
 
 I. Con intervención directa o inmediata de dos o más personas;
 
-*REFORMADA, B.O. 5 DE FEBRERO DE 2026*
-
 II. Cuando se realice por persona que tenga a la víctima bajo su responsabilidad la custodia, guarda, tutela, cuidados o dependencia económica. Además de la pena de prisión, a la persona responsable se le impondrá la pérdida de los derechos relativos a la patria potestad, tutela o custodia, así como los derechos sucesorios con respecto del sujeto pasivo;
+
+*Fracción reformada BOGE 05-02-2026*
 
 III. Por quien desempeñe un cargo o empleo público o ejerza su profesión, utilizando los medios o circunstancias que éstos le proporcionen. Además de la pena de prisión, la persona sentenciada será destituida del cargo o empleo o suspendida por el término de cinco años en el ejercicio de dicha profesión;
 
-*REFORMADA, B.O. 5 DE FEBRERO DE 2026*
-
 IV. Cuando exista o haya existido entre el agresor o la victima una relación de confianza, sentimental, de parentesco por consanguinidad o afinidad, laboral, educativa, docente, de formación deportiva, artística o religiosa;
+
+*Fracción reformada BOGE 05-02-2026*
 
 V. Cuando el responsable allane el domicilio de la víctima;
 
 VI. Si el delito es cometido en el interior de las instituciones públicas o privadas de educación inicial, especial, básica, media superior, o en sus inmediaciones o en cualquier centro de enseñanza extraescolar e instituciones afines; o
 
-*REFORMADA, B.O. 5 DE FEBRERO DE 2026*
-
 VII. En un lugar despoblado, solitario o poco accesible;
 
-*ADICIONADA, B.O. 5 DE FEBRERO DE 2026*
+*Fracción reformada BOGE 05-02-2026*
 
 VIII. Con violencia física, psicológica o moral;
 
-*ADICIONADA, B.O. 5 DE FEBRERO DE 2026*
+*Fracción adicionada BOGE 05-02-2026*
 
 IX. Cuando se realice por ministro de culto aprovechando su cargo, función o comisión;
 
-*ADICIONADA, B.O. 5 DE FEBRERO DE 2026*
+*Fracción adicionada BOGE 05-02-2026*
 
 X. Cuando la víctima se encuentre bajo los efectos de alcohol, fármacos, narcóticos u otras sustancias que afecten su voluntad o discernimiento;
 
-*ADICIONADA, B.O. 5 DE FEBRERO DE 2026*
+*Fracción adicionada BOGE 05-02-2026*
 
 XI. Cuando la víctima se encuentre en estado de embarazo o puerperio;
 
-*ADICIONADA, B.O. 5 DE FEBRERO DE 2026*
+*Fracción adicionada BOGE 05-02-2026*
 
 XII. Cuando se cometa contra personas por su orientación sexual, identidad de género o expresión de género; y
 
-*ADICIONADA, B.O. 5 DE FEBRERO DE 2026*
+*Fracción adicionada BOGE 05-02-2026*
 
 XIII. Cuando la víctima se encuentre en estado de indefensión.
 
+*Fracción adicionada BOGE 05-02-2026*
+
 En el supuesto establecido en la fracción VI, si el activo es un docente, administrativo, directivo u operativo, además de las penas establecidas, se le impondrá destitución e inhabilitación para desempeñar otro empleo, cargo o comisión en instituciones educativas por un plazo igual al de la pena de prisión impuesta.
 
-#### Capítulo IV · HOSTIGAMIENTO Y ACOSO SEXUAL
+#### CAPÍTULO IV · HOSTIGAMIENTO Y ACOSO SEXUAL
 
 ###### Artículo 182.
 
 Hostigamiento sexual. Comete el delito de hostigamiento sexual el que, valiéndose de su posición jerárquica derivada de sus relaciones laborales, docentes, domésticas o de cualquiera otra que implique subordinación, solicite favores de naturaleza sexual para sí o para un tercero. Al responsable se le impondrá una sanción de seis meses a dos años de prisión y multa de cincuenta a trescientos días.
 
-*REFORMADO, B.O. 14 DE DICIEMBRE DE 2021*
-
 Si la persona ofendida es menor de edad, la pena de prisión será de dos a cuatro años y multa de dos cientos a quinientos días.
+
+*Párrafo reformado BOGE 14-12-2021*
 
 Si la persona hostigadora fuese servidor público y utilizare los medios o circunstancias que el encargo le proporcione, además de la pena prevista en el párrafo anterior, se le destituirá de su encargo.
 
@@ -1868,19 +1912,19 @@ Sólo se procederá contra la persona hostigadora a petición de parte ofendida.
 
 ###### Artículo 183.
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 14 DE DICIEMBRE DE 2021*
-
 Acoso sexual. Comete el delito de acoso sexual quien se exprese verbal o físicamente de manera degradante en relación a la sexualidad de otra persona, sin que exista subordinación real de la víctima frente al agresor en los ámbitos laboral o escolar, dicha conducta será sancionada con una pena de un año a dos años de prisión y multa de cien a cuatrocientos días.
 
-*ADICIONADO, B.O. 14 DE DICIEMBRE DE 2021*
+*Párrafo reformado BOGE 14-12-2021*
 
 Cuando el sujeto activo tenga la calidad de servidor público y haya cometido la conducta valiéndose de esta condición o haya intervenido en cualquier etapa del hecho delictivo, además de la pena establecida en el párrafo anterior, se le impondrá destitución e inhabilitación por un plazo igual al de la pena resultante para desempeñarse en otro empleo, puesto, cargo o comisión pública.
 
-#### Capítulo IV BIS · CIBERACOSO SEXUAL
+*Párrafo adicionado BOGE 14-12-2021*
+
+#### CAPITULO IV BIS · CIBERACOSO SEXUAL
+
+*Capítulo adicionado BOGE 31-12-2017*
 
 ###### Artículo 183 Bis.
-
-*REFORMADO, B.O. 20 DE JUNIO DE 2019*
 
 Comete el delito de ciberacoso quien hostigue, amenace o envíe contenido no requerido en una o más ocasiones que por medio de las Tecnologías de la Información y Telecomunicación, redes sociales, correo electrónico, mensajería instantánea o cualquier espacio digital y cause un daño en la dignidad personal o cualquier otro bien tutelado por la norma.
 
@@ -1890,21 +1934,23 @@ Cuando la víctima sea menor de edad, se presumirá el daño a la dignidad por t
 
 Además se instruirá a la autoridad competente a investigar los contenidos denunciados que se presuma constituyan el ciberacoso, y se solicitará la intervención inmediata para inhibir la práctica, a fin de generar un banco de datos con información pertinente que este en constante actualización por la terminología emergente sobre los delitos en el ecosistema digital.
 
-###### Artículo 183 Ter.
+*Artículo adicionado BOGE 31-12-2017. Reformado BOGE 20-06-2019*
 
-*ADICIONADO, B.O. 20 DE JUNIO DE 2019*
+###### Artículo 183 Ter.
 
 Agravantes. Se le impondrá una pena de seis a diez años de prisión y hasta quinientos días multa a quien haciendo uso de los medios de radiodifusión, telecomunicaciones, informáticos o cualquier otro medio de transmisión de datos contacte a una persona menor de dieciocho años de edad, a quien no tenga la capacidad de comprender el significado del hecho, aun con su consentimiento, o que por cualquier causa no pueda resistirlo y le requiera imágenes, audio o video de actividades sexuales explícitas, actos de connotación sexual, o le solicite un encuentro sexual a fin de cometer cualquiera de los delitos descritos en los artículos 169, 170, 171, 172, 173, 175, 176, 177, 178, 179, 180, 182, 183, 184, 185 y 187.
 
-#### Capítulo IV TER · DELITOS CONTRA LA INTIMIDAD SEXUAL
+*Artículo adicionado BOGE 20-06-2019*
+
+#### CAPITULO IV TER · DELITOS CONTRA LA INTIMIDAD SEXUAL
+
+*Capítulo adicionado BOGE 20-06-2019*
 
 ###### Artículo 183 Quáter.
 
-*ADICIONADO, B.O. 20 DE JUNIO DE 2019*
-
 Violación a la intimidad sexual. Comete el delito de violación a la intimidad sexual, quien:
 
-l. Divulgue, comparta, distribuya, publique o solicite la imagen de una persona desnuda parcial o totalmente de contenido erótico sexual, por cualquier medio ya sea impreso, grabado o digital, sin el consentimiento de la víctima.
+I. Divulgue, comparta, distribuya, publique o solicite la imagen de una persona desnuda parcial o totalmente de contenido erótico sexual, por cualquier medio ya sea impreso, grabado o digital, sin el consentimiento de la víctima.
 
 II. Divulgue, comparta, distribuya, publique o solicite por cualquier medio el contenido íntimo o sexual, sin el consentimiento de la víctima.
 
@@ -1918,41 +1964,41 @@ En el caso de que el sujeto activo tenga relación de parentesco por consanguini
 
 ###### Artículo 183 Quinquies.
 
-*ADICIONADO, B.O. 20 DE JUNIO DE 2019*
-
 Las mismas sanciones del artículo 183 Quáter se aplicarán a quien obtenga de dispositivos móviles o dispositivos de almacenamiento de datos físico o virtual, cualquier imagen, videos, textos o audios sin la autorización del titular.
 
 En el caso de que en esta conducta el sujeto activo la realice con violencia, se incrementará la sanción hasta en una tercera parte.
 
-#### Capítulo V · ESTUPRO
+#### CAPÍTULO V · ESTUPRO
 
 ###### Artículo 184.
 
-*REFORMADO, B.O. 20 DE MAYO DE 2025*
-
 Estupro. A quien tenga cópula con persona mayor de quince y menor de dieciocho años de edad, obteniendo su consentimiento por cualquier tipo de engaño, se le impondrán de uno a seis años de prisión. Este delito se perseguirá por querella.
 
-#### Capítulo VI · INCESTO
+*Artículo reformado BOGE 20-05-2025*
+
+#### CAPÍTULO VI · INCESTO
 
 ###### Artículo 185.
 
 Incesto. Se impondrá de dos a cinco años de prisión a los ascendientes consanguíneos que tengan cópula con sus descendientes, conociendo el parentesco. La sanción aplicable a éstos últimos y a los hermanos biológicos que tengan cópula entre sí, será de uno a tres años de prisión.
 
-#### Capítulo VII · REPARACIÓN DEL DAÑO PARA LOS DELITOS PREVISTOS EN ESTE TÍTULO
+#### CAPÍTULO VII · REPARACIÓN DEL DAÑO PARA LOS
+
+DELITOS PREVISTOS EN ESTE TÍTULO
 
 ###### Artículo 186.
 
 Reparación del daño. Si a consecuencia de la comisión de alguno de los delitos previstos en los artículos anteriores resultaren hijos, la reparación del daño comprenderá, además, el pago de alimentos para éstos y para la madre en los términos fijados por la legislación civil.
 
-#### Capítulo VIII · EXHIBICIONISMO CORPORAL
+#### CAPÍTULO VIII · EXHIBICIONISMO CORPORAL
 
 ###### Artículo 187.
 
 Exhibicionismo corporal. Se impondrán de seis meses a tres años de prisión y multa hasta por cincuenta días, a quien públicamente ejecute o haga ejecutar a otro, actos obscenos de naturaleza sexual.
 
-### Título SEXTO · DELITOS CONTRA LA LIBERTAD PERSONAL
+### TÍTULO SEXTO · DELITOS CONTRA LA LIBERTAD PERSONAL
 
-#### Capítulo I · PRIVACIÓN DE LA LIBERTAD PERSONAL
+#### CAPÍTULO I · PRIVACIÓN DE LA LIBERTAD PERSONAL
 
 ###### Artículo 188.
 
@@ -1974,21 +2020,29 @@ IV. Sea ejecutado allanando el domicilio de la víctima o en paraje solitario.
 
 Arrepentimiento. Si el sujeto activo libera espontáneamente a la víctima dentro de las veinticuatro horas siguientes al momento del inicio de la privación de la libertad, se impondrá la mitad de la pena prevista.
 
-#### Capítulo II · DESAPARICIÓN FORZADA DE PERSONAS
+#### CAPÍTULO II · DESAPARICIÓN FORZADA DE PERSONAS
+
+*Capítulo derogado BOGE 16-08-2019*
 
 ###### Artículo 191.
 
-(DEROGADO, B.O. 16 DE AGOSTO DE 2019)
+Se deroga
+
+*Artículo derogado BOGE 16-08-2019*
 
 ###### Artículo 192.
 
-(DEROGADO, B.O. 16 DE AGOSTO DE 2019)
+Se deroga
+
+*Artículo derogado BOGE 16-08-2019*
 
 ###### Artículo 193.
 
-(DEROGADO, B.O. 16 DE AGOSTO DE 2019)
+Se deroga
 
-#### Capítulo III · TRÁFICO DE PERSONAS MENORES DE EDAD
+*Artículo derogado BOGE 16-08-2019*
+
+#### CAPÍTULO III · TRÁFICO DE PERSONAS MENORES DE EDAD
 
 ###### Artículo 194.
 
@@ -2014,7 +2068,11 @@ III. Hasta en una mitad si la recuperación de la víctima se logra en virtud de
 
 IV. Hasta en dos terceras partes si espontáneamente se devuelve a la persona menor de edad dentro de las veinticuatro horas siguientes a la comisión del delito.
 
-#### Capítulo IV · RETENCIÓN Y SUSTRACCIÓN DE PERSONA MENOR DE EDAD O QUE NO TENGA LA CAPACIDAD PARA COMPRENDER EL SIGNIFICADO DEL HECHO
+#### CAPÍTULO IV · RETENCIÓN Y SUSTRACCIÓN DE PERSONA MENOR DE EDAD
+
+O QUE NO TENGA LA CAPACIDAD PARA COMPRENDER
+
+EL SIGNIFICADO DEL HECHO
 
 ###### Artículo 197.
 
@@ -2042,39 +2100,45 @@ V. Cuando teniendo la guarda y custodia compartida, no devuelva al sujeto pasivo
 
 Este delito se perseguirá por querella.
 
-### Título SÉPTIMO · DELITOS COMETIDOS ENTRE INTEGRANTES DE LA FAMILIA Y DELITOS POR DISCRIMINACIÓN CONTRA LA DIGNIDAD DE LAS PERSONAS
+### TÍTULO SÉPTIMO · DELITOS COMETIDOS ENTRE INTEGRANTES DE LA FAMILIA
 
-#### Capítulo I · VIOLENCIA FAMILIAR
+Y DELITOS POR DISCRIMINACIÓN CONTRA
+
+LA DIGNIDAD DE LAS PERSONAS
+
+#### CAPÍTULO I · VIOLENCIA FAMILIAR
 
 ###### Artículo 200.
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 16 DE DICIEMBRE DE 2019*
-
 Violencia familiar. A quien teniendo la calidad de cónyuge, concubina o concubinario, pariente consanguíneo en línea recta ascendente o descendente sin limitación de grado, pariente colateral consanguíneo o afín hasta el cuarto grado, adoptante o adoptado, maltrate física, psicológica, emocional, patrimonial o económicamente a un miembro de la familia, se le impondrán de tres años seis meses a siete años seis meses de prisión y multa de cien a cuatrocientos días, y pérdida de los derechos que tenga respecto de la víctima, incluidos los de carácter sucesorio y prohibición de ir a un lugar determinado o residir en él.
 
-*DEROGADO SEGUNDO PÁRRAFO, B.O. 11 DE JULIO DE 2024*
+*Párrafo reformado BOGE 16-12-2019*
 
-*ADICIONADO, B.O. 16 DE DICIEMBRE DE 2019*
+Se deroga.
+
+*Párrafo adicionado BOGE 20-09-2022. Derogado BOGE 11-07-2024*
 
 Además se sujetará al activo del delito a tratamiento psicológico especializado el cual tendrá la duración que la autoridad jurisdiccional competente disponga, sin exceder el tiempo de la sanción de prisión y sin perjuicio de la aplicación de otros tratamientos.
 
-*ADICIONADO, B.O. 16 DE DICIEMBRE DE 2019*
+*Párrafo adicionado BOGE 16-12-2019*
 
 Cuando se trate de penas no privativas o restrictivas de libertad, el tratamiento no excederá de seis meses.
 
+*Párrafo adicionado BOGE 16-12-2019*
+
 ###### Artículo 200 Bis.
 
-*ADICIONADO, B.O. 11 DE JULIO DE 2024*
-
-Violencia Vicaria: A quien, siendo o haya sido cónyuge, concubino o concubina o haya mantenido relación de afectividad con una persona a la que maltrate física, psicológica o económicamente, utilizando a las hijas e hijos, a familiares, a personas apreciadas por ella o mascotas como instrumento para dañarla, se le impondrán de uno a cuatro años de prisión, el pago total de la reparación de los daños y perjuicios ocasionados, la pérdida de los derechos que tenga respecto de la víctima, incluidos los de carácter sucesorio y prohibición de ir a una circunscripción territorial determinada o de residir en ella.
+Violencia Vicaria. A quien, siendo o haya sido cónyuge, concubino o concubina o haya mantenido relación de afectividad con una persona a la que maltrate física, psicológica o económicamente, utilizando a las hijas e hijos, a familiares, a personas apreciadas por ella o mascotas como instrumento para dañarla, se le impondrán de uno a cuatro años de prisión, el pago total de la reparación de los daños y perjuicios ocasionados, la pérdida de los derechos que tenga respecto de la víctima, incluidos los de carácter sucesorio y prohibición de ir a una circunscripción territorial determinada o de residir en ella.
 
 Al responsable de violencia vicaria, se le someterá a tratamiento psicológico especializado, el cual tendrá la duración que la autoridad jurisdiccional competente disponga, sin exceder el tiempo de la sanción de prisión y sin perjuicio de la aplicación de otros tratamientos.
 
+*Artículo adicionado BOGE 11-07-2024*
+
 ###### Artículo 201.
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 14 DE AGOSTO DE 2024*
-
 Definiciones. Para los efectos de los artículos anteriores se considera:
+
+*Párrafo reformado BOGE 14-08-2024*
 
 I. Maltrato físico.- Todo acto de agresión intencional en el que se utilice alguna parte del cuerpo, objeto, elemento o sustancia para sujetar, inmovilizar o causar daño a la integridad física de otra persona.
 
@@ -2082,39 +2146,35 @@ II. Maltrato psicológico o emocional.- Todo acto u omisión, tales como prohibi
 
 III. Miembro de la familia.- Toda persona que se encuentra unida por una relación de matrimonio, concubinato o por un lazo de parentesco consanguíneo, en línea recta ascendente o descendente, sin limitación de grado, o parentesco colateral o afín hasta el cuarto grado, así como parentesco civil.
 
-###### Artículo 201 Bis.
+Se deroga
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 14 DE AGOSTO DE 2024*
+*Párrafo derogado BOGE 30-11-2022*
+
+###### Artículo 201 Bis.
 
 Los delitos a que se refieren los artículos anteriores se perseguirán por querella, excepto cuando se cometan con la participación de dos o más personas, con el uso de armas de fuego o punzocortantes y se deje cicatriz permanente en alguna parte del cuerpo o se tengan documentados antecedentes o denuncias de violencia familiar cometidos por el mismo agresor contra la víctima, o según corresponda, cuando esta última:
 
-*ADICIONADA, B.O. 30 DE NOVIEMBRE DE 2022*
+*Párrafo reformado BOGE 14-08-2024*
 
 I. Sea menor de edad, incapaz o no tenga la capacidad de comprender el significado del hecho;
 
-*ADICIONADA, B.O. 30 DE NOVIEMBRE DE 2022*
-
 II. Presente una discapacidad sensorial, física o mental, total o parcial, temporal o permanente;
-
-*ADICIONADA, B.O. 30 DE NOVIEMBRE DE 2022*
 
 III. Sea mayor de sesenta años de edad;
 
-*ADICIONADA, B.O. 30 DE NOVIEMBRE DE 2022*
-
 IV. Sea una mujer en estado de embarazo o durante los tres meses posteriores al parto;
-
-*ADICIONADA, B.O. 30 DE NOVIEMBRE DE 2022*
 
 V. Exista imposibilidad de la víctima de denunciar:
 
-###### Artículo 202.
+*Artículo adicionado BOGE 30-11-2022*
 
-*REFORMADO, B.O. 20 DE NOVIEMBRE DE 2025*
+###### Artículo 202.
 
 Violencia familiar equiparada. Se equipara a la violencia familiar y se sancionará con las mismas penas y medidas de seguridad, a quien realice cualquiera de los actos u omisiones señalados en los artículos anteriores en contra de la persona con quien tenga una relación de noviazgo, incluyendo al ex cónyuge, ex concubino, ex concubina, así como quien esté sujeto a su custodia, protección o cuidado, o tenga el cargo de tutor o curador sobre la persona, o de aquellas personas que no reúnen los requisitos para constituir concubinato, siempre que hagan vida en común. Este delito se perseguirá por querella.
 
 Para los efectos del párrafo anterior, se entenderá por noviazgo la relación personal, sentimental, emocional y afectiva, permanente o transitoria entre dos personas, de entre las cuales existe la voluntad de compartir y/o destinar tiempo juntos por cualquier medio, pudiendo existir o no promesa y/o planes de formalizar su relación mediante la celebración del matrimonio o llevar a cabo un concubinato.
+
+*Artículo reformado BOGE 20-11-2025*
 
 ###### Artículo 203.
 
@@ -2124,37 +2184,33 @@ Violencia por alienación parental. Al que ejerciendo la custodia sobre el menor
 
 Medidas de protección victimal. En los casos vinculados a violencia familiar, el Ministerio Público cuando la víctima se encuentre en riesgo, solicitará al juez la aplicación de medidas de protección para la víctima y este resolverá de forma inmediata.
 
-#### Capítulo II · DISCRIMINACIÓN
+#### CAPÍTULO II · DISCRIMINACIÓN
 
 ###### Artículo 205.
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 10 DE ABRIL DE 2019*
-
 Discriminación. Se impondrán de uno a tres años de prisión o multa de cincuenta a doscientos días y de cien a trescientos días de trabajo a favor de la comunidad, a quien por motivo de género, edad, estado civil, embarazo, raza, procedencia étnica, idioma, religión, ideología, preferencia sexual, color de piel, nacionalidad, origen, posición social, trabajo, profesión, posición económica, discapacidad, características físicas, estado de salud o cualquier circunstancia que atente contra la dignidad humana y tenga por objeto anular o afectar los derechos o libertades de las personas:
+
+*Párrafo reformado BOGE 10-04-2019*
 
 I. Provoque o incite al odio o a la violencia;
 
 II. Niegue a una persona un servicio o una prestación a la que tenga derecho;
 
-*REFORMADA, B.O. 10 DE ABRIL DE 2019*
-
 III. Veje o excluya a alguna persona;
 
-*REFORMADA, B.O. 10 DE ABRIL DE 2019*
+*Fracción reformada BOGE 10-04-2019*
 
 IV. Niegue o restrinja derechos laborales;
 
-*ADICIONADA, B.O. 10 DE ABRIL DE 2019*
-
 V. Niegue o límite un servicio de salud, principalmente a la mujer en relación con el embarazo; o
 
-*ADICIONADA, B.O. 10 DE ABRIL DE 2019*
+*Fracción adicionada BOGE 10-04-2019*
 
 VI. Niegue o restrinja derechos Educativos.
 
-###### Artículo 205 Bis.
+*Fracción adicionada BOGE 10-04-2019*
 
-*ADICIONADO, B.O. 31 DE JULIO DE 2021*
+###### Artículo 205 Bis.
 
 Se impondrá de dos a seis años de prisión y multa de mil a dos mil veces el valor diario de la Unidad de Medida y Actualización a quien realice, imparta, aplique, obligue o financie cualquier tipo de tratamiento, terapia, servicio o práctica que obstaculice, restrinja, impida, menoscabe, anule o suprima la orientación sexual, identidad o expresión de género de una persona.
 
@@ -2168,23 +2224,27 @@ b) Quien se valga de función pública para cometer el delito, y
 
 c) Cuando la persona autora emplee violencia física, psicológica o moral en contra de la víctima.
 
-*NOTA: EL 10 DE ABRIL DE 2023, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 130/2021, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA DEL PÁRRAFO PENÚLTIMO DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 1 DE AGOSTO DE 2021, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 2778, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+En los casos del inciso b), además de las sanciones señaladas, se castigará con destitución e inhabilitación para desempeñar el cargo o comisión o cualquiera otro de carácter público o similar, hasta por un tiempo igual a la pena impuesta. [En caso de reincidencia, la inhabilitación será definitiva].
 
-En los casos del inciso b), además de las sanciones señaladas, se castigará con destitución e inhabilitación para desempeñar el cargo o comisión o cualquiera otro de carácter público o similar, hasta por un tiempo igual a la pena impuesta. EN CASO DE REINCIDENCIA, LA INHABILITACIÓN SERÁ DEFINITIVA.
+Párrafo con declaración de invalidez en porción normativa por sentencia de la SCJN a Acción de Inconstitucionalidad 130/2021
 
 Este delito se investigará y perseguirá de oficio o por denuncia.
 
-###### Artículo 206.
+*Artículo adicionado BOGE 31-07-2021*
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 10 DE ABRIL DE 2019*
+*NOTA: EL 10 DE ABRIL DE 2023, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 130/2021, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA DEL PÁRRAFO PENÚLTIMO DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 1 DE AGOSTO DE 2021, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 2778, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+
+###### Artículo 206.
 
 Agravantes. Al servidor público que, por las razones previstas en el primer párrafo del artículo anterior, niegue o retarde a una persona un trámite, servicio o prestación al que tenga derecho, se le aumentará la pena a que se refiere el artículo anterior, hasta en una mitad. Así mismo, se le impondrá destitución o inhabilitación para el desempeño de cualquier cargo, empleo o comisión pública por el mismo lapso de la privación de la libertad impuesta. Cuando las conductas sean cometidas por persona con la que la víctima tenga una relación de subordinación laboral, la pena se incrementará en una mitad. Asimismo, se incrementará la pena cuando los actos discriminatorios limiten el acceso a las garantías jurídicas indispensables para la protección de todos los derechos humanos.
 
+*Párrafo reformado BOGE 10-04-2019*
+
 Este delito se perseguirá por querella, salvo que se trate de grupos vulnerables.
 
-### Título OCTAVO · DELITOS CONTRA EL CUMPLIMIENTO DE LA OBLIGACIÓN ALIMENTARIA
+### TÍTULO OCTAVO · DELITOS CONTRA EL CUMPLIMIENTO DE LA OBLIGACIÓN ALIMENTARIA
 
-#### Capítulo ÚNICO · Capítulo ÚNICO
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 207.
 
@@ -2200,7 +2260,7 @@ I. Aun cuando el acreedor alimentario haya sido dejado al cuidado o reciba ayuda
 
 II. Proporcione de manera irregular los recursos a favor de las personas con las que tenga obligación alimentaria en relación a los plazos fijados en una resolución judicial o por convenio suscrito ante una autoridad judicial o distinta a ésta en uso de sus atribuciones; o
 
-III. Proporciones (sic) de modo parcial los recursos a favor de las personas con las que tenga obligación alimentaria en relación a los plazos fijados en una resolución judicial o por convenio suscrito ante una autoridad distinta a la judicial en uso de sus atribuciones.
+III. Proporciones de modo parcial los recursos a favor de las personas con las que tenga obligación alimentaria en relación a los plazos fijados en una resolución judicial o por convenio suscrito ante una autoridad distinta a la judicial en uso de sus atribuciones.
 
 En el caso de los alimentos de los excónyuges, el incumplimiento de las obligaciones alimentarias derivadas de los convenios o resoluciones judiciales en materia de divorcio, sólo tendrá carácter delictivo, cuando se pruebe que el excónyuge titular del derecho pudo sufrir daños en su salud por la omisión, al no tener bienes propios y estar incapacitado para trabajar.
 
@@ -2218,9 +2278,9 @@ Perdón del ofendido. Cuando la persona legitimada para ello otorgue el perdón,
 
 Los delitos previstos en este capítulo se perseguirán por querella. A falta de querella del ofendido o su representante, cuando la víctima sea menor de edad o incapacitado, el Ministerio Público procederá de oficio.
 
-### Título NOVENO · DELITOS CONTRA LA FILIACIÓN Y EL MATRIMONIO
+### TÍTULO NOVENO · DELITOS CONTRA LA FILIACIÓN Y EL MATRIMONIO
 
-#### Capítulo I · ALTERACIÓN DEL ESTADO CIVIL
+#### CAPÍTULO I · ALTERACIÓN DEL ESTADO CIVIL
 
 ###### Artículo 212.
 
@@ -2246,7 +2306,7 @@ VIII. La madre o padre que al acudir a registrar al menor oculte su estado civil
 
 Exclusión de la pena. En el caso de la fracción I del artículo anterior, no se procederá contra el sujeto activo si éste actuó por motivos humanitarios.
 
-#### Capítulo II · BIGAMIA
+#### CAPÍTULO II · BIGAMIA
 
 ###### Artículo 214.
 
@@ -2260,9 +2320,11 @@ II. Contraiga matrimonio con una persona casada, si conocía el impedimento al t
 
 Consecuencias jurídicas. A quien incurra en la fracción primera del artículo anterior se le impondrá de quinientos a setecientos días multa y cien a doscientas jornadas de trabajo a favor de la comunidad. A quien incurra en la fracción segunda se le impondrá de cien a doscientas jornadas de trabajo a favor de la comunidad.
 
-### Título DÉCIMO · DELITOS CONTRA EL RESPETO A LOS CADÁVERES
+### TÍTULO DÉCIMO · DELITOS CONTRA EL RESPETO
 
-#### Capítulo ÚNICO · Capítulo ÚNICO
+A LOS CADÁVERES
+
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 216.
 
@@ -2284,23 +2346,25 @@ I. Viole un túmulo, sepulcro, sepultura o féretro; o
 
 II. Profane un cadáver o restos humanos con actos de vilipendio, mutilación, brutalidad o necrofilia.
 
-### Título DÉCIMO PRIMERO · DELITOS CONTRA LA PAZ DE LAS PERSONAS Y LA INVIOLABILIDAD DEL DOMICILIO
+### TÍTULO DÉCIMO PRIMERO · DELITOS CONTRA LA PAZ DE LAS PERSONAS
 
-#### Capítulo I · AMENAZAS Y COBRANZA EXTRAJUDICIAL ILEGAL
+Y LA INVIOLABILIDAD DEL DOMICILIO
+
+#### CAPÍTULO I · AMENAZAS Y COBRANZA EXTRAJUDICIAL ILEGAL
+
+*Denominación del Capítulo reformada BOGE 30-11-2017*
 
 ###### Artículo 218.
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 10 DE ABRIL DE 2019*
+Amenazas. Al que amenace a otro con causarle un daño en alguno sus bienes jurídicos o en los de un tercero con quien el ofendido tenga vínculos de amor, amistad, parentesco o gratitud, se le impondrá prisión de uno a cuatro años de prisión o multa de cien a trescientos días y de cien a doscientas jornadas de trabajo a favor de la comunidad.
 
-Amenazas. Al que amenace a otro con causarle un daño en alguno sus bienes jurídicos o en los de un tercero con quien el ofendido tenga vínculos de amor, amistad, parentesco o gratitud, se le impondrá prisión (sic) de uno a cuatro años de prisión o multa de cien a trescientos días y de cien a doscientas jornadas de trabajo en favor de la comunidad.
+*Párrafo reformado BOGE 10-04-2019*
 
 En este caso procede a criterio del juez, prohibir al condenado que vaya o resida en el lugar en que habita el amenazado, por un término no menor a seis meses ni mayor a tres años, contados desde el cumplimiento de la pena de prisión o desde la concesión de un beneficio de libertad.
 
-*ADICIONADO, B.O. 10 DE ABRIL DE 2019*
-
 El delito de amenazas se perseguirá por querella de parte. Cuando el sujeto activo pertenezca a grupos delictivos relacionados con delincuencia organizada o la amenaza sea abierta a una Institución gubernamental se perseguirá por oficio.
 
-*ADICIONADO [N. DE E. CON SUS FRACCIONES], B.O. 10 DE ABRIL DE 2019*
+*Párrafo adicionado BOGE 10-04-2019*
 
 Con independencia de la sanción impuesta en sentencia; al responsable de la comisión del delito de amenazas se le exigirá caución de no ofender:
 
@@ -2310,19 +2374,17 @@ II. Si las amenazas son por medio de emblemas o señas, jeroglíficos o frases d
 
 III. Si la amenaza tiene por condición que el amenazado no ejecute un hecho ilícito en sí.
 
-*ADICIONADO, B.O. 10 DE ABRIL DE 2019*
-
 En este caso también se exigirá caución al amenazado, si el juez lo estima necesario. Si el responsable no otorga la caución de no ofender se le impondrá la pena establecida en el primer párrafo.
 
-*ADICIONADO, B.O. 10 DE ABRIL DE 2019*
+*Párrafo adicionado BOGE 10-04-2019*
 
 Si el amenazador cumple su amenaza se acumulará la sanción de esta y la del delito que resulte. Si el amenazador exigió que el amenazado cometiera un delito, a la sanción de la amenaza se acumulará la que le corresponda en su caso, por su participación o autoría mediata en el delito que resulte.
 
-###### Artículo 218 BIS.
+*Párrafo adicionado BOGE 10-04-2019*
 
-*ADICIONADO, B.O. 30 DE NOVIEMBRE DE 2017*
+###### Artículo 218 Bis.
 
-Cobranza Extrajudicial Ilegal: A quien por sí o por interpósita persona, lleve a cabo la actividad de cobranza extrajudicial ilegal, se le impondrán de uno a cuatro años de prisión y multa de veinticinco mil a cien mil pesos.
+Cobranza Extrajudicial Ilegal. A quien por sí o por interpósita persona, lleve a cabo la actividad de cobranza extrajudicial ilegal, se le impondrán de uno a cuatro años de prisión y multa de veinticinco mil a cien mil pesos.
 
 Si utiliza además documentos o sellos falsos, la pena y la sanción económica aumentaran una mitad.
 
@@ -2330,11 +2392,13 @@ Si ocurriere en usurpación de funciones o de profesión, se aplicarán las regl
 
 Se entiende por cobranza extrajudicial ilegal el uso de la violencia o la intimidación, ya sea personalmente o a través de cualquier medio, para requerir el pago de una deuda derivada de actividades mercantiles, incluyendo créditos o financiamiento que hayan sido otorgados originalmente por personas dedicadas habitual y profesionalmente a esta actividad, con independencia del tenedor de los derechos de cobro al momento de llevar a cabo la cobranza. No se considerará como intimidación informar aquellas consecuencias posibles y jurídicamente válidas del impago o la capacidad de iniciar acciones legales en contra del deudor, aval, obligado solidario o cualquier tercero relacionado a estos, cuando éstas sean jurídicamente posibles.
 
-#### Capítulo I BIS · ACECHO
+*Artículo adicionado BOGE 30-11-2017*
+
+#### CAPÍTULO I BIS · ACECHO
+
+*Capítulo adicionado BOGE 10-10-2026*
 
 ###### Artículo 218 TER.
-
-*ADICIONADO, B.O. 10 DE OCTUBRE DE 2026*
 
 Comete el delito de acecho quien, por cualquier medio físico o digital, por sí o por interpósita persona, realice de manera reiterada y sin el consentimiento de la víctima dos o más actos dirigidos específicamente en su contra, con la finalidad de intimidarla, coaccionarla, controlarla o afectar su libertad o seguridad personal, generándole una afectación relevante en su vida cotidiana, tranquilidad o seguridad.
 
@@ -2362,8 +2426,6 @@ Las penas previstas en este artículo se impondrán sin perjuicio de las que pud
 
 ###### Artículo 218 QUARTER.
 
-*ADICIONADO, B.O. 10 DE OCTUBRE DE 2026*
-
 Las penas previstas en el artículo anterior se incrementarán hasta en dos terceras partes, cuando concurra cualquiera de las circunstancias siguientes:
 
 I. La víctima sea niña, niño o adolescente, persona adulta mayor, persona con discapacidad, mujer o se encuentre en situación de vulnerabilidad;
@@ -2384,8 +2446,6 @@ VIII. Las conductas se realicen con motivos de género o en un contexto de viole
 
 ###### Artículo 218 QUINQUIES.
 
-*ADICIONADO, B.O. 10 DE OCTUBRE DE 2026*
-
 No se actualizará el delito de acecho cuando las conductas previstas en este capítulo se realicen en ejercicio legítimo de la libertad de expresión, del derecho a la información, de la actividad periodística, académica, de investigación o de defensa de derechos humanos, respecto de hechos o asuntos de interés público, siempre que concurran los requisitos siguientes:
 
 I. Que la conducta tenga una finalidad predominantemente informativa, investigativa, académica, de denuncia o de documentación de hechos de relevancia pública;
@@ -2398,7 +2458,7 @@ IV. Que no tenga por objeto, ni sea manifiestamente apta para intimidar o forzar
 
 La exclusión prevista en este artículo no será aplicable cuando, bajo la apariencia de actividad periodística, informativa, académica o de denuncia, se ejecuten actos de hostigamiento personal manifiestamente desvinculados de un interés público real o realizados con ánimo de intimidación, represalia o amedrentamiento.
 
-#### Capítulo II · ALLANAMIENTO
+#### CAPÍTULO II · ALLANAMIENTO
 
 ###### Artículo 219.
 
@@ -2412,13 +2472,13 @@ Allanamiento de despacho, oficina o establecimiento mercantil. A quien sin el co
 
 Los delitos previstos en este Capítulo se perseguirán por querella.
 
-### Título DÉCIMO SEGUNDO · DELITO CONTRA LA CONFIDENCIALIDAD
+### TÍTULO DÉCIMO SEGUNDO · DELITO CONTRA LA CONFIDENCIALIDAD
 
-#### Capítulo ÚNICO · REVELACIÓN DE SECRETO
+#### CAPÍTULO ÚNICO · REVELACIÓN DE SECRETO
 
 ###### Artículo 221.
 
-Revelación de secreto. A quien sin consentimiento de quien tenga derecho a otorgarlo y en perjuicio de cualquier persona, revele un secreto o comunicación reservada, que por cualquier forma haya conocido o se le haya confiado o lo emplee en provecho propio o ajeno, se le impondrán (sic) multa de cincuenta a doscientos días o de cien a doscientos días de trabajo a favor de la comunidad.
+Revelación de secreto. A quien sin consentimiento de quien tenga derecho a otorgarlo y en perjuicio de cualquier persona, revele un secreto o comunicación reservada, que por cualquier forma haya conocido o se le haya confiado o lo emplee en provecho propio o ajeno, se le impondrán multa de cincuenta a doscientos días o de cien a doscientos días de trabajo a favor de la comunidad.
 
 ###### Artículo 222.
 
@@ -2426,35 +2486,33 @@ Agravación de la pena. Si el sujeto activo conoció o recibió el secreto o com
 
 Cuando el sujeto activo sea servidor público, se le impondrá, además, destitución e inhabilitación de uno a tres años.
 
-### Título DÉCIMO TERCERO · DELITOS CONTRA EL PATRIMONIO
+### TÍTULO DÉCIMO TERCERO · DELITOS CONTRA EL PATRIMONIO
 
-#### Capítulo I · ROBO
+#### CAPÍTULO I · ROBO
 
 ###### Artículo 223.
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 16 DE DICIEMBRE DE 2019*
-
 Robo. Al que se apodere de una cosa mueble ajena sin consentimiento de quien legalmente pueda otorgarlo.
+
+*Párrafo reformado BOGE 16-12-2019*
 
 Se dará por consumado el robo desde que el activo tiene en su poder la cosa robada, aun cuando la abandone o lo desapoderen de ella.
 
 ###### Artículo 224.
 
-*REFORMADO, B.O. 16 DE DICIEMBRE DE 2019*
-
 Punibilidad del Robo. A quien cometa el delito de robo se le impondrá:
 
-I. De seis meses a tres años de prisión y hasta cien días multa, cuando el valor de lo robado no exceda de ochenta veces el valor diario de (sic) Unidad de Medida y Actualización;
+I. De seis meses a tres años de prisión y hasta cien días multa, cuando el valor de lo robado no exceda de ochenta veces el valor diario de Unidad de Medida y Actualización;
 
 II. De tres a seis años de prisión y de cien a doscientos días multa, cuando el valor de lo robado exceda de ochenta veces pero no de doscientos cincuenta veces el valor de la Unidad de Medida y Actualización; y
 
 III. De seis a catorce años de prisión y de doscientos hasta quinientos días multa, cuando el valor de lo robado exceda de doscientos cincuenta veces el valor diario de la Unidad de Medida y Actualización.
 
-Cuando el valor de lo robado no exceda de cuarenta veces el valor diario de la Unidad de Medida y Actualización, y se trate de un delincuente primario, que haya admitido su responsabilidad durante la investigación inicial y restituya el objeto materia del delito o su importe, el Ministerio Público suspenderá el ejercicio de la acción penal, siempre que el imputado no haya empleado violencia sobre las personas y no se trate de las hipótesis prevista (sic) en el artículo 228 fracciones I y II de este Código, apercibiéndole formalmente, dejando constancia, de que en caso de cometer un nuevo robo dentro del término de tres años, se ejercitará acción penal por éste y el último delito cometido.
+Cuando el valor de lo robado no exceda de cuarenta veces el valor diario de la Unidad de Medida y Actualización, y se trate de un delincuente primario, que haya admitido su responsabilidad durante la investigación inicial y restituya el objeto materia del delito o su importe, el Ministerio Público suspenderá el ejercicio de la acción penal, siempre que el imputado no haya empleado violencia sobre las personas y no se trate de las hipótesis prevista en el artículo 228 fracciones I y II de este Código, apercibiéndole formalmente, dejando constancia, de que en caso de cometer un nuevo robo dentro del término de tres años, se ejercitará acción penal por éste y el último delito cometido.
+
+*Artículo reformado BOGE 16-12-2019*
 
 ###### Artículo 225.
-
-*REFORMADO, B.O. 16 DE DICIEMBRE DE 2019*
 
 Robo específico. Se impondrán las mismas penas previstas en el artículo anterior, a quien sin consentimiento de la persona que legalmente puede otorgarlo:
 
@@ -2464,31 +2522,31 @@ II. La disposición de una cosa mueble ejecutada por el dueño, si la cosa se en
 
 El delito de robo específico se perseguirá por querella de parte ofendida.
 
-###### Artículo 226.
+*Artículo reformado BOGE 16-12-2019*
 
-*REFORMADO, B.O. 16 DE DICIEMBRE DE 2019*
+###### Artículo 226.
 
 Cuantía indeterminada. Para estimar la cuantía del robo se estará únicamente al valor intrínseco del objeto de apoderamiento; pero si por alguna circunstancia no fuere estimable en dinero, o si por su naturaleza no fuere posible fijar su valor, se impondrá prisión de tres días hasta cinco años.
 
 En la tentativa de robo, cuando no fuere posible determinar su monto, se estará a lo dispuesto por el artículo 81 de este Código.
 
-###### Artículo 227.
+*Artículo reformado BOGE 16-12-2019*
 
-*REFORMADO, B.O. 16 DE DICIEMBRE DE 2019*
+###### Artículo 227.
 
 Robo en terreno rústico. A quien cometa el delito de robo en terreno rústico, además de las penas previstas en el artículo 224 se le impondrá de uno a cinco años de prisión y de cien hasta doscientos días multa, cuando este se realice respecto de semillas o cualesquiera otros artículos destinados al aprovechamiento agrícola, forestal, agropecuario o respecto de productos de la misma índole o de maquinaria, insumos, instrumentos o equipo de pesca o productos que se encuentren en el lugar de explotación pesquera o acuícola; frutos recolectados o pendientes de recolectar, postes, alambres u otros materiales que sirvan como cercos a las áreas de siembra, motor eléctrico o cualquier parte de este, tubería para riego, maquinaria agrícola o cualesquiera otro equipo, componente o accesorio destinado al aprovechamiento agropecuario, pesquero o acuícola.
 
-Las penas para el delito previsto en este artículo se incrementarán de uno a tres años cuando se cometa en contra de bienes propiedad del Estados (sic) o de los Municipios. En el presente artículo será aplicable la excluyente de acción penal, prevista en los términos del último párrafo del artículo 224 de este Código.
+Las penas para el delito previsto en este artículo se incrementarán de uno a tres años cuando se cometa en contra de bienes propiedad del Estados o de los Municipios. En el presente artículo será aplicable la excluyente de acción penal, prevista en los términos del último párrafo del artículo 224 de este Código.
 
-###### Artículo 227 BIS.
+*Artículo reformado BOGE 16-12-2019*
 
-*ADICIONADO, B.O. 16 DE DICIEMBRE DE 2019*
+###### Artículo 227 Bis.
 
 Robo de partes de instalaciones de servicios básicos e industrias. Se impondrá de uno a cinco años de prisión y de cincuenta hasta doscientos días multa, a quien se apodere o sustraiga sin derecho y sin consentimiento de la persona que pueda disponer de él, de piezas, cordones, cableado o metales de instalaciones de energía eléctrica o hidráulicas, partes de medidores de agua, energía eléctrica y gas, así como equipamiento urbano, industrial y de la construcción de obras, o en cualquier parte de los mismos, o bien en algún objeto o componente integrado o adherido a aquéllos.
 
-###### Artículo 227 TER.
+*Artículo adicionado BOGE 16-12-2019*
 
-*ADICIONADO, B.O. 16 DE DICIEMBRE DE 2019*
+###### Artículo 227 Ter.
 
 Robo con violencia. Si el robo se ejecuta con violencia, a la pena que corresponda por el robo simple, se agregarán de tres a seis años de prisión. Hay violencia física o moral, pudiendo recaer la primera sobre las personas o las cosas. Si la violencia en las personas constituyere otro delito, se aplicarán las reglas de la acumulación.
 
@@ -2498,9 +2556,9 @@ La violencia a las personas se distingue de física o moral. Se entiende por vio
 
 Se equipara a la violencia moral, cuando la víctima haya sido intimidada, mediante la utilización de juguetes u otros objetos que tengan apariencia, forma o configuración de armas de fuego, de pistolas de municiones o aquellas que arrojen proyectiles a través de aire o gas comprimido.
 
-###### Artículo 227 QUÁTER.
+*Artículo adicionado BOGE 16-12-2019*
 
-*ADICIONADO, B.O. 16 DE DICIEMBRE DE 2019*
+###### Artículo 227 Quáter.
 
 Equiparación al robo con violencia. Para la imposición de la sanción se tendrá también por robo como hecho con violencia:
 
@@ -2512,9 +2570,9 @@ III. Cuando es cometido por una o más personas armadas o portando instrumentos 
 
 IV. Cuando es cometido con premeditación o asechanza.
 
-###### Artículo 227 QUINQUIES.
+*Artículo adicionado BOGE 16-12-2019*
 
-*ADICIONADO, B.O. 16 DE DICIEMBRE DE 2019*
+###### Artículo 227 Quinquies.
 
 Robo por querella. El robo se perseguirá por querella de parte ofendida en los casos siguientes:
 
@@ -2522,19 +2580,19 @@ I. Cuando sea cometido por y contra quienes tenga una relación de parentesco co
 
 II. Cuando se trate de las hipótesis previstas en el artículo 225 de este código; y
 
-*REFORMADA, B.O. 24 DE ABRIL DE 2023*
+III. Cuando se trate de las hipótesis previstas en los inciso h) y j) de la fracción I e incisos b), c), d) y e) de la fracción II del artículo 228 de este Código.
 
-III. Cuando se trate de las hipótesis previstas en los inciso (sic) h) y j) de la fracción I e incisos b), c), d) y e) de la fracción II del artículo 228 de este Código.
+*Fracción reformada BOGE 24-04-2023*
 
-###### Artículo 227 Sexies.
+*Artículo adicionado BOGE 16-12-2019*
 
-*ADICIONADO, B.O. 16 DE DICIEMBRE DE 2019*
+###### Artículo 227 Sexties.
 
 Robo de uso. Al que se le impute el hecho de haber tomado una cosa ajena sin consentimiento del dueño o legítimo poseedor y acredite haberla tomado con carácter temporal no para apropiársela o venderla, se le impondrá de uno a seis meses de prisión, siempre que justifique no haberse negado a devolverla, si se le requirió para ello. Además pagará al ofendido como reparación del daño, el doble del alquiler, arrendamiento o intereses de la cosa usada, conforme a los valores del mercado, por todo el tiempo que la haya retenido.
 
-###### Artículo 228.
+*Artículo adicionado BOGE 16-12-2019*
 
-*REFORMADO, B.O. 16 DE DICIEMBRE DE 2019*
+###### Artículo 228.
 
 Robo calificado. Para los supuestos de robo calificado, se estará a lo dispuesto de la siguiente manera:
 
@@ -2548,7 +2606,7 @@ c) Cuando se cometa de noche o por dos o más personas;
 
 d) Cuando se cometa en establecimiento comercial o de servicios, cuando esté abierto al público;
 
-e) Cuando se cometa en contra de persona con discapacidad, menor de dieciocho o mayor de más (sic) de sesenta años de edad, o que no tenga la capacidad para comprender el significado del hecho o que por cualquier causa no pueda resistirlo;
+e) Cuando se cometa en contra de persona con discapacidad, menor de dieciocho o mayor de más de sesenta años de edad, o que no tenga la capacidad para comprender el significado del hecho o que por cualquier causa no pueda resistirlo;
 
 f) Cuando se cometa en contra de una oficina bancaria, recaudadora u otra en que se conserven caudales o valores, o contra personas que las custodien o transporten;
 
@@ -2568,7 +2626,7 @@ m) Cuando se cometa sobre expedientes, libros o documentos existentes en oficina
 
 n) Cuando se cometa por quien haya sido o sea miembro de algún cuerpo de seguridad pública o personal operativo de empresas que presten servicios de seguridad privada, aunque no esté en servicio; y
 
-O) Cuando se cometa sobre embarcaciones o cosas que se encuentren en éstas.
+o) Cuando se cometa sobre embarcaciones o cosas que se encuentren en éstas.
 
 II. Se impondrá prisión de cinco a diez años y multa de hasta quinientos días:
 
@@ -2592,17 +2650,17 @@ h) Sobre equipaje o valores de viajero, encontrándose la víctima en terminales
 
 Se aumentará la pena de prisión de tres a seis años, cuando en las hipótesis de robo contempladas en el presente artículo se cometan con violencia.
 
-###### Artículo 228 Bis.
+*Artículo reformado BOGE 16-12-2019*
 
-*ADICIONADO, B.O. 20 DE JUNIO DE 2019*
+###### Artículo 228 Bis.
 
 Robo de Vehículo. Al que se apodere de un vehículo de motor, sin derecho y sin consentimiento de la persona que pueda disponer de él con arreglo a la ley, se le impondrán de seis a quince años de prisión y de quinientos a mil días multa.
 
 Si el robo del vehículo se ejecutare con violencia, a la pena impuesta se le agregarán de dos a cuatro años de prisión.
 
-###### Artículo 228 Ter.
+*Artículo adicionado BOGE 20-06-2019*
 
-*ADICIONADO, B.O. 20 DE JUNIO DE 2019*
+###### Artículo 228 Ter.
 
 Robo equiparado de vehículo de motor. Se le impondrán de cuatro a ocho años de prisión y de cien a quinientos días multa, a quien:
 
@@ -2622,9 +2680,7 @@ VII. Posea, use, compre, custodie, transporte o traslade aun gratuitamente vehí
 
 VIII. Posea, use, compre, custodie o de cualquier otra manera adquiera o reciba parte o partes de algún o algunos vehículos de motor robados o con reporte de robo.
 
-*ADICIONADA, B.O. 10 DE OCTUBRE DE 2026*
-
-IX. Tras arrendar un vehículo de propulsión mecánica desvie el uso para el que le fue entregado por el arrendador, por alguna de las circunstancias siguientes:
+IX. Tras arrendar un vehículo de propulsión mecánica desvíe el uso para el que le fue entregado por el arrendador, por alguna de las circunstancias siguientes:
 
 a) Lo desmantele o comercialice conjunta o separadamente sus partes;
 
@@ -2638,13 +2694,13 @@ e) Traslade el vehículo de propulsión mecánica a otra entidad federativa o al
 
 f) Utilice el vehículo de propulsión mecánica en la comisión de otro u otros delitos dolosos;
 
-*[N. DE E. PERTENECE A LA FRACCIÓN IX,, B.O. 10 DE OCTUBRE DE 2026]*
-
 No se considerará robo equiparado de vehículos cuando el arrendatario, por causas justificadas, no pueda devolver el vehículo en el tiempo estipulado y lo comunique de manera inmediata al arrendador, sujetándose al pago de la compensación previamente acordada con el arrendador del vehículo.
 
-###### Artículo 228 Quáter.
+*Fracción adicionada BOGE 10-10-2026*
 
-*ADICIONADO, B.O. 20 DE JUNIO DE 2019*
+*Artículo adicionado BOGE 20-06-2019*
+
+###### Artículo 228 Quáter.
 
 Excluyente de la acción penal. Será causa excluyente de la acción penal el contar desde antes de la radicación del Número Único de Caso correspondiente, con documento expedido por la Procuraduría General de Justicia del Estado, que haga constar que en sus registros no se encuentra denuncia o reporte de robo de vehículo de motor de que se trate o de cualquiera de las partes de éste.
 
@@ -2658,33 +2714,35 @@ III. Haber recibido en custodia el vehículo de motor o cualquiera de sus partes
 
 Asimismo, no serán sancionadas las conductas a que se refieren las fracciones VII y VIII del artículo 228 Ter de este Código, cuando el vehículo de motor robado, parte o partes a que aluden dichas disposiciones, hayan sido proporcionados por persona a quien le opere respecto de tales bienes, alguna de las excluyentes a que se refiere el presente artículo.
 
-###### Artículo 228 Quinquies.
+*Artículo adicionado BOGE 20-06-2019*
 
-*ADICIONADO, B.O. 20 DE JUNIO DE 2019*
+###### Artículo 228 Quinquies.
 
 Al que use un vehículo de motor que porte placas de circulación de vehículo de motor robado o reportadas como robadas, se le impondrán de uno a cuatro años de prisión y hasta doscientos días multa.
 
-###### Artículo 228 Sexies.
+*Artículo adicionado BOGE 20-06-2019*
 
-*ADICIONADO, B.O. 20 DE JUNIO DE 2019*
+###### Artículo 228 Sexties.
 
 Si en los actos mencionados en los artículos 228 Bis, 228 Ter y 228 Quinquies, participa algún servidor público o persona que presta sus servicios para el Estado por contrato, además de las sanciones a que se refieren estos artículos, se le aumentará la pena de prisión hasta en una mitad más y se le inhabilitará para desempeñar cualquier empleo, cargo o comisión públicos por el período igual a la pena de prisión impuesta.
 
-#### Capítulo II · ABIGEATO
+*Artículo adicionado BOGE 20-06-2019*
+
+#### CAPÍTULO II · ABIGEATO
 
 ###### Artículo 229.
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 20 DE JUNIO DE 2019*
-
 Abigeato. Comete abigeato quien se apodere de una o más cabezas de ganado, sin consentimiento de la persona que pueda disponer de ellas conforme a la ley y se le impondrá prisión de dos a doce años, y hasta trescientos días multa, si el apoderamiento recae sobre una o más cabezas de ganado mayor o de sus crías y de uno a diez años de prisión y hasta doscientos días multa, si se realiza sobre una o más cabezas de ganado menor o de sus crías.
 
-*ADICIONADO, B.O. 20 DE JUNIO DE 2019*
+*Párrafo reformado BOGE 20-06-2019*
 
 El juez deberá ordenar el decomiso de los bienes que fueren utilizados como medio o instrumento para la comisión del ilícito.
 
-*ADICIONADO, B.O. 20 DE JUNIO DE 2019*
+*Párrafo adicionado BOGE 20-06-2019*
 
 En todo momento, el afectado podrá reclamar la reparación integral del daño, a través de la restitución de la cosa obtenida por el delito, y si no fuera posible, mediante el pago de la misma a su valor actualizado.
+
+*Párrafo adicionado BOGE 20-06-2019*
 
 ###### Artículo 230.
 
@@ -2692,59 +2750,59 @@ Apoderamiento en áreas custodiadas. Cuando el apoderamiento ocurra en áreas cu
 
 ###### Artículo 231.
 
-*REFORMADO, B.O. 20 DE JUNIO DE 2019*
-
 Ganado mayor y menor. Para efectos de este delito, se dividen las clases de ganado en dos:
 
 I. Ganado mayor: Las especies bovina y equina comprendiendo esta última la caballar, mular y asnal.
 
 II. Ganado menor: Las especies ovina, caprina, porcina, cunícola, apícola, aves y demás que constituyan una explotación zootécnica.
 
+*Artículo reformado BOGE 20-06-2019*
+
 ###### Artículo 232.
 
 Agravantes. Se aumentará en una tercera parte el mínimo y el máximo de la pena de prisión prevista para el abigeato:
 
-*REFORMADA, B.O. 20 DE JUNIO DE 2019*
-
 I. Cuando se ejerza violencia física sometiendo al legítimo poseedor para hacerse del ganado o darse a la fuga, ya sea a través de armas de fuego o cualquier otro recurso o instrumento que dañe su integridad física;
 
-II. Cuando los responsables actúen en grupos de dos o más personas.
+*Fracción reformada BOGE 20-06-2019*
 
-*ADICIONADA, B.O. 20 DE JUNIO DE 2019*
+II. Cuando los responsables actúen en grupos de dos o más personas;
 
 III. Cuando sea cometido por quien tenga una relación laboral, o de parentesco por consanguinidad o afinidad hasta el cuarto grado con el propietario del ganado;
 
-*ADICIONADA, B.O. 20 DE JUNIO DE 2019*
+*Fracción adicionada BOGE 20-06-2019*
 
 IV. Cuando se ejerza violencia moral sobre el legítimo poseedor, a través de amenazas, intimidaciones y presiones para hacerse del ganado ajeno;
 
-*ADICIONADA, B.O. 20 DE JUNIO DE 2019*
+*Fracción adicionada BOGE 20-06-2019*
 
 V. Participen servidores públicos en funciones relacionadas con el sector ganadero o instituciones policiales, de seguridad pública y de procuración de justicia, sus subalternos o personal dependiente de ellos, en alguna de las conductas señaladas en el presente capitulo;
 
-*ADICIONADA, B.O. 20 DE JUNIO DE 2019*
+*Fracción adicionada BOGE 20-06-2019*
 
 VI. Se autorice en rastros oficiales o lugares de matanza el sacrificio de ganado producto del abigeato bajo conocimiento de las circunstancias;
 
-*ADICIONADA, B.O. 20 DE JUNIO DE 2019*
+*Fracción adicionada BOGE 20-06-2019*
 
 VII. Sea cometido en horarios nocturnos;
 
-*ADICIONADA, B.O. 20 DE JUNIO DE 2019*
+*Fracción adicionada BOGE 20-06-2019*
 
 VIII. Cuando se generen daños a la propiedad donde se resguarda el ganado;
 
-*ADICIONADA, B.O. 20 DE JUNIO DE 2019*
+*Fracción adicionada BOGE 20-06-2019*
 
 IX. El sujeto activo tenga corrales construidos exprofesamente para el encierro del ganado producto del abigeato, sea en zona urbana o en campo despoblado;
 
-*ADICIONADA, B.O. 20 DE JUNIO DE 2019*
+*Fracción adicionada BOGE 20-06-2019*
 
 X. El sujeto activo tenga vehículos acondicionados para ocultar la movilización del ganado producto del abigeato; y cuente con vehículos de transporte público o privado; exprofeso para movilizar con discreción y ocultamiento el producto del abigeato; y
 
-*ADICIONADA, B.O. 20 DE JUNIO DE 2019*
+*Fracción adicionada BOGE 20-06-2019*
 
 XI. El sujeto activo posea bodegas, refrigeradores o un lugar destinado para transformar el producto del abigeato o de sus vestigios identificables.
+
+*Fracción adicionada BOGE 20-06-2019*
 
 ###### Artículo 233.
 
@@ -2754,43 +2812,43 @@ I. Desfigure, altere o borre las marcas o señales del ganado, con ánimo de apr
 
 II. Marque o señale en campo ajeno o propio, ganado perteneciente a un tercero, sin autorización de éste;
 
-*REFORMADA, B.O. 20 DE JUNIO DE 2019*
-
 III. Adquiera, venda, tenga en su poder, transporte o sacrifique ganado materia de un delito de abigeato, sabiendo su procedencia ilícita;
+
+*Fracción reformada BOGE 20-06-2019*
 
 IV. Justifique o ampare la adquisición, posesión, transporte o sacrifique ganado con documentación alterada o con documentos auténticos, cuando las marcas o señales no correspondan o estén alteradas.
 
-*ADICIONADA, B.O. 20 DE JUNIO DE 2019*
-
 V. Transporten, comercien y distribuyan productos cárnicos y derivados, procedentes del delito de abigeato;
 
-*ADICIONADA, B.O. 20 DE JUNIO DE 2019*
+*Fracción adicionada BOGE 20-06-2019*
 
 VI. Aporten recursos económicos o de cualquier especie, o colabore de cualquier manera al financiamiento, supervisión o fomento para posibilitar la ejecución de alguno de los delitos a que se refiere este capítulo;
 
-*ADICIONADA, B.O. 20 DE JUNIO DE 2019*
+*Fracción adicionada BOGE 20-06-2019*
 
 VII. Trasladen, comercien, enajenen o trafiquen de cualquier manera, pieles o cueros robados, que tuvieren borradas o alteradas la marca, fierro o huella, de un lugar a otro del Estado, a otra Entidad Federativa, o al extranjero;
 
-*ADICIONADA, B.O. 20 DE JUNIO DE 2019*
+*Fracción adicionada BOGE 20-06-2019*
 
 VIII. Transporten una o más cabezas de ganado ajeno, sin derecho y sin consentimiento del propietario;
 
-*ADICIONADA, B.O. 20 DE JUNIO DE 2019*
+*Fracción adicionada BOGE 20-06-2019*
 
 IX. Introduzcan, transporten, auxilien o documenten ganado procedente de otro país, sin contar con la documentación que acredite la legal procedencia;
 
-*ADICIONADA, B.O. 20 DE JUNIO DE 2019*
+*Fracción adicionada BOGE 20-06-2019*
 
 X. Reciban, ministren, aprovechen, o realicen actos de intermediario en el comercio de animales producto del abigeato;
 
-*ADICIONADA, B.O. 20 DE JUNIO DE 2019*
+*Fracción adicionada BOGE 20-06-2019*
 
 XI. Legalicen o intervengan en la realización, de documentos para acreditar la propiedad o posesión de animales producto del abigeato; y
 
-*ADICIONADA, B.O. 20 DE JUNIO DE 2019*
+*Fracción adicionada BOGE 20-06-2019*
 
 XII. Extraigan los dispositivos de identidad y demás medios de identificación del ganado.
+
+*Fracción adicionada BOGE 20-06-2019*
 
 ###### Artículo 234.
 
@@ -2804,7 +2862,7 @@ Al servidor público que participe en el robo de ganado, sea mayor o menor, o de
 
 Consumación. Para los efectos de este Código, el delito de abigeato y robo se tendrá por consumado desde el momento en que el autor tenga en su poder la cosa robada, aun cuando la abandone o lo desapoderen de ésta.
 
-#### Capítulo III · ABUSO DE CONFIANZA
+#### CAPÍTULO III · ABUSO DE CONFIANZA
 
 ###### Artículo 236.
 
@@ -2832,11 +2890,11 @@ VI. Disponga en provecho propio o ajeno, el intermediario en operaciones de enaj
 
 Abuso de confianza equiparado. Se sancionará con las mismas penas señaladas en este capítulo, la ilegítima posesión de la cosa retenida, si el tenedor o poseedor de ésta no la devuelve a pesar de ser requerido formalmente por quien tenga derecho a ello o no la entregue a la autoridad para que ésta disponga de la misma conforme a la ley.
 
-*REFORMADO [N. DE E. ADICIONADO], B.O. 10 DE OCTUBRE DE 2026*
-
 No se considerará abuso de confianza cuando se actualicen las hipótesis contenidas en los incisos de la fracción IX del artículo 228 TER.
 
-#### Capítulo IV · FRAUDE
+*Párrafo adicionado BOGE 10-10-2026*
+
+#### CAPÍTULO IV · FRAUDE
 
 ###### Artículo 239.
 
@@ -2890,17 +2948,17 @@ XIX. Promover sorteos, rifas, loterías, préstamos entre grupos o cualquier otr
 
 XX. Enajenar o grabar el fiador sus bienes raíces, si de la operación resulta su insolvencia;
 
-*REFORMADA, B.O. 30 DE NOVIEMBRE DE 2017*
-
 XXI. Ocultar bienes o simular embargos, gravámenes o deudas, las personas sujetas al procedimiento de quiebra;
 
-*REFORMADA, B.O. 30 DE NOVIEMBRE DE 2017*
+*Fracción reformada BOGE 30-11-2017*
 
 XXII. Colocarse en estado de insolvencia para eludir obligaciones; o
 
-*ADICIONADA, B.O. 30 DE NOVIEMBRE DE 2017*
+*Fracción reformada BOGE 30-11-2017*
 
 XXIII. La persona física o jurídica que enajenen bienes inmuebles pertenecientes a un conjunto habitacional, fraccionamiento o condominios cuya construcción se llevó a cabo en predios ubicados en zonas o áreas consideradas no urbanizables o de riesgo grave o de alto riesgo en los planes o programas estatales y municipales de desarrollo urbano o en los atlas de riesgos nacional, estatal o municipal expedidos por las autoridades competentes, ocultando al comprador esta condición o habiendo obtenido las licencias correspondientes oculten al comprador que no eran mitigables o que no se realizaron las obras de mitigación en términos de la legislación en la materia.
+
+*Fracción adicionada BOGE 30-11-2017*
 
 ###### Artículo 242.
 
@@ -2912,11 +2970,11 @@ Requisito de procedibilidad. El delito de fraude se perseguirá a petición de p
 
 ###### Artículo 243 Bis.
 
-*ADICIONADO, B.O. 5 DE FEBRERO DE 2026*
-
 Fraude Familiar. A quien en perjuicio de la sociedad conyugal o patrimonio común generado durante el matrimonio o el concubinato, oculte, transfiera o adquiera a nombre de terceros bienes, sin autorización expresa de su cónyuge, concubina o concubino, se le aplicará sanción de uno a cinco años de prisión y multa de cincuenta a trescientos días, así como a la reparación del daño.
 
-#### Capítulo V · ADMINISTRACIÓN FRAUDULENTA
+*Artículo adicionado BOGE 05-02-2026*
+
+#### CAPÍTULO V · ADMINISTRACIÓN FRAUDULENTA
 
 ###### Artículo 244.
 
@@ -2926,23 +2984,27 @@ El juez atendiendo a la gravedad y al número de conductas ilícitas que integre
 
 Este delito se perseguirá por querella de parte ofendida.
 
-#### Capítulo VI · EXTORSIÓN
+#### CAPÍTULO VI · EXTORSIÓN
 
 ###### Artículo 245.
 
-(DEROGADO, B.O. 31 DE ENERO DE 2026)
+Se deroga.
+
+*Artículo derogado BOGE 31-01-2026*
 
 ###### Artículo 246.
 
-(DEROGADO, B.O. 31 DE ENERO DE 2026)
+Se deroga.
 
-#### Capítulo VII · DESPOJO
+*Artículo derogado BOGE 31-01-2026*
+
+#### CAPÍTULO VII · DESPOJO
 
 ###### Artículo 247.
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 20 DE MAYO DE 2016*
-
 Despojo. Se impondrán de cuatro a siete años de prisión y de cien a seiscientos días multa, a quien:
+
+*Párrafo reformado BOGE 20-05-2016*
 
 I. De propia autoridad, ocupe un inmueble ajeno, haga uso de éste o de un derecho real que no le pertenezca;
 
@@ -2968,13 +3030,17 @@ Despojo en la modalidad de invasión. Se aplicará pena de prisión de cuatro a 
 
 A los autores intelectuales o los que induzcan, instiguen, financien, dirijan, encabecen o propicien la acción de despojo en la modalidad de invasión, se le impondrán de seis a diez años de pena de prisión y multa de mil a mil quinientos días.
 
-*ADICIONADO, B.O. 30 DE NOVIEMBRE DE 2017*
-
 Las sanciones previstas en el párrafo segundo del presente artículo se incrementaran, hasta en una mitad, cuando la acción de despojo en la modalidad de invasión se lleve a cabo en predios ubicados en zonas o áreas consideradas no urbanizables o de riesgo grave o de alto riesgo en los planes o programas estatales y municipales de desarrollo urbano o en los atlas de riesgos nacional, estatal o municipal expedidos por las autoridades competentes.
+
+*Párrafo adicionado BOGE 30-11-2017*
 
 Las sanciones previstas en este artículo se observarán con independencia de la aplicación correspondiente por las agravantes genéricas en que puedan ocurrir los activos en la comisión de esta conducta.
 
+*Párrafo reformado (para quedar como párrafo cuarto) BOGE 30-11-2017*
+
 Las penas señaladas en los párrafos precedentes se disminuirán hasta en una mitad cuando dentro de las cuarenta y ocho horas después de cometido este delito cesen los actos de invasión y se produzca la desocupación voluntaria del inmueble que hubiere sido invadido y siempre que los invasores indemnicen al ofendido por los daños que se hubieren causado.
+
+*Párrafo reformado (para quedar como párrafo quinto) BOGE 30-11-2017*
 
 ###### Artículo 250.
 
@@ -2986,7 +3052,7 @@ Requisito de procedibilidad. Las sanciones previstas en este capítulo se impond
 
 Este delito se perseguirá a petición de parte ofendida, siempre y cuando no concurran las agravantes previstas en el artículo 248, ni sea ejecutado en su modalidad de invasión.
 
-#### Capítulo VIII · DAÑOS
+#### CAPÍTULO VIII · DAÑOS
 
 ###### Artículo 252.
 
@@ -3012,19 +3078,21 @@ Persecución Penal. Los daños culposos o dolosos que sólo afecten el patrimoni
 
 Cuando el daño se cometa en bienes de dominio público, propiedad del Estado o de los Ayuntamientos, este delito se perseguirá de oficio.
 
-#### Capítulo IX · ENCUBRIMIENTO POR RECEPTACIÓN
+#### CAPÍTULO IX · ENCUBRIMIENTO POR RECEPTACIÓN
 
 ###### Artículo 256.
 
 Encubrimiento por receptación. Al que después de la ejecución del delito y sin haber participado en él, oculte, reciba en prenda o adquiera de cualquier manera, objetos que sean producto del delito, conociendo su origen, será castigado con pena de uno a cinco años de prisión y multa de hasta cien días de salario.
 
-La misma penalidad se aplicará a los propietarios, encargados o empleados de casas de empeño, establecimientos de compraventa de metales o piedras preciosas o similares a éstas que compren o reciban en prenda o adquieran de cualquier manera objetos que sean productos del delito, con conocimiento o sin la comprobación correspondiente de su procedencia legítima. Para ello, deberá presentar la documentación probatoria de transmisión de la propiedad o posesión como la factura, contrato de arrendamiento o endoso. En caso de que la persona que detente el o los bienes en las circunstancias referidas en el presente artículo, no cuente con la documentación que acredite su legítima propiedad, deberá emitir manifiesto donde reconoce expresamente que es legítimo e indiscutible propietario del mismo, para lo cual deberá identificarse plenamente con documento oficial, apoyándose en dos testigos. De lo anterior deberá obrar constancia con copia de los documentos presentados que acrediten la legítima procedencia.
+La misma penalidad se aplicará a los propietarios, encargados o empleados de casas de empeño, establecimientos de compraventa de metales o piedras preciosas o similares a éstas que compren o reciban en prenda o adquieran de cualquier manera objetos que sean productos del delito, con conocimiento o sin la comprobación correspondiente de su procedencia legítima. Para ello, deberá presentar la documentación probatoria de transmisión de la propiedad o posesión como la factura, contrato de arrendamiento o endoso. En caso de que la persona que detente el o los bienes en las circunstancias referidas en el presente artículo, no cuente con la documentación que acredite su legítima propiedad, deberá emitir manifiesto donde reconoce expresamente que es legítimo e indiscutible propietario del mismo, para lo cual deberá identificarse plenamente con documento oficial, apoyándose en dos testigos. De lo anterior deberá obrar constancia con copia de los documentos presentados que acrediten la legítima procedencia
 
 Si la receptación de objetos de procedencia ilícita constituye una actividad habitual, entonces se impondrá un tercio más de la pena prevista en este artículo y se procederá a la clausura del local o negociación en que se realice tal actividad.
 
 ###### Artículo 257.
 
-(DEROGADO, B.O. 20 DE JUNIO DE 2019)
+Se deroga
+
+*Artículo derogado BOGE 20-06-2019*
 
 ###### Artículo 258.
 
@@ -3044,7 +3112,7 @@ V. Aporte recursos económicos o proporcione medios de cualquier especie, para l
 
 Receptación imprudente. Si el adquirente de un objeto de procedencia ilícita desconoce su origen, pero atendiendo al precio, a las personas, al lugar o a cualquier otra circunstancia, debió suponer este carácter, se le aplicarán de tres días a un año de prisión o multa de cien a trescientos días.
 
-#### Capítulo X · DISPOSICIONES COMUNES
+#### CAPÍTULO X · DISPOSICIONES COMUNES
 
 ###### Artículo 260.
 
@@ -3052,15 +3120,15 @@ Persecución por querella en razón de la calidad del agente. Los delitos previs
 
 ###### Artículo 261.
 
-Atenuante especial. En los delitos patrimoniales previstos en este título, a excepción del robo calificado como grave, del abigeato de ganado mayor, de la extorsión, del despojo violento, despojo en la modalidad de invasión y los daños agravados, sólo se impondrá al responsable de tres días a un año de prisión o multa de hasta cien días, si restituye espontáneamente el objeto del delito o su valor, antes de que se ejercite la acción penal y sea la primera vez (sic) incurra en la comisión de delitos de esta naturaleza. Si la restitución o el pago del objeto ocurre durante el proceso, antes de que se dicte sentencia, la pena no excederá de la mitad del mínimo ni del máximo previsto para el delito.
+Atenuante especial. En los delitos patrimoniales previstos en este título, a excepción del robo calificado como grave, del abigeato de ganado mayor, de la extorsión, del despojo violento, despojo en la modalidad de invasión y los daños agravados, sólo se impondrá al responsable de tres días a un año de prisión o multa de hasta cien días, si restituye espontáneamente el objeto del delito o su valor, antes de que se ejercite la acción penal y sea la primera vez incurra en la comisión de delitos de esta naturaleza. Si la restitución o el pago del objeto ocurre durante el proceso, antes de que se dicte sentencia, la pena no excederá de la mitad del mínimo ni del máximo previsto para el delito.
 
 ###### Artículo 262.
 
 Suspensión de derechos. El juzgador podrá suspender al sujeto activo, de dos a cinco años, en el ejercicio de los derechos civiles que tenga en relación con el ofendido. Se podrá aplicar la misma suspensión por lo que respecta a los derechos de ser perito, depositario, interventor judicial, síndico o interventor en concursos, arbitrador o representante de ausentes y para el ejercicio de una profesión cuyo desempeño requiera título profesional.
 
-### Título DÉCIMO CUARTO · OPERACIONES CON RECURSOS DE PROCEDENCIA ILÍCITA
+### TÍTULO DÉCIMO CUARTO · OPERACIONES CON RECURSOS DE PROCEDENCIA ILÍCITA
 
-#### Capítulo ÚNICO · Capítulo ÚNICO
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 263.
 
@@ -3070,9 +3138,11 @@ Operaciones con recursos de procedencia ilícita. A quien por sí o a través de
 
 Agravantes. Las penas previstas en el artículo anterior se agravarán en un tercio, cuando el delito se cometa por un funcionario de institución de crédito o servidor público. En este último caso, se impondrá la destitución e inhabilitación para desempeñar empleo, cargo o comisión hasta por el doble del término de la pena de prisión impuesta.
 
-### Título DÉCIMO QUINTO · DELITOS CONTRA LA SEGURIDAD COLECTIVA
+### TÍTULO DÉCIMO QUINTO · DELITOS CONTRA LA SEGURIDAD COLECTIVA
 
-#### Capítulo I · PORTACIÓN O FABRICACIÓN DE OBJETOS APTOS PARA AGREDIR
+#### CAPÍTULO I · PORTACIÓN O FABRICACIÓN
+
+DE OBJETOS APTOS PARA AGREDIR
 
 ###### Artículo 265.
 
@@ -3080,7 +3150,7 @@ Portación o fabricación de objetos aptos para agredir. Son armas o instrumento
 
 A quien sin causa justificada porte, fabrique o acopie sin autorización armas o instrumentos que puedan ser aptos para agredir y que no tengan aplicación en actividades laborales o recreativas según las circunstancias de tiempo, modo y lugar, se le impondrán multa de cien a trescientos días o de ciento cincuenta a doscientas jornadas de trabajo a favor de la comunidad. Se entiende por acopio la retención de tres o más armas.
 
-#### Capítulo II · PANDILLA Y ASOCIACIÓN DELICTUOSA
+#### CAPÍTULO II · PANDILLA Y ASOCIACIÓN DELICTUOSA
 
 ###### Artículo 266.
 
@@ -3096,13 +3166,13 @@ Definición de asociación delictuosa. Existe asociación delictuosa cuando tres
 
 Al miembro de una asociación delictuosa se le impondrán de seis meses a cuatro años de prisión con independencia del delito cometido.
 
-### Título DÉCIMO SEXTO · DELITOS POR HECHOS DE CORRUPCIÓN DE SERVIDORES PÚBLICOS
+### TÍTULO DÉCIMO SEXTO · DELITOS POR HECHOS DE CORRUPCIÓN DE SERVIDORES PÚBLICOS
 
-#### Capítulo I · DISPOSICIONES GENERALES
+*Denominación del Título reformada BOGE 17-07-2017*
+
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 268.
-
-*REFORMADO, B.O. 17 DE JULIO DE 2017*
 
 Definición de servidor público. Para los efectos de este Código, se considerará como servidor público a toda persona que desempeñe un empleo, cargo o comisión de cualquier naturaleza en la Administración Pública estatal o municipal, centralizada, organismos descentralizados, empresas de participación estatal mayoritaria, organizaciones y sociedades asimiladas a éstas, fideicomisos públicos, empresas productivas del Estado, en los órganos constitucionales autónomos, así como quienes administren recursos económicos estatales o municipales, propios o por destino, cualquiera que sea la forma jurídica de aplicación de dichos fondos.
 
@@ -3130,27 +3200,29 @@ III. Las condiciones exteriores y los medios de ejecución, y
 
 IV. El monto del beneficio que haya obtenido el responsable.
 
-Sin perjuicio de lo anterior, la categoría de funcionario o empleado de confianza será una circunstancia que podrá dar lugar a una agravación de la pena de hasta la mitad de la de la (sic) pena mínima del delito del que se trate.
+Sin perjuicio de lo anterior, la categoría de funcionario o empleado de confianza será una circunstancia que podrá dar lugar a una agravación de la pena de hasta la mitad de la de la pena mínima del delito del que se trate.
 
 Cuando los delitos a que se refieren los artículos 270, 280, 283, 284, 285 y 287, del presente Código sean cometidos por servidores públicos electos popularmente o cuyo nombramiento esté sujeto a ratificación por el Congreso del Estado, las penas previstas serán aumentadas hasta en un tercio.
 
+*Artículo reformado BOGE 17-07-2017*
+
 ###### Artículo 269.
 
-*REFORMADO, B.O. 17 DE JULIO DE 2017*
+Para la individualización de las sanciones previstas en este Título, el juez tomará en cuenta, en su caso, el nivel jerárquico del servidor público y el grado de responsabilidad del encargado, su antigüedad en el empleo, sus antecedentes de servicio, sus percepciones, su grado de instrucción, la necesidad de reparar los daños y perjuicios causados por la conducta ilícita y las circunstancias especiales de los hechos constitutivos del delito. Sin perjuicio de lo anterior, la categoría de funcionario o empleado de confianza será una circunstancia que podrá dar lugar a una agravación de la pena de hasta la mitad de la de la pena mínima del delito del que se trate.
 
-Para la individualización de las sanciones previstas en este Título, el juez tomará en cuenta, en su caso, el nivel jerárquico del servidor público y el grado de responsabilidad del encargado, su antigüedad en el empleo, sus antecedentes de servicio, sus percepciones, su grado de instrucción, la necesidad de reparar los daños y perjuicios causados por la conducta ilícita y las circunstancias especiales de los hechos constitutivos del delito. Sin perjuicio de lo anterior, la categoría de funcionario o empleado de confianza será una circunstancia que podrá dar lugar a una agravación de la pena de hasta la mitad de la de la (sic) pena mínima del delito del que se trate.
+*Artículo reformado BOGE 17-07-2017*
 
 ###### Artículo 269 Bis.
 
-*ADICIONADO, B.O. 17 DE JULIO DE 2017*
-
 Cuando los delitos a que se refieren los artículos 274, 281 y 284 del presente Código, sean cometidos por servidores públicos miembros de alguna corporación policiaca, las penas previstas serán aumentadas hasta en una mitad.
 
-#### Capítulo II · EJERCICIO ILÍCITO Y ABANDONO DEL SERVICIO PÚBLICO
+*Artículo adicionado BOGE 17-07-2017*
+
+#### CAPÍTULO II · EJERCICIO ILÍCITO Y ABANDONO DEL SERVICIO PÚBLICO
+
+*Denominación del Capítulo reformada BOGE 17-07-2017*
 
 ###### Artículo 270.
-
-*REFORMADO, B.O. 17 DE JULIO DE 2017*
 
 Ejercicio ilícito del servicio público. Comete el delito de ejercicio ilícito de servicio público, el servidor público que:
 
@@ -3162,29 +3234,31 @@ III. Continúe ejerciendo las funciones de un empleo, cargo o comisión después
 
 IV. Por sí o por interpósita persona, cuando legalmente le sean requeridos, rinda informes en los que manifieste hechos o circunstancias falsos o niegue la verdad en todo o en parte sobre los mismos.
 
-*REFORMADA, B.O. 30 DE NOVIEMBRE DE 2017*
-
 V. Por sí o por interpósita persona, sustraiga, destruya, oculte, utilice, o inutilice ilícitamente información o documentación que se encuentre bajo su custodia o a la cual tenga acceso, o de la que tenga conocimiento en virtud de su empleo, cargo o comisión;
 
-*REFORMADA, B.O. 30 DE NOVIEMBRE DE 2017*
+*Fracción reformada BOGE 30-11-2017*
 
 VI. Teniendo obligación por razones de empleo, cargo o comisión, de custodiar, vigilar, proteger o dar seguridad a personas, lugares, instalaciones u objetos, incumpliendo su deber, en cualquier forma propicie daño a las personas, o a los lugares, instalaciones u objetos, o pérdida o sustracción de objetos que se encuentren bajo su cuidado; y
 
-*ADICIONADA, B.O. 30 DE NOVIEMBRE DE 2017*
+*Fracción reformada BOGE 30-11-2017*
 
 VII. Por sí o por interpósita persona, autorice licencias de construcción o uso de suelo, que permita cualquier tipo de construcción en zonas o áreas consideradas no urbanizables o de riesgo grave o de alto riesgo en los planes o programas estatales y municipales de desarrollo urbano o en los atlas de riesgos nacional, estatal o municipal expedidos por las autoridades competentes, no mitigables o que siendo mitigable no se hayan realizado previamente las obras de mitigación en términos de la legislación en la materia.
 
-Al que cometa alguno de los delitos a que se refieren las fracciones I y III de este artículo, se le impondrán de uno a tres años de prisión y de cincuenta a trescientas veces el valor diario de la Unidad de Medida y Actualización.
+*Fracción adicionada BOGE 30-11-2017*
 
-*REFORMADO, B.O. 30 DE NOVIEMBRE DE 2017*
+Al que cometa alguno de los delitos a que se refieren las fracciones I y III de este artículo, se le impondrán de uno a tres años de prisión y de cincuenta a trescientas veces el valor diario de la Unidad de Medida y Actualización.
 
 Al penalmente responsable de las fracciones II, IV, V, VI y VII se le impondrán de tres a ocho años de prisión y multa de cien a cuatrocientas veces el valor diario de la Unidad de Medida y Actualización.
 
+*Párrafo reformado BOGE 30-11-2017*
+
+*Artículo reformado BOGE 17-07-2017*
+
 ###### Artículo 271.
 
-*REFORMADO, B.O. 17 DE JULIO DE 2017*
-
 Ejercicio ilícito del servicio público equiparado. A quien teniendo la calidad de servidor público, en ejercicio de sus funciones o con motivo de ellas, otorgue o autorice el nombramiento de un empleo, cargo o comisión en el servicio público, a persona que no satisfaga los requisitos legales y que por resolución firme de autoridad competente se encuentre inhabilitada para desempeñarlo, se le impondrán de uno a cinco años de prisión y multa de cien a quinientas veces el valor diario de la Unidad de Medida y Actualización.
+
+*Artículo reformado BOGE 17-07-2017*
 
 ###### Artículo 272.
 
@@ -3194,13 +3268,11 @@ Otorgamiento indebido de identificaciones. Se le impondrán de dos a seis años 
 
 Abandono del servicio público. A quien teniendo la calidad de servidor público y de forma injustificada, abandone su empleo, cargo o comisión, se le impondrán de seis meses a dos años de prisión. Para los efectos de este artículo, el abandono de funciones se consumará cuando el servidor público se separe sin dar aviso a su superior jerárquico con la debida anticipación de acuerdo con la normatividad aplicable, y de no existir ésta, en un plazo de tres días, contados al día siguiente de haber presentado su renuncia.
 
-Comete igualmente este ilícito el servidor público que teniendo conocimiento, por razón de su empleo, cargo o comisión, de que actos de terceros pueden afectar el patrimonio o la función pública, no lo evite por los medios a su alcance, ni informe por escrito a su superior jerárquico.
+Comete igualmente este ilícito el servidor público que teniendo conocimiento, por razón de su empleo, cargo o comisión, de que actos de terceros pueden afectar el patrimonio o la función pública, no lo evite por los medios a su alcance, ni informe por escrito a su superior jerárquico
 
-#### Capítulo III · ABUSO DE AUTORIDAD Y USO ILEGAL DE LA FUERZA PÚBLICA
+#### CAPÍTULO III · ABUSO DE AUTORIDAD Y USO ILEGAL DE LA FUERZA PÚBLICA
 
 ###### Artículo 274.
-
-*REFORMADO, B.O. 17 DE JULIO DE 2017*
 
 Abuso de autoridad y uso ilegal de la fuerza pública. Cometen el delito de abuso de autoridad y uso ilegal de la fuerza pública los servidores públicos que en perjuicio de particulares, en razón de sus funciones y con los medios o la autoridad que estas le otorguen, incurra en los siguientes abusos:
 
@@ -3226,49 +3298,51 @@ X. Omitir el registro de la detención correspondiente o dilatar injustificadame
 
 Al que cometa el delito de abuso de autoridad, se impondrán de dos a ocho años de prisión y multa de cien a cuatrocientas veces el valor diario de la Unidad de Medida y Actualización.
 
+*Artículo reformado BOGE 17-07-2017*
+
 ###### Artículo 275.
 
-*REFORMADO, B.O. 17 DE JULIO DE 2017*
+Abuso de autoridad con fines de lucro. A quien teniendo la calidad de servidor público, obtenga, exija o solicite sin derecho alguno o causa legítima, para sí o para cualquier otra persona, parte del sueldo o remuneración de uno o más de sus subalternos, dádivas u otro servicio, se le impondrán de dos a siete años de prisión y multa de trescientos a setecientas veces el valor diario de la Unidad de Medida y Actualización.
 
-Abuso de autoridad con fines de lucro. A quien teniendo la calidad de servidor público, obtenga, exija o solicite sin derecho alguno o causa legítima, para sí o para cualquier otra persona, parte del sueldo o remuneración de uno o más de sus subalternos, dádivas u otro servicio, se le impondrán de dos a siete años de prisión y multa de trescientos (sic) a setecientas veces el valor diario de la Unidad de Medida y Actualización.
+*Artículo reformado BOGE 17-07-2017*
 
 ###### Artículo 276.
 
-*REFORMADO, B.O. 17 DE JULIO DE 2017*
+Abuso de autoridad por simulación. A quien teniendo la calidad de servidor público, en el ejercicio de sus funciones o con motivo de éstas, otorgue empleo, cargo o comisión públicos, o contratos de prestación de servicios profesionales, mercantiles o de cualquier otra naturaleza, que sean remunerados, a sabiendas de que no se prestará el correspondiente servicio o no se cumplirá el contrato o cualquier acto jurídico dentro de los plazos establecidos, se le impondrán de tres a ocho años de prisión y multa de doscientos a ochocientas veces el valor diario de la Unidad de Medida y Actualización.
 
-Abuso de autoridad por simulación. A quien teniendo la calidad de servidor público, en el ejercicio de sus funciones o con motivo de éstas, otorgue empleo, cargo o comisión públicos, o contratos de prestación de servicios profesionales, mercantiles o de cualquier otra naturaleza, que sean remunerados, a sabiendas de que no se prestará el correspondiente servicio o no se cumplirá el contrato o cualquier acto jurídico dentro de los plazos establecidos, se le impondrán de tres a ocho años de prisión y multa de doscientos (sic) a ochocientas veces el valor diario de la Unidad de Medida y Actualización.
+*Artículo reformado BOGE 17-07-2017*
 
 ###### Artículo 276 Bis.
 
-*ADICIONADO, B.O. 17 DE JULIO DE 2017*
-
 Administración fraudulenta. Al servidor público que por cualquier motivo, teniendo a su cargo administración o el cuidado de bienes del Estado o Municipios y con ánimo de lucro, perjudique al titular de éstos, alterando las cuentas o condiciones de los contratos, haciendo aparecer operaciones o gastos inexistentes o exagerando los reales, ocultando o reteniendo valores o empleándolos indebidamente, o a sabiendas, realice operaciones que perjudiquen el patrimonio del titular en beneficio propio o de un tercero, se le impondrá la pena de tres a ocho años de prisión y multa de doscientas a ochocientas veces el valor diario de la Unidad de Medida y Actualización.
+
+*Artículo adicionado BOGE 17-07-2017*
 
 ###### Artículo 277.
 
-*REFORMADO, B.O. 17 DE JULIO DE 2017*
-
 Simulación del ejercicio del servicio público. Se le impondrán de un año a cinco años de prisión y multa de cien a quinientas veces el valor diario de la Unidad de Medida y Actualización y reparación del daño que consistirá en los salarios y prestaciones recibidos, a quien reciba un salario o prestaciones como servidor público, sin presentarse a trabajar en el lugar al que fue adscrito o sin desempeñar el servicio público para el que fue contratado.
+
+*Artículo reformado BOGE 17-07-2017*
 
 ###### Artículo 278.
 
 Abuso de autoridad equiparado. Se impondrán las mismas penas señaladas en el artículo anterior, a quien acepte algún contrato de prestación de servicios profesionales, mercantiles o de cualquier otra naturaleza, remunerados, cuyas obligaciones no va a cumplir, dentro de los plazos estipulados.
 
-#### Capítulo IV · COALICIÓN DE SERVIDORES PÚBLICOS
+#### CAPÍTULO IV · COALICIÓN DE SERVIDORES PÚBLICOS
 
 ###### Artículo 279.
-
-*REFORMADO, B.O. 17 DE JULIO DE 2017*
 
 Coalición de servidores públicos. Cometen el delito de coalición de servidores públicos, los que teniendo tal carácter se coaliguen para tomar medidas contrarias a una ley, reglamento u otras disposiciones de carácter general, impedir su ejecución o para hacer dimisión de sus puestos con el fin de impedir o suspender la administración pública en cualquiera de sus ramas. No cometen este delito los trabajadores que se coaliguen en ejercicio de sus derechos constitucionales o que hagan uso del derecho de huelga.
 
 Al que cometa el delito al que se refiere el presente artículo, se le impondrán de seis meses a doce años de prisión y de 30 a 400 veces el valor diario de la Unidad de Medida y Actualización.
 
-#### Capítulo V · USO ILÍCITO DE ATRIBUCIONES Y FACULTADES
+*Artículo reformado BOGE 17-07-2017*
+
+#### CAPÍTULO V · USO ILÍCITO DE ATRIBUCIONES Y FACULTADES
+
+*Denominación del Capítulo reformada BOGE 17-07-2017*
 
 ###### Artículo 280.
-
-*REFORMADO, B.O. 17 DE JULIO DE 2017*
 
 Uso ilícito de atribuciones y facultades. Comete el delito de uso ilícito de atribuciones y facultades:
 
@@ -3302,11 +3376,11 @@ Se impondrán las mismas sanciones previstas a cualquier persona que a sabiendas
 
 Al que cometa el delito a que se refiere el presente artículo, se le impondrán de dos a diez años de prisión y de treinta a cuatrocientas veces el valor diario de la Unidad de Medida y Actualización.
 
-#### Capítulo VI · INTIMIDACIÓN
+*Artículo reformado BOGE 17-07-2017*
+
+#### CAPÍTULO VI · INTIMIDACIÓN
 
 ###### Artículo 281.
-
-*REFORMADO, B.O. 17 DE JULIO DE 2017*
 
 Intimidación. Comete el delito de intimidación:
 
@@ -3316,7 +3390,9 @@ II. El servidor público que, por sí o por interpósita persona, ejerza represa
 
 Al que cometa el delito de intimidación se le impondrán de tres a diez años de prisión y multa de cien a quinientas veces el valor diario de la Unidad de Medida y Actualización.
 
-#### Capítulo VII · NEGACIÓN E INCUMPLIMIENTO DE UN DEBER LEGAL
+*Artículo reformado BOGE 17-07-2017*
+
+#### CAPÍTULO VII · NEGACIÓN E INCUMPLIMIENTO DE UN DEBER LEGAL
 
 ###### Artículo 282.
 
@@ -3328,9 +3404,9 @@ II. Indebidamente niegue o retarde a los particulares la protección, auxilio o 
 
 III. Teniendo a su cargo elementos de la Fuerza Pública y habiendo sido requerido legalmente por una autoridad competente para que le preste auxilio, se niegue a proporcionarlo;
 
-*REFORMADA, B.O. 17 DE JULIO DE 2017*
-
 IV. Cuando estando encargado de cualquier establecimiento destinado a la ejecución de las sanciones privativas de libertad, de instituciones de reinserción social o de custodia y rehabilitación de menores y de reclusorios preventivos o administrativos, que, sin los requisitos legales, reciba como presa, detenida, arrestada o interna a una persona o la mantenga privada de su libertad, sin dar parte del hecho a la autoridad correspondiente; niegue que está detenida, si lo estuviere; o no cumpla la orden de libertad girada por la autoridad competente;
+
+*Fracción reformada BOGE 17-07-2017*
 
 V. Procure intencionalmente la impunidad de los delitos y faltas administrativas de que tenga conocimiento en razón de sus funciones, absteniéndose de denunciar los hechos o entorpeciendo su averiguación;
 
@@ -3338,25 +3414,23 @@ VI. Incurra dolosamente, con motivo de sus funciones, en omisiones que produzcan
 
 VII. Contribuya a poner riesgo por sí o por un tercero, la seguridad de la víctima del delito o de violación de derechos humanos, a través de la intimidación, represalias, amenazas directas o negligencia, cuando existan indicios de que pueda ser nuevamente afectada en su integridad física o moral por el sujeto activo o por un tercero.
 
-*ADICIONADO, B.O. 11 DE JULIO DE 2024*
-
 Al sujeto activo que cometa cualquiera de las hipótesis contenidas en las fracciones anteriores por razones de género, se le impondrán de tres a siete años de prisión.
 
-*ADICIONADO, B.O. 11 DE JULIO DE 2024*
+*Párrafo adicionado BOGE 11-07-2024*
 
 Para efectos del párrafo anterior, se entenderá por razones de género cuando se dirijan a una mujer por su condición de mujer, le afecten desproporcionadamente o tengan un impacto diferenciado en ella.
 
-#### Capítulo VIII · TRÁFICO DE INFLUENCIAS
+*Párrafo adicionado BOGE 11-07-2024*
+
+#### CAPÍTULO VIII · TRÁFICO DE INFLUENCIAS
 
 ###### Artículo 283.
 
 Tráfico de influencias. Comete el delito de tráfico de influencias el servidor público que, por sí o por interpósita persona, gestione, promueva o tramite la resolución ilícita de un negocio público, ajeno a la responsabilidad inherente a su empleo, cargo o comisión, obteniendo beneficios económicos para sí o para otro, se le impondrán pena de dos a nueve años de prisión y multa de doscientos a setecientos días.
 
-#### Capítulo IX · COHECHO
+#### CAPÍTULO IX · COHECHO
 
 ###### Artículo 284.
-
-*REFORMADO, B.O. 17 DE JULIO DE 2017*
 
 Cohecho. Cometen el delito de cohecho:
 
@@ -3378,7 +3452,9 @@ a.- El presupuesto de egresos;
 
 b.- La contratación de empréstitos;
 
-c.- La desafectación de bienes inmuebles; y d.- La celebración de convenios, contratos o concesiones en términos de la Ley, obras o la prestación de servicios públicos.
+c.- La desafectación de bienes inmuebles; y
+
+d.- La celebración de convenios, contratos o concesiones en términos de la Ley, obras o la prestación de servicios públicos.
 
 V. Los Titulares de las Secretarías y Dependencias del Gobierno del Estado o cualquier servidor público que corresponda a éste; o el titular de un organismo público descentralizado que en el ejercicio de sus funciones o atribuciones, exija u obtenga para sí o para un tercero, una comisión dadiva o contraprestación en dinero o en especie distinta a la que le corresponde por el ejercicio de su encargo para aprobar:
 
@@ -3392,7 +3468,7 @@ d.- Firmar los convenios de colaboración que se efectúen relacionados con su �
 
 Al que comete el delito de cohecho se le impondrán las siguientes sanciones:
 
-Cuando la cantidad o el valor de la dádiva, de los bienes o la promesa no exceda del equivalente de quinientas veces el valor diario de la Unidad de Medida y Actualización en el momento de cometerse el delito, o no sea valuable, se impondrán de uno a tres años de prisión y multa de doscientos (sic) a setecientas veces el valor diario de la Unidad de Medida y Actualización.
+Cuando la cantidad o el valor de la dádiva, de los bienes o la promesa no exceda del equivalente de quinientas veces el valor diario de la Unidad de Medida y Actualización en el momento de cometerse el delito, o no sea valuable, se impondrán de uno a tres años de prisión y multa de doscientos a setecientas veces el valor diario de la Unidad de Medida y Actualización.
 
 Cuando la cantidad o el valor de la dádiva, de los bienes, promesa o prestación exceda de quinientas hasta diez mil veces el valor diario de la Unidad de Medida y Actualización en el momento de cometerse el delito, se impondrán de dos a seis años de prisión y de cien a ciento cincuenta veces el valor diario de la Unidad de Medida y Actualización.
 
@@ -3400,11 +3476,11 @@ Cuando la cantidad o el valor de la dádiva, de los bienes, promesa o prestació
 
 En ningún caso se devolverá a los responsables del delito de cohecho, el dinero o dádivas entregadas, las mismas se aplicarán en beneficio del Estado.
 
-#### Capítulo X · PECULADO
+*Artículo reformado BOGE 17-07-2017*
+
+#### CAPÍTULO X · PECULADO
 
 ###### Artículo 285.
-
-*REFORMADO, B.O. 17 DE JULIO DE 2017*
 
 Peculado. Comete el delito de peculado:
 
@@ -3418,37 +3494,33 @@ IV. Cualquier persona que sin tener el carácter de servidor público y estando 
 
 Al que cometa el delito de peculado se le impondrán las siguientes sanciones:
 
-(F. DE E., B.O. 28 DE OCTUBRE DE 2026)
-
 Cuando el monto de lo distraído o de los fondos utilizados indebidamente no exceda del equivalente de mil veces el valor diario de la Unidad de Medida y Actualización en el momento de cometerse el delito, o no sea valuable, se impondrán de uno a tres años de prisión y multa de cien a trescientas veces el valor diario de la Unidad de Medida y Actualización.
 
-(F. DE E., B.O. 28 DE OCTUBRE DE 2026)
-
 Cuando el monto de lo distraído o de los fondos utilizados indebidamente exceda de mil hasta diez mil veces el valor diario de la Unidad de Medida y Actualización en el momento de cometerse el delito, se impondrán de tres a ocho años de prisión y multa de cien a trescientas veces el valor diario de la Unidad de Medida y Actualización.
-
-(F. DE E., B.O. 28 DE OCTUBRE DE 2026)
 
 Cuando el monto de lo distraído o de los fondos utilizados indebidamente exceda de diez mil veces el valor diario de la Unidad de Medida y Actualización en el momento de cometerse el delito, se impondrán de seis a quince años de prisión y multa de cien a trescientas veces el valor diario de la Unidad de Medida y Actualización.
 
 Cuando los recursos materia del peculado sean aportaciones federales para los fines de seguridad pública se aplicará hasta un tercio más de las penas señaladas en los párrafos anteriores.
 
-#### Capítulo XI · CONCUSIÓN
+*Artículo reformado BOGE 17-07-2017. Fe de erratas al artículo BOGE 28-10-2026*
+
+#### CAPÍTULO XI · CONCUSIÓN
 
 ###### Artículo 286.
-
-*REFORMADO, B.O. 17 DE JULIO DE 2017*
 
 Concusión. Comete el delito de concusión: el servidor público que con el carácter de tal y a título de impuesto o contribución, recargo, renta, rédito, salario o emolumento, exija, por sí o por medio de otro, dinero, valores, servicios o cualquiera otra cosa que sepa no ser debida, o en mayor cantidad que la señalada por la Ley.
 
 Al que cometa el delito de concusión se le impondrán las siguientes sanciones:
 
-I. Cuando la cantidad o el valor de lo exigido indebidamente no exceda del equivalente de quinientas veces (sic) valor diario de la Unidad de Medida y Actualización en el momento de cometerse el delito, o no sea valuable, se impondrán de uno a tres años de prisión, multa de cien a trescientas veces el valor diario de la Unidad de Medida y Actualización.
+I. Cuando la cantidad o el valor de lo exigido indebidamente no exceda del equivalente de quinientas veces valor diario de la Unidad de Medida y Actualización en el momento de cometerse el delito, o no sea valuable, se impondrán de uno a tres años de prisión, multa de cien a trescientas veces el valor diario de la Unidad de Medida y Actualización.
 
 II. Cuando la cantidad o el valor de lo exigido indebidamente exceda de quinientas hasta diez mil veces el valor diario de la Unidad de Medida y Actualización en el momento de cometerse el delito, se impondrán de cuatro a ocho años de prisión y multa de ciento cincuenta veces el valor diario de la Unidad de Medida y Actualización.
 
 III. Cuando la cantidad o el valor de lo exigido indebidamente exceda de diez mil veces el valor diario de la Unidad de Medida y Actualización en el momento de cometerse el delito, se impondrán de seis años a doce años de prisión y multa de ciento cincuenta veces el valor diario de la Unidad de Medida y Actualización.
 
-#### Capítulo XII · ENRIQUECIMIENTO ILÍCITO
+*Artículo reformado BOGE 17-07-2017*
+
+#### CAPÍTULO XII · ENRIQUECIMIENTO ILÍCITO
 
 ###### Artículo 287.
 
@@ -3456,11 +3528,11 @@ Enriquecimiento ilícito. Comete el delito de enriquecimiento ilícito el servid
 
 ###### Artículo 288.
 
-*REFORMADO, B.O. 20 DE NOVIEMBRE DE 2023*
-
 Punibilidad. Al autor de este delito se le impondrá de dos a nueve años de prisión y el decomiso, en favor del Estado, de los bienes cuya legítima procedencia no pueda acreditar.
 
-#### Capítulo XIII · TORTURA
+*Artículo reformado BOGE 20-11-2023*
+
+#### CAPÍTULO XIII · TORTURA
 
 ###### Artículo 289.
 
@@ -3496,9 +3568,9 @@ IV. Se cometa como parte de un ataque generalizado o sistemático contra grupos 
 
 V. Se cometa sobre persona desplazada o inmigrante; o
 
-VI. Se cometa sobre personas pertenecientes grupos (sic) vulnerables;
+VI. Se cometa sobre personas pertenecientes grupos vulnerables;
 
-#### Capítulo XIV · FALSEDAD DE SERVIDORES PÚBLICOS
+#### CAPÍTULO XIV · FALSEDAD DE SERVIDORES PÚBLICOS
 
 ###### Artículo 291.
 
@@ -3506,9 +3578,13 @@ Falsedad de servidores públicos. Se impondrá de dos a seis años de prisión y
 
 Se considerará como delito de falsedad y será sancionado con la misma pena, el hecho de que el servidor público, por engaño, hiciere que alguien firme un documento que no habría firmado sabiendo su contenido.
 
-### Título DÉCIMO SÉPTIMO · DELITOS CONTRA EL SERVICIO PÚBLICO COMETIDOS POR PARTICULARES
+### TÍTULO DÉCIMO SÉPTIMO · DELITOS CONTRA EL SERVICIO PÚBLICO
 
-#### Capítulo I · PROMOCIÓN DE CONDUCTAS ILÍCITAS, COHECHO DE PARTICULARES Y DISTRACCIÓN DE RECURSOS PÚBLICOS
+COMETIDOS POR PARTICULARES
+
+#### CAPÍTULO I · PROMOCIÓN DE CONDUCTAS ILÍCITAS, COHECHO
+
+DE PARTICULARES Y DISTRACCIÓN DE RECURSOS PÚBLICOS
 
 ###### Artículo 292.
 
@@ -3526,7 +3602,9 @@ Peculado impropio. A la persona que estando obligada legalmente a la custodia, d
 
 Enriquecimiento ilícito por simulación. A quien haga figurar como suyos, bienes que un servidor público adquiera o haya adquirido en contravención de lo dispuesto en la legislación sobre responsabilidades de los servidores públicos, se le impondrán las mismas penas señaladas para el delito de enriquecimiento ilícito.
 
-#### Capítulo II · DESOBEDIENCIA, RESISTENCIA Y USURPACIÓN DEL SERVICIO PÚBLICO POR PARTICULARES
+#### CAPÍTULO II · DESOBEDIENCIA, RESISTENCIA Y USURPACIÓN
+
+DEL SERVICIO PÚBLICO POR PARTICULARES
 
 ###### Artículo 296.
 
@@ -3554,7 +3632,7 @@ Usurpación de funciones públicas. Al que se atribuyere y ejerciere funciones p
 
 Uso indebido de credenciales, condecoraciones y uniformes. Se impondrá prisión de seis meses a dos años y multa hasta por cien días, al que usare uniforme, insignia, distintivo, credencial o condecoración oficial a que no tenga derecho.
 
-#### Capítulo III · QUEBRANTAMIENTO DE SELLOS
+#### CAPÍTULO III · QUEBRANTAMIENTO DE SELLOS
 
 ###### Artículo 301.
 
@@ -3566,7 +3644,7 @@ Quebrantamiento de sellos equiparado. A quien siendo titular, propietario o resp
 
 A quien siendo titular o propietario de una casa habitación en construcción, que quebrante los sellos de clausura, se le aplicarán de seis meses a dos años de prisión o cincuenta días de trabajo a favor de la comunidad.
 
-#### Capítulo IV · ULTRAJES A LA AUTORIDAD
+#### CAPÍTULO IV · ULTRAJES A LA AUTORIDAD
 
 ###### Artículo 303.
 
@@ -3574,7 +3652,7 @@ Ultrajes a la autoridad. A quien ultraje o ejerciere violencia a una autoridad e
 
 Los ultrajes hechos a la Legislatura, a un tribunal o a cualquier institución pública, se sancionarán con prisión de uno a tres años y multa hasta por cien días.
 
-#### Capítulo V · EJERCICIO ILEGAL DEL PROPIO DERECHO
+#### CAPÍTULO V · EJERCICIO ILEGAL DEL PROPIO DERECHO
 
 ###### Artículo 304.
 
@@ -3582,9 +3660,9 @@ Ejercicio ilegal del propio derecho. A quien para hacer efectivo un derecho ejer
 
 En estos casos sólo se procederá por querella de la parte ofendida.
 
-### Título DÉCIMO OCTAVO · DELITOS CONTRA EL DERECHO DE ACCESO A LA JUSTICIA
+### TÍTULO DÉCIMO OCTAVO · DELITOS CONTRA EL DERECHO DE ACCESO A LA JUSTICIA
 
-#### Capítulo I · DENEGACIÓN DE JUSTICIA
+#### CAPÍTULO I · DENEGACIÓN DE JUSTICIA
 
 ###### Artículo 305.
 
@@ -3604,7 +3682,7 @@ Alteración y contaminación de la cadena de custodia. Se le impondrá de dos a 
 
 I. No aplique sobre los indicios, vestigios, evidencias, objetos, instrumentos o productos del hecho delictivo la cadena de custodia;
 
-II. No utilice las técnicas adecuadas de identificación y fijación de los indicios, vestigios, evidencias, encontrados en el lugar de los hechos delictivo (sic), o de su hallazgo;
+II. No utilice las técnicas adecuadas de identificación y fijación de los indicios, vestigios, evidencias, encontrados en el lugar de los hechos delictivo, o de su hallazgo;
 
 III. Altere los formatos de registro, embalajes o etiquetas relativas a la cadena de custodia;
 
@@ -3654,13 +3732,15 @@ III. Se niegue, injustificadamente, a despachar, dentro del plazo legal, un asun
 
 ###### Artículo 310 Bis.
 
-*ADICIONADO, B.O. 11 DE JULIO DE 2024*
-
 Las penas contempladas en este capítulo se agravarán hasta en una mitad cuando se cometa por razones de género.
 
 Para efectos del párrafo anterior, se entenderá por razones de género cuando se dirijan a una mujer por su condición de mujer, le afecten desproporcionadamente o tengan un impacto diferenciado en ella.
 
-#### Capítulo II · DELITOS CONTRA LA PROCURACIÓN Y ADMINISTRACIÓN DE JUSTICIA
+*Artículo adicionado BOGE 11-07-2024*
+
+#### CAPÍTULO II · DELITOS CONTRA LA PROCURACIÓN
+
+Y ADMINISTRACIÓN DE JUSTICIA
 
 ###### Artículo 311.
 
@@ -3698,7 +3778,7 @@ XV. Demore injustificadamente el cumplimiento de la resolución judicial en la q
 
 XVI. Permita, fuera de los casos previstos por la ley, la salida temporal de personas detenidas a disposición del Ministerio Público o del Juez;
 
-XVII. No emita el auto de vinculación a proceso o el de libertad dentro del término legal, cuando el imputado esté sujeto a prisión preventiva por medida a (sic) cautelar anticipada;
+XVII. No emita el auto de vinculación a proceso o el de libertad dentro del término legal, cuando el imputado esté sujeto a prisión preventiva por medida a cautelar anticipada;
 
 XVIII. Dilate el otorgamiento de providencias precautorias, medidas cautelares o medidas de protección;
 
@@ -3710,19 +3790,19 @@ XXI. Abandone, el defensor público, la dirección, patrocinio o defensa de un a
 
 XXII. Realice una acusación que no corresponda con el caudal probatorio que se encuentra en la carpeta de investigación, o realice alegatos de clausura notoriamente contrarios a lo planteado durante el desarrollo del juicio oral.
 
-*ADICIONADO, B.O. 11 DE JULIO DE 2024*
-
 Al sujeto activo que cometa cualquiera de las hipótesis contenidas en las fracciones anteriores por razones de género, se les impondrá de cuatro a ocho años de prisión y multa de doscientos a quinientos días.
 
-*ADICIONADO, B.O. 11 DE JULIO DE 2024*
+*Párrafo adicionado BOGE 11-07-2024*
 
 Para efectos del párrafo anterior, se entenderá por razones de género cuando se dirijan a una mujer por su condición de mujer, le afecten desproporcionadamente o tengan un impacto diferenciado en ella.
+
+*Párrafo adicionado BOGE 11-07-2024*
 
 ###### Artículo 312.
 
 Delito contra la procuración o impartición de justicia agravado. A quien teniendo la calidad de servidor público que durante el desarrollo del proceso utilice la violencia contra una persona para evitar que ésta o un tercero aporten pruebas relativas a la comisión de un delito, se le impondrán de cuatro a nueve años de prisión y de doscientos a quinientos días multa.
 
-#### Capítulo III · OMISIÓN DE INFORME MÉDICO
+#### CAPÍTULO III · OMISIÓN DE INFORME MÉDICO
 
 ###### Artículo 313.
 
@@ -3752,7 +3832,9 @@ IV. El certificado definitivo con la indicación del tiempo que tardó la curaci
 
 V. En su caso, el certificado de defunción.
 
-#### Capítulo IV · DELITOS CONTRA EL DEBIDO FUNCIONAMIENTO DE LOS CENTROS DE INTERNAMIENTO
+#### CAPÍTULO IV · DELITOS CONTRA EL DEBIDO FUNCIONAMIENTO
+
+DE LOS CENTROS DE INTERNAMIENTO
 
 ###### Artículo 315.
 
@@ -3766,7 +3848,7 @@ III. Otorgue, indebidamente, privilegios a uno o más internos; o
 
 IV. Permita ilegalmente la salida temporal de personas privadas de su libertad.
 
-#### Capítulo V · EVASIÓN DE PRESOS
+#### CAPÍTULO V · EVASIÓN DE PRESOS
 
 ###### Artículo 316.
 
@@ -3802,9 +3884,11 @@ Cuando una persona que no tenga la calidad de servidor público cometa o partici
 
 Consecuencia sobre la ejecución de la pena. Al interno que se fugue durante el procedimiento o mientras esté extinguiendo la pena de prisión, no se le contará el tiempo que dure evadido, ni se tendrá en cuenta la buena conducta mostrada antes de la fuga, para el otorgamiento de beneficios judiciales o penitenciarios.
 
-### Título DÉCIMO NOVENO · DELITOS COMETIDOS POR PARTICULARES ANTE EL MINISTERIO PÚBLICO, AUTORIDAD JUDICIAL O ADMINISTRATIVA
+### TÍTULO DÉCIMO NOVENO · DELITOS COMETIDOS POR PARTICULARES
 
-#### Capítulo I · FRAUDE PROCESAL
+ANTE EL MINISTERIO PÚBLICO, AUTORIDAD JUDICIAL O ADMINISTRATIVA
+
+#### CAPÍTULO I · FRAUDE PROCESAL
 
 ###### Artículo 322.
 
@@ -3818,13 +3902,17 @@ Para proceder por este delito, es necesaria la previa calificación de estos hec
 
 Fraude procesal equiparado. El que a sabiendas de que tiene que cumplir con una obligación procesal, o reparar el daño, simule actos jurídicos para quedarse en estado de insolvencia, se le impondrán las mismas penas señaladas en el artículo anterior.
 
-#### Capítulo II · Capítulo II
+#### CAPÍTULO II · VIOLACIÓN DE MEDIDAS CAUTELARES
+
+*Capítulo derogado BOGE 30-04-2016*
 
 ###### Artículo 324.
 
-(DEROGADO, B.O. 30 DE ABRIL DE 2016)
+Se deroga
 
-#### Capítulo III · FALSEDAD ANTE AUTORIDAD
+*Artículo derogado BOGE 30-04-2016*
+
+#### CAPÍTULO III · FALSEDAD ANTE AUTORIDAD
 
 ###### Artículo 325.
 
@@ -3834,9 +3922,9 @@ Falsedad ante autoridad. Quien al declarar o proporcionar información ante una 
 
 Falsedad ante autoridad específica. A quien con el propósito de inculpar o exculpar a alguien indebidamente en un procedimiento penal o proceso penal, declare falsamente o proporcione información falsa ante el Ministerio Público o autoridad judicial en calidad de testigo o denunciante, será sancionado con pena de tres a seis años de prisión y multa de cien a quinientos días.
 
-*ADICIONADO, B.O. 14 DE MAYO DE 2026*
-
 Cuando la falsedad ante autoridad específica tenga por objeto afectar, desprestigiar o perjudicar a una persona trabajadora de la educación, con el propósito de dañar su estabilidad laboral, su reputación o su situación jurídica, la pena aplicable se incrementará hasta en una mitad, sin perjuicio de las sanciones civiles o administrativas que correspondan.
+
+*Párrafo adicionado BOGE 14-05-2026*
 
 ###### Artículo 327.
 
@@ -3874,19 +3962,21 @@ Así mismo se deberá reparar el daño patrimonial causado a las instituciones q
 
 El uso indebido de medios de comunicación para movilizar cuerpos de emergencia se perseguirá de oficio, por lo que la autoridad que conozca de un reporte falso deberá hacerlo de conocimiento inmediato del Ministerio Público quien deberá iniciar con la investigación correspondiente.
 
-#### Capítulo IV · VARIACIÓN DEL NOMBRE O DOMICILIO
+#### CAPÍTULO IV · VARIACIÓN DEL NOMBRE O DOMICILIO
 
 ###### Artículo 332.
 
 Variación del nombre o domicilio. A quien ante una autoridad judicial o administrativa en ejercicio de sus funciones, oculte o niegue su nombre o apellido o domicilio o se atribuya uno distinto al verdadero, se le impondrán de sesenta a doscientas jornadas de trabajo a favor de la comunidad y multa de cincuenta a doscientos días.
 
-#### Capítulo V · SIMULACIÓN DE PRUEBAS
+#### CAPÍTULO V · SIMULACIÓN DE PRUEBAS
 
 ###### Artículo 333.
 
 Simulación de pruebas. A quien con el propósito de inculpar a alguien por la comisión de un delito, simule en su contra la existencia de pruebas materiales que hagan presumir su responsabilidad, se le impondrán de tres a cinco años de prisión y multa de doscientos a cuatrocientos días.
 
-#### Capítulo VI · DELITO CONTRA EL EJERCICIO GARANTISTA DE LA ABOGACÍA O EL LITIGIO
+#### CAPÍTULO VI · DELITO CONTRA EL EJERCICIO GARANTISTA
+
+DE LA ABOGACÍA O EL LITIGIO
 
 ###### Artículo 334.
 
@@ -3908,7 +3998,7 @@ VII. Abandonar la defensa durante la audiencia, o no llegar a la misma, a pesar 
 
 VIII. Como representante de la víctima o el ofendido, se concrete a aceptar el cargo sin realizar gestiones, trámites o promociones relativas a su representación.
 
-#### Capítulo VII · ENCUBRIMIENTO
+#### CAPÍTULO VII · ENCUBRIMIENTO
 
 ###### Artículo 335.
 
@@ -3930,19 +4020,19 @@ Causas de exclusión de la pena. No se impondrá pena a quienes no puedan cumpli
 
 Están protegidos por un impedimento legítimo, los abogados, ministros de culto, mediadores, psicólogos y psiquiatras, que no puedan ser compelidos por la autoridad a revelar el secreto que se les hubiere confiado por causa de su ocupación.
 
-*ADICIONADO [N. DE E. REFORMADO], B.O. 21 DE NOVIEMBRE DE 2025*
-
 Gozan de una excusa absolutoria los que incurran en encubrimiento del cónyuge, concubina o concubino, parientes por consanguinidad o por afinidad en la línea recta ascendente o descendente hasta el cuarto grado y en la colateral por consanguinidad o afinidad, hasta el segundo grado; quedan exceptuadas de dicha excusa absolutoria las personas que incurran en encubrimiento en la comisión de los delitos de homicidio y feminicidio.
 
-*ADICIONADO, B.O. 8 DE SEPTIEMBRE DE 2026*
+*Párrafo reformado BOGE 21-11-2025*
 
 No aplicarán las excusas absolutorias precisadas en el párrafo anterior, a las personas que incurran en encubrimiento en la comisión de los delitos de violación, violación equiparada, abuso sexual, abuso sexual de menores de edad, hostigamiento sexual, acoso sexual, corrupción de menores de edad o de quienes no tiene capacidad para comprender el significado del hecho en cualquiera de sus modalidades previstas en los artículos 169 a 174, pornografía de menores de edad, lenocinio, ciberacoso sexual y los delitos previstos en los artículos 183 Bis y 183 ter, estupro, incesto, violación a la intimidad sexual prevista en el artículo 183 Quater y la conducta prevista en el artículo 183 Quinquies, cuando la víctima sea menor de dieciocho años de edad; para evitar la revictimización si aplicara la excusa absolutoria establecida en el párrafo anterior, a la persona que encubra alguno de los delitos de este párrafo, siempre y cuando sea víctima de delito por el mismo imputado.
 
-*ADICIONADO, B.O. 8 DE SEPTIEMBRE DE 2026*
+*Párrafo adicionado BOGE 08-09-2026*
 
 Cuando el encubrimiento a que se refiere el artículo anterior recaiga sobre alguno de los delitos establecidos en los dos párrafos precedentes y la persona encubridora proporcione recursos económicos, materiales o logísticos con la finalidad de sustraer al responsable de la acción de la justicia, o altere, destruya, oculte o haga desaparecer indicios, evidencias o datos de prueba, o bien, coaccione, intimide o amenace a la víctima o a los testigos con el propósito de evitar, obstaculizar o hacer desistir la denuncia o el ejercicio de la acción penal, la pena prevista en el artículo 335 se aumentara en una mitad.
 
-#### Capítulo VIII · QUEBRANTAMIENTO DE SANCIONES
+*Párrafo adicionado BOGE 08-09-2026*
+
+#### CAPÍTULO VIII · QUEBRANTAMIENTO DE SANCIONES
 
 ###### Artículo 337.
 
@@ -3952,7 +4042,7 @@ La misma sanción se impondrá al que teniendo prohibido ir a lugar determinado 
 
 A quien quebrante el confinamiento impuesto en la sentencia, se le aplicará prisión por todo el tiempo que faltaba para extinguirla.
 
-#### Capítulo IX · ROBO Y DESTRUCCIÓN DE DOCUMENTOS
+#### CAPÍTULO IX · ROBO Y DESTRUCCIÓN DE DOCUMENTOS
 
 ###### Artículo 338.
 
@@ -3960,9 +4050,9 @@ Robo y destrucción de expedientes. El robo o la destrucción dolosa de expedien
 
 La misma pena se aplicará a quien altere o copie indebidamente constancias, resoluciones o informes contenidos en memorias, archivos electrónicos o digitales pertenecientes a los órganos de procuración y administración de justicia o a las autoridades encargadas de la ejecución de penas.
 
-### Título VIGÉSIMO · DELITOS COMETIDOS EN EL EJERCICIO DE LA PROFESIÓN
+### TÍTULO VIGÉSIMO · DELITOS COMETIDOS EN EL EJERCICIO DE LA PROFESIÓN
 
-#### Capítulo I · RESPONSABILIDAD PROFESIONAL Y TÉCNICA
+#### CAPÍTULO I · RESPONSABILIDAD PROFESIONAL Y TÉCNICA
 
 ###### Artículo 339.
 
@@ -3972,7 +4062,7 @@ I. Además de las penas fijadas para los delitos que resulten consumados, según
 
 II. Estarán obligados a la reparación del daño, conforme a los preceptos de este Código, por sus propias acciones u omisiones y por las de sus ayudantes o subordinados, cuando éstos obren con arreglo a las instrucciones de aquellos.
 
-#### Capítulo II · USURPACIÓN DE PROFESIÓN
+#### CAPÍTULO II · USURPACIÓN DE PROFESIÓN
 
 ###### Artículo 340.
 
@@ -3980,7 +4070,9 @@ Usurpación de profesión. A quien se atribuya públicamente el carácter de pro
 
 Las mismas penas se aplicarán al que sin tener título o autorización para ejercer alguna profesión reglamentada, con objeto de lucrar, se una a profesionistas legalmente autorizados con fines de ejercicio profesional o administre alguna asociación profesional.
 
-#### Capítulo III · ABANDONO, NEGACIÓN Y PRÁCTICA INDEBIDA DEL SERVICIO MÉDICO
+#### CAPÍTULO III · ABANDONO, NEGACIÓN Y PRÁCTICA
+
+INDEBIDA DEL SERVICIO MÉDICO
 
 ###### Artículo 341.
 
@@ -4002,31 +4094,33 @@ Cuando derivada de la desatención en que se deje al paciente el estado de salud
 
 ###### Artículo 343.
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 31 DE MAYO DE 2026*
-
 Práctica indebida del servicio médico. Se impondrán de tres a ocho años de prisión y multa de mil a cinco mil días multa, suspensión o privación de derechos e inhabilitación o destitución, hasta por un tiempo igual a la pena de prisión impuesta, a quien teniendo la calidad de médico:
 
-*REFORMADA, B.O. 31 DE MAYO DE 2026*
+*Párrafo reformado BOGE 31-05-2026*
 
 I. Ponga en peligro la vida del enfermo o cause la pérdida de la vida, de un miembro o afecte la integridad de una función vital realizando una operación quirúrgica innecesaria;
+
+*Fracción reformada BOGE 31-05-2026*
 
 II. Simule la práctica de una intervención quirúrgica; o
 
 III. Sin autorización del paciente o de quien legítimamente pueda otorgarla, salvo en casos de urgencia, realice una operación quirúrgica que por su naturaleza ponga en peligro la vida del enfermo o cause la pérdida de un miembro o afecte la integridad de una función vital.
 
-*ADICIONADA, B.O. 31 DE MAYO DE 2026*
-
 IV. Engañando a alguien o aprovechándose del error en que éste se halle, proporcione servicios médicos o consultas con propósitos de lucro.
 
-*ADICIONADA, B.O. 31 DE MAYO DE 2026*
+*Fracción adicionada BOGE 31-05-2026*
 
 V. Realice un procedimiento quirúrgico de orden estético en personas menores de edad, sin contar con la autorización expresa de los padres y/o tutores y que no sea con fines estrictamente reconstructivos para mejorar la calidad de vida.
 
-*ADICIONADO, B.O. 31 DE MAYO DE 2026*
+*Fracción adicionada BOGE 31-05-2026*
 
 Para los efectos de la autorización referida en la fracción anterior, esta debe ser otorgada por quienes comprueben que ejercen la patria potestad o en su caso por quien funja como tutor legal de la persona menor de edad, en ambos casos, previo dictamen médico que justifique la necesidad de la cirugía y dictamen psicológico que certifique la madurez física y emocional suficiente de la persona menor de edad para comprender sus implicaciones y riesgos.
 
-#### Capítulo IV · DELITOS COMETIDOS POR MIEMBROS DEL SISTEMA DE SALUD Y AGENCIAS FUNERARIAS
+*Párrafo adicionado BOGE 31-05-2026*
+
+#### CAPÍTULO IV · DELITOS COMETIDOS POR MIEMBROS
+
+DEL SISTEMA DE SALUD Y AGENCIAS FUNERARIAS
 
 ###### Artículo 344.
 
@@ -4042,7 +4136,9 @@ IV. Retarde o nieguen la entrega de un cadáver, excepto cuando se requiera orde
 
 Las mismas sanciones se impondrán a los directores, encargados, administradores o empleados de agencias funerarias que retarden o nieguen indebidamente la entrega del cadáver.
 
-#### Capítulo V · SUMINISTRO DE MEDICAMENTOS INAPROPIADOS Y SUMINISTRO SIMULADO DE MEDICAMENTO
+#### CAPÍTULO V · SUMINISTRO DE MEDICAMENTOS INAPROPIADOS
+
+Y SUMINISTRO SIMULADO DE MEDICAMENTO
 
 ###### Artículo 345.
 
@@ -4052,9 +4148,11 @@ Suministro de medicamento inapropiado. A quien teniendo la calidad de médico o 
 
 Suministro simulado de medicamento. A quien tenga la calidad de encargado, empleado o dependiente de una farmacia, que al surtir una receta sustituya la medicina específicamente señalada por otra que ponga en peligro la salud o sea evidentemente inapropiada al padecimiento para el que se prescribió, se le impondrán de seis meses a dos años de semilibertad y multa de doscientos a cuatrocientos días.
 
-### Título VIGÉSIMO · PRIMERO
+### TÍTULO VIGÉSIMO PRIMERO · DELITOS CONTRA LA SEGURIDAD Y EL NORMAL FUNCIONAMIENTO
 
-#### Capítulo I · ATAQUES A LAS VÍAS DE COMUNICACIÓN Y MEDIOS DE TRANSPORTE
+DE LAS VÍAS DE COMUNICACIÓN Y DE LOS MEDIOS DE TRANSPORTE
+
+#### CAPÍTULO I · ATAQUES A LAS VÍAS DE COMUNICACIÓN Y MEDIOS DE TRANSPORTE
 
 ###### Artículo 347.
 
@@ -4090,7 +4188,7 @@ Si a consecuencia de los delitos previstos en este artículo se causan daños a 
 
 Agravantes. Si alguno de los hechos a que se refiere este capítulo se ejecuta por medio de violencia física o moral, la pena se aumentará hasta en una mitad.
 
-#### Capítulo II · ATAQUE A LA SEGURIDAD DEL TRÁNSITO VEHICULAR
+#### CAPÍTULO II · ATAQUE A LA SEGURIDAD DEL TRÁNSITO VEHICULAR
 
 ###### Artículo 351.
 
@@ -4108,7 +4206,7 @@ Conducción en estado de ebriedad. A quien en estado de ebriedad o bajo el influ
 
 Si este delito se comete por conductores de vehículos de transporte escolar o de servicio público de pasajeros, se duplicarán las sanciones señaladas en este artículo.
 
-#### Capítulo III · VIOLACIÓN DE CORRESPONDENCIA
+#### CAPÍTULO III · VIOLACIÓN DE CORRESPONDENCIA
 
 ###### Artículo 353.
 
@@ -4118,7 +4216,7 @@ No se procederá contra quien, en ejercicio de la patria potestad, tutela o cust
 
 Este delito se perseguirá por querella.
 
-#### Capítulo IV · VIOLACIÓN DE COMUNICACIÓN PRIVADA
+#### CAPÍTULO IV · VIOLACIÓN DE COMUNICACIÓN PRIVADA
 
 ###### Artículo 354.
 
@@ -4126,9 +4224,11 @@ Violación de comunicación privada. A quien intervenga una comunicación privad
 
 A quien revele, divulgue, utilice indebidamente o en perjuicio de otra persona, información o imágenes obtenidas en una intervención de comunicación privada, se le impondrán de dos a seis años de prisión y de trescientos a mil doscientos días multa.
 
-### Título VIGÉSIMO · SEGUNDO
+### TÍTULO VIGÉSIMO SEGUNDO · DELITOS CONTRA LA FE PÚBLICA
 
-#### Capítulo I · SIMULACIÓN MEDIANTE TÍTULOS AL PORTADOR, DOCUMENTOS DE CRÉDITO PÚBLICO O SIMILARES
+#### CAPÍTULO I · SIMULACIÓN MEDIANTE TÍTULOS AL PORTADOR,
+
+DOCUMENTOS DE CRÉDITO PÚBLICO O SIMILARES
 
 ###### Artículo 355.
 
@@ -4140,7 +4240,7 @@ II. Introduzca al territorio del Estado o ponga en circulación dentro de éste,
 
 ###### Artículo 356.
 
-Simulación de documentos equiparado (sic). Se impondrán de cuatro a ocho años de prisión y multa de quinientos a tres mil días, a quien sin consentimiento de quien esté facultado para ello:
+Simulación de documentos equiparado. Se impondrán de cuatro a ocho años de prisión y multa de quinientos a tres mil días, a quien sin consentimiento de quien esté facultado para ello:
 
 I. Produzca, imprima, enajene, distribuya, altere o falsifique tarjetas, títulos o documentos utilizados para el pago de bienes y servicios o para disposición en efectivo;
 
@@ -4156,7 +4256,7 @@ VI. A quien utilice indebidamente información confidencial o reservada de la in
 
 VII. Produzca, imprima, enajene, distribuya, altere o falsifique vales utilizados para canjear bienes y servicios.
 
-#### Capítulo II · FALSIFICACIÓN DE SELLOS, CONTRASEÑAS O SIMILARES
+#### CAPÍTULO II · FALSIFICACIÓN DE SELLOS, CONTRASEÑAS O SIMILARES
 
 ###### Artículo 357.
 
@@ -4168,17 +4268,15 @@ II. Use los objetos falsificados o alterados señalados en la fracción anterior
 
 III. Enajene los objetos a que se refieren las fracciones anteriores, conociendo su falsedad.
 
-La misma pena se le aplicará a los dueños de las imprentas o técnico (sic) que elaboren documentos oficiales no teniendo facultad para hacerlo.
+La misma pena se le aplicará a los dueños de las imprentas o técnico que elaboren documentos oficiales no teniendo facultad para hacerlo.
 
 Se incrementará la pena hasta en una tercera parte, cuando el autor sea o haya sido integrante de alguna institución de seguridad pública o corporación policíaca, hasta un año después de haber concluido el empleo, cargo o comisión.
 
 Se impondrá prisión de seis meses a cuatro años y multa de hasta cincuenta días, a quien falsifique o altere sellos, marcas, llaves, estampillas, troqueles, cuños, matrices, planchas, contraseñas, boletos o fichas de particulares, los enajene o haga uso ilícito de los mismos.
 
-#### Capítulo III · ELABORACIÓN, ALTERACIÓN O USO INDEBIDO DE PLACAS, ENGOMADOS O DOCUMENTOS DE IDENTIFICACIÓN DE VEHÍCULOS AUTOMOTORES
+#### CAPÍTULO III · ELABORACIÓN, ALTERACIÓN O USO INDEBIDO DE PLACAS, ENGOMADOS O DOCUMENTOS DE IDENTIFICACIÓN DE VEHÍCULOS AUTOMOTORES
 
 ###### Artículo 358.
-
-*REFORMADO, B.O. 20 DE JUNIO DE 2019*
 
 Elaboración, alteración o uso indebido de placas, engomados o documentos de identificación de vehículos automotores. A quien elabore, fabrique, transforme, altere, cambie, varíe, falsifique o modifique sin permiso de la autoridad competente una placa, el engomado, la tarjeta de circulación o cualquiera de los demás documentos oficiales que se expiden para identificar vehículos automotores o remolques, se le impondrán de cuatro a ocho años de prisión y de trescientos a dos mil días multa.
 
@@ -4186,7 +4284,9 @@ Las mismas penas se impondrán a quien posea, utilice, tenga, conserve, adquiera
 
 Si en las conductas mencionados en los dos párrafos anteriores, participa algún servidor público o persona que presta sus servicios para el Estado por contrato, además de las sanciones a que se refieren estos párrafos, se le aumentará la pena de prisión hasta en una mitad más y se le inhabilitará para desempeñar cualquier empleo, cargo o comisión públicos por el período igual a la pena de prisión impuesta.
 
-#### Capítulo IV · FALSIFICACIÓN O ALTERACIÓN Y USO INDEBIDO DE DOCUMENTO
+*Artículo reformado BOGE 20-06-2019*
+
+#### CAPÍTULO IV · FALSIFICACIÓN O ALTERACIÓN Y USO INDEBIDO DE DOCUMENTO
 
 ###### Artículo 359.
 
@@ -4238,7 +4338,7 @@ VII. A sabiendas de la falsificación, hiciese uso de cualquiera de los document
 
 Falsificación o alteración de documento o similar tecnológico. Se impondrán las penas señaladas en el artículo 357 párrafo primero, a la persona que para obtener un beneficio o causar un daño, indebidamente, produzca o edite, por cualquier medio tecnológico, imágenes, audio, voces o textos, total o parcialmente falsos o verdaderos.
 
-#### Capítulo V · USURPACIÓN DE IDENTIDAD
+#### CAPÍTULO V · USURPACIÓN DE IDENTIDAD
 
 ###### Artículo 363.
 
@@ -4258,9 +4358,9 @@ III. Al que asuma, suplante, se apropie, o utilice a través de internet o cualq
 
 Se aumentará hasta en una mitad las penas previstas para las presentes conductas y suspensión del derecho de ejercer la actividad profesional por un lapso igual a la pena de prisión que corresponda cuando el sujeto activo tenga licenciatura, ingeniería o cualquier otro grado académico en carrera afín a la informática o telemática.
 
-### Título VIGÉSIMO · TERCERO
+### TÍTULO VIGÉSIMO TERCERO · DELITOS CONTRA EL MEDIO AMBIENTE
 
-#### Capítulo I · DELITOS CONTRA EL MEDIO AMBIENTE
+#### CAPÍTULO I · DELITOS CONTRA EL MEDIO AMBIENTE
 
 ###### Artículo 365.
 
@@ -4314,8 +4414,6 @@ IV. Dunas o zonas prioritarias en materia ambiental de jurisdicción estatal ady
 
 ###### Artículo 369.
 
-*REFORMADO, B.O. 20 DE JUNIO DE 2019*
-
 Provocación de incendio. Se impondrá pena de tres meses a tres años de prisión y multa por el equivalente de cien a mil días multa, a quien por descuido o negligencia provoque un incendio forestal que cause un daño generalizado.
 
 Se considera que existe daño generalizado cuando por la superficie afectada o la gravedad del daño, tenga como consecuencia que se requiera un tiempo de recuperación de la flora y fauna mayor a un año, se dé una afectación grave o pérdidas de especies de flora o fauna, o se altere el ecosistema.
@@ -4336,9 +4434,11 @@ VI. Áreas de palmares de competencia estatal que se encuentran en los oasis, ar
 
 Las penas previstas en este artículo se aumentarán en una mitad cuando el área afectada sea igual o mayor a cinco hectáreas o se afecten recursos forestales endémicos en una cantidad igual o mayor a mil metros cúbicos o se afecte fauna endémica que haga de esas áreas su hábitat natural sin importar el número de ejemplares o especies.
 
-*ADICIONADO, B.O. 16 DE DICIEMBRE DE 2022*
-
 Toda persona que conozca o tenga indicios de un hecho probablemente constitutivo del presente delito, deberá hacerlo del conocimiento inmediato del Ministerio Público quien deberá iniciar con la investigación correspondiente.
+
+*Párrafo adicionado BOGE 16-12-2022*
+
+*Artículo reformado BOGE 20-06-2019*
 
 ###### Artículo 370.
 
@@ -4378,11 +4478,11 @@ V. Dunas o zonas prioritarias en materia ambiental de jurisdicción estatal adya
 
 Cuando una o más de las conductas descritas en el presente artículo resulte cometida a nombre, bajo el amparo o a beneficio de una persona moral, a ésta se le impondrá la consecuencia jurídica accesoria consistente en la prohibición de realizar determinados negocios u operaciones hasta por quince años, independientemente de la responsabilidad en que hubieren incurrido las personas físicas por el delito cometido.
 
-#### Capítulo II · DELITOS CONTRA EL DERECHO AL ACCESO Y GOCE DE LOS RECURSOS NATURALES
+#### CAPÍTULO II · DELITOS CONTRA EL DERECHO AL ACCESO
+
+Y GOCE DE LOS RECURSOS NATURALES
 
 ###### Artículo 373.
-
-*REFORMADO, B.O. 22 DE JUNIO DE 2017*
 
 Cierre de accesos a los recursos naturales. Se impondrán de tres a siete años de prisión o multa de mil a tres mil días, a quien ilícitamente cierre, destruya o impida el acceso y goce de los recursos naturales de zonas prioritarias para la conservación y áreas naturales protegidas de jurisdicción estatal y municipal.
 
@@ -4392,7 +4492,9 @@ Igual sanción se aplicará a quien cobre o exija alguna contraprestación en di
 
 Se consideran accesos las servidumbres de paso registradas o en proceso de registro, así como los caminos comúnmente utilizados por la población hacia los sitios antes descritos.
 
-#### Capítulo III · DISPOSICIONES COMUNES A LOS DELITOS PREVISTOS EN EL PRESENTE TÍTULO
+#### CAPÍTULO III · DISPOSICIONES COMUNES A LOS DELITOS
+
+PREVISTOS EN EL PRESENTE TÍTULO
 
 ###### Artículo 374.
 
@@ -4414,15 +4516,17 @@ Trabajo a favor de la comunidad. Tratándose de los delitos previstos en este T�
 
 Agravación de la pena por la calidad del sujeto activo. Cuando en la comisión de un delito previsto en este Título intervenga un servidor público en ejercicio de sus funciones o con motivo de éstas, la pena de prisión se aumentará hasta en una mitad y se le inhabilitará para ocupar cargo, empleo o comisión en el servicio público hasta por diez años.
 
-### Título VIGÉSIMO · CUARTO
+### TÍTULO VIGÉSIMO CUARTO · DELITOS CONTRA LA SEGURIDAD
 
-#### Capítulo I · CONSPIRACIÓN
+DE LAS INSTITUCIONES DEL ESTADO
+
+#### CAPÍTULO I · CONSPIRACIÓN
 
 ###### Artículo 378.
 
 Conspiración. Hay conspiración por el sólo hecho de que dos o más personas acuerden ejecutar alguno de los delitos previstos en el presente Título. La sanción será de uno a cinco años de prisión e inhabilitación para ejercer derechos políticos hasta por cinco años, independientemente de la sanción que corresponda al delito o delitos cometidos.
 
-#### Capítulo II · REBELIÓN
+#### CAPÍTULO II · REBELIÓN
 
 ###### Artículo 379.
 
@@ -4442,13 +4546,13 @@ Cuando en el transcurso de una rebelión se cometa cualquier delito ajeno al com
 
 Declaración de responsabilidad penal sin pena. No se impondrá pena alguna por este delito a quienes depongan las armas antes de ser detenidos, sin perjuicio de las consecuencias jurídicas aplicables por la comisión de otros delitos.
 
-#### Capítulo III · INJERENCIA EN LA PAZ PÚBLICA
+#### CAPÍTULO III · INJERENCIA EN LA PAZ PÚBLICA
 
 ###### Artículo 381.
 
 Injerencia en la paz pública. A quien mediante la utilización de sustancias tóxicas, por incendio, inundación o violencia extrema, realice actos en contra de las personas, las cosas o servicios públicos, que perturben la paz pública o menoscaben la autoridad de las instituciones del Estado, o presionen a la autoridad para que tome una determinación, se le impondrán de seis años a quince años de prisión y suspensión de derechos políticos hasta por veinte años.
 
-#### Capítulo IV · SABOTAJE
+#### CAPÍTULO IV · SABOTAJE
 
 ###### Artículo 382.
 
@@ -4464,7 +4568,7 @@ IV. Dañe o destruya elementos fundamentales de instituciones de docencia, inves
 
 V. Dañe o destruya recursos esenciales que el Gobierno del Estado tenga destinados para el mantenimiento del orden público.
 
-#### Capítulo V · MOTÍN
+#### CAPÍTULO V · MOTÍN
 
 ###### Artículo 383.
 
@@ -4474,7 +4578,7 @@ I. Amenacen a la autoridad para obligarla a tomar alguna determinación; o
 
 II. Por medio de violencia en las personas o fuerza en las cosas perturben el orden público.
 
-#### Capítulo VI · SEDICIÓN
+#### CAPÍTULO VI · SEDICIÓN
 
 ###### Artículo 384.
 
@@ -4488,9 +4592,9 @@ II. Separar o impedir el desempeño de su cargo al Gobernador del Estado o algun
 
 Agravación de la pena. Las penas señaladas en este Título se aumentarán en una mitad para quienes dirijan, organicen, inciten, induzcan o patrocinen económicamente a otros para cometer este delito.
 
-### Título VIGESIMO · QUINTO
+### TÍTULO VIGESIMO QUINTO · DELITOS EN CONTRA DE LOS ANIMALES DOMÉSTICOS
 
-#### Capítulo ÚNICO · Capítulo ÚNICO
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 386.
 
@@ -4514,111 +4618,91 @@ III. Si además de realizar los actos de maltrato o crueldad en contra de cualqu
 
 Maltrato de animal doméstico equiparado. Se impondrá de uno a tres años de prisión y multa de doscientos a cuatrocientos días a la persona que organice, promueva, difunda o realice una o varias peleas de perros, con o sin apuestas, o las permita en su propiedad.
 
-### Título VIGÉSIMO · SEXTO
+### TÍTULO VIGESIMO SEXTO · DELITOS POR RAZONES DE GÉNERO
 
-#### Capítulo I · FEMINICIDIO
+*Título adicionado BOGE 10-04-2019*
+
+#### CAPITULO I · FEMINICIDIO
 
 ###### Artículo 389.
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 5 DE FEBRERO DE 2026*
-
 Feminicidio. Comete el delito de feminicidio quien prive de la vida a una mujer por razones de género, y se le impondrá de cuarenta a sesenta años de prisión y multa de quinientos a mil días, y la reparación integral del daño.
 
-*ADICIONADO [N. DE E. ESTE PÁRRAFO], B.O. 10 DE ABRIL DE 2019*
+*Párrafo reformado BOGE 05-02-2026*
 
 Se considera que existen razones de género cuando concurra alguna de las siguientes circunstancias:
 
-*ADICIONADA, B.O. 10 DE ABRIL DE 2019*
-
 I. La víctima presente signos de violencia sexual de cualquier tipo;
-
-*REFORMADA, B.O. 10 DE SEPTIEMBRE DE 2025*
 
 II. A la víctima se le hayan infligido lesiones o mutilaciones infamantes, degradantes o ataques con ácido, sustancias químicas o corrosivas, previas o posteriores a la privación de la vida o actos de necrofilia;
 
-*ADICIONADA, B.O. 10 DE ABRIL DE 2019*
+*Fracción reformada BOGE 10-09-2025*
 
 III. Existan antecedentes, datos o medios de prueba de cualquier tipo de violencia en el ámbito familiar, vecinal, laboral o escolar, del sujeto activo en contra de la víctima; independientemente de que exista denuncia o haya sido del conocimiento de alguna autoridad;
 
-*ADICIONADA, B.O. 10 DE ABRIL DE 2019*
-
 IV. Exista o haya existido entre el activo y la víctima una relación de parentesco por consanguinidad o afinidad, de matrimonio, concubinato, sociedad de convivencia, o sentimental, cualquier otra relación de hecho o amistad, laboral, docente, o cualquier otra que implique confianza, subordinación o superioridad;
-
-*ADICIONADA, B.O. 10 DE ABRIL DE 2019*
 
 V. Existan datos o medios de prueba que establezcan que hubo amenazas o violencia relacionadas con el hecho delictuoso, acoso o lesiones del sujeto activo en contra de la víctima;
 
-*ADICIONADA, B.O. 10 DE ABRIL DE 2019*
-
 VI. La víctima haya sido incomunicada, cualquiera que sea el tiempo previo a la privación de la vida;
-
-*REFORMADA, B.O. 5 DE FEBRERO DE 2026*
 
 VII. El cuerpo de la víctima sea expuesto, exhibido, depositado o arrojado en un lugar público o paraje despoblado;
 
-*REFORMADA, B.O. 5 DE FEBRERO DE 2026*
+*Fracción reformada BOGE 05-02-2026*
 
 VIII. El Cuerpo o restos de la víctima hayan sido enterrados u ocultados, y
 
-*ADICIONADA, B.O. 5 DE FEBRERO DE 2026*
+*Fracción reformada BOGE 05-02-2026*
 
 IX. La victima sea una persona transgénero, transexual o una persona cuya identidad y/o expresión de género real, percibida o características físicas sexuales se encuentren dentro del espectro del género femenino.
 
-*ADICIONADO [N. DE E. ESTE PÁRRAFO], B.O. 10 DE ABRIL DE 2019*
+*Fracción adicionada BOGE 05-02-2026*
 
 La pena se agravará hasta en un tercio cuando concurra cualquiera de las siguientes circunstancias:
 
-*ADICIONADA, B.O. 10 DE ABRIL DE 2019*
-
 I. Cuando la víctima sea mujer menor de edad, adulta mayor, indígena, estuviera embarazada o discapacitada; o se encuentre en cualquier otra condición especial;
-
-*ADICIONADA, B.O. 10 DE ABRIL DE 2019*
 
 II. Cuando el sujeto activo sea servidora o servidor público y haya cometido la conducta valiéndose de esta condición o haya intervenido en cualquier etapa del hecho delictivo;
 
-*ADICIONADA, B.O. 10 DE ABRIL DE 2019*
-
 III. Si fuere cometido por dos o más personas;
-
-*REFORMADA, B.O. 5 DE FEBRERO DE 2026*
 
 IV. Si fuere cometido en presencia de personas con quienes la víctima tuviere vínculo de parentesco por consanguinidad, afinidad, civil o una relación afectiva o sentimental de hecho, a sabiendas de esta relación;
 
-*REFORMADA, B.O. 5 DE FEBRERO DE 2026*
+*Fracción reformada BOGE 05-02-2026*
 
 V. Si la víctima se encontraba bajo el cuidado o responsabilidad del agente, utilizando los medios o circunstancias que su cargo o situación personal le proporcionen, y
 
-*ADICIONADA, B.O. 5 DE FEBRERO DE 2026*
+*Fracción reformada BOGE 05-02-2026*
 
-VI. Cuando el delito fuere cometido aprovechándose el activo de que la víctima se encuentre bajo el efecto de cualquier tipo de droga o se encuentra (sic) estado de ebriedad, aun obstante el activo no hubiere suministrado drogas o alcohol para causar la inconciencia de la víctima.
+VI. Cuando el delito fuere cometido aprovechándose el activo de que la víctima se encuentre bajo el efecto de cualquier tipo de droga o se encuentra estado de ebriedad, aun obstante el activo no hubiere suministrado drogas o alcohol para causar la inconciencia de la víctima.
 
-*ADICIONADO, B.O. 10 DE ABRIL DE 2019*
+*Fracción adicionada BOGE 05-02-2026*
 
 En el tipo penal de feminicidio, el sujeto activo puede ser persona conocida o desconocida y sin ningún tipo de relación con la víctima.
 
-*REFORMADO, B.O. 10 DE SEPTIEMBRE DE 2025*
-
 Además de las sanciones descritas en el presente artículo, el sujeto activo perderá todos los derechos con relación a la víctima incluidos los de carácter sucesorio y el de ejercer la patria potestad sobre los descendientes que en común tenga con la víctima.
 
-*ADICIONADO, B.O. 10 DE ABRIL DE 2019*
+*Párrafo reformado BOGE 10-09-2025*
 
 En caso que no se acredite que existieron razones de género al privar de la vida a una mujer, se estará a la punibilidad prevista para el delito de homicidio calificado establecido en el artículo 132 y demás relativos y aplicables de este Código.
 
-*ADICIONADO, B.O. 5 DE FEBRERO DE 2026*
+Para efectos de este artículo el termino mujer incluye a todas las mujeres en su diversidad y etapas de vida.
 
-Para efectos de este articulo el termino mujer incluye a todas las mujeres en su diversidad y etapas de vida.
+*Párrafo adicionado BOGE 05-02-2026*
 
-#### Capítulo II · VIOLENCIA POLÍTICA DE GÉNERO
+#### CAPITULO II · VIOLENCIA POLÍTICA DE GÉNERO
 
 ###### Artículo 390.
 
-(DEROGADO, B.O. 14 DE DICIEMBRE DE 2021)
+Se deroga.
 
-#### Capítulo III · LESIONES COMETIDAS CONTRA LA MUJER EN RAZÓN DE SU GÉNERO
+*Artículo derogado BOGE 14-12-2021*
 
-###### Artículo 390 BIS.
+#### CAPITULO III · LESIONES COMETIDAS CONTRA LA MUJER EN RAZÓN DE SU GÉNERO.
 
-*ADICIONADO, B.O. 16 DE DICIEMBRE DE 2019*
+*Capítulo adicionado BOGE 16-12-2019*
+
+###### Artículo 390 Bis.
 
 Lesiones cometidas contra la mujer en razón de su género. Al que cause lesiones a una mujer en razón de su género se le impondrán de siete a catorce años de prisión.
 
@@ -4630,23 +4714,27 @@ II. Que previo a la lesión infringida existan datos que establezcan que se han 
 
 Si entre el activo y la víctima existió una relación sentimental, afectiva o de confianza; de parentesco, laboral, docente o cualquiera que implique subordinación o superioridad, y se acredita que en virtud de esa relación fueron infringidas las lesiones infamantes, degradantes o mutilaciones, se impondrán de nueve a dieciocho años de prisión.
 
-###### Artículo 390 TER.
+*Artículo adicionado BOGE 16-12-2019*
 
-*ADICIONADO, B.O. 16 DE DICIEMBRE DE 2019*
+###### Artículo 390 Ter.
 
 Agravantes. Las penas previstas en el artículo anterior se aumentarán en dos tercios en los siguientes casos:
 
-I. (DEROGADA, B.O. 10 DE SEPTIEMBRE DE 2025)
+I. Se deroga.
+
+*Fracción derogada BOGE 10-09-2025*
 
 II. Cuando las lesiones sean provocadas como resultado de un procedimiento consistente en la resección parcial o total de los genitales externos femeninos o mamas, así como otras lesiones de los órganos genitales femeninos por motivos no médicos.
 
-#### Capítulo IV · LESIONES POR ATAQUES CON ÁCIDO, SUSTANCIAS QUÍMICAS O CORROSIVAS
+*Artículo adicionado BOGE 16-12-2019*
+
+#### CAPÍTULO IV · LESIONES POR ATAQUES CON ÁCIDO, SUSTANCIAS QUÍMICAS O CORROSIVAS
+
+*Capítulo adicionado BOGE 10-09-2025*
 
 ###### Artículo 390 QUATER.
 
-*ADICIONADO, B.O. 10 DE SEPTIEMBRE DE 2025*
-
-Lesiones por ataques con ácido, sustancias químicas o corrosivas. A quien cause a otra persona un daño en la salud o una alteración que deje huella material en su cuerpo, utilizando para ello cualquier tipo de gas, compuesto (sic) químicos, ácido, álcalis, sustancias químicas, corrosivas, cáusticas, irritantes, tóxicas, inflamables, explosivas, reactivas, líquidos a altas temperaturas o cualquier otra sustancia que por sí misma o en las condiciones utilizadas, provoque lesiones ya sean internas, externas o ambas, sin importar la temporalidad de estas, se le impondrá de siete a catorce años de prisión y multa de trescientos a setecientos días.
+Lesiones por ataques con ácido, sustancias químicas o corrosivas. A quien cause a otra persona un daño en la salud o una alteración que deje huella material en su cuerpo, utilizando para ello cualquier tipo de gas, compuesto químicos, ácido, álcalis, sustancias químicas, corrosivas, cáusticas, irritantes, tóxicas, inflamables, explosivas, reactivas, líquidos a altas temperaturas o cualquier otra sustancia que por sí misma o en las condiciones utilizadas, provoque lesiones ya sean internas, externas o ambas, sin importar la temporalidad de estas, se le impondrá de siete a catorce años de prisión y multa de trescientos a setecientos días.
 
 La pena aumentará en una mitad en los siguientes casos:
 
@@ -4659,8 +4747,6 @@ III. Cuando la víctima sea un niño, niña o adolescente, o
 IV. Cuando la víctima sea una persona con discapacidad.
 
 ###### Artículo 390 QUINQUIES.
-
-*ADICIONADO, B.O. 10 DE SEPTIEMBRE DE 2025*
 
 Lesiones Agravadas por ataques con ácido, sustancias químicas o corrosivas en razón de género. Las penas previstas en el artículo anterior, se aumentaran en dos tercios, cuando las lesiones sean causadas mediante ataques con ácido, sustancias químicas o corrosivas en contra de una mujer en razón de su género.
 
@@ -4676,13 +4762,15 @@ IV. Que previo a la lesión infligida existan antecedentes de violencia contra l
 
 V. Cuando se cometa en contra de las mujeres transexuales o transgénero, en el ámbito profesional, laboral, relaciones sentimentales o cualquier otra, por razones que deriven de su orientación sexual, identidad o expresión de género.
 
-### Título VIGÉSIMO · SÉPTIMO
+### TÍTULO VIGESIMO SEPTIMO · DELITOS CONTRA LA SEGURIDAD PÚBLICA
 
-#### Capítulo I · ESPIONAJE CONTRA LAS INSTITUCIONES POLICIALES, DE SEGURIDAD PÚBLICA Y PROCURACIÓN DE JUSTICIA
+*Título adicionado BOGE 20-06-2019*
+
+#### CAPÍTULO I · ESPIONAJE CONTRA LAS INSTITUCIONES POLICIALES, DE SEGURIDAD PÚBLICA Y PROCURACIÓN DE JUSTICIA
+
+*Denominación del Capítulo reformada BOGE 20-01-2020*
 
 ###### Artículo 391.
-
-*ADICIONADO, B.O. 20 DE JUNIO DE 2019*
 
 Espionaje contra las Instituciones Policiales, de Seguridad Pública y Procuración de Justicia. Se le impondrán de siete a quince años de prisión y de cuatrocientos a ochocientos días multa, a quien incurra en cualquiera de las conductas siguientes:
 
@@ -4700,15 +4788,13 @@ VI. Posea, porte o utilice para el espionaje o halconeo, en su persona, domicili
 
 VII. Posea, porte o utilice para el espionaje o halconeo, en su persona, domicilio o en el lugar donde se le aprehenda, accesorios u objetos que se utilizan en los vehículos oficiales de las instituciones policiales, de seguridad pública, procuración de justicia y fuerza armada permanente;
 
-VIII. Detente, posea, conduzca o custodie un vehículo que simule ser de las de las (sic) instituciones policiales, de seguridad pública, procuración de justicia y fuerza armada permanente, para el espionaje, se le incrementará hasta la mitad de la sanción, prevista en este artículo; y
+VIII. Detente, posea, conduzca o custodie un vehículo que simule ser de las de las instituciones policiales, de seguridad pública, procuración de justicia y fuerza armada permanente, para el espionaje, se le incrementará hasta la mitad de la sanción, prevista en este artículo; y
 
 IX. Dañe, altere o impida el funcionamiento o monitoreo de cámaras de vigilancia en la vía pública, establecimientos o edificios públicos, instaladas para ser utilizadas por las instituciones policiales, de seguridad pública, procuración de justicia y fuerza armada permanente, con la finalidad de favorecer la comisión de delitos o de posibilitarle la huida a un delincuente o grupo delincuencial.
 
 Las mismas penas se impondrán a los participantes que se vean involucrados en la ejecución de alguno de los supuestos descritos en las fracciones del párrafo anterior.
 
 ###### Artículo 392.
-
-*ADICIONADO, B.O. 20 DE JUNIO DE 2019*
 
 Agravantes. Las sanciones previstas en el artículo anterior se aumentarán conforme a las siguientes disposiciones:
 
@@ -4720,8 +4806,6 @@ III. Se incrementará hasta el doble de la sanción prevista a quien, siendo ele
 
 ###### Artículo 393.
 
-*ADICIONADO, B.O. 20 DE JUNIO DE 2019*
-
 Definiciones. Para los fines de este capítulo se entenderá por:
 
 I. Halconeo: La acción de acechar, vigilar o cualquier acto encaminado a obtener información sobre la ubicación de las actividades, operativos o en general las labores de seguridad pública, de persecución o sanción del delito o ejecución de penas que desplieguen las instituciones policiales, de seguridad pública, procuración de justicia, fuerza armada permanente y comunicarlo a una agrupación delictiva.
@@ -4730,19 +4814,17 @@ II. Espionaje: Intervenir comunicaciones privadas u oficiales, utilizando cualqu
 
 III. Instituciones policiales, de seguridad pública, procuración de justicia y fuerza armada permanente: Las previstas en el artículo 3 fracciones XV, XVI y XVII de la Ley del Sistema Estatal de Seguridad Pública para el Estado de Baja California Sur; y la prevista en el artículo 89 fracción VI y demás relativos de la Constitución Política de los Estados Unidos Mexicanos.
 
-#### Capítulo II · ACCESO ILÍCITO A SISTEMAS DE VIDEOVIGILANCIA
+#### CAPITULO II · ACCESO ILÍCITO A SISTEMAS DE VIDEOVIGILANCIA
+
+*Capítulo adicionado BOGE 20-01-2020*
 
 ###### Artículo 394.
-
-*ADICIONADO, B.O. 20 DE ENERO DE 2020*
 
 Acceso ilícito a sistemas de videovigilancia. Al que sin autorización modifique, destruya o provoque pérdida de información contenida en sistemas de videovigilancia o componentes físicos o electrónicos que permiten la protección, visualización, transmisión, registro y almacenamiento de la información captada o grabada mediante las cámaras de videovigilancia de un particular, protegidos por algún mecanismo de seguridad, se le impondrán de seis meses a dos años de prisión y multa de cien a trescientas veces del valor diario de la Unidad de Medida y Actualización.
 
 Al que sin autorización conozca o copie información contenida en sistemas de videovigilancia o componentes físicos o electrónicos que permiten la protección, visualización, transmisión, registro y almacenamiento de la información captada o grabada mediante las cámaras de videovigilancia protegidos por algún mecanismo de seguridad, se le impondrán de tres meses a un año de prisión y multa de cincuenta a ciento cincuenta veces del valor diario de la Unidad de Medida y Actualización.
 
 ###### Artículo 395.
-
-*ADICIONADO, B.O. 20 DE ENERO DE 2020*
 
 Al que sin autorización modifique, destruya o provoque pérdida de información contenida en sistemas de videovigilancia o componentes físicos o electrónicos que permiten la protección, visualización, transmisión, registro y almacenamiento de la información captada o grabada mediante las cámaras de videovigilancia del Estado, protegidos por algún mecanismo de seguridad, se le impondrán de uno a cuatro años de prisión y multa de doscientas a seiscientas veces del valor diario de la Unidad de Medida y Actualización.
 
@@ -4756,8 +4838,6 @@ Las sanciones anteriores se duplicarán cuando la conducta obstruya, entorpezca,
 
 ###### Artículo 396.
 
-*ADICIONADO, B.O. 20 DE ENERO DE 2020*
-
 Al que estando autorizado para acceder a sistemas de videovigilancia o componentes físicos o electrónicos que permiten la protección, visualización, transmisión, registro y almacenamiento de la información captada o grabada mediante las cámaras de videovigilancia del Estado, indebidamente modifique, destruya o provoque pérdida de información que contengan, se le impondrán de dos a ocho años de prisión y multa de trescientas a novecientas veces del valor diario de la Unidad de Medida y Actualización.
 
 Al que estando autorizado para acceder a sistemas de videovigilancia o componentes físicos o electrónicos que permiten la protección, visualización, transmisión, registro y almacenamiento de la información captada o grabada mediante las cámaras de videovigilancia del Estado, indebidamente copie información que contengan, se le impondrán de uno a cuatro años de prisión y de ciento cincuenta a cuatrocientas veces del valor diario de la Unidad de Medida y Actualización.
@@ -4768,279 +4848,459 @@ Si el responsable es o hubiera sido servidor público en una institución de seg
 
 ###### Artículo 397.
 
-*ADICIONADO, B.O. 20 DE ENERO DE 2020*
-
 Las penas previstas en este capítulo se aumentarán hasta en una mitad cuando la información obtenida se utilice en provecho propio o ajeno.
 
-#### Capítulo III · USO INDEBIDO DE SISTEMAS DE VIDEOVIGILANCIA
+#### CAPITULO III · USO INDEBIDO DE SISTEMAS DE VIDEOVIGILANCIA
+
+*Capítulo adicionado BOGE 20-01-2020*
 
 ###### Artículo 398.
 
-*ADICIONADO, B.O. 20 DE ENERO DE 2020*
-
 Uso indebido de sistemas de videovigilancia. Al que ubique, instale, utilice y opere videocámaras y sistemas de videovigilancia para grabar o captar imágenes con o sin sonido en lugares, equipamiento, mobiliario, vía o cualquier espacio público, sin la autorización, o aviso respectivo a las autoridades competentes, con apariencia tal que se asemejen a los utilizados por las instituciones de seguridad pública del Estado, sin estar legalmente facultado para ello, simulando la existencia de un sistema de videovigilancia oficial, se le impondrá pena de cuatro a diez años de prisión y multa de mil veces del valor diario de la Unidad de Medida y Actualización.
 
-#### Capítulo IV · DAÑO FÍSICO A LOS SISTEMAS DE VIDEOVIGILANCIA Y COMUNICACIONES
+#### CAPITULO IV · DAÑO FÍSICO A LOS SISTEMAS DE VIDEOVIGILANCIA Y COMUNICACIONES
+
+*Capítulo adicionado BOGE 20-01-2020*
 
 ###### Artículo 399.
 
-*ADICIONADO, B.O. 20 DE ENERO DE 2020*
-
 Daño físico a los sistemas de videovigilancia y comunicaciones. Al que ataque, destruya, robe o sabotee físicamente y de manera intencional cualquier equipo de videovigilancia y su estructura como poste, cámara, enlace, gabinete o cableado que pertenezca a instituciones policiales, de seguridad pública y procuración de justicia, se le impondrá prisión de dos a seis años y multa de hasta cien días. Además de condenarse a la reparación de los daños ocasionados.
 
-### Título · TRIGÉSIMO (SIC)
+### TITULO TRIGÉSIMO · DELITOS CONTRA LA LIBRE MANIFESTACIÓN DE LAS IDEAS
 
-#### Capítulo ÚNICO · DELITO CONTRA LA LIBRE MANIFESTACIÓN DE LAS IDEAS
+*Título adicionado BOGE 30-11-2022*
+
+#### CAPÍTULO ÚNICO · DELITO CONTRA LA LIBRE MANIFESTACIÓN DE LAS IDEAS
+
+*Capítulo adicionado BOGE 30-11-2022*
 
 ###### Artículo 400.
-
-*ADICIONADO, B.O. 30 DE NOVIEMBRE DE 2022*
 
 A quien por sí o por interpósita persona a través de correo electrónico o de redes sociales o dispositivos móviles o fijos envíe mensajes de texto o llamadas telefónicas, de manera personal y directa, o bien atente contra los bienes, la familia o las derivadas por relaciones afectivas o de negocios, con la intensión de inhibir o censurar la libre manifestación de las ideas, se le impondrá una pena de dos a cuatro años de prisión y multa de quinientos a mil días.
 
 ## TRANSITORIOS
 
-**Transitorio PRIMERO.**
+PRIMERO.- Este Código entrará en vigor ciento veinte días después de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-Este Código entrará en vigor ciento veinte días después de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+SEGUNDO.- Una vez iniciada la vigencia del presente Código, los ordenamientos legales que remitan a alguna disposición del Código Penal aprobado en fecha 01 de marzo del 2005 y sus reformas, se estarán a las disposiciones del presente ordenamiento.
 
-**Transitorio SEGUNDO.**
+TERCERO.- Una vez iniciada la vigencia del presente Código, queda abrogado el Código Penal para el Estado de Baja California Sur, expedido mediante decreto 1525, publicado en el Boletín del Gobierno del Estado de Baja California Sur, en fecha 20 de marzo del 2005, sus reformas y demás leyes que se opongan al presente.
 
-Una vez iniciada la vigencia del presente Código, los ordenamientos legales que remitan a alguna disposición del Código Penal aprobado en fecha 01 de marzo del 2005 y sus reformas, se estarán a las disposiciones del presente ordenamiento.
+CUARTO.- Para los hechos ejecutados antes de que entre en vigor el presente decreto, se continuará aplicando el Código Penal anterior, a menos que los imputados manifiesten su voluntad de acogerse al ordenamiento que estimen más favorable en los términos de lo dispuesto en el presente Código.
 
-**Transitorio TERCERO.**
-
-Una vez iniciada la vigencia del presente Código, queda abrogado el Código Penal para el Estado de Baja California Sur, expedido mediante decreto 1525, publicado en el Boletín del Gobierno del Estado de Baja California Sur, en fecha 20 de marzo del 2005, sus reformas y demás leyes que se opongan al presente.
-
-**Transitorio CUARTO.**
-
-Para los hechos ejecutados antes de que entre en vigor el presente decreto, se continuará aplicando el Código Penal anterior, a menos que los imputados manifiesten su voluntad de acogerse al ordenamiento que estimen más favorable en los términos de lo dispuesto en el presente Código.
-
-**Transitorio QUINTO.**
-
-Para los casos de que los imputados manifiesten su voluntad de acogerse al presente ordenamiento por estimarlo más favorable, antes de que entre en vigor el Sistema de Justicia Penal Acusatorio y Oral conforme al decreto de incorporación al mismo, se sustanciarán conforme al Código de Procedimientos Penales para el Estado de Baja California Sur, pero en el caso de que las disposiciones del presente ordenamiento aludan al Código Nacional de Procedimientos Penales y a la Ley Nacional de Ejecución de Sanciones Penales, se tendrán como remitidos al Código de Procedimientos Penales para el Estado de Baja California Sur y a la Ley de Ejecución de Sanciones y Medidas de Seguridad para el Estado de Baja California Sur.
+QUINTO.- Para los casos de que los imputados manifiesten su voluntad de acogerse al presente ordenamiento por estimarlo más favorable, antes de que entre en vigor el Sistema de Justicia Penal Acusatorio y Oral conforme al decreto de incorporación al mismo, se sustanciarán conforme al Código de Procedimientos Penales para el Estado de Baja California Sur, pero en el caso de que las disposiciones del presente ordenamiento aludan al Código Nacional de Procedimientos Penales y a la Ley Nacional de Ejecución de Sanciones Penales, se tendrán como remitidos al Código de Procedimientos Penales para el Estado de Baja California Sur y a la Ley de Ejecución de Sanciones y Medidas de Seguridad para el Estado de Baja California Sur.
 
 De igual forma, en los supuestos aquí referidos, las remisiones específicas que haga el Código de Procedimientos Penales para el Estado de Baja California Sur a artículos del Código Penal aprobado en fecha 01 de marzo del 2005 y sus reformas, se estarán a las disposiciones coincidentes del presente Código.
 
 De acogerse los imputados y sentenciados al presente ordenamiento, cuyos asuntos se estén sustanciando, bajo el Código de Procedimientos Penales para el Estado de Baja California Sur, los tipos penales establecidos como graves dentro del catálogo del artículo 148 del mismo, se tendrán como remitidos a los tipos penales que en este ordenamiento correspondan con independencia de los artículos en que recaiga su tipificación dentro de este cuerpo normativo.
 
-DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO, DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS ONCE DÍAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL CATORCE.
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO, DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS ONCE DÍAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL CATORCE. PRESIDENTE.- DIP. AXXEL GONZALO SOTELO ESPINOSA DE LOS MONTEROS.- Rúbrica. SECRETARIA.- DIP. DORA ELDA OROPEZA VILLALEJO.- Rúbrica.
 
-DIP. AXXEL GONZALO SOTELO ESPINOSA DE LOS MONTEROS
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
-P R E S I D E N T E
+DECRETO No. 2339
 
-DIP. DORA ELDA OROPEZA VILLALEJO
+POR EL QUE SE DEROGA EL CAPÍTULO II DEL TÍTULO DÉCIMO NOVENO DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
 
-S E C R E T A R I A
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 30 de abril de 2016
 
-EN CUMPLIMIENTO A LO DISPUESTO POR LA FRACCIÓN II DEL ARTÍCULO 79 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE BAJA CALIFORNIA SUR, EN LA RESIDENCIA DEL PODER EJECUTIVO, A LOS VEINTINUEVE DÍAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL CATORCE.
+ÚNICO.- Se deroga todo el Capítulo II del Título Décimo Noveno del Código Penal para el Estado Libre y Soberano de Baja California Sur.
 
-A T E N T A M E N T E
+……….
 
-GOBERNADOR CONSTITUCIONAL DEL ESTADO DE BAJA CALIFORNIA SUR
+**TRANSITORIOS**
 
-MARCOS ALBERTO COVARRUBIAS VILLASEÑOR
+PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-SECRETARIO GENERAL DE GOBIERNO
+SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-LUIS ANDRÉS CÓRDOVA URRUTIA
+DADO EN LA SALA DE SESIONES DEL PODER LEGISLATIVO, EN LA PAZ BAJA CALIFORNIA SUR A LOS DIECINUEVE DÍAS DEL MES DE ABRIL DE 2016. Presidente.- Dip. Joel Vargas Aguiar.- Rúbrica. Secretaria.- Dip. Julia Honoria Davis Meza.- Rúbrica.
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+DECRETO No. 2350
 
-B.O. 30 DE ABRIL DE 2016.
+POR EL QUE SE REFORMA EL ARTÍCULO 247 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 2339 SE DEROGA EL CAPÍTULO II DEL TÍTULO DÉCIMO NOVENO DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR”.]*
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 20 de mayo de 2016
 
-**Transitorio PRIMERO.**
+ARTÍCULO ÚNICO: SE REFORMA EL ARTÍCULO 247 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR, PARA QUEDAR COMO SIGUE:
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+……….
 
-**Transitorio SEGUNDO.**
+**TRANSITORIOS**
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-B.O. 20 DE MAYO DE 2016.
+SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 2350 SE REFORMA EL ARTÍCULO 247 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR”.]*
+DADO EN LA SALA DE SESIONES DEL PODER LEGISLATIVO, EN LA PAZ BAJA CALIFORNIA SUR A LOS DIEZ DÍAS DEL MES DE MAYO DE 2016. Presidente.- Dip. Joel Vargas Aguiar.- Rúbrica. Secretaria.- Dip. Rosa Delia Cota Montaño.- Rúbrica.
 
-**Transitorio PRIMERO.**
+DECRETO No. 2379
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DEL MARCO JURÍDICO ESTATAL RELATIVAS A LA ARMONIZACIÓN EN MATERIA DE DESINDEXACIÓN DEL SALARIO MÍNIMO.
 
-**Transitorio SEGUNDO.**
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 31 de Octubre de 2016
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+ARTÍCULO PRIMERO.- …
 
-B.O. 31 DE OCTUBRE DE 2016.
+ARTÍCULO SEGUNDO.- …
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 2379.- SE REFORMAN DIVERSAS DISPOSICIONES DEL MARCO JURÍDICO ESTATAL RELATIVAS A LA ARMONIZACIÓN EN MATERIA DE DESINDEXACIÓN DEL SALARIO MÍNIMO”.]*
+ARTÍCULO TERCERO.- …
 
-**Transitorio PRIMERO.**
+ARTÍCULO CUARTO.- …
 
-El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+ARTÍCULO QUINTO.- …
 
-**Transitorio SEGUNDO.**
+ARTÍCULO SEXTO.- …
 
-El Ejecutivo del Estado y los Municipios deberán efectuar, en el ámbito de sus respectivas competencias, los ajustes correspondientes en sus reglamentos, bandos y demás normas administrativa (sic), en un plazo que no exceda el día 28 de enero de 2017.
+ARTÍCULO SÉPTIMO.- …
 
-B.O. 22 DE JUNIO DE 2017.
+ARTÍCULO OCTAVO.- …
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 2441 SE REFORMA EL ARTÍCULO 373 DEL CÓDIGO PENAL Y SE REFORMA EL ARTÍCULO 1102 DEL CÓDIGO CIVIL AMBOS PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR".]*
+ARTÍCULO NOVENO.- …
 
-**Transitorio PRIMERO.**
+ARTÍCULO DÉCIMO.- …
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+ARTÍCULO DÉCIMO PRIMERO.- …
 
-**Transitorio SEGUNDO.**
+ARTÍCULO DÉCIMO SEGUNDO.- …
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+ARTÍCULO DÉCIMO TERCERO.- …
 
-*ADICIONADO, B.O. 30 DE NOVIEMBRE DE 2017*
+ARTÍCULO DÉCIMO CUARTO.- …
 
-**Transitorio TERCERO.**
+ARTÍCULO DÉCIMO QUINTO.- …
 
-A partir de la entrada en vigor del presente decreto los Ayuntamientos de la Entidad contarán con un plazo de hasta 90 días naturales para expedir los Reglamentos a que hace referencia el artículo 1102 del Código Civil.
+ARTÍCULO DÉCIMO SEXTO.- …
 
-B.O. 17 DE JULIO DE 2017.
+ARTÍCULO DÉCIMO SÉPTIMO.- …
 
-*[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 2457.- SE REFORMA EL CÓDIGO DE (SIC) PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR".]*
+ARTÍCULO DÉCIMO OCTAVO.- …
 
-**Artículo ÚNICO.**
+ARTÍCULO DÉCIMO NOVENO.- …
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+ARTÍCULO VIGÉSIMO.- …
 
-B.O. 30 DE NOVIEMBRE DE 2017.
+ARTÍCULO VIGÉSIMO PRIMERO.- …
 
-*[N. DE E. TRANSITORIO DEL “DECRETO NO. 2477 SE REFORMAN LAS FRACCIONES XXI Y XXII DEL ARTÍCULO 241, LAS FRACCIONES V, VI Y EL ULTIMO PÁRRAFO DEL ARTÍCULO 270; Y SE ADICIONA LA FRACCIÓN XXIII AL ARTÍCULO 241; UN PÁRRAFO TERCERO Y EL CONTENIDO DE ESTE SE RECORRE AL SUBSECUENTE DEL ARTÍCULO 249; FRACCIÓN VII AL ARTÍCULO 270, TODOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.”]*
+ARTÍCULO VIGÉSIMO SEGUNDO.- …
 
-**Transitorio ÚNICO.**
+ARTÍCULO VIGÉSIMO TERCERO.- …
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+ARTÍCULO VIGÉSIMO CUARTO.- …
 
-B.O. 30 DE NOVIEMBRE DE 2017.
+ARTÍCULO VIGÉSIMO QUINTO.- …
 
-*[N. DE E. TRANSITORIO DEL "DECRETO NO. 2484.- SE ADICIONA UN ARTÍCULO TERCERO TRANSITORIO AL DECRETO NÚMERO 2441 A TRAVÉS DEL CUAL SE REFORMARON EL ARTÍCULO 373 DEL CÓDIGO PENAL Y EL ARTÍCULO 1102 DEL CÓDIGO CIVIL, AMBOS DEL ESTADO DE BAJA CALIFORNIA SUR".]*
+ARTÍCULO VIGÉSIMO SEXTO.- …
 
-**Artículo ÚNICO.**
+ARTÍCULO VIGÉSIMO SÉPTIMO.- …
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
+ARTÍCULO VIGÉSIMO OCTAVO.- …
 
-B.O. 30 DE NOVIEMBRE DE 2017.
+ARTÍCULO VIGÉSIMO NOVENO.- …
 
-*[N. DE E. TRANSITORIO DEL "DECRETO NO. 2485 SE REFORMA LA DENOMINACIÓN DEL CAPÍTULO I DEL TÍTULO DÉCIMO PRIMERO Y SE ADICIONA EL ARTÍCULO 218 BIS AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR".]*
+ARTÍCULO TRIGÉSIMO.- …
 
-**Artículo Único.**
+ARTÍCULO TRIGÉSIMO PRIMERO.- …
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+ARTÍCULO TRIGÉSIMO SEGUNDO.- …
 
-B.O. 31 DE DICIEMBRE DE 2017.
+ARTÍCULO TRIGÉSIMO TERCERO.- …
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO 2515.- SE ADICIONA UN CAPÍTULO IV BIS, DENOMINADO CIBERACOSO SEXUAL CORRESPONDIENTE AL TÍTULO QUINTO DEL CATALOGO DE DELITOS CONTRA LA LIBERTAD SEXUAL Y EL NORMAL DESARROLLO PSICOSEXUAL; Y UN ARTÍCULO 183 BIS, AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR".]*
+ARTÍCULO TRIGÉSIMO CUARTO.- …
 
-**Transitorio PRIMERO.**
+ARTÍCULO TRIGÉSIMO QUINTO.- …
 
-El presente decreto entrara en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+ARTÍCULO TRIGÉSIMO SEXTO.- …
 
-**Transitorio SEGUNDO.**
+ARTÍCULO TRIGÉSIMO SÉPTIMO.- …
 
-Con la entrada en vigor de este Decreto, se derogan todas las disposiciones legales, reglamentarias y administrativas que se opongan al mismo.
+ARTÍCULO TRIGÉSIMO OCTAVO.- …
 
-B.O. 10 DE ABRIL DE 2019.
+ARTÍCULO TRIGÉSIMO NOVENO.- …
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO 2596 SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR".]*
+ARTÍCULO CUADRAGÉSIMO.- …
 
-**Transitorio PRIMERO.**
+ARTÍCULO CUADRAGÉSIMO PRIMERO.- …
 
-El presente decreto entrara en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+ARTÍCULO CUADRAGÉSIMO SEGUNDO.- …
 
-**Transitorio SEGUNDO.**
+ARTÍCULO CUADRAGÉSIMO TERCERO.- …
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto y que se encuentren en trámite o pendientes de resolución, por el delito previsto en el artículo 130 del Código Penal para el Estado Libre y Soberano de Baja California Sur que se deroga, se seguirán substanciando hasta su conclusión con esa disposición vigente y demás relativas y aplicables al momento de la comisión de los hechos que le dieron origen. Lo mismo se observará respecto de la ejecución de las penas correspondientes.
+ARTÍCULO CUADRAGÉSIMO CUARTO.- …
 
-**Transitorio TERCERO.**
+ARTÍCULO CUADRAGÉSIMO QUINTO.- …
 
-En la aplicación de la presente reforma al tipo penal de discriminación, amenazas y a la punibilidad de los delitos culposos, se empleará el principio de sucesión de normas penales sustantivas.
+ARTÍCULO CUADRAGÉSIMO SEXTO.- …
 
-**Transitorio CUARTO.**
+ARTÍCULO CUADRAGÉSIMO SÉPTIMO.- …
 
-Con la entrada en vigor de este Decreto, se derogan todas las disposiciones que se opongan al mismo.
+ARTÍCULO CUADRAGÉSIMO OCTAVO.- …
 
-B.O. 20 DE JUNIO DE 2019.
+ARTÍCULO CUADRAGÉSIMO NOVENO.- …
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO 2606 SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR".]*
+ARTÍCULO QUINCUAGÉSIMO.- Se reforma el artículo 43, fracción III, del Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
 
-**Transitorio PRIMERO.**
+ARTÍCULO QUINCUAGÉSIMO PRIMERO.- …
 
-El presente decreto entrara en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+ARTÍCULO QUINCUAGÉSIMO SEGUNDO.- …
 
-**Transitorio SEGUNDO.**
+ARTÍCULO QUINCUAGÉSIMO TERCERO.- …
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto y que se encuentren en trámite o pendientes de resolución, por el delito previsto en el artículo 227 fracción V y en el artículo 257 del Código Penal para el Estado Libre y Soberano de Baja California Sur que se derogan, se seguirán substanciando hasta su conclusión con esa disposición vigente y demás relativas y aplicables al momento de la comisión de los hechos que le dieron origen. Lo mismo se observará respecto de la ejecución de las penas correspondientes.
+ARTÍCULO QUINCUAGÉSIMO CUARTO.- …
 
-**Transitorio TERCERO.**
+ARTÍCULO QUINCUAGÉSIMO QUINTO.- …
 
-Se deroga (sic) las disposiciones que se opongan el presente decreto.
+**TRANSITORIOS**
 
-B.O. 20 DE JUNIO DE 2019.
+PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 2609 SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR”.]*
+SEGUNDO.- El Ejecutivo del Estado y los Municipios deberán efectuar, en el ámbito de sus respectivas competencias, los ajustes correspondientes en sus reglamentos, bandos y demás normas administrativa, en un plazo que no exceda el día 28 de enero de 2017.
 
-**Transitorio PRIMERO.**
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR A LOS VEINTICUATRO DÍAS DEL MES DE OCTUBRE DEL AÑO DOS MIL DIECISEIS. Presidente.- Dip. Alfredo Zamora García.- Rúbrica. Secretaria.- Dip. Norma Alicia Peña Rodríguez.- Rúbrica.
 
-El presente decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+DECRETO No. 2441
 
-**Transitorio SEGUNDO.**
+POR EL QUE SE REFORMA EL ARTÍCULO 373 DEL CÓDIGO PENAL Y SE REFORMA EL ARTÍCULO 1102 DEL CÓDIGO CIVIL AMBOS PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
 
-Con la entrada en vigor de este Decreto, se derogan todas las disposiciones que se opongan al mismo.
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 22 de junio de 2017
 
-**Transitorio TERCERO.**
+ARTÍCULO PRIMERO.- SE REFORMA EL ARTÍCULO 373 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR, PARA QUEDAR COMO SIGUE:
 
-A partir de la entrada en vigor de este Decreto, respecto de la descripción legal de la conducta delictiva contenida en los artículos 229, 231, 232 y 233 del Código Penal del Estado, y que por virtud de las representes (sic) reformas, se denomina, penaliza o agrava de forma diversa, siempre y cuando las conductas y los hechos respondan a la descripción que ahora se establece, se estará a lo siguiente:
+……….
 
-I. En los procesos incoados, en los que aún no se formulen conclusiones acusatorias el Ministerio Público las formulará de conformidad con la traslación del tipo que resulte;
+ARTÍCULO SEGUNDO.-
 
-II. En los procesos pendientes de dictarse sentencia en primera y segunda instancia, el juez o el Tribunal, respectivamente podrán efectuar la traslación del tipo de conformidad con la conducta que se haya probado y sus modalidades, y
+……….
 
-III. La autoridad ejecutora al aplicar alguna modalidad de beneficio para el sentenciado, considerará las penas que se hayan impuesto en función de la traslación del tipo, según las modalidades correspondientes.
+**TRANSITORIOS**
 
-B.O. 20 DE JUNIO DE 2019.
+PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO 2611 SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR Y A LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA PARA EL ESTADO DE BAJA CALIFORNIA SUR".]*
+SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio Primero.**
+TERCERO.- A partir de la entrada en vigor del presente decreto los Ayuntamientos de la Entidad contarán con un plazo de hasta 90 días naturales para expedir los Reglamentos a que hace referencia el artículo 1102 del Código Civil.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+*Artículo transitorio adicionado BOGE 30-11-2017*
 
-**Transitorio Segundo.**
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS QUINCE DIAS DEL MES DE JUNIO DEL AÑO 2017. Presidente.- Dip. Edson Jonathan Gallo Zavala.- Rúbrica. Secretaria.- Dip. Diana Victoria Von Borstel Luna.- Rúbrica.
 
-Sin perjuicio de lo dispuesto en el artículo transitorio Primero, la policía Cibernética de la Entidad contara con el plazo de 180 días a partir de la entrada en vigor de esta reforma, para el debido diseño, implementación, modificación y actualización de sus planes, programas y bases de datos a efecto de que se modifiquen de acuerdo a lo establecido en el presente Decreto.
+DECRETO No. 2457
 
-B.O. 20 DE JUNIO DE 2019.
+POR EL QUE SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 2612 SE REFORMA LA FRACCIÓN V DEL ARTÍCULO 17 Y EL PÁRRAFO SEGUNDO DEL ARTÍCULO 89 DE LA LEY DE DESARROLLO FORESTAL SUSTENTABLE PARA EL ESTADO DE BAJA CALIFORNIA SUR Y SE REFORMA EL ARTÍCULO 369 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR”.]*
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 17 de julio de 2017
 
-**Transitorio Único.**
+ARTICULO ÚNICO.- Se modifica el Título Décimo Sexto y nomenclaturas de los Capítulos II y V del mismo Título, reforma el artículo 268, 269, 270, 271, 274, 275, 276, 277, 279, 280, 281, fracción IV del artículo 282, 284, 285, 286 y se adiciona el artículo 269 BIS y 276 BIS del Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
 
-El presente decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+……….
 
-B.O. 16 DE AGOSTO DE 2019.
+**TRANSITORIOS**
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 2621 SE EXPIDE LA LEY EN MATERIA DE DESAPARICIÓN FORZADA DE PERSONAS Y DESAPARICIÓN COMETIDA POR PARTICULARES PARA EL ESTADO DE BAJA CALIFORNIA SUR; Y SE ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR Y DE LA LEY ORGÁNICA DE LA PROCURADURÍA GENERAL DE JUSTICIA DEL ESTADO DE BAJA CALIFORNIA SUR”.]*
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-TRANSITORIOS RELACIONADOS CON LA LEY EN MATERIA DE DESAPARICIÓN FORZADA DE PERSONAS Y DESAPARICIÓN COMETIDA POR PARTICULARES PARA EL ESTADO DE BAJA CALIFORNIA SUR.
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR A LOS VEINTIOCHO DÍAS DEL MES DE JUNIO DEL AÑO DOS MIL DIECISIETE. Presidente.- Dip. Edson Jonathan Gallo Zavala.- Rúbrica. Secretaria.- Dip. Maritza Muñoz Vargas.- Rúbrica.
 
-**Artículo primero.**
+DECRETO No. 2477
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+POR EL QUE SE REFORMAN LAS FRACCIONES XXI Y XXII DEL ARTÍCULO 241, LAS FRACCIONES V, VI Y EL ÚLTIMO PÁRRAFO DEL ARTÍCULO 270; Y SE ADICIONA LA FRACCION XXIII AL ARTÍCULO 241; UN PARRAFO TERCERO Y EL CONTENIDO DE ESTE SE RECORRE AL SUBSECUENTE DEL ARTICULO 249; FRACCIÓN VII AL ARTÍCULO 270, TODOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
 
-**Artículo segundo.**
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 30 de noviembre de 2017
 
-En un plazo que no exceda de quince días posteriores a la conformación del Consejo Estatal Ciudadano, el Titular del Poder Ejecutivo Estatal nombrará a la o al Titular de la Comisión Estatal de Búsqueda, atendiendo a lo previsto en los artículos 31 y 32 de esta Ley.
+Artículo Único.- Se reforman fracciones XXI y XXII del artículo 241, las fracciones V, VI y último párrafo del artículo 270; Y se adiciona la fracción XXIII al artículo 241; un párrafo tercero y el contenido de éste se recorre al subsecuente del artículo 249, la fracción VII del artículo 270 todos del Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
 
-**Artículo tercero.**
+……….
 
-Dentro de los treinta días posteriores a la entrada en vigor del presente decreto, deberán ser nombrados por el Congreso del Estado, los integrantes del Consejo Estatal Ciudadano, previa convocatoria pública, de conformidad a lo establecido en el artículo 40 de esta Ley.
+**TRANSITORIOS**
+
+ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS DIECISIETE DÍAS DEL MES DE OCTUBRE DEL AÑO 2017. Presidenta.- Dip. Diana Victoria Von Borstel Luna.- Rúbrica. Secretaria.- Dip. Julia Honoria Davis Meza.- Rúbrica.
+
+DECRETO No. 2484
+
+POR EL QUE SE ADICIONA UN ARTÍCULO TERCERO TRANSITORIO AL DECRETO NUMERO 2441 A TRAVES DEL CUAL SE REFORMARON EL ARTÍCULO 373 DEL CODIGO PENAL Y EL ARTÍCULO 1102 DEL CODIGO CIVIL, AMBOS DEL ESTADO DE BAJA CALIFORNIA SUR.
+
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 30 de noviembre de 2017
+
+ARTICULO ÚNICO.- Se adiciona un artículo tercero transitorio al Decreto número 2441, a través del cual se reformaron el artículo 373 del Código Penal y el artículo 1102 del Código Civil, ambos del Estado de Baja California Sur, para quedar de la siguiente manera:
+
+……….
+
+**TRANSITORIOS**
+
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
+
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR A LOS CATORCE DIAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL DIECISIETE. Presidenta.- Dip. Diana Victoria Von Borstel Luna.- Rúbrica. Secretaria.- Dip. Julia Honoria Davis Meza.- Rúbrica.
+
+DECRETO No. 2485
+
+POR EL QUE SE REFORMA LA DENOMINACIÓN DEL CAPITULO I DEL TITULO DÉCIMO PRIMERO Y SE ADICIONA EL ARTÍCULO 218 BIS AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
+
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 30 de noviembre de 2017
+
+ARTÍCULO ÚNICO.- Se reforma la denominación del CAPÍTULO I del TÍTULO DÉCIMO PRIMERO y se adiciona el artículo 218 BIS al Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+Artículo Único.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR A LOS CATORCE DIAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL DIECISIETE. Presidenta.- Dip. Diana Victoria Von Borstel Luna.- Rúbrica. Secretaria.- Dip. Julia Honoria Davis Meza.- Rúbrica.
+
+DECRETO No. 2515
+
+POR EL QUE SE ADICIONA UN CAPÍTULO IV BIS, DENOMINADO CIBERACOSO SEXUAL, CORRESPONDIENTE AL TÍTULO QUINTO DEL CATALOGO DE DELITOS CONTRA LA LIBERTAD SEXUAL Y EL NORMAL DESARROLLO PSICOSEXUAL; Y UN ARTÍCULO 183 BIS, AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
+
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 31 de diciembre de 2017
+
+UNICO.- Se adiciona un Capítulo IV BIS, denominado Ciberacoso Sexual, correspondiente al Título Quinto del catálogo de Delitos Contra la Libertad Sexual y el Normal Desarrollo Psicosexual; y un artículo 183 bis, al Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+PRIMERO.- El presente decreto entrara en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+
+SEGUNDO.- Con la entrada en vigor de este Decreto, se derogan todas las disposiciones legales, reglamentarias y administrativas que se opongan al mismo.
+
+DADO EN EL SALA DE SESIONES DEL PODER LEGISLATIVO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS QUINCE DÍAS DEL MES DE DICIEMBRE DEL AÑO 2017. Presidenta.- Dip. Diana Victoria Von Borstel Luna.- Rúbrica. Secretaria.- Dip. Maritza Muñoz Vargas.- Rúbrica.
+
+DECRETO No. 2596
+
+POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
+
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 10 de abril de 2019
+
+Único.- Se reforman el artículo 35 párrafo primero, artículo 78 párrafo primero y cuarto, la fracción III del artículo 138, el artículo 146 párrafo primero, primer párrafo y la fracción III del artículo 205, el artículo 206 párrafo primero, el párrafo primero del artículo 218; se adicionan un párrafo tercero al artículo 78 y el que era tercero pasa a ser el párrafo cuarto, una fracción V y VI al artículo 205, un párrafo tercero, un párrafo cuarto y un párrafo quinto al artículo 218, al LIBRO SEGUNDO PARTE ESPECIAL el TITULO VIGESIMO SEXTO denominado DELITOS POR RAZONES DE GÉNERO integrado por un CAPITULO I denominado FEMINICIDIO que contempla el artículo 389 y por un CAPITULO II denominado VIOLENCIA POLÍTICA DE GENERO que contempla el artículo 390; y se deroga el artículo 130, todos del Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+PRIMERO.- El presente decreto entrara en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+
+SEGUNDO.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto y que se encuentren en trámite o pendientes de resolución, por el delito previsto en el artículo 130 del Código Penal para el Estado Libre y Soberano de Baja California Sur que se deroga, se seguirán substanciando hasta su conclusión con esa disposición vigente y demás relativas y aplicables al momento de la comisión de los hechos que le dieron origen. Lo mismo se observará respecto de la ejecución de las penas correspondientes.
+
+TERCERO.- En la aplicación de la presente reforma al tipo penal de discriminación, amenazas y a la punibilidad de los delitos culposos, se empleará el principio de sucesión de normas penales sustantivas.
+
+CUARTO.- Con la entrada en vigor de este Decreto, se derogan todas las disposiciones que se opongan al mismo.
+
+DADO EN EL SALON DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO DE BAJA CALIFORNIA SUR, A LOS VEINTIÚN DÍAS DEL MES DE MARZO DEL AÑO DOS MIL DIECINUEVE. Presidente.- Dip. Homero González Medrano.- Rúbrica. Secretario.- Dip. Humberto Arce Cordero.- Rúbrica.
+
+DECRETO No. 2606
+
+POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
+
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 20 de junio de 2019
+
+ARTÍCULO ÚNICO. Se REFORMAN el artículo 358; se ADICIONAN al TITULO TERCERO denominado DELITOS DE PELIGRO PARA LA VIDA O LA SALUD DE LAS PERSONAS un CAPITULO III denominado DISPARO DE ARMA DE FUEGO que contempla el artículo 168 BIS y el articulo 168 TER; un artículo 228 Bis, 228 Ter, 228 Quáter, 228 Quinquies y 228 Sexties al CAPITULO I denominado ROBO correspondiente al TITULO DÉCIMO TERCERO denominado DELITOS CONTRA EL PATRIMONIO; al LIBRO SEGUNDO PARTE ESPECIAL un TITULO VIGESIMO SÉPTIMO denominado DELITOS CONTRA LA SEGURIDAD PÚBLICA integrado por un CAPITULO UNICO denominado ESPIONAJE CONTRA LAS INSTITUCIONES POLICIALES, DE SEGURIDAD PÚBLICA Y PROCURACIÓN DE JUSTICIA que contempla el artículo 391, el Artículo 392 y el Artículo 393; y se DEROGA la fracción V del artículo 227 y el artículo 257, todos del Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+PRIMERO.- El presente decreto entrara en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+
+SEGUNDO.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto y que se encuentren en trámite o pendientes de resolución, por el delito previsto en el artículo 227 fracción V y en el artículo 257 del Código Penal para el Estado Libre y Soberano de Baja California Sur que se derogan, se seguirán substanciando hasta su conclusión con esa disposición vigente y demás relativas y aplicables al momento de la comisión de los hechos que le dieron origen. Lo mismo se observará respecto de la ejecución de las penas correspondientes.
+
+TERCERO.- Se deroga las disposiciones que se opongan el presente decreto.
+
+DADO EN EL SALON DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, DE BAJA CALIFORNIA SUR, A LOS DIECISEIS DÍAS DEL MES DE MAYO DEL AÑO 2019. Presidente.- Dip. Homero González Medrano.- Rúbrica. Secretario.- Dip. Humberto Arce Cordero.- Rúbrica.
+
+DECRETO No. 2609
+
+POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
+
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 20 de junio de 2019
+
+ARTÍCULO ÚNICO: Se reforman el párrafo primero del artículo 229, el artículo 231,el artículo 232 fracción I, el artículo 233 fracción III; se adicionan el artículo 229 con un párrafo segundo y un párrafo tercero, el artículo 232 con una fracción III, IV, V, VI, VII,VIII,IX,X y XI y el articulo 233 con una fracción V, VI, VII, VIII, IX, X, XI y XII; todos del Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+PRIMERO.- El presente decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+
+SEGUNDO.- Con la entrada en vigor de este Decreto, se derogan todas las disposiciones que se opongan al mismo.
+
+TERCERO.- A partir de la entrada en vigor de este Decreto, respecto de la descripción legal de la conducta delictiva contenida en los artículos 229, 231, 232 y 233 del Código Penal del Estado, y que por virtud de las representes reformas, se denomina, penaliza o agrava de forma diversa, siempre y cuando las conductas y los hechos respondan a la descripción que ahora se establece, se estará a lo siguiente:
+
+l.- En los procesos incoados, en los que aún no se formulen conclusiones acusatorias el Ministerio Público las formulará de conformidad con la traslación del tipo que resulte;
+
+II.- En los procesos pendientes de dictarse sentencia en primera y segunda instancia, el juez o el Tribunal, respectivamente podrán efectuar la traslación del tipo de conformidad con la conducta que se haya probado y sus modalidades, y
+
+III.- La autoridad ejecutora al aplicar alguna modalidad de beneficio para el sentenciado, considerará las penas que se hayan impuesto en función de la traslación del tipo, según las modalidades correspondientes.
+
+DADO EN EL SALON DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, DE BAJA CALIFORNIA SUR, A LOS VEINTIOCHO DÍAS DEL MES DE MAYO DEL AÑO 2019. Presidente.- Dip. Homero González Medrano.- Rúbrica. Secretario.- Dip. Humberto Arce Cordero.- Rúbrica.
+
+DECRETO No. 2611
+
+POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR Y A LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA PARA EL ESTADO DE BAJA CALIFORNIA SUR.
+
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 20 de junio de 2019
+
+ARTÍCULO PRIMERO: Se reforma el artículo 183 Bis, se adiciona un artículo 183 Ter y se adiciona un Capítulo IV Ter denominado Delitos contra la Intimidad Sexual del Código Penal para el Estado Libre y Soberano de Baja California Sur para quedar como sigue:
+
+……….
+
+ARTÍCULO SEGUNDO: …
+
+……….
+
+**TRANSITORIOS**
+
+Primero.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+
+Segundo.- Sin perjuicio de lo dispuesto en el artículo transitorio Primero, la policía Cibernética de la Entidad contara con el plazo de 180 días a partir de la entrada en vigor de esta reforma, para el debido diseño, implementación, modificación y actualización de sus planes, programas y bases de datos a efecto de que se modifiquen de acuerdo a lo establecido en el presente Decreto.
+
+DADO EN EL SALON DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, DE BAJA CALIFORNIA SUR, A LOS TREINTA DÍAS DEL MES DE MAYO DEL AÑO 2019. Presidente.- Dip. Homero González Medrano.- Rúbrica. Secretario.- Dip. Humberto Arce Cordero.- Rúbrica.
+
+DECRETO No. 2612
+
+POR EL QUE SE REFORMA LA FRACCIÓN V DEL ARTÍCULO 17 Y EL PÁRRAFO SEGUNDO DEL ARTÍCULO 89 DE LA LEY DE DESARROLLO FORESTAL SUSTENTABLE PARA EL ESTADO DE BAJA CALIFORNIA SUR Y SE REFORMA EL ARTÍCULO 369 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
+
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 20 de junio de 2019
+
+Artículo Primero.- …
+
+……….
+
+Artículo Segundo.- Se reforma: El artículo 369 del Código Penal para el Estado Libre y Soberano de Baja California Sur para quedar de la siguiente manera:
+
+……….
+
+**TRANSITORIOS**
+
+Único.- El presente decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+
+DADO EN EL SALON DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS CUATRO DÍAS DEL MES DE JUNIO DEL AÑO 2019. Presidente.- Dip. Homero González Medrano.- Rúbrica. Secretario.- Dip. Humberto Arce Cordero.- Rúbrica.
+
+DECRETO No. 2621
+
+POR EL QUE SE EXPIDE LA LEY EN MATERIA DE DESAPARICIÓN FORZADA DE PERSONAS Y DESAPARICIÓN COMETIDA POR PARTICULARES PARA EL ESTADO DE BAJA CALIFORNIA SUR; Y SE ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR Y DE LA LEY ORGÁNICA DE LA PROCURADURÍA GENERAL DE JUSTICIA DEL ESTADO DE BAJA CALIFORNIA SUR.
+
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 16 de agosto de 2019
+
+ARTÍCULO PRIMERO: …
+
+……….
+
+ARTÍCULO SEGUNDO: Se deroga del Título Sexto, el CAPÍTULO II denominado DESAPARICIÓN FORZADA DE PERSONAS y los artículos 191, 192 y 193; todos del Código Penal para el Estado Libre y Soberano de Baja California Sur para quedar de la siguiente manera:
+
+……….
+
+ARTÍCULO TERCERO: …
+
+……….
+
+**TRANSITORIOS**
+
+Artículo primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+
+Artículo segundo.- En un plazo que no exceda de quince días posteriores a la conformación del Consejo Estatal Ciudadano, el Titular del Poder Ejecutivo Estatal nombrará a la o al Titular de la Comisión Estatal de Búsqueda, atendiendo a lo previsto en los artículos 31 y 32 de esta Ley.
+
+Artículo tercero.- Dentro de los treinta días posteriores a la entrada en vigor del presente decreto, deberán ser nombrados por el Congreso del Estado, los integrantes del Consejo Estatal Ciudadano, previa convocatoria pública, de conformidad a lo establecido en el artículo 40 de esta Ley.
 
 En un plazo de treinta días posteriores a su conformación el Consejo Estatal Ciudadano deberá emitir sus reglas de funcionamiento.
 
@@ -5056,99 +5316,83 @@ El Cuarto y Quinto nombramiento será por el periodo de tres años.
 
 b.- Respecto a los integrantes del Consejo Estatal Ciudadano en su carácter de especialistas en la protección y defensa de los derechos humanos, la búsqueda de Personas desaparecidas o no localizadas o en la investigación y persecución de los delitos previstos en la Ley General. El primer nombramiento será por un periodo de tres años, el segundo por un lapso de dos años.
 
-c.- en el caso de los representantes de organizaciones de la sociedad civil de derechos humanos, el primer cargo será de un año, el segundo por dos años y el tercero de tres años, y d.- Esta fórmula se aplicara para la renovación del Consejo Estatal Ciudadano, de tal manera que se alcance un equilibrio entre sus integrantes.
+c.- en el caso de los representantes de organizaciones de la sociedad civil de derechos humanos, el primer cargo será de un año, el segundo por dos años y el tercero de tres años, y
 
-**Artículo cuarto.**
+d.- Esta fórmula se aplicara para la renovación del Consejo Estatal Ciudadano, de tal manera que se alcance un equilibrio entre sus integrantes.
 
-El Mecanismo Estatal deberá quedar instalado a más tardar dentro de los treinta días naturales posteriores al nombramiento del o la Comisionada Estatal de Búsqueda.
+Artículo cuarto.- El Mecanismo Estatal deberá quedar instalado a más tardar dentro de los treinta días naturales posteriores al nombramiento del o la Comisionada Estatal de Búsqueda.
 
-**Artículo quinto.**
+Artículo quinto.- Dentro de los treinta días posteriores a la entrada en vigor del presente Decreto, la Procuraduría General del Estado deberá hacer las adecuaciones necesarias a su reglamento a fin de atender con lo mandatado en el capítulo sexto del título tercero de esta Ley.
 
-Dentro de los treinta días posteriores a la entrada en vigor del presente Decreto, la Procuraduría General del Estado deberá hacer las adecuaciones necesarias a su reglamento a fin de atender con lo mandatado en el capítulo sexto del título tercero de esta Ley.
+Artículo sexto.- En la propuesta del presupuesto de egresos para el ejercicio fiscal del año 2020, que envié el Poder Ejecutivo al Poder Legislativo para su aprobación, deberá venir incluida la creación de la partida y la suficiencia presupuestal para el fondo estatal de desaparición a que hace referencia el artículo 49 de esta Ley.
 
-**Artículo sexto.**
+Artículo séptimo.- Dentro de treinta días siguientes a que la Comisión Estatal de Búsqueda inicie sus funciones, ésta deberá emitir los protocolos rectores para su funcionamiento previstos en el artículo 33 fracción VII, de esta Ley.
 
-En la propuesta del presupuesto de egresos para el ejercicio fiscal del año 2020, que envié el Poder Ejecutivo al Poder Legislativo para su aprobación, deberá venir incluida la creación de la partida y la suficiencia presupuestal para el fondo estatal de desaparición a que hace referencia el artículo 49 de esta Ley.
-
-**Artículo séptimo.**
-
-Dentro de treinta días siguientes a que la Comisión Estatal de Búsqueda inicie sus funciones, ésta deberá emitir los protocolos rectores para su funcionamiento previstos en el artículo 33 fracción VII, de esta Ley.
-
-**Artículo octavo.**
-
-Los servidores públicos que integren la Fiscalía Especializada y la Comisión de Búsqueda deberán estar certificados dentro del año posterior a su creación.
+Artículo octavo.- Los servidores públicos que integren la Fiscalía Especializada y la Comisión de Búsqueda deberán estar certificados dentro del año posterior a su creación.
 
 La Comisión Estatal de Búsqueda podrá, a partir de que entre en funcionamiento, ejercer las atribuciones que esta Ley y La Ley General le confieren con relación a los procesos de Búsqueda que se encuentren pendientes.
 
-**Artículo noveno.**
+Artículo noveno.- El Ejecutivo del Estado, en un plazo de treinta días a partir de la entrada en vigor del presente decreto, deberá expedir el reglamento de ésta y armonizar las disposiciones reglamentarias que correspondan conforme a lo dispuesto en la presente Ley.
 
-El Ejecutivo del Estado, en un plazo de treinta días a partir de la entrada en vigor del presente decreto, deberá expedir el reglamento de ésta y armonizar las disposiciones reglamentarias que correspondan conforme a lo dispuesto en la presente Ley.
+Artículo decimo.- Las y los servidores públicos adscritos a la Fiscalía Especializada para la investigación y persecución de los delitos de desaparición forzada de personas, desaparición cometida por particulares y delitos vinculados, deberán estar certificados dentro del año posterior a la entrada en vigor del presente Decreto.
 
-TRANSITORIOS RELACIONADOS CON LA FISCALÍA ESPECIALIZADA PARA LA INVESTIGACIÓN Y PERSECUCIÓN DE LOS DELITOS DE DESAPARICIÓN FORZADA DE PERSONAS, DESAPARICIÓN COMETIDA POR PARTICULARES Y DELITOS VINCULADOS.
-
-**Artículo decimo.**
-
-Las y los servidores públicos adscritos a la Fiscalía Especializada para la investigación y persecución de los delitos de desaparición forzada de personas, desaparición cometida por particulares y delitos vinculados, deberán estar certificados dentro del año posterior a la entrada en vigor del presente Decreto.
-
-**Artículo décimo primero.**
-
-La Procuraduría General de Justicia del Estado deberá realizar las gestiones necesarias para que se provea de recursos materiales, humanos, técnicos, presupuestales para el correcto funcionamiento y capacitación de la Fiscalía Especializada para la investigación y persecución de los delitos de desaparición forzada de personas, desaparición cometida por particulares y delitos vinculados.
+Artículo décimo primero.- La Procuraduría General de Justicia del Estado deberá realizar las gestiones necesarias para que se provea de recursos materiales, humanos, técnicos, presupuestales para el correcto funcionamiento y capacitación de la Fiscalía Especializada para la investigación y persecución de los delitos de desaparición forzada de personas, desaparición cometida por particulares y delitos vinculados.
 
 Hasta en tanto se tenga la suficiencia presupuestal para la operación y funcionamiento de la Fiscalía Especializada, se continuará con la estructura y presupuesto con que contaba la Unidad de Investigación y Judicialización Especializada en Búsqueda de Personas Desaparecidas.
 
-**Artículo décimo segundo.**
+Artículo décimo segundo.- Para los efectos de la continuación del trámite y conclusión de los asuntos ya radicados por la Unidad de Investigación y Judicialización Especializada en Búsqueda de Personas Desaparecidas, con asignación de número único de caso y pendientes de resolver, el personal adscrito a la Fiscalía Especializada que se crea, serán los responsables de las mismas, quienes asumirán de manera inmediata su legal conocimiento y seguimiento; dichos asuntos continuarán con el mismo número único de caso que se les diere desde su radicación primigenia.
 
-Para los efectos de la continuación del trámite y conclusión de los asuntos ya radicados por la Unidad de Investigación y Judicialización Especializada en Búsqueda de Personas Desaparecidas, con asignación de número único de caso y pendientes de resolver, el personal adscrito a la Fiscalía Especializada que se crea, serán los responsables de las mismas, quienes asumirán de manera inmediata su legal conocimiento y seguimiento; dichos asuntos continuarán con el mismo número único de caso que se les diere desde su radicación primigenia.
+Artículo décimo tercero.- Una vez que se dé la creación de la Comisión Estatal de Búsqueda de Personas y se integre y empiece operaciones la Fiscaliza Especializada, el ACUERDO 165/2017 emitido por la Procuraduría General de Justicia de Baja California Sur, por el que se crea la Unidad de Investigación y Judicialización Especializada en Búsqueda de Personas Desaparecidas, publicadas en el Boletín Oficial del Gobierno del Estado de Baja California Sur No. 24 de fecha 30 de junio de 2017, quedara abrogado.
 
-**Artículo décimo tercero.**
+Artículo décimo cuarto.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto y que se encuentren en trámite o pendientes de resolución, por el delito previsto en los artículos 191,192 y 193 del Código Penal para el Estado Libre y Soberano de Baja California Sur que se derogan, se seguirán substanciando hasta su conclusión con esa disposición vigente y demás relativas y aplicables al momento de la comisión de los hechos que le dieron origen. Lo mismo se observará respecto de la ejecución de las penas correspondientes.
 
-Una vez que se dé la creación de la Comisión Estatal de Búsqueda de Personas y se integre y empiece operaciones la Fiscaliza (sic) Especializada, el ACUERDO 165/2017 emitido por la Procuraduría General de Justicia de Baja California Sur, por el que se crea la Unidad de Investigación y Judicialización Especializada en Búsqueda de Personas Desaparecidas, publicadas en el Boletín Oficial del Gobierno del Estado de Baja California Sur No. 24 de fecha 30 de junio de 2017, quedara abrogado.
+DADO EN EL SALON DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS VEINTISIETE DÍAS DEL MES DE JUNIO DEL AÑO 2019. PRESIDENTE.- DIP. HOMERO GONZÁLEZ MEDRANO.- Rúbrica. SECRETARIO.- DIP. HUMBERTO ARCE CORDERO.- Rúbrica.
 
-TRANSITORIOS RELACIONADOS CON LA DEROGACIÓN DEL DELITO DE DESAPARICION FORZADA DE PERSONAS.
+DECRETO No. 2674
 
-**Artículo décimo cuarto.**
+POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto y que se encuentren en trámite o pendientes de resolución, por el delito previsto en los artículos 191,192 y 193 del Código Penal para el Estado Libre y Soberano de Baja California Sur que se derogan, se seguirán substanciando hasta su conclusión con esa disposición vigente y demás relativas y aplicables al momento de la comisión de los hechos que le dieron origen. Lo mismo se observará respecto de la ejecución de las penas correspondientes.
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 16 de diciembre de 2019
 
-B.O. 16 DE DICIEMBRE DE 2019.
+ARTICULO UNICO: Se reforma el artículo 88 en las fracciones I y II, el artículo 93 fracción I, el artículo 166 párrafo primero, artículo 178 párrafo primero, artículo 179 párrafo primero, artículo 180 párrafo primero, 200 párrafo primero, 223 párrafo primero, 224, 225, 226, 227 y 228; se adiciona una fracción V al artículo 33, un CAPITULO XV BIS denominado TRATAMIENTO PSICOLÓGICO ESPECIALIZADO TRATÁNDOSE DE AGRESORES DE VIOLENCIA con un artículo 69 BIS, un párrafo segundo y tercero al artículo 200, un artículo 227 Bis, 227 Ter, 227 Quáter, 227 Quinquies y 227 Sexties y un CAPITULO III DENOMINADO LESIONES COMETIDAS CONTRA LA MUJER EN RAZÓN DE SU GÉNERO AL TITULO VIGESIMO SEXTO con un artículo 390 BIS y un artículo 390 TER; y se deroga la fracción II del artículo 138; todos del Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 2674 SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR”.]*
+……….
 
-**Transitorio Primero.**
+**TRANSITORIOS**
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
+Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-**Transitorio Segundo.**
+Segundo.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto y que se encuentren en trámite o pendientes de resolución, por las disposiciones previstas en los artículos 88, 93, 138, 166, 178, 179, 180, 200, 223, 224, 225, 226, 227 y 228 del Código Penal para el Estado Libre y Soberano de Baja California Sur que se reforman, derogan y adicionan respectivamente, se seguirán substanciando hasta su conclusión con esa disposición vigente y demás relativas y aplicables al momento de la comisión de los hechos que le dieron origen. Lo mismo se observará respecto de la ejecución de las penas correspondientes.
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto y que se encuentren en trámite o pendientes de resolución, por las disposiciones previstas en los artículos 88, 93, 138, 166, 178, 179, 180, 200, 223, 224, 225, 226, 227 y 228 del Código Penal para el Estado Libre y Soberano de Baja California Sur que se reforman, derogan y adicionan respectivamente, se seguirán substanciando hasta su conclusión con esa disposición vigente y demás relativas y aplicables al momento de la comisión de los hechos que le dieron origen. Lo mismo se observará respecto de la ejecución de las penas correspondientes.
+Tercero.- Se derogan todas las disposiciones que se opongan al presente decreto.
 
-**Transitorio Tercero.**
+DADO EN EL SALON DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO DE BAJA CALIFORNIA SUR, A LOS CINCO DÍAS DEL MES DE DICIEMBRE DEL AÑO DOS MIL DIECINUEVE. Presidenta.- Dip. Daniela Viviana Rubio Avilés.- Rúbrica. Secretaria.- Dip. Lorenia Lineth Montaño Ruiz.- Rúbrica.
 
-Se derogan todas las disposiciones que se opongan al presente decreto.
+DECRETO No. 2688
 
-B.O. 20 DE ENERO DE 2020.
+POR EL QUE SE EXPIDE LA LEY DE VIDEOVIGILANCIA PARA EL ESTADO DE BAJA CALIFORNIA SUR Y SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DEL SISTEMA ESTATAL DE SEGURIDAD PUBLICA DE BAJA CALIFORNIA SUR Y DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 2688 SE EXPIDE LA LEY DE VIDEOVIGILANCIA PARA EL ESTADO DE BAJA CALIFORNIA SUR Y SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DEL SISTEMA ESTATAL DE SEGURIDAD PÚBLICA DE BAJA CALIFORNIA SUR Y DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR”.]*
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 20 de enero de 2020
 
-**Transitorio PRIMERO.**
+ARTÍCULO PRIMERO: …
 
-El presente decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno de Estado de Baja California Sur.
+ARTÍCULO SEGUNDO: …
 
-**Transitorio SEGUNDO.**
+ARTÍCULO TERCERO: DEL TÍTULO VIGÉSIMO SEPTIMO CORRESPONDIENTE A LOS DELITOS CONTRA LA SEGURIDAD PÚBLICA, SE REFORMA LA DENOMINACIÓN DEL CAPITULO UNICO QUE AHORA SE DENOMINARÁ CAPITULO I; SE ADICIONA UN CAPITULO II CON LOS ARTÍCULOS 394, 395, 396 Y 397 DENOMINADO ACCESO ILÍCITO A SISTEMAS DE VIDEOVIGILANCIA, UN CAPITULO III CON EL ARTÍCULO 398 DENOMINADO USO INDEBIDO DE SISTEMAS DE VIDEOVIGILANCIA, Y UN CAPITULO IV CON EL ARTICULO 399 DENOMINADO DAÑO FÍSICO A LOS SISTEMAS DE VIDEOVIGILANCIA Y COMUNICACIONES, TODOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR, PARA QUEDAR COMO SIGUE:
 
-Se abroga el Decreto 2174, mediante el cual se expidió la Ley de Video Vigilancia del Estado de Baja California Sur, Publicada en el Boletín Oficial del Gobierno del Estado de fecha 31 de julio del año 2014.
+**TRANSITORIOS**
 
-**Transitorio TERCERO.**
+PRIMERO.- El presente decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-En un plazo de 90 días, contado a partir de la entrada en vigencia del presente decreto, el Poder Ejecutivo del Estado deberá:
+SEGUNDO.- Se abroga el Decreto 2174, mediante el cual se expidió la Ley de Video Vigilancia del Estado de Baja California Sur, Publicada en el Boletín Oficial del Gobierno del Estado de fecha 31 de julio del año 2014.
+
+TERCERO.- En un plazo de 90 días, contado a partir de la entrada en vigencia del presente decreto, el Poder Ejecutivo del Estado deberá:
 
 1.- Emitir el reglamento de la Ley de Videovigilancia para Estado de Baja California Sur.
 
 2.- Actualizar los reglamentos de la Ley del Sistema Estatal de Seguridad Pública, Ley de Desarrollo Urbano para el Estado de Baja California Sur y la Ley Sobre el Régimen de Propiedad de Condominio del Estado de Baja California Sur, para armonizarlo con las disposiciones establecidas en la presente ley.
 
-**Transitorio CUARTO.**
-
-Las autoridades, prestadoras de servicios de seguridad privada y los establecimientos mercantiles que actualmente realicen actividades de videovigilancia, deberán ser notificadas por la Secretaría de Seguridad Pública del Estado para efecto de que en formato libre, en un plazo no mayor de treinta días naturales, contados a partir de la notificación correspondiente, informen:
+CUARTO.- Las autoridades, prestadoras de servicios de seguridad privada y los establecimientos mercantiles que actualmente realicen actividades de videovigilancia, deberán ser notificadas por la Secretaría de Seguridad Pública del Estado para efecto de que en formato libre, en un plazo no mayor de treinta días naturales, contados a partir de la notificación correspondiente, informen:
 
 El número de cámaras de video vigilancia que tiene instaladas;
 
@@ -5168,9 +5412,7 @@ Dicha información será para la integración del registro estatal de videovigil
 
 Asimismo le serán notificadas las sanciones e infracciones que deriven de la presente ley y las demás obligaciones y principios rectores que deriven de la presente.
 
-**Transitorio QUINTO.**
-
-En un plazo de 120 días, contado a partir de la entrada en vigencia del presente decreto, los cinco Ayuntamientos del Estado deberán:
+QUINTO.- En un plazo de 120 días, contado a partir de la entrada en vigencia del presente decreto, los cinco Ayuntamientos del Estado deberán:
 
 1.- Actualizar sus reglamentos, bandos y disposiciones en materia de seguridad pública y demás relativos y aplicables, para armonizarlos con la Ley de Videovigilancia para Estado de Baja California Sur y la reforma a la Ley del Sistema Estatal de Seguridad Publica de Baja California Sur.
 
@@ -5178,474 +5420,740 @@ En un plazo de 120 días, contado a partir de la entrada en vigencia del present
 
 3.- Actualizar sus reglamentos y disposiciones en materia de licencias para establecimientos mercantiles y demás relativos y aplicables, para armonizarlos con la Ley de Videovigilancia para Estado de Baja California Sur.
 
-**Transitorio SEXTO.**
+SEXTO.- Las disposiciones contenidas en los artículos 22, 23 y 24, no serán aplicables para los establecimientos mercantiles, fraccionamientos y condominios existentes, antes de la expedición del presente decreto. Sin embargo, la Secretaria de Seguridad Pública del Estado podrá suscribir convenios de colaboración con ellos, para orientarlos en caso de que sea su deseo cumplir con las disposiciones ahí contenidas.
 
-Las disposiciones contenidas en los artículos 22, 23 y 24, no serán aplicables para los establecimientos mercantiles, fraccionamientos y condominios existentes, antes de la expedición del presente decreto. Sin embargo, la Secretaria de Seguridad Pública del Estado podrá suscribir convenios de colaboración con ellos, para orientarlos en caso de que sea su deseo cumplir con las disposiciones ahí contenidas.
+SEPTIMO.- Por única ocasión, la Comisión Técnica de Video Vigilancia deberá quedar integrada en un término que no excederá de 60 días siguientes a la entrada en vigor del presente decreto.
 
-**Transitorio SEPTIMO.**
+OCTAVO.- Se derogan todas las disposiciones que se opongan al presente decreto.
 
-Por única ocasión, la Comisión Técnica de Video Vigilancia deberá quedar integrada en un término que no excederá de 60 días siguientes a la entrada en vigor del presente decreto.
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS 10 DÍAS DEL MES DE DICIEMBRE DE 2019. PRESIDENTA.- DIP. DANIELA VIVIANA RUBIO AVILÉS.- Rúbrica. SECRETARIA.- DIP. LORENIA LINETH MONTAÑO RUIZ.- Rúbrica.
 
-**Transitorio OCTAVO.**
+DECRETO No. 2778
 
-Se derogan todas las disposiciones que se opongan al presente decreto.
+POR EL QUE SE REFORMAN LAS FRACCIONES XXIX Y XXX, Y SE ADICIONA LA FRACCIÓN XXXI, TODAS DEL ARTÍCULO 5 DE LA LEY PARA PREVENIR Y ELIMINAR LA DISCRIMINACIÓN DEL ESTADO DE BAJA CALIFORNIA SUR; Y SE ADICIONA UN ARTÍCULO 205 BIS AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
 
-B.O. 31 DE JULIO DE 2021.
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 31 de julio de 2021
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 2778 SE REFORMAN LAS FRACCIONES XXIX Y XXX, Y SE ADICIONA LA FRACCIÓN XXXI, TODAS DEL ARTÍCULO 5 DE LA LEY PARA PREVENIR Y ELIMINAR LA DISCRIMINACIÓN DEL ESTADO DE BAJA CALIFORNIA SUR; Y SE ADICIONA UN ARTÍCULO 205 BIS AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR”.]*
+ARTÍCULO PRIMERO.- …
 
-**Transitorio PRIMERO.**
+……….
 
-El presente Decreto deberá publicarse en el Boletín Oficial del Estado, y entrará en vigor al día siguiente de su publicación.
+ARTÍCULO SEGUNDO.- SE ADICIONA EL ARTÍCULO 205 BIS AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR, PARA QUEDAR COMO SIGUE:
 
-**Transitorio SEGUNDO.**
+……….
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+**TRANSITORIOS**
 
-B.O. 14 DE DICIEMBRE DE 2021.
+PRIMERO.- El presente Decreto deberá publicarse en el Boletín Oficial del Gobierno del Estado, y entrará en vigor al día siguiente de su publicación.
 
-[N. DE E. TRANSITORIOS DEL “DECRETO 2728 SE REFORMAN, DEROGAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA PARA EL ESTADO DE BAJA CALIFORNIA SUR, LA LEY DE RESPONSABILIDADES ADMINISTRATIVAS DEL ESTADO Y MUNICIPIOS DE BAJA CALIFORNIA SUR, LA LEY ELECTORAL DEL ESTADO DE BAJA CALIFORNIA SUR Y LA LEY DEL SISTEMA DE MEDIOS DE IMPUGNACIÓN EN MATERIA ELECTORAL PARA EL ESTADO DE BAJA CALIFORNIA SUR Y DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
+SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Artículo Primero.**
+DADO EN EL SALA DE SESIONES “GRAL. JOSÉ MARÍA MORELOS Y PAVÓN” DEL PODER LEGISLATIVO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS 28 DÍAS DEL MES DE JUNIO DE 2021. Presidenta.- Dip. Ma. Mercedes Maciel Ortiz.- Rúbrica. Secretario.- Dip. Héctor Manuel Ortega Pillado.- Rúbrica.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+DECRETO No. 2728
 
-**Artículo Segundo.**
+DECRETO POR EL QUE SE REFORMAN, DEROGAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA PARA EL ESTADO DE BAJA CALIFORNIA SUR, LA LEY DE RESPONSABILIDADES ADMINISTRATIVAS DEL ESTADO Y MUNICIPIOS DE BAJA CALIFORNIA SUR, LA LEY ELECTORAL DEL ESTADO DE BAJA CALIFORNIA SUR Y LA LEY DEL SISTEMA DE MEDIOS DE IMPUGNACION EN MATERIA ELECTORAL PARA EL ESTADO DE BAJA CALIFORNIA SUR Y DEL CODIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
 
-Se derogan todas aquellas disposiciones que se opongan al presente decreto.
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 14 de diciembre de 2021
 
-B.O. 14 DE DICIEMBRE DE 2021.
+ARTÍCULO PRIMERO.- …
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 2736 SE REFORMA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 182 Y SE REFORMA EL PÁRRAFO PRIMERO Y SE LE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 183 AMBOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR Y SE REFORMA LA FRACCIÓN V DEL ARTÍCULO 4 DE LA LEY DEL INSTITUTO SUDCALIFORNIANO DE LAS MUJERES”.]*
+……….
 
-**Artículo Primero.**
+ARTÍCULO SEGUNDO.- …
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+……….
 
-**Artículo Segundo.**
+ARTÍCULO TERCERO.- …
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente Decreto y que se encuentren en trámite o pendientes de resolución, por las disposiciones previstas en los artículos 182 y 183 del Código Penal para el Estado Libre y Soberano de Baja California Sur, que se reforman y adicionan respectivamente, se seguirán substanciando hasta su conclusión con esa disposición vigente y demás relativas y aplicables al momento de la comisión de los hechos que le dieron origen. Lo mismo se observará respecto de la ejecución de las penas correspondientes.
+……….
 
-**Artículo Tercero.**
+ARTÍCULO CUARTO.- …
 
-Sin perjuicio de lo establecido en el Artículo Transitorio Primero, el Instituto Sudcaliforniano de las Mujeres, deberá elaborar en coordinación y concertación con los sectores público, privado y social los Protocolos de Atención en los diversos ámbitos en los que se presenta la violencia hacia las mujeres en la entidad a más tardar el 30 de junio del año 2021.
+……….
+
+ARTÍCULO QUINTO.- Se deroga el artículo 390 del Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+Artículo Primero.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+
+Artículo Segundo.- Se derogan todas aquellas disposiciones que se opongan al presente decreto.
+
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS DIECIOCHO DÍAS DEL MES DE AGOSTO DE 2020. Presidente.- Dip. Ramiro Ruiz Flores.- Rúbrica. Secretario.- Dip. Héctor Manuel Ortega Pillado.- Rúbrica.
+
+DECRETO No. 2736
+
+POR EL QUE SE REFORMA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 182 Y SE REFORMA EL PÁRRAFO PRIMERO Y SE LE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 183 AMBOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR Y SE REFORMA LA FRACCIÓN V DEL ARTÍCULO 4 DE LA LEY DEL INSTITUTO SUDCALIFORNIANOS DE LAS MUJERES.
+
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 14 de diciembre de 2021
+
+ARTÍCULO PRIMERO.- Se reforma el segundo párrafo del artículo 182 y se reforma el párrafo primero y se le adiciona un segundo párrafo al artículo 183 ambos del Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
+
+……….
+
+ARTÍCULO SEGUNDO.- …
+
+……….
+
+**TRANSITORIOS**
+
+Artículo Primero.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+
+Artículo Segundo.- Los procedimientos penales iniciados antes de la entrada en vigor del presente Decreto y que se encuentren en trámite o pendientes de resolución, por las disposiciones previstas en los artículos 182 y 183 del Código Penal para el Estado Libre y Soberano de Baja California Sur, que se reforman y adicionan respectivamente, se seguirán substanciando hasta su conclusión con esa disposición vigente y demás relativas y aplicables al momento de la comisión de los hechos que le dieron origen. Lo mismo se observará respecto de la ejecución de las penas correspondientes.
+
+Artículo Tercero.- Sin perjuicio de lo establecido en el Artículo Transitorio Primero, el Instituto Sudcaliforniano de las Mujeres, deberá elaborar en coordinación y concertación con los sectores público, privado y social los Protocolos de Atención en los diversos ámbitos en los que se presenta la violencia hacia las mujeres en la entidad a más tardar el 30 de junio del año 2021.
 
 Los citados protocoles deberán difundirse ampliamente y publicados en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-**Artículo Cuarto.**
+Artículo Cuarto.- Se derogan todas aquellas disposiciones que se opongan al presente decreto.
 
-Se derogan todas aquellas disposiciones que se opongan al presente decreto.
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS DIECINUEVE DÍAS DEL MES DE NOVIEMBRE DEL AÑO 2020. Presidente.- Dip. Homero González Medrano.- Rúbrica. Secretario.- Dip. Carlos José Van Wormer Ruiz.- Rúbrica.
 
-B.O. 14 DE JUNIO DE 2022.
+DECRETO No. 2832
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO 2832 SE REFORMAN LOS ARTÍCULOS 151, 152, 153, 154 Y LOS PÁRRAFOS PRIMERO, SEGUNDO Y LAS FRACCIONES DE LA I A LA IV DEL ARTÍCULO 156; SE ADICIONAN UN SEGUNDO PÁRRAFO AL ARTÍCULO 152 Y LA FRACCIÓN V DEL PÁRRAFO PRIMERO DE ARTÍCULO 156; SE DEROGAN EL ARTÍCULO 155 Y EL PÁRRAFO TERCERO DEL ARTÍCULO 156; TODOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR; SE REFORMAN LA FRACCIÓN II DEL ARTÍCULO 60 Y LOS PÁRRAFOS PRIMERO Y SEGUNDO DEL ARTÍCULO 62; SE ADICIONAN LOS ARTÍCULOS 32 BIS. 32 TER, 32 QUATER Y LOS PÁRRAFOS TERCERO, CUARTO Y QUINTO AL ARTÍCULO 62, TODOS DE LA LEY DE SALUD DEL ESTADO DE BAJA CALIFORNIA SUR".]*
+POR EL QUE SE REFORMAN LOS ARTÍCULOS 151, 152, 153, 154 Y LOS PÁRRAFOS PRIMERO, SEGUNDO Y LAS FRACCIONES DE LA I A LA IV DEL ARTÍCULO 156; SE ADICIONAN UN SEGUNDO PÁRRAFO AL ARTÍCULO 152 Y LA FRACCIÓN V DEL PÁRRAFO PRIMERO DEL ARTÍCULO 156; SE DEROGAN EL ARTÍCULO 155 Y EL PÁRRAFO TERCERO DEL ARTÍCULO 156; TODOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR; SE REFORMAN LA FRACCIÓN II DEL ARTÍCULO 60 Y LOS PÁRRAFOS PRIMERO Y SEGUNDO DEL ARTÍCULO 62; SE ADICIONAN LOS ARTÍCULOS 32 BIS, 32 TER, 32 QUATER Y LOS PÁRRAFOS TERCERO, CUARTO Y QUINTO AL ARTÍCULO 62, TODOS DE LA LEY DE SALUD DEL ESTADO DE BAJA CALIFORNIA SUR.
 
-**Transitorio PRIMERO.**
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 14 de junio de 2022
 
-El presente Decreto entrara en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+ARTÍCULO PRIMERO. SE REFORMAN LOS ARTÍCULOS 151, 152, 153, 154 Y LOS PÁRRAFOS PRIMERO, SEGUNDO Y LAS FRACCIONES DE LA I A LA IV DEL ARTÍCULO 156; SE ADICIONAN UN SEGUNDO PÁRRAFO AL ARTÍCULO 152 Y LA FRACCIÓN V DEL PÁRRAFO PRIMERO DEL ARTÍCULO 156; SE DEROGAN EL ARTÍCULO 155 Y EL PÁRRAFO TERCERO DEL ARTÍCULO 156; TODOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR, PARA QUEDAR COMO SIGUE:
 
-**Transitorio SEGUNDO.**
+……….
 
-Se derogan todas las disposiciones legales que se opongan al presente decreto.
+ARTÍCULO SEGUNDO. …
 
-B.O. 20 DE SEPTIEMBRE DE 2022.
+……….
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 2849 SE ADICIONAN LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA PARA EL ESTADO DE BAJA CALIFORNIA SUR Y EL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR”.]*
+**TRANSITORIOS**
 
-**Transitorio ÚNICO.**
+PRIMERO. El presente Decreto entrara en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+SEGUNDO. Se derogan las disposiciones legales que se opongan al presente decreto.
 
-B.O. 30 DE NOVIEMBRE DE 2022.
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS DOS DÍAS DEL MES DE JUNIO DEL AÑO 2022. Presidenta.- Dip. Gabriela Montoya Terrazas.- Rúbrica. Secretaria.- Dip. Eufrocina López Velasco.- Rúbrica.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 2877 SE DEROGA EL ÚLTIMO PÁRRAFO DEL ARTÍCULO 201 Y SE ADICIONA UN ARTÍCULO 201 BIS AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR Y SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 17 Y SE REFORMAN LAS FRACCIONES I, II Y III DEL ARTÍCULO 35 DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA PARA EL ESTADO DE BAJA CALIFORNIA SUR”.]*
+DECRETO No. 2849
 
-**Transitorio ÚNICO.**
+POR EL QUE SE ADICIONAN LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA PARA EL ESTADO DE BAJA CALIFORNIA SUR Y EL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
 
-El presente Decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 20 de septiembre de 2022
 
-B.O. 30 DE NOVIEMBRE DE 2022.
+ARTÍCULO PRIMERO.- …
 
-*[N. DE E. EL DECRETO 2878, NO SEÑALA DISPOSICIONES TRANSITORIAS EN RELACIÓN CON LA PUESTA EN VIGENCIA DE LOS TEXTOS ACTUALIZADOS, EN CONSECUENCIA, SERÁN APLICABLES SUPLETORIAMENTE LAS REGLAS GENERALES DE INTERPRETACIÓN DE LAS NORMAS PREVISTAS EN EL ARTÍCULO 3o. DEL CÓDIGO CIVIL VIGENTE DEL ESTADO DE BAJA CALIFORNIA SUR.]*
+……….
 
-B.O. 16 DE DICIEMBRE DE 2022.
+ARTÍCULO SEGUNDO.- Se adiciona un segundo párrafo al artículo 200 del Código Penal para el Estado Libre y Soberano de Baja California Sur, y los actuales segundo y tercero pasan a ser tercero y cuarto del mismo precepto, para quedar como sigue:
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 2886 SE ADICIONA EL ARTÍCULO 369 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR”.]*
+……….
 
-**Artículo Primero.**
+**TRANSITORIO**
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-**Artículo Segundo.**
+DADO EN EL SALON DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS 29 DÍAS DEL MES DE JUNIO DE 2022. Presidenta.- Dip. Gabriela Montoya Terrazas.- Rúbrica. Secretaria.- Dip. Eufrocina López Velasco.- Rúbrica.
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto y que se encuentren en trámite o pendientes de resolución, por las disposiciones previstas en el artículo 369 del Código Penal para el Estado Libre y Soberano de Baja California Sur que se adiciona respectivamente, se seguirán substanciando hasta su conclusión con esa disposición vigente y demás relativas y aplicables al momento de la comisión de los hechos que le dieron origen. Lo mismo se observará respecto de la ejecución de las penas correspondientes.
+DECRETO No. 2877
 
-**Artículo Tercero.**
+POR EL QUE SE DEROGA EL ÚLTIMO PÁRRAFO DEL ARTÍCULO 201 Y SE ADICIONA UN ARTÍCULO 201 BIS AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR Y SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 17 Y SE REFORMAN LAS FRACCIONES I, II Y III DEL ARTÍCULO 35 DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA PARA EL ESTADO DE BAJA CALIFORNIA SUR.
 
-Se derogan todas las disposiciones que se opongan al presente decreto.
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 30 de noviembre de 2022
 
-B.O. 24 DE ABRIL DE 2023.
+ARTÍCULO PRIMERO.- Se deroga el último párrafo del artículo 201 y se adiciona un artículo 201 Bis al Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
 
-*[N. DE E. TRANSITORIO DEL "DECRETO 2910 MEDIANTE EL CUAL SE REFORMA EL ARTÍCULO 112 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR".]*
+……….
 
-**Transitorio ÚNICO.**
+ARTÍCULO SEGUNDO.- …
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+……….
 
-B.O. 24 DE ABRIL DE 2023.
+**TRANSITORIO**
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 2912 MEDIANTE EL CUAL SE REFORMA EL ARTÍCULO 227 QUINQUIES FRACCIÓN III DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR”.]*
+ÚNICO.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-**Artículo ÚNICO.**
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS 15 DÍAS DEL MES DE NOVIEMBRE DE 2022. Presidente.- Dip. José María Avilés Castro.- Rúbrica. Secretario.- Dip. Fernando Hoyos Aguilar.- Rúbrica.
 
-El Presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+DECRETO No. 2878
 
-B.O. 21 DE JULIO DE 2023.
+POR EL QUE SE REFORMA EL PÁRRAFO PRIMERO Y SE ADICIONA UNA FRACCIÓN IX AL ARTÍCULO 144 Y SE ADICIONA UN TITULO VIGÉSIMO NOVENO DENOMINADO “DELITOS CONTRA LA LIBRE MANIFESTACIÓN DE LAS IDEAS” CON UN CAPÍTULO ÚNICO DENOMINADO “DELITO CONTRA LA LIBRE MANIFESTACIÓN DE LAS IDEAS, Y UN ARTÍCULO 402 AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 2936.- SE ADICIONA UN ARTÍCULO 167 BIS, AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR, Y SE REFORMAN LOS ARTÍCULOS 9, 15, 16, 17, 18, 19, 20, 26, 28 Y 32, 42 Y 46 Y SE ADICIONA UN PÁRRAFO SEGUNDO A LA FRACCIÓN I Y UN SEGUNDO PÁRRAFO A LA FRACCIÓN III DEL ARTÍCULO 28 Y SE REFORMAN LAS FRACCIONES II Y V DEL ARTÍCULO 30 Y SE REFORMA LA FRACCIÓN 31 DE LA LEY DE LOS DERECHOS DE LAS PERSONAS ADULTAS MAYORES DEL ESTADO DE BAJA CALIFORNIA SUR”.]*
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 30 de noviembre de 2022
 
-**Transitorio ÚNICO.**
+ÚNICO.- Se reforma el párrafo primero y se adiciona una fracción IX al artículo 144 y un Título Vigésimo Noveno denominado “Delitos Contra la Libre Manifestación de las ideas” con un Capítulo Único denominado “Delito Contra la Libre Manifestación de las Ideas, con un artículo 402 al Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
 
-El presente decreto entrara en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+……….
 
-B.O. 20 DE NOVIEMBRE DE 2023.
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS 15 DÍAS DEL MES DE NOVIEMBRE DE 2022. Presidente.- Dip. José María Avilés Castro.- Rúbrica. Secretario.- Dip. Fernando Hoyos Aguilar.- Rúbrica.
 
-*[N. DE E. TRANSITORIO DEL "DECRETO 2991 SE REFORMA EL ARTÍCULO 288 DEL CÓDIGO PENAL PARA EL ESTADO DE BAJA CALIFORNIA SUR".]*
+DECRETO No. 2886
 
-**Transitorio ÚNICO.**
+POR EL QUE SE ADICIONA UN PÁRRAFO QUINTO AL ARTÍCULO 369 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
 
-El presente decreto entrara en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 16 de diciembre de 2022
 
-B.O. 15 DE DICIEMBRE DE 2023.
+ARTÍCULO ÚNICO- Se adiciona un párrafo quinto al artículo 369 de del Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 3004 SE REFORMA EL PÁRRAFO PRIMERO DEL ARTÍCULO 168 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR”.]*
+……….
 
-**Transitorio PRIMERO.**
+**TRANSITORIOS**
 
-El Presente Decreto entrará en vigor, el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+Artículo Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-**Transitorio SEGUNDO.**
+Artículo Segundo.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto y que se encuentren en trámite o pendientes de resolución, por las disposiciones previstas en el artículo 369 del Código Penal para el Estado Libre y Soberano de Baja California Sur que se adiciona respectivamente, se seguirán substanciando hasta su conclusión con esa disposición vigente y demás relativas y aplicables al momento de la comisión de los hechos que le dieron origen. Lo mismo se observará respecto de la ejecución de las penas correspondientes.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Artículo Tercero.- Se derogan todas las disposiciones que se opongan al presente decreto.
 
-B.O. 31 DE MAYO DE 2024.
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS 06 DÍAS DEL MES DE DICIEMBRE DE 2022. Presidente.- Dip. José María Avilés Castro.- Rúbrica. Secretaria.- Dip. Guadalupe Vázquez Jacinto.- Rúbrica.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 3040 SE REFORMA EL ÚLTIMO PÁRRAFO DEL ARTÍCULO 112 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR”.]*
+DECRETO No. 2910
 
-**Transitorio ÚNICO.**
+POR EL QUE SE REFORMA EL ARTÍCULO 112 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
 
-El presente Decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 24 de abril de 2023
 
-B.O. 11 DE JULIO DE 2024.
+Artículo Único.- Se reforma el artículo 112 del Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
 
-*[N. DE E. TRANSITORIO DEL "DECRETO 3047 SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR Y DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA PARA EL ESTADO DE BAJA CALIFORNIA SUR".]*
+……….
 
-**Transitorio PRIMERO.**
+**TRANSITORIO**
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+Único.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-**Transitorio SEGUNDO.**
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS ONCE DÍAS DEL MES DE ABRIL DEL AÑO 2023. Presidenta.- Dip. Guadalupe Vázquez Jacinto.- Rúbrica. Secretaria.- Dip. María Luisa Trejo Piñuelas.- Rúbrica.
 
-Se derogan todas las disposiciones legales que se opongan al presente Decreto.
+DECRETO No. 2912
 
-B.O. 11 DE JULIO DE 2024.
+POR EL QUE SE REFORMA EL ARTÍCULO 227 QUINQUIES FRACCIÓN III DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 3052 SE REFORMA Y ADICIONA EL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR”.]*
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 24 de abril de 2023
 
-**Transitorio PRIMERO.**
+ÚNICO.- Se reforma el artículo 227 Quinquies Fracción III del Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
 
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+……….
 
-**Transitorio SEGUNDO.**
+**TRANSITORIO**
 
-Se derogan todas las disposiciones que se opongan al presente decreto.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-B.O. 11 DE JULIO DE 2024.
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS ONCE DÍAS DEL MES DE ABRIL DEL AÑO 2023. Presidenta.- Dip. Guadalupe Vázquez Jacinto.- Rúbrica. Secretaria.- Dip. María Luisa Trejo Piñuelas.- Rúbrica.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 3054 SE ADICIONA, AL TÍTULO PRIMERO DEL LIBRO SEGUNDO DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR, EL CAPÍTULO VI DENOMINADO “VIOLENCIA OBSTÉTRICA” Y LOS ARTÍCULOS 156 BIS, 156 TER Y 156 QUATER”.]*
+DECRETO No. 2936
 
-**Transitorio ÚNICO.**
+POR EL QUE SE ADICIONA UN ARTÍCULO 167 BIS, AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR, Y SE REFORMAN LOS ARTÍCULOS 9, 15, 16, 17, 18, 19, 20, 26, 28 Y 32, 42 Y 46 Y SE ADICIONA UN PÁRRAFO SEGUNDO A LA FRACCIÓN I Y UN SEGUNDO PÁRRAFO A LA FRACCIÓN III DEL ARTÍCULO 28 Y SE REFORMAN LAS FRACCIONES II Y V DEL ARTÍCULO 30 Y SE REFORMA LA FRACCIÓN 31 DE LA LEY DE LOS DERECHOS DE LAS PERSONAS ADULTAS MAYORES DEL ESTADO DE BAJA CALIFORNIA SUR.
 
-El presente Decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 21 de julio de 2023
 
-B.O. 14 DE AGOSTO DE 2024.
+ARTÍCULO PRIMERO.- Se adiciona un artículo 167 Bis al Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
 
-*[N. DE E. TRANSITORIO DEL "DECRETO 3062 SE REFORMAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR".]*
+……….
 
-**Transitorio ÚNICO.**
+ARTÍCULO SEGUNDO.- …
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+……….
 
-B.O. 20 DE MAYO DE 2025.
+**TRANSITORIO**
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO 3145 SE REFORMAN LAS FRACCIONES I Y II DEL ARTÍCULO 178, EL PRIMER PÁRRAFO DEL ARTÍCULO 180 Y EL ARTÍCULO 184 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR".]*
+ÚNICO.- El presente decreto entrara en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-**Transitorio PRIMERO.**
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS VEINTINUEVE DÍAS DEL MES DE JUNIO DEL AÑO DOS MIL VEINTITRÉS. Presidenta.- Dip. Guadalupe Vázquez Jacinto.- Rúbrica. Secretaria.- Dip. María Luisa Trejo Piñuelas.- Rúbrica.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+DECRETO No. 2991
 
-**Transitorio SEGUNDO.**
+POR EL QUE SE REFORMA EL ARTÍCULO 288 DEL CÓDIGO PENAL PARA EL ESTADO DE BAJA CALIFORNIA SUR.
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente Decreto y que se encuentren en trámite o pendientes de resolución, se seguirán substanciando hasta su conclusión conforme a las disposiciones vigentes y demás relativas y aplicables al momento de la comisión de los hechos que le dieron origen. Lo mismo se observará respecto de la ejecución de las penas correspondientes.
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 20 de noviembre de 2023
 
-B.O. 10 DE SEPTIEMBRE DE 2025.
+ARTÍCULO ÚNICO.- Se reforma el artículo 288 del Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 3158 SE REFORMA EL QUINTO PÁRRAFO DEL ARTÍCULO 389 Y SE ADICIONA UN TERCER PÁRRAFO AL ARTÍCULO 81 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR”.]*
+……….
 
-**Transitorio PRIMERO.**
+**TRANSITORIO**
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+ÚNICO.- El presente decreto entrara en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-**Transitorio SEGUNDO.**
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS VEINTISÉIS DÍAS DEL MES DE OCTUBRE DEL AÑO 2023. Presidente.- Dip. Luis Armando Díaz.- Rúbrica. Secretaria.- Dip. Teresita de Jesús Valentín Vázquez.- Rúbrica.
 
-Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de la comisión de los hechos.
+DECRETO No. 3004
+
+POR EL QUE SE REFORMA EL PÁRRAFO PRIMERO DEL ARTÍCULO 168 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
+
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 15 de diciembre de 2023
+
+ÚNICO.- Se reforma el Párrafo Primero del Artículo 168 del Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+PRIMERO.- El Presente Decreto entrará en vigor, el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+
+SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS CINCO DÍAS DEL MES DE DICIEMBRE DEL AÑO 2023. Presidente.- Dip. Luis Armando Díaz.- Rúbrica. Secretaria.- Dip. María Luisa Ojeda González.- Rúbrica.
+
+DECRETO No. 3040
+
+POR EL QUE SE REFORMA EL ÚLTIMO PÁRRAFO DEL ARTÍCULO 112 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
+
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 31 de mayo de 2024
+
+ÚNICO.- Se reforma el último párrafo del artículo 112 del Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+ÚNICO.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS VEINTITRÉS DÍAS DEL MES DE ABRIL DEL AÑO 2024. Presidenta.- Dip. María Luisa Trejo Piñuelas.- Rúbrica. Secretaria.- Dip. Eufrocina López Velasco.- Rúbrica.
+
+DECRETO No. 3047
+
+POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR Y DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA PARA EL ESTADO DE BAJA CALIFORNIA SUR.
+
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 11 de julio de 2024
+
+ARTÍCULO PRIMERO.- Se reforma el primer párrafo del artículo 311; y se ADICIONA el segundo y tercer párrafo al artículo 282 , el segundo y tercer párrafo al artículo 311 y el artículo 310 BIS al Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
+
+……….
+
+ARTÍCULO SEGUNDO.-
+
+……….
+
+**TRANSITORIOS**
+
+PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+
+SEGUNDO.- Se derogan todas las disposiciones legales que se opongan al presente Decreto.
+
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS VEINTICINCO DÍAS DEL MES DE JUNIO DEL AÑO 2024. Presidenta.- Dip. María Luisa Trejo Piñuelas.- Rúbrica. Secretaria.- Dip. Eufrocina López Velasco.- Rúbrica.
+
+DECRETO No. 3052
+
+POR EL QUE SE REFORMA Y ADICIONA EL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
+
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 11 de julio de 2024
+
+ARTÍCULO ÚNICO.- Se reforma el artículo 200 y se adiciona el artículo 200 Bis al Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+PRIMERO. El presente decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+
+SEGUNDO. Se derogan todas las disposiciones que se opongan al presente decreto.
+
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS VEINTISIETE DEL MES DE JUNIO DEL AÑO 2024. Presidenta.- Dip. María Luisa Trejo Piñuelas.- Rúbrica. Secretaria.- Dip. Eufrocina López Velasco.- Rúbrica.
+
+DECRETO No. 3054
+
+POR EL QUE SE ADICIONA, AL TÍTULO PRIMERO DEL LIBRO SEGUNDO DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR, EL CAPÍTULO VI DENOMINADO “VIOLENCIA OBSTÉTRICA” Y LOS ARTÍCULOS 156 BIS Y 156 TER.
+
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 11 de julio de 2024
+
+ARTÍCULO ÚNICO.- Se adiciona, al Título Primero del Libro Segundo del Código Penal para el Estado Libre y Soberano de Baja California Sur, el Capítulo VI denominado “Violencia Obstétrica” y los artículos 156 Bis y 156 Ter, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+ÚNICO.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS VEINTISIETE DEL MES DE JUNIO DEL AÑO 2024. Presidenta.- Dip. María Luisa Trejo Piñuelas.- Rúbrica. Secretaria.- Dip. Eufrocina López Velasco.- Rúbrica.
+
+DECRETO No. 3062
+
+POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
+
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 14 de agosto de 2024
+
+ARTÍCULO ÚNICO.- Se reforman el primer párrafo del artículo 201 y el primer párrafo del artículo 201 BIS, del Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS DIECISEIS DÍAS DEL MES DE JULIO DE 2024. Presidente.- Dip. Eduardo Valentín Van Wormer Castro.- Rúbrica. Secretaria.- Dip. Gabriela Montoya Terrazas.- Rúbrica.
+
+DECRETO No. 3145
+
+POR EL QUE SE REFORMAN LAS FRACCIONES I Y II DEL ARTÍCULO 178, EL PRIMER PÁRRAFO DEL ARTÍCULO 180 Y EL ARTÍCULO 184 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
+
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 20 de mayo de 2025
+
+ARTÍCULO ÚNICO.- Se REFORMAN las fracciones I y II del artículo 178, el primer párrafo del artículo 180 y el artículo 184 del Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+
+SEGUNDO.- Los procedimientos penales iniciados antes de la entrada en vigor del presente Decreto y que se encuentren en trámite o pendientes de resolución, se seguirán substanciando hasta su conclusión conforme a las disposiciones vigentes y demás relativas y aplicables al momento de la comisión de los hechos que le dieron origen. Lo mismo se observara respecto de la ejecución de las penas correspondientes.
+
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS 29 DÍAS DEL MES DE ABRIL DE 2025. Presidente.- Dip. Martín Escogido Flores.- Rúbrica. Secretaria.- Dip. Teresita de Jesús Valentín Vázquez.- Rúbrica.
+
+DECRETO No. 3158
+
+POR EL QUE SE REFORMA EL QUINTO PÁRRAFO DEL ARTÍCULO 389 Y SE ADICIONA UN TERCER PÁRRAFO AL ARTÍCULO 81 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
+
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 10 de septiembre de 2025
+
+ARTÍCULO ÚNICO.- Se reforma el quinto párrafo del artículo 389 y se adiciona un tercer párrafo al artículo 81 del Código Penal para el Estado Libre y Soberano de Baja California Sur para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+
+SEGUNDO.- Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de la comisión de los hechos.
 
 A las personas que hayan cometido el delito contemplado en el presente Decreto con anterioridad a su entrada en vigor, les serán aplicables las disposiciones vigentes en el momento en que se haya cometido.
 
-B.O. 10 DE SEPTIEMBRE DE 2025.
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS 05 DÍAS DEL MES DE JUNIO DE 2025. Presidenta.- Dip. Arlene Moreno Maciel.- Rúbrica. Secretaria.- Dip. Teresita de Jesús Valentín Vázquez.- Rúbrica.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 3179 POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA PARA EL ESTADO DE BAJA CALIFORNIA SUR Y DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR”.]*
+DECRETO No. 3179
 
-**Transitorio PRIMERO.**
+POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA PARA EL ESTADO DE BAJA CALIFORNIA SUR Y DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 10 de septiembre de 2025
 
-**Transitorio SEGUNDO.**
+ARTÍCULO PRIMERO.- …
 
-Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de la comisión de los hechos.
+……….
 
-A las personas que hayan cometido un delito de los contemplados en el presente Decreto con anterioridad a su entrada en vigor, les serán aplicables las disposiciones vigentes en el momento en que se haya cometido.
+ARTÍCULO SEGUNDO.- Se REFORMA la fracción II del segundo párrafo del artículo 389; y se ADICIONAN el CAPÍTULO IV denominado “LESIONES POR ATAQUES CON ÁCIDO, SUSTANCIAS QUÍMICAS O CORROSIVAS” al TÍTULO VIGESIMO SEXTO y los artículos 390 QUATER, y 390 QUINQUIES; y se DEROGA la fracción I del artículo 390 TER, todas del Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
 
-**Transitorio TERCERO.**
+……….
 
-La Secretaría de Salud del Gobierno del Estado de Baja California Sur, contará con un lapso no mayor a 90 días naturales, contados a partir de la entrada en vigor del presente Decreto, para coordinarse con las autoridades correspondientes del Poder Judicial y de la Procuraduría General de Justicia ambas del Estado de Baja California Sur, a efecto de llevar un registro y remitir información y estadísticas sobre las personas atendidas en caso de violencia por ataques con ácido, sustancias químicas o corrosivas.
+**TRANSITORIOS**
 
-**Transitorio CUARTO.**
+PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-Se derogan tácitamente las disposiciones legales de igual o menor jerarquía que se opongan a lo establecido en las normas adicionadas por el presente Decreto.
-
-B.O. 20 DE NOVIEMBRE DE 2025.
-
-*[N. DE E. TRANSITORIOS DEL "DECRETO 3219 SE REFORMA EL ARTÍCULO 202 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR".]*
-
-**Transitorio Primero.**
-
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
-
-**Transitorio Segundo.**
-
-Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de la comisión de los hechos.
+SEGUNDO.- Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de la comisión de los hechos.
 
 A las personas que hayan cometido un delito de los contemplados en el presente Decreto con anterioridad a su entrada en vigor, les serán aplicables las disposiciones vigentes en el momento en que se haya cometido.
 
-B.O. 21 DE NOVIEMBRE DE 2025.
+TERCERO.- La Secretaría de Salud del Gobierno del Estado de Baja California Sur, contará con un lapso no mayor a 90 días naturales, contados a partir de la entrada en vigor del presente Decreto, para coordinarse con las autoridades correspondientes del Poder Judicial y de la Procuraduría General de Justicia ambas del Estado de Baja California Sur, a efecto de llevar un registro y remitir información y estadísticas sobre las personas atendidas en caso de violencia por ataques con ácido, sustancias químicas o corrosivas.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 3220 SE ADICIONA EL PÁRRAFO TERCERO DEL ARTÍCULO 336 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR”.]*
+CUARTO.- Se derogan tácitamente las disposiciones legales de igual o menor jerarquía que se opongan a lo establecido en las normas adicionadas por el presente Decreto.
 
-**Artículo Primero.**
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS 26 DÍAS DEL MES DE JUNIO DEL AÑO 2025. Presidenta.- Dip. Arlene Moreno Maciel.- Rúbrica. Secretaria.- Dip. Teresita de Jesús Valentín Vázquez.- Rúbrica.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+DECRETO No. 3219
 
-**Artículo Segundo.**
+POR EL QUE SE REFORMA EL ARTÍCULO 202 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto y que se encuentren en trámite o pendientes de resolución, por las disposiciones previstas en el artículo 336 del Código Penal para el Estado Libre y Soberano de Baja California Sur que se adiciona respectivamente, se seguirán substanciando hasta su conclusión con esa disposición vigente y demás relativas y aplicables al momento de la comisión de los hechos que le dieron origen. Lo mismo se observará respecto de la ejecución de las penas correspondientes.
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 20 de noviembre de 2025
 
-**Artículo Tercero.**
+ÚNICO.- Se reforma el artículo 202 del Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
 
-Se derogan todas las disposiciones que se opongan al presente decreto.
+……….
 
-B.O. 31 DE ENERO DE 2026.
+**TRANSITORIOS**
 
-[N. DE E. TRANSITORIOS DEL “DECRETO 3260 SE EXPIDE LEY PARA PREVENIR, INVESTIGAR Y SANCIONAR LOS DELITOS EN MATERIA DE EXTORSIÓN PARA EL ESTADO DE BAJA CALIFORNIA SUR Y SE DEROGAN LOS ARTÍCULOS 245 Y 246 AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
+Primero.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-**Transitorio Primero.**
+Segundo.- Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de la comisión de los hechos.
 
-El presente Decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+A las personas que hayan cometido un delito de los contemplados en el presente Decreto con anterioridad a su entrada en vigor, les serán aplicables las disposiciones vigentes en el momento en que se haya cometido.
 
-**Transitorio Segundo.**
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS 23 DÍAS DEL MES DE OCTUBRE DEL AÑO 2025. Presidenta.- Dip. María Cristina Contreras Rebollo.- Rúbrica. Secretaria.- Dip. Karina Olivas Parra.- Rúbrica.
 
-Toda referencia al delito de extorsión contemplada en el Código Penal del Estado Libre y Soberano de Baja California Sur o en cualquier otra disposición local, se entenderá hecha al delito de extorsión previsto en la Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la Fracción XXI del Artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.
+DECRETO No. 3220
 
-**Transitorio Tercero.**
+POR EL QUE SE ADICIONA EL PÁRRAFO TERCERO DEL ARTÍCULO 336 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
 
-Se derogan tedas las disposiciones legales que se opongan al presente Decreto.
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 21 de noviembre de 2025
 
-**Transitorio Cuarto.**
+ARTÍCULO ÚNICO.- Se adiciona el párrafo tercero del artículo 336 de del Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
 
-En los procesos pendientes de dictarse sentencia en primera y segunda instancia, a partir de la entrada en vigor de este Decreto, el órgano jurisdiccional, podrá efectuar la traslación del tipo en beneficio de la persona a sentenciar, de conformidad con la conducta delictiva de extorsión, sus modalidades o agravantes que se hayan acreditado.
+……….
+
+**TRANSITORIOS**
+
+Artículo Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+
+Artículo Segundo.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto y que se encuentren en trámite o pendientes de resolución, por las disposiciones previstas en el artículo 336 del Código Penal para el Estado Libre y Soberano de Baja California Sur que se adiciona respectivamente, se seguirán substanciando hasta su conclusión con esa disposición vigente y demás relativas y aplicables al momento de la comisión de los hechos que le dieron origen. Lo mismo se observará respecto de la ejecución de las penas correspondientes.
+
+Artículo Tercero.- Se derogan todas las disposiciones que se opongan al presente decreto.
+
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS 23 DÍAS DEL MES DE OCTUBRE DEL AÑO 2025. Presidenta.- Dip. María Cristina Contreras Rebollo.- Rúbrica. Secretaria.- Dip. Karina Olivas Parra.- Rúbrica.
+
+DECRETO No. 3260
+
+POR EL QUE SE EXPIDE LEY PARA PREVENIR, INVESTIGAR Y SANCIONAR LOS DELITOS EN MATERIA DE EXTORSIÓN PARA EL ESTADO DE BAJA CALIFORNIA SUR Y SE DEROGAN LOS ARTÍCULOS 245 Y 246 AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
+
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 31 de enero de 2026
+
+ARTÍCULO PRIMERO.- …
+
+……….
+
+ARTÍCULO SEGUNDO.- Se Derogan los artículos 245 y 246 al Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+Primero.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+
+Segundo.- Toda referencia al delito de extorsión contemplada en el Código Penal del Estado Libre y Soberano de Baja California Sur o en cualquier otra disposición local, se entenderá hecha al delito de extorsión previsto en la Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la Fracción XXI del Artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.
+
+Tercero.- Se derogan todas las disposiciones legales que se opongan al presente Decreto.
+
+Cuarto.- En los procesos pendientes de dictarse sentencia en primera y segunda instancia, a partir de la entrada en vigor de este Decreto, el órgano jurisdiccional, podrá efectuar la traslación del tipo en beneficio de la persona a sentenciar, de conformidad con la conducta delictiva de extorsión, sus modalidades o agravantes que se hayan acreditado.
 
 Tratándose de persona sentenciada, el juez de ejecución podrá considerar la revisión de las penas que se hayan impuesto para efectuar, en su caso, la traslación del tipo, siempre que la conducta, modalidades o agravantes procedan y resultase en su beneficio.
 
-**Transitorio Quinto.**
-
-Las disposiciones relativas al delito de extorsión previstas, antes de la entrada en vigor del presente Decreto, en los artículos 245 y 246 del Código Penal para el Estado Libre y Soberano de Baja California Sur, seguirán aplicándose por los hechos realizados durante su vigencia.
+Quinto.- Las disposiciones relativas al delito de extorsión previstas, antes de la entrada en vigor del presente Decreto, en los artículos 245 y 246 del Código Penal para el Estado Libre y Soberano de Baja California Sur, seguirán aplicándose por los hechos realizados durante su vigencia.
 
 Asimismo, dichos preceptos seguirán aplicándose a las personas procesadas o sentenciadas por el delito de extorsión, sus modalidades, agravantes y sanciones, salvo lo dispuesto en el artículo anterior en lo relativo a la traslación del tipo y adecuación de la pena.
 
 Los procedimientos penales en materia de extorsión, iniciados antes de la entrada en vigor del presente Decreto, seguirán tramitándose hasta su conclusión conforme a las disposiciones aplicables antes de la vigencia del mismo.
 
-**Transitorio Sexto.**
+Sexto.- Los centros penitenciarios del Estado de Baja California Sur tendrán 180 días hábiles contados a partir de la entrada en vigor del presente Decreto para establecer los procedimientos y tecnologías de inhibición de entrada y salida de llamadas de telefonía celular, de radiocomunicación, de transmisión de voz, datos o imagen a que se refiere el artículo 38 de la Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la Fracción XXI del Artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.
 
-Los centros penitenciarios del Estado de Baja California Sur tendrán 180 días hábiles contados a partir de la entrada en vigor del presente Decreto para establecer los procedimientos y tecnologías de inhibición de entrada y salida de llamadas de telefonía celular, de radiocomunicación, de transmisión de voz, datos o imagen a que se refiere el artículo 38 de la Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la Fracción XXI del Artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.
+Séptimo.- El Centro de Atención a Denuncias a que refiere el artículo 18 de la Ley para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, entrará en funciones a más tardar en 180 días hábiles contados a partir de la entrada en vigor del presente Decreto, y contará con la suficiencia presupuestaria para su correcto funcionamiento con cargo a la secretaría del ramo de seguridad pública del Ejecutivo Federal.
 
-**Transitorio Séptimo.**
+Octavo.- Las erogaciones que, en su caso, se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo al presupuesto aprobado de los sujetos obligados por este instrumento, por lo que no incrementarán su presupuesto regularizable y no se autorizarán recursos adicionales para el presente ejercicio fiscal.
 
-El Centro de Atención a Denuncias a que refiere el artículo 18 de la Ley para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, entrará en funciones a más tardar en 180 días hábiles contados a partir de la entrada en vigor del presente Decreto, y contará con la suficiencia presupuestaria para su correcto funcionamiento con cargo a la secretaría del ramo de seguridad pública del Ejecutivo Federal.
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS 11 DÍAS DEL MES DE DICIEMBRE DEL AÑO 2025. Presidenta.- Dip. María Cristina Contreras Rebollo.- Rúbrica. Secretaria.- Dip. Karina Olivas Parra.- Rúbrica.
 
-**Transitorio Octavo.**
+DECRETO No. 3177
 
-Las erogaciones que, en su caso, se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo al presupuesto aprobado de los sujetos obligados por este instrumento, por lo que no incrementarán su presupuesto regularizable y no se autorizarán recursos adicionales para el presente ejercicio fiscal.
+POR EL QUE SE REFORMA Y ADICIONA EL ARTICULO 389 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
 
-B.O. 5 DE FEBRERO DE 2026.
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 05 de febrero de 2026
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 3177 SE REFORMA Y ADICIONA EL ARTÍCULO 389 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR”.]*
+ARTICULO ÚNICO.- Se REFORMAN el primer párrafo, las fracciones VII y VIII del segundo párrafo, las fracciones IV y V del tercer párrafo y se ADICIONAN la fracción IX al segundo párrafo y la fracción VI al tercer párrafo y un último párrafo, todos al Artículo 389 del Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
 
-**Transitorio PRIMERO.**
+……….
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+**TRANSITORIOS**
 
-**Transitorio SEGUNDO.**
+PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de la comisión de los hechos.
-
-A las personas que hayan cometido un delito de los contemplados en el presente Decreto con anterioridad a su entrada en vigor, les serán aplicables las disposiciones vigentes en el momento en que se haya cometido.
-
-B.O. 5 DE FEBRERO DE 2026.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO 3218 SE ADICIONA EL ARTÍCULO 243 BIS AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR, EN MATERIA DE PROTECCIÓN AL PATRIMONIO CONYUGAL Y COMÚN”.]*
-
-**Transitorio Único.**
-
-El presente Decreto, entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
-
-B.O. 5 DE FEBRERO DE 2026.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO 3247 SE REFORMA Y ADICIONA EL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR”.]*
-
-**Artículo PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
-
-**Artículo SEGUNDO.**
-
-Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de la comisión de los hechos.
+SEGUNDO.- Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de la comisión de los hechos.
 
 A las personas que hayan cometido un delito de los contemplados en el presente Decreto con anterioridad a su entrada en vigor, les serán aplicables las disposiciones vigentes en el momento en que se haya cometido.
 
-**Artículo TERCERO.**
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS 26 DÍAS DEL MES DE JUNIO DEL AÑO 2025. Presidenta.- Dip. Arlene Moreno Maciel.- Rúbrica. Secretaria.- Dip. Teresita de Jesús Valentín Vázquez.- Rúbrica.
 
-Se derogan tácitamente las disposiciones legales de igual o menor jerarquía que se opongan a lo establecido en las normas adicionadas por el presente Decreto.
+DECRETO No. 3218
 
-B.O. 5 DE FEBRERO DE 2026.
+POR EL QUE SE ADICIONA EL ARTÍCULO 243 BIS AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR, EN MATERIA DE PROTECCIÓN AL PATRIMONIO CONYUGAL Y COMÚN.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO 3257 SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR".]*
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 05 de febrero de 2026
 
-**Transitorio PRIMERO.**
+ARTÍCULO ÚNICO.- Se adiciona el artículo 243 Bis al Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
 
-El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+……….
 
-**Transitorio SEGUNDO.**
+**TRANSITORIO**
 
-Los procedimientos penales que se estén sustanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de la comisión de los hechos.
+Único.- El presente Decreto, entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS 23 DÍAS DEL MES DE OCTUBRE DEL AÑO 2025. Presidenta.- Dip. María Cristina Contreras Rebollo.- Rúbrica. Secretaria.- Dip. Karina Olivas Parra.- Rúbrica.
+
+DECRETO No. 3247
+
+POR EL QUE SE REFORMA Y ADICIONA EL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
+
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 05 de febrero de 2026
+
+Artículo Único.- Se REFORMA la fracción VI del articulo 144 y se ADICIONA un Artículo 138 BIS al Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+
+ARTÍCULO SEGUNDO.- Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de la comisión de los hechos.
+
+A las personas que hayan cometido un delito de los contemplados en el presente Decreto con anterioridad a su entrada en vigor, les serán aplicables las disposiciones vigentes en el momento en que se haya cometido.
+
+ARTÍCULO TERCERO.- Se derogan tácitamente las disposiciones legales de igual o menor jerarquía que se opongan a lo establecido en las normas adicionadas por el presente Decreto.
+
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS 09 DÍAS DEL MES DE DICIEMBRE DEL AÑO 2025. Presidenta.- Dip. María Cristina Contreras Rebollo.- Rúbrica. Secretaria.- Dip. Karina Olivas Parra.- Rúbrica.
+
+DECRETO No. 3257
+
+POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
+
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 05 de febrero de 2026
+
+ARTICULO ÚNICO: SE REFORMA EL ARTICULO 179 DEL CAPITULO II, ABUSO SEXUAL; LAS FRACCIONES II, IV Y VII DEL ARTICULO 181 Y SE ADICIONAN LAS FRACCIONES VIII, IX, X, XI, XII Y XIII AL ARTICULO 181 DEL CAPITULO III, AGRAVANTES PARA LOS DELITOS DE VIOLACIÓN Y ABUSO SEXUAL, TODOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR, PARA QUEDAR COMO SIGUE:
+
+……….
+
+**TRANSITORIOS**
+
+PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+
+SEGUNDO.- Los procedimientos penales que se estén sustanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de la comisión de los hechos.
 
 A las personas que hayan cometido un delito de los contemplados en el presente Decreto con anterioridad a su entrada en vigor, les serán aplicables las disposiciones vigentes en el momento en que se hayan cometido.
 
-**Transitorio TERCERO.**
+TERCERO.- Se derogan todas las disposiciones legales de igual o menor jerarquía que se opongan a lo establecido en las normas adicionadas por el presente Decreto.
 
-Se derogan todas las disposiciones legales de igual o menor jerarquía que se opongan a lo establecido en las normas adicionadas por el presente Decreto.
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS 11 DÍAS DEL MES DE DICIEMBRE DEL AÑO 2025. Presidenta.- Dip. María Cristina Contreras Rebollo.- Rúbrica. Secretaria.- Dip. Karina Olivas Parra.- Rúbrica.
 
-B.O. 14 DE MAYO DE 2026.
+DECRETO No. 3282
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 3282 SE ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR”.]*
+POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
 
-**Artículo Primero.**
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 14 de mayo de 2026
 
-: El presente Decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+ARTÍCULO ÚNICO.- Se adiciona un artículo 136 Bis y un segundo párrafo al artículo 326, todos del Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
 
-**Artículo Segundo.**
+……….
 
-: Los procedimientos penales que se hayan iniciado antes de la entrada en vigor del presente decreto deberán concluirse aplicando la legislación penal vigente en el momento de la comisión del delito.
+**TRANSITORIOS**
 
-**Artículo Tercero.**
+Artículo Primero: El presente Decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-: Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
+Artículo Segundo: Los procedimientos penales que se hayan iniciado antes de la entrada en vigor del presente decreto deberán concluirse aplicando la legislación penal vigente en el momento de la comisión del delito.
 
-B.O. 31 DE MAYO DE 2026.
+Artículo Tercero: Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 3279 SE REFORMA EL ÚLTIMO PÁRRAFO AL ARTÍCULO 31 Y SE ADICIONA UN TERCER PÁRRAFO A LA FRACCIÓN VI, RECORRIENDOSE LA SUBSECUENTE Y LA FRACCIÓN VI BIS AL ARTÍCULO 31; UN ÚLTIMO PÁRRAFO AL ARTÍCULO 87, TODAS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR”.]*
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS 07 DÍAS DEL MES DE MAYO DEL AÑO 2026. Presidente.- Dip. Martín Escogido Flores.- Rúbrica. Secretario.- Dip. Fernando Hoyos Aguilar.- Rúbrica.
 
-**Transitorio Primero.**
+DECRETO No. 3279
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+POR EL QUE SE REFORMA EL ÚLTIMO PÁRRAFO AL ARTÍCULO 31 Y SE ADICIONA UN TERCER PÁRRAFO A LA FRACCIÓN VI, RECORRIÉNDOSE LA SUBSECUENTE Y LA FRACCIÓN VI BIS AL ARTÍCULO 31; UN ÚLTIMO PÁRRAFO AL ARTÍCULO 87, TODAS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
 
-**Transitorio Segundo.**
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 31 de mayo de 2026
 
-Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de la comisión de los hechos.
+Artículo Único: Se reforma el último párrafo al artículo 31 y se adicionan: un tercer párrafo a la fracción VI, recorriéndose el subsecuente y la fracción VI Bis al artículo 31; un último párrafo al artículo 87, todas del Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+Primero.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+
+Segundo.- Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de la comisión de los hechos.
 
 A las personas que hayan cometido un delito de los contemplados en el presente Decreto con anterioridad a su entrada en vigor, les serán aplicables las disposiciones vigentes en el momento en que se haya cometido.
 
-B.O. 31 DE MAYO DE 2026.
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS 21 DÍAS DEL MES DE ABRIL DEL AÑO 2026. Presidente.- Dip. Martín Escogido Flores.- Rúbrica. Secretario.- Dip. Fernando Hoyos Aguilar.- Rúbrica.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 3281 SE REFORMA EL ARTÍCULO 343 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR”.]*
+DECRETO No. 3281
 
-**Artículo PRIMERO.**
+POR EL QUE SE REFORMA EL ARTÍCULO 343 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 31 de mayo de 2026
 
-**Artículo SEGUNDO.**
+ÚNICO.- Se REFORMA el primer párrafo y la fracción I, y se ADICIONAN las fracciones IV y V del Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como siguen:
 
-Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de la comisión de los hechos.
+……….
+
+**TRANSITORIOS**
+
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+
+ARTÍCULO SEGUNDO.- Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de la comisión de los hechos.
 
 A las personas que hayan cometido un delito del contemplado en el presente Decreto con anterioridad a su entrada en vigor, le serán aplicables las disposiciones vigentes en el momento en que se haya cometido.
 
-**Artículo TERCERO.**
+ARTÍCULO TERCERO.- Se derogan tácitamente las disposiciones legales de igual o menor jerarquía que se opongan a lo establecido en las normas adicionadas por el presente Decreto.
 
-Se derogan tácitamente las disposiciones legales de igual o menor jerarquía que se opongan a lo establecido en las normas adicionadas por el presente Decreto.
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS 26 DÍAS DEL MES DE MARZO DEL AÑO 2026. Presidente.- Dip. Martín Escogido Flores.- Rúbrica. Secretario.- Dip. Fernando Hoyos Aguilar.- Rúbrica.
 
-B.O. 30 DE JUNIO DE 2026.
+DECRETO No. 3291
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 3291 SE ADICIONAN DIVERSAS DISPOSICIONES A LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DEL ESTADO DE BAJA CALIFORNIA SUR Y AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR”.]*
+POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES A LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DEL ESTADO DE BAJA CALIFORNIA SUR Y AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
 
-**Transitorio PRIMERO.**
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 30 de junio de 2026
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+ARTÍCULO PRIMERO. …
 
-**Transitorio SEGUNDO.**
+……….
 
-Las autoridades competentes, en el ámbito de sus respectivas atribuciones y conforme a la disponibilidad presupuestaria aprobada, realizarán las adecuaciones administrativas, normativas y operativas necesarias para la correcta implementación del presente Decreto.
+ARTÍCULO SEGUNDO. Se ADICIONA el artículo 109 Bis, el CAPÍTULO II BIS, denominado “COHABITACIÓN FORZADA DE PERSONAS MENORES DE EDAD”, integrado por el artículo 174 Bis, y el CAPÍTULO V, denominado “AGRAVANTES DE DELITOS CONTRA EL LIBRE DESARROLLO DE LA PERSONALIDAD”, integrado por el artículo 176 Bis, todos del Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
 
-**Transitorio TERCERO.**
+……….
 
-Las acciones derivadas de la entrada en vigor del presente Decreto se realizarán con cargo a los recursos humanos, materiales y financieros ya aprobados para las dependencias y entidades competentes, por lo que no se autorizarán recursos adicionales para su cumplimiento.
+**TRANSITORIOS**
 
-B.O. 8 DE SEPTIEMBRE DE 2026.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO 3303 SE ADICIONA UN PÁRRAFO CUARTO Y QUINTO AL ARTÍCULO 336 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR".]*
+SEGUNDO. Las autoridades competentes, en el ámbito de sus respectivas atribuciones y conforme a la disponibilidad presupuestaria aprobada, realizarán las adecuaciones administrativas, normativas y operativas necesarias para la correcta implementación del presente Decreto.
 
-**Artículo Primero.**
+TERCERO. Las acciones derivadas de la entrada en vigor del presente Decreto se realizarán con cargo a los recursos humanos, materiales y financieros ya aprobados para las dependencias y entidades competentes, por lo que no se autorizarán recursos adicionales para su cumplimiento.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS 02 DÍAS DEL MES DE JUNIO DEL AÑO 2026. Presidente.- Dip. Martín Escogido Flores.- Rúbrica. Secretario.- Dip. Fernando Hoyos Aguilar.- Rúbrica.
 
-**Artículo Segundo.**
+DECRETO No. 3303
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto y que se encuentren en trámite o pendientes de resolución, por las disposiciones previstas en el artículo 335 y 336 del Código Penal para el Estado Libre y Soberano de Baja California Sur que se reforma, se seguirán substanciando hasta su conclusión con la disposición vigente y demás relativas y aplicables al momento de la comisión de los hechos que le dieron origen. Lo mismo se observará respecto de la ejecución de las penas correspondientes.
+POR EL QUE SE ADICIONA UN PÁRRAFO CUARTO Y QUINTO AL ARTÍCULO 336 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
 
-**Artículo Tercero.**
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 08 de septiembre de 2026
 
-Se derogan todas las disposiciones que se opongan al presente decreto.
+ARTÍCULO ÚNICO.- SE ADICIONA UN PÁRRAFO CUARTO Y QUINTO AL ARTÍCULO 336 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR, para quedar como sigue:
 
-B.O. 10 DE OCTUBRE DE 2026.
+……….
 
-*[N. DE E. TRANSITORIO DEL "DECRETO 3309 SE ADICIONA EL CAPÍTULO I BIS DENOMINADO "ACECHO" AL TÍTULO DÉCIMO PRIMERO "DELITOS CONTRA LA PAZ DE LAS PERSONAS Y LA INVIOLABILIDAD DEL DOMICILIO" ASÍ COMO LOS ARTÍCULOS 218 TER, 218 QUARTER Y 218 QUINQUIES, DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR".]*
+**TRANSITORIOS**
 
-**Transitorio ÚNICO.**
+Artículo Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+Artículo Segundo.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto y que se encuentren en trámite o pendientes de resolución, por las disposiciones previstas en el artículo 335 y 336 del Código Penal para el Estado Libre y Soberano de Baja California Sur que se reforma, se seguirán substanciando hasta su conclusión con la disposición vigente y demás relativas y aplicables al momento de la comisión de los hechos que le dieron origen. Lo mismo se observará respecto de la ejecución de las penas correspondientes.
 
-B.O. 10 DE OCTUBRE DE 2026.
+Artículo Tercero.- Se derogan todas las disposiciones que se opongan al presente decreto.
 
-*[N. DE E. TRANSITORIO DEL "DECRETO 3310 SE ADICIONA UNA FRACCIÓN IX AL ARTÍCULO 228 TER Y SE REFORMA EL 238, AMBOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR".]*
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS 29 DÍAS DEL MES DE JUNIO DEL AÑO 2026. Presidente.- Dip. Martín Escogido Flores.- Rúbrica. Secretario.- Dip. Fernando Hoyos Aguilar.- Rúbrica.
 
-**Transitorio ÚNICO.**
+DECRETO No. 3309
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+POR EL QUE SE ADICIONAN EL CAPÍTULO I BIS DENOMINADO “ACECHO” AL TÍTULO DÉCIMO PRIMERO “DELITOS CONTRA LA PAZ DE LAS PERSONAS Y LA INVIOLABILIDAD DEL DOMICILIO” ASÍ COMO LOS ARTÍCULOS 218 TER, 218 QUARTER Y 218 QUINQUIES, DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
+
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 10 de octubre de 2026
+
+Único.- Se adicionan el Capítulo I Bis denominado “Acecho” al Título Décimo Primero “Delitos contra la paz de las personas y la inviolabilidad del domicilio” así como los artículos 218 TER, 218 QUARTER y 218 QUINQUIES, del Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS 15 DÍAS DEL MES DE SEPTIEMBRE DEL AÑO 2026. Presidente.- Dip. Eduardo Valentín Van Wormer Castro.- Rúbrica. Secretaria.- Dip. Alondra Torres García.- Rúbrica.
+
+DECRETO No. 3310
+
+POR EL QUE SE ADICIONA UNA FRACCIÓN IX AL ARTÍCULO 228 TER Y SE REFORMA EL 238, AMBOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
+
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 10 de octubre de 2026
+
+ARTÍCULO ÚNICO.- Se adiciona una fracción IX al artículo 228 TER y se reforma el 238, ambos del Código Penal para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS 15 DÍAS DEL MES DE SEPTIEMBRE DEL AÑO 2026. Presidente.- Dip. Eduardo Valentín Van Wormer Castro.- Rúbrica. Secretaria.- Dip. Alondra Torres García.- Rúbrica.
+
+*FE DE ERRATAS AL DECRETO No. 2457*
+
+MEDIANTE EL CUAL SE MODIFICA EL TÍTULO DÉCIMO SEXTO Y NOMENCLATURAS DE LOS CAPÍTULOS II Y V DEL MISMO TÍTULO, REFORMA EL ARTÍCULO 268, 269, 270, 271, 274, 275, 276, 277, 279, 280, 281, FRACCIÓN IV DEL ARTÍCULO 282, 284, 285, 286 Y SE ADICIONA EL ARTÍCULO 269 BIS Y 276 BIS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR.
+
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 28 de octubre de 2026
+
+En el Decreto previamente citado, y publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur, No. 27 Extraordinario, de fecha 17 de julio de 2017, para los efectos a que haya lugar, se realiza la siguiente:
+
+*FE DE ERRATAS*
+
+……….
+
+La Paz, B.C.S., a 26 de octubre de 2026. ATENTAMENTE, LA MESA DIRECTIVA. Presidente.- Dip. Eduardo Valentín Van Wormer Castro.- Rúbrica. Secretaria.- Dip. Alondra Torres García.- Rúbrica.

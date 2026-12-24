@@ -7,22 +7,22 @@ jurisdiction: Tabasco
 published: '2019-11-30'
 last_reform: '2026-09-19'
 articles: 251
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=139282&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://congresotabasco.gob.mx/wp-content/uploads/2026/09/Ley-de-Movilidad-para-el-Estado-de-Tabasco.pdf
+publisher: H. Congreso del Estado de Tabasco
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley de Movilidad para el Estado de Tabasco
 
-### Título PRIMERO · DISPOSICIONES GENERALES
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-#### Capítulo I · Aspectos preliminares
+#### CAPÍTULO I · Aspectos preliminares
+
+*Reformado P.O. 8519 “I” 27-abril-2024*
 
 ###### Artículo 1.
-
-*REFORMADO, P.O. 27 DE ABRIL DE 2024*
 
 La presente Ley es de orden público e interés social, de observancia general para el estado de Tabasco y tiene por objeto establecer las bases y directrices para planear, regular, supervisar, evaluar y gestionar la movilidad de las personas, bienes y mercancías, garantizando el derecho humano a la movilidad, en condiciones de seguridad, accesibilidad, eficiencia, sostenibilidad, calidad, inclusión e igualdad.
 
@@ -30,7 +30,7 @@ La presente Ley es de orden público e interés social, de observancia general p
 
 Los fines de la presente Ley son:
 
-*REFORMADA, P.O. 27 DE ABRIL DE 2024*
+*Reformado P.O. 8519 “I” 27-abril-2024*
 
 I. Establecer las bases para planear, regular, administrar, controlar y supervisar el servicio de transporte público y privado, acorde con los objetivos de la Ley General;
 
@@ -38,23 +38,23 @@ II. Garantizar el derecho humano a la movilidad de personas, bienes y mercancía
 
 III. Determinar los sujetos activos de la movilidad, los cuales son los peatones, incluidos dentro de estos las personas con discapacidad o movilidad limitada, los ciclistas, los usuarios de la movilidad no motorizada, los motociclistas, los automovilistas, los usuarios, conductores y los prestadores del servicio público y privado de transportes en todas sus modalidades;
 
-*REFORMADA, P.O. 27 DE ABRIL DE 2024*
+*Reformado P.O. 8519 “I” 27-abril-2024*
 
 IV. Definir la competencia y atribuciones de las autoridades locales en materia de movilidad y transporte, de conformidad con lo dispuesto por la Ley General de Movilidad y Seguridad Vial;
 
 V. Regular los derechos y obligaciones de los sujetos activos en materia de movilidad de personas, bienes y mercancías;
 
-*REFORMADA, P.O. 27 DE ABRIL DE 2024*
+*Reformado P.O. 8519 “I” 27-abril-2024*
 
 VI. Garantizar en las zonas urbanas y suburbanas del Estado, la movilidad y libertad de desplazamiento de las personas peatonas en banquetas y avenidas, así como en el transporte público y privado de pasajeros, supervisando que estos servicios se presten bajo los criterios de puntualidad, seguridad, higiene, orden, uniformidad, continuidad, eficacia, eficiencia, sustentabilidad y sostenibilidad;
 
-*REFORMADA, P.O. 27 DE ABRIL DE 2024*
+*Reformado P.O. 8519 “I” 27-abril-2024*
 
 VII. Establecer los esquemas de coordinación institucional que deben ejecutar el Estado y los municipios, para integrar y administrar el servicio de transporte y vialidad de personas y de transporte de carga, en términos del artículo 115 de la Constitución Política de los Estados Unidos Mexicanos y de conformidad con lo dispuesto por la Ley General;
 
-*REFORMADA, P.O. 27 DE ABRIL DE 2024*
+*Reformado P.O. 8519 “I” 27-abril-2024*
 
-VIII. Promover en la población la adopción (sic) hábitos de movilidad sostenible y la prevención de accidentes que coadyuven a mejorar las condiciones en que se realizan los desplazamientos de la población, lograr una sana convivencia en las calles, respetar el desplazamiento del peatón y su preferencia, prevenir conflictos de tránsito, desestimular el uso del automóvil particular e impulsar el uso intensivo del transporte público y no motorizado, que permitan el ejercicio pleno del derecho a la movilidad;
+VIII. Promover en la población la adopción hábitos de movilidad sostenible y la prevención de accidentes que coadyuven a mejorar las condiciones en que se realizan los desplazamientos de la población, lograr una sana convivencia en las calles, respetar el desplazamiento del peatón y su preferencia, prevenir conflictos de tránsito, desestimular el uso del automóvil particular e impulsar el uso intensivo del transporte público y no motorizado, que permitan el ejercicio pleno del derecho a la movilidad;
 
 IX. Procurar que el transporte garantice la libertad de tránsito, la seguridad, la movilidad, y la accesibilidad, así como las condiciones apropiadas a cada tipo de servicio, de manera que no se afecte el orden de las vías públicas de jurisdicción estatal;
 
@@ -64,11 +64,11 @@ XI. Impulsar el establecimiento de una red de ciclovías y de estacionamiento de
 
 XII. Promover el acceso de mujeres y niñas a espacios públicos y transporte de calidad, seguro y eficiente que permitan disminuir la violencia de género y el acoso sexual;
 
-*REFORMADA, P.O. 27 DE ABRIL DE 2024*
+*Reformado P.O. 8519 “I” 27-abril-2024*
 
 XIII. Preservar el libre tránsito, el orden y la paz pública, auxiliando a las autoridades correspondientes para la prevención, investigación y persecución de los delitos, así como la aplicación de sanciones por infracciones administrativas, en términos de esta Ley y demás disposiciones normativas aplicables;
 
-*ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 19 DE SEPTIEMBRE DE 2026*
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
 XIII Bis. En materia de infraestructura vial estratégica de jurisdicción estatal:
 
@@ -80,17 +80,17 @@ c) Regular el otorgamiento, modificación, prórroga, rescate, revocación y ter
 
 d) Garantizar que dicha infraestructura cumpla con los estándares de seguridad, eficiencia, calidad y conectividad.
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 27 DE ABRIL DE 2024*
+*Reformado P.O. 8519 “I” 27-abril-2024*
 
 XIV. Promover la toma de decisiones con base en evidencia científica y territorial en materia de movilidad; y
 
-*ADICIONADA [N. DE E. REUBICADA], P.O. 27 DE ABRIL DE 2024*
+*Adicionado P.O. 8519 “I” 27-abril-2024*
 
 XV. Cumplir con los tratados internacionales firmados por el Estado mexicano en materia de preservación del medio ambiente en lo relativo al derecho humano a la movilidad.
 
-###### Artículo 3.
+*Reformado en su totalidad P.O. 8519 “I” 27-abril-2024*
 
-*REFORMADO, P.O. 27 DE ABRIL DE 2024*
+###### Artículo 3.
 
 Para aplicación, interpretación y efectos de esta Ley se entenderá por:
 
@@ -116,7 +116,7 @@ X. Ciclista: persona que conduce una bicicleta, siempre y cuando ésta desarroll
 
 XI. Ciclovía: espacio destinado al tránsito de vehículos no motorizados, puede ser de tipo exclusiva o compartida, siempre con preferencia sobre vehículos motorizados;
 
-*REFORMADA, P.O. 19 DE SEPTIEMBRE DE 2026*
+*Reformado P.O. 8769 “F” 19-Sep-2026*
 
 XII. Concesión: acto administrativo por medio del cual el Ejecutivo del Estado otorga a una persona física o jurídica colectiva, de carácter público o privado, el derecho para explotar un bien del dominio público o prestar un servicio público por tiempo determinado;
 
@@ -134,7 +134,7 @@ XVIII. Desplazamientos: recorrido de una persona asociado a un origen y un desti
 
 XIX. Dispositivo de seguridad o botón de pánico: herramienta de acción inmediata, automatizada con vinculación a las autoridades, que se accione en situaciones de riesgo que ponga en peligro la vida, libertad o integridad del usuario de transporte público o cualquier tipo de emergencia que requiera atención inmediata;
 
-XX. Educación vial: proceso permanente de carácter interdisciplinario, orientado a la formación de la población para que reconozca valores, aclare conceptos y desarrolle las habilidades y actitudes necesaria (sic), para una convivencia armónica con la sociedad y su medio circundante, con el objetivo de generar cambios en los patrones de comportamiento social;
+XX. Educación vial: proceso permanente de carácter interdisciplinario, orientado a la formación de la población para que reconozca valores, aclare conceptos y desarrolle las habilidades y actitudes necesaria, para una convivencia armónica con la sociedad y su medio circundante, con el objetivo de generar cambios en los patrones de comportamiento social;
 
 XXI. Enfoque Sistémico: enfoque que aborda la movilidad en su totalidad e integralidad, en el que interactúan una serie de elementos coordinados e interconectados;
 
@@ -146,7 +146,7 @@ XXIV. Especificaciones técnicas: parámetros a los que se encuentra sujeto el d
 
 XXV. Estrategia Nacional de Movilidad y Seguridad Vial: instrumento rector para la conducción de la Política Nacional de Movilidad y Seguridad Vial, que incluye el conjunto de acciones encaminadas a promover la movilidad y la seguridad vial, para implementarlas a través de la coordinación de los tres órdenes de gobierno;
 
-XXVI. Gestión de la movilidad: conjunto de acciones encaminadas a instaurar un modelo de movilidad sostenible en un territorio o equipamiento;
+XXVI Gestión de la movilidad: conjunto de acciones encaminadas a instaurar un modelo de movilidad sostenible en un territorio o equipamiento;
 
 XXVII. Gestión de la demanda de movilidad: conjunto de medidas, programas y estrategias que inciden en la conducta de las personas usuarias a fin de reducir viajes o cambiar el modo de transporte; con el fin de optimizar tiempos en los desplazamientos;
 
@@ -156,13 +156,13 @@ XXIX. Grupos en situación de vulnerabilidad: población que enfrenta barreras p
 
 XXX. Impacto de movilidad: resultado de la evaluación de las posibles influencias o alteraciones sobre los desplazamientos de personas, bienes y mercancías que pudieran afectarse por la realización de obras y actividades privadas y públicas;
 
-*ADICIONADA, P.O. 19 DE SEPTIEMBRE DE 2026*
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
 XXX Bis. Infraestructura vial estratégica: Vías de comunicación terrestres libres o de cuota de jurisdicción estatal, así como aquella que el Estado reciba mediante cesión o asignación de la Federación en el ámbito de su competencia;
 
 XXXI. Itinerario: relación completa de las calles o lugares por los que transita un vehículo del servicio de transporte público, al realizar el traslado de pasajeros de terminal a terminal y puntos intermedios;
 
-*ADICIONADA, P.O. 19 DE SEPTIEMBRE DE 2026*
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
 XXXI Bis. JEC: Junta Estatal de Caminos;
 
@@ -226,7 +226,7 @@ LX. Sistema Nacional: Sistema Nacional de Movilidad y Seguridad Vial;
 
 LXI. Sitio: espacio físico ubicado en propiedad privada o en la vía pública, autorizado por la Secretaría y destinado al estacionamiento temporal de vehículos del servicio público de taxi y de carga para el ofrecimiento de sus servicios;
 
-*ADICIONADA, P.O. 19 DE SEPTIEMBRE DE 2026*
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
 LXI Bis. SOTOP: Secretaría de Ordenamiento Territorial y Obras Públicas;
 
@@ -272,9 +272,9 @@ La Secretaría de Movilidad definirá las políticas públicas y lineamientos pa
 
 El Poder Ejecutivo del Estado podrá convenir con las autoridades municipales competentes para que, dentro de su jurisdicción y mediante las instancias correspondientes, ejerzan las atribuciones previstas en esta Ley en materia de inspección, verificación e imposición de sanciones respecto del servicio de transporte público en todas sus modalidades, cuando ello resulte conveniente para el desarrollo económico y social del Municipio, así como para la mejor protección de los derechos de los usuarios.
 
-###### Artículo 7.
+*Reformado en su totalidad P.O. 8519 “I” 27-abril-2024*
 
-*REFORMADO, P.O. 27 DE ABRIL DE 2024*
+###### Artículo 7.
 
 La administración pública estatal y las municipales al planear, diseñar, implementar y ejecutar las políticas públicas, programas y acciones que involucren la materia de movilidad de personas, bienes y mercancías, observarán los principios rectores siguientes:
 
@@ -320,23 +320,23 @@ Los municipios en colaboración con la Secretaría de Movilidad proporcionarán 
 
 Para la implementación de la política pública en materia de movilidad, se dará prioridad en la utilización del espacio vial y se valorará la distribución de recursos presupuestales de acuerdo a la siguiente jerarquía de movilidad:
 
-*REFORMADA, P.O. 27 DE ABRIL DE 2024*
+*Reformado P.O. 8519 “I” 27-abril-2024*
 
 I. Personas peatonas, en especial personas con discapacidad o con movilidad limitada, la cual se refiere a los sectores de la población con necesidades especiales, tales como la población infantil, adultos mayores, mujeres en período de gestación o personas acompañadas de niños pequeños;
 
-*REFORMADA, P.O. 27 DE ABRIL DE 2024*
+*Reformado P.O. 8519 “I” 27-abril-2024*
 
 II. Personas ciclistas;
 
-*REFORMADA, P.O. 27 DE ABRIL DE 2024*
+*Reformado P.O. 8519 “I” 27-abril-2024*
 
 III. Personas usuarias de transporte no motorizado;
 
-*REFORMADA, P.O. 27 DE ABRIL DE 2024*
+*Reformado P.O. 8519 “I” 27-abril-2024*
 
 IV. Personas usuarias de transporte público de pasajeros;
 
-*REFORMADA, P.O. 27 DE ABRIL DE 2024*
+*Reformado P.O. 8519 “I” 27-abril-2024*
 
 V. Personas usuarias de medios de transporte ecológicamente sustentables y sostenibles;
 
@@ -376,7 +376,7 @@ II. El establecimiento de infraestructura de movilidad y equipamiento auxiliar n
 
 III. Los derechos de los usuarios;
 
-*REFORMADA, P.O. 27 DE ABRIL DE 2024*
+*Reformado P.O. 8519 “I” 27-abril-2024*
 
 IV. La señalización vial y nomenclatura, de conformidad con la norma oficial mexicana respectiva;
 
@@ -394,7 +394,7 @@ X. Los demás que se establezcan en la presente Ley, su Reglamento y demás norm
 
 Para efectos de lo dispuesto en la fracción V de este artículo, se deberá notificar dicha circunstancia al concesionario o permisionario correspondiente con 5 días hábiles de anticipación, salvo cuando por casos de urgencia e interés público se requiera efectuar la prestación temporal del servicio de transporte público de manera inmediata.
 
-#### Capítulo II · Autoridades en la materia y sus atribuciones
+#### CAPÍTULO II · Autoridades en la materia y sus atribuciones
 
 ###### Artículo 11.
 
@@ -452,15 +452,15 @@ XIV. Otorgar, suspender, revocar, extinguir o rescatar las concesiones o permiso
 
 XV. Regular la operación de los servicios de transporte contratados por medio de plataformas tecnológicas, de manera que se garantice el adecuado control, la seguridad y calidad en el servicio prestado a través de estos mecanismos;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 27 DE ABRIL DE 2024*
+*Reformado P.O. 8519 “I” 27-abril-2024*
 
 XVI. Integrar el Sistema Nacional de Movilidad y Seguridad Vial, de conformidad con lo establecido en la Ley General;
 
-*REFORMADA, P.O. 27 DE ABRIL DE 2024*
+*Reformado P.O. 8519 “I” 27-abril-2024*
 
 XVII. Expedir la reglamentación estatal para el cumplimiento de la Ley General, la presente Ley y las Normas Oficiales Mexicanas expedidas por la Federación, en materia de movilidad y seguridad vial; y
 
-*ADICIONADA [N. DE E. REFORMADA], P.O. 27 DE ABRIL DE 2024*
+*Adicionado P.O. 8519 “I” 27-abril-2024*
 
 XVIII. Las demás que le confieren la Ley General, la Constitución Política del Estado Libre y Soberano de Tabasco, esta Ley, su Reglamento y otras disposiciones jurídicas aplicables.
 
@@ -470,7 +470,7 @@ Además de las establecidas en la Ley Orgánica del Poder Ejecutivo del Estado d
 
 I. Regular la autorización, organización y administración del servicio de transporte público y privado en sus diversas modalidades;
 
-*REFORMADA, P.O. 27 DE ABRIL DE 2024*
+*Reformado P.O. 8519 “I” 27-abril-2024*
 
 II. Establecer lineamientos, instrumentos, objetivos, indicadores, metas, estrategias, estudios y políticas públicas sistemáticas, continuas y evaluables para cumplir con los fines de la Ley General y esta Ley;
 
@@ -576,21 +576,21 @@ L. Realizar los estudios técnicos necesarios para determinar el número de veh�
 
 LI. Aplicar periódicamente, en coordinación con la Secretaría de Salud y de acuerdo con su competencia, exámenes psicofísicos y médicos a los operadores de los vehículos de los servicios de transporte público de personas, bienes y mercancías;
 
-*REFORMADA, P.O. 27 DE ABRIL DE 2024*
+*Reformado P.O. 8519 “I” 27-abril-2024*
 
 LII. Otorgar permisos temporales a personas físicas y jurídicas colectivas, aún y cuando no sean concesionarias, para la prestación del servicio de transporte público, en casos de suspensión total o parcial del servicio por causas de caso fortuito, fuerza mayor o por necesidades de interés público;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 27 DE ABRIL DE 2024*
+*Reformado P.O. 8519 “I” 27-abril-2024*
 
 LIII. Integrar el Sistema Nacional de Movilidad y Seguridad Vial, de conformidad con lo establecido en la Ley General; y
 
-*ADICIONADA [N. DE E. REFORMADA], P.O. 27 DE ABRIL DE 2024*
+*Adicionado P.O. 8519 “I” 27-abril-2024*
 
 LIV. Las demás facultades y obligaciones que le concedan la Ley General, esta Ley, el Reglamento y demás normatividad jurídica aplicable.
 
-### Título SEGUNDO · SUJETOS ACTIVOS DE LA MOVILIDAD
+### TÍTULO SEGUNDO · SUJETOS ACTIVOS DE LA MOVILIDAD
 
-#### Capítulo I · Derechos y obligaciones
+#### CAPÍTULO I · Derechos y obligaciones
 
 ##### Sección Primera · Disposiciones generales
 
@@ -850,13 +850,13 @@ Cuando el servicio no se rija por rutas establecidas éste se podrá interrumpir
 
 ###### Artículo 34.
 
-Las alarmas de urgencia, seguridad y solicitud de auxilio colocados (sic) en paradas de vehículos de transporte público y centros de transferencia multimodal; extintores de incendio y los teléfonos instalados en los paraderos solo deberán ser operados por los operadores o usuarios en caso de emergencia.
+Las alarmas de urgencia, seguridad y solicitud de auxilio colocados en paradas de vehículos de transporte público y centros de transferencia multimodal; extintores de incendio y los teléfonos instalados en los paraderos solo deberán ser operados por los operadores o usuarios en caso de emergencia.
 
 ###### Artículo 35.
 
 Los niños menores de diez años sólo podrán hacer uso del transporte público de personas cuando vayan acompañados por alguna persona adulta que se responsabilice de su seguridad.
 
-#### Capítulo II · Obligaciones de los prestadores y choferes u operadores del servicio de transporte público
+#### CAPÍTULO II · Obligaciones de los prestadores y choferes u operadores del servicio de transporte público
 
 ###### Artículo 36.
 
@@ -966,9 +966,9 @@ XX. Cumplir con todos los requisitos y obligaciones que señale la presente Ley,
 
 En caso de no cumplir con estas disposiciones, los choferes u operadores se harán acreedores a la aplicación de las sanciones que se establecen en esta Ley y su Reglamento.
 
-### Título TERCERO · INFRAESTRUCTURA Y EQUIPAMIENTO VIAL
+### TÍTULO TERCERO · INFRAESTRUCTURA Y EQUIPAMIENTO VIAL
 
-#### Capítulo I · Disposiciones Preliminares
+#### CAPÍTULO I · Disposiciones Preliminares
 
 ###### Artículo 41.
 
@@ -996,7 +996,7 @@ La Secretaría, la Secretaría de Ordenamiento Territorial y Obras Públicas y l
 
 Con el fin de garantizar un funcionamiento óptimo de las vialidades para el tránsito peatonal y vehicular y homologar la nomenclatura y señalización vial en todas las áreas, la Secretaría, en coordinación con la Secretaría de Ordenamiento Territorial y Obras Púbicas y la Secretaría de Seguridad y Protección Ciudadana y de conformidad con lo que establezca el Reglamento, realizará, publicará y mantendrá actualizado el Manual de Diseño Vial del Estado de Tabasco, para su observancia general.
 
-#### Capítulo II · Movilidad urbana sostenible
+#### CAPÍTULO II · Movilidad urbana sostenible
 
 ###### Artículo 47.
 
@@ -1030,7 +1030,7 @@ X. El diseño de los mecanismos para mejorar la nomenclatura, señalización, in
 
 Las autoridades estatales y municipales, en materia de asentamiento y desarrollo urbano, conforme a la normatividad jurídica y programas aplicables, deberán prever que las autorizaciones de nuevos centros de población, colonias o fraccionamientos, condominios y desarrollos inmobiliarios especiales atiendan a la jerarquía de la movilidad, procurando la infraestructura, mobiliario y señalética adecuada para cumplir con los principios de esta Ley.
 
-#### Capítulo III · Ciclovías
+#### CAPÍTULO III · Ciclovías
 
 ###### Artículo 50.
 
@@ -1048,9 +1048,9 @@ Las autoridades estatales y municipales destinarán el espacio público necesari
 
 Las autoridades estatales y municipales, en el ámbito de su competencia, deberán dar mantenimiento periódico al sistema de ciclovías a efecto de incentivar el uso permanente de las mismas y evitar riesgos de accidentes. En el mismo orden de importancia, deberán garantizar y supervisar que la red de ciclovías cuente con la señalética que permita identificar los puntos de cruce, velocidades, sentido y demás características necesarias para un adecuado uso y respeto de la misma.
 
-### Título CUARTO · CONSEJO ESTATAL DE MOVILIDAD
+### TÍTULO CUARTO · CONSEJO ESTATAL DE MOVILIDAD
 
-#### Capítulo I · Disposiciones generales
+#### CAPÍTULO I · Disposiciones generales
 
 ###### Artículo 54.
 
@@ -1098,7 +1098,7 @@ XVI. Las demás que expresamente le fijen esta Ley y demás normatividad jurídi
 
 Para el mejor desempeño de sus atribuciones, el Consejo podrá integrar conjuntamente con los representantes de los prestadores de servicio y usuarios, grupos de apoyo para la evaluación del servicio de transporte público en general, o específicamente de alguna concesión o permiso, cuando se estime necesario.
 
-#### Capítulo II · Instrumentos de planeación
+#### CAPÍTULO II · Instrumentos de planeación
 
 ###### Artículo 56.
 
@@ -1160,7 +1160,7 @@ A fin de contribuir a la viabilidad presupuestal de las acciones en materia de m
 
 La operación y administración de este Fideicomiso estará a cargo de un Comité Técnico, cuya conformación se determinará en el contrato de fideicomiso y sus reglas de operación.
 
-#### Capítulo III · Vías de comunicación terrestre
+#### CAPÍTULO III · Vías de comunicación terrestre
 
 ###### Artículo 60.
 
@@ -1174,9 +1174,9 @@ I. Los servicios auxiliares, obras, construcciones y demás accesorios o conexos
 
 II. Los terrenos que sean necesarios para el derecho de vía y para el establecimiento de los servicios y obras a que se refiere la fracción anterior.
 
-###### Artículo 61 Bis.
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
-*ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2026*
+###### Artículo 61 Bis.
 
 Los accesos que se construyan dentro del derecho de vía se considerarán auxiliares a las vías de comunicación terrestre.
 
@@ -1186,9 +1186,9 @@ En los terrenos adyacentes a las vías de comunicación terrestre materia de est
 
 Para la utilización en cualquier forma de los derechos de vía en materia de movilidad y transporte en el Estado, se requiere contar con la autorización de la autoridad competente conforme a la Ley y demás normatividad jurídica aplicable.
 
-###### Artículo 62 Bis.
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
-*ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2026*
+###### Artículo 62 Bis.
 
 El derecho de vía y las instalaciones asentadas en él, cuando se trate de infraestructura vial estratégica, no estarán sujetas a servidumbre.
 
@@ -1196,9 +1196,9 @@ El derecho de vía y las instalaciones asentadas en él, cuando se trate de infr
 
 Los permisionarios de autotransporte federal cuando utilicen vías de jurisdicción estatal, deberán solicitar a la Secretaría los permisos para realizar ascenso y descenso de pasajeros, carga o descarga de materiales, servicio de arrastre o para establecer sitios, paradas o terminales, sin menoscabo de lo dispuesto por la normatividad federal. La Secretaría dispondrá la expedición de estos permisos, cuidando la no afectación de las concesiones o permisos estatales, en términos de lo dispuesto por el Reglamento de esta Ley.
 
-###### Artículo 63 Bis.
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
-*ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2026*
+###### Artículo 63 Bis.
 
 Los cruzamientos en la infraestructura vial estratégica sólo podrán efectuarse previo permiso de la SOTOP, con el auxilio de la JEC en el ámbito de su competencia.
 
@@ -1248,7 +1248,7 @@ b) Vías locales: aquellas destinadas a comunicar internamente a los fraccionami
 
 9\. Área de transferencias, que conectan con estacionamientos y lugares de resguardo para bicicletas, terminales urbanas, suburbanas y foráneas y otras estaciones.
 
-*ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2026*
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
 La SOTOP emitirá las disposiciones técnicas relacionadas con la infraestructura vial estratégica de jurisdicción estatal y demás que le resulten aplicables en términos de la presente Ley.
 
@@ -1258,7 +1258,7 @@ Los predios pertenecientes al dominio privado de la Federación, del Estado, de 
 
 Para hacer uso de las vías públicas a fin de efectuar la prestación de algunos de los servicios de transporte, se requiere de una concesión, o de un contrato de operación o permiso, otorgados en los términos de la presente Ley y su respectivo Reglamento, atendiendo siempre al orden público y al interés social, a fin de satisfacer la demanda de los usuarios y procurar un óptimo funcionamiento del servicio.
 
-#### Capítulo IV · Servicios auxiliares del transporte público
+#### CAPÍTULO IV · Servicios auxiliares del transporte público
 
 ###### Artículo 66.
 
@@ -1322,9 +1322,9 @@ VII. Las demás señaladas en otras disposiciones legales o reglamentarias.
 
 En la vía pública y en las bases de inicio y cierre de circuito, paradas, centrales, estaciones y terminales no podrá efectuarse ningún tipo de reparación de vehículos.
 
-### Título QUINTO · EL TRANSPORTE Y SUS MODALIDADES
+### TÍTULO QUINTO · EL TRANSPORTE Y SUS MODALIDADES
 
-#### Capítulo ÚNICO · Clasificación de los vehículos
+#### CAPÍTULO ÚNICO · Clasificación de los vehículos
 
 ###### Artículo 73.
 
@@ -1492,6 +1492,8 @@ El servicio de Taxi Plus o Radiotaxi es aquel que opera a través de un disposit
 
 Los prestadores de este servicio deben formar parte de una base, cuya autorización y administración corresponde a la Secretaría.
 
+Ascenso y descenso de pasajeros en el transporte público individual
+
 ###### Artículo 89.
 
 Los vehículos del transporte público individual de pasajeros podrán hacer paradas de ascenso y descenso en la vía pública, sin obstruir la misma y cuando no sea en algún lugar prohibido, observando en todo tiempo las disposiciones de tránsito y vialidad, así como las medidas de seguridad vial y movilidad pertinentes.
@@ -1570,7 +1572,7 @@ I. Servicio de carga en general;
 
 II. Servicio de carga de materiales para construcción a granel; y
 
-*REFORMADA, P.O. 16 DE MAYO DE 2026*
+*Reformado P.O. 8733 “B” 16-Mayo-2026*
 
 III. Servicio de grúas, remolques y depósitos vehiculares.
 
@@ -1598,37 +1600,35 @@ Los vehículos utilizados para este servicio deberán ser unidades tipo volteos 
 
 Las condiciones del servicio, de acuerdo al tipo de unidad, serán establecidas en el Reglamento respectivo.
 
+*Reformado P.O. 8733 “B” 16-Mayo-2026*
+
 ###### Artículo 102.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE MAYO DE 2026*
+El servicio público de grúas, remolques y depósitos vehicular, es aquel que tiene como finalidad trasladar vehículos impedidos física o legalmente para su autodesplazamiento, ya sea mediante remolque, arrastre, plataforma o elevación, sin sujetarse a itinerarios fijos ni horario, así como el depósito en el lugar correspondiente, sujeto a las tarifas previamente autorizadas por la Secretaría, en términos de lo dispuesto en el artículo 104 de esta Ley, previa opinión del Consejo Estatal de Movilidad.
 
-El servicio público de grúas, remolques y depósitos vehicular (sic), es aquel que tiene como finalidad trasladar vehículos impedidos física o legalmente para su autodesplazamiento, ya sea mediante remolque, arrastre, plataforma o elevación, sin sujetarse a itinerarios fijos ni horario, así como el depósito en el lugar correspondiente, sujeto a las tarifas previamente autorizadas por la Secretaría, en términos de lo dispuesto en el artículo 104 de esta Ley, previa opinión del Consejo Estatal de Movilidad.
-
-*REFORMADO, P.O. 16 DE MAYO DE 2026*
+*Reformado P.O. 8733 “B” 16-Mayo-2026*
 
 Las maniobras de salvamento, realizadas por personal y equipo especializado, que impliquen la recuperación de un vehículo que se encuentre fuera de la franja de pavimento de la vía de circulación, solo podrán generar cobros cuando dichos conceptos se encuentren expresamente previstos en las tarifas autorizadas, y deberán sujetarse estrictamente a las modalidades definidas en esta Ley, quedando prohibida su determinación discrecional por el prestador del servicio.
 
-*ADICIONADO, P.O. 16 DE MAYO DE 2026*
+*Reformado P.O. 8733 “B” 16-Mayo-2026*
 
 La calificación de una maniobra como salvamento deberá realizarse conforme a las definiciones previstas en esta Ley, quedando prohibida su determinación unilateral por parte del concesionario o permisionario.
 
-*[N. DE E. DEL ANÁLISIS A LA REFORMA PUBLICADA EN EL P.O. EL 16 DE MAYO DE 2026, SE ADVIERTE QUE EL CONTENIDO DE LOS ANTERIORES PÁRRAFOS TERCERO Y CUARTO FUERON FUSIONADOS.]*
-
-*REFORMADO, P.O. 16 DE MAYO DE 2026*
+*Reformado P.O. 8733 “B” 16-Mayo-2026*
 
 El servicio público de grúas, remolques y depósitos vehiculares solo podrá ser prestado por las personas físicas o jurídicas colectivas a quienes se haya otorgado la concesión o permiso correspondiente, cuando así sea solicitado por los particulares o por las autoridades competentes, utilizando los equipos determinados por la normatividad jurídica aplicable, sin que pueda condicionarse su prestación, el traslado o la entrega del vehículo al pago de conceptos distintos a los previstos en las tarifas autorizadas, en términos de los artículos 104 y 105 de esta Ley.
 
-*ADICIONADO, P.O. 16 DE MAYO DE 2026*
+*Adicionado P.O. 8733 “B” 16-Mayo-2026*
 
 Ningún concepto podrá cobrarse si no se encuentra expresamente previsto en las tarifas autorizadas, las cuales deberán interpretarse de manera restrictiva en favor de los usuarios del servicio.
 
-*ADICIONADO, P.O. 16 DE MAYO DE 2026*
+*Adicionado P.O. 8733 “B” 16-Mayo-2026*
 
 El cobro de conceptos no autorizados, la determinación discrecional de cargos o el condicionamiento de la prestación del servicio, del traslado o de la entrega del vehículo constituirán infracciones y serán sancionadas en términos de esta Ley, su Reglamento y demás disposiciones aplicables, sin perjuicio de la suspensión o revocación de la concesión o permiso en caso de reincidencia.
 
-###### Artículo 102 Bis.
+*Adicionado P.O. 8733 “B” 16-Mayo-2026*
 
-*ADICIONADO, P.O. 16 DE MAYO DE 2026*
+###### Artículo 102 Bis.
 
 Para la aplicación del artículo anterior, se entenderá por:
 
@@ -1654,9 +1654,9 @@ Tratándose del remolque y del arrastre, el cobro se realizará por kilometraje,
 
 Por cada evento únicamente podrán cobrarse los conceptos correspondientes a la modalidad de servicio efectivamente prestada, conforme a las tarifas autorizadas, quedando prohibida la duplicidad, acumulación indebida o aplicación de cargos adicionales no previstos expresamente en la normatividad aplicable.
 
-###### Artículo 103.
+*Reformado P.O. 8733 “B” 16-Mayo-2026*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE MAYO DE 2026*
+###### Artículo 103.
 
 Cuando exista más de un concesionario o permisionario del servicio público de grúas y remolque en un mismo Municipio y el servicio se preste a solicitud de las autoridades de tránsito municipal o de la Dirección General de la Policía Estatal de Caminos, los prestadores deberán sujetarse al rol de trabajo que mediante acuerdo establezca la Secretaría, el cual deberá ser actualizado y notificado al menos trimestralmente de manera electrónica a esas autoridades. El rol, deberá garantizar la igualdad de oportunidades, la prestación ininterrumpida, puntual y eficiente del servicio, tomando en consideración lo siguiente:
 
@@ -1664,15 +1664,15 @@ I. El número de prestadores de servicio que deban sujetarse al rol;
 
 II. Los informes que rindan las autoridades de tránsito estatal o municipal, correspondientes a la actuación de los prestadores;
 
-*REFORMADA, P.O. 16 DE MAYO DE 2026*
+*Reformado P.O. 8733 “B” 16-Mayo-2026*
 
 III. El historial de quejas que los usuarios interpongan ante la Secretaría;
 
-*REFORMADA, P.O. 16 DE MAYO DE 2026*
+*Reformado P.O. 8733 “B” 16-Mayo-2026*
 
 IV. El estado físico de los vehículos de cada uno de los prestadores de servicio; y
 
-*ADICIONADA, P.O. 16 DE MAYO DE 2026*
+*Adicionado P.O. 8733 “B” 16-Mayo-2026*
 
 V. Las demás que en su caso considere necesarias la Secretaría, para la debida prestación del servicio y que se establezcan en el acuerdo respectivo.
 
@@ -1680,9 +1680,9 @@ V. Las demás que en su caso considere necesarias la Secretaría, para la debida
 
 Los servicios que presten los concesionarios de esta modalidad, solo podrán cobrar las tarifas que para tal efecto autorice previamente la Secretaría en colaboración con el Consejo Estatal de Movilidad, misma que no podrá ser modificada a voluntad, ni por el usuario ni por el prestador de servicios, en caso de no observar la presente disposición, el concesionario será acreedor a las sanciones determinadas en la Ley, el Reglamento y demás normatividad jurídica aplicable.
 
-###### Artículo 105.
+*Reformado P.O. 8519 “J” 27-abril-2024*
 
-*REFORMADO, P.O. 27 DE ABRIL DE 2024*
+###### Artículo 105.
 
 Los concesionarios o permisionarios de este servicio deberán tener un depósito de vehículos autorizado por la Secretaría, que cuente con las características establecidas en el Reglamento y los lineamientos que al respecto se determinen y quienes solo podrán cobrar las tarifas autorizadas en los términos del artículo anterior.
 
@@ -1692,31 +1692,33 @@ Los concesionarios o permisionarios de este servicio serán responsables de los 
 
 Para el traslado de los vehículos a los depósitos, se estará a lo señalado en la Ley General de Tránsito y Vialidad del Estado de Tabasco y demás disposiciones aplicables.
 
-###### Artículo 105 Bis.
+*Reformado P.O. 8733 “B” 16-Mayo-2026*
 
-*REFORMADO, P.O. 16 DE MAYO DE 2026*
+*Adicionado P.O. 8519 “J” 27-abril-2024*
+
+###### Artículo 105 Bis.
 
 El Poder Ejecutivo del Estado y los Ayuntamientos que conforme a su ámbito de competencia y disposiciones legales, presten el servicio público de Tránsito y Vialidad, si las condiciones presupuestales lo permiten, podrán prestar el servicio de grúas, remolque y depósito vehicular a que se refiere esta sección, en cuyo caso, se estará a las tarifas que al efecto se establezcan en las disposiciones legales en los reglamentos respectivos, que en ningún caso, serán superiores a las establecidas por la Secretaría de Movilidad. En este caso, no se estará al rol a que se refiere el artículo 103.
 
-###### Artículo 105 Ter.
+*Adicionado P.O. 8733 “B” 16-Mayo-2026*
 
-*ADICIONADO, P.O. 16 DE MAYO DE 2026*
+###### Artículo 105 Ter.
 
 El cobro por concepto de depósito vehicular se realizará por día natural efectivamente transcurrido, expresado en Unidades de Medida y Actualización (UMA) vigente, conforme al tabulador autorizado por la Secretaría.
 
 No se considerará día completo el periodo inferior a doce horas contadas a partir del ingreso del vehículo al depósito vehicular.
 
-###### Artículo 105 Quáter.
+*Adicionado P.O. 8733 “B” 16-Mayo-2026*
 
-*ADICIONADO, P.O. 16 DE MAYO DE 2026*
+###### Artículo 105 Quáter.
 
 Las tarifas autorizadas para los servicios de grúas, remolques y depósito vehicular deberán ser publicadas en el Periódico Oficial del Gobierno del Estado, así como en la página de inicio de los portales de internet de la Secretaría de Movilidad, de la Secretaría de Seguridad y Protección Ciudadana y de los Ayuntamientos Municipales. De igual manera, en las páginas y los domicilios de los concesionarios respectivos. En todos los casos en la modalidad de fácil acceso para su expedita consulta a través de cualquier dispositivo electrónico.
 
 En ningún caso, la persona concesionaria o permisionaria podrá realizar cobros superiores a la tarifa autorizada o incrementar ésta, o retener unidades vehiculares, argumentando circunstancias de emergencia, fenómenos naturales, meteorológicos, acuerdo de voluntades, siniestros o cualquier otra causa. La violación a esta disposición dará lugar a la aplicación de las sanciones a que se refiere esta Ley y en caso de reincidencia a que se revoque la concesión o el permiso correspondiente.
 
-###### Artículo 105 Quinquies.
+*Adicionado P.O. 8733 “B” 16-Mayo-2026*
 
-*ADICIONADO, P.O. 16 DE MAYO DE 2026*
+###### Artículo 105 Quinquies.
 
 En caso de que la persona usuaria o interesada solicite el cálculo de lo que se le cobrará por el servicio o servicios prestados, la persona concesionaria o permisionaria está obligada a darle a conocer el monto actualizado y desglosado.
 
@@ -1724,21 +1726,21 @@ Cuando la persona usuaria tenga dudas o considere que las tarifas que se le est�
 
 En caso de negativa a cobrar las cantidades autorizadas y determinadas conforme al párrafo anterior, la persona concesionaria o permisionaria será sancionada en términos de esta Ley y su reglamento, y con la revocación de la concesión o permiso correspondiente, en caso de reincidencia. Sin perjuicio de ello, a solicitud de la parte interesada, a efectos de evitar que se sigan acumulando las cantidades a cobrar, la Secretaría ordenará que, con el auxilio de la Secretaría de Seguridad y Protección Ciudadana, el vehículo de que se trate sea retirado del depósito vehicular en que se encuentre para ser entregado al propietario o poseedor, quien deberá consignar previamente el pago correspondiente a las tarifas autorizadas ante la autoridad judicial respectiva.
 
-###### Artículo 105 Sexies.
+*Adicionado P.O. 8733 “B” 16-Mayo-2026*
 
-*ADICIONADO, P.O. 16 DE MAYO DE 2026*
+###### Artículo 105 Sexies.
 
 Las personas concesionarias o permisionarias de los servicios de grúas, remolques, arrastre, salvamento y depósitos vehiculares deben expedir el correspondiente comprobante fiscal por el cobro de los servicios que presten, el incumplimiento a esta disposición será sancionado en los términos que señalan las disposiciones aplicables.
 
-###### Artículo 105 Septies.
+*Adicionado P.O. 8733 “B” 16-Mayo-2026*
 
-*ADICIONADO, P.O. 16 DE MAYO DE 2026*
+###### Artículo 105 Septies.
 
 No procederá el pago de tarifa por el servicio de grúa, remolque, arrastre, salvamento o depósito vehicular, cuando derivado de los procedimientos instaurados ante la autoridad competente se determine que la causa que originó la prestación del servicio fue inexistente, ilegal o no constituyó falta administrativa o hecho ilícito alguno.
 
-###### Artículo 105 Octies.
+*Adicionado P.O. 8733 “B” 16-Mayo-2026*
 
-*ADICIONADO, P.O. 16 DE MAYO DE 2026*
+###### Artículo 105 Octies.
 
 Sin perjuicio de las sanciones previstas en la presente Ley y las demás disposiciones aplicables, las personas que se consideren afectadas podrán hacer del conocimiento del Congreso del Estado los hechos que estimen relevantes. Cuando del análisis se advierta la posible existencia de prácticas reiteradas, abusos sistemáticos o hechos de interés público, a través de sus órganos competentes y dentro del ámbito de sus atribuciones, el Congreso del Estado podrá realizar acciones de seguimiento, revisión, exhorto o vinculación institucional con las autoridades competentes.
 
@@ -1846,9 +1848,9 @@ Dada su naturaleza este debe prestarse en contenedores o espacios especializados
 
 El servicio especializado de traslado de valores es aquel utilizado para transportar dinero u otros elementos de valor monetario en vehículos automotores blindados, el cual estará también sujeto a lo previsto en la presente Ley, su Reglamento y demás normatividad jurídica aplicable.
 
-### Título SEXTO · SERVICIO DE TRANSPORTE PRIVADO Y SUS MODALIDADES
+### TÍTULO SEXTO · SERVICIO DE TRANSPORTE PRIVADO Y SUS MODALIDADES
 
-#### Capítulo ÚNICO · Disposiciones generales
+#### CAPÍTULO ÚNICO · Disposiciones generales
 
 ###### Artículo 121.
 
@@ -1938,9 +1940,9 @@ IX. Prestar el servicio de transporte privado sin contar con la concesión o el 
 
 X. Las demás que se señalen en esta Ley y su Reglamento.
 
-### Título SÉPTIMO · DISPOSICIONES COMUNES PARA LOS SERVICIOS DE TRANSPORTE
+### TÍTULO SÉPTIMO · DISPOSICIONES COMUNES PARA LOS SERVICIOS DE TRANSPORTE
 
-#### Capítulo I · Itinerarios, rutas, horarios y sistema tarifario
+#### CAPÍTULO I · Itinerarios, rutas, horarios y sistema tarifario
 
 ###### Artículo 127.
 
@@ -2048,7 +2050,7 @@ La Secretaría podrá expedir permisos de paso o autorizaciones complementarias 
 
 Este tipo de autorizaciones no confiere derecho alguno a los transportistas de otras entidades ni de autotransporte federal, ni implica la obligación o posibilidad de otorgarles concesiones o permisos en la jurisdicción del Estado.
 
-#### Capítulo II · Condiciones de los vehículos
+#### CAPÍTULO II · Condiciones de los vehículos
 
 ###### Artículo 147.
 
@@ -2120,9 +2122,9 @@ El Registro Público Estatal de Movilidad será público de conformidad con la L
 
 Será responsabilidad de los titulares de las concesiones, permisos, vehículos, choferes u operadores y empresas de redes de transporte que los registros respectivos a sus intereses se encuentren actualizados.
 
-### Título OCTAVO · CONCESIONES Y PERMISOS
+### TÍTULO OCTAVO · CONCESIONES Y PERMISOS
 
-#### Capítulo I · Disposiciones generales
+#### CAPÍTULO I · Disposiciones generales
 
 ###### Artículo 153.
 
@@ -2412,7 +2414,7 @@ Los permisos de transporte público y concesiones, así como las autorizaciones 
 
 La Secretaría, la Policía Estatal de Caminos, la Secretaría de Seguridad y Protección Ciudadana y los ayuntamientos, por conducto de los órganos y autoridades de tránsito y vialidad respectivos, en coordinación o por sí mismos, verificarán permanentemente la correcta operación de las concesiones y permisos de transporte público, el buen estado de los vehículos destinados a la prestación del servicio y los servicios auxiliares, debiendo instrumentar las medidas que resulten pertinentes en términos de la presente Ley, su Reglamento y demás normatividad jurídica aplicable.
 
-#### Capítulo II · Suspensión del servicio
+#### CAPÍTULO II · Suspensión del servicio
 
 ###### Artículo 178.
 
@@ -2422,7 +2424,7 @@ Los concesionarios y permisionarios sólo podrán suspender la prestación del s
 
 Los concesionarios y permisionarios están obligados a dar aviso oportuno y justificado a la Secretaría cuando suspendan parcial o totalmente el servicio por cualquier causa.
 
-#### Capítulo III · Terminación, cancelación y revocación de concesiones y permisos
+#### CAPÍTULO III · Terminación, cancelación y revocación de concesiones y permisos
 
 ###### Artículo 180.
 
@@ -2498,13 +2500,15 @@ Para la revocación de las concesiones o permisos de transporte público se reco
 
 La fijación de la indemnización considerará únicamente el valor de los vehículos autorizados para la prestación del servicio público, sin que proceda fijar o reconocer valor alguno a la concesión o permiso de transporte público.
 
-### Título OCTAVO BIS · CONCESIONES DE LA INFRAESTRUCTURA VIAL ESTRATÉGICA
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
-#### Capítulo I · Disposiciones Generales
+### TÍTULO OCTAVO BIS · CONCESIONES DE LA INFRAESTRUCTURA VIAL ESTRATÉGICA
+
+#### CAPÍTULO I · Disposiciones Generales
+
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
 ###### Artículo 183 Bis.
-
-*ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2026*
 
 La construcción, operación, explotación, conservación y mantenimiento de la infraestructura vial estratégica requiere concesión del Poder Ejecutivo a través de la SOTOP y se sujetarán a lo dispuesto en este Título, sus reglamentos y las condiciones de la concesión respectiva.
 
@@ -2514,9 +2518,9 @@ Para el ejercicio de las atribuciones reguladas en el presente Título, la SOTOP
 
 Para otorgar la concesión, la SOTOP incluirá en los requisitos del concurso público y en los títulos de concesión respectivos la obligación de cumplir con criterios de sustentabilidad ambiental, como el uso de materiales reciclados, el aprovechamiento de energías renovables y la adopción de medidas de mitigación e infraestructura verde que protejan el medio ambiente y el equilibrio ecológico.
 
-###### Artículo 183 Ter.
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
-*ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2026*
+###### Artículo 183 Ter.
 
 Para otorgar las concesiones la SOTOP se sujetará al concurso público en los términos siguientes:
 
@@ -2534,9 +2538,9 @@ VI. Emitir el fallo debidamente fundado y motivado con base en el análisis comp
 
 VII. Se declarará desierto el concurso y se expedirá una nueva convocatoria cuando ninguna propuesta cumpla con las bases o por caso fortuito o fuerza mayor.
 
-###### Artículo 183 Quáter.
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
-*ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2026*
+###### Artículo 183 Quáter.
 
 El título de concesión se otorgará por un plazo máximo inicial de hasta treinta años, prorrogable por un periodo equivalente al autorizado, a solicitud del concesionario, siempre que subsistan las causas de interés público que le dieron origen a la concesión y se cumplan los siguientes requisitos:
 
@@ -2548,9 +2552,9 @@ III. Acreditar retrasos sustanciales en la ejecución de la obra o el inicio de 
 
 La SOTOP contestará en definitiva la solicitud de prórroga a que se refiere el párrafo anterior, dentro de un plazo de sesenta días naturales contados a partir de la fecha de presentación de la misma, y establecerá las nuevas condiciones de la concesión, para lo cual deberá tomar en cuenta la inversión, los costos futuros de ampliación y mejoramiento y las demás proyecciones financieras y operativas que consideren la rentabilidad de la concesión.
 
-###### Artículo 183 Quinquies.
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
-*ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2026*
+###### Artículo 183 Quinquies.
 
 No podrán ejecutarse trabajos de construcción o reconstrucción en los caminos y puentes concesionados, sin la previa aprobación de un director responsable de obra o perito independiente, de los planos, memoria descriptiva y demás documentos relacionados con las obras que pretendan ejecutarse.
 
@@ -2562,11 +2566,13 @@ No podrá abrirse al uso público la infraestructura vial estratégica que se co
 
 Los concesionarios a que se refiere esta Ley están obligados a proteger a los usuarios de la infraestructura vial estratégica por los daños que puedan sufrir con motivo de su uso durante el trayecto de la misma.
 
-#### Capítulo II · De las Concesiones de la Infraestructura vial estratégica a la JEC o Entidades Paraestatales
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
+
+#### CAPÍTULO II · De las Concesiones de la Infraestructura vial estratégica a la JEC o Entidades Paraestatales
+
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
 ###### Artículo 183 Sexies.
-
-*ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2026*
 
 El Ejecutivo del Estado, por conducto de la SOTOP, cuando concurran circunstancias de utilidad o interés público, beneficio social o seguridad podrá otorgar concesiones a la JEC o a Entidades Paraestatales del Gobierno del Estado para construir, operar, explotar, conservar y mantener la infraestructura vial estratégica, sin que deban sujetarse al concurso público previsto en el artículo 183 Ter de la presente Ley.
 
@@ -2574,15 +2580,17 @@ La JEC o Entidades Paraestatales, previa aprobación de la SOTOP, podrán contra
 
 La JEC y las Entidades Paraestatales deberán cumplir con los criterios de sustentabilidad ambiental, como el uso de materiales reciclados, el aprovechamiento de energías renovables y la adopción de medidas de mitigación e infraestructura verde que protejan el medio ambiente y el equilibrio ecológico, observando las disposiciones normativas aplicables en materia de protección al medio ambiente y sustentabilidad. Asimismo, se sujetarán a las mismas obligaciones técnicas de construcción, operación, explotación, conservación y mantenimiento que esta Ley y el título de concesión respectivo imponen a los concesionarios.
 
-#### Capítulo III · De los requisitos, prórrogas y terminación de las Concesiones
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
+
+#### CAPÍTULO III · De los requisitos, prórrogas y terminación de las Concesiones
+
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
 ###### Artículo 183 Septies.
 
-*ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2026*
-
 Para otorgar los títulos de concesión o resolver sobre sus prórrogas, la SOTOP deberá considerar:
 
-I. La viabilidad económica y/o rentabilidad social; y
+I. La viabilidad económica y / o rentabilidad social; y
 
 II. La solvencia económica y capacidad técnica, financiera y administrativa del concesionario.
 
@@ -2590,9 +2598,9 @@ Se entenderá por viabilidad económica el resultado de comparar los ingresos mo
 
 Para tal efecto, emitirá fallo debidamente fundado y motivado con base en el análisis comparativo de las propuestas admitidas para el otorgamiento de la concesión o para resolver las solicitudes de prórroga, en su caso, con el auxilio de la JEC en el ámbito de su competencia.
 
-###### Artículo 183 Octies.
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
-*ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2026*
+###### Artículo 183 Octies.
 
 El título de concesión deberá contener, entre otros elementos:
 
@@ -2614,17 +2622,17 @@ VIII. Las contraprestaciones por cubrir al Gobierno del Estado; y
 
 IX. Las causas específicas de renovación, revocación y terminación.
 
-###### Artículo 183 Nonies.
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
-*ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2026*
+###### Artículo 183 Nonies.
 
 La SOTOP podrá autorizar dentro de un plazo de sesenta días naturales, contados a partir de la presentación de la solicitud, la cesión total de los derechos y obligaciones establecidos en las concesiones, siempre que éstos hubieren estado vigentes por un lapso no menor a tres años; que el cedente haya cumplido con todas sus obligaciones; y que el concesionario reúna los mismos requisitos que se tuvieron en cuenta para el otorgamiento de la concesión. Ante la falta de respuesta en el plazo será considerada en sentido negativo.
 
-La SOTOP podrá autorizar dentro de un plazo de sesenta días naturales contado a partir de la presentación de la solicitud, la cesión parcial de los derechos y obligaciones establecidos en las concesiones que resulten (sic) necesaria para el desarrollo de los proyectos, siempre que, el cedente haya cumplido con todas sus obligaciones.
+La SOTOP podrá autorizar dentro de un plazo de sesenta días naturales contado a partir de la presentación de la solicitud, la cesión parcial de los derechos y obligaciones establecidos en las concesiones que resulten necesaria para el desarrollo de los proyectos, siempre que, el cedente haya cumplido con todas sus obligaciones.
+
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
 ###### Artículo 183 Decies.
-
-*ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2026*
 
 Las concesiones de la infraestructura vial estratégica terminan por:
 
@@ -2640,9 +2648,9 @@ V. Liquidación o quiebra.
 
 Cumplido el plazo por el que fue otorgada la concesión y, en su caso, de la prórroga que se hubiere otorgado, la infraestructura vial estratégica con los derechos de vía y sus servicios auxiliares, pasarán al dominio del Estado, sin costo alguno y libre de todo gravamen.
 
-###### Artículo 183 Undecies.
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
-*ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2026*
+###### Artículo 183 Undecies.
 
 La SOTOP podrá revocar las concesiones por las siguientes causas:
 
@@ -2658,43 +2666,45 @@ V. Modificar sustancialmente la naturaleza de la infraestructura sin autorizaci�
 
 VI. Las previstas en el título de concesión.
 
-###### Artículo 183 Dúodecies.
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
-*ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2026*
+###### Artículo 183 Dúodecies.
 
 Es de utilidad pública la construcción, mantenimiento, conservación y explotación de la infraestructura vial estratégica. La SOTOP, por sí o a petición de los interesados, efectuará la compraventa o promoverá la expropiación de los terrenos, construcciones y bancos de material necesarios para tal fin. La compraventa o expropiación se llevará a cabo conforme a la legislación aplicable.
 
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
+
 ###### Artículo 183 Terdecies.
 
-*ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2026*
+Se requiere permiso previo de la SOTOP para la instalación de líneas de transmisión eléctrica, postes, cercas, ductos de transmisión de productos derivados del petróleo, así como cualquier otra obra subterránea, superficial o aérea en la infraestructura vial estratégica que puedan entorpecer su buen funcionamiento. Para tal efecto se auxiliará de la JEC en el ámbito de su competencia.
 
-Se requiere permiso previo de la SOTOP para la instalación de líneas de transmisión eléctrica, postes, cercas, duetos de transmisión de productos derivados del petróleo, así como cualquier otra obra subterránea, superficial o aérea en la infraestructura vial estratégica que puedan entorpecer su buen funcionamiento. Para tal efecto se auxiliará de la JEC en el ámbito de su competencia.
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
-#### Capítulo IV · De la interpretación y de la JEC
+#### CAPÍTULO IV · De la interpretación y de la JEC
+
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
 ###### Artículo 183 Quáterdecies.
 
-*ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2026*
-
 La interpretación para efectos administrativos de las materias relacionadas con la infraestructura vial estratégica previstas en esta Ley corresponde a la SOTOP.
 
-###### Artículo 183 Quindecies.
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
-*ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2026*
+###### Artículo 183 Quindecies.
 
 La SOTOP se auxiliará de la JEC para la instrumentación técnica, supervisión, evaluación y seguimiento a las concesiones reguladas en el presente Título, así como para integrar en la infraestructura vial estratégica los elementos de ingeniería de tránsito de dicha materia, de conformidad con las disposiciones aplicables.
 
 Tratándose de concesiones otorgadas a la JEC, la SOTOP designará al personal encargado de llevar a cabo la supervisión de dicha concesión.
 
-###### Artículo 183 Sedecies.
+*Adicionado P.O. 8769 “F” 19-Sep-2026*
 
-*ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2026*
+###### Artículo 183 Sedecies.
 
 La JEC ejecutará las acciones técnicas de seguimiento, evaluación y control de la infraestructura vial estratégica con base en indicadores de factibilidad económica, social y de cumplimiento estricto de las disposiciones aplicables en materias de impacto ambiental y mitigación de riesgos para la población.
 
-### Título NOVENO · SUPERVISIÓN Y VIGILANCIA
+### TÍTULO NOVENO · SUPERVISIÓN Y VIGILANCIA
 
-#### Capítulo I · Inspección, vigilancia y verificación del transporte público
+#### CAPÍTULO I · Inspección, vigilancia y verificación del transporte público
 
 ###### Artículo 184.
 
@@ -2756,7 +2766,7 @@ f) Se porte o exhiba publicidad en vehículos del servicio público de transport
 
 g) No se respeten, por causas atribuibles al concesionario o permisionario, las frecuencias y horarios autorizados por la Secretaría;
 
-h) No se cumpla (sic) las obligaciones de los concesionarios y permisionarios establecidos (sic) en el artículo 36 de esta Ley;
+h) No se cumpla las obligaciones de los concesionarios y permisionarios establecidos en el artículo 36 de esta Ley;
 
 i) Se incumpla con las condiciones de la operación del servicio de transporte público que determine la Secretaría de acuerdo a cada modalidad; y
 
@@ -2824,7 +2834,7 @@ Con el objeto de garantizar el desarrollo de las supervisiones, la Secretaría, 
 
 Recibida el acta de inspección por la autoridad ordenadora, la Secretaría requerirá al interesado, mediante notificación personal o por correo certificado con acuse de recibido, para que adopte de inmediato las medidas correctivas de urgente aplicación, fundando y motivando el requerimiento y para que dentro del plazo de cinco días hábiles, a partir del día siguiente de que se realice dicha notificación, manifieste por escrito lo que a su derecho convenga, en relación con lo asentado en el acta de inspección y ofrezca las pruebas de su intención.
 
-#### Capítulo II · Medidas de seguridad
+#### CAPÍTULO II · Medidas de seguridad
 
 ###### Artículo 191.
 
@@ -2888,9 +2898,9 @@ XIII. Cuando se imponga al conductor, chofer u operador como sanción, el arrest
 
 XIV. Por no cumplir el concesionario, permisionario o chofer u operador lo establecido en esta Ley, el Reglamento y demás disposiciones jurídicas aplicables.
 
-### Título DÉCIMO · Procedimiento sancionador
+### TÍTULO DÉCIMO · Procedimiento sancionador
 
-#### Capítulo I · Disposiciones generales
+#### CAPÍTULO I · Disposiciones generales
 
 ###### Artículo 194.
 
@@ -2926,49 +2936,49 @@ Todo prestador del servicio de transporte público y privado que cometa infracci
 
 En caso de no estar conforme el infractor con la sanción que le fue impuesta, podrá interponer los recursos establecidos en esta Ley.
 
-#### Capítulo II · Facultades de la Secretaría respecto a las sanciones de los choferes u operadores del servicio de transporte público
+#### CAPÍTULO II · Facultades de la Secretaría respecto a las sanciones de los choferes u operadores del servicio de transporte público
 
 ###### Artículo 198.
 
 La Secretaría está facultada para cancelar de forma definitiva los tarjetones de chofer por las siguientes causas:
 
-I. Cuando el chofer u operador sea sancionado por segunda vez en un plazo de doce meses por conducir un vehículo en estado de ebriedad;
+I.- Cuando el chofer u operador sea sancionado por segunda vez en un plazo de doce meses por conducir un vehículo en estado de ebriedad;
 
-II. Cuando el chofer u operador preste el servicio de transporte público bajo la influencia de estupefacientes, psicotrópicos u otras sustancias tóxicas;
+II.- Cuando el chofer u operador preste el servicio de transporte público bajo la influencia de estupefacientes, psicotrópicos u otras sustancias tóxicas;
 
-III. Cuando se compruebe que la información o documentación proporcionada para la expedición del tarjetón sea falsa o apócrifa, en cuyo caso se dará vista a la autoridad competente;
+III.- Cuando se compruebe que la información o documentación proporcionada para la expedición del tarjetón sea falsa o apócrifa, en cuyo caso se dará vista a la autoridad competente;
 
-IV. Cuando por motivo de su negligencia, impericia, falta de cuidado o irresponsabilidad, el chofer u operador cause lesiones que pongan en peligro la seguridad o la vida de los usuarios, peatones o terceros; y
+IV.- Cuando por motivo de su negligencia, impericia, falta de cuidado o irresponsabilidad, el chofer u operador cause lesiones que pongan en peligro la seguridad o la vida de los usuarios, peatones o terceros; y
 
-V. Cuando sea sancionado en más de dos ocasiones por violaciones a la presente Ley, su Reglamento y demás disposiciones jurídicas aplicables.
+V.- Cuando sea sancionado en más de dos ocasiones por violaciones a la presente Ley, su Reglamento y demás disposiciones jurídicas aplicables.
 
 ###### Artículo 199.
 
 A ninguna persona se le reexpedirá un tarjetón de chofer para conducir, cuando se encuentre en los siguientes casos:
 
-I. Su licencia para conducir no esté vigente;
+I.- Su licencia para conducir no esté vigente;
 
-II. La autoridad compruebe que el solicitante ha sido calificado de incapacidad mental o física, que le impida conducir vehículos y no compruebe mediante certificado médico haberse rehabilitado;
+II.- La autoridad compruebe que el solicitante ha sido calificado de incapacidad mental o física, que le impida conducir vehículos y no compruebe mediante certificado médico haberse rehabilitado;
 
-III. La documentación exhibida sea falsa o proporcione informes falsos en la solicitud correspondiente;
+III.- La documentación exhibida sea falsa o proporcione informes falsos en la solicitud correspondiente;
 
-IV. Le haya sido cancelado un permiso o concesión por causas imputables a su persona;
+IV.- Le haya sido cancelado un permiso o concesión por causas imputables a su persona;
 
-V. Así lo ordene la autoridad judicial o administrativa; y
+V.- Así lo ordene la autoridad judicial o administrativa; y
 
-VI. No acredite los exámenes médicos que para tal efecto requiera la Secretaría, o su prueba de dopaje haya resultado positiva.
+VI.- No acredite los exámenes médicos que para tal efecto requiera la Secretaría, o su prueba de dopaje haya resultado positiva.
 
 A ninguna persona que porte una licencia para conducir expedida en el extranjero se le permitirá conducir los vehículos de transporte de personas o de carga regulados en esta Ley.
 
-#### Capítulo III · De los recursos
+#### CAPÍTULO III · De los recursos
 
 ###### Artículo 200.
 
 Contra los actos y resoluciones administrativas dictadas por la Secretaría, así como por las autoridades reconocidas por esta Ley, se podrán interponer los recursos siguientes:
 
-I. De revocación; y
+I.- De revocación; y
 
-II. De revisión.
+II.- De revisión.
 
 ###### Artículo 201.
 
@@ -2996,9 +3006,9 @@ La resolución que se dicte en los recursos de revocación y revisión se notifi
 
 Contra la resolución que se dicte en el recurso de revisión no procederá otro recurso.
 
-### Título DÉCIMO PRIMERO · MÉTODOS DE SOLUCIÓN DE CONTROVERSIAS
+### TÍTULO DÉCIMO PRIMERO · MÉTODOS DE SOLUCIÓN DE CONTROVERSIAS
 
-#### Capítulo ÚNICO · Negociación, mediación y conciliación
+#### CAPÍTULO ÚNICO · Negociación, mediación y conciliación
 
 ###### Artículo 207.
 
@@ -3006,15 +3016,15 @@ Al reconocer el derecho que tiene la población del estado de Tabasco a resolver
 
 Los métodos alternativos de solución de controversias podrán aplicarse en los casos de:
 
-I. Conflictos entre los concesionarios o permisionarios y los choferes u operadores y usuarios del transporte público, en cualquiera de sus modalidades, peatones y ciclistas;
+I.- Conflictos entre los concesionarios o permisionarios y los choferes u operadores y usuarios del transporte público, en cualquiera de sus modalidades, peatones y ciclistas;
 
-II. Conflictos entre los concesionarios o permisionarios y los usuarios;
+II.- Conflictos entre los concesionarios o permisionarios y los usuarios;
 
-III. Conflictos entre los usuarios de algún medio de transporte, privado o particular y la Secretaría;
+III.- Conflictos entre los usuarios de algún medio de transporte, privado o particular y la Secretaría;
 
-IV. Conflictos entre los concesionarios o permisionarios y la Secretaría; y
+IV.- Conflictos entre los concesionarios o permisionarios y la Secretaría; y
 
-V. Cualquier otro conflicto que se derive de la prestación del servicio de transporte público.
+V.- Cualquier otro conflicto que se derive de la prestación del servicio de transporte público.
 
 Las excepciones para la aplicación de los métodos alternativos de solución de controversias se indican en el artículo 220 de la presente Ley.
 
@@ -3026,43 +3036,43 @@ Los métodos alternativos de solución de controversias que se aplicarán en los
 
 Para efectos de este capítulo de la Ley se entenderá por:
 
-I. Acuerdo: al acuerdo reparatorio celebrado entre los intervinientes que pone fin a la controversia total o parcialmente;
+I.- Acuerdo: al acuerdo reparatorio celebrado entre los intervinientes que pone fin a la controversia total o parcialmente;
 
-II. Conciliación: al mecanismo voluntario mediante el cual los intervinientes, en libre ejercicio de su autonomía, proponen opciones de solución a la controversia en que se encuentran involucrados.
+II.- Conciliación: al mecanismo voluntario mediante el cual los intervinientes, en libre ejercicio de su autonomía, proponen opciones de solución a la controversia en que se encuentran involucrados.
 
 Además de propiciar la comunicación entre los intervinientes, el facilitador podrá, sobre la base de criterios objetivos, presentar alternativas de solución diversas;
 
-III. Facilitador: al profesional certificado cuya función es facilitar la participación de los intervinientes en los medios alternativos de solución de controversias;
+III.- Facilitador: al profesional certificado cuya función es facilitar la participación de los intervinientes en los medios alternativos de solución de controversias;
 
-IV. Intervinientes: a las personas que participan en los medios alternativos de solución de controversias, en calidad de solicitante o de requerido, para resolver las controversias en materia de movilidad y tránsito;
+IV.- Intervinientes: a las personas que participan en los medios alternativos de solución de controversias, en calidad de solicitante o de requerido, para resolver las controversias en materia de movilidad y tránsito;
 
-V. Mediación: al mecanismo voluntario mediante el cual los intervinientes, en libre ejercicio de su autonomía, buscan, construyen y proponen opciones de solución a la controversia, con el fin de alcanzar la solución de ésta. El facilitador durante la mediación propicia la comunicación y el entendimiento mutuo entre los intervinientes; y
+V.- Mediación: al mecanismo voluntario mediante el cual los intervinientes, en libre ejercicio de su autonomía, buscan, construyen y proponen opciones de solución a la controversia, con el fin de alcanzar la solución de ésta. El facilitador durante la mediación propicia la comunicación y el entendimiento mutuo entre los intervinientes; y
 
-VI. Negociación: procedimiento mediante el cual las partes buscan obtener una solución a su controversia entre ellas, requiriendo o no la ayuda de un facilitador.
+VI.- Negociación: procedimiento mediante el cual las partes buscan obtener una solución a su controversia entre ellas, requiriendo o no la ayuda de un facilitador.
 
 ###### Artículo 210.
 
 Serán principios rectores de los métodos alternativos de solución de controversias:
 
-I. Voluntariedad: consiste en que la participación de los intervinientes deberá ser por propia decisión, libre de toda coacción y no por obligación;
+I.- Voluntariedad: consiste en que la participación de los intervinientes deberá ser por propia decisión, libre de toda coacción y no por obligación;
 
-II. Confidencialidad: obliga a que la información tratada no deberá ser divulgada y no podrá ser utilizada en perjuicio de los intervinientes dentro de algún proceso penal, salvo que se trate de un delito que se esté cometiendo o sea inminente su consumación y por el cual peligre la integridad física o la vida de una persona, en cuyo caso, el facilitador lo comunicará al ministerio público correspondiente, para los efectos conducentes;
+II.- Confidencialidad: obliga a que la información tratada no deberá ser divulgada y no podrá ser utilizada en perjuicio de los intervinientes dentro de algún proceso penal, salvo que se trate de un delito que se esté cometiendo o sea inminente su consumación y por el cual peligre la integridad física o la vida de una persona, en cuyo caso, el facilitador lo comunicará al ministerio público correspondiente, para los efectos conducentes;
 
-III. Imparcialidad: hace alusión a que los medios alternativos de solución de controversias deberán ser conducidos con objetividad, evitando la emisión de juicios, opiniones, prejuicios, favoritismos, inclinaciones o preferencias que concedan u otorguen ventajas a alguno de los intervinientes;
+III.- Imparcialidad: hace alusión a que los medios alternativos de solución de controversias deberán ser conducidos con objetividad, evitando la emisión de juicios, opiniones, prejuicios, favoritismos, inclinaciones o preferencias que concedan u otorguen ventajas a alguno de los intervinientes;
 
-IV. Equidad: consiste en que los medios alternativos de solución de controversias propiciarán condiciones de equilibrio entre los intervinientes;
+IV.- Equidad: consiste en que los medios alternativos de solución de controversias propiciarán condiciones de equilibrio entre los intervinientes;
 
-V. Legalidad: hace referencia a que solo pueden ser objeto de los medios alternativos de solución de controversias las derivadas de los derechos que se encuentren dentro de la libre disposición de las personas y que las soluciones sean conforme a derecho;
+V.- Legalidad: hace referencia a que solo pueden ser objeto de los medios alternativos de solución de controversias las derivadas de los derechos que se encuentren dentro de la libre disposición de las personas y que las soluciones sean conforme a derecho;
 
-VI. Honestidad: se refiere a que los intervinientes y el facilitador deberán conducir su participación durante el mecanismo alternativo con apego a la verdad;
+VI.- Honestidad: se refiere a que los intervinientes y el facilitador deberán conducir su participación durante el mecanismo alternativo con apego a la verdad;
 
-VII. Flexibilidad: consiste en que los medios alternativos de solución de controversias carezcan de forma estricta, a fin de responder a las necesidades de las partes interesadas en su aplicación, y que puedan acordar en su caso y conforme a la Ley en la materia, las reglas de tales medios;
+VII.- Flexibilidad: consiste en que los medios alternativos de solución de controversias carezcan de forma estricta, a fin de responder a las necesidades de las partes interesadas en su aplicación, y que puedan acordar en su caso y conforme a la Ley en la materia, las reglas de tales medios;
 
-VIII. Consentimiento informado: consiste en la comprensión de las partes sobre los medios alternativos de solución de controversias, las características de la mediación y la conciliación, la importancia de los principios, los compromisos inherentes a su participación y el alcance de los acuerdos;
+VIII.- Consentimiento informado: consiste en la comprensión de las partes sobre los medios alternativos de solución de controversias, las características de la mediación y la conciliación, la importancia de los principios, los compromisos inherentes a su participación y el alcance de los acuerdos;
 
-IX. Intervención mínima: es el deber del facilitador de realizar las actividades estrictamente indispensables para que las partes avancen y, en su caso, logren la solución de las controversias; y
+VII.- Intervención mínima: es el deber del facilitador de realizar las actividades estrictamente indispensables para que las partes avancen y, en su caso, logren la solución de las controversias; y
 
-X. Gratuidad: Se refiere a que el acceso a los medios alternativas (sic) de solución de controversias será gratuito.
+VIII.- Gratuidad: Se refiere a que el acceso a los medios alternativas de solución de controversias será gratuito.
 
 ###### Artículo 211.
 
@@ -3076,35 +3086,35 @@ La negociación, mediación y conciliación deberán sustanciarse dentro de un p
 
 Los intervinientes en los métodos alternativos de solución de controversias tendrán los derechos siguientes:
 
-I. Recibir la información necesaria en relación con los métodos alternativos de solución de controversias y sus alcances;
+I.- Recibir la información necesaria en relación con los métodos alternativos de solución de controversias y sus alcances;
 
-II. Solicitar al titular de la Secretaría la sustitución del facilitador cuando exista conflicto de intereses o alguna otra causa justificada que obstaculice el normal desarrollo de la mediación o la conciliación;
+II.- Solicitar al titular de la Secretaría la sustitución del facilitador cuando exista conflicto de intereses o alguna otra causa justificada que obstaculice el normal desarrollo de la mediación o la conciliación;
 
-III. Recibir un servicio acorde con los principios y derechos previstos en la normatividad jurídica aplicable;
+III.- Recibir un servicio acorde con los principios y derechos previstos en la normatividad jurídica aplicable;
 
-IV. No ser objeto de presiones, intimidación, ventaja o coacción para someterse a un medio alternativo de solución de controversias;
+IV- No ser objeto de presiones, intimidación, ventaja o coacción para someterse a un medio alternativo de solución de controversias;
 
-V. Expresar libremente sus necesidades y pretensiones en el desarrollo de los métodos alternativos de solución de controversias sin más límite que el derecho de terceros;
+V.- Expresar libremente sus necesidades y pretensiones en el desarrollo de los métodos alternativos de solución de controversias sin más límite que el derecho de terceros;
 
-VI. Dar por concluida su participación en la mediación o conciliación en cualquier momento, cuando consideren que así conviene a sus intereses, siempre y cuando no hayan suscrito un acuerdo;
+VI.- Dar por concluida su participación en la mediación o conciliación en cualquier momento, cuando consideren que así conviene a sus intereses, siempre y cuando no hayan suscrito un acuerdo;
 
-VII. Intervenir personalmente en todas las sesiones de la mediación o la conciliación; y
+VII.- Intervenir personalmente en todas las sesiones de la mediación o la conciliación; y
 
-VIII. Los demás previstos en la Ley de Acceso a la Justicia Alternativa para el Estado de Tabasco.
+VIII.- Los demás previstos en la Ley de Acceso a la Justicia Alternativa para el Estado de Tabasco.
 
 ###### Artículo 214.
 
 Son obligaciones de los intervinientes:
 
-I. Acatar los principios y reglas que disciplinan los métodos alternativos de solución de conflictos;
+I.- Acatar los principios y reglas que disciplinan los métodos alternativos de solución de conflictos;
 
-II. Conducirse con respeto y observar buen comportamiento durante las sesiones de mediación o conciliación;
+II.- Conducirse con respeto y observar buen comportamiento durante las sesiones de mediación o conciliación;
 
-III. Cumplir con los acuerdos a que se lleguen como resultado de la aplicación de una mediación o conciliación;
+III.- Cumplir con los acuerdos a que se lleguen como resultado de la aplicación de una mediación o conciliación;
 
-IV. Asistir a cada una de las sesiones personalmente o por conducto de su representante o apoderado legal, en su caso; y
+IV.- Asistir a cada una de las sesiones personalmente o por conducto de su representante o apoderado legal, en su caso; y
 
-V. Las demás que contemplen la presente Ley de Acceso a la Justicia Alternativa para el Estado de Tabasco y otras disposiciones jurídicas aplicables.
+V.- Las demás que contemplen la presente Ley de Acceso a la Justicia Alternativa para el Estado de Tabasco y otras disposiciones jurídicas aplicables.
 
 ###### Artículo 215.
 
@@ -3128,11 +3138,11 @@ Las funciones de la Unidad de Métodos de Solución de Controversias serán las 
 
 I. Recibir, según sea el caso, las solicitudes o propuestas efectuadas por los solicitantes para la aplicación de alguno de los métodos alternativos de solución de controversias, regulados en esta Ley;
 
-II. Revisar que las solicitudes cuenten con los requisitos de procedencia estipulados en el Reglamento;
+II.- Revisar que las solicitudes cuenten con los requisitos de procedencia estipulados en el Reglamento;
 
-III. Requerir la información que estime pertinente para el análisis de la solicitud o la propuesta formulada; y en su caso, la intervención de quien se considere necesario para la solución de la controversia;
+III.- Requerir la información que estime pertinente para el análisis de la solicitud o la propuesta formulada; y en su caso, la intervención de quien se considere necesario para la solución de la controversia;
 
-IV. Elaborar y remitir a la Secretaría un dictamen técnico jurídico, en el menor plazo posible y, siempre y cuando, contenga como mínimo lo siguiente:
+IV.- Elaborar y remitir a la Secretaría un dictamen técnico jurídico, en el menor plazo posible y, siempre y cuando, contenga como mínimo lo siguiente:
 
 a) Los antecedentes del procedimiento o juicio, señalando los hechos que motivaron el conflicto, los datos del expediente interno o de la instancia administrativa o jurisdiccional ante la cual se entabló el mismo, así como el estado en que se encuentre y las actuaciones jurídicas o instancias pendientes de desahogar hasta la emisión de la resolución o sentencia correspondiente;
 
@@ -3148,13 +3158,13 @@ f) La fecha límite para iniciar el método alternativo de solución de controve
 
 g) La firma del titular de la Unidad de Métodos de Solución de Controversias.
 
-V. Realizar las notificaciones que se requieran en los términos previstos en la normatividad jurídica respectiva;
+V.- Realizar las notificaciones que se requieran en los términos previstos en la normatividad jurídica respectiva;
 
-VI. Supervisar la aplicación de los métodos alternativos de solución de controversias;
+VI.- Supervisar la aplicación de los métodos alternativos de solución de controversias;
 
-VII. Consultar la existencia de algún juicio o procedimiento, con la finalidad de que en un plazo no mayor de cinco días, identifique y clasifique los asuntos en los que sea factible llevar a cabo el respectivo método alternativo de solución de controversias, por considerar que pueda generar ahorros y evitar costas por litigio o cualquier tipo de procedimiento; y
+VII.- Consultar la existencia de algún juicio o procedimiento, con la finalidad de que en un plazo no mayor de cinco días, identifique y clasifique los asuntos en los que sea factible llevar a cabo el respectivo método alternativo de solución de controversias, por considerar que pueda generar ahorros y evitar costas por litigio o cualquier tipo de procedimiento; y
 
-VIII. Alentar a los intervinientes a tratar de encontrar una posición común para la suscripción del convenio.
+VIII.- Alentar a los intervinientes a tratar de encontrar una posición común para la suscripción del convenio.
 
 ###### Artículo 218.
 
@@ -3168,23 +3178,23 @@ Las sesiones y los registros documentales de la negociación, mediación y conci
 
 No procederán los métodos alternativos de solución de controversias cuando:
 
-I. Se afecten los programas o metas de la Secretaría;
+I.- Se afecten los programas o metas de la Secretaría;
 
-II. Se atente contra el orden público e interés social;
+II.- Se atente contra el orden público e interés social;
 
-III. Las leyes de la materia no establezcan la facultad para convenir como un medio alternativo de solución de controversias;
+III.- Las leyes de la materia no establezcan la facultad para convenir como un medio alternativo de solución de controversias;
 
-IV. Tengan por objeto llevar a cabo un acuerdo conclusivo en materia fiscal;
+IV.- Tengan por objeto llevar a cabo un acuerdo conclusivo en materia fiscal;
 
-V. Se puedan afectar derechos de terceros;
+V.- Se puedan afectar derechos de terceros;
 
-VI. La controversia verse sobre la ejecución de una sanción impuesta por resolución que implique una responsabilidad para los servidores públicos; y
+VI.- La controversia verse sobre la ejecución de una sanción impuesta por resolución que implique una responsabilidad para los servidores públicos; y
 
-VII. Se controvierta la constitucionalidad de alguna Ley o, en su caso, de algún acto de autoridad por ser directamente violatorio de la Constitución Política de los Estados Unidos Mexicanos o de un Tratado Internacional en materia de Derechos Humanos.
+VII.- Se controvierta la constitucionalidad de alguna Ley o, en su caso, de algún acto de autoridad por ser directamente violatorio de la Constitución Política de los Estados Unidos Mexicanos o de un Tratado Internacional en materia de Derechos Humanos.
 
 ###### Artículo 221.
 
-Los métodos alternativos de solución de controversias se tendrán por concluido (sic) de manera anticipada en los casos siguientes:
+Los métodos alternativos de solución de controversias se tendrán por concluido de manera anticipada en los casos siguientes:
 
 I. Por voluntad de alguno de los intervinientes;
 
@@ -3198,9 +3208,9 @@ V. Por incumplimiento del acuerdo entre los intervinientes; y
 
 VI. En los demás casos en que proceda dar por concluido la mediación o la conciliación de conformidad con las Leyes aplicables en la materia.
 
-### Título DÉCIMO SEGUNDO · INSTITUTO DE INVESTIGACIÓN Y CAPACITACIÓN EN MATERIA DE MOVILIDAD Y TRÁNSITO DEL ESTADO DE TABASCO
+### TÍTULO DÉCIMO SEGUNDO · INSTITUTO DE INVESTIGACIÓN Y CAPACITACIÓN EN MATERIA DE MOVILIDAD Y TRÁNSITO DEL ESTADO DE TABASCO
 
-#### Capítulo ÚNICO · Del Instituto
+#### CAPÍTULO ÚNICO · Del Instituto
 
 ###### Artículo 222.
 
@@ -3212,11 +3222,11 @@ El Instituto de Investigación y Capacitación en Materia de Movilidad y Tránsi
 
 ###### Artículo 224.
 
-El Instituto de Investigación y Capacitación en Materia de Movilidad y Tránsito del Estado de Tabasco, tendrá´ por objeto el diseño y ejecución de programas de investigación y capacitación para quienes participan en las diferentes modalidades de transporte y para la sociedad en general, conforme a lo siguiente:
+El Instituto de Investigación y Capacitación en Materia de Movilidad y Tránsito del Estado de Tabasco, tendrá por objeto el diseño y ejecución de programas de investigación y capacitación para quienes participan en las diferentes modalidades de transporte y para la sociedad en general, conforme a lo siguiente:
 
-I. Capacitaciones en materia de cultura de movilidad, cultura y seguridad vial, igualdad estructural de género, inclusión de personas con discapacidad o de movilidad limitada, comunidades indígenas, grupos en situación de vulnerabilidad, desarrollo social, derechos humanos, cultura de paz y transporte público sustentable, sostenible, entre otros; y
+I.- Capacitaciones en materia de cultura de movilidad, cultura y seguridad vial, igualdad estructural de género, inclusión de personas con discapacidad o de movilidad limitada, comunidades indígenas, grupos en situación de vulnerabilidad, desarrollo social, derechos humanos, cultura de paz y transporte público sustentable, sostenible, entre otros; y
 
-II. Lo demás que se establezca en el decreto de creación correspondiente.
+II.- Lo demás que se establezca en el decreto de creación correspondiente.
 
 ###### Artículo 225.
 
@@ -3224,27 +3234,17 @@ Las funciones y lineamientos de operatividad del Instituto de Investigación y C
 
 ## TRANSITORIOS
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+SEGUNDO.- Se abroga la Ley de Transportes para el Estado de Tabasco expedida mediante el Decreto 122 de fecha 25 de octubre de 2014, publicada en el Suplemento 7527 del Periódico Oficial del Estado de Tabasco número 2928. Asimismo, se derogan todos aquellos ordenamientos jurídicos que contengan disposiciones que se opongan a lo dispuesto en el presente Decreto.
 
-**Transitorio SEGUNDO.**
-
-Se abroga la Ley de Transportes para el Estado de Tabasco expedida mediante el Decreto 122 de fecha 25 de octubre de 2014, publicada en el Suplemento 7527 del Periódico Oficial del Estado de Tabasco número 2928. Asimismo, se derogan todos aquellos ordenamientos jurídicos que contengan disposiciones que se opongan a lo dispuesto en el presente Decreto.
-
-**Transitorio TERCERO.**
-
-El Ejecutivo del Estado deberá expedir el Reglamento en un plazo no mayor a 180 días hábiles posteriores a la entrada en vigor del presente Decreto.
+TERCERO.- El Ejecutivo del Estado deberá expedir el Reglamento en un plazo no mayor a 180 días hábiles posteriores a la entrada en vigor del presente Decreto.
 
 En tanto se publique el Reglamento, se continuará observando y aplicando el Reglamento de la Ley de Transportes para el Estado de Tabasco, en lo que no se oponga a este ordenamiento.
 
-**Transitorio CUARTO.**
+CUARTO.- Los procedimientos y recursos que se encuentren en trámite a la entrada en vigor de esta Ley se substanciarán y resolverán con arreglo a la Ley que se abroga.
 
-Los procedimientos y recursos que se encuentren en trámite a la entrada en vigor de esta Ley se substanciarán y resolverán con arreglo a la Ley que se abroga.
-
-**Transitorio QUINTO.**
-
-Las personas físicas o jurídicas colectivas que actualmente se encuentren detentando u operando un permiso de transporte público vigente por parte de la Secretaría, dentro de los 365 días posteriores de la entrada en vigor del presente Decreto, deberán:
+QUINTO.- Las personas físicas o jurídicas colectivas que actualmente se encuentren detentando u operando un permiso de transporte público vigente por parte de la Secretaría, dentro de los 365 días posteriores de la entrada en vigor del presente Decreto, deberán:
 
 I. Solicitar la prórroga de dicho permiso de transporte público, cumpliendo con lo señalado en el artículo 162, primer párrafo, fracciones II a VIII, de la presente Ley; o
 
@@ -3252,168 +3252,94 @@ II. Solicitar la sustitución de su permiso de transporte público por una conce
 
 En el caso que los permisionarios no soliciten la prórroga o sustitución de su permiso, dentro del plazo señalado en el párrafo primero de este artículo, éste se considerará anulado.
 
-**Transitorio SEXTO.**
+SEXTO.- Las concesiones que se hubieren expedido con antelación a la entrada en vigor de este Decreto y se encuentren vigentes, continuarán en las mismas condiciones hasta la conclusión del plazo fijado para su vigencia. Los concesionarios podrán, con 6 meses de anterioridad al vencimiento de su concesión, solicitar la prórroga de la misma en los términos del artículo 162 del presente Decreto.
 
-Las concesiones que se hubieren expedido con antelación a la entrada en vigor de este Decreto y se encuentren vigentes, continuarán en las mismas condiciones hasta la conclusión del plazo fijado para su vigencia. Los concesionarios podrán, con 6 meses de anterioridad al vencimiento de su concesión, solicitar la prórroga de la misma en los términos del artículo 162 del presente Decreto.
+SÉPTIMO.- Los titulares de concesiones y permisos de transporte público que se hubieren expedido con antelación a la entrada en vigor de este Decreto, y se encuentren vigentes, tendrán un año a partir de la entrada en vigor del presente Decreto para sustituir los vehículos autorizados para prestar el servicio de transporte público por los que cumplan los plazos de antigüedad y operación establecidos en el artículo 83 del presente Decreto.
 
-**Transitorio SÉPTIMO.**
+OCTAVO.- La prestación del servicio de transporte público individual de pasajeros en su modalidad compartido, en la zona urbana del Estado dejará de tener vigencia a partir del 1 de enero de 2021, esto con la finalidad de garantizar de manera eficiente el derecho humano a la movilidad de los usuarios.
 
-Los titulares de concesiones y permisos de transporte público que se hubieren expedido con antelación a la entrada en vigor de este Decreto, y se encuentren vigentes, tendrán un año a partir de la entrada en vigor del presente Decreto para sustituir los vehículos autorizados para prestar el servicio de transporte público por los que cumplan los plazos de antigüedad y operación establecidos en el artículo 83 del presente Decreto.
+NOVENO.- La Secretaría de Movilidad en colaboración con otras dependencias de la administración pública estatal, así como con los concesionarios o permisionarios del servicio de transporte público, impulsará y sentará las bases jurídicas y administrativas para la implementación de un sistema de transporte multimodal, moderno e integral, que permita una movilidad efectiva, segura, igualitaria, eficiente y sostenible de personas, bienes y mercancías.
 
-**Transitorio OCTAVO.**
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA CIUDAD DE VILLAHERMOSA, CAPITAL DEL ESTADO DE TABASCO, A LOS VEINTISÉIS DÍAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL DIECINUEVE.
 
-La prestación del servicio de transporte público individual de pasajeros en su modalidad compartido, en la zona urbana del Estado dejará de tener vigencia a partir del 1 de enero de 2021, esto con la finalidad de garantizar de manera eficiente el derecho humano a la movilidad de los usuarios.
+Decreto 238 P.O. 8519 “I” 27 de abril de 2024
 
-**Transitorio NOVENO.**
+**TRANSITORIOS**
 
-La Secretaría de Movilidad en colaboración con otras dependencias de la administración pública estatal, así como con los concesionarios o permisionarios del servicio de transporte público, impulsará y sentará las bases jurídicas y administrativas para la implementación de un sistema de transporte multimodal, moderno e integral, que permita una movilidad efectiva, segura, igualitaria, eficiente y sostenible de personas, bienes y mercancías.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Tabasco.
 
-DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA CIUDAD DE VILLAHERMOSA, CAPITAL DEL ESTADO DE TABASCO, A LOS VEINTISÉIS DÍAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL DIECINUEVE. DIP. RAFAEL ELÍAS SÁNCHEZ CABRALES, PRESIDENTE; DIP. MARÍA ESTHER ZAPATA ZAPATA, SECRETARIA. RÚBRICAS.
+SEGUNDO. Se derogan las disposiciones que se opongan al presente Decreto.
 
-Por lo tanto mando se imprima, publique, circule y se le dé el debido cumplimiento.
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA CIUDAD DE VILLAHERMOSA, CAPITAL DEL ESTADO DE TABASCO, A LOS DIECINUEVE DÍAS DEL MES DE ABRIL DEL AÑO DOS MIL VEINTICUATRO.
 
-EXPEDIDO EN EL PALACIO DE GOBIERNO, RECINTO OFICIAL DEL PODER EJECUTIVO, EN LA CIUDAD DE VILLAHERMOSA, CAPITAL DEL ESTADO DE TABASCO; A LOS VEINTIOCHO (SIC) DEL MES DE NOVIEMBRE DEL AÑO DOS MIL DIECINUEVE.
+Decreto 240 P.O. 8519 “J” 27-ABRIL-2024
 
-“SUFRAGIO EFECTIVO. NO REELECCIÓN.”
+**TRANSITORIOS**
 
-ADÁN AUGUSTO LÓPEZ HERNÁNDEZ
+PRIMERO.- El presente Decreto entrará en vigor a los treinta días siguientes al de su publicación en el Periódico Oficial del Estado.
 
-GOBERNADOR DEL ESTADO LIBRE Y SOBERANO DE TABASCO
+SEGUNDO.- Se derogan todas las disposiciones de igual o menor rango que se opongan al presente Decreto.
 
-MARCOS ROSENDO MEDINA FILIGRANA
+TERCERO.- En un plazo no mayor a 180 días hábiles, el Titular del Poder Ejecutivo del Estado y los Ayuntamientos, en el ámbito de sus respectivas competencias, deberán expedir las reformas o adiciones que sean necesarias a los Reglamentos en la materia para armonizarlos a las disposiciones contenidas en el presente decreto.
 
-SECRETARIO DE GOBIERNO
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA CIUDAD DE VILLAHERMOSA, CAPITAL DEL ESTADO DE TABASCO, A LOS DIECINUEVE DÍAS DEL MES DE ABRIL DEL AÑO DOS MIL VEINTICUATRO.
 
-GUILLERMO ARTURO DEL RIVERO LEÓN
+DECRETO 262 P.O. 8733 “B” 16-MAYO-2026
 
-CORRDINADOR GENERAL DE ASUNTOS JURÍDICOS
+**TRANSITORIOS**
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Tabasco.
 
-P.O. 27 DE ABRIL DE 2024.
+ARTÍCULO SEGUNDO. La Secretaría de Movilidad del Estado, en un plazo no mayor a noventa días hábiles contados a partir de la entrada en vigor del presente Decreto, deberá adecuar, actualizar o emitir las tarifas aplicables al servicio público de grúas, remolques, arrastre, salvamento y depósitos vehiculares, a efecto de armonizarlas con las modalidades y métodos de cobro previstos en el mismo.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO 238 POR EL QUE "SE REFORMAN LOS ARTÍCULOS 1; 2, FRACCIONES 1, IV, VI, VII, VIII, XIII Y XIV; 3; 7; 8, PÁRRAFO SEGUNDO, FRACCIONES I, II, III, IV Y V; 10, FRACCIÓN IV; 12, FRACCIONES XVI Y XVII; Y 13 FRACCIONES II, LII Y LIII; Y SE ADICIONA UNA FRACCIÓN XV, AL ARTÍCULO 2; LA FRACCIÓN XVIII AL ARTÍCULO 12; Y LA FRACCIÓN LIV AL ARTÍCULO 13; TODOS DE LA LEY DE MOVILIDAD PARA EL ESTADO DE TABASCO".]*
+ARTÍCULO TERCERO. En el mismo plazo señalado en el transitorio segundo, la Secretaría de Movilidad deberá emitir o adecuar los lineamientos administrativos necesarios para la correcta aplicación de las disposiciones contenidas en los artículos a que se refiere el presente Decreto, en particular aquellos relacionados con la verificación, supervisión y control del servicio.
 
-**Transitorio PRIMERO.**
+ARTÍCULO CUARTO. Las persona concesionarias y permisionarias del servicio público de grúas, remolques y depósitos vehiculares contarán con un plazo de noventa días hábiles contados a partir de la entrada en vigor del presente Decreto, para ajustar sus procedimientos operativos y de cobro a las disposiciones contenidas en el presente Decreto.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Tabasco.
+ARTÍCULO QUINTO. Durante el período de adecuación a que se refieren los artículos transitorios Segundo y Cuarto del presente Decreto, únicamente podrán cobrarse los conceptos y montos que se encuentren expresamente autorizados y vigentes, quedando prohibido cualquier cobro discrecional o no previsto.
 
-**Transitorio SEGUNDO.**
+ARTÍCULO SEXTO. Las autoridades competentes deberán iniciar acciones de supervisión, inspección y verificación para vigilar el cumplimiento de las disposiciones contenidas en el presente Decreto, conforme a sus atribuciones legales.
 
-Se derogan las disposiciones que se opongan al presente Decreto.
-
-P.O. 27 DE ABRIL DE 2024.
-
-*[N. DE E. TRANSITORIOS DEL DECRETO 240 POR EL QUE “SE REFORMA EL ARTÍCULO 105; Y SE ADICIONA EL ARTÍCULO 105 BIS A LA LEY DE MOVILIDAD PARA EL ESTADO DE TABASCO”.]*
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor a los treinta días siguientes al de su publicación en el Periódico Oficial del Estado.
-
-**Transitorio SEGUNDO.**
-
-Se derogan todas las disposiciones de igual o menor rango que se opongan al presente Decreto.
-
-**Transitorio TERCERO.**
-
-En un plazo no mayor a 180 días hábiles, el Titular del Poder Ejecutivo del Estado y los Ayuntamientos, en el ámbito de sus respectivas competencias, deberán expedir las reformas o adiciones que sean necesarias a los Reglamentos en la materia para armonizarlos a las disposiciones contenidas en el presente decreto.
-
-P.O. 16 DE MAYO DE 2026.
-
-*[N. DE E. TRANSITORIOS DEL DECRETO 262 POR EL QUE “SE REFORMAN: LOS ARTÍCULOS 97, EN SU FRACCIÓN III; 102, EN SUS PÁRRAFOS PRIMERO, SEGUNDO, TERCERO Y CUARTO; 103, EN SU PÁRRAFO PRIMERO Y SUS FRACCIONES III Y IV; Y EL 105 BIS; Y SE ADICIONAN: AL ARTÍCULO 102, EL PÁRRAFO TERCERO, RECORRIÉNDOSE EN EL ORDEN LOS SUBSECUENTES, Y LOS PÁRRAFOS QUINTO Y SEXTO; EL ARTÍCULO 102 BIS; AL 103, LA FRACCIÓN V; Y LOS ARTÍCULOS 105 TER, 105 QUÁTER, 105 QUINQUIES, 105 SEXIES, 105 SEPTIES Y 105 OCTIES, TODOS DE LA LEY DE MOVILIDAD PARA EL ESTADO DE TABASCO”.]*
-
-**Artículo PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Tabasco.
-
-**Artículo SEGUNDO.**
-
-La Secretaría de Movilidad del Estado, en un plazo no mayor a noventa días hábiles contados a partir de la entrada en vigor del presente Decreto, deberá adecuar, actualizar o emitir las tarifas aplicables al servicio público de grúas, remolques, arrastre, salvamento y depósitos vehiculares, a efecto de armonizadas con las modalidades y métodos de cobro previstos en el mismo.
-
-**Artículo TERCERO.**
-
-En el mismo plazo señalado en el transitorio segundo, la Secretaría de Movilidad deberá emitir o adecuar los lineamientos administrativos necesarios para la correcta aplicación de las disposiciones contenidas en los artículos a que se refiere el presente Decreto, en particular aquellos relacionados con la verificación, supervisión y control del servicio.
-
-**Artículo CUARTO.**
-
-Las persona concesionarias y permisionarias del servicio público de grúas, remolques y depósitos vehiculares contarán con un plazo de noventa días hábiles contados a partir de la entrada en vigor del presente Decreto, para ajustar sus procedimientos operativos y de cobro a las disposiciones contenidas en el presente Decreto.
-
-**Artículo QUINTO.**
-
-Durante el período de adecuación a que se refieren los artículos transitorios Segundo y Cuarto del presente Decreto, únicamente podrán cobrarse los conceptos y montos que se encuentren expresamente autorizados y vigentes, quedando prohibido cualquier cobro discrecional o no previsto.
-
-**Artículo SEXTO.**
-
-Las autoridades competentes deberán iniciar acciones de supervisión, inspección y verificación para vigilar el cumplimiento de las disposiciones contenidas en el presente Decreto, conforme a sus atribuciones legales.
-
-**Artículo SÉPTIMO.**
-
-Las autoridades estatales y municipales en materia de tránsito, vialidad y control vehicular deberán expedir, en el ámbito de sus respectivas competencias, las demás disposiciones reglamentarias y administrativas necesarias, para la homologación y debido cumplimiento de las disposiciones contenidas en el presente Decreto, en un plazo no mayor a 180 días naturales, a partir de su entrada en vigor.
+ARTÍCULO SÉPTIMO. Las autoridades estatales y municipales en materia de tránsito, vialidad y control vehicular deberán expedir, en el ámbito de sus respectivas competencias, las demás disposiciones reglamentarias y administrativas necesarias, para la homologación y debido cumplimiento de las disposiciones contenidas en el presente Decreto, en un plazo no mayor a 180 días naturales, a partir de su entrada en vigor.
 
 En el mismo plazo a que se refiere el párrafo anterior, deberán llevar a cabo los procedimientos legales y administrativos, para en su caso, acorde a sus disponibilidades presupuestales, adquirir e implementar el uso de los dispositivos inmovilizadores a que se refiere el presente Decreto.
 
-**Artículo OCTAVO.**
+ARTÍCULO OCTAVO. Se derogan todas aquellas disposiciones de igual o menor jerarquía que se opongan al presente Decreto.
 
-Se derogan todas aquellas disposiciones de igual o menor jerarquía que se opongan al presente Decreto.
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA CIUDAD DE VILLAHERMOSA, CAPITAL DEL ESTADO DE TABASCO, A LOS CINCO DÍAS DEL MES DE MAYO DEL AÑO DOS MIL VEINTISÉIS.
 
-P.O. 19 DE SEPTIEMBRE DE 2026.
+DECRETO 290 P.O. 8769 “F” 19-SEP-2026
 
-*[N. DE E. TRANSITORIOS DEL DECRETO 290 POR EL QUE “SE REFORMA EL ARTÍCULO 3, FRACCIÓN XII Y SE ADICIONAN LAS FRACCIONES XIII BIS AL ARTÍCULO 2; XXX BIS, XXXI BIS Y LXI BIS AL ARTÍCULO 3; LOS ARTÍCULOS 61 BIS; 62 BIS; 63 BIS; UN SEGUNDO PÁRRAFO AL ARTÍCULO 64 Y UN TÍTULO OCTAVO BIS DENOMINADO "CONCESIONES DE LA INFRAESTRUCTURA VIAL ESTRATÉGICA" A LA LEY DE MOVILIDAD PARA EL ESTADO DE TABASCO”.]*
+**TRANSITORIOS**
 
-**Transitorio PRIMERO.**
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Tabasco.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Tabasco.
-
-**Transitorio SEGUNDO.**
-
-El Poder Ejecutivo del Estado, a través de la Secretaría de Administración y Finanzas, en coordinación con la Secretaría de Ordenamiento Territorial y Obras Públicas y la Secretaría Anticorrupción y Buen Gobierno, en el ámbito de sus respectivas competencias, llevará a cabo los actos jurídicos y administrativos necesarios para transferir los recursos financieros, materiales, técnicos y humanos que actualmente se encuentran asignados a la Junta Estatal de Caminos, a favor del Organismo Público Descentralizado que se crea.
+SEGUNDO. El Poder Ejecutivo del Estado, a través de la Secretaría de Administración y Finanzas, en coordinación con la Secretaría de Ordenamiento Territorial y Obras Públicas y la Secretaría Anticorrupción y Buen Gobierno, en el ámbito de sus respectivas competencias, llevará a cabo los actos jurídicos y administrativos necesarios para transferir los recursos financieros, materiales, técnicos y humanos que actualmente se encuentran asignados a la Junta Estatal de Caminos, a favor del Organismo Público Descentralizado que se crea.
 
 Para tal efecto, se transferirá de manera directa la titularidad, resguardo y posesión de los bienes muebles, inmuebles, maquinaria pesada, planta de emulsión asfáltica, archivos, equipamiento y derechos sobre infraestructura que correspondan, los cuales pasarán a integrar el patrimonio propio del nuevo ente paraestatal. Dicha transferencia y desincorporación deberá formalizarse mediante los convenios y las actas de entrega-recepción respectivas, en un plazo no mayor a 90 días naturales contados a partir de la entrada en vigor del presente Decreto.
 
-**Transitorio TERCERO.**
+TERCERO. Se abroga el Acuerdo de Creación de la Junta Estatal de Caminos, publicado en el Periódico Oficial del Estado de Tabasco Número 4663, de fecha el 20 de mayo de 1987.
 
-Se abroga el Acuerdo de Creación de la Junta Estatal de Caminos, publicado en el Periódico Oficial del Estado de Tabasco Número 4663, de fecha el 20 de mayo de 1987.
+CUARTO. La Secretaría de Administración y Finanzas deberá realizar las gestiones pertinentes para la asignación del presupuesto, inmueble y demás recursos materiales que se requieran para el funcionamiento del Organismo Público Descentralizado.
 
-**Transitorio CUARTO.**
+QUINTO. En un plazo no mayor a 90 días naturales contados a partir de la instalación de la Junta de Gobierno, la Junta Estatal de Caminos deberá realizar las gestiones administrativas necesarias para establecer su estructura orgánica.
 
-La Secretaría de Administración y Finanzas deberá realizar las gestiones pertinentes para la asignación del presupuesto, inmueble y demás recursos materiales que se requieran para el funcionamiento del Organismo Público Descentralizado.
+SEXTO. En un plazo no mayor a 60 días naturales contados a partir de la aprobación de la estructura orgánica, deberá expedirse el Estatuto Orgánico de la Junta Estatal de Caminos.
 
-**Transitorio QUINTO.**
+SÉPTIMO. Las referencias que en otras disposiciones jurídicas se hicieren a la Junta Estatal de Caminos se entenderán hechas al organismo público descentralizado que se crea por el presente Decreto, en lo que no se contraponga a su naturaleza jurídica.
 
-En un plazo no mayor a 90 días naturales contados a partir de la instalación de la Junta de Gobierno, la Junta Estatal de Caminos deberá realizar las gestiones administrativas necesarias para establecer su estructura orgánica.
+OCTAVO. Los asuntos en trámite ante la Junta Estatal de Caminos, en su carácter de órgano administrativo desconcentrado a la entrada en vigor del presente Decreto, serán atendidos por el organismo público descentralizado que con motivo del presente Decreto se crea, conforme a las disposiciones que le resulten aplicables.
 
-**Transitorio SEXTO.**
+NOVENO. Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, en lo concerniente a las reformas a la Ley Orgánica del Poder Ejecutivo del Estado de Tabasco y a la Ley de Movilidad para el Estado de Tabasco, se realizarán con cargo al presupuesto aprobado para tal fin a las Secretarías de Movilidad y de Ordenamiento Territorial y Obras Públicas, así como a la Junta Estatal de Caminos, por lo que no requerirán recursos adicionales para tales efectos y no incrementarán su presupuesto regularizable en el ejercicio fiscal en el que entre en vigor este Decreto.
 
-En un plazo no mayor a 60 días naturales contados a partir de la aprobación de la estructura orgánica, deberá expedirse el Estatuto Orgánico de la Junta Estatal de Caminos.
+DÉCIMO. Los asuntos relativos a la infraestructura vial estratégica de jurisdicción estatal en términos del presente Decreto, en trámite ante la Secretaría de Movilidad, a la entrada en vigor del presente Decreto serán atendidos por la Secretaría de Ordenamiento Territorial y Obras Públicas y la Junta Estatal de Caminos conforme a las disposiciones que le resulten aplicables.
 
-**Transitorio SÉPTIMO.**
+DÉCIMO PRIMERO. Los derechos laborales, de antigüedad y de seguridad social del personal que, con motivo del presente Decreto, pase a formar parte de la estructura orgánica del nuevo Organismo Público Descentralizado, serán respetados y salvaguardados íntegramente, con estricto apego a lo dispuesto en la Ley de los Trabajadores al Servicio del Estado de Tabasco y demás ordenamientos jurídicos aplicables.
 
-Las referencias que en otras disposiciones jurídicas se hicieren a la Junta Estatal de Caminos se entenderán hechas al organismo público descentralizado que se crea por el presente Decreto, en lo que no se contraponga a su naturaleza jurídica.
+DÉCIMO SEGUNDO. Las erogaciones que se generen con motivo de la entrada en vigor, así como la operación subsecuente del Organismo Público Descentralizado que se crea con el presente Decreto, deberán cubrirse con cargo a su presupuesto aprobado para el presente ejercicio fiscal y subsecuentes.
 
-**Transitorio OCTAVO.**
+DÉCIMO TERCERO. La creación del nuevo organismo no genera plazas adicionales; los requerimientos se realizarán mediante movimientos compensados.
 
-Los asuntos en trámite ante la Junta Estatal de Caminos, en su carácter de órgano administrativo desconcentrado a la entrada en vigor del presente Decreto, serán atendidos por el organismo público descentralizado que con motivo del presente Decreto se crea, conforme a las disposiciones que le resulten aplicables.
+DÉCIMO CUARTO. Se derogan todas aquellas disposiciones que se opongan al presente Decreto.
 
-**Transitorio NOVENO.**
-
-Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, en lo concerniente a las reformas a la Ley Orgánica del Poder Ejecutivo del Estado de Tabasco y a la Ley de Movilidad para el Estado de Tabasco, se realizarán con cargo al presupuesto aprobado para tal fin a las Secretarías de Movilidad y de Ordenamiento Territorial y Obras Públicas, así como a la Junta Estatal de Caminos, por lo que no requerirán recursos adicionales para tales efectos y no incrementarán su presupuesto regularizable en el ejercicio fiscal en el que entre en vigor este Decreto.
-
-**Transitorio DÉCIMO.**
-
-Los asuntos relativos a la infraestructura vial estratégica de jurisdicción estatal en términos del presente Decreto, en trámite ante la Secretaría de Movilidad, a la entrada en vigor del presente Decreto serán atendidos por la Secretaría de Ordenamiento Territorial y Obras Públicas y la Junta Estatal de Caminos conforme a las disposiciones que le resulten aplicables.
-
-**Transitorio DÉCIMO PRIMERO.**
-
-Los derechos laborales, de antigüedad y de seguridad social del personal que, con motivo del presente Decreto, pase a formar parte de la estructura orgánica del nuevo Organismo Público Descentralizado, serán respetados y salvaguardados íntegramente, con estricto apego a lo dispuesto en la Ley de los Trabajadores al Servicio del Estado de Tabasco y demás ordenamientos jurídicos aplicables.
-
-**Transitorio DÉCIMO SEGUNDO.**
-
-Las erogaciones que se generen con motivo de la entrada en vigor, así como la operación subsecuente del Organismo Público Descentralizado que se crea con el presente Decreto, deberán cubrirse con cargo a su presupuesto aprobado para el presente ejercicio fiscal y subsecuentes.
-
-**Transitorio DÉCIMO TERCERO.**
-
-La creación del nuevo organismo no genera plazas adicionales; los requerimientos se realizarán mediante movimientos compensados.
-
-**Transitorio DÉCIMO CUARTO.**
-
-Se derogan todas aquellas disposiciones que se opongan al presente Decreto.
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA CIUDAD DE VILLAHERMOSA, CAPITAL DEL ESTADO DE TABASCO, A LOS CATORCE DÍAS DEL MES DE SEPTIEMBRE DEL AÑO DOS MIL VEINTISÉIS.

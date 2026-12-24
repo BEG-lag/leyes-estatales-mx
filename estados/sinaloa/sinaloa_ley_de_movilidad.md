@@ -7,22 +7,20 @@ jurisdiction: Sinaloa
 published: '2018-10-10'
 last_reform: '2026-07-22'
 articles: 478
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=131102&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://gaceta.congresosinaloa.gob.mx:3001/pdfs/leyes/Leyword_59.docx
+publisher: H. Congreso del Estado de Sinaloa
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley de Movilidad y Seguridad Vial
 
-### Título PRIMERO · DISPOSICIONES GENERALES
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-#### Capítulo I · DISPOSICIONES PRELIMINARES
+#### CAPÍTULO I · DISPOSICIONES PRELIMINARES
 
 ###### Artículo 1.
-
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
 
 La presente Ley es de orden público y de observancia general en el Estado de Sinaloa, y tiene por objeto establecer las bases y principios para garantizar el derecho de toda persona a la movilidad en condiciones de seguridad vial, accesibilidad, eficiencia, sostenibilidad, calidad, inclusión e igualdad, en términos de lo dispuesto en el párrafo décimo séptimo del artículo 4o. de la Constitución Política de los Estados Unidos Mexicanos y artículo 4° Bis B, fracción XIII, de la Constitución Política del Estado de Sinaloa.
 
@@ -30,7 +28,7 @@ Son objetivos de esta Ley:
 
 I. Establecer la política estatal de movilidad y seguridad vial, bajo un enfoque sistémico y de sistemas seguros, a través del Sistema Estatal de Movilidad y Seguridad Vial y la información proporcionada por el Sistema de Información Territorial y Urbano para priorizar el desplazamiento de las personas, particularmente de los grupos en situación de vulnerabilidad, así como bienes y mercancías, con base en la jerarquía de la movilidad señalada en la Ley General, que disminuya los impactos negativos sociales, de desigualdad, económicos, a la salud, y al medio ambiente, con el fin de reducir muertes y lesiones graves ocasionadas por siniestros viales, para lo cual se debe preservar el orden y seguridad vial;
 
-II. Definir mecanismos de coordinación de las autoridades del Estado, los Municipios y la sociedad en materia de movilidad y seguridad vial;
+II. Definir mecanismos de coordinación de las autoridades del Estado, los municipios y la sociedad en materia de movilidad y seguridad vial;
 
 III. Establecer la concurrencia entre el Estado y los Municipios, en el ámbito de sus respectivas competencias, en materia de movilidad y seguridad vial, así como los mecanismos para su debida coordinación;
 
@@ -44,9 +42,9 @@ VII. Establecer los mecanismos y acciones para la gestión de factores de riesgo
 
 VIII. Promover la toma de decisiones con base en evidencia científica y territorial en materia de movilidad y seguridad vial.
 
-###### Artículo 2.
+(Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
+###### Artículo 2.
 
 La movilidad es el derecho de toda persona a trasladarse y a disponer de un sistema integral de movilidad de calidad, suficiente y accesible que, en condiciones de igualdad y sostenibilidad, permita el desplazamiento de personas, bienes y mercancías, el cual deberá contribuir al ejercicio y garantía de los demás derechos humanos, por lo que las personas serán el centro del diseño y del desarrollo de los planes, programas, estrategias y acciones en la materia.
 
@@ -82,13 +80,11 @@ IV. Calidad. Toda persona tiene derecho a buscar y acceder a información sobre 
 
 V. Inclusión e igualdad. El sistema de movilidad debe ser igualitario, equitativo e inclusivo, por lo que las autoridades competentes deberán garantizar la equiparación de las oportunidades de la población para alcanzar un efectivo ejercicio de su derecho a la movilidad, independientemente del modo que utilice para trasladarse, poniendo especial énfasis en los grupos en situación de vulnerabilidad por condición física, social, económica, género, edad u otra.
 
+(Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
+
 ###### Artículo 3.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-La seguridad vial es el conjunto de medidas, normas, políticas y acciones adoptadas para prevenir los siniestros de tránsito y reducir el riesgo de lesiones y muertes a causa de estos.
-
-Para ello, las autoridades, en el marco de sus respectivas competencias, observarán las siguientes directrices:
+La seguridad vial es el conjunto de medidas, normas, políticas y acciones adoptadas para prevenir los siniestros de tránsito y reducir el riesgo de lesiones y muertes a causa de estos. Para ello, las autoridades, en el marco de sus respectivas competencias, observarán las siguientes directrices:
 
 I. Infraestructura segura: Espacios viales predecibles y que reducen o minimizan los errores de las personas usuarias y sus efectos, que se explican por sí mismos, en el sentido de que su diseño fomenta velocidades de viaje seguras y ayuda a evitar errores;
 
@@ -98,9 +94,11 @@ III. Vehículos seguros: Los que, con sus características, cuentan con aditamen
 
 IV. Personas usuarias seguras: Personas usuarias que, cumplen con las normas viales, toman medidas para mejorar la seguridad vial y exigen y esperan mejoras en la misma;
 
-V. Atención Médica Prehospitalaria: Establecimiento de un sistema de atención médica prehospitalaria y la aplicación de las normas vigentes en la materia, para la atención efectiva y oportuna de las personas lesionadas en sinestros (sic) viales, en términos de las leyes aplicables; y
+V. Atención Médica Prehospitalaria: Establecimiento de un sistema de atención médica prehospitalaria y la aplicación de las normas vigentes en la materia, para la atención efectiva y oportuna de las personas lesionadas en sinestros viales, en términos de las leyes aplicables; y
 
 VI. Seguimiento, gestión y coordinación: Las autoridades competentes establecerán las estrategias necesarias para el fortalecimiento de la seguridad vial, dándoles seguimiento y evaluación. Asimismo, se coordinarán entre ellas para gestionar de manera eficaz las acciones de prevención, atención durante y posterior a los siniestros viales.
+
+(Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 4.
 
@@ -134,8 +132,6 @@ XIII. Fijar las infracciones y sanciones a efecto de asegurar su cabal cumplimie
 
 ###### Artículo 5.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
 Las medidas que deriven de la presente Ley tendrán como objetivo prioritario la protección de la vida y la integridad física de las personas en sus desplazamientos, el uso o disfrute en las vías públicas, por medio de un enfoque de prevención que disminuya los factores de riesgo y la incidencia de lesiones graves, a través de la generación de sistemas de movilidad seguros, los cuales deben seguir los siguientes criterios:
 
 I. Las muertes o lesiones graves ocasionadas por un siniestro de tránsito son prevenibles;
@@ -156,9 +152,9 @@ VIII. Las acciones de concertación son necesarias entre los sectores público, 
 
 IX. El diseño vial y servicio de transporte debe ser modificado o adaptado, incorporando acciones afirmativas sin que se imponga una carga desproporcionada o indebida, a fin de que se garantice la seguridad integral y accesibilidad de los grupos en situación de vulnerabilidad.
 
-###### Artículo 6.
+(Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
+###### Artículo 6.
 
 La planeación, diseño e implementación de las políticas públicas, planes y programas en materia de movilidad deberán favorecer en todo momento a la persona, los grupos en situación de vulnerabilidad y sus necesidades, garantizando la prioridad en el uso y disposición de las vías, de acuerdo con la siguiente jerarquía de la movilidad:
 
@@ -174,9 +170,9 @@ V. Personas usuarias de vehículos motorizados particulares.
 
 Las autoridades estatales y de los ayuntamientos establecerán en sus respectivos reglamentos el uso prioritario de la vía a vehículos que presten servicios de emergencia, cuando la situación así lo requiera.
 
-###### Artículo 7.
+(Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
+###### Artículo 7.
 
 Para efectos de esta Ley se entenderá por:
 
@@ -284,7 +280,7 @@ LI. Impacto de movilidad: Resultado de la evaluación de las posibles influencia
 
 LII. IMPLAN: El Instituto Municipal de Planeación;
 
-LIII. Infraestructura Vial: Son las banquetas, andadores peatonales, ciclovias, calles, carreteras y todo medio público que permitan el desplazamiento de personas y bienes y el funcionamiento de los sistemas de transporte público; se constituyen por el conjunto de elementos con que cuenta la vialidad, que tienen una finalidad de beneficio general, y que contribuyen a su mejor funcionamiento o imagen visual;
+LIII. Infraestructura Vial: Son las banquetas, andadores peatonales, ciclovías, calles, carreteras y todo medio público que permitan el desplazamiento de personas y bienes y el funcionamiento de los sistemas de transporte público; se constituyen por el conjunto de elementos con que cuenta la vialidad, que tienen una finalidad de beneficio general, y que contribuyen a su mejor funcionamiento o imagen visual;
 
 LIV. Interseccionalidad: Conjunto de desigualdades múltiples que coinciden o interceptan en una persona o grupo, aumentando su situación desfavorecida, riesgo, exposición o vulnerabilidad al hacer uso de la vía;
 
@@ -312,7 +308,7 @@ LXV. Movilidad Institucional: Aquella realizada por el sector público y privado
 
 LXVI. Movilidad Urbana Sustentable: Aquellos desplazamientos multimodales, seguros y eficientes que se realizan en condiciones de equidad, tanto en las vialidades como en el espacio público de un área urbana consolidada, que reducen las emisiones de gases efecto invernadero y facilita la adaptación de los habitantes ante el cambio climático;
 
-LXVII. Parada: Zona de detención de los vehículos colocada a una distancia establecida una de otra, en las que se permiten las maniobras de ascenso-descenso de usuarios del transporte público colectivo, mismas que estarán señalizadas y georeferenciadas (sic) para facilitar su localización por el usuario;
+LXVII. Parada: Zona de detención de los vehículos colocada a una distancia establecida una de otra, en las que se permiten las maniobras de ascenso-descenso de usuarios del transporte público colectivo, mismas que estarán señalizadas y geo-referenciadas para facilitar su localización por el usuario;
 
 LXVIII. Parque vehicular: Conjunto de unidades vehiculares destinadas a la operación de servicios de transporte;
 
@@ -446,11 +442,13 @@ CXXXII. Vialidad rural: Camino pavimentado o no, utilizado para el tránsito de 
 
 CXXXIII. Violencias contra las mujeres: Cualquier acción u omisión, basada en su género, que les cause daño o sufrimiento psicológico, físico, patrimonial, económico, sexual o la muerte, tanto en el ámbito privado como en el público.
 
-#### Capítulo II · DE LOS PRINCIPIOS DE MOVILIDAD Y SEGURIDAD VIAL
+(Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
+
+#### CAPÍTULO II · DE LOS PRINCIPIOS DE MOVILIDAD Y SEGURIDAD VIAL
+
+(Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 8.
-
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
 
 Las autoridades Estatales y Municipales en la materia, de acuerdo con sus facultades, considerarán los siguientes principios:
 
@@ -494,7 +492,9 @@ XIX. Transversalidad. Instrumentar e integrar las políticas, programas y accion
 
 XX. Uso prioritario de la vía o del servicio. Concientizar a personas usuarias de la vía y transporte público sobre la necesidad que tienen las personas con discapacidad, las personas con movilidad limitada y quien les acompaña, de usar en determinadas circunstancias, las vías de manera preferencial con el fin de garantizar su seguridad.
 
-#### Capítulo III · DE LAS CAUSAS DE UTILIDAD PÚBLICA
+(Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa No. 135, de fecha 6 de noviembre de 2024).
+
+#### CAPÍTULO III · DE LAS CAUSAS DE UTILIDAD PÚBLICA
 
 ###### Artículo 9.
 
@@ -516,17 +516,17 @@ VII. La creación, recuperación, mantenimiento y defensa del espacio público p
 
 VIII. La elaboración, ejecución, cumplimiento y actualización de los programas de movilidad a que se refiere la presente Ley.
 
-### Título SEGUNDO · DE LAS AUTORIDADES DE MOVILIDAD Y SEGURIDAD VIAL
+### TÍTULO SEGUNDO · DE LAS AUTORIDADES DE MOVILIDAD Y SEGURIDAD VIAL
 
-#### Capítulo I · DE LAS AUTORIDADES Y SUS COMPETENCIAS
+(Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
+
+#### CAPÍTULO I · DE LAS AUTORIDADES Y SUS COMPETENCIAS
 
 ###### Artículo 10.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
+La aplicación de esta Ley y su reglamento corresponde al Ejecutivo del Estado a través de la SGG, la SEBIDES y la SAF, así como de las demás áreas administrativas que el Reglamento Orgánico de la Administración Pública del Estado de Sinaloa determine, en su respectivo ámbito de competencia. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-La aplicación de esta Ley y su reglamento corresponde al Ejecutivo del Estado a través de la SGG, la SEBIDES y la SAF, así como de las demás áreas administrativas que el Reglamento Orgánico de la Administración Pública del Estado de Sinaloa determine, en su respectivo ámbito de competencia.
-
-La SEBIDES contará con un Consejo con las facultades de opinión a que se refiere la presente Ley. Su estructura y operación quedaran establecidas en su Reglamento Interior.
+La SEBIDES contará con un Consejo con las facultades de opinión a que se refiere la presente Ley. Su estructura y operación quedaran establecidas en su Reglamento Interior. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 En el Consejo, deberán participar los titulares de las dependencias señaladas en el primer párrafo, quienes podrán apoyarse en expertos independientes; y en las sesiones en las que se deliberen temas relacionados con la movilidad y el transporte público deberán ser invitados a participar con voz pero sin voto, dos representantes de los transportistas designados por las organizaciones estatales del transporte de mayor representación debidamente acreditadas ante la SGG, y dos de organismos empresariales.
 
@@ -546,9 +546,7 @@ I. El Ejecutivo del Estado;
 
 II. La Secretaría General de Gobierno;
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-III. La Secretaría de Bienestar y Desarrollo Sustentable;
+III. La Secretaría de Bienestar y Desarrollo Sustentable; (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 IV. La Secretaría de Administración y Finanzas;
 
@@ -556,9 +554,7 @@ V. Los Municipios; y
 
 VI. Las demás a las que esta Ley reconozca ese carácter, su Reglamento y demás normatividad aplicable.
 
-*ADICIONADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Las autoridades competentes en el ámbito de sus atribuciones deberán garantizar que la movilidad esté al alcance de todas las personas en igualdad de condiciones, sin discriminación de género, edad, discapacidad o condición, a costos accesibles y con información clara y oportuna, priorizando a los grupos en situación de vulnerabilidad, tanto en zonas urbanas como rurales e insulares.
+Las autoridades competentes en el ámbito de sus atribuciones deberán garantizar que la movilidad esté al alcance de todas las personas en igualdad de condiciones, sin discriminación de género, edad, discapacidad o condición, a costos accesibles y con información clara y oportuna, priorizando a los grupos en situación de vulnerabilidad, tanto en zonas urbanas como rurales e insulares. (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ##### Sección I · Del Ejecutivo Estatal
 
@@ -566,17 +562,13 @@ Las autoridades competentes en el ámbito de sus atribuciones deberán garantiza
 
 Son facultades del Ejecutivo Estatal las siguientes:
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-I. Formular y ejecutar las políticas estatales, así como realizar acciones, en materia de movilidad y seguridad vial, de conformidad con el Sistema Nacional;
+I. Formular y ejecutar las políticas estatales, así como realizar acciones, en materia de movilidad y seguridad vial, de conformidad con el Sistema Nacional; (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 II. Celebrar convenios y acuerdos de coordinación y concertación con la Federación, con los municipios y otros estados para la elaboración y la ejecución de programas de movilidad, así como para la ejecución de acciones, obras e inversiones en materia de movilidad, en los términos de la legislación aplicable;
 
-III. (DEROGADA, P.O. 6 DE NOVIEMBRE DE 2024)
+III. Derogado. (Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-IV. Promover la movilidad y seguridad vial en el marco del respeto de los derechos humanos;
+IV. Promover la movilidad y seguridad vial en el marco del respeto de los derechos humanos; (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 V. Ordenar por causa de interés público, la intervención del servicio de transporte público;
 
@@ -586,13 +578,9 @@ VII. Otorgar y revocar concesiones y permisos del servicio público del transpor
 
 VIII. Otorgar concesiones para la construcción, administración, operación y conservación de caminos y vialidades de cuota e instalaciones auxiliares, así como operar sistemas de transportación masiva de competencia local y declarar administrativamente su caducidad, cancelación, rescisión, o revocación y ejercer el derecho de revisión;
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
+IX. Incluir en el Plan Estatal de Desarrollo los objetivos, metas, estrategias y acciones en materia de movilidad y seguridad vial en el Estado; (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-IX. Incluir en el Plan Estatal de Desarrollo los objetivos, metas, estrategias y acciones en materia de movilidad y seguridad vial en el Estado;
-
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-X. Instrumentar y articular, en concordancia con la política nacional, las acciones necesarias para disminuir las muertes, lesiones graves y discapacidades ocasionadas por siniestros de tránsito;
+X. Instrumentar y articular, en concordancia con la política nacional, las acciones necesarias para disminuir las muertes, lesiones graves y discapacidades ocasionadas por siniestros de tránsito; (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 XI. Proponer las partidas necesarias en la iniciativa de Presupuesto de Egresos del Estado de Sinaloa para el ejercicio fiscal correspondiente para el cumplimiento del objeto y finalidades previstas en la presente Ley;
 
@@ -610,103 +598,55 @@ XVII. Promover y apoyar la realización de investigaciones científicas y tecnol
 
 XVIII. Evaluar los resultados de la operación de los servicios públicos de transporte y de las acciones de movilidad en que participen las dependencias y entidades de la Administración Pública Estatal;
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-XIX. Establecer, con base en los estudios correspondientes, las tarifas del servicio público de transporte de pasajeros, así como los servicios auxiliares;
+XIX. Establecer, con base en los estudios correspondientes, las tarifas del servicio público de transporte de pasajeros, así como los servicios auxiliares; (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 XX. Convenir con el sector social y privado la realización de acciones e inversiones en el transporte para la movilidad sustentable del estado;
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
+XXI. Convenir con los municipios la transferencia de facultades del estado en materia movilidad, tránsito y transporte; (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-XXI. Convenir con los municipios la transferencia de facultades del estado en materia de movilidad, tránsito y transporte;
+XXII. Crear, administrar y mantener actualizados sus indicadores y bases de datos en materia de movilidad y seguridad vial que se incorpore al Sistema de Información Territorial y Urbano a los que se refiere esta Ley; (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
+XXIII. Realizar los operativos de control de uso de distractores durante la conducción de vehículos, sistemas de retención infantil, cascos en motociclistas, control de velocidad y de alcoholimetría, en el ámbito de su competencia y de acuerdo a los lineamientos establecidos por el Sistema Nacional; (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-XXII. Crear, administrar y mantener actualizados sus indicadores y bases de datos en materia de movilidad y seguridad vial que se incorpore al Sistema de Información Territorial y Urbano a los que se refiere esta Ley;
+XXIV. Instrumentar y articular, en concordancia con la política nacional, las acciones necesarias para disminuir las muertes, lesiones graves y discapacidades ocasionadas por siniestros de tránsito; (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
+XXV. Fortalecer el transporte público de pasajeros, individual y colectivo, para la inclusión de los grupos en situación de vulnerabilidad, destinándoles lugares exclusivos; (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-XXIII. Realizar los operativos de control de uso de distractores durante la conducción de vehículos, sistemas de retención infantil, cascos en motociclistas, control de velocidad y de alcoholimetría, en el ámbito de su competencia y de acuerdo a los lineamientos establecidos por el Sistema Nacional;
+XXVI. Establecer medidas de accesibilidad, inclusión y condiciones de diseño universal para las personas con discapacidad y con movilidad limitada, así como otros grupos en situación de vulnerabilidad, dentro de los servicios de transporte público de pasajeros individual y colectivo, para garantizar su desplazamiento seguro en las vías; (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
+XXVII. Formar parte del Sistema Nacional de Movilidad y Seguridad Vial, de conformidad con lo establecido en el artículo 7 de la Ley General; (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-XXIV. Instrumentar y articular, en concordancia con la política nacional, las acciones necesarias para disminuir las muertes, lesiones graves y discapacidades ocasionadas por siniestros de tránsito;
+XXVIII. Gestionar la seguridad vial y la movilidad urbana, interurbana, rural e insular, en el ámbito de su competencia, con base en lo establecido en la Ley General y demás disposiciones legales en la materia; (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
+XXIX. Vigilar el cumplimiento de las Normas Oficiales Mexicanas expedidas por la Federación, en materia de movilidad y seguridad vial; (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-XXV. Fortalecer el transporte público de pasajeros, individual y colectivo, para la inclusión de los grupos en situación de vulnerabilidad, destinándoles lugares exclusivos;
+XXX. Participar con las autoridades federales, de los municipios en la planeación, diseño, instrumentación e implementación de la Estrategia Nacional y de los Convenios de Coordinación Metropolitanos; (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
+XXXI. Desarrollar estrategias, programas y proyectos para la movilidad y la seguridad vial, con prioridad en el uso del transporte público y los modos no motorizados; (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-XXVI. Establecer medidas de accesibilidad, inclusión y condiciones de diseño universal para las personas con discapacidad y con movilidad limitada, así como otros grupos en situación de vulnerabilidad, dentro de los servicios de transporte público de pasajeros individual y colectivo, para garantizar su desplazamiento seguro en las vías;
+XXXII. Asignar, gestionar y administrar recursos públicos, en coordinación con los municipios para implementar acciones y proyectos en materia de movilidad y seguridad vial, infraestructura, servicios auxiliares y transporte; (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
+XXXIII. Establecer la reglamentación para los estudios de impacto de movilidad y seguridad vial con perspectiva de género; (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-XXVII. Formar parte del Sistema Nacional de Movilidad y Seguridad Vial, de conformidad con lo establecido en el artículo 7 de la Ley General;
+XXXIV. Impulsar la consolidación de los sistemas de movilidad en los centros de población; (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
+XXXV. Otorgar licencias y permisos para conducir, en las modalidades de su competencia, para el transporte de pasajeros, de carga y de uso particular, así como el registro para que los vehículos circulen conforme a las leyes y reglamentos correspondientes bajo los criterios de la presente Ley; (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-XXVIII. Gestionar la seguridad vial y la movilidad urbana, interurbana, rural e insular, en el ámbito de su competencia, con base en lo establecido en la Ley General y demás disposiciones legales en la materia;
+XXXVI. Establecer los acuerdos y medidas necesarias para la conservación, mantenimiento y renovación del parque vehicular destinado a la prestación de los servicios público, mercantil y privado de transporte de pasajeros y de carga, de conformidad con la legislación aplicable; (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
+XXXVII. Incentivar la circulación de vehículos eficientes ambientalmente, establecer el marco normativo y programas correspondientes para su adecuada operación; así como la implementación de su infraestructura vial y equipamiento necesario, en coordinación con las autoridades competentes; (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-XXIX. Vigilar el cumplimiento de las Normas Oficiales Mexicanas expedidas por la Federación, en materia de movilidad y seguridad vial;
+XXXVIII. Expedir las normas y lineamientos que deberán cumplir los vehículos motorizados que cuenten con registro, en materia de protección al medio ambiente; (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
+XXXIX. Armonizar los reglamentos de tránsito aplicables, con lo establecido en la presente Ley; (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-XXX. Participar con las autoridades federales, de los municipios en la planeación, diseño, instrumentación e implementación de la Estrategia Nacional y de los Convenios de Coordinación Metropolitanos;
+XL. Diseñar e implementar, de manera conjunta con las entidades federativas colindantes, mecanismos de coordinación para el cobro de infracciones de tránsito; (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
+XLI. Las demás que le confieran las Leyes y los Reglamentos aplicables. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-XXXI. Desarrollar estrategias, programas y proyectos para la movilidad y la seguridad vial, con prioridad en el uso del transporte público y los modos no motorizados;
+Las facultades que esta Ley otorga al Ejecutivo Estatal, serán ejercidas a través de la SGG, SAF y la SEBIDES, en el respectivo ámbito de sus competencias, excepto aquellas que por disposición constitucional o legal le corresponda ejercer directamente. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-XXXII. Asignar, gestionar y administrar recursos públicos, en coordinación con los municipios para implementar acciones y proyectos en materia de movilidad y seguridad vial, infraestructura, servicios auxiliares y transporte;
-
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-XXXIII. Establecer la reglamentación para los estudios de impacto de movilidad y seguridad vial con perspectiva de género;
-
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-XXXIV. Impulsar la consolidación de los sistemas de movilidad en los centros de población;
-
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-XXXV. Otorgar licencias y permisos para conducir, en las modalidades de su competencia, para el transporte de pasajeros, de carga y de uso particular, así como el registro para que los vehículos circulen conforme a las leyes y reglamentos correspondientes bajo los criterios de la presente Ley;
-
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-XXXVI. Establecer los acuerdos y medidas necesarias para la conservación, mantenimiento y renovación del parque vehicular destinado a la prestación de los servicios público, mercantil y privado de transporte de pasajeros y de carga, de conformidad con la legislación aplicable;
-
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-XXXVII. Incentivar la circulación de vehículos eficientes ambientalmente, establecer el marco normativo y programas correspondientes para su adecuada operación; así como la implementación de su infraestructura vial y equipamiento necesario, en coordinación con las autoridades competentes;
-
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-XXXVIII. Expedir las normas y lineamientos que deberán cumplir los vehículos motorizados que cuenten con registro, en materia de protección al medio ambiente;
-
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-XXXIX. Armonizar los reglamentos de tránsito aplicables, con lo establecido en la presente Ley;
-
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-XL. Diseñar e implementar, de manera conjunta con las entidades federativas colindantes, mecanismos de coordinación para el cobro de infracciones de tránsito;
-
-*REUBICADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-XLI. Las demás que le confieran las Leyes y los Reglamentos aplicables.
-
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Las facultades que esta Ley otorga al Ejecutivo Estatal, serán ejercidas a través de la SGG, SAF y la SEBIDES, en el respectivo ámbito de sus competencias, excepto aquellas que por disposición constitucional o legal le corresponda ejercer directamente.
-
-*ADICIONADO [N. DE E. CON SUS FRACCIONES], P.O. 6 DE NOVIEMBRE DE 2024*
-
-El Ejecutivo del Estado, a través de la Secretaría de Salud realizará lo siguiente:
+El Ejecutivo del Estatal, a través de la Secretaría de Salud realizará lo siguiente:
 
 I. Elaborar guías de práctica clínica y protocolos que permitan mejorar la calidad de la atención médica prehospitalaria e intrahospitalaria por siniestros de tránsito;
 
@@ -717,6 +657,8 @@ III. Realizar campañas, en coordinación con el Sistema Nacional, en materia de
 IV. Celebrar convenios de cooperación y coordinación en la materia; y
 
 V. Capacitar a quienes realicen las auditorías de seguridad vial y estudios de mejoramiento de sitios con elevada incidencia de siniestros de tránsito, en materias de su competencia.
+
+(Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ##### Sección II · De la Secretaría General de Gobierno
 
@@ -730,9 +672,7 @@ II. Participar en elaborar y mantener actualizado el régimen jurídico que regu
 
 III. Tramitar y resolver los recursos administrativos de su competencia;
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-IV. Emitir la Convocatoria Pública, derivada de la Declaratoria de Necesidad para el otorgamiento de permisos del servicio público de carga, previa opinión del Consejo, que haya elaborado la SEBIDES, así como para autorizar los permisos de servicio público de transporte;
+IV. Emitir la Convocatoria Pública, derivada de la Declaratoria de Necesidad para el otorgamiento de permisos del servicio público de carga, previa opinión del Consejo, que haya elaborado la SEBIDES, así como para autorizar los permisos de servicio público de transporte; (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 V. Vigilar que los servicios de transporte público, en tanto componentes básicos de la Movilidad Sustentable, se presten con apego a esta Ley y demás disposiciones legales y administrativas aplicables, incluidas la inspección de vehículos e instalaciones destinadas a los servicios de transporte y el cumplimiento de las condiciones establecidas en las concesiones o permisos;
 
@@ -760,51 +700,37 @@ XVI. Representar al Ejecutivo del Estado y a la propia dependencia en toda clase
 
 XVII. Calificar las infracciones e imponer las sanciones que correspondan a quienes infrinjan las disposiciones de esta Ley y las normas administrativas que de ella deriven;
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
+XVIII. Coadyuvar con las autoridades competentes, en la investigación, enjuiciamiento e imposición de las sanciones penales por los delitos cometidos por los propietarios, operadores y usuarios de los vehículos del sistema, así como de los concesionarios y proveedores de los servicios; (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-XVIII. Coadyuvar con las autoridades competentes, en la investigación, enjuiciamiento e imposición de las sanciones penales por los delitos cometidos por los propietarios, operadores y usuarios de los vehículos del sistema, así como de los concesionarios y proveedores de los servicios;
+XIX. Expedir los permisos eventuales para la prestación del servicio público de transporte, previsto en la presente Ley, y su reglamento; (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
+XX. Planear el establecimiento o reestructuración de rutas del servicio de transporte público colectivo en coordinación con los Ayuntamientos a través de la instancia de planeación en la materia conforme a los instrumentos de planeación correspondiente; (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-XIX. Expedir los permisos eventuales para la prestación del servicio público de transporte, previsto en la presente Ley, y su reglamento;
+XXI. Realizar los estudios socioeconómicos y técnicos para determinar la viabilidad de otorgar o no, las concesiones o permisos del servicio público de transporte y emitir el dictamen vinculatorio correspondiente; (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
+XXII. Realizar la supervisión, vigilancia y control del servicio de transporte público de personas y de carga en el Estado; (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-XX. Planear el establecimiento o reestructuración de rutas del servicio de transporte público colectivo en coordinación con los Ayuntamientos a través de la instancia de planeación en la materia conforme a los instrumentos de planeación correspondiente;
+XXIII. Elaborar, para su expedición, las normas técnicas, reglas, manuales de especificaciones y de operación de los servicios de transporte público, procurando su optimización; y (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-XXI. Realizar los estudios socioeconómicos y técnicos para determinar la viabilidad de otorgar o no, las concesiones o permisos del servicio público de transporte y emitir el dictamen vinculatorio correspondiente;
-
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-XXII. Realizar la supervisión, vigilancia y control del servicio de transporte público de personas y de carga en el Estado;
-
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-XXIII. Elaborar, para su expedición, las normas técnicas, reglas, manuales de especificaciones y de operación de los servicios de transporte público, procurando su optimización; y
-
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-XXIV. Elaborar los programas de capacitación a conductores y prestadores de los servicios de transporte.
+XXIV. Elaborar los programas de capacitación a conductores y prestadores de los servicios de transporte. (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ##### Sección III · De la Secretaría de Bienestar y Desarrollo Sustentable
 
+(Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
+
 ###### Artículo 16.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE NOVIEMBRE DE 2024*
+La SEBIDES, a través de su titular, tiene las siguientes atribuciones: (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-La SEBIDES, a través de su titular, tiene las siguientes atribuciones:
+I. Derogado. (Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-I. (DEROGADA, P.O. 6 DE NOVIEMBRE DE 2024)
-
-II. (DEROGADA, P.O. 6 DE NOVIEMBRE DE 2024)
+II. Derogado. (Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 III. Celebrar Convenios de Coordinación con los órdenes de Gobierno Federal y Municipal y, de Concertación con los Sectores Social y Privado, relativos a la prestación de los servicios de transporte público, así como para la mejora de la infraestructura vial;
 
-IV. (DEROGADA, P.O. 6 DE NOVIEMBRE DE 2024)
+IV. Derogado. (Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-V. (DEROGADA, P.O. 6 DE NOVIEMBRE DE 2024)
+V. Derogado. (Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 VI. Administrar el Sistemas de Bicicleta Pública en el estado.
 
@@ -818,19 +744,19 @@ X. Proveer lo necesario para el funcionamiento administrativo y operativo del Co
 
 XI. Establecer, integrar, organizar y mantener actualizado el Registro de Movilidad en coordinación con la SAF, de acuerdo a lo que establece la presente Ley;
 
-XII. (DEROGADA, P.O. 6 DE NOVIEMBRE DE 2024)
+XII. Derogado. (Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 XIII. Promover, en coordinación con las autoridades competentes y en los lugares que se requiera, un sistema de verificación vehicular obligatoria que podrá concesionarse, como medida de control y emisión de gases contaminantes;
 
 XIV. Promover e impulsar los programas tendientes a la profesionalización de los agentes de tránsito y, en su caso, coadyuvar con las instituciones autorizadas para ello;
 
-XV. (DEROGADA, P.O. 6 DE NOVIEMBRE DE 2024)
+XV. Derogado. (Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 XVI. Apoyar técnicamente a los concesionarios y permisionarios del servicio de transporte público colectivo, en la planeación e implementación de sus estrategias de mejora continua e innovación de sus servicios;
 
 XVII. Elaborar los estudios a solicitud de la SGG sobre las tarifas del Servicio Público de Transporte;
 
-XVIII. (DEROGADA, P.O. 6 DE NOVIEMBRE DE 2024)
+XVIII. Derogado. (Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 XIX. Coadyuvar, a solicitud de las Dependencias Federales, Estatales y Municipales, en la elaboración de planes, programas y estudios en materia de tránsito, vialidades, desarrollo urbano y medio ambiente en el Estado de Sinaloa;
 
@@ -840,7 +766,7 @@ XXI. Atender las consultas que realicen los municipios y determinar sobre la apr
 
 XXII. Gestionar los instrumentos en materia de restricciones de circulación en zonas determinadas; infraestructura peatonal, ciclista o de pacificación de tránsito; sistemas integrados de transporte; zonas de bajas o nulas emisiones; y restricciones de circulación para vehículos de carga y autos;
 
-XXIII. Determinar sobre la congruencia con los planes y programas estatales en materia de ordenamiento territorial y desarrollo urbano así como con el Programa Estatal;
+XXIII. Ejecutar y evaluar la política pública de Movilidad y Seguridad Vial; (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 XXIV. Informar, difundir de manera amplia, sistemática y permanente el contenido, la aplicación y la evaluación de los programas de movilidad así como de los acuerdos de revisión y modificación de los mismos;
 
@@ -858,11 +784,9 @@ XXX. Tramitar y resolver los recursos administrativos de su competencia;
 
 XXXI. Desarrollar campañas de difusión estatal para detectar y prevenir violencia contra las mujeres y niñas en el uso del servicio del transporte público y de la vía pública;
 
-XXXII. (DEROGADA, P.O. 6 DE NOVIEMBRE DE 2024)
+XXXII. Derogado. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-XXXIII. Ejecutar y evaluar la política pública de Movilidad y Seguridad Vial;
+XXXIII. Ejecutar y evaluar la política pública de Movilidad y Seguridad Vial; (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 XXXIV. Establecer convenios de coordinación a que hubiera lugar con las Autoridades Federales, con otras Entidades y con los Ayuntamientos de los Municipios del Estado, para acordar acciones conjuntas que favorezcan los procesos de movilidad; y
 
@@ -876,9 +800,7 @@ Corresponde a la SAF a través de su titular, las siguientes atribuciones:
 
 I. Coordinar la operación, formulación y vigilancia de los fondos y fideicomisos creados en materia de movilidad, de conformidad con la normatividad aplicable;
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-II. Proponer al Gobernador del Estado, en coordinación con la SGG y la SEBIDES, los planes de financiamiento público de la movilidad, de acuerdo con los instrumentos de planeación en la materia, garantizando la disciplina fiscal y la aplicación del gasto a los proyectos prioritarios;
+II. Proponer al Gobernador del Estado, en coordinación con la SGG y la SEBIDES, los planes de financiamiento público de la movilidad, de acuerdo con los instrumentos de planeación en la materia, garantizando la disciplina fiscal y la aplicación del gasto a los proyectos prioritarios; (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 III. Recaudar los diversos conceptos tributarios que deberán cubrir las personas en materia de servicios de movilidad y transporte a que se refiere la presente Ley, con excepción de aquellos que se deriven de las atribuciones que la misma señale como competencia de los municipios; y
 
@@ -887,8 +809,6 @@ IV. Las demás que le atribuyan la presente Ley y demás normatividad aplicable.
 ##### Sección V · De los Municipios
 
 ###### Artículo 18.
-
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
 
 Corresponde a los Municipios, de conformidad con el artículo 115 de la Constitución Política de los Estados Unidos Mexicanos y la Ley General en el ámbito de sus respectivas jurisdicciones, las siguientes facultades:
 
@@ -942,7 +862,9 @@ XXIV. Prever en su legislación aplicable, que los desarrollos inmobiliarios cue
 
 XXV. Las demás previstas para el cumplimiento de la presente Ley.
 
-#### Capítulo II · DE LA COLABORACIÓN ENTRE AUTORIDADES
+(Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
+
+#### CAPÍTULO II · DE LA COLABORACIÓN ENTRE AUTORIDADES
 
 ###### Artículo 19.
 
@@ -958,19 +880,19 @@ Las autoridades estatales y municipales en materia de movilidad, de conformidad 
 
 ###### Artículo 22.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
+Las autoridades estatales y municipales en materia de movilidad podrán suscribir convenios de colaboración y coordinación en materia de movilidad y seguridad vial con las autoridades federales, locales, universidades, institutos de investigación, así como con organismos de la sociedad civil. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-Las autoridades estatales y municipales en materia de movilidad podrán suscribir convenios de colaboración y coordinación en materia de movilidad y seguridad vial con las autoridades federales, locales, universidades, institutos de investigación, así como con organismos de la sociedad civil.
+### TÍTULO TERCERO · DE LA MOVILIDAD
 
-### Título TERCERO · DE LA MOVILIDAD
-
-#### Capítulo I · MOVILIDAD INSTITUCIONAL
+#### CAPÍTULO I · MOVILIDAD INSTITUCIONAL
 
 ###### Artículo 23.
 
 Las autoridades estatales y de los municipios, en el ámbito de su competencia, fomentarán la movilidad institucional en el sector público, privado y social, de conformidad a la presente Ley para orientar a racionalizar el uso del automóvil entre quienes acuden a sus instalaciones, incluyendo sistemas de auto compartido, transporte público privado, fomento al uso de la bicicleta, redistribución de acuerdo a su residencia y todo tipo de innovación en el sector privado encaminado a dichos fines.
 
-#### Capítulo II · DEL FINANCIAMIENTO Y DEL FONDO DE LA MOVILIDAD Y SEGURIDAD VIAL
+#### CAPÍTULO II · DEL FINANCIAMIENTO Y DEL FONDO DE LA MOVILIDAD Y SEGURIDAD VIAL
+
+(Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ##### Sección I · Del Financiamiento de la Movilidad
 
@@ -983,8 +905,6 @@ El Ejecutivo del Estado y los municipios, en el ámbito de sus competencias, par
 Los mecanismos de financiamiento para transitar a la movilidad sustentable del Estado, como parte del proceso de planeación de los Asentamientos Humanos, será de conformidad a lo establecido en la Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano, previendo que dicho financiamiento se podrá dirigir, entre otras prioridades, a apoyar el desarrollo de acciones, obras, servicios públicos, proyectos intermunicipales y de movilidad urbana sustentable.
 
 Los proyectos y acciones en materia de transporte y movilidad que realicen el Estado y los Municipios, con cargo a los recursos federales de fondos y aportaciones, bajo la normatividad vigente para los fondos públicos, deberán guardar la debida congruencia con el Plan Estatal de Desarrollo, y los Programas de Ordenamiento Territorial y Desarrollo Urbano.
-
-*ADICIONADO [N. DE E. CON SUS FRACCIONES], P.O. 6 DE NOVIEMBRE DE 2024*
 
 Serán instrumentos de financiamiento público los programas, acciones y proyectos de inversión relacionados con la movilidad y la seguridad vial que desarrollen las autoridades competentes, y se enfocarán prioritariamente en lo siguiente:
 
@@ -1002,13 +922,15 @@ VI. Desarrollar programas de información, educación e investigación en materi
 
 VII. Otros que permitan el cumplimiento de esta Ley, sus principios y objetivos conforme a la jerarquía de la movilidad.
 
+(Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
+
 ##### Sección II · Del Fondo Estatal para la Movilidad Sustentable y Seguridad Vial
+
+(Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 26.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-El Fondo Estatal para la Movilidad Sustentable y Seguridad Vial, será de carácter público-privado y tendrá por objeto captar, administrar y aportar recursos que contribuyan a mejorar las condiciones de la infraestructura, seguridad vial y acciones de cultura en materia de movilidad. Su naturaleza e integración se determinarán en el Decreto de su creación.
+El Fondo Estatal para la Movilidad Sustentable y Seguridad Vial, será de carácter público-privado y tendrá por objeto captar, administrar y aportar recursos que contribuyan a mejorar las condiciones de la infraestructura, seguridad vial y acciones de cultura en materia de movilidad. Su naturaleza e integración se determinarán en el Decreto de su creación. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 Los recursos del Fondo estarán integrados por:
 
@@ -1028,9 +950,9 @@ VII. Las aportaciones mensuales de las empresas que tengan registro para funcion
 
 VIII. Los demás recursos que se generen por cualquier otro concepto.
 
-### Título CUARTO · ÓRGANOS DELIBERATIVOS Y AUXILIARES
+### TÍTULO CUARTO · ÓRGANOS DELIBERATIVOS Y AUXILIARES
 
-#### Capítulo I · DE LOS ÓRGANOS DE PARTICIPACIÓN SOCIAL
+#### CAPÍTULO I · DE LOS ÓRGANOS DE PARTICIPACIÓN SOCIAL
 
 ###### Artículo 27.
 
@@ -1066,9 +988,7 @@ Al Consejo Municipal de Ordenamiento Territorial, Desarrollo Urbano y Vivienda, 
 
 El Estado y los municipios promoverán la investigación de los temas relacionados a la movilidad sustentable dentro del Observatorio Ciudadano establecido en la Ley de Ordenamiento.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-El Observatorio, con base en las instituciones de investigación académica, de los colegios de profesionistas, de los organismos empresariales, de las organizaciones de la sociedad civil, el Gobierno del Estado, los municipios y todas las dependencias que aporten información en la materia de movilidad para el estudio, investigación y propuestas; evaluación de las políticas públicas, programas y acciones; capacitación a la comunidad; difusión de información y conocimientos sobre la problemática de la movilidad, la seguridad vial, la accesibilidad, la eficiencia, la sostenibilidad, la calidad y la inclusión e igualdad y sus implicaciones en el ordenamiento territorial, y en general sobre la aplicación de la presente Ley.
+El Observatorio, con base en las instituciones de investigación académica, de los colegios de profesionistas, de los organismos empresariales, de las organizaciones de la sociedad civil, el gobierno del Estado, los municipios y todas las dependencias que aporten información en la materia de movilidad para el estudio, investigación y propuestas; evaluación de las políticas públicas, programas y acciones; capacitación a la comunidad; difusión de información y conocimientos sobre la problemática de la movilidad, la seguridad vial, la accesibilidad, la eficiencia, la sostenibilidad, la calidad y la inclusión e igualdad y sus implicaciones en el ordenamiento territorial, y en general sobre la aplicación de la presente Ley. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 32.
 
@@ -1082,15 +1002,11 @@ Así también, los particulares y las asociaciones de profesionistas, organizaci
 
 ###### Artículo 33 Bis.
 
-*ADICIONADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Las autoridades estatales y municipales, deberán proporcionar al Observatorio Ciudadano la información sobre el proceso de reglamentación de la movilidad, del transporte y del tránsito, los planes de desarrollo urbano, de ordenamiento territorial, los actos administrativos y autorizaciones de uso de suelo, así como las bases de datos que forman la plataforma de información correspondiente.
+Las autoridades estatales y municipales, deberán proporcionar al Observatorio Ciudadano la información sobre el proceso de reglamentación de la movilidad, del transporte y del tránsito, los planes de desarrollo urbano, de ordenamiento territorial, los actos administrativos y autorizaciones de uso de suelo, así como las bases de datos que forman la plataforma de información correspondiente. (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 33 Bis A.
 
-*ADICIONADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-El Observatorio Ciudadano podrá llevar a cabo, de manera conjunta con los institutos municipales de planeación, procesos de consulta y deliberación sobre temas de movilidad y seguridad vial.
+El Observatorio Ciudadano podrá llevar a cabo, de manera conjunta con los institutos municipales de planeación, procesos de consulta y deliberación sobre temas de movilidad y seguridad vial. (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ##### Sección IV · De los Organismos del Estado y Municipio
 
@@ -1098,7 +1014,7 @@ El Observatorio Ciudadano podrá llevar a cabo, de manera conjunta con los insti
 
 El Estado y los Municipios podrán crear organismos coadyuvantes para la supervisión, gestión e investigación del desarrollo del transporte público de personas y de carga, cuando así lo consideren pertinente y actúen en coordinación con las autoridades previstas en la presente Ley sin duplicidad de funciones.
 
-#### Capítulo II · DE LOS ÓRGANOS AUXILIARES
+#### CAPÍTULO II · DE LOS ÓRGANOS AUXILIARES
 
 ###### Artículo 35.
 
@@ -1142,17 +1058,19 @@ La Comisión, tendrá como propósito establecer los mecanismos y acciones para 
 
 La integración y funciones de la Comisión a que alude el presente artículo, estarán establecidas en el reglamento que se derive de la presente Ley.
 
-### Título QUINTO · DE LA PLANEACIÓN Y LA POLÍTICA DE LA MOVILIDAD Y SEGURIDAD VIAL
+### TÍTULO QUINTO · DE LA PLANEACIÓN Y LA POLÍTICA DE LA MOVILIDAD Y SEGURIDAD VIAL
 
-#### Capítulo ÚNICO · DISPOSICIONES GENERALES
+(Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
+
+#### CAPÍTULO ÚNICO · DISPOSICIONES GENERALES
 
 ###### Artículo 41.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
 La política estatal de movilidad y seguridad vial se diseñará con un enfoque sistémico y ejecutará con base en los principios establecidos en la Ley General y en esta Ley, los que para tal efecto emita el Sistema Nacional, así como a través de los mecanismos de coordinación, información y participación correspondientes, con el objetivo de garantizar el derecho a la movilidad con las condiciones establecidas por la Constitución Política de los Estados Unidos Mexicanos.
 
-La planeación, las políticas y programas para la movilidad y seguridad vial serán parte del proceso de planeación de los asentamientos humanos, se inscribirán dentro del Sistema Estatal de Movilidad y deberán ser congruente con el Sistema Nacional de Movilidad y Seguridad Vial, con el Sistema Estatal de Planeación del Ordenamiento Territorial y Desarrollo Urbano, y demás instrumentos de planeación previstos en la Ley de Ordenamiento. Se observarán las bases generales para planear, regular y gestionar la movilidad de las personas y del transporte de bienes definidos en los programas de ordenamiento territorial y desarrollo urbano de conformidad al artículo 262 y los criterios del artículo 264, ambos de la Ley de Ordenamiento.
+La planeación, las políticas y programas para la movilidad y seguridad vial serán parte del proceso de planeación de los asentamientos humanos, se inscribirán dentro del Sistema Estatal de Movilidad y deberán ser congruente con el Sistema Nacional de Movilidad y Seguridad Vial, con el Sistema Estatal de Planeación del Ordenamiento Territorial y Desarrollo Urbano, y demás instrumentos de planeación previstos en la Ley de Ordenamiento.
+
+Se observarán las bases generales para planear, regular y gestionar la movilidad de las personas y del transporte de bienes definidos en los programas de ordenamiento territorial y desarrollo urbano de conformidad al artículo 262 y los criterios del artículo 264, ambos de la Ley de Ordenamiento.
 
 Deberán contener las previsiones necesarias para garantizar, al menos, lo siguiente:
 
@@ -1164,9 +1082,9 @@ III. Que se contribuya a la accesibilidad de las personas con discapacidad y mov
 
 IV. Que las modalidades de transporte en las zonas remotas y de difícil acceso, así como en los territorios insulares contemplen las rutas y los servicios más seguros, incluyentes, accesibles y asequibles para las personas.
 
-###### Artículo 42.
+(Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
+###### Artículo 42.
 
 La planeación de la movilidad y de la seguridad vial integrará los principios y jerarquía de la movilidad establecidos en esta Ley, observando las siguientes acciones:
 
@@ -1210,9 +1128,9 @@ XIX. Los planes o programas de desarrollo urbano deberán considerar las Normas 
 
 XX. Implementar estrategias de movilidad urbana, interurbana y rural sostenible a mediano y largo plazo privilegiando el establecimiento de transporte colectivo, de movilidad no motorizada y de tracción humana y otros medios de alta eficiencia energética y ambiental.
 
-###### Artículo 43.
+(Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
+###### Artículo 43.
 
 En la planeación y diseño de la movilidad y la seguridad vial, así como en los diferentes componentes de los sistemas de movilidad y en la toma de decisiones, las autoridades competentes deberán fomentar y garantizar la participación de las mujeres, considerando su interseccionalidad, además de:
 
@@ -1222,15 +1140,19 @@ II. Incluir en las estrategias e instrumentos de movilidad y seguridad vial, en 
 
 III. Considerar en la planeación de la movilidad y la seguridad vial los criterios y contenido de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, y demás legislación en materia de prevención de la violencia en razón de género, así como incorporar recomendaciones y políticas para asegurar la integridad, dignidad y libertad de las mujeres al hacer uso de la vía, emitidas por el Instituto Nacional de las Mujeres, la Comisión Nacional de los Derechos Humanos, y demás dependencias estatales y municipales relevantes, así como de la sociedad civil y organismos internacionales.
 
-### Título SEXTO · DEL SISTEMA ESTATAL DE MOVILIDAD Y SEGURIDAD VIAL
+(Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-#### Capítulo I · DEL SISTEMA ESTATAL DE MOVILIDAD Y SEGURIDAD VIAL
+### TÍTULO SEXTO · DEL SISTEMA ESTATAL DE MOVILIDAD Y SEGURIDAD VIAL
+
+(Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
+
+#### CAPÍTULO I · DEL SISTEMA ESTATAL DE MOVILIDAD Y SEGURIDAD VIAL
+
+(Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 44.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-El Sistema Estatal de Movilidad y Seguridad Vial es el mecanismo de coordinación entre las autoridades competentes en materia de movilidad y seguridad vial del Gobierno del Estado y de los Municipios, así como con los sectores de la sociedad en la materia, a fin de cumplir con el objeto, los objetivos y principios de esta Ley, la Política Estatal, el Plan Estatal de Desarrollo, la Estrategia Estatal y los instrumentos de planeación específicos para garantizar la movilidad y seguridad vial.
+El Sistema Estatal de Movilidad y Seguridad Vial es el mecanismo de coordinación entre las autoridades competentes en materia de movilidad y seguridad vial del gobierno del Estado y de los Municipios, así como con los sectores de la sociedad en la materia, a fin de cumplir con el objeto, los objetivos y principios de esta Ley, la Política Estatal, el Plan Estatal de Desarrollo, la Estrategia Estatal y los instrumentos de planeación específicos para garantizar la movilidad y seguridad vial.
 
 El Sistema Estatal de Movilidad y Seguridad Vial estará integrado por las personas titulares o representantes legales de:
 
@@ -1300,11 +1222,11 @@ j) Establecer los lineamientos para la práctica de auditorías e inspecciones d
 
 XII. Las demás que se establezcan para el funcionamiento del Sistema y el cumplimiento del objeto de la presente Ley.
 
+(Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
+
 ###### Artículo 45.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-El Sistema Estatal de Movilidad y Seguridad Vial para cumplir con los fines de planear, regular y fomentar la movilidad y seguridad vial de las personas, así como gestionar el desarrollo del transporte de personas y bienes, considerando las necesidades actuales y futuras para su desplazamiento, contará con los instrumentos de planeación, siguientes:
+El Sistema Estatal de Movilidad y Seguridad Vial para cumplir con los fines de planear, regular y fomentar la movilidad y seguridad vial de las personas, así como gestionar el desarrollo del transporte de personas y bienes, considerando las necesidades actuales y futuras para su desplazamiento, contará con los instrumentos de planeación, siguientes: (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 I. Programa Estatal;
 
@@ -1316,25 +1238,25 @@ IV. Programa Especial de Movilidad Urbana Sustentable; y
 
 V. Los demás instrumentos que de estos se deriven.
 
-##### Sección I · Del Programa Estatal de Movilidad y Seguridad Vial
+##### Sección I · Del Programa Estatal de Movilidad Y Seguridad Vial
+
+(Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 46.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE NOVIEMBRE DE 2024*
+El Programa Estatal es el instrumento de planeación por medio del cual, el Sistema Estatal, establece los objetivos, metas y acciones encaminadas a mejorar la movilidad y transporte y su integración con los diferentes medios y modalidades, de conformidad con la Estrategia Nacional de Movilidad y Seguridad Vial. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-El Programa Estatal es el instrumento de planeación por medio del cual, el Sistema Estatal, establece los objetivos, metas y acciones encaminadas a mejorar la movilidad y transporte y su integración con los diferentes medios y modalidades, de conformidad con la Estrategia Nacional de Movilidad y Seguridad Vial.
+*Derogado. (Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).*
 
-*DEROGADO SEGUNDO PÁRRAFO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-*DEROGADO TERCER PÁRRAFO, P.O. 6 DE NOVIEMBRE DE 2024*
+*Derogado. (Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).*
 
 ###### Artículo 47.
 
-(DEROGADO, P.O. 6 DE NOVIEMBRE DE 2024)
+Derogado. (Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 48.
 
-El Programa Estatal, deber (sic) estar orientado a:
+El Programa Estatal, deber estar orientado a:
 
 I. Seguridad vial y reducción de incidentes de transito;
 
@@ -1368,9 +1290,7 @@ En la conformación del Programa Estatal, deberán considerarse y en su caso int
 
 I. La SGG;
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-II. La SEBIDES;
+II. La SEBIDES; (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 III. Los municipios del Estado;
 
@@ -1382,13 +1302,9 @@ VI. La Secretaría de Obras Públicas;
 
 VII. La Secretaría de Economía;
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
+VIII. La Dirección del Uso Sustentable del Agua y de la Energía de SEBIDES; (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-VIII. La Dirección del Uso Sustentable del Agua y de la Energía de SEBIDES;
-
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-IX. La Coordinación General de Desarrollo Tecnológico y Proyectos Especiales;
+IX. La Coordinación General de Desarrollo Tecnológico y Proyectos Especiales; (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 X. La SAF; y
 
@@ -1396,11 +1312,9 @@ XI. Las organizaciones de la sociedad civil cuyo objeto tenga injerencia en el o
 
 ###### Artículo 50.
 
-(DEROGADO, P.O. 6 DE NOVIEMBRE DE 2024)
+Derogado. (Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 51.
-
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
 
 Las autoridades estatales y de los municipios en el ámbito de sus respectivas competencias, diseñarán, implementarán, ejecutarán, evaluarán y darán seguimiento a los planes, programas, campañas y acciones para sensibilizar, educar y formar a la población en materia de movilidad y seguridad vial, con el objetivo de generar la adopción de hábitos de prevención de siniestros de tránsito, el uso racional del automóvil particular; la promoción de los desplazamientos inteligentes y todas aquellas acciones que permitan lograr una sana convivencia en las vías.
 
@@ -1420,9 +1334,11 @@ IV. Respeto entre las personas usuarias de la vía y hacia los elementos de poli
 
 V. Importancia de la incorporación de la perspectiva de género, así como del trato digno y no discriminación hacia grupos en situación de vulnerabilidad.
 
+(Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
+
 ###### Artículo 52.
 
-(DEROGADO, P.O. 6 DE NOVIEMBRE DE 2024)
+Derogado. (Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 53.
 
@@ -1460,9 +1376,7 @@ El ámbito territorial de los Planes Integrales de Movilidad Urbana Sustentable 
 
 ###### Artículo 60.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Los PIMUS deben elaborarse por los Ayuntamientos en acuerdo con varios municipios cuando se trate de temas de carácter metropolitano o conurbado, respetando las estrategias del Programa Estatal, del Programa Sectorial y de los PIMUS vigentes. La SEBIDES podrá asistir en la elaboración de los Programas Especiales a solicitud de los Ayuntamientos.
+Los PIMUS deben elaborarse por los Ayuntamientos en acuerdo con varios municipios cuando se trate de temas de carácter metropolitano o conurbado, respetando las estrategias del Programa Estatal, del Programa Sectorial y de los PIMUS vigentes. La SEBIDES podrá asistir en la elaboración de los Programas Especiales a solicitud de los Ayuntamientos. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 61.
 
@@ -1540,13 +1454,11 @@ VI. Gestión de la demanda.
 
 La elaboración de los Programas Especiales de Movilidad Urbana Sustentable corresponde a los ayuntamientos.
 
-#### Capítulo II · DE LOS INSTRUMENTOS DE DISEÑO, EVALUACIÓN Y SEGUIMIENTO
+#### CAPÍTULO II · DE LOS INSTRUMENTOS DE DISEÑO, EVALUACIÓN Y SEGUIMIENTO
 
 ###### Artículo 66.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Los Estudios de Origen y Destino son instrumentos de análisis de la demanda de desplazamiento de la población en un territorio específico, determinado por la distribución espacial de las actividades y de los servicios urbanos que busca satisfacer la población. La elaboración de los Estudios de Origen y Destino se sujetará a los lineamientos que al efecto emita la SEBIDES.
+Los Estudios de Origen y Destino son instrumentos de análisis de la demanda de desplazamiento de la población en un territorio específico, determinado por la distribución espacial de las actividades y de los servicios urbanos que busca satisfacer la población. La elaboración de los Estudios de Origen y Destino se sujetará a los lineamientos que al efecto emita la SEBIDES. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 El ámbito territorial de los Estudios de Origen y Destino es el del municipio o Zonas Metropolitanas, con el acuerdo correspondiente de los ayuntamientos involucrados, con el acuerdo entre varios municipios, tanto si integran un área urbana continúa como si no integran ninguna.
 
@@ -1576,9 +1488,7 @@ La elaboración del Programa de Inversiones deberá ser comunicada al Consejo y 
 
 ###### Artículo 70.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-La SEBIDES establecerá una Cartera de Proyectos, integrado por estudios y proyectos ejecutivos en materia de movilidad, producto del cumplimiento de las condiciones establecidas como medidas de integración de movilidad en los instrumentos de planeación en la materia, así como todos aquellos que sean elaborados por la Administración Pública Estatal. La Cartera de Proyectos estará disponible para consulta de las dependencias y organismos involucrados en la aprobación de recursos para los servicios e infraestructura vial con objeto de facilitar la verificación de la documentación correspondiente.
+La SEBIDES establecerá una Cartera de Proyectos, integrado por estudios y proyectos ejecutivos en materia de movilidad, producto del cumplimiento de las condiciones establecidas como medidas de integración de movilidad en los instrumentos de planeación en la materia, así como todos aquellos que sean elaborados por la Administración Pública Estatal. La Cartera de Proyectos estará disponible para consulta de las dependencias y organismos involucrados en la aprobación de recursos para los servicios e infraestructura vial con objeto de facilitar la verificación de la documentación correspondiente. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 71.
 
@@ -1604,9 +1514,7 @@ VIII. Índices de Potencialidad Ciclista.
 
 ###### Artículo 72.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-El Sistema de información es la base de datos que la SEBIDES deberá integrar y operar con el objeto de registrar, procesar y actualizar la información en el Estado en materia de movilidad. La información que alimente al sistema será enviada y generada por los organismos y entidades que correspondan, con los cuales la SEBIDES deberá establecer la coordinación.
+El Sistema de información es la base de datos que la SEBIDES deberá integrar y operar con el objeto de registrar, procesar y actualizar la información en el Estado en materia de movilidad. La información que alimente al sistema será enviada y generada por los organismos y entidades que correspondan, con los cuales la SEBIDES deberá establecer la coordinación. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 Este sistema estará compuesto por información geo-referenciada y estadística, indicadores de movilidad y gestión administrativa, indicadores incluidos en los instrumentos de planeación e información sobre el avance de proyectos y programas.
 
@@ -1616,9 +1524,7 @@ La información y los indicadores de gestión que arrojen el Sistema de Informac
 
 Asimismo, se realizarán las acciones de evaluación de los avances en el cumplimiento de las metas establecidas en dichos programas, en su caso, propondrá la modificación o actualización que corresponda.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-La SEBIDES pondrá a disposición de la ciudadanía un informe anual de los avances en materia de movilidad a más tardar el 30 de noviembre de cada año.
+La SEBIDES pondrá a disposición de la ciudadanía un informe anual de los avances en materia de movilidad a más tardar el 30 de noviembre de cada año. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 73.
 
@@ -1652,7 +1558,7 @@ La información del sistema permitirá dar seguimiento y difusión a la informac
 
 Cada una de las fracciones mencionadas en el artículo 71, serán desarrolladas en su contenido, metodología y aplicación en el Reglamento correspondiente de la Ley.
 
-#### Capítulo III · DE LA MODIFICACIÓN DE LOS PROGRAMAS
+#### CAPÍTULO III · DE LA MODIFICACIÓN DE LOS PROGRAMAS
 
 ###### Artículo 74.
 
@@ -1670,17 +1576,17 @@ En ningún caso se podrá derogar o abrogar los programas sin que en la resoluci
 
 ###### Artículo 75.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Las modificaciones al Programa Sectorial podrán ser solicitadas ante la dependencia municipal correspondiente por los sujetos señalados en el artículo 99 de la Ley de Ordenamiento Territorial y Desarrollo Urbano así como por la SEBIDES a través del Consejo referido en la presente ley
+Las modificaciones al Programa Sectorial podrán ser solicitadas ante la dependencia municipal correspondiente por los sujetos señalados en el artículo 99 de la Ley de Ordenamiento Territorial y Desarrollo Urbano así como por la SEBIDES a través del Consejo referido en la presente ley. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 La autoridad municipal estará facultada para conceder o negar la modificación del Programa de Movilidad cuando se afecte, directa o indirectamente el orden público, el interés general o el ámbito de su competencia. Para este efecto, elaborará los estudios y análisis que soporten su decisión. Toda actualización o modificación a los programas de movilidad se sujetarán al mismo procedimiento que el establecido para su formulación y expedición.
 
 Para realizar modificaciones se deberán observar los principios de integralidad, largo plazo, participación ciudadana y sustentabilidad.
 
-### Título SÉPTIMO · DE LOS DERECHOS Y OBLIGACIONES DE LOS SUJETOS ACTIVOS DE LA MOVILIDAD
+### TÍTULO SÉPTIMO · DE LOS DERECHOS Y OBLIGACIONES DE LOS
 
-#### Capítulo I · DISPOSICIONES GENERALES
+SUJETOS ACTIVOS DE LA MOVILIDAD
+
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 76.
 
@@ -1720,7 +1626,7 @@ Para el tránsito de contingentes, caravanas o manifestaciones de índole cultur
 
 Los usuarios del servicio público de transporte de carga, tienen derecho a que sus bienes, productos o materiales, sean trasladados y asegurados desde el lugar de su embarque hasta el sitio de destino previamente determinado, bajo la responsabilidad del prestador del servicio.
 
-#### Capítulo II · DE LOS PEATONES
+#### CAPÍTULO II · DE LOS PEATONES
 
 ###### Artículo 80.
 
@@ -1766,7 +1672,7 @@ Los conductores están obligados a detener el vehículo para ceder el paso al pe
 
 En ningún momento el propietario de un predio podrá modificar las banquetas para el ingreso al mismo en perjuicio del peatón, salvo en los casos previstos en los reglamentos o la normatividad respectiva.
 
-#### Capítulo III · DE LOS CICLISTAS
+#### CAPÍTULO III · DE LOS CICLISTAS
 
 ###### Artículo 84.
 
@@ -1832,7 +1738,7 @@ Los conductores de vehículos automotores deben otorgar al menos la distancia de
 
 Todas las Dependencias y Entidades de la administración pública estatal y municipal, así como las escuelas, centros comerciales, fábricas, oficinas, estacionamientos públicos y terminales de autobuses urbanos deberán contar con bici estacionamientos adecuados.
 
-#### Capítulo IV · DE LOS USUARIOS DEL TRANSPORTE PÚBLICO
+#### CAPÍTULO IV · DE LOS USUARIOS DEL TRANSPORTE PÚBLICO
 
 ###### Artículo 91.
 
@@ -1854,9 +1760,7 @@ VII. Disfrutar de un ambiente libre de contaminación generada por el mismo veh�
 
 VIII. Conocer el número de licencia, gafete y fotografía del operador, dichos documentos deberán colocarse en un lugar visible del vehículo y serán de un tamaño que permitan su lectura a distancia;
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-IX. A que las unidades cuenten con las características de diseño de accesibilidad y de información para todas las personas y sus diferentes condiciones y capacidades, en términos del Manual de Especificaciones Técnicas;
+IX. A que las unidades cuenten con las características de diseño de accesibilidad y de información para todas las personas y sus diferentes condiciones y capacidades, en términos del Manual de Especificaciones Técnicas; (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 X. Exigir al conductor el comprobante de pago de la tarifa cuando éste se haga en efectivo a bordo del vehículo;
 
@@ -1870,9 +1774,7 @@ XIII. Presentar quejas y sugerencias sobre los vehículos del servicio de transp
 
 Los usuarios del transporte público tendrán las siguientes obligaciones:
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-I. Del servicio público de transporte de personas, pagar las tarifas autorizadas a través de los sistemas de recaudo aprobados por la SGG;
+I. Del servicio público de transporte de personas, pagar las tarifas autorizadas a través de los sistemas de recaudo aprobados por la SGG; (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 II. Del servicio público de transporte de carga, celebrar con el concesionario contrato por escrito de prestación de servicios de transporte, así como pagar la contraprestación acordada contractualmente;
 
@@ -1902,7 +1804,7 @@ IV. Realizar cualquier acto u omisión que ponga en riesgo su seguridad o la de 
 
 V. Hacer uso de los vehículos del servicio, bajo el influjo de cualquier tipo de drogas, enervantes o psicotrópicos de cualquier tipo o de bebidas alcohólicas;
 
-VI. Introducir o portar en las (sic) vehículos del servicio de transporte, con excepción del servicio de carga, mercancías, paquetes o cualquier material o carga que resulte peligrosa para los demás usuarios, por su forma o dimensiones o por su carácter tóxico, corrosivo, reactivo o explosivo;
+VI. Introducir o portar en las vehículos del servicio de transporte, con excepción del servicio de carga, mercancías, paquetes o cualquier material o carga que resulte peligrosa para los demás usuarios, por su forma o dimensiones o por su carácter tóxico, corrosivo, reactivo o explosivo;
 
 VII. Colocar cualquier objeto que obstruya el libre tránsito en el interior del vehículo y las áreas de ascenso y descenso de los demás usuarios;
 
@@ -1948,7 +1850,9 @@ Los botones de pánico, las alarmas de urgencia, seguridad y solicitud de auxili
 
 Los menores de siete años sólo pueden hacer uso del transporte público de personas cuando estén acompañados por persona mayor de edad que se responsabilice de su seguridad.
 
-#### Capítulo V · DE LOS DERECHOS Y OBLIGACIONES DE LOS CONDUCTORES DE VEHÍCULOS PARTICULARES Y DEL TRANSPORTE PÚBLICO
+#### CAPÍTULO V · DE LOS DERECHOS Y OBLIGACIONES DE LOS CONDUCTORES DE VEHÍCULOS PARTICULARES Y DEL TRANSPORTE PÚBLICO
+
+(Ref. Según No. 684 del 10 de septiembre de 2021 y publicado en el P.O. No. 116 del 24 de septiembre de 2021).
 
 ##### Sección I · De los Derechos
 
@@ -1960,7 +1864,7 @@ I. Gozar del derecho al trabajo y seguridad social, conforme a lo establecido en
 
 II. Recibir capacitación periódica y actualizada para el correcto desempeño de su trabajo;
 
-III. Contar con los instrumentos necesario (sic) para el ejercicio de su labor en las condiciones de seguridad establecida en la Ley;
+III. Contar con los instrumentos necesarios para el ejercicio de su labor en las condiciones de seguridad establecida en la Ley;
 
 IV. Recibir un trato digno de patrones o jefes, de las autoridades y de los usuarios; y
 
@@ -1969,8 +1873,6 @@ V. Tener un ambiente de trabajo sano, adecuado, con planeación y organización 
 ##### Sección II · De las Obligaciones de los Conductores del Servicio Público de Transporte y de Vehículos Particulares
 
 ###### Artículo 101.
-
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
 
 Son obligaciones de los conductores:
 
@@ -1992,9 +1894,7 @@ VII. Contar con los documentos establecidos en la presente Ley, tales como la li
 
 En este caso, se les extenderá un certificado de aptitud, previo curso de capacitación a que deberán someterse, en los términos que se indiquen en el Reglamento de esta Ley.
 
-*ADICIONADO, P.O. 22 DE JULIO DE 2026*
-
-Queda prohibido a los conductores, durante la prestación del servicio, reproducir música o contenidos audiovisuales que promuevan la cultura de la violencia, hagan apología del delito o enaltezcan a personas vinculadas con actividades ilícitas.
+Queda prohibido a los conductores, durante la prestación del servicio, reproducir música o contenidos audiovisuales que promuevan la cultura de la violencia, hagan apología del delito o enaltezcan a personas vinculadas con actividades ilícitas. (Adic. Según Decreto No. 466, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 087, de fecha 22 de julio de 2026.)
 
 B) De Vehículos Particulares.
 
@@ -2052,6 +1952,8 @@ La autoridad competente realizará el respectivo control de alcoholimetría medi
 
 Cuando el conductor que se oponga o por sus condiciones físicas, no se pueda diagnosticar el grado de ebriedad en aire expirado por medio del alcoholímetro, el médico examinante quedará facultado para practicar el examen clínico.
 
+(Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
+
 ###### Artículo 102.
 
 Son obligaciones de los conductores del servicio público de transporte en materia de tránsito:
@@ -2068,9 +1970,7 @@ V. Obedecer las señales manuales y atender las medidas de seguridad que hagan l
 
 VI. Utilizar el claxon únicamente cuando se haga necesario;
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-VII. Contar con licencia de conducir vigente que le haya sido otorgada para la clase de vehículo que conduzca, así como traer en el vehículo la tarjeta de circulación vigente del mismo, y la póliza de seguro vigente con cobertura de al menos daños a terceros, que garantice su responsabilidad civil en caso de siniestro de tránsito;
+VII. Contar con licencia de conducir vigente que le haya sido otorgada para la clase de vehículo que conduzca, así como traer en el vehículo la tarjeta de circulación vigente del mismo, y la póliza de seguro vigente con cobertura de al menos daños a terceros, que garantice su responsabilidad civil en caso de siniestro de tránsito; (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 VIII. Obedecer las señales manuales que en los términos de la presente Ley realicen las personas autorizadas por los centros escolares dentro de su perímetro, o personas habilitadas en casos de emergencia;
 
@@ -2086,7 +1986,7 @@ XIII. Revisar las condiciones mecánicas de la unidad que manejen, comprobar el 
 
 XIV. Las demás que establezca esta Ley y el reglamento que de ella se derive.
 
-#### Capítulo VI · DE LOS DERECHOS Y OBLIGACIONES DE LOS CONCESIONARIOS Y PERMISIONARIOS
+#### CAPÍTULO VI · DE LOS DERECHOS Y OBLIGACIONES DE LOS CONCESIONARIOS Y PERMISIONARIOS
 
 ##### Sección I · De los Derechos
 
@@ -2104,9 +2004,7 @@ IV. Transmitir los derechos derivados de la concesión o permiso en los término
 
 V. Solicitar la prórroga de la vigencia de la concesión o permiso; y
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-VI. Proponer a la SGG la instrumentación de programas y acciones para el mejoramiento de las condiciones de operación, supervisión y cobro del servicio.
+VI. Proponer a la SGG la instrumentación de programas y acciones para el mejoramiento de las condiciones de operación, supervisión y cobro del servicio. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ##### Sección II · De las Obligaciones
 
@@ -2134,9 +2032,7 @@ IX. En el caso del servicio público de transporte de carga, cuando el usuario p
 
 X. Prestar el servicio con vehículos que reúnan las condiciones de peso, dimensión, capacidad y otras especificaciones, definida en el reglamento de esta Ley y en los manuales de esta materia, así como mantenerlos en condiciones óptimas de seguridad, físicas y electromecánicas;
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-XI. Cumplir con la cromática autorizada para cada modalidad, conservar los vehículos, equipos e instalaciones en óptimas condiciones físicas, en su caso, incorporar las modificaciones que sobre aspectos técnicos se establezcan en los manuales autorizados y no alterar la estructura original del vehículo sin autorización de la SGG;
+XI. Cumplir con la cromática autorizada para cada modalidad, conservar los vehículos, equipos e instalaciones en óptimas condiciones físicas, en su caso, incorporar las modificaciones que sobre aspectos técnicos se establezcan en los manuales autorizados y no alterar la estructura original del vehículo sin autorización de la SGG; (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 XII. Aceptar la intervención del Gobierno del Estado en la administración del servicio, en los casos en que el concesionario se niegue generalizada, sistemática o permanentemente a prestarlo, o exista una causa de utilidad pública;
 
@@ -2144,9 +2040,7 @@ XIII. Vigilar que sus operadores y personal relacionado con el servicio que pres
 
 XIV. Proporcionar en todo tiempo a las autoridades competentes que lo requieran, los datos, informes o documentos que le sean solicitados y que se relacionen con la operación de la concesión o permiso a efecto de conocer y evaluar la forma de prestación del servicio; y otorgarle las facilidades necesarias para la realización de las visitas de verificación e inspección;
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-XV. Registrar y mantener vigente la autorización ante la SGG de los operadores que prestarán el servicio;
+XV. Registrar y mantener vigente la autorización ante la SGG de los operadores que prestarán el servicio; (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 XVI. Renovar los vehículos que rebasen la antigüedad máxima permitida, de acuerdo a lo señalado en la presente Ley y en su Reglamento;
 
@@ -2164,9 +2058,7 @@ XXII. Abstenerse de colocar en los cristales del vehículo, rótulos, carteles y
 
 XXIII. Llevar la bitácora de mantenimiento en los vehículos destinados al servicio público en los términos del Reglamento;
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-XXIV. Notificar a la SGG, al menos con cuarenta y cinco días de anticipación, cuando decidan dejar de operar una concesión;
+XXIV. Notificar a la SGG, al menos con cuarenta y cinco días de anticipación, cuando decidan dejar de operar una concesión; (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 XXV. Someter las unidades destinadas a la prestación del servicio público de transporte a verificación periódica, a efecto de controlar la emisión de contaminantes a la atmósfera, de acuerdo con lo que establezca la legislación aplicable en materia ambiental;
 
@@ -2176,9 +2068,7 @@ XXVII. Abstenerse de realizar actos que impliquen competencia desleal respecto d
 
 XXVIII. Tratándose de las modalidades del servicio de transporte público de personas, deberá admitir como medio de pago de la tarifa el que determine la autoridad competente, basado preferentemente en medios de pago electrónicos; así como utilizar, en todos sus vehículos, la tecnología y dispositivos señalados por la misma;
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-XXIX. Tratándose de los concesionarios del SIT, prestar el servicio y operar sus unidades de conformidad con las instrucciones que reciban de la SEBIDES a través del que será dirigida su actividad diaria en la red integrada de transporte de la que formen parte, con la aprobación de la autoridad competente;
+XXIX. Tratándose de los concesionarios del SIT, prestar el servicio y operar sus unidades de conformidad con las instrucciones que reciban de la SEBIDES a través del que será dirigida su actividad diaria en la red integrada de transporte de la que formen parte, con la aprobación de la autoridad competente; (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 XXX. Resarcir a los usuarios y a los terceros, por los daños físicos o patrimoniales que se les causen, con motivo de la prestación del servicio sujeto a concesión o permiso;
 
@@ -2186,9 +2076,7 @@ XXXI. Constituir en tiempo y forma las garantías en los términos establecidos 
 
 XXXII. Otorgar capacitación permanente a los operadores del transporte público en cualquiera de sus modalidades, mediante un mínimo de tres cursos al año;
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-XXXIII. Abstenerse de sustituir de forma temporal o definitiva los vehículos registrados para otorgar el servicio, aun y cuando sea por períodos cortos, debido al mantenimiento preventivo y correctivo que se le dé, si no es con la autorización por escrito de la SGG;
+XXXIII. Abstenerse de sustituir de forma temporal o definitiva los vehículos registrados para otorgar el servicio, aun y cuando sea por períodos cortos, debido al mantenimiento preventivo y correctivo que se le dé, si no es con la autorización por escrito de la SGG; (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 XXXIV. No hacer uso de la vía pública para el establecimiento de terminales, sitios o estacionamiento, salvo autorización expresa de la autoridad competente. La ubicación y proyectos de las terminales deberán ser previamente aprobados por las autoridades competentes;
 
@@ -2200,21 +2088,15 @@ XXXVII. Prestar el servicio bajo las condiciones que establezca el Ejecutivo del
 
 XXXVIII. No permitir que viajen personas en los lugares destinados a la carga;
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-XXXIX. Presentar la revista vehicular en las formas, procedimientos y términos que la SGG determine, debiendo pagar los derechos correspondientes, conforme lo determine el Reglamento. La revista físico-mecánica será anual;
+XXXIX. Presentar la revista vehicular en las formas, procedimientos y términos que la SGG determine, debiendo pagar los derechos correspondientes, conforme lo determine el Reglamento. La revista físico-mecánica será anual; (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 XL. Realizar de manera periódica y aleatoria exámenes de antidopaje a los conductores, así como permitir a las autoridades correspondientes la realización de dichos exámenes;
 
 XLI. Acreditar ante la autoridad que todos los trabajadores que presten el servicio gocen de las prestaciones laborales y de seguridad social según lo establezca la normatividad aplicable, de acuerdo al trabajo contratado y hacerlo del conocimiento a la autoridad competente;
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-XLII. El concesionario deberá cumplir con la obligación establecida en el párrafo que antecede a los treinta días posteriores al otorgamiento de la concesión, en cada revista vehicular, al solicitar la renovación de la concesión o cuando exista una queja ante la SGG por parte del operador;
+XLII. El concesionario deberá cumplir con la obligación establecida en el párrafo que antecede a los treinta días posteriores al otorgamiento de la concesión, en cada revista vehicular, al solicitar la renovación de la concesión o cuando exista una queja ante la SGG por parte del operador; (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 XLIII. Aplicar las exenciones de pago, tarifas preferenciales y otros beneficios en favor del usuario en los casos previstos por esta Ley y su Reglamento;
-
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
 
 XLIV. Destinar en los vehículos de transporte colectivo, dos asientos en vehículos de hasta veinte pasajeros para uso prioritario de personas con movilidad limitada, y cuatro asientos en vehículos de hasta cuarenta pasajeros en la misma condición.
 
@@ -2222,51 +2104,43 @@ Asimismo, deberán destinar el 20 por ciento de los asientos para uso exclusivo 
 
 Todos estos asientos deberán estar situados cerca de la puerta de acceso;
 
+(Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
+
 XLV. Los vehículos de transporte colectivo deberán estar adaptados para el ascenso y descenso de personas con movilidad limitada;
 
 XLVI. Los vehículos de transporte colectivo deberán contar con equipo especializado que facilite su uso a cualquier persona con discapacidad. La cantidad de vehículos que deberán ser adaptados para prestar de manera adecuada el servicio, serán determinados de conformidad con los estudios que al efecto elabore la autoridad competente;
 
 XLVII. Los concesionarios podrán realizar convenios con las diversas instituciones públicas y privadas para establecer las adaptaciones necesarias para personas con movilidad limitada, en los vehículos de transporte colectivo;
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-XLVIII. Instalar y mantener en buen funcionamiento la tecnología de acopio de información operacional según lo establezca la SGG;
+XLVIII. Instalar y mantener en buen funcionamiento la tecnología de acopio de información operacional según lo establezca la SGG; (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 XLIX. Colocar y mantener en un lugar visible dentro de los vehículos del servicio de transporte, el catálogo de derechos de los usuarios y los números telefónicos de emergencia, información general y aquellos donde los usuarios puedan canalizar sus quejas y sugerencias;
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-L. Mantener en funcionamiento, durante la prestación del servicio, los equipos del sistema de recaudo y de monitoreo aprobados por la SGG;
+L. Mantener en funcionamiento, durante la prestación del servicio, los equipos del sistema de recaudo y de monitoreo aprobados por la SGG; (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 LI. Abstenerse de instalar u operar en los vehículos de servicio, cualquier tipo de equipo que emita sonidos o luces que dificulten la concentración de los conductores de la unidad o de otros vehículos, que causen molestias a los pasajeros y aditamentos en los cristales que obstruyan la visibilidad hacia o desde el interior del vehículo;
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-LII. Proporcionar capacitación a sus conductores conforme a los contenidos autorizados por la SGG;
+LII. Proporcionar capacitación a sus conductores conforme a los contenidos autorizados por la SGG; (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 LIII. Verificar que sus conductores se presenten a laborar con el uniforme correspondiente;
 
 LIV. No permitir que sus conductores presten el servicio bajo el efecto del consumo de alcohol, drogas, enervantes o psicotrópicos de cualquier tipo, siendo solidariamente responsable en caso de incumplimiento de esta disposición;
 
-*ADICIONADA, P.O. 22 DE JULIO DE 2026*
+LV. No permitir a los conductores, durante la prestación del servicio la reproducción de música o contenidos audiovisuales que promuevan la cultura de la violencia, hagan apología del delito o enaltezcan a personas vinculadas con actividades ilícitas; (Adic. Según Decreto No. 466, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 087, de fecha 22 de julio de 2026.)
 
-LV. No permitir a los conductores, durante la prestación del servicio la reproducción de música o contenidos audiovisuales que promuevan la cultura de la violencia, hagan apología del delito o enaltezcan a personas vinculadas con actividades ilícitas;
+LVI. Cumplir con las estipulaciones que para la prestación de los servicios le fije la concesión o permiso respectivo, de acuerdo con esta Ley y disposiciones que por causa de interés social dicte el Ejecutivo del Estado; (Adic. Según Decreto No. 466, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 087, de fecha 22 de julio de 2026.)
 
-LVI. Cumplir con las estipulaciones que para la prestación de los servicios le fije la concesión o permiso respectivo, de acuerdo con esta Ley y disposiciones que por causa de interés social dicte el Ejecutivo del Estado;
+LVII. Cobrar por el transporte de personas el precio establecido en las tarifas aprobadas previamente por el Ejecutivo del Estado, o en su caso, la contraprestación acordada con el usuario. En el caso del servicio público de transporte de carga, cobrar la contraprestación establecida en el contrato celebrado por escrito con el usuario; (Adic. Según Decreto No. 466, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 087, de fecha 22 de julio de 2026.)
 
-LVII. Cobrar por el transporte de personas el precio establecido en las tarifas aprobadas previamente por el Ejecutivo del Estado, o en su caso, la contraprestación acordada con el usuario. En el caso del servicio público de transporte de carga, cobrar la contraprestación establecida en el contrato celebrado por escrito con el usuario;
+LVIII. Vigilar que los conductores de los vehículos obtengan la licencia y certificado de aptitud respectivos y cumplan con las disposiciones legales de la materia; (Adic. Según Decreto No. 466, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 087, de fecha 22 de julio de 2026.)
 
-LVIII. Vigilar que los conductores de los vehículos obtengan la licencia y certificado de aptitud respectivos y cumplan con las disposiciones legales de la materia;
+LIX. Instalar botones de pánico en las unidades de transporte público; y (Adic. Según Decreto No. 466, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 087, de fecha 22 de julio de 2026.)
 
-LIX. Instalar botones de pánico en las unidades de transporte público; y
-
-LX. Las demás que señalen esta Ley y otras disposiciones legales, reglamentarias y administrativas.
+LX. Las demás que señalen esta Ley y otras disposiciones legales, reglamentarias y administrativas. (Adic. Según Decreto No. 466, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 087, de fecha 22 de julio de 2026.)
 
 ###### Artículo 105.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Las personas morales, que por concesión del Ejecutivo del Estado exploten el servicio público de transporte, estarán obligadas a llevar un libro de registro de sus miembros, asignándole a cada uno de ellos el número de orden que le corresponda. Asimismo, deberán llevar un libro de actas debidamente foliado y autorizado por la SGG.
+Las personas morales, que por concesión del Ejecutivo del Estado exploten el servicio público de transporte, estarán obligadas a llevar un libro de registro de sus miembros, asignándole a cada uno de ellos el número de orden que le corresponda. Asimismo, deberán llevar un libro de actas debidamente foliado y autorizado por la SGG. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 106.
 
@@ -2278,9 +2152,7 @@ En caso de emergencia, desastres naturales y circunstancias análogas todos los 
 
 ###### Artículo 108.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Los concesionarios del servicio público estarán obligados a remitir mensualmente a la SGG, informes estadísticos sobre el transporte, número de pasajeros, señalando ascensos y descensos. El reglamento precisará fechas, formatos y demás elementos para que se cumpla esta disposición.
+Los concesionarios del servicio público estarán obligados a remitir mensualmente a la SGG, informes estadísticos sobre el transporte, número de pasajeros, señalando ascensos y descensos. El reglamento precisará fechas, formatos y demás elementos para que se cumpla esta disposición. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 En el momento que se implemente el sistema electrónico de recaudo, los concesionarios cesarán de remitir los informes señalados en el párrafo anterior, y el registro de información se llevará de manera sistematizada.
 
@@ -2292,13 +2164,11 @@ En los vehículos de servicio público de transporte de pasajeros no serán admi
 
 En vehículos de servicio público de pasajeros urbano convencional y en el SIT, queda prohibido llevar animales, bultos, paquetes u otros análogos que por su condición, su volumen, aspecto, ruido o mal olor puedan causar molestias a los pasajeros, quienes podrán exigirle al conductor del vehículo y a los inspectores de transportes que se cumpla con lo establecido en este artículo, o presentar la queja referida en esta Ley.
 
-#### Capítulo VII · DE LA CAPACITACIÓN Y ADIESTRAMIENTO DE CONDUCTORES DEL TRANSPORTE PÚBLICO
+#### CAPÍTULO VII · DE LA CAPACITACIÓN Y ADIESTRAMIENTO DE CONDUCTORES DEL TRANSPORTE PÚBLICO
 
 ###### Artículo 111.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-La SEBIDES con la participación de los concesionarios y permisionarios, promoverá en el ramo de capacitación y adiestramiento, la creación y operación de un Centro de Formación de Conductores del Servicio Público, mediante la vinculación con instituciones de carácter educativo, preferentemente aquellas dedicadas a la formación para y en el trabajo, que tengan infraestructura suficiente a nivel estatal para cumplir con este objetivo.
+La SEBIDES con la participación de los concesionarios y permisionarios, promoverá en el ramo de capacitación y adiestramiento, la creación y operación de un Centro de Formación de Conductores del Servicio Público, mediante la vinculación con instituciones de carácter educativo, preferentemente aquellas dedicadas a la formación para y en el trabajo, que tengan infraestructura suficiente a nivel estatal para cumplir con este objetivo. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 112.
 
@@ -2306,15 +2176,13 @@ Para lograr una Movilidad Sustentable, será necesaria una prestación pertinent
 
 ###### Artículo 113.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Los conductores de servicio público, al momento de obtener por primera ocasión o renovar su certificado de aptitud al término de su vigencia, acreditarán haber aprobado los cursos de capacitación y actualización programados por la SGG, ya sea a través del Centro de Formación de Conductores del Servicio Público o de cualquier otra institución educativa acreditada para tal fin.
+Los conductores de servicio público, al momento de obtener por primera ocasión o renovar su certificado de aptitud al término de su vigencia, acreditarán haber aprobado los cursos de capacitación y actualización programados por la SGG, ya sea a través del Centro de Formación de Conductores del Servicio Público o de cualquier otra institución educativa acreditada para tal fin. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 114.
 
 Los planes y programas de capacitación y adiestramiento, estarán establecidos en el reglamento de la presente Ley.
 
-#### Capítulo VIII · DE LAS QUEJAS Y DENUNCIA CIUDADANA
+#### CAPÍTULO VIII · DE LAS QUEJAS Y DENUNCIA CIUDADANA
 
 ###### Artículo 115.
 
@@ -2348,23 +2216,25 @@ Para la atención y seguimiento a las quejas contra concesionarios, permisionari
 
 Las autoridades correspondientes establecerán en las áreas administrativas de la dependencia, y organismos descentralizados relacionados con la prestación de los servicios públicos de transporte, unidades de información y quejas que posibiliten a los interesados ejercer el derecho de petición, mediante la expresión de sus inconformidades o propuestas.
 
-### Título OCTAVO · DE LOS ACTORES DE LA MOVILIDAD Y DEL SISTEMA DE TRANSPORTE
+### TÍTULO OCTAVO · DE LOS ACTORES DE LA MOVILIDAD Y DEL SISTEMA DE TRANSPORTE
 
-#### Capítulo I · ACTORES DE LA MOVILIDAD
+(Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
+
+#### CAPÍTULO I · ACTORES DE LA MOVILIDAD
+
+(Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 121.
 
-(DEROGADO, P.O. 6 DE NOVIEMBRE DE 2024)
+Derogado. (Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 122.
 
-(DEROGADO, P.O. 6 DE NOVIEMBRE DE 2024)
+Derogado. (Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 123.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Se consideran actores de la Movilidad, los siguientes:
+Se consideran actores de la Movilidad, los siguientes: (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 I. Personas con movilidad limitada;
 
@@ -2394,7 +2264,7 @@ g. Empresas de monitoreo y control.
 
 VII. Conductor del transporte particular.
 
-#### Capítulo II · DEL SISTEMA DE TRANSPORTE
+#### CAPÍTULO II · DEL SISTEMA DE TRANSPORTE
 
 ###### Artículo 124.
 
@@ -2496,9 +2366,7 @@ Para la prestación del servicio de carga, la SGG verificará la operación para
 
 ###### Artículo 136.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Quienes presten el servicio de transporte público, quedan sujetos al cumplimiento de la normatividad relativa a las Especificaciones Técnicas y a las condiciones de operación que determine la SGG así como a los términos que se hayan establecido en el Título de Concesión o Permiso en su caso.
+Quienes presten el servicio de transporte público, quedan sujetos al cumplimiento de la normatividad relativa a las Especificaciones Técnicas y a las condiciones de operación que determine la SGG así como a los términos que se hayan establecido en el Título de Concesión o Permiso en su caso. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 137.
 
@@ -2526,9 +2394,7 @@ El servicio público de transporte de personas estará sujeto a horarios, itiner
 
 ###### Artículo 139.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Las zonas aprobadas por el Ejecutivo del Estado para la prestación del servicio público de transporte de personas, sólo podrán ser modificadas por él mismo, acorde a las necesidades del servicio, con base en el dictamen de la SGG que podrá contar con el apoyo de SEBIDES.
+Las zonas aprobadas por el Ejecutivo del Estado para la prestación del servicio público de transporte de personas, sólo podrán ser modificadas por él mismo, acorde a las necesidades del servicio, con base en el dictamen de la SGG que podrá contar con el apoyo de SEBIDES. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ##### Sección III · Del Transporte Privado
 
@@ -2536,7 +2402,7 @@ Las zonas aprobadas por el Ejecutivo del Estado para la prestación del servicio
 
 Es aquel destinado para satisfacer el servicio particular de su propietario para el transporte de personas o cosas y no sujeto a concesión de servicio público de transporte.
 
-#### Capítulo III · DE LAS MODALIDADES DEL SERVICIO PÚBLICO DE TRANSPORTE DE PERSONAS
+#### CAPÍTULO III · DE LAS MODALIDADES DEL SERVICIO PÚBLICO DE TRANSPORTE DE PERSONAS
 
 ###### Artículo 141.
 
@@ -2558,7 +2424,7 @@ VII. De taxi. Es aquel destinado al traslado de personas, sin encontrarse sujeto
 
 VIII. De Bicicleta Pública. Son aquellos que ponen el servicio de bicicletas a disposición de un grupo de usuarios para que sean utilizadas como modo de transporte de uso individual y de manera temporal.
 
-#### Capítulo IV · DEL SERVICIO PÚBLICO DE TRANSPORTE COLECTIVO
+#### CAPÍTULO IV · DEL SERVICIO PÚBLICO DE TRANSPORTE COLECTIVO
 
 ###### Artículo 142.
 
@@ -2574,9 +2440,7 @@ El SIT también forma parte del Servicio Público de Transporte Colectivo.
 
 ###### Artículo 143.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-El servicio de transporte público colectivo se sujetará a las disposiciones contenidas en la presente Ley y las normas reglamentarias que de esta emanen, así como a los lineamientos, parámetros de operación, manuales y normas técnicas que al efecto expida el Ejecutivo del Estado, con el soporte técnico de la SGG y la SEBIDES.
+El servicio de transporte público colectivo se sujetará a las disposiciones contenidas en la presente Ley y las normas reglamentarias que de esta emanen, así como a los lineamientos, parámetros de operación, manuales y normas técnicas que al efecto expida el Ejecutivo del Estado, con el soporte técnico de la SGG y la SEBIDES. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 144.
 
@@ -2584,9 +2448,7 @@ En el caso de que dos o más poblaciones integren una sola mancha urbana o forme
 
 ###### Artículo 145.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-La SGG establecerá las especificaciones técnicas y los planes de operación del servicio, los que deberán contener el horario, número y modelo de vehículos para operar la ruta, así como los números económicos asignados a cada despacho. La SGG notificará a cada concesionario el plan de operación de la ruta, así como el mecanismo de rotación equitativo.
+La SGG establecerá las especificaciones técnicas y los planes de operación del servicio, los que deberán contener el horario, número y modelo de vehículos para operar la ruta, así como los números económicos asignados a cada despacho. La SGG notificará a cada concesionario el plan de operación de la ruta, así como el mecanismo de rotación equitativo. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 146.
 
@@ -2594,7 +2456,7 @@ Los vehículos para prestar el servicio público de transporte colectivo urbano 
 
 Cuando se otorgue una nueva concesión, los modelos de los vehículos que se autoricen serán del mismo año en que se otorgue ésta.
 
-Tratándose de renovación de concesión o ampliación de permiso, el vehículo que se autorice será el mismo que ya se utilizaba al solicitar la renovación, debiéndose encontrar en óptimas condiciones para la prestación el (sic) servicio, sin que exceda de la vida útil prevista en el primer párrafo.
+Tratándose de renovación de concesión o ampliación de permiso, el vehículo que se autorice será el mismo que ya se utilizaba al solicitar la renovación, debiéndose encontrar en óptimas condiciones para la prestación el servicio, sin que exceda de la vida útil prevista en el primer párrafo.
 
 ###### Artículo 147.
 
@@ -2612,15 +2474,11 @@ V. Despachos, son la salida programada de los vehículos, durante el horario del
 
 ###### Artículo 148.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Para una mayor supervisión y control del servicio, la SGG podrá auxiliarse de un sistema de monitoreo propio diseñado por terceros o por la SEBIDES que le facilite la administración de itinerarios, paradas autorizadas, horarios, frecuencias, velocidad y otros elementos de operación; el que servirá de elemento probatorio para aplicar procedimientos administrativos de sanciones por faltas a la presente Ley, su Reglamento y a los parámetros de operación y calidad de servicio fijados por la SGG.
+Para una mayor supervisión y control del servicio, la SGG podrá auxiliarse de un sistema de monitoreo propio diseñado por terceros o por la SEBIDES que le facilite la administración de itinerarios, paradas autorizadas, horarios, frecuencias, velocidad y otros elementos de operación; el que servirá de elemento probatorio para aplicar procedimientos administrativos de sanciones por faltas a la presente Ley, su Reglamento y a los parámetros de operación y calidad de servicio fijados por la SGG. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 149.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-La SGG podrá modificar los horarios de servicio y ubicación de paradas autorizadas, así como bases de ruta y terminales, previa realización del estudio técnico correspondiente por la SEBIDES. La modificación podrá hacerse de oficio por la autoridad competente o a solicitud expresa del concesionario.
+La SGG podrá modificar los horarios de servicio y ubicación de paradas autorizadas, así como bases de ruta y terminales, previa realización del estudio técnico correspondiente por la SEBIDES. La modificación podrá hacerse de oficio por la autoridad competente o a solicitud expresa del concesionario. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 150.
 
@@ -2628,15 +2486,11 @@ Los concesionarios podrán enrolar sus vehículos entre las rutas concesionadas 
 
 ###### Artículo 151.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-El itinerario de una ruta o la cantidad de vehículos para operar en una ruta, podrán variarse cuando resulte necesario para la mejora sustancial del servicio, con sustento en los estudios técnicos que al efecto realice la SGG. En todo caso, se evitará el crecimiento innecesario de rutas y vehículos o la superposición innecesaria de rutas, en detrimento de la calidad y rentabilidad del servicio.
+El itinerario de una ruta o la cantidad de vehículos para operar en una ruta, podrán variarse cuando resulte necesario para la mejora sustancial del servicio, con sustento en los estudios técnicos que al efecto realice la SGG. En todo caso, se evitará el crecimiento innecesario de rutas y vehículos o la superposición innecesaria de rutas, en detrimento de la calidad y rentabilidad del servicio. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 152.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-La SGG podrá implementar, previo estudio técnico, la reestructuración de las rutas del servicio colectivo, procurando racionalizar el uso de la infraestructura vial existente, así como disminuir la contaminación ambiental. Para caso de llevar a cabo dicha reestructuración, el reglamento que se derive de la presente Ley establecerá las bases, requisitos y el procedimiento correspondiente.
+La SGG podrá implementar, previo estudio técnico, la reestructuración de las rutas del servicio colectivo, procurando racionalizar el uso de la infraestructura vial existente, así como disminuir la contaminación ambiental. Para caso de llevar a cabo dicha reestructuración, el reglamento que se derive de la presente Ley establecerá las bases, requisitos y el procedimiento correspondiente. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 153.
 
@@ -2648,27 +2502,19 @@ Los concesionarios del servicio deberán contar con un sistema de recaudo de la 
 
 En caso de que para la prestación de este servicio los concesionarios contraten a un tercero, será supervisada por la SGG, prevaleciendo las mejores condiciones del mercado y eficiencia en el servicio.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-En todo caso, la SGG y la SEBIDES deberán tener acceso a la información generada en este sistema.
+En todo caso, la SGG y la SEBIDES deberán tener acceso a la información generada en este sistema. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 155.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-El Centro de Control del Sistema de Monitoreo de Flota permitirá la verificación del cumplimiento de los planes de operación establecidos para cada ruta y será administrado por la SGG.
+El Centro de Control del Sistema de Monitoreo de Flota permitirá la verificación del cumplimiento de los planes de operación establecidos para cada ruta y será administrado por la SGG. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 156.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Los concesionarios del servicio de transporte público podrán organizarse o asociarse, con enfoque empresarial, dentro de su actividad podrán presentar propuestas a la SGG para la formulación de planes y programas tendientes a una mayor eficiencia, seguridad y una óptima, equitativa y racional operación del servicio, en beneficio de los usuarios y de los propios asociados.
+Los concesionarios del servicio de transporte público podrán organizarse o asociarse, con enfoque empresarial, dentro de su actividad podrán presentar propuestas a la SGG para la formulación de planes y programas tendientes a una mayor eficiencia, seguridad y una óptima, equitativa y racional operación del servicio, en beneficio de los usuarios y de los propios asociados. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 157.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Cuando la ejecución de los planes y programas a que se refiere el artículo anterior incida en la prestación de los servicios, los concesionarios deberán obtener de la SGG, la aprobación correspondiente e implementarlos en los términos y condiciones que este lo determine.
+Cuando la ejecución de los planes y programas a que se refiere el artículo anterior incida en la prestación de los servicios, los concesionarios deberán obtener de la SGG, la aprobación correspondiente e implementarlos en los términos y condiciones que este lo determine. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 158.
 
@@ -2676,9 +2522,7 @@ Los concesionarios podrán celebrar convenios y organizarse entre sí o con terc
 
 ###### Artículo 159.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Las personas morales concesionarias y las que agrupen a los concesionarios, están obligadas a llevar un registro de sus integrantes y a hacer del conocimiento de la SGG cualquier cambio o modificación.
+Las personas morales concesionarias y las que agrupen a los concesionarios, están obligadas a llevar un registro de sus integrantes y a hacer del conocimiento de la SGG cualquier cambio o modificación. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 En caso de transmisión de acciones o partes sociales de las personas morales concesionarias, éstas tendrán la obligación de informar a la SGG, a efecto de modificar los registros, salvaguardar la correcta y continua prestación de los servicios y evitar la creación de prácticas monopólicas.
 
@@ -2694,47 +2538,37 @@ El servicio de rutas convencionales, es aquel cuyas rutas de manera individual s
 
 ###### Artículo 162.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-En el servicio de rutas convencionales, la SGG acordará con los concesionarios las medidas pertinentes para mantener el equilibrio entre la oferta y la demanda y evitar la superposición innecesaria de rutas, así como la sobreoferta del servicio, con base en los estudios técnicos.
+En el servicio de rutas convencionales, la SGG acordará con los concesionarios las medidas pertinentes para mantener el equilibrio entre la oferta y la demanda y evitar la superposición innecesaria de rutas, así como la sobreoferta del servicio, con base en los estudios técnicos. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 163.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-En caso de superposición innecesaria de rutas, podrán ser establecidas por la SGG las Rutas Únicas, de conformidad con los estudios técnicos que realice y porque así convenga al sistema de transporte en una ciudad, cuando identifique que dos o más rutas concurren en un tramo determinado y se estén presentando condiciones de sobreoferta que afecte la operación y rentabilidad del servicio en perjuicio de las concesiones, en cuyo caso otorgará una sola concesión, en los términos que se establezcan en el Reglamento que se derive de la presente Ley.
+En caso de superposición innecesaria de rutas, podrán ser establecidas por la SGG las Rutas Únicas, de conformidad con los estudios técnicos que realice y porque así convenga al sistema de transporte en una ciudad, cuando identifique que dos o más rutas concurren en un tramo determinado y se estén presentando condiciones de sobreoferta que afecte la operación y rentabilidad del servicio en perjuicio de las concesiones, en cuyo caso otorgará una sola concesión, en los términos que se establezcan en el Reglamento que se derive de la presente Ley. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 164.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-La SGG establecerá los planes de operación para cada una de las rutas convencionales del servicio de transporte público colectivo urbano convencional que consistirá en ajustar la oferta a las condiciones cambiantes de la demanda durante el día, pudiendo aumentar o disminuir la flota vehicular autorizada, según corresponda.
+La SGG establecerá los planes de operación para cada una de las rutas convencionales del servicio de transporte público colectivo urbano convencional que consistirá en ajustar la oferta a las condiciones cambiantes de la demanda durante el día, pudiendo aumentar o disminuir la flota vehicular autorizada, según corresponda. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 165.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Los concesionarios del servicio de transporte público colectivo urbano convencional, podrán proponer su plan de operación ante la SGG, quien revisará la propuesta y, en su caso, aprobará o modificará dicho plan.
+Los concesionarios del servicio de transporte público colectivo urbano convencional, podrán proponer su plan de operación ante la SGG, quien revisará la propuesta y, en su caso, aprobará o modificará dicho plan. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ##### Sección II · Del Transporte Suburbano y Foráneo
 
 ###### Artículo 166.
 
-El servicio de transporte público suburbano e (sic) foráneo podrá prestarse con las siguientes categorías:
+El servicio de transporte público suburbano e foráneo podrá prestarse con las siguientes categorías:
 
 I. Primera. Es el que se proporciona con vehículos equipados con aire acondicionado, asientos reclinables de material acojinado y equipo de sonido. Los pasajeros viajan sentados sin alterar el número de asientos que de diseño de fábrica tiene el vehículo; y
 
 II. Segunda. Es el que se proporciona con vehículos convencionales, con características básicas de comodidad, seguridad e higiene.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Los tipos de vehículos, sus características y especificaciones técnicas para la operación del servicio en las rutas de cada modalidad de servicio se establecerán en las normas reglamentarias de esta Ley. La tarifa será diferenciada entre ambas categorías y se sustentará en los estudios técnicos que para este efecto realice la SEBIDES.
+Los tipos de vehículos, sus características y especificaciones técnicas para la operación del servicio en las rutas de cada modalidad de servicio se establecerán en las normas reglamentarias de esta Ley. La tarifa será diferenciada entre ambas categorías y se sustentará en los estudios técnicos que para este efecto realice la SEBIDES. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 167.
 
 Las rutas del servicio de transporte suburbano podrán integrarse de manera tarifaria con rutas del servicio urbano en aquellos Municipios en donde opere un sistema de rutas integradas.
 
-#### Capítulo V · DEL SERVICIO PÚBLICO DEL TRANSPORTE MIXTO
+#### CAPÍTULO V · DEL SERVICIO PÚBLICO DEL TRANSPORTE MIXTO
 
 ###### Artículo 168.
 
@@ -2748,7 +2582,7 @@ II. Tranvía o tropical: Es el servicio público de transporte foráneo destinad
 
 El ascenso y descenso de personas y la pequeña carga al interior de la zona urbana de un Municipio o tramos carreteros, deberá realizarse observando las medidas viales y de seguridad reglamentarias.
 
-#### Capítulo VI · DEL SERVICIO TRANSPORTE ESCOLAR
+#### CAPÍTULO VI · DEL SERVICIO TRANSPORTE ESCOLAR
 
 ###### Artículo 170.
 
@@ -2762,9 +2596,7 @@ La SGG supervisará que el conductor cuente con la constancia de capacitación v
 
 ###### Artículo 172.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-La SGG establecerá en el Manual de Especificaciones Técnicas, que los vehículos de transporte escolar, permitan mejorar las condiciones de seguridad, comodidad e higiene de sus usuarios, así como establecer las características para su identificación y control.
+La SGG establecerá en el Manual de Especificaciones Técnicas, que los vehículos de transporte escolar, permitan mejorar las condiciones de seguridad, comodidad e higiene de sus usuarios, así como establecer las características para su identificación y control. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 Se podrán modificar vehículos respecto a sus características originales de fábrica con la intención de dar mayor capacidad de pasajeros, así como el cambio de ubicación o distribución de asientos, previa autorización de la SGG.
 
@@ -2776,7 +2608,7 @@ Para seguridad de los usuarios, el conductor del vehículo deberá cerciorarse q
 
 El servicio de transporte para las personas referidas en el artículo anterior, deberá sujetarse a los itinerarios, horarios y tarifa acordada con el usuario.
 
-#### Capítulo VII · DEL SERVICIO TRANSPORTE DE PERSONAS CON DISCAPACIDAD
+#### CAPÍTULO VII · DEL SERVICIO TRANSPORTE DE PERSONAS CON DISCAPACIDAD
 
 ###### Artículo 174.
 
@@ -2786,7 +2618,7 @@ El servicio de transporte para las personas referidas en el artículo anterior, 
 
 Para el inicio de la prestación del servicio público de transporte en esta modalidad no podrán tener una antigüedad mayor a los 10 años. La SGG podrá autorizar la ampliación de la vida útil por el periodo de dos años, hasta en dos ocasiones, siempre que de la revisión física y electromecánica se desprenda que se encuentra en condiciones óptimas para continuar prestando el servicio. La antigüedad máxima del vehículo con que el permisionario o concesionario inicie la prestación del servicio, estará sujeta a la aprobación de la revisión físico electro-mecánica, En todo caso cuando el vehículo no sea de modelo reciente deberá encontrarse en óptimas condiciones para iniciar la prestación del servicio.
 
-#### Capítulo VIII · DEL SERVICIO TRANSPORTE TURÍSTICO
+#### CAPÍTULO VIII · DEL SERVICIO TRANSPORTE TURÍSTICO
 
 ###### Artículo 175.
 
@@ -2804,7 +2636,7 @@ La SGG, cuando exista demanda extraordinaria del servicio de turismo, podrá aut
 
 El personal, operadores y ayudantes en la prestación del servicio exclusivo de turismo, deberá satisfacer los requisitos que al efecto señale la SGG y la opinión del Consejo, conforme a los ordenamientos sobre la materia.
 
-#### Capítulo IX · DEL SERVICIO DE TRANSPORTE DE PERSONAL DE EMPRESAS
+#### CAPITULO IX · DEL SERVICIO DE TRANSPORTE DE PERSONAL DE EMPRESAS
 
 ###### Artículo 179.
 
@@ -2820,7 +2652,7 @@ Es obligación del concesionario para prestar este servicio público, así como 
 
 Las autoridades de tránsito deberán dar aviso de inmediato a la Dirección de Trabajo y Previsión Social cuando de la aplicación de esta Ley y su Reglamento detecten que se está incumpliendo con lo dispuesto en este artículo a efecto de que se inicien las acciones y procedimientos correspondientes.
 
-#### Capítulo X · DEL SERVICIO DE TRANSPORTE PÚBLICO DE TAXIS
+#### CAPÍTULO X · DEL SERVICIO DE TRANSPORTE PÚBLICO DE TAXIS
 
 ###### Artículo 181.
 
@@ -2844,9 +2676,7 @@ El servicio de transporte público de taxi se prestará con vehículos motorizad
 
 ###### Artículo 186.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-La SGG establecerá y autorizará medidas para la implementación de tecnología que contribuya a elevar la calidad, seguridad y accesibilidad del servicio público de taxi, así como facilitar y transparentar la aplicación de tarifas.
+La SGG establecerá y autorizará medidas para la implementación de tecnología que contribuya a elevar la calidad, seguridad y accesibilidad del servicio público de taxi, así como facilitar y transparentar la aplicación de tarifas. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 187.
 
@@ -2856,7 +2686,7 @@ Los concesionarios del servicio de taxi deberán organizarse en sitios fijos, ro
 
 La operación y administración de un sitio o base, estará establecida en el Reglamento de la presente Ley.
 
-#### Capítulo XI · SISTEMA DE BICICLETA PÚBLICA
+#### CAPÍTULO XI · SISTEMA DE BICICLETA PÚBLICA
 
 ###### Artículo 189.
 
@@ -2864,21 +2694,15 @@ Se entenderá como Sistema de Bicicleta Pública a los Sistemas de Transporte P�
 
 Este servicio podrá complementar el SIT para satisfacer la demanda de viajes cortos en la ciudad de manera eficiente. Quienes utilicen este Sistema, podrán acceder a una bicicleta en una ciclo-estación o zona de estacionamiento definida y dejarla en una estación distinta.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-El Ejecutivo del Estado a través de la SEBIDES será el rector para la planeación, la operación y la supervisión de los Sistemas de Bicicleta Pública en el estado, de acuerdo a la presente Ley y su Reglamento.
+El Ejecutivo del Estado a través de la SEBIDES será el rector para la planeación, la operación y la supervisión de los Sistemas de Bicicleta Pública en el estado, de acuerdo a la presente Ley y su Reglamento. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 190.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Todo lo relacionado con el funcionamiento del Sistema, como tecnología, los polígonos de servicio, los horarios, las especificaciones del servicio, de la tarifa, cobros y las condiciones de uso y demás especificaciones, estarán establecidos en los lineamientos que expida la SEBIDES y el Reglamento de la presente Ley.
+Todo lo relacionado con el funcionamiento del Sistema, como tecnología, los polígonos de servicio, los horarios, las especificaciones del servicio, de la tarifa, cobros y las condiciones de uso y demás especificaciones, estarán establecidos en los lineamientos que expida la SEBIDES y el Reglamento de la presente Ley. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 191.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-La SEBIDES será la responsable de monitorear la operación del Sistema y el cumplimiento de los niveles de servicios incluidos en el contrato de operación y mantenimiento con la empresa operadora, y en su caso aplicar las sanciones y multas por su incumplimiento.
+La SEBIDES será la responsable de monitorear la operación del Sistema y el cumplimiento de los niveles de servicios incluidos en el contrato de operación y mantenimiento con la empresa operadora, y en su caso aplicar las sanciones y multas por su incumplimiento. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 192.
 
@@ -2888,7 +2712,7 @@ Toda información generada por la operación del Sistema, podrá ser utilizada c
 
 Cuando exista un conflicto entre dos o más concesionarios o permisionarios por motivo de zonas, horarios o itinerarios, compete a la SGG a través de la Autoridad de Vialidad y Transportes conocerlo y oyendo a las partes, resolverá en definitiva.
 
-#### Capítulo XII · DEL SERVICIO PÚBLICO DE TRANSPORTE DE CARGA
+#### CAPÍTULO XII · DEL SERVICIO PÚBLICO DE TRANSPORTE DE CARGA
 
 ###### Artículo 194.
 
@@ -2912,9 +2736,7 @@ Para este tipo de servicio, se requiere contar con la concesión correspondiente
 
 ###### Artículo 196.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-La vida útil de los vehículos para prestar el servicio público de transporte de carga, estará sujeta a las revisiones físicas y electromecánicas por parte de la SGG, conforme a lo que establece la presente Ley y su reglamento.
+La vida útil de los vehículos para prestar el servicio público de transporte de carga, estará sujeta a las revisiones físicas y electromecánicas por parte de la SGG, conforme a lo que establece la presente Ley y su reglamento. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 Los concesionarios y permisionarios deberán iniciar la prestación del servicio con vehículos en condiciones óptimas determinadas por las revisiones indicadas en el párrafo anterior.
 
@@ -2924,9 +2746,7 @@ Los vehículos para prestar el servicio público de transporte de carga deberán
 
 ###### Artículo 198.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Los prestadores de este servicio de transporte público, podrán asociarse o celebrar convenios de coordinación para brindar un mejor servicio y reducir los costos de operación en las formas autorizadas por la Ley. De dichos convenios, se dará visto a la SGG, para efecto de registro.
+Los prestadores de este servicio de transporte público, podrán asociarse o celebrar convenios de coordinación para brindar un mejor servicio y reducir los costos de operación en las formas autorizadas por la Ley. De dichos convenios, se dará visto a la SGG, para efecto de registro. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 199.
 
@@ -2958,7 +2778,7 @@ Los servicios de carga especializada, son aquellos que requieren equipo especial
 
 En el caso de los vehículos referidos en el párrafo anterior, se aplicarán además de las normas establecidas en esta Ley, las emitidas por las autoridades competentes en materia de protección del medio ambiente, seguridad y protección civil y sujetarse a las normas técnicas emitidas por las autoridades competentes.
 
-#### Capítulo XIII · DE LOS SERVICIOS CONEXOS Y AUXILIARES DEL TRANSPORTE
+#### CAPÍTULO XIII · DE LOS SERVICIOS CONEXOS Y AUXILIARES DEL TRANSPORTE
 
 ###### Artículo 204.
 
@@ -2992,17 +2812,13 @@ Las terminales de pasajeros son aquellas en que se efectúa la salida y llegada 
 
 ###### Artículo 206.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-El Ejecutivo del Estado, por conducto la SGG, está facultado para establecer, en coordinación con la autoridad municipal, estaciones terminales necesarias para el aprovechamiento del sistema de transporte, mediante el otorgamiento de concesiones a personas físicas y morales para su construcción y explotación y en igualdad de circunstancias a las sociedades integradas por concesionarios del servicio público del transporte. Del mismo modo, el Ejecutivo Estatal o los Ayuntamientos, podrán decidir que este servicio sea prestado a través de una dependencia o empresa de participación estatal mayoritaria o municipal.
+El Ejecutivo del Estado, por conducto la SGG, está facultado para establecer, en coordinación con la autoridad municipal, estaciones terminales necesarias para el aprovechamiento del sistema de transporte, mediante el otorgamiento de concesiones a personas físicas y morales para su construcción y explotación y en igualdad de circunstancias a las sociedades integradas por concesionarios del servicio público del transporte. Del mismo modo, el Ejecutivo Estatal o los Ayuntamientos, podrán decidir que este servicio sea prestado a través de una dependencia o empresa de participación estatal mayoritaria o municipal. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 207.
 
 Las concesiones señaladas en el presente capítulo, estarán sujetas a las causas, procesos de adjudicación, prórrogas, revocación y cancelación para prestación del servicio de transporte público, en los términos de esta Ley, bajo la procuración del beneficio e interés público.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Una vez otorgada la concesión, la construcción de estas instalaciones estará sujeta a la elaboración previa del estudio de impacto de movilidad y urbano, que emita la SGG, así como a las condiciones de seguridad y protección del medio ambiente.
+Una vez otorgada la concesión, la construcción de estas instalaciones estará sujeta a la elaboración previa del estudio de impacto de movilidad y urbano, que emita la SGG, así como a las condiciones de seguridad y protección del medio ambiente. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 208.
 
@@ -3014,9 +2830,7 @@ Son terminales de carga aquellos lugares en los que se efectúa la recepción, a
 
 ###### Artículo 210.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Para la ubicación de las terminales interiores o de carga y mixtos en los municipios del Estado, deberá recabarse la autorización del uso de suelo por parte de la autoridad municipal, quien conforme a su Programa de Desarrollo Urbano y Programa de Movilidad correspondiente, podrá recomendar su construcción en lugares determinados y en coordinación con las autoridades la SEBIDES para la autorización relativa al impacto de movilidad, urbano y ambiental.
+Para la ubicación de las terminales interiores o de carga y mixtos en los municipios del Estado, deberá recabarse la autorización del uso de suelo por parte de la autoridad municipal, quien conforme a su Programa de Desarrollo Urbano y Programa de Movilidad correspondiente, podrá recomendar su construcción en lugares determinados y en coordinación con las autoridades la SEBIDES para la autorización relativa al impacto de movilidad, urbano y ambiental. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 211.
 
@@ -3024,15 +2838,11 @@ El Estado y los municipios, en sus respectivos ámbitos de competencia, podrán 
 
 ###### Artículo 212.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Para el establecimiento de terminales de pasajeros de competencia federal en jurisdicción del Estado, la autoridad federal deberá previamente obtener el dictamen correspondiente por parte la SGG, cumpliendo con los requisitos que este último determine en función de las características de operación vial que requiera dicha terminal, así como cumplir con los requisitos que establezcan las autoridades competentes en materia de construcción.
+Para el establecimiento de terminales de pasajeros de competencia federal en jurisdicción del Estado, la autoridad federal deberá previamente obtener el dictamen correspondiente por parte la SGG, cumpliendo con los requisitos que este último determine en función de las características de operación vial que requiera dicha terminal, así como cumplir con los requisitos que establezcan las autoridades competentes en materia de construcción. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 213.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Por centro de trasferencia modal, se entiende la terminal o la instalación con características especiales autorizada por la SGG, en donde convergen dos o más líneas del servicio de transporte público y en la cual el usuario puede transbordar de una a otra, o bien que sirve como conexión de los usuarios entre dos o más rutas o modos de transporte.
+Por centro de trasferencia modal, se entiende la terminal o la instalación con características especiales autorizada por la SGG, en donde convergen dos o más líneas del servicio de transporte público y en la cual el usuario puede transbordar de una a otra, o bien que sirve como conexión de los usuarios entre dos o más rutas o modos de transporte. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 214.
 
@@ -3064,47 +2874,43 @@ VII. Las demás señaladas en las disposiciones legales o reglamentarias.
 
 ###### Artículo 217.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
+Las escuelas de manejo son establecimientos dedicados a impartir cursos y clases de manejo de vehículos, que requieren autorización de la SEBIDES, previo el cumplimiento de los requisitos establecidos en el Reglamento que se derive de esta Ley, en el cual se establecerán las modalidades de operación, los programas de enseñanza y los mecanismos de verificación de dichas escuelas. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
-Las escuelas de manejo son establecimientos dedicados a impartir cursos y clases de manejo de vehículos, que requieren autorización de la SEBIDES, previo el cumplimiento de los requisitos establecidos en el Reglamento que se derive de esta Ley, en el cual se establecerán las modalidades de operación, los programas de enseñanza y los mecanismos de verificación de dichas escuelas.
-
-Las escuelas indicadas en el párrafo anterior, deberán contar con instalaciones necesarias y equipamientos entre los que se encuentran simuladores de manejo, aulas y demás que determine la SEBIDES, para llevar a cabo la impartición de los cursos o clases teórico-prácticas, mediante los programas y contenidos de estudio que se les indique.
+Las escuelas indicadas en el párrafo anterior, deberán contar con instalaciones necesarias y equipamientos entre los que se encuentran simuladores de manejo, aulas y demás que determine la SEBIDES, para llevar a cabo la impartición de los cursos o clases teórico-prácticas, mediante los programas y contenidos de estudio que se les indique. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 218.
 
 Los centros de capacitación y adiestramiento, son las instalaciones destinadas para enseñar todo lo relacionado con la conducción, operación y prestación del servicio de los vehículos del transporte público, a fin de facultar a los prestadores de estos para que lo realicen de forma segura, eficiente y pueda contribuir, con alto desempeño, en la Movilidad Sustentable de personas y mercancías.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-La SGG promoverá la realización de cursos de capacitación y adiestramiento y actualización, para todos aquellos conductores de vehículos destinados a la prestación del servicio público y privado de transporte.
+La SGG promoverá la realización de cursos de capacitación y adiestramiento y actualización, para todos aquellos conductores de vehículos destinados a la prestación del servicio público y privado de transporte. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 219.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Las bahías, los cobertizos y demás lugares en los que obligatoriamente se detienen los autobuses y vehículos, para realizar labores de ascenso y descenso de pasajeros, requieren para su autorización, la opinión técnica de los Institutos Municipales de Planeación Urbana o área de desarrollo urbano correspondiente, a solicitud de la SGG.
+Las bahías, los cobertizos y demás lugares en los que obligatoriamente se detienen los autobuses y vehículos, para realizar labores de ascenso y descenso de pasajeros, requieren para su autorización, la opinión técnica de los Institutos Municipales de Planeación Urbana o área de desarrollo urbano correspondiente, a solicitud de la SGG. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 220.
 
 La construcción, operación, administración, mantenimiento y vigilancia de la infraestructura para la prestación del servicio público de transporte y sus servicios complementarios, y de los servicios relacionados con la misma, serán suministrados por el Estado mediante inversión directa o mediante concesión otorgada a particulares, la cual no podrá exceder de un plazo mayor de veinticinco años.
 
-#### Capítulo XIV · DE LA ESTRATEGIA DE LA MODERNIZACIÓN DEL TRANSPORTE PÚBLICO
+#### CAPÍTULO XIV · DEROGADO
+
+(Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 221.
 
-(DEROGADO, P.O. 6 DE NOVIEMBRE DE 2024)
+Derogado. (Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 222.
 
-(DEROGADO, P.O. 6 DE NOVIEMBRE DE 2024)
+Derogado. (Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
 ###### Artículo 223.
 
-(DEROGADO, P.O. 6 DE NOVIEMBRE DE 2024)
+Derogado. (Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).
 
-### Título NOVENO · DEL SISTEMA INTEGRADO DE TRANSPORTE PÚBLICO DE SINALOA
+### TÍTULO NOVENO · DEL SISTEMA INTEGRADO DE TRANSPORTE PÚBLICO DE SINALOA
 
-#### Capítulo I · DISPOSICIONES GENERALES
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 224.
 
@@ -3112,19 +2918,13 @@ El Sistema Integrado de Transporte de Sinaloa es el conjunto de componentes que 
 
 El SIT realizará progresivamente la integración y coordinación de las diferentes modalidades de servicio de transporte público de personas, facilitando al usuario una movilidad con el menor número de interrupciones, que supere las diferentes competencias administrativas y propicie la máxima calidad que la tecnología de transporte puede ofrecer.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
+El SIT se integrará por los concesionarios y permisionarios de las distintas modalidades de transporte público de pasajeros regulados en esta Ley, integrados en persona moral, quienes deberán demostrar, a criterio de la SEBIDES y la SGG, que cuentan con la capacidad de brindar el servicio a través de lo establecido en el Capítulo II, De las Concesiones del Sistema Integrado de Transporte. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
-El SIT se integrará por los concesionarios y permisionarios de las distintas modalidades de transporte público de pasajeros regulados en esta Ley, integrados en persona moral, quienes deberán demostrar, a criterio de la SEBIDES y la SGG, que cuentan con la capacidad de brindar el servicio a través de lo establecido en el Capítulo II, De las Concesiones del Sistema Integrado de Transporte.
-
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-El Ejecutivo del Estado, a través de la SGG y la SEBIDES, en el ámbito de sus atribuciones, llevarán a cabo las acciones legales, administrativas y de operación necesarias para que el transporte público de personas se integre al SIT.
+El Ejecutivo del Estado, a través de la SGG y la SEBIDES, en el ámbito de sus atribuciones, llevarán a cabo las acciones legales, administrativas y de operación necesarias para que el transporte público de personas se integre al SIT. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 225.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-La SGG con apoyo de la SEBIDES, presentará al Ejecutivo del Estado, los esquemas financieros y propuestas tecnológicas que permitan una recaudación centralizada de los recursos del pago de la tarifa a través de medios electrónicos, cámara de compensación y demás elementos necesarios en un modelo integrado e interoperable de transporte, sistema que será contratado por los concesionarios del servicio, quienes lo administrarán y operarán de forma directa, o a través de un tercero.
+La SGG con apoyo de la SEBIDES, presentará al Ejecutivo del Estado, los esquemas financieros y propuestas tecnológicas que permitan una recaudación centralizada de los recursos del pago de la tarifa a través de medios electrónicos, cámara de compensación y demás elementos necesarios en un modelo integrado e interoperable de transporte, sistema que será contratado por los concesionarios del servicio, quienes lo administrarán y operarán de forma directa, o a través de un tercero. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 La cámara de compensación a que se refiere el párrafo anterior, es la entidad central responsable de la conciliación de los ingresos producto del uso de soluciones y sistemas tecnológicos en el pago electrónico de la prestación del servicio del transporte público de personas.
 
@@ -3182,7 +2982,7 @@ XIII. Las demás que establezcan las disposiciones aplicables.
 
 ###### Artículo 229.
 
-El SIT es la operación coordinada de los derroteros, con infraestructura que facilita a los usuarios el transbordo entre ellas con una tarifa integrada, el cual podrá tener las (sic) siguientes tipos de integración:
+El SIT es la operación coordinada de los derroteros, con infraestructura que facilita a los usuarios el transbordo entre ellas con una tarifa integrada, el cual podrá tener las siguientes tipos de integración:
 
 I. Física. Es la conexión de rutas a través de terminales de transferencia y paradas intermedias, acondicionadas para que los usuarios realicen transbordos con comodidad y seguridad;
 
@@ -3192,13 +2992,11 @@ III. Tarifaria. Es el pago de una tarifa que permita al usuario el transbordo en
 
 En caso de que para la prestación de este servicio los concesionarios contraten a un tercero, será supervisada por la SGG, prevaleciendo las mejores condiciones del mercado y eficiencia en el servicio.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-En todo caso, la SEBIDES y la SGG deberán tener acceso a la información generada en este sistema.
+En todo caso, la SEBIDES y la SGG deberán tener acceso a la información generada en este sistema. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 230.
 
-El SIT podrá operar con las (sic) siguientes tipos de rutas:
+El SIT podrá operar con las siguientes tipos de rutas:
 
 I. Ruta Troncal. Aquella ruta directa cuyo origen y destino son las estaciones de transferencia, que opera sobre vialidades primarias y preferentemente en carriles exclusivos, realizando paradas fijas en paradas intermedias;
 
@@ -3214,23 +3012,19 @@ La infraestructura de este sistema deberá considerar también equipamiento y ob
 
 ###### Artículo 231.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Para la operación del modelo del SIT, la SGG tomará las medidas pertinentes para mantener el equilibrio entre la oferta y la demanda y evitar la superposición innecesaria de rutas, así como el sobre oferta del servicio. Para este caso podrán ser establecidas por la SGG con apoyo de la SEBIDES, de conformidad con los estudios técnicos y los PIMUS, y porque así convenga al sistema de transporte en una ciudad, cuando identifique que dos o más rutas concurren en un tramo determinado y se estén presentando condiciones de sobre oferta que afecte la operación y rentabilidad del servicio en perjuicio de las concesiones, en cuyo caso otorgará una sola concesión, en los términos que se establezcan en el Reglamento que se derive de la presente Ley.
+Para la operación del modelo del SIT, la SGG tomará las medidas pertinentes para mantener el equilibrio entre la oferta y la demanda y evitar la superposición innecesaria de rutas, así como el sobre oferta del servicio. Para este caso podrán ser establecidas por la SGG con apoyo de la SEBIDES, de conformidad con los estudios técnicos y los PIMUS, y porque así convenga al sistema de transporte en una ciudad, cuando identifique que dos o más rutas concurren en un tramo determinado y se estén presentando condiciones de sobre oferta que afecte la operación y rentabilidad del servicio en perjuicio de las concesiones, en cuyo caso otorgará una sola concesión, en los términos que se establezcan en el Reglamento que se derive de la presente Ley. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 232.
 
 En el SIT, la remuneración a los concesionarios podrá realizarse ya sea por distribución de los ingresos provenientes de la tarifa o por kilómetros recorridos, de conformidad con las normas reglamentarias que de la presente Ley emanen.
 
-#### Capítulo II · DE LAS CONCESIONES DEL SISTEMA INTEGRADO TRANSPORTE
+#### CAPÍTULO II · DE LAS CONCESIONES DEL SISTEMA INTEGRADO TRANSPORTE
 
 ###### Artículo 233.
 
 Para la prestación del servicio público de transporte de personas dentro del SIT, se requiere de concesión exclusiva, otorgada en los términos de esta Ley y su Reglamento, atendiendo siempre al interés público.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Las personas morales integradas por concesionarios y permisionarios en términos de esta Ley, que pretendan obtener concesiones para operar servicios de transporte del SIT, deberán demostrar, a criterio de la SEBIDES y la SGG, que cuentan con la capacidad de brindar el servicio a través de:
+Las personas morales integradas por concesionarios y permisionarios en términos de esta Ley, que pretendan obtener concesiones para operar servicios de transporte del SIT, deberán demostrar, a criterio de la SEBIDES y la SGG, que cuentan con la capacidad de brindar el servicio a través de: (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 I. Infraestructura: Instalaciones administrativas, operativas y de servicio que establezca el Reglamento para cada modalidad;
 
@@ -3242,9 +3036,7 @@ IV. Régimen de seguridad para operadores: Contar con conductores contratados en
 
 V. Operadores especializados: Personal autorizado con entrenamiento teórico-práctico para la operación de los servicios del SIT, que cuenten con la autorización respectiva; y
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-VI. Garantía de cumplimiento: Para garantizar el cumplimiento de sus obligaciones y las responsabilidades pecuniarias en que pudiera incurrir, el concesionario deberá presentar cuando la SGG lo considere oportuno, garantía por la suma que se fije en el título.
+VI. Garantía de cumplimiento: Para garantizar el cumplimiento de sus obligaciones y las responsabilidades pecuniarias en que pudiera incurrir, el concesionario deberá presentar cuando la SGG lo considere oportuno, garantía por la suma que se fije en el título. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 Una vez que se apruebe la solicitud del interesado, la autoridad concederá el plazo que estime prudente, a fin de que el concesionario acredite materialmente que reúne todos los requisitos a que se refieren las Fracciones anteriores, en caso contrario quedará sin efectos la solicitud realizada.
 
@@ -3256,9 +3048,7 @@ El procedimiento administrativo, las formalidades, resoluciones y plazos aplicab
 
 ###### Artículo 235.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Las concesiones para operar en el SIT serán otorgadas por el Ejecutivo Estatal, con el soporte técnico previo de la SEBIDES, de acuerdo con lo que se establezca en esta Ley y su Reglamento.
+Las concesiones para operar en el SIT serán otorgadas por el Ejecutivo Estatal, con el soporte técnico previo de la SEBIDES, de acuerdo con lo que se establezca en esta Ley y su Reglamento. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 Las concesiones del SIT serán intransferibles y sólo podrán hacer uso de ellas las personas morales a quienes se hayan otorgado; cualquier actuación que tenga por efecto transmitir o realizar cualquier acto traslativo de dominio de una concesión entre particulares, será nulo y no surtirá efecto legal alguno. Los Fedatarios Públicos se abstendrán de protocolizar cualquier actuación que tenga por efecto transmitir o realizar cualquier acto traslativo de dominio sobre una concesión, debiendo dar aviso a la SGG dentro de los cinco días siguientes al que haya tenido conocimiento.
 
@@ -3268,9 +3058,7 @@ Las concesiones del SIT se podrán otorgar de acuerdo con los requerimientos est
 
 ###### Artículo 237.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-La SGG dentro de los lineamientos operativos, tendrá qué describir las características físico-mecánicas con las que deberán contar los vehículos que se utilicen dentro del SIT.
+La SGG dentro de los lineamientos operativos, tendrá qué describir las características físico-mecánicas con las que deberán contar los vehículos que se utilicen dentro del SIT. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 238.
 
@@ -3284,9 +3072,7 @@ III. En su caso, aceptar expresamente y por escrito las modificaciones que se es
 
 ###### Artículo 239.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-La SGG o los terceros facultados por esta, otorgarán la autorización correspondiente a los operadores que aprueben los programas de entrenamiento teórico práctico para la operación de vehículos del SIT, conforme a lo que determine el Reglamento y los lineamientos operativos.
+La SGG o los terceros facultados por esta, otorgarán la autorización correspondiente a los operadores que aprueben los programas de entrenamiento teórico práctico para la operación de vehículos del SIT, conforme a lo que determine el Reglamento y los lineamientos operativos. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 240.
 
@@ -3324,11 +3110,11 @@ XV. Destinar en los vehículos de transporte colectivo, el diez por ciento de lo
 
 XVI. Los vehículos de transporte colectivo deberán estar adaptados para el ascenso y descenso de personas con movilidad limitada;
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
 XVII. Los vehículos de transporte colectivo deberán contar con equipo especializado que facilite su uso a cualquier persona con discapacidad.
 
 Asimismo, deberán destinar el 20 por ciento de los asientos para uso exclusivo de mujeres, los cuales deberán ser de color naranja, y contener un emblema o leyenda para su identificación. Todos estos asientos deberán estar situados cerca de la puerta de acceso; y
+
+(Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 XVIII. Las demás que señalen esta Ley, su Reglamento, los lineamientos de operación, la concesión y otras disposiciones jurídicas aplicables.
 
@@ -3344,15 +3130,13 @@ Las concesiones exclusivas para la operación del SIT se regirán, en todo lo no
 
 Las concesiones que se otorguen para explotar un sistema de rutas integradas, operarán en los términos que se establezcan en el reglamento correspondiente.
 
-### Título DÉCIMO · DE LAS CONCESIONES Y PERMISOS
+### TÍTULO DÉCIMO · DE LAS CONCESIONES Y PERMISOS
 
-#### Capítulo I · DISPOSICIONES GENERALES
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 243.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Concesión de servicio público de transporte, es la autorización que otorga el Ejecutivo del Estado, a través de la SGG con soporte en los estudios técnicos, en los términos de la presente Ley y su Reglamento, para prestar el servicio público de transporte de personas y de sus pertenencias o bienes en los centros poblados y caminos del Estado de Sinaloa. Los requisitos y procedimientos estarán establecidos en el Reglamento que se derive de este ordenamiento.
+Concesión de servicio público de transporte, es la autorización que otorga el Ejecutivo del Estado, a través de la SGG con soporte en los estudios técnicos, en los términos de la presente Ley y su Reglamento, para prestar el servicio público de transporte de personas y de sus pertenencias o bienes en los centros poblados y caminos del Estado de Sinaloa. Los requisitos y procedimientos estarán establecidos en el Reglamento que se derive de este ordenamiento. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 244.
 
@@ -3368,9 +3152,7 @@ IV. A los extranjeros y a los menores de edad.
 
 ###### Artículo 245.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-El otorgamiento de la concesión o permisos para la prestación del servicio de transporte público de pasajeros, permiso de ruta o zona se realizará conforme a lo que determinen los estudios técnicos que realice la SGG, estimando, entre otros, el número de unidades que sean necesarias para prestar en forma eficiente el servicio público de transporte, procurando que los autorizados para explotar la ruta o zona obtengan un retorno razonable de las inversiones realizadas, que les permita mantener las unidades en condiciones óptimas para la prestación del servicio.
+El otorgamiento de la concesión o permisos para la prestación del servicio de transporte público de pasajeros, permiso de ruta o zona se realizará conforme a lo que determinen los estudios técnicos que realice la SGG, estimando, entre otros, el número de unidades que sean necesarias para prestar en forma eficiente el servicio público de transporte, procurando que los autorizados para explotar la ruta o zona obtengan un retorno razonable de las inversiones realizadas, que les permita mantener las unidades en condiciones óptimas para la prestación del servicio. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 246.
 
@@ -3428,9 +3210,7 @@ Las personas físicas o morales podrán ser titulares de diversas concesiones y 
 
 ###### Artículo 251.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-El refrendo es la revalidación anual que otorga la SGG por petición del concesionario para continuar prestando el servicio con los vehículos previamente autorizados, en los periodos y condiciones que se determinen en coordinación con la SAF determine al efecto, cubriendo los derechos fiscales correspondientes, así como al cumplimiento de los requisitos y condiciones que para tal efecto dispongan las normas reglamentarias que de la misma se deriven.
+El refrendo es la revalidación anual que otorga la SGG por petición del concesionario para continuar prestando el servicio con los vehículos previamente autorizados, en los periodos y condiciones que se determinen en coordinación con la SAF determine al efecto, cubriendo los derechos fiscales correspondientes, así como al cumplimiento de los requisitos y condiciones que para tal efecto dispongan las normas reglamentarias que de la misma se deriven. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 Las placas de circulación y demás elementos que sirvan para la identificación del vehículo son propiedad del Estado y permanecerán en depósito del concesionario o permisionario durante la prestación de la actividad concedida. El Reglamento que se derive de esta Ley, establecerá los requisitos y procedimientos para su registro y tramitación.
 
@@ -3442,9 +3222,7 @@ Cuando en una ruta cerrada se decrete su apertura, la SGG contando con la opini�
 
 ###### Artículo 253.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Cuando en una ruta sea necesario aumentar el número de unidades para la prestación del servicio público de transporte, la SEBIDES realizará los estudios técnicos correspondientes, junto con la SGG, a efecto de que la SGG emita la autorización, de las solicitudes que en su caso se hubiesen presentado, conforme a lo establecido en la presente Ley y en su Reglamento.
+Cuando en una ruta sea necesario aumentar el número de unidades para la prestación del servicio público de transporte, la SEBIDES realizará los estudios técnicos correspondientes, junto con la SGG, a efecto de que la SGG emita la autorización, de las solicitudes que en su caso se hubiesen presentado, conforme a lo establecido en la presente Ley y en su Reglamento. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 Para el caso del servicio público de transporte de carga, se hará conforme a una declaratoria de necesidad, en los términos de la presente Ley, su Reglamento y la Convocatoria.
 
@@ -3516,8 +3294,6 @@ El Reglamento de la presente ley fijara el procedimiento para declarar la extinc
 
 ###### Artículo 261 Bis.
 
-*ADICIONADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
 Las concesiones y permisos serán revocados por el Ejecutivo del Estado cuando se actualice alguna de las siguientes causas:
 
 I. Por prestar un servicio distinto al establecido en la concesión o permiso;
@@ -3530,7 +3306,7 @@ IV. Por suspensión del servicio sin autorización previa, siempre y cuando dich
 
 V. Por reincidencia en tercera ocasión del incumplimiento de su horario, tarifa, falta de actualización o funcionamiento en sus sistemas tecnológicos u otras faltas análogas;
 
-VI. Por la comisión intencional de algún hecho delictuoso que merezca pena privativa de libertad, por parte del concesionario o permisionario, cuando el ilícito lo cometa con motivo o durante la prestación del servicio;
+VI. Por la comisión intencional de algún hecho delictuoso que merezca pena privativa de libertad, por parte del concesionario o permisionario, cuando el ilícito lo comenta con motivo o durante la prestación del servicio;
 
 VII. Por no cumplir con las sanciones que le sean impuestas, dentro del término al efecto señalado;
 
@@ -3540,7 +3316,9 @@ IX. Por bloquear las vías estatales y municipales de comunicación terrestre co
 
 X. Por hacerse cargo el Gobierno del Estado en forma definitiva, de la prestación del servicio público de transporte en una ruta, en forma directa.
 
-#### Capítulo II · DE LAS CONCESIONES DEL SERVICIO DE TRANSPORTE PÚBLICO DE PASAJEROS
+(Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
+
+#### CAPÍTULO II · DE LAS CONCESIONES DEL SERVICIO DE TRANSPORTE PÚBLICO DE PASAJEROS
 
 ###### Artículo 262.
 
@@ -3556,9 +3334,7 @@ II. La explotación de un sistema de rutas.
 
 ###### Artículo 264.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Para obtener una concesión de servicio público de transporte colectivo, además de agotar el procedimiento que en esta Ley se establece, tratándose de personas morales, deberán estar constituidas conforme a las leyes mexicanas, con un objeto social preponderante para la prestación del servicio de transporte público colectivo y conforme a los estatutos previamente aprobados por la SGG.
+Para obtener una concesión de servicio público de transporte colectivo, además de agotar el procedimiento que en esta Ley se establece, tratándose de personas morales, deberán estar constituidas conforme a las leyes mexicanas, con un objeto social preponderante para la prestación del servicio de transporte público colectivo y conforme a los estatutos previamente aprobados por la SGG. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ##### Sección Única · DE LA TRAMITACIÓN DE LAS CONCESIONES DEL SERVICIO PÚBLICO
 
@@ -3572,9 +3348,7 @@ Las solicitudes para el otorgamiento y modificación de concesiones y permisos d
 
 ###### Artículo 267.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Para el otorgamiento de concesiones y permisos para prestar el transporte público de personas, la SGG realizará los estudios técnicos y socioeconómicos, para determinar la necesidad y el número de unidades requeridas. Una vez realizados estos estudios y contando con la opinión favorable del Consejo, la SGG resolverá lo correspondiente.
+Para el otorgamiento de concesiones y permisos para prestar el transporte público de personas, la SGG realizará los estudios técnicos y socioeconómicos, para determinar la necesidad y el número de unidades requeridas. Una vez realizados estos estudios y contando con la opinión favorable del Consejo, la SGG resolverá lo correspondiente. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 268.
 
@@ -3582,17 +3356,15 @@ Cuando haya falsedad en los informes o documentos que se anexen al procedimiento
 
 ###### Artículo 269.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Para el otorgamiento de concesiones para la prestación del servicio público de transporte de carga, la SEBIDES con la opinión del Comité y opinión de dos representantes de los transportistas designados por las organizaciones estatales del transporte de mayor representación debidamente acreditadas ante la SGG, deberá elaborar y someter a la consideración del Gobernador, los proyectos de Declaratoria de Necesidad y de Convocatoria Pública.
+Para el otorgamiento de concesiones para la prestación del servicio público de transporte de carga, la SEBIDES con la opinión del Comité y opinión de dos representantes de los transportistas designados por las organizaciones estatales del transporte de mayor representación debidamente acreditadas ante la SGG, deberá elaborar y someter a la consideración del Gobernador, los proyectos de Declaratoria de Necesidad y de Convocatoria Pública. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 La Declaratoria de Necesidad deberá contener:
 
 I. Los estudios técnicos que justifiquen la necesidad de otorgar nuevas concesiones o permisos;
 
-II. La modalidad y el número de concesiones o permisos que se requiere expedir; y
+II. La modalidad y el número de concesiones o permisos que se requiere expedir;
 
-III. El tipo y características de las unidades de transporte que se requieran para la prestación del servicio; y,
+III. El tipo y características de las unidades de transporte que se requieran para la prestación del servicio; y
 
 IV. Conclusión.
 
@@ -3602,9 +3374,7 @@ Los participantes que acudan al procedimiento deberán cumplir las bases y linea
 
 ###### Artículo 270.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-La SGG podrá modificar las concesiones del servicio público de transporte urbano colectivo, previo dictamen técnico, en los siguientes casos:
+La SGG podrá modificar las concesiones del servicio público de transporte urbano colectivo, previo dictamen técnico, en los siguientes casos: (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 I. Se requiera la modificación definitiva del itinerario de una ruta;
 
@@ -3618,7 +3388,7 @@ IV. Sea necesario para la implantación de acciones, programas y sistemas de rut
 
 En todo procedimiento de otorgamiento de una concesión o permiso, o para lograr autorización de las modificaciones establecidas en la Ley, así como en la interposición de recursos o los planteamientos relacionados con cesión o transmisión de derechos, podrá decretarse la caducidad de la instancia si no se efectúa ninguna promoción durante el término que se establezca en el Reglamento.
 
-#### Capítulo III · DE LOS PERMISOS DEL SERVICIO PÚBLICO DE TRANSPORTE DE CARGA Y SU TRAMITACIÓN
+#### CAPÍTULO III · DE LOS PERMISOS DEL SERVICIO PÚBLICO DE TRANSPORTE DE CARGA Y SU TRAMITACIÓN
 
 ###### Artículo 272.
 
@@ -3632,9 +3402,9 @@ Los permisos son personalísimos e inembargables y no generan derechos reales de
 
 Los actos mediante los cuales pretendan gravarse o enajenarse los permisos, así como las placas de circulación del vehículo amparado por los mismos, serán nulos y no producirán efecto legal alguno.
 
-### Título DÉCIMO PRIMERO · DE LAS TARIFAS
+### TÍTULO DÉCIMO PRIMERO · DE LAS TARIFAS
 
-#### Capítulo ÚNICO · DE LA AUTORIZACION DE TARIFAS
+#### CAPÍTULO ÚNICO · DE LA AUTORIZACION DE TARIFAS
 
 ###### Artículo 274.
 
@@ -3642,11 +3412,9 @@ La tarifa es el pago que realiza el usuario del servicio público de transporte 
 
 ###### Artículo 275.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE NOVIEMBRE DE 2024*
+El Ejecutivo del Estado, autorizará las tarifas que cobren los prestadores del servicio público de transporte de personas, debiendo ser revisadas conforme a los términos y periodicidad establecida en el Reglamento de esta Ley. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
-El Ejecutivo del Estado, autorizará las tarifas que cobren los prestadores del servicio público de transporte de personas, debiendo ser revisadas conforme a los términos y periodicidad establecida en el Reglamento de esta Ley.
-
-*DEROGADO SEGUNDO PÁRRAFO, P.O. 6 DE NOVIEMBRE DE 2024*
+*Derogado. (Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).*
 
 ###### Artículo 276.
 
@@ -3666,9 +3434,7 @@ I. Tarifa general: La que se paga en forma ordinaria por los usuarios;
 
 II. Tarifa preferente: La que cubren los usuarios por encontrarse en alguna de las condiciones particulares o personales a que se refiere la presente Ley; y
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-III. Tarifa integrada: La que cubren los usuarios de un sistema de rutas integradas, que en su caso se establezca en el servicio urbano, permitiéndoles realizar transbordos entre rutas del sistema con o sin un costo adicional. Cuando se establezcan sistemas de recaudo de la tarifa, las SGG y la SEBIDES podrán implementar esquemas que incentiven el pago de la tarifa general a través de este sistema y desincentive su pago en efectivo.
+III. Tarifa integrada: La que cubren los usuarios de un sistema de rutas integradas, que en su caso se establezca en el servicio urbano, permitiéndoles realizar transbordos entre rutas del sistema con o sin un costo adicional. Cuando se establezcan sistemas de recaudo de la tarifa, las SGG y la SEBIDES podrán implementar esquemas que incentiven el pago de la tarifa general a través de este sistema y desincentive su pago en efectivo. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 279.
 
@@ -3680,21 +3446,15 @@ II. Las personas con discapacidad;
 
 La aplicación de esta tarifa se hará previa identificación, mediante Tarjeta Inteligente, expedida por las dependencias competentes para los programas que se contemplen para tal efecto.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-La tarifa preferente, se establecerá con base a un estudio técnico de la SEBIDES, que además de considerar el procedimiento y/o criterios señalados en el artículo 274, atenderá las condiciones y características que indiquen los programas que las dependencias competentes determinen, la cual será del cincuenta por ciento de la tarifa general.
+La tarifa preferente, se establecerá con base a un estudio técnico de la SEBIDES, que además de considerar el procedimiento y/o criterios señalados en el artículo 274, atenderá las condiciones y características que indiquen los programas que las dependencias competentes determinen, la cual será del cincuenta por ciento de la tarifa general. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 280.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Los usuarios de una tarifa preferente del servicio público de transporte colectivo, para gozar de este derecho deberán acreditar los requisitos que al efecto establezca la SGG, así como las normas reglamentarias que de esta Ley se deriven.
+Los usuarios de una tarifa preferente del servicio público de transporte colectivo, para gozar de este derecho deberán acreditar los requisitos que al efecto establezca la SGG, así como las normas reglamentarias que de esta Ley se deriven. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 281.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-En el servicio público de transporte colectivo, cuando se establezcan sistemas de recaudo de la tarifa, el único medio para hacer válida la tarifa preferente será a través del documento y medio de pago que determine la SGG, cumpliendo con los requisitos a que hace referencia el artículo que antecede.
+En el servicio público de transporte colectivo, cuando se establezcan sistemas de recaudo de la tarifa, el único medio para hacer válida la tarifa preferente será a través del documento y medio de pago que determine la SGG, cumpliendo con los requisitos a que hace referencia el artículo que antecede. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 282.
 
@@ -3702,9 +3462,7 @@ La tarifa en el servicio de transporte suburbano y foráneo se autorizará para 
 
 ###### Artículo 283.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-La SGG podrá establecer un sistema automatizado de control de la tarifa para el servicio público de taxi.
+La SGG podrá establecer un sistema automatizado de control de la tarifa para el servicio público de taxi. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 Los concesionarios que no cuenten con este sistema deberán colocar en un lugar visible del vehículo las tarifas autorizadas para el servicio.
 
@@ -3726,9 +3484,9 @@ Las tarifas diurna y nocturna sólo se establecerán cuando se tenga autorizada 
 
 El particular propietario de un vehículo que haya sido remolcado en virtud de la solicitud de auxilio realizada por la autoridad de tránsito o de transporte, según sea el caso, y derivado de los procedimientos instaurados ante la autoridad competente se determine que la causa que originó el arrastre del vehículo no implicó falta administrativa o hecho ilícito alguno, no estará obligado al pago de la tarifa correspondiente por el servicio de grúa; o bien deberá obtener la devolución de lo que hubiese pagado por este concepto cuando así se resuelva por la autoridad competente.
 
-### Título DÉCIMO SEGUNDO · DE LA AUTORIZACION DE PERMISOS EVENTUALES DE PERSONAS, NO SUJETOS A CONCESIÓN
+### TÍTULO DÉCIMO SEGUNDO · DE LA AUTORIZACION DE PERMISOS EVENTUALES DE PERSONAS, NO SUJETOS A CONCESIÓN
 
-#### Capítulo I · DE LOS PERMISOS EVENTUALES
+#### CAPÍTULO I · DE LOS PERMISOS EVENTUALES
 
 ###### Artículo 286.
 
@@ -3742,13 +3500,13 @@ III. Que el vehículo que sustituya al autorizado porte la tarjeta de circulaci�
 
 La autorización de sustitución temporal por contingencias mecánicas será expedida por el Director de Vialidad y Transporte o por los Delegados, y éstas se emitirán con una vigencia de sesenta días.
 
-#### Capítulo II · DE LAS AUTORIZACIONES PARA EL TRANSPORTE PARTICULAR
+#### CAPÍTULO II · DE LAS AUTORIZACIONES PARA EL TRANSPORTE PARTICULAR
 
 ###### Artículo 287.
 
 *NOTA: EL 26 DE ENERO DE 2021, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS SEXTO Y DÉCIMO, ASÍ COMO EN EL RESOLUTIVO CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 98/2018, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA DEL PÁRRAFO PRIMERO DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 27 DE ENERO DE 2021 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-Se considera como transporte particular aquel que sin retribución realicen las personas físicas o morales no concesionarios ni permisionarios del servicio público de transporte de carga, para el traslado de su personal o carga propia, sin ofrecerlo a terceros y para su autoabastecimiento Y FORME PARTE DE SU ACTIVO FIJO, considerándose entre otros los siguientes:
+Se considera como transporte particular aquel que sin retribución realicen las personas físicas o morales no concesionarios ni permisionarios del servicio público de transporte de carga, para el traslado de su personal o carga propia, sin ofrecerlo a terceros y para su autoabastecimiento [y forme parte de su activo fijo], considerándose entre otros los siguientes: Párrafo declarado inválido en la porción normativa que indica “y forme parte de su activo fijo” por resolutivo cuarto de sentencia de fecha 26 de enero de 2021, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 98/2018, notificada en fecha 29 de enero de 2021).
 
 I. Educandos por la propia institución educativa;
 
@@ -3764,9 +3522,9 @@ VI. Líquidos o gaseosos, en vehículos especiales denominados pipas o tanques; 
 
 VII. Personas o cosas, en casos similares a los anteriores, a juicio de la Dependencia competente.
 
-### Título DÉCIMO TERCERO · DE LA VIGILANCIA Y VERIFICACIÓN DEL SERVICIO
+### TÍTULO DÉCIMO TERCERO · DE LA VIGILANCIA Y VERIFICACIÓN DEL SERVICIO
 
-#### Capítulo I · DE LAS MEDIDAS DE SEGURIDAD
+#### CAPÍTULO I · DE LAS MEDIDAS DE SEGURIDAD
 
 ###### Artículo 288.
 
@@ -3790,9 +3548,7 @@ b) Cuando prevalezca el deterioro de las condiciones de calidad, seguridad, opor
 
 ###### Artículo 290.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-El Gobierno del Estado podrá indemnizar a los concesionarios afectados, por la requisa previo avalúo que emita el Comité que para tal efecto integre la SEBIDES, cuyo procedimiento estará establecido en el Reglamento correspondiente a esta Ley, mismo que se realizará en un máximo de 90 días. Si no hubiere acuerdo sobre el monto de la indemnización, se nombrarán peritos por ambas partes para efecto de determinar el monto de la indemnización y si después de 30 días subsiste el desacuerdo entre los peritos, se procederá a reintegrar los bienes requisados. Los derechos de los trabajadores se respetarán conforme a la Ley de la materia.
+El Gobierno del Estado podrá indemnizar a los concesionarios afectados, por la requisa previo avalúo que emita el Comité que para tal efecto integre la SEBIDES, cuyo procedimiento estará establecido en el Reglamento correspondiente a esta Ley, mismo que se realizará en un máximo de 90 días. Si no hubiere acuerdo sobre el monto de la indemnización, se nombrarán peritos por ambas partes para efecto de determinar el monto de la indemnización y si después de 30 días subsiste el desacuerdo entre los peritos, se procederá a reintegrar los bienes requisados. Los derechos de los trabajadores se respetarán conforme a la Ley de la materia. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 291.
 
@@ -3800,7 +3556,7 @@ Siempre que la autoridad ejecute cualquiera de las medidas de seguridad establec
 
 Las medidas de seguridad a que hace referencia el presente Capitulo deberán inscribirse en el registro, en los términos de la presente Ley.
 
-#### Capítulo II · DE LA INSPECCION Y VIGILANCIA
+#### CAPÍTULO II · DE LA INSPECCION Y VIGILANCIA
 
 ###### Artículo 292.
 
@@ -3842,13 +3598,11 @@ V. Las demás obligaciones inherentes a su carácter de servidores públicos, qu
 
 En la vigilancia del servicio público de transporte, participarán también los agentes de Tránsito del Estado, en los términos de la presente Ley, su Reglamento y los convenios de coordinación que se celebren.
 
-#### Capítulo III · DE LA EVALUACIÓN DEL SERVICIO PUBLICO DE TRANSPORTE
+#### CAPÍTULO III · DE LA EVALUACIÓN DEL SERVICIO PUBLICO DE TRANSPORTE
 
 ###### Artículo 297.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-La SEBIDES realizará anualmente una evaluación del servicio, a los concesionarios del servicio público de transporte, para lo cual se tomará en consecuencia los siguientes indicadores:
+La SEBIDES realizará anualmente una evaluación del servicio, a los concesionarios del servicio público de transporte, para lo cual se tomará en consecuencia los siguientes indicadores: (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 I. Operación;
 
@@ -3862,21 +3616,17 @@ V. Infraestructura; y
 
 VI. Los demás que se especifiquen en el reglamento.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Al término de cada evaluación, la SEBIDES emitirá un dictamen y notificará a la SGG quién notificará al concesionario del transporte del servicio público, el resultado correspondiente con las observaciones, determinaciones, así como los requerimientos y plazos de cumplimiento, en su caso.
+Al término de cada evaluación, la SEBIDES emitirá un dictamen y notificará a la SGG quién notificará al concesionario del transporte del servicio público, el resultado correspondiente con las observaciones, determinaciones, así como los requerimientos y plazos de cumplimiento, en su caso. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 298.
 
 Los conceptos comprendidos en cada indicador serán los determinados por las normas reglamentarias de la presente Ley.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
+El valor para cada indicador será fijado de manera previa por la SEBIDES conforme a las normas reglamentarias que de esta Ley se deriven. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
-El valor para cada indicador será fijado de manera previa por la SEBIDES conforme a las normas reglamentarias que de esta Ley se deriven.
+### TÍTULO DÉCIMO CUARTO · DEL SISTEMA VIAL Y TRANSITO EN EL ESTADO
 
-### Título DÉCIMO CUARTO · DEL SISTEMA VIAL Y TRANSITO EN EL ESTADO
-
-#### Capítulo ÚNICO · DE LAS DISPOSICIONES GENERALES
+#### CAPÍTULO ÚNICO · DE LAS DISPOSICIONES GENERALES
 
 ###### Artículo 299.
 
@@ -3892,9 +3642,9 @@ III. Las características de los vehículos y sus condiciones operativas, necesa
 
 Todas las personas que transiten por las vías públicas están obligadas a cumplir, en lo que a ellos concierne, las disposiciones de la presente Ley y sus reglamentos, acatando en lo que corresponda los señalamientos viales; así como las indicaciones que hagan los policías viales o agentes de vialidad y tránsito municipal, cuando dirijan el tránsito.
 
-### Título DÉCIMO QUINTO · DE LA SEGURIDAD VIAL
+### TÍTULO DÉCIMO QUINTO · DE LA SEGURIDAD VIAL
 
-#### Capítulo I · DE LA EDUCACION Y SEGURIDAD VIAL
+#### CAPÍTULO I · DE LA EDUCACION Y SEGURIDAD VIAL
 
 ###### Artículo 301.
 
@@ -3912,41 +3662,23 @@ V. Dar a conocer, en materia de medio ambiente, las medidas y programas establec
 
 VI. Promover el respeto por los señalamientos existentes en las vías públicas;
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
+VII. Promover la verificación de vehículos automotores con emisiones visiblemente contaminantes y comprobables, así como aquellos que no hayan cumplido con los programas de verificación que se establezcan; (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
-VII. Promover la verificación de vehículos automotores con emisiones visiblemente contaminantes y comprobables, así como aquellos que no hayan cumplido con los programas de verificación que se establezcan;
+VIII. Fomentar la aplicación de auditorías viales e implementar las medidas para atender la problemática detectada; (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
+IX. Concientizar, especialmente a los conductores de vehículos motorizados, del conocimiento y respeto por las normas de tránsito y dispositivos para el control del tránsito vial por parte de todas las personas usuarias de la vía; (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
-VIII. Fomentar la aplicación de auditorías viales e implementar las medidas para atender la problemática detectada;
+X. Priorizar el uso de la infraestructura para la movilidad conforme a la jerarquía de la movilidad establecida en esta Ley; (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
+XI. Informar y fomentar el respeto irrestricto de la ciudadanía, personas operadoras de los sistemas de movilidad, y autoridades a las niñas, adolescentes y mujeres en la vía pública, con el fin de prevenir y erradicar las violencias de género en sus desplazamientos por las vías; (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
-IX. Concientizar, especialmente a los conductores de vehículos motorizados, del conocimiento y respeto por las normas de tránsito y dispositivos para el control del tránsito vial por parte de todas las personas usuarias de la vía;
+XII. Informar y fomentar el respeto irrestricto de la ciudadanía, personas operadoras de los sistemas de movilidad, y autoridades a las personas con discapacidad y con movilidad limitada; (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
+XIII. Adoptar desplazamientos sustentables y seguros promoviendo la movilidad activa y no motorizada; (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
-X. Priorizar el uso de la infraestructura para la movilidad conforme a la jerarquía de la movilidad establecida en esta Ley;
+XIV. Fomentar el cumplimiento de los programas de verificación y protección al medio ambiente; y (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-XI. Informar y fomentar el respeto irrestricto de la ciudadanía, personas operadoras de los sistemas de movilidad, y autoridades a las niñas, adolescentes y mujeres en la vía pública, con el fin de prevenir y erradicar las violencias de género en sus desplazamientos por las vías;
-
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-XII. Informar y fomentar el respeto irrestricto de la ciudadanía, personas operadoras de los sistemas de movilidad, y autoridades a las personas con discapacidad y con movilidad limitada;
-
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-XIII. Adoptar desplazamientos sustentables y seguros promoviendo la movilidad activa y no motorizada;
-
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-XIV. Fomentar el cumplimiento de los programas de verificación y protección al medio ambiente; y
-
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-XV. Promover la participación ciudadana, de manera igualitaria e incluyente, involucrando activamente a la población en el mejoramiento de su entorno social.
+XV. Promover la participación ciudadana, de manera igualitaria e incluyente, involucrando activamente a la población en el mejoramiento de su entorno social. (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 302.
 
@@ -3958,7 +3690,7 @@ II. Como instrumentos para evaluar proyectos y ejecución de obras relacionadas 
 
 La determinación de los contenidos y procedimientos que se aplicarán mediante las auditorías de seguridad vial, serán descritas en el Reglamento de la presente Ley.
 
-#### Capítulo II · DE LA PREVENCION DE HECHOS DE TRÁNSITO
+#### CAPÍTULO II · DE LA PREVENCION DE HECHOS DE TRÁNSITO
 
 ###### Artículo 303.
 
@@ -3968,9 +3700,9 @@ En coadyuvancia a los objetivos, acciones y medidas de control y prevención de 
 
 Para el cumplimiento de su objeto, las atribuciones de las Comisiones Mixtas de Seguridad y Educación Vial, así como las acciones preventivas y de apoyo estarán determinadas en el Reglamento de esta Ley.
 
-### Título DÉCIMO SEXTO · DE LAS VIALIDADES
+### TÍTULO DÉCIMO SEXTO · DE LAS VIALIDADES
 
-#### Capítulo I · DISPOSICIONES GENERALES
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 305.
 
@@ -3978,7 +3710,7 @@ La SGG y los municipios en el ámbito de su competencia, vigilarán que las acer
 
 En caso necesario, podrán limitar el tránsito de vehículos en las vías públicas con el objeto de salvaguardar la integridad de las personas y el orden público, mejorar la vialidad y preservar el medio ambiente.
 
-#### Capítulo II · DE LA CLASIFICACIÓN DE LAS VIALIDADES
+#### CAPÍTULO II · DE LA CLASIFICACIÓN DE LAS VIALIDADES
 
 ###### Artículo 306.
 
@@ -4040,7 +3772,7 @@ Las Autoridades Municipales son responsables de la infraestructura vial y elemen
 
 La nomenclatura y señalización vial deberá ser uniforme, identificable, visible y apegadas a Normas Oficiales Mexicanas y signos o emblemas universales;
 
-#### Capítulo III · DE LOS DISPOSITIVOS PARA EL CONTROL DEL TRÁNSITO
+#### CAPÍTULO III · DE LOS DISPOSITIVOS PARA EL CONTROL DEL TRÁNSITO
 
 ###### Artículo 315.
 
@@ -4090,57 +3822,43 @@ Queda prohibido instalar cualquier tipo de publicidad o anuncios que no estén a
 
 De igual forma queda prohibido quitar, cortar, inutilizar, apagar, cambiar o destruir las señales o luces de seguridad de una vía de comunicación estatal o que se coloque en la misma alguna no autorizada. Quienes incurran en estos actos, serán objeto de la denuncia penal correspondiente.
 
-#### Capítulo IV · DEL IMPACTO DE MOVILIDAD EN EL USO DE LA VÍA PÚBLICA
+#### CAPÍTULO IV · DEL IMPACTO DE MOVILIDAD EN EL USO DE LA VÍA PÚBLICA
+
+(Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 322.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Las instituciones públicas correspondientes, deberán atender las indicaciones de la SEBIDES, sobre si procede o no, o bajo qué condiciones, la autorización para la construcción de edificios, obras o establecimiento de instalaciones que por su naturaleza, ubicación o destino, puedan alterar o afectar ostensiblemente, en forma temporal o permanente, las condiciones de vialidad existentes.
+Las instituciones públicas correspondientes, deberán atender las indicaciones de la SEBIDES, sobre si procede o no, o bajo qué condiciones, la autorización para la construcción de edificios, obras o establecimiento de instalaciones que por su naturaleza, ubicación o destino, puedan alterar o afectar ostensiblemente, en forma temporal o permanente, las condiciones de vialidad existentes. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 323.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-La construcción de obras como plazas comerciales, cines, gasolineras, parques industriales y unidades habitacionales u otras que puedan provocar un impacto en la operación regular de las vialidades modificando las condiciones de la movilidad en general en la zona de influencia de dichas construcciones, requerirán de la opinión técnica favorable de la SGG, previamente a la autorización de la Licencia de Uso de Suelo, que expide la Autoridad Municipal.
+La construcción de obras como plazas comerciales, cines, gasolineras, parques industriales y unidades habitacionales u otras que puedan provocar un impacto en la operación regular de las vialidades modificando las condiciones de la movilidad en general en la zona de influencia de dichas construcciones, requerirán de la opinión técnica favorable de la SGG, previamente a la autorización de la Licencia de Uso de Suelo, que expide la Autoridad Municipal. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 Las autoridades en los permisos para la construcción de obras y edificios públicos y privados, vigilará que éstos cuenten con un número de cajones para el estacionamiento, suficientes para garantizar la demanda que resulte de los mismos.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Para este caso, el solicitante deberá presentar, conjuntamente con el proyecto constructivo, un Estudio o Manifestación de Impacto de Movilidad, que la SGG valorará, para orientar su opinión.
+Para este caso, el solicitante deberá presentar, conjuntamente con el proyecto constructivo, un Estudio o Manifestación de Impacto de Movilidad, que la SGG valorará, para orientar su opinión. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 324.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Para el caso de construcciones que determine la SEBIDES que no afecten de manera significativa los niveles de servicio con el que operan las vialidades colindantes, se hará del conocimiento del interesado de la obra, por lo que quedará exento de la presentación del Estudio o Manifestación de Impacto de Movilidad, referido en el artículo anterior.
+Para el caso de construcciones que determine la SEBIDES que no afecten de manera significativa los niveles de servicio con el que operan las vialidades colindantes, se hará del conocimiento del interesado de la obra, por lo que quedará exento de la presentación del Estudio o Manifestación de Impacto de Movilidad, referido en el artículo anterior. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 325.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-No podrá otorgarse el permiso de construcción sin que previamente se haya presentado el Dictamen de Impacto de Movilidad. Los requisitos y procedimientos para que la SGG emita la opinión técnica favorable referida en los artículos precedentes, serán establecidos en el Reglamento de la presente Ley y en los términos de los Reglamentos Municipales en la materia.
+No podrá otorgarse el permiso de construcción sin que previamente se haya presentado el Dictamen de Impacto de Movilidad. Los requisitos y procedimientos para que la SGG emita la opinión técnica favorable referida en los artículos precedentes, serán establecidos en el Reglamento de la presente Ley y en los términos de los Reglamentos Municipales en la materia. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 326.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
+Los términos en que quedarán regulado el uso de la vía pública, las opiniones técnicas favorables que emitirá la SGG, y las condiciones en podrán ser extendidas por las Autoridades Municipales, previo convenio de coordinación que celebren, se atenderán conforme a los lineamientos que se establecen en el Reglamento de la presente Ley. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
-Los términos en que quedarán regulado el uso de la vía pública, las opiniones técnicas favorables que emitirá la SGG, y las condiciones podrán ser extendidas por las Autoridades Municipales, previo convenio de coordinación que celebren, se atenderán conforme a los lineamientos que se establecen en el Reglamento de la presente Ley.
-
-#### Capítulo V · DEL DISEÑO E INFRAESTRUCTURA VIAL
+#### CAPÍTULO V · DEL DISEÑO E INFRAESTRUCTURA VIAL
 
 ###### Artículo 327.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Con el objeto de garantizar un funcionamiento adecuado de las vialidades para el tránsito peatonal, ciclista y vehicular, la SEBIDES, publicará y mantendrá actualizado el Manual de Diseño e Infraestructura Vial del Estado de Sinaloa.
+Con el objeto de garantizar un funcionamiento adecuado de las vialidades para el tránsito peatonal, ciclista y vehicular, la SEBIDES, publicará y mantendrá actualizado el Manual de Diseño e Infraestructura Vial del Estado de Sinaloa. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 328.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Es responsabilidad de los ayuntamientos con apoyo de la SEBIDES en materia de normatividad dictaminar los señalamientos que serán colocados en las áreas de circulación peatonal y vehicular.
+Es responsabilidad de los ayuntamientos con apoyo de la SEBIDES en materia de normatividad dictaminar los señalamientos que serán colocados en las áreas de circulación peatonal y vehicular. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 329.
 
@@ -4150,45 +3868,37 @@ En el servicio público de transporte suburbano y foráneo, el Estado y los Muni
 
 Los concesionarios contarán con bases de ruta fuera de la vía pública, en predios delimitados y con al menos área de espera para conductores, baños y depósito para basura.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Igualmente deberán contar con bases de encierro para los vehículos afectos al servicio, las cuales estarán equipadas con áreas administrativas y baños para conductores, así como para lavado y mantenimiento de vehículos. Las bases de encierro deberán cumplir con los requisitos de seguridad, higiene, impacto de movilidad y ambiental que señalen los ordenamientos legales aplicables. Se prohíbe el estacionamiento o pernocta de vehículos en la vía pública.
+Igualmente deberán contar con bases de encierro para los vehículos afectos al servicio, las cuales estarán equipadas con áreas administrativas y baños para conductores, así como para lavado y mantenimiento de vehículos. Las bases de encierro deberán cumplir con los requisitos de seguridad, higiene, impacto de movilidad y ambiental que señalen los ordenamientos legales aplicables. Se prohíbe el estacionamiento o pernocta de vehículos en la vía pública. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 331.
 
 La nomenclatura y la señalización vial en todas las áreas de circulación peatonal y vehicular del Estado se ajustarán a lo establecido en el Manual de Señalización Vial y Dispositivos de Seguridad de la Secretaría de Comunicaciones y Transportes.
 
-#### Capítulo VI · DE LA NOMENCLATURA
+#### CAPÍTULO VI · DE LA NOMENCLATURA
 
 ###### Artículo 331 Bis.
 
-*ADICIONADO, P.O. 26 DE ENERO DE 2024*
-
-La nomenclatura tiene por objeto identificar y facilitar la localización de los bienes de uso común destinados a la vialidad, propiciando de este modo su ordenamiento.
+La nomenclatura tiene por objeto identificar y facilitar la localización de los bienes de uso común destinados a la vialidad, propiciando de este modo su ordenamiento. (Adic. Según Decreto 695, publicado en el P.O. No. 012, del 26 de enero del 2024).
 
 ###### Artículo 331 Bis 1.
 
-*ADICIONADO, P.O. 26 DE ENERO DE 2024*
-
-La designación de nomenclatura deberá ser coherente, respetando la historia, cultura y tradiciones del Estado y sus Municipios, con la finalidad de distinguir con facilidad su estructura urbana.
+La designación de nomenclatura deberá ser coherente, respetando la historia, cultura y tradiciones del Estado y sus Municipios, con la finalidad de distinguir con facilidad su estructura urbana.(Adic. Según Decreto 695, publicado en el P.O. No. 012, del 26 de enero del 2024).
 
 ###### Artículo 331 Bis 2.
-
-*ADICIONADO, P.O. 26 DE ENERO DE 2024*
 
 La nomenclatura de las vialidades podrá hacer referencia a personas, fechas o eventos que hayan destacado en la historia, ciencia, arte, tecnología, política, deporte o cualquier otra actividad de relevancia cultural.
 
 No podrá establecerse una denominación en honor a personas que desempeñen un empleo, cargo o comisión ya sea de la Federación, del Estado o de los Municipios, ni de sus cónyuges o parientes hasta el cuarto grado durante el periodo de su gestión.
 
-### Título DÉCIMO SÉPTIMO · DEL REGISTRO DE MOVILIDAD
+(Adic. Según Decreto 695, publicado en el P.O. No. 012, del 26 de enero del 2024).
 
-#### Capítulo I · DISPOSICIONES PRELIMINARES
+### TÍTULO DÉCIMO SÉPTIMO · DEL REGISTRO DE MOVILIDAD
+
+#### CAPÍTULO I · DISPOSICIONES PRELIMINARES
 
 ###### Artículo 332.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-La SEBIDES en coordinación con la SGG, la SAF y los Municipios, en su ámbito de competencia, establecerán, integrarán, organizarán y mantendrán actualizado el Registro de Movilidad, el cual tiene por objeto integrar la información relacionada con el transporte y el tránsito, los datos de los conductores y de los vehículos, para efectos de control, consulta y para apoyar estrategias de planeación en estos ámbitos.
+La SEBIDES en coordinación con la SGG, la SAF y los Municipios, en su ámbito de competencia, establecerán, integrarán, organizarán y mantendrán actualizado el Registro de Movilidad, el cual tiene por objeto integrar la información relacionada con el transporte y el tránsito, los datos de los conductores y de los vehículos, para efectos de control, consulta y para apoyar estrategias de planeación en estos ámbitos. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 333.
 
@@ -4206,61 +3916,37 @@ Para efectos de control del Registro, las instancias responsables integrarán un
 
 En materia de tránsito, en el Registro de Movilidad referido en el artículo anterior, se inscribirán:
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
+I. Los datos derivados de la emisión de licencias de conducir y del registro de vehículos, y seguros registrados por vehículo; (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
-I. Los datos derivados de la emisión de licencias de conducir y del registro de vehículos, y seguros registrados por vehículo;
-
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-II. Las infracciones y sanciones que se apliquen a los conductores de todo tipo de vehículos, y cumplimiento de las mismas;
+II. Las infracciones y sanciones que se apliquen a los conductores de todo tipo de vehículos, y cumplimiento de las mismas; (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 III. Causas o motivos de suspensión o revocación de licencias;
 
 IV. Resoluciones jurisdiccionales en materia administrativa;
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
+V. El historial de infracciones de los conductores; (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
-V. El historial de infracciones de los conductores;
+VI. Operadores de servicios de transporte; (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
+VII. Conductores de vehículos de servicios de transporte; (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
-VI. Operadores de servicios de transporte;
+VIII. Información sobre siniestros de tránsito, con datos que permitan, al menos, geolocalizar el lugar del siniestro a nivel de sitio, conocer el tipo de vehículo involucrado, la existencia de personas lesionadas y de víctimas fatales, por tipo de persona usuaria y sus características sociodemográficas; (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
+IX. Número de unidades, capacidad y rutas de transporte público o privado; (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
-VII. Conductores de vehículos de servicios de transporte;
+X. Alta y baja de placas de vehículos nuevos o usados; (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
+XI. Información respecto de adecuaciones de infraestructura y red vial; (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
-VIII. Información sobre siniestros de tránsito, con datos que permitan, al menos, geolocalizar el lugar del siniestro a nivel de sitio, conocer el tipo de vehículo involucrado, la existencia de personas lesionadas y de víctimas fatales, por tipo de persona usuaria y sus características sociodemográficas;
+XII. Información sobre los resultados de las auditorías e inspecciones de seguridad vial; y (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-IX. Número de unidades, capacidad y rutas de transporte público o privado;
-
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-X. Alta y baja de placas de vehículos nuevos o usados;
-
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-XI. Información respecto de adecuaciones de infraestructura y red vial;
-
-*ADICIONADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-XII. Información sobre los resultados de las auditorías e inspecciones de seguridad vial; y
-
-XIII. Los demás actos y documentos que se señalen en el Reglamento de esta Ley.
+XIII. Los demás actos y documentos que se señalen en el Reglamento de esta Ley. (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 El Estado deberá garantizar que la información y datos integrados en el historial de infracciones sean inalterables, y goce de la protección a que se refiere la legislación en materia de protección de datos de particulares en poder de las entidades públicas.
 
-*ADICIONADO, P.O. 6 DE NOVIEMBRE DE 2024*
+Para el seguimiento, evaluación y control de la política, planes, programas y proyectos en materia de movilidad y seguridad vial, las autoridades competentes mediante, los convenios de coordinación respectivos, remitirán, a través de los organismos y dependencias que correspondan en el ámbito de sus competencias, la información generada en materia de movilidad y seguridad vial. (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
-Para el seguimiento, evaluación y control de la política, planes, programas y proyectos en materia de movilidad y seguridad vial, las autoridades competentes mediante, los convenios de coordinación respectivos, remitirán, a través de los organismos y dependencias que correspondan en el ámbito de sus competencias, la información generada en materia de movilidad y seguridad vial.
-
-*ADICIONADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Dicha información deberá ser remitida en datos georreferenciados y estadísticos, indicadores de movilidad, seguridad vial y gestión administrativa, así como indicadores incluidos en los instrumentos de planeación e información sobre el avance de los proyectos y programas locales.
+Dicha información deberá ser remitida en datos georreferenciados y estadísticos, indicadores de movilidad, seguridad vial y gestión administrativa, así como indicadores incluidos en los instrumentos de planeación e información sobre el avance de los proyectos y programas locales. (Adic. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 337.
 
@@ -4290,9 +3976,7 @@ XI. Los sistemas de recaudo y de monitoreo;
 
 XII. Los datos de movimientos de pasajeros y volúmenes de carga movilizados que deberán proporcionar los concesionarios y permisionarios del servicio público de transporte, en sus diferentes modalidades, en los términos del Reglamento de la presente Ley; y
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-XIII. Las demás que definan las SGG y la SEBIDES, en el ámbito de su competencia.
+XIII. Las demás que definan las SGG y la SEBIDES, en el ámbito de su competencia. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 Los ciudadanos tendrán acceso a la información contenida en el Registro, en los términos establecidos en la Ley de la materia.
 
@@ -4300,7 +3984,7 @@ Los ciudadanos tendrán acceso a la información contenida en el Registro, en lo
 
 Los tramites de Registro de vehículos y conductores, en los servicios público y privado, se llevaran a cabo en una ventanilla única, a cargo de personal de la SGG y la SAF.
 
-#### Capítulo II · DEL REGISTRO DE VEHÍCULOS
+#### CAPÍTULO II · DEL REGISTRO DE VEHÍCULOS
 
 ###### Artículo 339.
 
@@ -4338,7 +4022,9 @@ Las características de esta clase de vehículos se definirán en el Reglamento 
 
 El registro al que se refiere el inciso “a”, de la fracción I del presente artículo, será gratuito y no será obligatorio, el procedimiento para este registro estará establecido en el reglamento de esta Ley.
 
-#### Capítulo III · DEL REGISTRO DE VEHÍCULOS DEL TRANSPORTE PÚBLICO
+#### CAPÍTULO III · 67
+
+DEL REGISTRO DE VEHÍCULOS DEL TRANSPORTE PÚBLICO
 
 ###### Artículo 341.
 
@@ -4368,9 +4054,7 @@ La baja definitiva del registro del vehículo sólo operará como consecuencia d
 
 ###### Artículo 347.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Las unidades destinadas a la prestación del servicio público de transporte de personas portarán para su fácil identificación, el color o combinación de colores, número de permiso y razón social, placas y número económico, si procediere en su caso, establecidos en el Manual de Especificaciones Técnicas.
+Las unidades destinadas a la prestación del servicio público de transporte de personas portarán para su fácil identificación, el color o combinación de colores, número de permiso y razón social, placas y número económico, si procediere en su caso, establecidos en el Manual de Especificaciones Técnicas. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 En los tipos de servicio que así lo requieran, deberán contar con el equipo adicional y especializado necesario para el servicio autorizado, lo que quedara precisado en el Reglamento de la presente Ley.
 
@@ -4420,9 +4104,9 @@ Las placas de demostración se proporcionarán exclusivamente a las personas que
 
 ###### Artículo 353.
 
-*REFORMADO, P.O. 20 DE ENERO DE 2023*
-
 Las placas de circulación servirán como identificación del vehículo, y serán permanentes. Las tarjetas de circulación y calcomanía tendrán vigencia de un año y deberán revalidarse a más tardar el día de la fecha de su vencimiento. En caso de traslación de la propiedad por cualquier medio previsto en la legislación, el interesado deberá tramitar el cambio de propietario en un plazo no mayor de quince días posteriores a la fecha de traslación.
+
+(Ref. Según Decreto 374, publicado en el P.O. No. 009, del 20 de enero del 2023).
 
 ###### Artículo 354.
 
@@ -4454,7 +4138,7 @@ II. Equipo móvil que transite ocasionalmente en vías públicas.
 
 Los vehículos a que se hace referencia en este artículo, deberán en todo caso satisfacer los requisitos de circulación relacionados a la seguridad de peatones, pasajeros y otros vehículos, así como lo relativo a la preparación y capacidad del conductor de los mismos.
 
-#### Capítulo IV · DEL REGISTRO DE CONDUCTORES
+#### CAPÍTULO IV · DEL REGISTRO DE CONDUCTORES
 
 ##### Sección I · De las Licencias
 
@@ -4488,21 +4172,13 @@ IV. De motociclista; y
 
 V. De aprendiz.
 
-*REFORMADO, P.O. 18 DE FEBRERO DE 2026*
+La licencia de chofer tendrá una vigencia máxima de cuatro años; la de aprendiz de dos años como máximo, y la de conductor de servicio público de transporte de un año como máximo. (Ref. Según Decreto No. 374, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 021, de fecha 19 de febrero de 2026.)
 
-La licencia de chofer tendrá una vigencia máxima de cuatro años; la de aprendiz de dos años como máximo, y la de conductor de servicio público de transporte de un año como máximo.
+Las licencias de automovilista y motociclista podrán expedirse bajo las modalidades de vigencia determinada o permanente. En el caso de la modalidad determinada, tendrán una vigencia máxima de cuatro años. (Adic. Según Decreto No. 374, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 021, de fecha 19 de febrero de 2026.)
 
-*ADICIONADO, P.O. 18 DE FEBRERO DE 2026*
+La modalidad permanente solo podrá otorgarse mediante programas especiales, en los términos, condiciones y alcances que para tal efecto establezca la autoridad competente, conforme a lo dispuesto en esta Ley, su Reglamento y las disposiciones administrativas aplicables. Dichos programas deberán establecer las condiciones, requisitos, evaluaciones, vigencia operativa, costos y demás disposiciones aplicables para su expedición y vigencia. (Adic. Según Decreto No. 374, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 021, de fecha 19 de febrero de 2026.)
 
-Las licencias de automovilista y motociclista podrán expedirse bajo las modalidades de vigencia determinada o permanente. En el caso de la modalidad determinada, tendrán una vigencia máxima de cuatro años.
-
-*ADICIONADO, P.O. 18 DE FEBRERO DE 2026*
-
-La modalidad permanente solo podrá otorgarse mediante programas especiales, en los términos, condiciones y alcances que para tal efecto establezca la autoridad competente, conforme a lo dispuesto en esta Ley, su Reglamento y las disposiciones administrativas aplicables. Dichos programas deberán establecer las condiciones, requisitos, evaluaciones, vigencia operativa, costos y demás disposiciones aplicables para su expedición y vigencia.
-
-*ADICIONADO, P.O. 18 DE FEBRERO DE 2026*
-
-La licencia de conducir permanente no estará sujeta a renovación periódica, sin perjuicio de las facultades de la autoridad competente para suspenderla, revocarla o cancelarla en los términos previstos en esta Ley y en su Reglamento, sin que su carácter permanente genere derechos adquiridos frente a infracciones graves, reincidencias o resoluciones judiciales.
+La licencia de conducir permanente no estará sujeta a renovación periódica, sin perjuicio de las facultades de la autoridad competente para suspenderla, revocarla o cancelarla en los términos previstos en esta Ley y en su Reglamento, sin que su carácter permanente genere derechos adquiridos frente a infracciones graves, reincidencias o resoluciones judiciales. (Adic. Según Decreto No. 374, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 021, de fecha 19 de febrero de 2026.)
 
 ###### Artículo 362.
 
@@ -4526,9 +4202,7 @@ La licencia de aprendiz se les podrá expedir licencia a las personas de diecis�
 
 ###### Artículo 367.
 
-*REFORMADO, P.O. 18 DE FEBRERO DE 2026*
-
-Para la obtención de los tipos de licencia señalados en la presente Ley, los requisitos y condiciones se especificarán en el Reglamento y en las demás disposiciones administrativas que emita el Titular del Ejecutivo.
+Para la obtención de los tipos de licencia señalados en la presente Ley, los requisitos y condiciones se especificarán en el Reglamento y en las demás disposiciones administrativas que emita el Titular del Ejecutivo. (Ref. Según Decreto No. 374, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 021, de fecha 19 de febrero de 2026.)
 
 ###### Artículo 368.
 
@@ -4578,21 +4252,13 @@ I. Cuando se compruebe que su titular ha dejado de tener la aptitud física o me
 
 II. Cuando por sentencia ejecutoria lo determine una autoridad judicial;
 
-*REFORMADA, P.O. 2 DE FEBRERO DE 2026*
+III. Cuando el titular de la misma haya incurrido por cuarta vez durante un año natural inmediato anterior, en la infracción de conducir en estado de embriaguez o bajo la influencia de drogas o substancias tóxicas que disminuyan en forma notable su aptitud para conducir, o causen daños graves al patrimonio e integridad física de las personas; (Ref. Según Decreto No. 336, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 014, de fecha 2 de febrero de 2026.)
 
-III. Cuando el titular de la misma haya incurrido por cuarta vez durante un año natural inmediato anterior, en la infracción de conducir en estado de embriaguez o bajo la influencia de drogas o substancias tóxicas que disminuyan en forma notable su aptitud para conducir, o causen daños graves al patrimonio e integridad física de las personas;
+IV. Cuando se haya suspendido la licencia dos veces en un periodo de dos años o tres veces en cinco años; (Ref. Según Decreto No. 336, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 014, de fecha 2 de febrero de 2026.)
 
-*REFORMADA, P.O. 2 DE FEBRERO DE 2026*
+V. Cuando se compruebe que tiene dos o más licencias de la misma categoría. En este caso, si se acreditare la obtención dolosa del solicitante, se cancelarán todas y se le dará visto a la autoridad competente; y (Ref. Según Decreto No. 336, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 014, de fecha 2 de febrero de 2026.)
 
-IV. Cuando se haya suspendido la licencia dos veces en un periodo de dos años o tres veces en cinco años; y
-
-*REFORMADA, P.O. 2 DE FEBRERO DE 2026*
-
-V. Cuando se compruebe que tiene dos o más licencias de la misma categoría. En este caso, si se acreditare la obtención dolosa del solicitante, se cancelarán todas y se le dará visto a la autoridad competente; y
-
-*ADICIONADA, P.O. 2 DE FEBRERO DE 2026*
-
-VI. Cuando la persona titular de una licencia de la modalidad señalada en la fracción l del artículo 361 de esta Ley, en ejercicio de sus funciones, en instalaciones o vehículos destinados al transporte público de pasajeros, sea condenada por el delito de acoso sexual, de conformidad a lo previsto en el artículo 185 Bis del Código Penal para el Estado de Sinaloa.
+VI. Cuando la persona titular de una licencia de la modalidad señalada en la fracción I del artículo 361 de esta Ley, en ejercicio de sus funciones, en instalaciones o vehículos destinados al transporte público de pasajeros, sea condenada por el delito de acoso sexual, de conformidad a lo previsto en el artículo 185 Bis del Código Penal para el Estado de Sinaloa. (Adic. Según Decreto No. 336, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 014, de fecha 2 de febrero de 2026.)
 
 La suspensión y revocación de las licencias se sujetarán al procedimiento establecido por el Reglamento de esta Ley.
 
@@ -4606,9 +4272,7 @@ Las licencias de conducir se anularán cuando se compruebe que la información p
 
 ###### Artículo 376.
 
-*REFORMADO, P.O. 2 DE FEBRERO DE 2026*
-
-En la situación de que una licencia de conducir sea revocada o anulada, el particular no podrá obtener nuevamente esta autorización, en ninguna de sus especies, hasta por el término de cinco años contados a partir de la fecha en que se decrete la sanción; y si la persona es conductora del servicio de transporte púbíico y esta fuere sentenciada por la comisión del delito de acoso sexual, el término empezará a contar a partir del momento en el que se haya cumplido con la pena privativa de la libertad o esta se hubiera tenido por cumplida. En caso de reincidencia, la licencia de conducir ya no podrá expedirse de nuevo, ni el presunto responsable podrá conducir vehículos en el Estado aun cuando porte licencia expedida en otra Entidad.
+En la situación de que una licencia de conducir sea revocada o anulada, el particular no podrá obtener nuevamente esta autorización, en ninguna de sus especies, hasta por el término de cinco años contados a partir de la fecha en que se decrete la sanción; y si la persona es conductora del servicio de transporte público y esta fuere sentenciada por la comisión del delito de acoso sexual, el término empezará a contar a partir del momento en el que se haya cumplido con la pena privativa de la libertad o esta se hubiera tenido por cumplida. En caso de reincidencia, la licencia de conducir ya no podrá expedirse de nuevo, ni el presunto responsable podrá conducir vehículos en el Estado aun cuando porte licencia expedida en otra Entidad. (Ref. Según Decreto No. 336, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 014, de fecha 2 de febrero de 2026.)
 
 ###### Artículo 377.
 
@@ -4630,13 +4294,11 @@ Las personas que tengan licencia para conducir expedida por autoridades de otras
 
 ###### Artículo 380.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
+Cuando por alguna causa justificada no se pudiere obtener la licencia de manejar correspondiente en tiempo y forma, la SGG podrá otorgar permisos provisionales para conducir sin tal documento, de acuerdo con los términos y requisitos que establezca el Reglamento. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
-Cuando por alguna causa justificada no se pudiere obtener la licencia de manejar correspondiente en tiempo y forma, la SGG podrá otorgar permisos provisionales para conducir sin tal documento, de acuerdo con los términos y requisitos que establezca el Reglamento.
+### TÍTULO DÉCIMO OCTAVO · DE LOS VEHÍCULOS
 
-### Título DÉCIMO OCTAVO · DE LOS VEHÍCULOS
-
-#### Capítulo I · DISPOSICIONES GENERALES
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 381.
 
@@ -4684,7 +4346,7 @@ Son vehículos de servicio particular los que son utilizados por su propietario 
 
 Son vehículos de servicio de seguridad pública, los que siendo propiedad del Gobierno del Estado y de los Municipios, estén dedicados a los servicios de vigilancia, seguridad pública y protección ciudadana, en los términos establecidos en el Reglamento de esta Ley.
 
-#### Capítulo II · DE LA CIRCULACIÓN DE LOS VEHÍCULOS
+#### CAPÍTULO II · DE LA CIRCULACIÓN DE LOS VEHÍCULOS
 
 ###### Artículo 387.
 
@@ -4698,7 +4360,7 @@ III. Que tengan el equipo y accesorios necesarios que señala la presente Ley, d
 
 IV. Que estén provistos de placas de matriculación o permisos vigentes, tarjetas de circulación y calcomanías de revalidación anual;
 
-V. Que cumpla con todas la (sic) condiciones de funcionamiento, físico y electromecánica, en relación con las medidas ambientales y ecológicas para el tránsito, que se disponen en la presente Ley; y
+V. Que cumpla con todas la condiciones de funcionamiento, físico y electromecánica, en relación con las medidas ambientales y ecológicas para el tránsito, que se disponen en la presente Ley; y
 
 VI. Los demás que establece esta Ley y su Reglamento.
 
@@ -4724,7 +4386,7 @@ Los vehículos de emergencia y oficiales, aun cuando ostenten los signos que los
 
 Tratándose de vehículos de barrido mecanizado de limpieza, de recolección, así como los de mantenimiento y servicios públicos, deberán efectuar su actividad preferentemente en horarios que no entorpezcan la circulación o pongan en riesgo la seguridad de la misma.
 
-#### Capítulo III · DEL EQUIPAMIENTO DE LOS VEHÍCULOS
+#### CAPÍTULO III · DEL EQUIPAMIENTO DE LOS VEHÍCULOS
 
 ###### Artículo 392.
 
@@ -4742,13 +4404,11 @@ Todo vehículo que circule sobre calles y caminos en el Estado, debe estar provi
 
 Sin perjuicio de lo dispuesto en las demás disposiciones contenidas en esta Ley, los vehículos que transiten por las vías públicas, deberán poseer en correcto funcionamiento los sistemas, dispositivos, equipo y accesorios de seguridad que se especifican en el Reglamento de ésta Ley, para garantizar un tránsito seguro y adecuado uso de la vialidad; así también, establecerá los lineamientos y reglas técnicas relativas al equipamiento y adecuado uso de equipamientos mínimos y especiales.
 
-#### Capítulo IV · DE LAS MEDIDAS AMBIENTALES Y ECOLÓGICAS PARA EL TRÁNSITO DE VEHÍCULOS
+#### CAPÍTULO IV · DE LAS MEDIDAS AMBIENTALES Y ECOLÓGICAS PARA EL TRÁNSITO DE VEHÍCULOS
 
 ###### Artículo 396.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-Las medidas preventivas o punitivas necesarias para regular, controlar y disminuir la emisión de humos, gases y ruidos que afectan el medio ambiente, producidos por el uso de vehículos, serán facultades de la SEBIDES.
+Las medidas preventivas o punitivas necesarias para regular, controlar y disminuir la emisión de humos, gases y ruidos que afectan el medio ambiente, producidos por el uso de vehículos, serán facultades de la SEBIDES. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 A los usuarios de las vías públicas en el Estado se les concientizará sobre las diversas disposiciones que existen en materia de preservación del medio ambiente y protección ecológica, para que cumplan con dichas medidas de protección y control.
 
@@ -4766,7 +4426,7 @@ Es obligación de los conductores evitar producir ruidos excesivos y molestos co
 
 La autoridad competente retirará de la circulación a todo vehículo que emita contaminantes, ruidos, humos o gases tóxicos en cantidades excesivas atendiendo a las normas aplicables en la materia.
 
-#### Capítulo V · DE LA CIRCULACIÓN EN LAS VÍAS PÚBLICAS
+#### CAPÍTULO V · DE LA CIRCULACIÓN EN LAS VÍAS PÚBLICAS
 
 ###### Artículo 400.
 
@@ -4854,9 +4514,7 @@ En los cruceros en donde se encuentre señalamiento de alto en todas las ramas d
 
 ###### Artículo 416.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-El Reglamento que se derive de esta Ley, establecerá las bases y criterios técnicos que contribuyan a dirimir con la debida objetividad, alguna controversia, de ocurrir algún siniestro de tránsito.
+El Reglamento que se derive de esta Ley, establecerá las bases y criterios técnicos que contribuyan a dirimir con la debida objetividad, alguna controversia, de ocurrir algún siniestro de tránsito. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 417.
 
@@ -4906,11 +4564,9 @@ Los vehículos policiales y de emergencia, al estar prestando al público un ser
 
 ###### Artículo 426.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE NOVIEMBRE DE 2024*
+Las autoridades, en los términos establecidos en el Reglamento, fijarán los límites máximos y mínimos de velocidad para la circulación de vehículos en calles, caminos y carreteras del Estado, mediante los señalamientos correspondientes, a fin de mantenerlas por debajo de un umbral de seguridad indispensable para salvaguardar la vida y la integridad de las personas usuarias, de conformidad con el artículo 49, párrafo tercero, fracción III de la Ley General. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
-Las autoridades, en los términos establecidos en el Reglamento, fijarán los límites máximos y mínimos de velocidad para la circulación de vehículos en calles, caminos y carreteras del Estado, mediante los señalamientos correspondientes, a fin de mantenerlas por debajo de un umbral de seguridad indispensable para salvaguardar la vida y la integridad de las personas usuarias, de conformidad con el artículo 49, párrafo tercero, fracción III de la Ley General.
-
-*DEROGADO SEGUNDO PÁRRAFO, P.O. 6 DE NOVIEMBRE DE 2024*
+*Derogado. (Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 6 de noviembre de 2024).*
 
 ###### Artículo 427.
 
@@ -4948,7 +4604,7 @@ El transporte nocturno de carga sobresaliente requiere permiso específico de la
 
 El Reglamento de la presente Ley establecerá los lineamientos y reglas técnicas relativas a la conducción y circulación de vehículos motorizados y no motorizados, que se indican en este título.
 
-#### Capítulo VI · DE LOS ESTACIONAMIENTOS
+#### CAPÍTULO VI · DE LOS ESTACIONAMIENTOS
 
 ###### Artículo 436.
 
@@ -4984,11 +4640,11 @@ Las Autoridades Municipales, en los permisos para la construcción de obras y ed
 
 ###### Artículo 441.
 
-Los Ayuntamientos, de conformidad con lo establecido por la presente Ley y su Reglamento, atenderán los requerimientos permanentes, temporales o eventuales para que en zonas turísticas, puedan ser utilizadas las vialidades u otros espacios públicos para el estacionamientos (sic) de vehículos, con el fin de promover el orden, la eficiencia, comodidad y seguridad de las personas.
+Los Ayuntamientos, de conformidad con lo establecido por la presente Ley y su Reglamento, atenderán los requerimientos permanentes, temporales o eventuales para que en zonas turísticas, puedan ser utilizadas las vialidades u otros espacios públicos para el estacionamientos de vehículos, con el fin de promover el orden, la eficiencia, comodidad y seguridad de las personas.
 
-### Título DÉCIMO NOVENO · DE LAS SANCIONES Y RECURSOS
+### TÍTULO DÉCIMO NOVENO · DE LAS SANCIONES Y RECURSOS
 
-#### Capítulo I · DE LAS REGLAS GENERALES PARA LA IMPOSICIÓN DE SANCIONES
+#### CAPÍTULO I · DE LAS REGLAS GENERALES PARA LA IMPOSICIÓN DE SANCIONES
 
 ###### Artículo 442.
 
@@ -5006,7 +4662,7 @@ III. Suspensión, cancelación y anulación de la licencia de conducir;
 
 IV. Suspensión o cancelación del certificado de aptitud del operador; y
 
-VII. (SIC) Suspensión, revocación o extinción de las concesiones, permisos o autorizaciones.
+VII. Suspensión, revocación o extinción de las concesiones, permisos o autorizaciones.
 
 Cuando se cometa alguna de las infracciones establecidas en esta Ley, y existan causas de interés social y orden público, los vehículos que se utilicen para la prestación de los servicios de transporte, podrán ser retenidos por la SGG.
 
@@ -5070,9 +4726,7 @@ I. Con arresto administrativo inconmutable de seis a nueve horas a la persona qu
 
 II. Con arresto administrativo inconmutable de nueve a doce horas a la persona que conduzca un vehículo y se le detecte una cantidad mayor a 0.65 miligramos de alcohol por litro de aire espirado o estar bajo el influjo de drogas estupefacientes o sustancias psicotrópicas o tóxicas; y
 
-*REFORMADA, P.O. 6 DE NOVIEMBRE DE 2024*
-
-III. Con suspensión de la licencia o permiso de conducir por un periodo no menor a un año y por un periodo no menor a seis meses en caso de conductores de transporte público o transporte de carga.
+III. Con suspensión de la licencia o permiso de conducir por un periodo no menor a un año y por un periodo no menor a seis meses en caso de conductores de transporte público o transporte de carga. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 Las personas sancionadas en términos de las fracciones anteriores, deberán asistir a un curso en materia de sensibilización, concientización y prevención de hechos de tránsito por causa de la ingesta de alcohol o el influjo de drogas estupefacientes o sustancias psicotrópicas o tóxicas, ante la instancia que indique la autoridad competente.
 
@@ -5102,7 +4756,7 @@ En los casos de infracciones cometidas con bicicletas, la autoridad que imponga 
 
 Los Municipios, en el ámbito de su competencia, fijarán los procedimientos y medios probatorios necesarios para la imposición de las sanciones que correspondan ante una infracción vial, respetando siempre las bases generales previstas por la presente Ley y la garantía de audiencia consagrada por la Constitución Política Federal y local.
 
-#### Capítulo II · DE LAS INFRACCIONES EN MATERIA DE TRANSPORTE
+#### CAPÍTULO II · DE LAS INFRACCIONES EN MATERIA DE TRANSPORTE
 
 ###### Artículo 454.
 
@@ -5122,15 +4776,13 @@ Procederán la aplicación de sanciones, en los casos señalados en la presente 
 
 ###### Artículo 457.
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2024*
-
-A los propietarios y conductores de vehículos particulares, que en ellos presten servicio público de transporte de pasajeros o de carga, sin contar con concesión, permiso o autorización en los términos de esta Ley, se les impondrá multa que variará dependiendo de las circunstancias, del importe de mil a mil quinientas veces el valor diario de la Unidad de Medida y Actualización.
+A los propietarios y conductores de vehículos particulares, que en ellos presten servicio público de transporte de pasajeros o de carga, sin contar con concesión, permiso o autorización en los términos de esta Ley, se les impondrá multa que variará dependiendo de las circunstancias, del importe de mil a mil quinientas veces el valor diario de la Unidad de Medida y Actualización. (Ref. Según Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
 ###### Artículo 458.
 
 La autoridad competente podrá iniciar de oficio el procedimiento de aplicación de sanciones, cuando en caso de flagrancia tenga conocimiento en forma directa de los hechos que impliquen una posible contravención a las disposiciones de esta Ley o sus normas reglamentarias; o bien, cuando medie queja debidamente ratificada en los términos de la presente Ley.
 
-#### Capítulo III · DE LAS INFRACCIONES EN MATERIA DE VIALIDAD Y TRÁNSITO
+#### CAPÍTULO III · DE LAS INFRACCIONES EN MATERIA DE VIALIDAD Y TRÁNSITO
 
 ###### Artículo 459.
 
@@ -5184,7 +4836,7 @@ El pago de las sanciones económicas deberá hacerse en las instancias recaudado
 
 El procedimiento para la aplicación de sanciones en materia de tránsito, así como para la tramitación en su caso, de los medios de impugnación, a que se refiere este ordenamiento, se regirán por las disposiciones que establezca el Reglamento de la presente Ley.
 
-#### Capítulo IV · DE LOS RECURSOS
+#### CAPÍTULO IV · DE LOS RECURSOS
 
 ##### Sección I · De los Recursos en Materia de Transporte
 
@@ -5210,73 +4862,39 @@ El procedimiento para la aplicación de sanciones en materia de tránsito, así 
 
 ## TRANSITORIOS
 
-**Transitorio PRIMERO.**
+PRIMERO. Se abroga la Ley de Tránsito y Transportes del Estado de Sinaloa publicada el día nueve del mes de abril de mil novecientos noventa y tres en el Periódico Oficial “El Estado de Sinaloa”, y todas sus modificaciones.
 
-Se abroga la Ley de Tránsito y Transportes del Estado de Sinaloa publicada el día nueve del mes de abril de mil novecientos noventa y tres en el Periódico Oficial “El Estado de Sinaloa”, y todas sus modificaciones.
+SEGUNDO. Se derogan todas aquellas disposiciones que contravengan el presente ordenamiento.
 
-**Transitorio SEGUNDO.**
+TERCERO. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
 
-Se derogan todas aquellas disposiciones que contravengan el presente ordenamiento.
+CUARTO. A efecto de proveer a la observancia y estricta aplicación de la presente Ley, el Gobernador del Estado expedirá, dentro de los ciento ochenta días siguientes a que entre el vigor esta Ley, la Reglamentación correspondiente. En tanto se expide dicha Reglamentación, se aplicarán, en lo conducente, los que se encuentren vigentes al entrar en vigor esta Ley, y en todo aquello que no se oponga al contenido de la presente ley. Misma que mínimamente deberá asegurar a las personas con discapacidad en el servicio de transporte público de pasajeros que por cada ruta cada hora exista una unidad por cada punto de dicha ruta prestando dicho servicio.
 
-**Transitorio TERCERO.**
+QUINTO. Los Ayuntamientos en el ámbito de su competencia deberán adecuar los reglamentos municipales que deriven de esta ley, dentro de ciento veinte días siguientes a que entre en vigor el Reglamento de la presente Ley, permaneciendo entre tanto vigentes los reglamentos municipales existentes, en tanto no se oponga a las disposiciones del presente ordenamiento.
 
-La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
+SEXTO. Dentro de los sesenta días posteriores a la publicación del presente decreto, el Ejecutivo del Estado establecerá los mecanismos de coordinación entre la Secretaría General de Gobierno, la Secretaría de Desarrollo Sustentable y la Secretaría de Administración y Finanzas para la exacta observancia en las disposiciones de la presente Ley.
 
-**Transitorio CUARTO.**
+SÉPTIMO. El Ejecutivo del Estado deberá instalar, dentro de los treinta días posteriores a entrada en vigor del Reglamento de este ordenamiento, el Consejo de Movilidad, debiendo nombrar previamente al presidente de dicho organismo con la categoría que se prevé en el presente ordenamiento.
 
-A efecto de proveer a la observancia y estricta aplicación de la presente Ley, el Gobernador del Estado expedirá, dentro de los ciento ochenta días siguientes a que entre el vigor esta Ley, la Reglamentación correspondiente. En tanto se expide dicha Reglamentación, se aplicarán, en lo conducente, los que se encuentren vigentes al entrar en vigor esta Ley, y en todo aquello que no se oponga al contenido de la presente ley. Misma que mínimamente deberá asegurar a las personas con discapacidad en el servicio de transporte público de pasajeros que por cada ruta cada hora exista una unidad por cada punto de dicha ruta prestando dicho servicio.
+OCTAVO. Dentro de los doscientos setenta días siguientes a la entrada en vigor de la presente Ley, la Secretaría de Desarrollo Sustentable, deberá elaborar el Programa Estatal de Movilidad y lo someterá para aprobación por parte del Ejecutivo del Estado.
 
-**Transitorio QUINTO.**
+NOVENO. Del Programa Estatal de Movilidad se derivará la Estrategia de Modernización del Transporte Público, la cual deberá ser elaborada dentro de los ciento ochenta días posteriores a la aprobación del Programa Estatal, y en la misma se establecerán los plazos en que deberán cumplirse las acciones estratégicas que determinaran las condiciones, características y plazos que deberán contener los equipamientos, las infraestructuras y las unidades para el correcto otorgamiento del servicio a los usuarios del transporte público.
 
-Los Ayuntamientos en el ámbito de su competencia deberán adecuar los reglamentos municipales que deriven de esta ley, dentro de ciento veinte días siguientes a que entre en vigor el Reglamento de la presente Ley, permaneciendo entre tanto vigentes los reglamentos municipales existentes, en tanto no se oponga a las disposiciones del presente ordenamiento.
+DÉCIMO. La Comisión de Financiamiento para la Movilidad, será establecida por el Ejecutivo del Estado, dentro de los sesenta días siguientes a la entrada en vigor del Reglamento de este ordenamiento.
 
-**Transitorio SEXTO.**
+DÉCIMO PRIMERO. Dentro del ámbito de sus respectivas competencias, la Secretaría de Desarrollo Sustentable y la Secretaría de Administración y Finanzas, dentro de un plazo no mayor a noventa días de haber entrado en vigor la misma, acordarán las bases y lineamientos para implementar y poner en operación el Registro Público de Movilidad.
 
-Dentro de los sesenta días posteriores a la publicación del presente decreto, el Ejecutivo del Estado establecerá los mecanismos de coordinación entre la Secretaría General de Gobierno, la Secretaría de Desarrollo Sustentable y la Secretaría de Administración y Finanzas para la exacta observancia en las disposiciones de la presente Ley.
+DÉCIMO SEGUNDO. El Gobierno del Estado, con el apoyo de la Secretaría de Desarrollo Sustentable, y en coordinación con los Ayuntamientos, emprenderá una campaña de información y difusión en todo el Estado sobre el contenido y los alcances de la presente ley, en un plazo no mayor de sesenta días, contados a partir de la publicación de este Decreto en el Periódico Oficial “El Estado de Sinaloa”.
 
-**Transitorio SÉPTIMO.**
+DECIMO TERCERO. Las concesiones, permisos y autorizaciones, otorgadas con apego al TÍTULO TERCERO de la Ley que se abroga, conservarán su vigencia, así como la autorización para continuar con la prestación del servicio público de transporte en la modalidad correspondiente, debiendo regirse en lo sucesivo y sin perjuicio de los derechos adquiridos, por las disposiciones de la presente Ley y su Reglamento.
 
-El Ejecutivo del Estado deberá instalar, dentro de los treinta días posteriores a entrada en vigor del Reglamento de este ordenamiento, el Consejo de Movilidad, debiendo nombrar previamente al presidente de dicho organismo con la categoría que se prevé en el presente ordenamiento.
+DÉCIMO CUARTO. Los trámites y procedimientos administrativos, los de aplicación de sanciones y la substanciación de los recursos iniciados o interpuestos antes de la entrada en vigor del presente Decreto, serán concluidos y resueltos por las autoridades correspondientes, de conformidad con las disposiciones legales vigentes al momento de su inicio o aplicación respectivos.
 
-**Transitorio OCTAVO.**
+DÉCIMO QUINTO. El Ejecutivo del Estado, dentro de los sesenta días posteriores a la entrada en vigor de la presente Ley, deberá realizar las adecuaciones correspondientes al Reglamento de la Ley Orgánica de la Administración Pública a efecto de que las dependencias que se señalan, asuman las facultades en los términos previstos en este ordenamiento.
 
-Dentro de los doscientos setenta días siguientes a la entrada en vigor de la presente Ley, la Secretaría de Desarrollo Sustentable, deberá elaborar el Programa Estatal de Movilidad y lo someterá para aprobación por parte del Ejecutivo del Estado.
+DÉCIMO SEXTO. La integración de Sistema Público de Transporte Colectivo Urbano Convencional al Sistema Integrado de Transporte, a que se refiere la presente Ley, deberá completarse en un plazo no mayor a diez años.
 
-**Transitorio NOVENO.**
-
-Del Programa Estatal de Movilidad se derivará la Estrategia de Modernización del Transporte Público, la cual deberá ser elaborada dentro de los ciento ochenta días posteriores a la aprobación del Programa Estatal, y en la misma se establecerán los plazos en que deberán cumplirse las acciones estratégicas que determinaran las condiciones, características y plazos que deberán contener los equipamientos, las infraestructuras y las unidades para el correcto otorgamiento del servicio a los usuarios del transporte público.
-
-**Transitorio DÉCIMO.**
-
-La Comisión de Financiamiento para la Movilidad, será establecida por el Ejecutivo del Estado, dentro de los sesenta días siguientes a la entrada en vigor del Reglamento de este ordenamiento.
-
-**Transitorio DÉCIMO PRIMERO.**
-
-Dentro del ámbito de sus respectivas competencias, la Secretaría de Desarrollo Sustentable y la Secretaría de Administración y Finanzas, dentro de un plazo no mayor a noventa días de haber entrado en vigor la misma, acordarán las bases y lineamientos para implementar y poner en operación el Registro Público de Movilidad.
-
-**Transitorio DÉCIMO SEGUNDO.**
-
-El Gobierno del Estado, con el apoyo de la Secretaría de Desarrollo Sustentable, y en coordinación con los Ayuntamientos, emprenderá una campaña de información y difusión en todo el Estado sobre el contenido y los alcances de la presente ley, en un plazo no mayor de sesenta días, contados a partir de la publicación de este Decreto en el Periódico Oficial “El Estado de Sinaloa”.
-
-**Transitorio DECIMO TERCERO.**
-
-Las concesiones, permisos y autorizaciones, otorgadas con apego al TÍTULO TERCERO de la Ley que se abroga, conservarán su vigencia, así como la autorización para continuar con la prestación del servicio público de transporte en la modalidad correspondiente, debiendo regirse en lo sucesivo y sin perjuicio de los derechos adquiridos, por las disposiciones de la presente Ley y su Reglamento.
-
-**Transitorio DÉCIMO CUARTO.**
-
-Los trámites y procedimientos administrativos, los de aplicación de sanciones y la substanciación de los recursos iniciados o interpuestos antes de la entrada en vigor del presente Decreto, serán concluidos y resueltos por las autoridades correspondientes, de conformidad con las disposiciones legales vigentes al momento de su inicio o aplicación respectivos.
-
-**Transitorio DÉCIMO QUINTO.**
-
-El Ejecutivo del Estado, dentro de los sesenta días posteriores a la entrada en vigor de la presente Ley, deberá realizar las adecuaciones correspondientes al Reglamento de la Ley Orgánica de la Administración Pública a efecto de que las dependencias que se señalan, asuman las facultades en los términos previstos en este ordenamiento.
-
-**Transitorio DÉCIMO SEXTO.**
-
-La integración de Sistema Público de Transporte Colectivo Urbano Convencional al Sistema Integrado de Transporte, a que se refiere la presente Ley, deberá completarse en un plazo no mayor a diez años.
-
-**Transitorio DÉCIMO SÉPTIMO.**
-
-El poder Ejecutivo del Estado, a efecto de hacer frente a las obligaciones, planes y programas que se derivan de la presente Ley, deberá proporcionar la suficiencia presupuestaria requerida y realizar los ajustes al Presupuesto de Egresos para el ejercicio fiscal 2019 y posteriores.
+DÉCIMO SÉPTIMO. El poder Ejecutivo del Estado, a efecto de hacer frente a las obligaciones, planes y programas que se derivan de la presente Ley, deberá proporcionar la suficiencia presupuestaria requerida y realizar los ajustes al Presupuesto de Egresos para el ejercicio fiscal 2019 y posteriores.
 
 Es dado en el Palacio del Poder Legislativo del Estado, en la ciudad de Culiacán Rosales, Sinaloa, a los veintiocho días del mes de septiembre del año dos mil dieciocho.
 
@@ -5284,132 +4902,90 @@ C. VÍCTOR ANTONIO CORRALES BURGUEÑO
 
 DIPUTADO PRESIDENTE
 
-C. JOSÉ SANTOS AISPURO CALDERÓN
+C. JOSÉ SANTOS AISPURO CALDERÓN C. ISMAEL ARIAS LÓPEZ
 
-DIPUTADO SECRETARIO
-
-C. ISMAEL ARIAS LÓPEZ
-
-DIPUTADO SECRETARIO
-
-Por lo tanto mando se imprima, publique, circule y se le dé el debido cumplimiento.
+DIPUTADO SECRETARIO DIPUTADO SECRETARIO
 
 Es dado en el Palacio del Poder Ejecutivo del Estado, en la ciudad de Culiacán Rosales, Sinaloa, a los veintiocho días del mes de septiembre del año dos mil dieciocho.
 
-EL GOBERNADOR CONSTITUCIONAL DEL ESTADO
-
 QUIRINO ORDAZ COPPEL
 
-SECRETARIO GENERAL DE GOBIERNO
+EL GOBERNADOR CONSTITUCIONAL DEL ESTADO
 
 GONZALO GOMÉZ FLORES
 
-SECRETARIO DE ADMINISTRACIÓN Y FINANZAS
+SECRETARIO GENERAL DE GOBIERNO
 
 CARLOS GERARDO ORTEGA CARRICARTE
 
-SECRETARIO DE DESARROLLO SUSTENTABLE
+SECRETARIO DE ADMINISTRACIÓN Y FINANZAS
 
 ÁLVARO RUELAS ECHAVE
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+SECRETARIO DE DESARROLLO SUSTENTABLE
 
-P.O. 24 DE SEPTIEMBRE DE 2021.
+**ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS, ADICIONES Y DEROGACIONES.**
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 684 DEL H. CONGRESO DEL ESTADO.- QUE REFORMA LA DENOMINACIÓN DEL CAPÍTULO V, DEL TÍTULO SÉPTIMO; Y EL ARTÍCULO 101, EN SU PÁRRAFO TERCERO, EN SUS FRACCIONES I, II, III, IV, V Y VI, DE LA LEY DE MOVILIDAD SUSTENTABLE DEL ESTADO DE SINALOA”.]*
+(Sentencia de fecha 26 de enero de 2021, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 98/2018, notificada en fecha 29 de enero de 2021).
 
-**Artículo PRIMERO.**
+PRIMERO. Es procedente y parcialmente fundada la presente acción de inconstitucionalidad.
 
-El presente Decreto entrará en vigor al siguiente día de su publicación en el Periódico Oficial "El Estado de Sinaloa".
+SEGUNDO. Se desestima respecto de los artículos 15, fracción IV, 16, fracción VII, y 269, párrafo segundo, fracción I, de la Ley de Movilidad Sustentable del Estado de Sinaloa, expedida mediante el Decreto número 864, publicado en el Periódico Oficial de dicha entidad federativa el diez de octubre de dos mil dieciocho.
 
-**Artículo SEGUNDO.**
+TERCERO. Se reconoce la validez de los artículos 10, párrafo tercero, 37, 104, fracción XXVII, 128, fracción IV, 135, fracción II, 149, 158, 195, párrafo primero, 198, 223, párrafo segundo, 243, 245, 250, 252, párrafo primero, 256, 265, 266, 267 y 269, párrafo primero, de la Ley de Movilidad Sustentable del Estado de Sinaloa, expedida mediante el Decreto número 864, publicado en el Periódico Oficial de dicha entidad federativa el diez de octubre de dos mil dieciocho, de conformidad con los considerandos quinto, séptimo, octavo y noveno de esta decisión.
 
-Dentro de los 60 días naturales siguientes a la entrada en vigor del presente Decreto, el Poder Ejecutivo del Estado deberá adecuar, en su caso, las disposiciones normativas y reglamentarias respectivas, de conformidad con lo que se dispone en este instrumento.
+CUARTO. Se declara la invalidez del artículo 287, párrafo primero, en su porción normativa ‘y forme parte de su activo fijo’, de la Ley de Movilidad Sustentable del Estado de Sinaloa, expedida mediante el Decreto número 864, publicado en el Periódico Oficial de dicha entidad federativa el diez de octubre de dos mil dieciocho, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso del Estado de Sinaloa, en los términos de los considerandos sexto y décimo de esta determinación.
 
-**Artículo TERCERO.**
+QUINTO. Publíquese esta resolución en el Diario Oficial de la Federación, en el Periódico Oficial del Estado de Sinaloa, así como en el Semanario Judicial de la Federación y su Gaceta.”
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+(Decreto No. 684 del 10 de septiembre de 2021 y publicado en el P.O. No. 116 del 24 de septiembre de 2021).
 
-P.O. 20 DE ENERO DE 2023.
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al siguiente día de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO: 374 QUE REFORMA LOS ARTÍCULOS 33, 49 PÁRRAFO SEGUNDO, Y 59 DE LA LEY DE HACIENDA, Y ARTÍCULO 353 DE LA LEY DE MOVILIDAD SUSTENTABLE, AMBAS DEL ESTADO DE SINALOA".]*
+ARTÍCULO SEGUNDO.- Dentro de los 60 días naturales siguientes a la entrada en vigor del presente Decreto, el Poder Ejecutivo del Estado deberá adecuar, en su caso, las disposiciones normativas y reglamentarias respectivas, de conformidad con lo que se dispone en este instrumento.
 
-**Transitorio PRIMERO.**
+ARTÍCULO TERCERO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
+(Decreto 374, publicado en el P.O. No. 009, del 20 de enero del 2023). NOTA: Las reformas incluidas en el Decreto referido, se encuentran incluidas en el Artículo Segundo de contenido.
 
-**Transitorio SEGUNDO.**
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
-Se derogan todas aquellas disposiciones legales, reglamentarias y administrativas que se opongan o de cualquier forma contravengan lo previsto en el presente Decreto.
+SEGUNDO. Se derogan todas aquellas disposiciones legales, reglamentarias y administrativas que se opongan o de cualquier forma contravengan lo previsto en el presente Decreto.
 
-P.O. 26 DE ENERO DE 2024.
+(Decreto 695, publicado en el P.O. No. 012, del 26 de enero del 2024). NOTA: Las reformas incluidas en el Decreto referido, se encuentran incluidas en el Artículo Primero de contenido.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO: 695 QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA LEY DE MOVILIDAD SUSTENTABLE, DE LA LEY DE ORDENAMIENTO TERRITORIAL Y DESARROLLO URBANO Y DE LA LEY DE GOBIERNO MUNICIPAL, TODAS DEL ESTADO DE SINALOA”.]*
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
-**Transitorio PRIMERO.**
+SEGUNDO. Los Ayuntamientos deberán adecuar su reglamentación interna necesaria a efecto de establecer los criterios y el procedimiento para la asignación, modificación o sustitución de la nomenclatura de vías públicas y espacios públicos de los municipios dentro de un plazo de 90 días hábiles a partir de la fecha de la publicación del presente Decreto.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
+TERCERO. Se derogan todas aquellas disposiciones secundarias que se opongan a lo dispuesto en el presente Decreto.
 
-**Transitorio SEGUNDO.**
+(Decreto No. 881, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 135, de fecha 06 de noviembre de 2024).
 
-Los Ayuntamientos deberán adecuar su reglamentación interna necesaria a efecto de establecer los criterios y el procedimientos para la asignación, modificación o sustitución de la nomenclatura de vías públicas y espacios públicos de los municipios dentro de un plazo de 90 días hábiles a partir de la fecha de la publicación del presente Decreto.
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
 
-**Transitorio TERCERO.**
+ARTÍCULO SEGUNDO. Los Ayuntamientos de los Municipios, en un plazo que no exceda de los 90 días naturales, posteriores a la entrada en vigor del presente Decreto, deberán realizar las adecuaciones pertinentes a su normativa, de conformidad con el mismo.
 
-Se derogan todas aquellas disposiciones secundarias que se opongan a lo dispuesto en el presente Decreto.
+ARTÍCULO TERCERO. El Ejecutivo del Estado deberá realizar las adecuaciones a las disposiciones reglamentarias correspondientes, en un plazo que no exceda los 120 días naturales posteriores al inicio de vigencia del presente Decreto.
 
-P.O. 6 DE NOVIEMBRE DE 2024.
+ARTÍCULO CUARTO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-*[N. DE E. TRASITORIOS DEL "DECRETO 881 DEL H. CONGRESO DEL ESTADO.- POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE MOVILIDAD SUSTENTABLE Y DE LA LEY DE ORDENAMIENTO TERRITORIAL Y DESARROLLO URBANO".]*
+(Decreto No. 336, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 014, de fecha 2 de febrero de 2026.)
 
-**Artículo PRIMERO.**
+ARTÍCULO ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “EI Estado de Sinaloa”.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
+(Decreto No. 374, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 021, de fecha 19 de febrero de 2026.)
 
-**Artículo SEGUNDO.**
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
 
-Los Ayuntamientos de los Municipios, en un plazo que no exceda de los 90 días naturales, posteriores a la entrada en vigor del presente Decreto, deberán realizar las adecuaciones pertinentes a su normativa, de conformidad con el mismo.
+SEGUNDO. Previo a la emisión de los programas especiales a que se refiere el presente Decreto, el Poder Ejecutivo del Estado deberá realizar las adecuaciones administrativas correspondientes.
 
-**Artículo TERCERO.**
+(Decreto No. 466, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 087, de fecha 22 de julio de 2026.)
 
-El Ejecutivo del Estado deberá realizar las adecuaciones a las disposiciones reglamentarias correspondientes, en un plazo que no exceda los 120 días naturales posteriores al inicio de vigencia del presente Decreto.
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
 
-**Artículo CUARTO.**
+ARTÍCULO SEGUNDO. El Ejecutivo del Estado deberá realizar las adecuaciones pertinentes a las disposiciones reglamentarias correspondientes, en un plazo que no exceda de los 90 días naturales posteriores al inicio de vigencia del presente Decreto.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+ARTÍCULO TERCERO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-P.O. 2 DE FEBRERO DE 2026.
-
-*[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 336 DEL H. CONGRESO DEL ESTADO.- QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO DE SINALOA Y DE LA LEY DE MOVILIDAD SUSTENTABLE Y SEGURIDAD VIAL DEL ESTADO DE SINALOA".]*
-
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
-
-P.O. 18 DE FEBRERO DE 2026.
-
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO: 374 POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE MOVILIDAD SUSTENTABLE Y SEGURIDAD VIAL DEL ESTADO DE SINALOA Y DE LA LEY DE HACIENDA DEL ESTADO DE SINALOA".]*
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
-
-**Transitorio SEGUNDO.**
-
-Previo a la emisión de los programas especiales a que se refiere el presente Decreto, el Poder Ejecutivo del Estado deberá realizar las adecuaciones administrativas correspondientes.
-
-P.O. 22 DE JULIO DE 2026.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 466 DEL H. CONGRESO DEL ESTADO.- POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES A LA LEY DE EDUCACIÓN, LEY DE GOBIERNO MUNICIPAL, LEY DE MOVILIDAD SUSTENTABLE Y SEGURIDAD VIAL, Y LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES, TODAS DEL ESTADO DE SINALOA”.]*
-
-**Artículo PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico" Oficial "El Estado de Sinaloa".
-
-**Artículo SEGUNDO.**
-
-El Ejecutivo del Estado deberá realizar las adecuaciones pertinentes a las disposiciones reglamentarias correspondientes, en un plazo que no exceda de los 90 días naturales posteriores al inicio de vigencia del presente Decreto.
-
-**Artículo TERCERO.**
-
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+\---0o0o0o0o0o0---

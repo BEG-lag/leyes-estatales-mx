@@ -7,12 +7,11 @@ jurisdiction: Chihuahua
 published: '2024-10-12'
 last_reform: '2026-11-21'
 articles: 118
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=174784&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
-audit: mas_reciente
-audit_date: '2026-12-19'
-audit_note: Incluye una reforma posterior a la que muestra el congreso del estado en su propia versión.
+source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1452.doc
+publisher: H. Congreso del Estado de Chihuahua
+captured: '2026-12-23'
+audit: coincide
+audit_date: '2026-12-23'
 ---
 
 # Ley de Movilidad y Seguridad Vial del Estado de Chihuahua
@@ -81,7 +80,7 @@ I. La integridad física y la prevención de lesiones de todas las personas usua
 
 II. La accesibilidad de todas las personas, en igualdad de condiciones, con dignidad y autonomía a las calles y a los sistemas de transporte; priorizando a los grupos en situación de vulnerabilidad.
 
-III. la movilidad eficiente de personas, bienes y mercancías.
+III. La movilidad eficiente de personas, bienes y mercancías.
 
 IV. La preservación y restauración del equilibrio ecológico ante los efectos del cambio climático.
 
@@ -257,7 +256,7 @@ XLI. Ley General: Ley General de Movilidad y Seguridad Vial.
 
 XLII. Licencia de conducir: Documento expedido por autoridad competente mediante acto administrativo, que autoriza a una persona física que demuestre condiciones psicofísicas y legales necesarias; además de aptitudes respectivas y conocimiento regulatorio para conducir un vehículo motorizado.
 
-XLIII. Motocicleta: Vehículo motorizado de dos o más ruedas utilizado para el transporte de pasajeros o de carga, propulsado por cualquier motor que proporcione una potencia continua normal mayor a l KW (1.34HP), o cuyo motor de combustión tenga un volumen desplazado mayor a 49 cm cúbicos. Sin ser limitativo sino enunciativo, una motocicleta puede incluir denominaciones de bicimoto, motoneta, motocicleta con sidecar, trimoto y cuatrimoto, con capacidad de operar, tanto en zonas pavimentadas como en otras superficies.
+XLIII. Motocicleta: Vehículo motorizado de dos o más ruedas utilizado para el transporte de pasajeros o de carga, propulsado por cualquier motor que proporcione una potencia continua normal mayor a 1 KW (1.34HP), o cuyo motor de combustión tenga un volumen desplazado mayor a 49 cm cúbicos. Sin ser limitativo sino enunciativo, una motocicleta puede incluir denominaciones de bicimoto, motoneta, motocicleta con sidecar, trimoto y cuatrimoto, con capacidad de operar, tanto en zonas pavimentadas como en otras superficies.
 
 XLIV. Micromovilidad: Conjunto de desplazamientos de personas, bienes y mercancías a través de vehículos de baja potencia, velocidad, tamaño y peso.
 
@@ -397,7 +396,7 @@ VIII. Las decisiones deben ser tomadas conforme las bases de datos e indicadores
 
 IX. Las acciones de concertación son necesarias entre los sectores público, privado y social con enfoque multisectorial, a través de mecanismos eficientes y transparentes de participación.
 
-El diseño vial ·y servicio de transporte debe ser modificado o adaptado, incorporando acciones afirmativas sin que se imponga una carga desproporcionada o indebida, a fin de que se garantice la seguridad integral y accesibilidad de los grupos en situación de vulnerabilidad, con base en las necesidades de cada territorio.
+El diseño vial y servicio de transporte debe ser modificado o adaptado, incorporando acciones afirmativas sin que se imponga una carga desproporcionada o indebida, a fin de que se garantice la seguridad integral y accesibilidad de los grupos en situación de vulnerabilidad, con base en las necesidades de cada territorio.
 
 ###### Artículo 10.
 
@@ -465,7 +464,7 @@ VI. Tamaño de espacio apropiado para el acceso y movilidad de cualquier persona
 
 VII. Uso de señalizaciones que permitan el entendimiento y movilidad para todas las personas.
 
-VIII. Accesibilidad Física. El sistema de movilidad debe de estar al alcance físico de todas las personas, delimitado (sic) una distancia geográfica razonable para la satisfacción de sus necesidades básicas, para personas con discapacidad que utilizan silla de ruedas, personas invidentes, niñas, niños y adolescentes, o personas con una estatura menor a l.35 metros, personas mayores, ello con la finalidad de resguardar la seguridad física de las personas con mayor vulnerabilidad y disminuir el riesgo en caso de colisión o desaceleración del vehículo.
+VIII. Accesibilidad Física. El sistema de movilidad debe de estar al alcance físico de todas las personas, delimitado una distancia geográfica razonable para la satisfacción de sus necesidades básicas, para personas con discapacidad que utilizan silla de ruedas, personas invidentes, niñas, niños y adolescentes, o personas con una estatura menor a 1.35 metros, personas mayores, ello con la finalidad de resguardar la seguridad física de las personas con mayor vulnerabilidad y disminuir el riesgo en caso de colisión o desaceleración del vehículo.
 
 ###### Artículo 13.
 
@@ -593,11 +592,11 @@ VI. Participar en las acciones que en materia de protección al medio ambiente l
 
 VII. Participar en conjunto con quienes integran el Sistema Estatal, en la elaboración de Protocolos de prevención y atención de discriminación y violencia contra las personas usuarias de transporte y de la vía.
 
-VIII. Asistir al Sistema Estatal en lo referente al registro de personas conductoras y operadoras de servicio de transporte público estatal para los efectos de esta Ley, en los términos del Registro Estatal de Transporte regulado por la Ley (sic) Transporte del Estado de Chihuahua.
+VIII. Asistir al Sistema Estatal en lo referente al registro de personas conductoras y operadoras de servicio de transporte público estatal para los efectos de esta Ley, en los términos del Registro Estatal de Transporte regulado por la Ley Transporte del Estado de Chihuahua.
 
 IX. Asesorar al Sistema Estatal en la elaboración de protocolos para la interposición de quejas o denuncias de irregularidades en la prestación del servicio de transporte público estatal.
 
-X. Vigilar el cumplimiento respecto a horarios e itinerarios en las modalidades de transporte correspondientes, así como la aplicación de exámenes físicos, psicológicos y toxicológicos a las personas conductoras de los vehículos del servicio de transporte para comprobar la idoneidad de los mismas (sic), para la prestación del servicio.
+X. Vigilar el cumplimiento respecto a horarios e itinerarios en las modalidades de transporte correspondientes, así como la aplicación de exámenes físicos, psicológicos y toxicológicos a las personas conductoras de los vehículos del servicio de transporte para comprobar la idoneidad de los mismas, para la prestación del servicio.
 
 XI. Las demás previstas para el cumplimiento de la presente Ley.
 
@@ -735,7 +734,7 @@ IX. Las demás previstas para el cumplimiento de la presente Ley.
 
 Atribuciones de la Secretaría de Hacienda del Estado.
 
-Corresponde a la Secretaría de Hacienda, el ejercicio de las siguientes atribuciones:
+Corresponde a la de Hacienda, el ejercicio de las siguientes atribuciones:
 
 I. Integrar el Sistema Estatal, de conformidad con lo establecido en el artículo 36 del presente ordenamiento.
 
@@ -857,7 +856,7 @@ I. Fortalecer la seguridad vial.
 
 II. Administrar y operar el Fondo Estatal de Movilidad y Seguridad Vial.
 
-III. Gestionar los recursos federales, estatales y y/o municipales para la elaboración de estudios, proyectos y/o construcción de obras de infraestructura, equipamiento y provisión de mobiliario para la integración de los diferentes tipos y sistemas de movilidad.
+III. Gestionar los recursos federales, estatales y/o municipales para la elaboración de estudios, proyectos y/o construcción de obras de infraestructura, equipamiento y provisión de mobiliario para la integración de los diferentes tipos y sistemas de movilidad.
 
 IV. Promover las normativas vigentes dispuestas para la modernización de la infraestructura vial y de transporte, haciéndola más segura y accesible.
 
@@ -873,7 +872,7 @@ IX. Revisar la actualización de la información disponible contenida en el Sist
 
 X. Alimentar el Registro Estatal.
 
-XI. Promover los instrumentos y mecanismos que garanticen la movilidad universal en Municipios y zonas metropolitanas, mediante: diagnóstico, información, seguimiento y evaluación de las políticas públicas y programas de movilidad, donde se considere, incorporando la perspectiva de género, disminución o restricción de congestión vehicular, integración de sistemas de transporte, disminución de emisiones de gases efecto invernadero, generación de zonas para estacionamiento vecinal, incorporación de horarios escalonados para estacionamiento, prohibición de estacionamientos en vía pública, estímulos al uso de vehículos no motorizados, restricción a la circulación de vehículos de carga, y tasación diferencial de tributos relacionada con el uso de vehículos motorizados.
+XI. Promover los instrumentos y mecanismos que garanticen la movilidad universal en Municipios y zonas metropolitanas, mediante: diagnóstico, información, seguimiento y evaluación de las políticas públicas y programas de movilidad, donde se considere, . la perspectiva de género, disminución o restricción de congestión vehicular, integración de sistemas de transporte, disminución de emisiones de gases efecto invernadero, generación de zonas para estacionamiento vecinal, incorporación de horarios escalonados para estacionamiento, prohibición de estacionamientos en vía pública, estímulos al uso de vehículos no motorizados, restricción a la circulación de vehículos de carga, y tasación diferencial de tributos relacionada con el uso de vehículos motorizados.
 
 XII. Formular y aprobar el Programa Estatal.
 
@@ -1047,9 +1046,9 @@ XX. Implementar estrategias de movilidad urbana, interurbana, rural sostenible a
 
 XXI. Formular, diseñar y recomendar mecanismos de financiamiento y planeación integrada de proyectos de movilidad y suelo, con el objeto de financiar las inversiones en infraestructura de los sistemas de movilidad.
 
-*ADICIONADA, P.O. 21 DE NOVIEMBRE DE 2026*
-
 XXII. Garantizar que los medios de transporte público permitan a las y los estudiantes, ejercer plenamente su derecho a la educación a través del derecho humano a la movilidad. Para ello, las autoridades estatales deberán garantizar los medios que se estimen necesarios y la circulación de unidades de transporte suficiente, para cubrir las necesidades de traslado de la comunidad estudiantil.
+
+*[Artículo adicionado con la fracción XXII mediante Decreto No. LXVIII/RFLEY/0577/2026 I P.O. publicado en el P.O.E. No. 93 del 21 de noviembre de 2026]*
 
 4.1 Planeación y Programación de la Movilidad y la Seguridad Vial.
 
@@ -1095,7 +1094,7 @@ El Programa Estatal tendrá una visión con un horizonte a corto, mediano y larg
 
 Periodicidad.
 
-El Programa Estatal deberá considerar todas las medidas administrativas y operativas que garanticen el adecuado funcionamiento de los sistemas de movilidad y las políticas conducentes que mejoren las condiciones de viaje de las personas usuarias de acuerdo con los principios de esta Ley y las medidas administrativas, operativas y de coordinación que garanticen la seguridad vial de todos (sic) las personas usuarias de la vía; este deberá ser revisado y, en su caso, actualizado cada cuatro años, o antes cuando ocurran cambios significativos que puedan afectar la estructura de movilidad del Estado. Su elaboración y modificación será conforme a lo siguiente:
+El Programa Estatal deberá considerar todas las medidas administrativas y operativas que garanticen el adecuado funcionamiento de los sistemas de movilidad y las políticas conducentes que mejoren las condiciones de viaje de las personas usuarias de acuerdo con los principios de esta Ley y las medidas administrativas, operativas y de coordinación que garanticen la seguridad vial de todos las personas usuarias de la vía; este deberá ser revisado y, en su caso, actualizado cada cuatro años, o antes cuando ocurran cambios significativos que puedan afectar la estructura de movilidad del Estado. Su elaboración y modificación será conforme a lo siguiente:
 
 I. El Sistema Estatal formulará, revisará y aprobará el Programa Estatal.
 
@@ -1403,9 +1402,9 @@ B. Red Estatal.
 
 C. Red Municipal:
 
-C. 1. Caminos Rurales.
+C.1. Caminos Rurales.
 
-C. 2. Brechas Mejoradas.
+C.2. Brechas Mejoradas.
 
 Para las vías urbanas se deberán usar las siguientes categorías:
 
@@ -1459,7 +1458,7 @@ Criterios técnicos de calles urbanas.
 
 El diseño y la operación vial de calles nuevas, así como de vías existentes deberán cumplir con los criterios técnicos previstos en los manuales de diseño vial y dispositivos de control del tránsito que al efecto se expidan, con los principios establecidos en esta Ley y con la garantía efectiva del derecho a la movilidad, sustentándose en las investigaciones de entes internacionales, en los manuales, guías, y publicaciones realizadas en México, en la información y propuestas realizadas por los Institutos Municipales de Planeación, apoyándose en las investigaciones de las Universidades y otras instituciones relacionadas con las diversas áreas de conocimiento involucradas, con los órganos colegiados, las demandas de los diferentes estratos sociales, y con la experiencia de las Instituciones gubernamentales. Además considerarán lo establecido en el artículo 35 de la Ley General, bajo los siguientes criterios:
 
-I. Control de velocidad en vías primarias. El diseño geométrico, de escenarios, de secciones de carriles, textura y color de pavimentos, iluminaciónn (sic), así como demarcación y señales deberán incidir en generar velocidades adecuadas a la tolerancia humana a las colisiones, de conformidad con las establecidas en el artículo 49, fracción III de la Ley General. El diseño vial debe estar acompañado de políticas y estrategias de gestión de la velocidad, incluyendo campañas de sensibilización, sistemas de control y sanciones.
+I. Control de velocidad en vías primarias. El diseño geométrico, de escenarios, de secciones de carriles, textura y color de pavimentos, iluminaciónn, así como demarcación y señales deberán incidir en generar velocidades adecuadas a la tolerancia humana a las colisiones, de conformidad con las establecidas en el artículo 49, fracción III de la Ley General. El diseño vial debe estar acompañado de políticas y estrategias de gestión de la velocidad, incluyendo campañas de sensibilización, sistemas de control y sanciones.
 
 II. Pacificación del tránsito. Los diseños en infraestructura vial, sentidos y operación vial, deberán priorizar la reducción de flujos y velocidades vehiculares, para dar lugar al transporte público y modos activos de movilidad. El diseño geométrico, de secciones de carriles, pavimentos y señales deberán considerar una velocidad de diseño, de conformidad con las establecidas en el artículo 49, fracción III de la Ley General, para lo cual se podrán ampliar las banquetas, reducir secciones de carriles, utilizar árboles y mobiliario, pavimentos especiales, desviar el eje de la trayectoria e instalar dispositivos de reducción de velocidad, de acuerdo con los manuales de diseño vial y dispositivos de control del tránsito.
 
@@ -1505,11 +1504,9 @@ C) Prioridad a la Movilidad Urbana Sustentable: Las geometrías, operación, mat
 
 IV. Resiliencia:
 
-A) Calidad: La calle debe contar con materiales de larga duración, buen diseño y acabados, así como mantenimiento adecuado para ser funcional atractiva estéticamente y permanecer en el tiempo.
+A) Calidad: La calle debe contar con materiales de larga duración, buen diseño y acabados, así como mantenimiento adecuado para ser funcional, atractiva estéticamente y permanecer en el tiempo.
 
-B) Permeabilidad: La calle debe permitir el desplazamiento libre de personas peatonas, ciclistas y vehículos de emergencia.
-
-Deben considerarse elementos que contribuyan a esta vocación.
+B) Permeabilidad: La calle debe permitir el desplazamiento libre de personas peatonas, ciclistas y vehículos de emergencia. Deben considerarse elementos que contribuyan a esta vocación.
 
 C) Tratamiento de condiciones climáticas: El proyecto debe incorporar un diseño que permita la recolección e infiltración de agua pluvial, su reutilización en la medida que el suelo y el contexto hídrico de la ciudad lo requiera.
 
@@ -1717,7 +1714,7 @@ Dictamen de impacto de movilidad.
 
 El dictamen del impacto de movilidad, tendrá por objeto que la Dirección de Desarrollo Urbano Municipal competente, evalúe y dictamine las posibles influencias o alteraciones generadas por la realización de obras públicas y privadas dentro de las zonas urbanas, sobre los desplazamientos de personas y bienes, a fin de evitar o reducir los efectos negativos sobre la calidad de vida y la competitividad urbana, propiciar el desarrollo sustentable, así como asegurar su alineación con los programas de movilidad.
 
-Estará sujeta a la presentación del Estudio de Impacto de Movilidad, la construcción de edificaciones públicas y privadas destinadas a la concurrencia masiva de personas, y aquellas edificaciones privadas para vivienda mayores a 10,000 m2 y de usos mixtos mayores a 5,000 m2, y todas aquellas que el reglamento que para tal efecto se emita, señale como susceptibles a este estudio.
+Estará sujeta a la presentación del Estudio de Impacto de Movilidad, la construcción de edificaciones públicas y privadas destinadas a la concurrencia masiva de personas, y aquellas edificaciones privadas para vivienda mayores a 10,000 m² y de usos mixtos mayores a 5,000 m², y todas aquellas que el reglamento que para tal efecto se emita, señale como susceptibles a este estudio.
 
 ###### Artículo 89.
 
@@ -1783,7 +1780,7 @@ Las autoridades competentes, en su normativa aplicable, establecerán los requis
 
 Sistemas integrados de modalidades de transporte.
 
-El Sistema Estatal promoverá que los servicios de transporte público y privado, tanto de pasajeros como de carga, se desarrollen en esquemas de sistemas integrados, los cuales permitirán la incorporación gradual de la articulación física, operacional, informativa, de imagen, tarifaría y del medio de pago de los diversos modos.
+El Sistema Estatal promoverá que los servicios de transporte público y privado, tanto de pasajeros como de carga, se desarrollen en esquemas de sistemas integrados, los cuales permitirán la incorporación gradual de la articulación física, operacional, informativa, de imagen, tarifaria y del medio de pago de los diversos modos.
 
 Los sistemas integrados de transporte deberán considerarse e incentivarse dentro de la planeación e implementación de políticas y programas de movilidad y seguridad vial, para lo cual las autoridades competentes se allegarán de instrumentos de planeación, gestión, administración, vigilancia, fiscales y presupuestales adecuados, y podrán operar a través de los diferentes servicios de transporte y, en su caso, bajo esquemas metropolitanos.
 
@@ -1855,13 +1852,13 @@ Los Municipios determinarán las calles, zonas o polígonos en que se permita o 
 
 Los Municipios determinarán y autorizarán los espacios exclusivos de estacionamiento de vehículos en la vía pública para: motocicletas, bicicletas, bahías de transporte público de pasajeros, taxi, carga, servicio de acomodadores y de todo aquel servicio público que requiera sitios para la permanencia transitoria de vehículos. Los espacios podrán, de manera enunciativa mas no limitativa, estar diferenciados en al menos 4 dimensiones: para motocicletas, vehículos compactos, vehículos de dimensiones estándar y vehículos de carga.
 
-*REFORMADO, P.O. 8 DE JULIO DE 2026*
-
 Los Municipios deberán establecer el número y ubicación de espacios exclusivos para personas con discapacidad en la vía pública que respondan a su entorno, priorizando la cercanía a los espacios públicos, equipamientos o servicios y previendo una distancia radial entre ellos no mayor a 200 metros. Así mismo, procurarán limitar la instalación de estacionómetros frente a clínicas, hospitales y unidades médicas, estableciendo las medidas que se estimen pertinentes para priorizar a las personas usuarias de estas instalaciones, así como crear los mecanismos necesarios para eximir de su pago a personas mayores.
 
 Las autoridades podrán solicitar espacios exclusivos en vía pública para detener y desocupar vehículos oficiales debidamente identificados. Estos espacios no podrán estar ubicados en calles primarias o secundarias. Solo se autorizará como máximo 1 por cada 100 espacios disponibles dentro de una zona o polígono determinado.
 
 En la regulación y utilización del uso de suelo, los Municipios no podrán establecer un mínimo de espacios para estacionamiento en el otorgamiento de licencias de uso de suelo para obras nuevas. Así mismo el Municipio determinará el número máximo de espacios bajo la reglamentación pertinente que para tal efecto emita, pudiendo otorgar extensiones.
+
+*[Artículo reformado en el cuarto párrafo mediante Decreto No. LXVIII/RFLEY/0540/2026 II P.O. publicado en el P.O.E. No. 54 del 08 de julio de 2026]*
 
 ###### Artículo 102.
 
@@ -1873,7 +1870,7 @@ Los estacionamientos públicos, privados y mixtos deberán contar con las instal
 
 Deberán destinar un espacio para vehículos para personas con discapacidad o para personas mayores por cada 50 espacios de la ocupación total. De la misma forma, deberán destinar el espacio equivalente para el resguardo de 5 bicicletas por cada 25 de la ocupación total, si el total es menor a 25 espacios, este último no será obligatorio. De existir una tarifa, para vehículos para personas con discapacidad no excederá el 50%, y para bicicletas no podrá exceder el 10% del cobro total.
 
-Las autoridades municipales podrán determinar una política tarifaría para el cobro del servicio en los estacionamientos públicos y en vía pública, siempre buscando cumplir con los objetivos de reducción del uso de los vehículos motorizados individuales e incentivar el uso del transporte público y no motorizado.
+Las autoridades municipales podrán determinar una política tarifaria para el cobro del servicio en los estacionamientos públicos y en vía pública, siempre buscando cumplir con los objetivos de reducción del uso de los vehículos motorizados individuales e incentivar el uso del transporte público y no motorizado.
 
 De existir incentivos o programas para otorgar permisos que condonen el pago total o parcial en zonas de cobro en vía pública, la totalidad de estos no podrá superar el 25% de espacios regulados por este mismo fin y solo podrán ser válidos máximo por tres horas diarias.
 
@@ -1889,7 +1886,7 @@ Las autoridades estatales y municipales podrán implementar sistemas de control,
 
 Proximidad Urbana.
 
-Las autoridades estatales y municipales gestionarán conjuntamente las políticas de desarrollo urbano y de movilidad, entendiendo el crecimiento urbano como un fenómeno interrelacionado que determina el nivel de desarrollo de un área, configura la estructura de las ciudades, impulsa el desarrollo, así como la autonomía de los subcentros urbanos y crea polos de atracción a través de la planeación de las redes ínter e intraurbanas y el desarrollo de conjuntos urbanos e industriales alrededor de las vías de comunicación. Asimismo, impulsarán políticas encaminadas a recuperar la función social del suelo y generar una urbanización inclusiva, sostenible y participativa, mejorando la ocupación y aprovechamiento del suelo intraurbano, entendiendo este como un bien escaso.
+Las autoridades estatales y municipales gestionarán conjuntamente las políticas de desarrollo urbano y de movilidad, entendiendo el crecimiento urbano como un fenómeno interrelacionado que determina el nivel de desarrollo de un área, configura la estructura de las ciudades, impulsa el desarrollo, así como la autonomía de los subcentros urbanos y crea polos de atracción a través de la planeación de las redes inter e intraurbanas y el desarrollo de conjuntos urbanos e industriales alrededor de las vías de comunicación. Asimismo, impulsarán políticas encaminadas a recuperar la función social del suelo y generar una urbanización inclusiva, sostenible y participativa, mejorando la ocupación y aprovechamiento del suelo intraurbano, entendiendo este como un bien escaso.
 
 Los planes y programas de ordenamiento territorial deberán promover políticas de proximidad que generen cercanía y favorezcan la relación entre diferentes actividades urbanas, con medidas como la mixtura de usos del suelo compatibles y densidades sostenibles dentro del territorio de la urbe, un patrón coherente de redes viales primarias y la distribución jerarquizada de los equipamientos, entre otros.
 
@@ -1979,7 +1976,7 @@ A. Para las personas que conduzcan motocicletas queda prohibido hacerlo con una 
 
 B. Para vehículos destinados al transporte de pasajeros y de carga, queda prohibido conducir con cualquier concentración de alcohol por espiración o litro de sangre.
 
-C. Para las personas conductoras noveles queda prohibido conducir con una alcoholemia superior a 0.1 mg/L en aire espirado o 0.02g/dL.
+C. Para las personas conductoras noveles queda prohibido conducir con una alcoholemia superior a 0.1mg/L en aire espirado o 0.02g/dL.
 
 D. Para las personas conductoras menores de edad, queda prohibido conducir con cualquier concentración de alcohol por espiración o litro de sangre.
 
@@ -2143,21 +2140,13 @@ Las sanciones contempladas en esta Ley se aplicarán sin perjuicio de las previs
 
 ## TRANSITORIOS
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el primero de enero de 2025, previa publicación en el Periódico Oficial del Estado.
 
-El presente Decreto entrará en vigor el primero de enero de 2025, previa publicación en el Periódico Oficial del Estado.
+ARTÍCULO SEGUNDO.- Las erogaciones financieras que se deban aplicar en su caso, con motivo de la entrada en vigor de la presente Ley, se realizarán con base en los ajustes presupuestales a que hubiera lugar, e igualmente se realizarán, de ser necesarias, las previsiones y medidas que fueran pertinentes para los ejercicios fiscales posteriores; siguiendo los procedimientos aplicables.
 
-**Artículo SEGUNDO.**
+ARTÍCULO TERCERO.- Los trámites relacionados con la entrada en vigor de esta Ley, tales como multas, sanciones e infracciones, así como en su caso procedimientos administrativos o judiciales, que hayan sido iniciados con anterioridad a dicha entrada en vigor, se concluirán conforme a las disposiciones anteriores que resulten aplicables.
 
-Las erogaciones financieras que se deban aplicar en su caso, con motivo de la entrada en vigor de la presente Ley, se realizarán con base en los ajustes presupuestales a que hubiera lugar, e igualmente se realizarán, de ser necesarias, las previsiones y medidas que fueran pertinentes para los ejercicios fiscales posteriores; siguiendo los procedimientos aplicables.
-
-**Artículo TERCERO.**
-
-Los trámites relacionados con la entrada en vigor de esta Ley, tales como multas, sanciones e infracciones, así como en su caso procedimientos administrativos o judiciales, que hayan sido iniciados con anterioridad a dicha entrada en vigor, se concluirán conforme a las disposiciones anteriores que resulten aplicables.
-
-**Artículo CUARTO.**
-
-Dentro de los ciento ochenta días naturales a la entrada en vigor del presente Decreto, el Poder Ejecutivo deberá conformar el Sistema Estatal de Movilidad y Seguridad Vial, emitir los reglamentos respectivos, y adecuar los lineamientos, acuerdos y demás disposiciones administrativas vigentes, así como presentar, en su caso, las iniciativas de ley o decreto que estime pertinentes para dar cabal cumplimiento al ordenamiento expedido mediante el presente Decreto, de acuerdo a sus atribuciones derivadas de la Constitución Política del Estado de Chihuahua, y esta Ley, para lo cual se sujetará a las disposiciones respectivas, y se guiará por los lineamientos orientadores de las normas emitidas por la autoridad federal, que resultaren aplicables.
+ARTÍCULO CUARTO.- Dentro de los ciento ochenta días naturales a la entrada en vigor del presente Decreto, el Poder Ejecutivo deberá conformar el Sistema Estatal de Movilidad y Seguridad Vial, emitir los reglamentos respectivos, y adecuar los lineamientos, acuerdos y demás disposiciones administrativas vigentes, así como presentar, en su caso, las iniciativas de ley o decreto que estime pertinentes para dar cabal cumplimiento al ordenamiento expedido mediante el presente Decreto, de acuerdo a sus atribuciones derivadas de la Constitución Política del Estado de Chihuahua, y esta Ley, para lo cual se sujetará a las disposiciones respectivas, y se guiará por los lineamientos orientadores de las normas emitidas por la autoridad federal, que resultaren aplicables.
 
 D A D O en el Salón de Sesiones del Poder Legislativo, en la ciudad de Chihuahua, Chih., a los doce días del mes de agosto del año dos mil veinticuatro.
 
@@ -2165,26 +2154,88 @@ PRESIDENTA. DIP. ADRIANA TERRAZAS PORRAS. Rúbrica. SECRETARIA. DIP. DIANA IVETT
 
 Por tanto mando se imprima, publique, circule y se le dé el debido cumplimiento.
 
-En la Ciudad de Chihuahua, Palacio de Gobierno del Estado, a los diecinueve días del mes de septiembre del año dos mil veinticuatro.
+En la ciudad de Chihuahua, Palacio de Gobierno del Estado, a los diecinueve días del mes de septiembre del año dos mil veinticuatro.
 
-LA GOBERNADORA CONSTITUCIONAL DEL ESTADO. MTRA. MARÍA EUGENIA CAMPOS GALVÁN. Rúbrica.
+LA GOBERNADORA CONSTITUCIONAL DEL ESTADO. MTRA. MARÍA EUGENIA CAMPOS GALVÁN. Rúbrica. EL SECRETARIO GENERAL DE GOBIERNO. LIC. SANTIAGO DE LA PEÑA GRAJEDA. Rúbrica.
 
-EL SECRETARIO GENERAL DE GOBIERNO. LIC. SANTIAGO DE LA PEÑA GRAJEDA. Rúbrica.
+INDICE POR ARTÍCULOS
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+INDICE | No. ARTICULOS
 
-P.O. 8 DE JULIO DE 2026.
+1\. Disposiciones Generales. | DEL 1 AL 3
 
-*[N. DE E. TRANSITORIO DEL "DECRETO N° LXVIII/RFLEY/0540/2026 II P.O., MEDIANTE EL CUAL SE REFORMA EL ARTÍCULO 101, CUARTO PÁRRAFO, DE LA LEY DE MOVILIDAD Y SEGURIDAD VIAL DEL ESTADO DE CHIHUAHUA".]*
+1.1 Derecho a la Movilidad. | 4
 
-**Artículo ÚNICO.**
+1.2 Seguridad Vial. | 5
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+1.3 Principios de movilidad y seguridad vial. | 6
 
-P.O. 21 DE NOVIEMBRE DE 2026.
+1.4 Glosario. | 7
 
-*[N. DE E. TRANSITORIO DEL "DECRETO N° LXVIII/RFLEY/0577/2026 I P.O., MEDIANTE EL CUAL SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE TRANSPORTE, ASÍ COMO DE LA LEY DE MOVILIDAD Y SEGURIDAD VIAL, AMBAS DEL ESTADO DE CHIHUAHUA".]*
+2\. Jerarquía de la movilidad y la seguridad vial. | 8
 
-**Artículo ÚNICO.**
+2.1 Enfoque Sistémico y de Sistemas Seguros. | 9 y 10
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+2.2 Criterios de la movilidad y seguridad vial. | DEL 11 AL 18
+
+3\. Autoridades. | DEL 19 AL 27
+
+3.1 Coordinación interinstitucional. | DEL 28 AL 30
+
+3.2 Apertura y ciudadanización. | 31 Y 32
+
+3.3 Sistema Estatal de Movilidad y Seguridad Vial. | DEL 33 AL 40
+
+4\. Instrumentos generales. | DEL 41 AL 44
+
+4.1 Planeación y Programación de la Movilidad y la Seguridad Vial. | DEL 45 AL 49
+
+4.2 Instrumentos económicos y financieros en materia de movilidad y seguridad vial. | 50
+
+4.3 Instrumentos de financiamiento. | DEL 51 AL 56
+
+4.4 Instrumentos de Participación. | DEL 57 AL 60
+
+4.5 Instrumentos de Información. | DEL 61 AL 70
+
+5\. Infraestructura Vial. | DEL 71 AL 72
+
+5.1 Criterios de Diseño Vial. | DEL 73 AL 83
+
+5.2 Auditorías e inspecciones de infraestructura y seguridad vial. | 84
+
+5.3 Estudios Técnicos. | DEL 85 AL 89
+
+5.4 Uso de la calle. | 90
+
+6\. Servicio público de tránsito. | 91
+
+7\. Del servicio de transporte público. | 92 Y 93
+
+7.1 integración, planeación y estándares de servicio. | 94
+
+8\. Control de Tránsito. | DEL 95 AL 99
+
+8.1 Control del Estacionamiento. | DEL 100 AL 102
+
+8.2 Proximidad. | 103 Y 104
+
+8.3 Movilidad empresarial e institucional. | 105
+
+9\. Medidas de Seguridad Vial y Reducción de Factores de Riesgo. | 106 Y 107
+
+9.1 Dispositivos de diseño, control y seguridad del tránsito. | 108
+
+9.2 Acreditación, obtención, suspensión y cancelación de licencias y permisos de conducir. | 109 Y 110
+
+9.3 Educación y cultura de la movilidad. | 111 y 112
+
+IX.4 Del registro e información de la atención médica prehospitalaria. | 113 Y 114
+
+10\. Control de vehículos. | 115 Y 116
+
+11\. Derechos de las víctimas de siniestros de tránsito y sus familiares. | 117
+
+12\. De las Infracciones Administrativas y Delitos en Materia de Movilidad y Seguridad Vial. | 118
+
+TRANSITORIOS | DEL PRIMERO AL CUARTO

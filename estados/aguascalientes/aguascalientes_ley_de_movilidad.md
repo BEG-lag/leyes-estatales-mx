@@ -7,19 +7,19 @@ jurisdiction: Aguascalientes
 published: '2025-12-15'
 last_reform: '2026-05-22'
 articles: 393
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=182861&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/397
+publisher: H. Congreso del Estado de Aguascalientes
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 audit_note: 'El congreso aprobó el 03-12-2026 el decreto 718, que la reforma. No se pudo confirmar si ya se publicó: revisa el periódico oficial.'
 ---
 
 # Ley de Movilidad y Seguridad Vial del Estado de Aguascalientes
 
-### Título PRIMERO · DISPOSICIONES GENERALES
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-#### Capítulo I · Naturaleza y Objeto
+#### CAPÍTULO I · Naturaleza y Objeto
 
 ###### Artículo 1°.
 
@@ -401,7 +401,7 @@ En todo lo no previsto por la presente Ley se aplicarán de manera supletoria la
 
 El lenguaje empleado en la presente Ley no busca generar discriminación alguna, por lo que las referencias o alusiones hechas en su contenido deberán entenderse en un sentido incluyente y con perspectiva de género.
 
-#### Capítulo II · Derecho a la Movilidad y Seguridad Vial
+#### CAPÍTULO II · Derecho a la Movilidad y Seguridad Vial
 
 ###### Artículo 6°.
 
@@ -433,7 +433,7 @@ Asimismo, se coordinarán entre ellas para gestionar de manera eficaz las accion
 
 El sistema de movilidad debe contar con las condiciones necesarias que protejan al máximo posible la vida, salud e integridad física de las personas en sus desplazamientos por las vías públicas.
 
-#### Capítulo III · Principios y Jerarquía de la Movilidad y Seguridad Vial
+#### CAPÍTULO III · Principios y Jerarquía de la Movilidad y Seguridad Vial
 
 ###### Artículo 9°.
 
@@ -519,7 +519,7 @@ Para garantizar la movilidad segura y reducir muertes y lesiones graves por sini
 
 Se promoverán criterios y condiciones cuyo objetivo es evitar los siniestros de tránsito, a través de la creación e implementación de programas y políticas públicas que resguarden la vida e integridad de las personas, en su libre tránsito y desplazamiento por el territorio del Estado; teniendo en consideración la jerarquía de movilidad y el orden de planificación de la infraestructura establecidos en la presente ley.
 
-#### Capítulo IV · Autoridades y Competencia
+#### CAPÍTULO IV · Autoridades y Competencia
 
 ###### Artículo 13.
 
@@ -869,9 +869,9 @@ Con los convenios que se suscriban, los municipios y el Gobierno del Estado podr
 
 Las distintas autoridades en materia de movilidad y seguridad vial, así como los distintos sectores sociales en la Entidad, deberán coordinarse a fin de cumplir el objeto, los objetivos, fines y principios de esta Ley, la política, los planes de desarrollo, la estrategia nacional e instrumentos de planeación específicos, en atención al Sistema Nacional de Movilidad y Seguridad Vial, en el que el Estado forma parte, en los términos establecidos por el artículo 7 de la Ley General.
 
-### Título SEGUNDO · PLANEACIÓN, PROGRAMACIÓN Y PARTICIPACIÓN CIUDADANA PARA LA MOVILIDAD Y LA SEGURIDAD VIAL
+### TÍTULO SEGUNDO · PLANEACIÓN, PROGRAMACIÓN Y PARTICIPACIÓN CIUDADANA PARA LA MOVILIDAD Y LA SEGURIDAD VIAL
 
-#### Capítulo I · Sistema Estatal de Movilidad y Seguridad Vial
+#### CAPÍTULO I · Sistema Estatal de Movilidad y Seguridad Vial
 
 ###### Artículo 29.
 
@@ -937,7 +937,7 @@ XII. Las demás que se establezcan para el funcionamiento del Sistema y el cumpl
 
 Las reglas de organización y funcionamiento del Sistema Estatal serán determinadas a través del Reglamento de la Ley y demás disposiciones aplicables, y deberá considerarse lo referente a la organización y funcionamiento del Órgano de Gobierno de la Agencia.
 
-#### Capítulo II · Disposiciones Generales de los Instrumentos de Planeación
+#### CAPÍTULO II · Disposiciones Generales de los Instrumentos de Planeación
 
 ###### Artículo 32.
 
@@ -1009,7 +1009,7 @@ II. Incluir en las estrategias e instrumentos de movilidad y seguridad vial acci
 
 III. Considerar en la planeación de la movilidad y la seguridad vial los criterios y contenido de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Aguascalientes y demás legislación en materia de prevención de la violencia en razón de género, así como incorporar recomendaciones y políticas para asegurar la integridad, dignidad y libertad de las mujeres al hacer uso de la vía, emitidas por el Instituto Nacional de las Mujeres, la Comisión Nacional de los Derechos Humanos, el Instituto Aguascalentense de las Mujeres, las instancias de las mujeres de los municipios del Estado, la Comisión Estatal de Derechos Humanos y demás dependencias e institutos estatales y municipales relevantes, así como de la sociedad civil y organismos internacionales.
 
-#### Capítulo III · Programa Estatal de Movilidad y Seguridad Vial
+#### CAPÍTULO III · Programa Estatal de Movilidad y Seguridad Vial
 
 ###### Artículo 35.
 
@@ -1083,7 +1083,7 @@ En la conformación del Programa Estatal, se establecerán instrumentos de parti
 
 El Programa Estatal tendrá una vigencia de nueve años y se revisará cada tres años con la finalidad de actualizarlo, en caso de ser necesario, para lo cual deberá aplicarse en lo conducente lo dispuesto en este Capítulo.
 
-#### Capítulo IV · Programa (sic) Municipales de Movilidad y Seguridad Vial
+#### CAPÍTULO IV · Programa (sic) Municipales de Movilidad y Seguridad Vial
 
 ###### Artículo 40.
 
@@ -1099,7 +1099,7 @@ Los municipios remitirán a la Agencia su proyecto de Programa Municipal de Movi
 
 En caso de que el Programa Estatal sea modificado, los municipios deberán adecuar sus programas municipales de movilidad y seguridad vial en concordancia con el instrumento estatal y los municipales de desarrollo urbano de centros de población en los plazos y procedimientos establecidos en el Reglamento de esta Ley.
 
-#### Capítulo V · Sensibilización, Educación y Formación
+#### CAPÍTULO V · Sensibilización, Educación y Formación
 
 ###### Artículo 42.
 
@@ -1151,7 +1151,7 @@ La formación en materia de movilidad y seguridad vial implica que el personal t
 
 El Estado y los municipios, en el ámbito de sus respectivas atribuciones, promoverán acciones y mecanismos en coordinación con las dependencias y entidades competentes, las concesionarias, las permisionarias, los sectores privado y social, para que el personal técnico y/o profesional en materia de movilidad y seguridad vial acredite su capacidad técnica y operativa.
 
-#### Capítulo VI · Estrategia Estatal de Movilidad y Seguridad Vial
+#### CAPÍTULO VI · Estrategia Estatal de Movilidad y Seguridad Vial
 
 ###### Artículo 46.
 
@@ -1193,7 +1193,7 @@ II. Una vez aprobada la Estrategia Estatal, se publicará en el Periódico Ofici
 
 III. Las dependencias y entidades de la Administración Pública Estatal y los municipios, ajustarán sus políticas y acciones a lo establecido en la Estrategia Estatal.
 
-#### Capítulo VII · Sistema de Información Territorial y Urbano
+#### CAPÍTULO VII · Sistema de Información Territorial y Urbano
 
 ###### Artículo 49.
 
@@ -1235,7 +1235,7 @@ Para el seguimiento, evaluación y control de la política, planes, programas y 
 
 Dicha información deberá ser remitida con datos georreferenciados y estadísticos, indicadores de movilidad, seguridad vial y gestión administrativa, así como indicadores incluidos en los instrumentos de planeación e información sobre el avance de los proyectos y programas locales.
 
-#### Capítulo VIII · Observatorio Ciudadano
+#### CAPÍTULO VIII · Observatorio Ciudadano
 
 ###### Artículo 52.
 
@@ -1315,9 +1315,9 @@ En cualquier tiempo, a través del Observatorio Ciudadano, los particulares y la
 
 La Agencia analizará la viabilidad de dichas propuestas y en caso de ser oportunas, podrá incluirlas en la planeación de la movilidad. En todo caso, las sugerencias u opiniones no serán vinculantes para la autoridad ni crearán derechos de ninguna clase a favor de los particulares proponentes.
 
-### Título TERCERO · AGENCIA DE MOVILIDAD DEL ESTADO DE AGUASCALIENTES
+### TÍTULO TERCERO · AGENCIA DE MOVILIDAD DEL ESTADO DE AGUASCALIENTES
 
-#### Capítulo I · Naturaleza y Objeto
+#### CAPÍTULO I · Naturaleza y Objeto
 
 ###### Artículo 58.
 
@@ -1341,7 +1341,7 @@ IV. Promover la coordinación y colaboración entre los sectores público, socia
 
 La actuación de la Agencia se regirá por los principios de legalidad, eficiencia, eficacia, transparencia, rendición de cuentas, participación ciudadana, accesibilidad universal, equidad, inclusión, sostenibilidad, seguridad vial, calidad, innovación tecnológica y mejora continua.
 
-#### Capítulo II · Atribuciones y Facultades
+#### CAPÍTULO II · Atribuciones y Facultades
 
 ###### Artículo 61.
 
@@ -1407,7 +1407,7 @@ XXVI. Ejercer todas aquellas facultades conexas o complementarias que le otorgue
 
 La Agencia fomentará la innovación, la digitalización y la mejora continua del sistema estatal, asegurando que la planeación, operación y evaluación de los servicios incorporen criterios de eficiencia, accesibilidad, seguridad y sustentabilidad.
 
-#### Capítulo III · Patrimonio
+#### CAPÍTULO III · Patrimonio
 
 ###### Artículo 64.
 
@@ -1437,7 +1437,7 @@ Los bienes de la Agencia bajo el régimen del dominio público tendrán el cará
 
 A fin de garantizar el buen funcionamiento de la Agencia, para la administración, uso, disposición, enajenación y demás actos relacionados con los bienes muebles se deberá estar a las políticas, programas y bases generales que determine la Junta de Gobierno en los términos que señalen las disposiciones legales aplicables.
 
-#### Capítulo IV · Organización
+#### CAPÍTULO IV · Organización
 
 ###### Artículo 66.
 
@@ -1481,7 +1481,7 @@ La Agencia contará, además, con la estructura orgánica y el personal profesio
 
 La organización y funcionamiento de la Agencia, se regirán por la Ley, por el Reglamento y por las demás disposiciones legales y administrativas aplicables.
 
-#### Capítulo V · Junta de Gobierno
+#### CAPÍTULO V · Junta de Gobierno
 
 ###### Artículo 68.
 
@@ -1637,7 +1637,7 @@ En aquellos casos que la persona titular de la Presidencia considere de extrema 
 
 La Junta de Gobierno funcionará en los términos que disponga la presente Ley, la Ley de Entidades Paraestatales y el Reglamento.
 
-#### Capítulo VI · Dirección General
+#### CAPÍTULO VI · Dirección General
 
 ###### Artículo 78.
 
@@ -1725,7 +1725,7 @@ XXXII. Instrumentar las medidas necesarias para la correcta aplicación y contro
 
 XXXIII. Ejercer las demás facultades que le confiere esta Ley, su Reglamento, los acuerdos de la Junta de Gobierno y demás disposiciones aplicables.
 
-#### Capítulo VII · Unidades Administrativas
+#### CAPÍTULO VII · Unidades Administrativas
 
 ###### Artículo 81.
 
@@ -2083,7 +2083,7 @@ XIV. Supervisar, coordinar y asesorar las acciones de índole jurídica que real
 
 XV. Las demás que le confiera el Reglamento Interior y demás (sic) la normatividad aplicable o las que les sean encomendadas por la Dirección General.
 
-#### Capítulo VIII · Órgano de Vigilancia
+#### CAPÍTULO VIII · Órgano de Vigilancia
 
 ###### Artículo 90.
 
@@ -2095,7 +2095,7 @@ El Comisario Público cuenta con facultades para evaluar el desempeño general y
 
 Para el cumplimiento de las funciones citadas la Junta de Gobierno y la Dirección General deberán proporcionar la información que solicite el Comisario Público y el Órgano Superior de Fiscalización del Estado, este último únicamente respecto de las cuentas públicas que le sean presentadas.
 
-#### Capítulo IX · Órgano Interno de Control
+#### CAPÍTULO IX · Órgano Interno de Control
 
 ###### Artículo 92.
 
@@ -2221,21 +2221,21 @@ XII. Resolver las inconformidades previstas en la Ley de Adquisiciones, Arrendam
 
 XIII. Las demás atribuciones otorgadas por otras disposiciones legales y reglamentarias aplicables en la materia.
 
-#### Capítulo X · Régimen Laboral
+#### CAPÍTULO X · Régimen Laboral
 
 ###### Artículo 97.
 
 Las relaciones de trabajo entre la Agencia y sus trabajadores se regirán por el Estatuto Jurídico de los Trabajadores al Servicio de los Gobiernos del Estado de Aguascalientes, sus Municipios, Órganos Constitucionales Autónomos y Organismos Descentralizados.
 
-#### Capítulo XI · Ausencias y Suplencias
+#### CAPÍTULO XI · Ausencias y Suplencias
 
 ###### Artículo 98.
 
 Para efectos del presente Capítulo se estará en lo dispuesto por el Reglamento Interior, con la observancia a lo previsto en otras disposiciones legales y normativas aplicables, según sea el caso.
 
-### Título CUARTO · SUJETOS DE LA MOVILIDAD
+### TÍTULO CUARTO · SUJETOS DE LA MOVILIDAD
 
-#### Capítulo I · Disposiciones Generales
+#### CAPÍTULO I · Disposiciones Generales
 
 ###### Artículo 99.
 
@@ -2273,7 +2273,7 @@ Si existe un obstáculo en la vía pública y el propietario responsable no lo r
 
 Para el tránsito de contingentes, caravanas o manifestaciones de índole cultural, cívico, religioso, político, social o deportivo que se realicen en la vía pública, será necesario dar aviso a la autoridad correspondiente con 48 horas de antelación, a efecto de adoptar las medidas tendientes a procurar su protección y evitar congestionamientos viales.
 
-#### Capítulo II · Peatones
+#### CAPÍTULO II · Peatones
 
 ###### Artículo 103.
 
@@ -2319,7 +2319,7 @@ En los cruceros o zonas marcadas para el paso peatonal, los conductores están o
 
 En ningún momento el propietario de un predio podrá modificar las banquetas para el ingreso al mismo en perjuicio del peatón, salvo en los casos previstos en los reglamentos o la normatividad respectiva.
 
-#### Capítulo III · Ciclistas
+#### CAPÍTULO III · Ciclistas
 
 ###### Artículo 107.
 
@@ -2377,7 +2377,7 @@ Todas las dependencias y entidades de la administración pública estatal y muni
 
 Las personas que transporten bicicletas en el exterior de vehículos automotores, deberán contar con los aditamentos adecuados, a fin de evitar riesgos.
 
-#### Capítulo IV · Usuarios de Vehículo de Movilidad Personal
+#### CAPÍTULO IV · Usuarios de Vehículo de Movilidad Personal
 
 ###### Artículo 114.
 
@@ -2427,7 +2427,7 @@ III. Timbre o claxon; y
 
 IV. Así como el que señalen el Reglamento de la presente Ley o reglamentos municipales en la materia.
 
-#### Capítulo V · Usuarios del Transporte Público
+#### CAPÍTULO V · Usuarios del Transporte Público
 
 ###### Artículo 116.
 
@@ -2537,9 +2537,9 @@ La persona titular del Poder Ejecutivo del Estado, mediante lineamientos de car�
 
 Las personas con movilidad limitada que se desplacen acompañadas de perros de asistencia, tendrán acceso con estos a todos los servicios de transporte de personas.
 
-### Título QUINTO · VEHÍCULOS, TRANSPORTE Y SUS MODALIDADES
+### TÍTULO QUINTO · VEHÍCULOS, TRANSPORTE Y SUS MODALIDADES
 
-#### Capítulo I · Vehículos
+#### CAPÍTULO I · Vehículos
 
 ##### Sección Primera · Clasificación de los Vehículos
 
@@ -2803,7 +2803,7 @@ Los vehículos de carga deberán contar, en la parte posterior con cubrellantas,
 
 Con objeto de hacer efectivas las disposiciones de la presente Sección, a través de los centros de verificación concesionados, en los términos de la legislación correspondiente, se efectuará una inspección de los vehículos particulares y motocicletas, y una inspección de los vehículos de uso público, oficial, mercantil y utilitario, a fin de certificar las condiciones generales de seguridad que ofrecen, pudiendo suspender de la circulación a todos aquellos que no reúnan los requisitos mencionados en esta Ley y demás leyes o reglamentos que apliquen.
 
-#### Capítulo II · Licencias y Permisos para Conducir
+#### CAPÍTULO II · Licencias y Permisos para Conducir
 
 ##### Sección Primera · Disposiciones Generales
 
@@ -3069,7 +3069,7 @@ Las autoridades responsables de la atención médica prehospitalaria deberán re
 
 La información y registros generados en relación con la atención médica prehospitalaria estarán disponibles en el Sistema de Información Territorial y Urbano, garantizando la protección de la información que corresponda, en términos de lo establecido en la Ley General de Transparencia y Acceso a la Información Pública y General de Protección de Datos Personales en Posesión de Sujetos Obligados, Ley de Transparencia y Acceso la (sic) Información Pública del Estado de Aguascalientes y Ley de Protección de Datos Personales en Posesión de los Sujetos Obligados del Estado de Aguascalientes y demás normatividad aplicable.
 
-#### Capítulo III · Clasificación del Transporte
+#### CAPÍTULO III · Clasificación del Transporte
 
 ##### Sección Primera · Disposiciones Generales
 
@@ -3329,7 +3329,7 @@ En la prestación del servicio de transporte de personas contratado a través de
 
 Los sistemas electrónicos para la contratación o pago que implemente el Estado, los concesionarios o permisionarios del servicio de transporte público, con excepción al servicio a que se refiere el Artículo anterior, no serán considerados como plataformas tecnológicas de una empresa de redes de transporte.
 
-#### Capítulo IV · Escuelas de Manejo
+#### CAPÍTULO IV · Escuelas de Manejo
 
 ###### Artículo 197.
 
@@ -3337,7 +3337,7 @@ Para el establecimiento de escuelas de manejo se requiere la autorización de la
 
 El solicitante, deberá acreditar además la forma en que estarán equipados los vehículos que se van a utilizar y satisfacer los requisitos que al efecto se señalen.
 
-#### Capítulo V · Registro Estatal de Transporte
+#### CAPÍTULO V · Registro Estatal de Transporte
 
 ###### Artículo 198.
 
@@ -3369,9 +3369,9 @@ XII. Las demás que señale el Reglamento.
 
 El Registro Estatal de Transporte será público, tendrá efectos declarativos y contra terceros.
 
-### Título SEXTO · SISTEMA TARIFARIO
+### TÍTULO SEXTO · SISTEMA TARIFARIO
 
-#### Capítulo I · Generalidades y Directrices
+#### CAPÍTULO I · Generalidades y Directrices
 
 ###### Artículo 199.
 
@@ -3395,7 +3395,7 @@ V. Propiciar la claridad, simplificación administrativa, economía de tiempo y 
 
 A fin de garantizar el adecuado funcionamiento del Sistema Tarifario, la Agencia se encargará de autorizar a los operadores del sistema tecnológico de cobro y recaudo, la producción, recarga y venta de tarjetas de prepago para el uso del servicio de transporte público, así como la aprobación de los esquemas de recaudo, administración y gestión del ingreso del producto de las tarifas para cumplir con los fines y directrices señalados en este título.
 
-#### Capítulo II · Elementos para la Determinación de las Tarifas
+#### CAPÍTULO II · Elementos para la Determinación de las Tarifas
 
 ###### Artículo 202.
 
@@ -3441,7 +3441,7 @@ La persona Titular del Poder Ejecutivo, tomando en cuenta las circunstancias par
 
 Las reglas de operación del programa a que se refiere este artículo serán establecidas en el Reglamento correspondiente.
 
-#### Capítulo III · Modificación
+#### CAPÍTULO III · Modificación
 
 ###### Artículo 206.
 
@@ -3461,9 +3461,9 @@ Los sistemas integrados de transporte podrán considerarse dentro de la planeaci
 
 Las autoridades estatales y municipales tomarán en cuenta las medidas necesarias para articular, dentro de los sistemas integrados de transporte, los servicios para vehículos no motorizados y tracción humana.
 
-### Título SÉPTIMO · SISTEMA INTEGRADO DE TRANSPORTE PÚBLICO MULTIMODAL DE AGUASCALIENTES
+### TÍTULO SÉPTIMO · SISTEMA INTEGRADO DE TRANSPORTE PÚBLICO MULTIMODAL DE AGUASCALIENTES
 
-#### Capítulo I · Disposiciones Generales
+#### CAPÍTULO I · Disposiciones Generales
 
 ###### Artículo 208.
 
@@ -3539,7 +3539,7 @@ XV. Previa la conciliación correspondiente determinar la participación para el
 
 XVI. Las demás que establezcan las disposiciones aplicables.
 
-#### Capítulo II · Operación y Concesiones
+#### CAPÍTULO II · Operación y Concesiones
 
 ###### Artículo 212.
 
@@ -3691,7 +3691,7 @@ La Agencia determinará los esquemas de participación económica de los concesi
 
 Las concesiones exclusivas para la operación del SITMA se regirán, en todo lo no previsto en este Título, por las reglas genéricas previstas en el Título Octavo de esta Ley, y en su caso por el Código Urbano para el Estado de Aguascalientes.
 
-#### Capítulo III · Condiciones de los Vehículos
+#### CAPÍTULO III · Condiciones de los Vehículos
 
 ###### Artículo 224.
 
@@ -3723,7 +3723,7 @@ Se permitirá la colocación de anuncios y publicidad en los vehículos del tran
 
 En el Reglamento de la Ley se establecerán los mecanismos necesarios para que los usuarios realicen las denuncias de cualquier irregularidad en la prestación del servicio de transporte; para ello, la autoridad competente, al resolver esta clase de quejas, deberá observar los principios de oportunidad, imparcialidad, integridad, gratuidad, celeridad y legalidad, informándole sobre las resoluciones adoptadas y los recursos procedentes.
 
-#### Capítulo IV · Recaudación de Tarifas
+#### CAPÍTULO IV · Recaudación de Tarifas
 
 ###### Artículo 230.
 
@@ -3731,7 +3731,7 @@ El SITMA tendrá un sistema de recaudación, distribución y dispersión central
 
 El sistema de recaudación deberá de considerar la información generada por las herramientas utilizadas en el control de la flota vehicular y el movimiento de usuarios resultado de la prestación del servicio, para la correcta distribución y dispersión de los recursos conforme a los lineamientos operativos y de calidad del servicio establecidos por el Comité Técnico de Operación y Control del SITMA.
 
-#### Capítulo V · Servicios Auxiliares y Conexos
+#### CAPÍTULO V · Servicios Auxiliares y Conexos
 
 ###### Artículo 231.
 
@@ -3793,9 +3793,9 @@ III. Autorizar o revocar la prestación de servicios auxiliares o conexos que in
 
 IV. Garantizar que la operación de los servicios auxiliares y conexos contribuya a la eficiencia, sustentabilidad, accesibilidad y calidad integral del SITMA.
 
-### Título OCTAVO · CONCESIONES, PERMISOS Y AUTORIZACIÓN DE TRANSPORTE
+### TÍTULO OCTAVO · CONCESIONES, PERMISOS Y AUTORIZACIÓN DE TRANSPORTE
 
-#### Capítulo I · Régimen General de las Concesiones y Permisos
+#### CAPÍTULO I · Régimen General de las Concesiones y Permisos
 
 ###### Artículo 235.
 
@@ -4227,7 +4227,7 @@ XV. Prohibir la ocupación de los asientos destinados para personas con movilida
 
 XVI. Someterse a la práctica de exámenes médicos, psicológicos, farmacológicos y otros que determinen las autoridades competentes en los términos del Reglamento.
 
-#### Capítulo II · Extinción de las Concesiones
+#### CAPÍTULO II · Extinción de las Concesiones
 
 ###### Artículo 266.
 
@@ -4257,7 +4257,7 @@ XI. Por muerte, incapacidad permanente o ausencia declarada judicialmente del co
 
 XII. Cualquier otra prevista en las leyes que regulen el servicio público, uso, aprovechamiento o explotación de que se trate.
 
-#### Capítulo III · Revocación de Concesiones
+#### CAPÍTULO III · Revocación de Concesiones
 
 ###### Artículo 267.
 
@@ -4301,7 +4301,7 @@ En todo caso, para resolver sobre la revocación de una concesión, deberá toma
 
 Los concesionarios a quienes se les haya sancionado con la revocación de su título, no podrán solicitar una nueva concesión, hasta transcurridos cinco años a partir de la fecha en que la revocación hubiere quedado firme.
 
-#### Capítulo IV · Rescate de Concesiones
+#### CAPÍTULO IV · Rescate de Concesiones
 
 ###### Artículo 269.
 
@@ -4323,7 +4323,7 @@ V. La forma y términos de pago de la indemnización a los concesionarios afecta
 
 La declaratoria de rescate de concesiones se publicará en el Periódico Oficial del Estado, y se deberá notificar personalmente a los concesionarios afectados.
 
-#### Capítulo V · Autorizaciones para la Operación de Plataformas Tecnológicas, Cartas de Registro y Fichas de Identificación
+#### CAPÍTULO V · Autorizaciones para la Operación de Plataformas Tecnológicas, Cartas de Registro y Fichas de Identificación
 
 ###### Artículo 271.
 
@@ -4427,9 +4427,9 @@ VIII. Verificar las condiciones del vehículo, conforme a lo que establezca la a
 
 IX. Encender las luces interiores de los vehículos por la noche, cuando se encuentren prestando el servicio de transporte.
 
-### Título NOVENO · INFRAESTRUCTURA Y EQUIPAMIENTO VIAL
+### TÍTULO NOVENO · INFRAESTRUCTURA Y EQUIPAMIENTO VIAL
 
-#### Capítulo I · Disposiciones Preliminares
+#### CAPÍTULO I · Disposiciones Preliminares
 
 ###### Artículo 280.
 
@@ -4723,7 +4723,7 @@ La regulación y ordenamiento de la circulación se podrán aplicar considerando
 
 Para efectos del párrafo anterior, las autoridades estatales y municipales deberán reconocer los permisos otorgados por éstas para suministrar los servicios de transporte.
 
-#### Capítulo II · Especificaciones en Materia de Circulación de Vehículos
+#### CAPÍTULO II · Especificaciones en Materia de Circulación de Vehículos
 
 ##### Sección Primera · Disposiciones Generales
 
@@ -4741,7 +4741,9 @@ III. El establecimiento de límites de velocidad con base en evidencia científi
 
 a) 20 km/h en zonas de hospitales, asilos, albergues y casas hogar;
 
-b) 20 km/h en zonas y entornos escolares en vías secundarias y calles terciarias; y hasta 30 km/h en zonas y entornos escolares en vías primarias y carreteras;
+b) 20 km/h en zonas y entornos escolares en vías secundarias y calles terciarias; y
+
+hasta 30 km/h en zonas y entornos escolares en vías primarias y carreteras;
 
 c) 30 km/h en vialidades secundarias y calles terciarias;
 
@@ -5317,9 +5319,9 @@ La violación de este precepto que genere algún hecho de tránsito, implicará 
 
 Corresponde a la SSP o a la dependencia municipal correspondiente establecer zonas de estacionamiento exclusivo, de conformidad con los estudios que sobre el particular se realicen, siempre y cuando no afecten los derechos de terceros.
 
-### Título DÉCIMO · INSPECCIÓN Y MEDIDAS DE SEGURIDAD
+### TÍTULO DÉCIMO · INSPECCIÓN Y MEDIDAS DE SEGURIDAD
 
-#### Capítulo I · Inspección, Vigilancia y Verificación del Transporte Público
+#### CAPÍTULO I · Inspección, Vigilancia y Verificación del Transporte Público
 
 ###### Artículo 351.
 
@@ -5353,7 +5355,7 @@ La Agencia podrá ordenar la realización de visitas de inspección, vigilancia 
 
 En las visitas de inspección, vigilancia y verificación se aplicarán supletoriamente la Ley del Procedimiento Administrativo del Estado, Código Urbano para el Estado de Aguascalientes, el Código de Procedimientos Civiles del Estado, y las demás disposiciones que de éstos se desprendan, debiéndose elaborar, entre otros, acta circunstanciada de las mismas de la cual se dejará copia a la persona con quien se haya entendido la diligencia.
 
-#### Capítulo II · Medidas de Seguridad en Materia de Transporte Público
+#### CAPÍTULO II · Medidas de Seguridad en Materia de Transporte Público
 
 ###### Artículo 354.
 
@@ -5423,7 +5425,7 @@ II. Prestar el servicio de transporte sin portar en lugar visible la calcomanía
 
 III. Por recibir el pago en forma distinta a la establecida en esta Ley.
 
-#### Capítulo III · Obligaciones de los Agentes
+#### CAPÍTULO III · Obligaciones de los Agentes
 
 ##### Sección Primera · Disposiciones Generales
 
@@ -5529,7 +5531,9 @@ En los casos a que hace referencia el segundo párrafo del artículo 381 de la p
 
 En el caso de vehículos estacionados en lugar prohibido, en doble fila, en bahías, rampas o espacios para uso exclusivo de personas con discapacidad o que obstruya éstos, se deberán atender las disposiciones siguientes:
 
-I. La autoridad competente sólo podrá retirar de la vía pública un vehículo, cuando conjuntamente con el señalamiento prohibitivo esté el que indique que se usará grúa y en caso de que obstruya la circulación o el acceso a algún predio, siempre y cuando no esté presente la persona conductora o estando, no quiera removerlo; o bien, ocupe bahías, rampas o espacios con señalamiento de uso exclusivo de personas con discapacidad u obstruya éstos, en cuyo caso se actuará en los términos previstos por esta Ley; y
+I. La autoridad competente sólo podrá retirar de la vía pública un vehículo, cuando conjuntamente con el señalamiento prohibitivo esté el que indique que se usará grúa y en caso de que obstruya la circulación o el acceso a algún predio, siempre y cuando no esté presente la persona conductora o estando, no quiera removerlo; o
+
+bien, ocupe bahías, rampas o espacios con señalamiento de uso exclusivo de personas con discapacidad u obstruya éstos, en cuyo caso se actuará en los términos previstos por esta Ley; y
 
 II. Una vez remitido el vehículo al depósito vehicular los agentes deberán informarlo de inmediato a la superioridad, procediendo a sellar el vehículo para garantizar su conservación y la guarda de objetos que en él se encuentren.
 
@@ -5605,9 +5609,9 @@ Una vez terminados los trámites relativos a la infracción, la SSP o la depende
 
 Los municipios implementarán acciones permanentes de información para disminuir el consumo de alcohol, estupefacientes, psicotrópicos, estimulantes o sustancias que produzcan efectos similares, en la población y prevenir los accidentes viales, así como llevar a cabo operativos de prevención y seguridad vial previamente determinados en coordinación con las autoridades competentes en la materia, en los términos que señala este capítulo.
 
-### Título DÉCIMO PRIMERO · INFRACCIONES Y SANCIONES
+### TÍTULO DÉCIMO PRIMERO · INFRACCIONES Y SANCIONES
 
-#### Capítulo I · Reglas Generales para la Imposición de Sanciones
+#### CAPÍTULO I · Reglas Generales para la Imposición de Sanciones
 
 ###### Artículo 374.
 
@@ -5709,7 +5713,7 @@ En los casos de infracciones cometidas con bicicletas o vehículos de movilidad 
 
 Los municipios, en el ámbito de su competencia, fijarán los procedimientos y medios probatorios necesarios para la imposición de las sanciones que correspondan ante una infracción vial, respetando siempre las bases generales previstas por la presente Ley y la garantía de audiencia consagrada por la Constitución Política Federal y local.
 
-#### Capítulo II · Infracciones en Materia de Transporte
+#### CAPÍTULO II · Infracciones en Materia de Transporte
 
 ###### Artículo 383.
 
@@ -5913,7 +5917,7 @@ En los casos de infracciones graves y muy graves, previstas en el artículo 391,
 
 Para los efectos de este Capítulo, se considera reincidente al infractor que incurra en dos o más ocasiones en conductas que constituyan infracciones a un mismo precepto jurídico, en un período de un año, contados a partir de la fecha en que la primera infracción haya quedado firme, por haber sido confirmada por la autoridad o por haber transcurrido el tiempo sin que se interpusieran los medios de defensa de que disponga el sancionado.
 
-#### Capítulo III · Infracciones en Materia de Vialidad
+#### CAPÍTULO III · Infracciones en Materia de Vialidad
 
 ###### Artículo 391.
 
@@ -6207,7 +6211,9 @@ a) Todo tipo de vehículos:
 
 i. Obstruyendo entrada o salida de vehículos, excepto la de su domicilio;
 
-ii. Simulando descompostura de vehículo, haciendo maniobras y desplazar o empujar vehículos debidamente estacionados; y iii. Estacionarse en rampas o en zonas de estacionamiento destinadas a personas con discapacidad. Con excepción de las personas que cuenten con placas o tarjetón a las que se refiere el artículo 131 fracción V de la presente Ley;
+ii. Simulando descompostura de vehículo, haciendo maniobras y desplazar o empujar vehículos debidamente estacionados; y
+
+iii. Estacionarse en rampas o en zonas de estacionamiento destinadas a personas con discapacidad. Con excepción de las personas que cuenten con placas o tarjetón a las que se refiere el artículo 131 fracción V de la presente Ley;
 
 16\. Causar un hecho de tránsito al conducir vehículos cuando este en mal estado el sistema de frenado;
 
@@ -6239,19 +6245,25 @@ i. Al transitar ante la presencia de educandos en zonas escolares;
 
 ii. Al transitar ante una concentración de peatones;
 
-iii. Ante vehículos de emergencia; o iv. En las intersecciones no semaforizadas, o cuando el semáforo se encuentre en luz ámbar o roja o cuando estos no funcionen correctamente;
+iii. Ante vehículos de emergencia; o
+
+iv. En las intersecciones no semaforizadas, o cuando el semáforo se encuentre en luz ámbar o roja o cuando estos no funcionen correctamente;
 
 29\. No respetar el límite de velocidad:
 
 i. En zonas escolares y hospitales;
 
-ii. Marcado por el señalamiento; o iii. Máxima para transitar en la ciudad, en donde no existan señales que marquen otro límite;
+ii. Marcado por el señalamiento; o
+
+iii. Máxima para transitar en la ciudad, en donde no existan señales que marquen otro límite;
 
 30\. No ceder el paso a:
 
 i. Escolares en zonas de cruce escolar;
 
-ii. Peatones en zonas de cruce peatonal; o iii. Ambulancias con sirena y/o torreta encendida;
+ii. Peatones en zonas de cruce peatonal; o
+
+iii. Ambulancias con sirena y/o torreta encendida;
 
 31\. No obedecer la señalización de protección o las indicaciones de los agentes y de los promotores voluntarios de vialidad en zonas escolares;
 
@@ -6261,7 +6273,9 @@ i. Señalamientos de tránsito vertical;
 
 ii. Señalamiento de tránsito horizontal;
 
-iii. Topes; o iv. Adecuaciones a la banqueta que obstruyan la movilidad de alguna otra persona o que impliquen la modificación de alguna área verde;
+iii. Topes; o
+
+iv. Adecuaciones a la banqueta que obstruyan la movilidad de alguna otra persona o que impliquen la modificación de alguna área verde;
 
 33\. Abandono de víctima después de un hecho de tránsito;
 
@@ -6335,7 +6349,7 @@ b) Del transporte público:
 
 2\. Portar publicidad sin los permisos correspondientes por parte de la Agencia.
 
-#### Capítulo IV · Recurso de Revisión
+#### CAPÍTULO IV · Recurso de Revisión
 
 ###### Artículo 392.
 
@@ -6345,45 +6359,31 @@ La interposición del recurso suspenderá el plazo para el pago de las multas.
 
 ## TRANSITORIOS
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor a partir del día siguiente a su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrará en vigor a partir del día siguiente a su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Con la entrada en vigor del presente Decreto, se Abroga la Ley de Movilidad del Estado de Aguascalientes, publicada en la Primera Sección del Periódico Oficial del Estado de Aguascalientes, mediante el Decreto No. 288, de fecha lunes 30 de abril de 2018, así como todas sus reformas y modificaciones posteriores.
+ARTÍCULO SEGUNDO. Con la entrada en vigor del presente Decreto, se Abroga la Ley de Movilidad del Estado de Aguascalientes, publicada en la Primera Sección del Periódico Oficial del Estado de Aguascalientes, mediante el Decreto No. 288, de fecha lunes 30 de abril de 2018, así como todas sus reformas y modificaciones posteriores.
 
 ARTÍCULO TECERO (SIC). A partir de la entrada en vigencia del presente Decreto, todas las referencias que se hagan a la Ley de Movilidad del Estado de Aguascalientes, en ordenamientos jurídicos, decretos, reglamentos, acuerdos, convenios y demás disposiciones jurídicas y reglamentarias se entenderán hechas a la Ley de Movilidad y Seguridad Vial del Estado de Aguascalientes.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 22 DE MAYO DE 2026*
 
-**Artículo CUARTO.**
-
-La "Agencia de Movilidad del Estado de Aguascalientes" deberá quedar formalmente instalada y registrada para su operación y funcionamiento en un término no mayor a los ocho meses posteriores a la entrada en vigor del presente Decreto.
+ARTÍCULO CUARTO. La "Agencia de Movilidad del Estado de Aguascalientes" deberá quedar formalmente instalada y registrada para su operación y funcionamiento en un término no mayor a los ocho meses posteriores a la entrada en vigor del presente Decreto.
 
 Para los efectos legales a que haya lugar, la Coordinación General de Movilidad será sustituida por la “Agencia de Movilidad del Estado de Aguascalientes” en el cumplimiento de sus obligaciones y el ejercicio de sus atribuciones en su respectiva materia, una vez que se encuentre formalmente instalada y registrada.
 
-**Artículo QUINTO.**
-
-Para el cumplimiento del presente Decreto, la persona Titular del Poder Ejecutivo del Estado deberá designar a la persona titular de la Dirección General de la Agencia de Movilidad del Estado de Aguascalientes, dentro de los quince días siguientes a la entrada en vigor del presente Decreto.
+ARTÍCULO QUINTO. Para el cumplimiento del presente Decreto, la persona Titular del Poder Ejecutivo del Estado deberá designar a la persona titular de la Dirección General de la Agencia de Movilidad del Estado de Aguascalientes, dentro de los quince días siguientes a la entrada en vigor del presente Decreto.
 
 La persona Titular del Poder Ejecutivo del Estado podrá expedir dicho nombramiento a la persona titular de la Coordinación General de Movilidad, exclusivamente para que lleve a cabo todos los trámites, gestiones y demás procedimientos necesarios para la formalización de la “Agencia de Movilidad del Estado de Aguascalientes” y con la finalidad de que lleve su representación legal.
 
-**Artículo SEXTO.**
+ARTÍCULO SEXTO. La Junta de Gobierno del Organismo Descentralizado denominado “Agencia de Movilidad del Estado de Aguascalientes”, se deberá instalar en un término no mayor a treinta días hábiles a partir de la entrada en vigor del presente Decreto.
 
-La Junta de Gobierno del Organismo Descentralizado denominado “Agencia de Movilidad del Estado de Aguascalientes”, se deberá instalar en un término no mayor a treinta días hábiles a partir de la entrada en vigor del presente Decreto.
-
-**Artículo SÉPTIMO.**
-
-La persona titular del Poder Ejecutivo y la Junta de Gobierno de la Agencia de Movilidad del Estado de Aguascalientes, según corresponda, deberán expedir sus normas reglamentarias dentro de los noventa días posteriores a la instalación de dicho Órgano de Gobierno.
+ARTÍCULO SÉPTIMO. La persona titular del Poder Ejecutivo y la Junta de Gobierno de la Agencia de Movilidad del Estado de Aguascalientes, según corresponda, deberán expedir sus normas reglamentarias dentro de los noventa días posteriores a la instalación de dicho Órgano de Gobierno.
 
 Hasta en tanto no entren en vigencia las disposiciones reglamentarias derivadas del presente Decreto, serán aplicables en lo conducente las que hasta ahora se encuentran vigentes, en la medida en que no contravengan las disposiciones de esta Ley.
 
 Los municipios tendrán ciento veinte días posteriores a la entrada en vigor del Reglamento de la presente Ley para realizar las adecuaciones reglamentarias.
 
-**Artículo OCTAVO.**
-
-La persona titular del Poder Ejecutivo del Estado de Aguascalientes, a través de la Secretaría de Finanzas y de la Secretaría de Administración, según corresponda, y de acuerdo con la suficiencia presupuestal, deberá asignar los recursos necesarios para llevar a cabo los actos requeridos, a fin de que la persona designada pueda realizar los trámites y procedimientos correspondientes a su registro como Organismo Público Descentralizado.
+ARTÍCULO OCTAVO. La persona titular del Poder Ejecutivo del Estado de Aguascalientes, a través de la Secretaría de Finanzas y de la Secretaría de Administración, según corresponda, y de acuerdo con la suficiencia presupuestal, deberá asignar los recursos necesarios para llevar a cabo los actos requeridos, a fin de que la persona designada pueda realizar los trámites y procedimientos correspondientes a su registro como Organismo Público Descentralizado.
 
 Las Unidades Administrativas de la Coordinación General de Movilidad que se transfieran a la “Agencia de Movilidad del Estado de Aguascalientes” deberán remitir los expedientes, asuntos y procedimientos pendientes a su cargo, para que sean asumidos por dicho Organismo Público Descentralizado, en los términos establecidos por los acuerdos administrativos correspondientes.
 
@@ -6391,19 +6391,13 @@ Para efectos del presente artículo, la transferencia de los recursos humanos, m
 
 Los acuerdos celebrados, así como los compromisos, derechos y procedimientos que se hubieren suscrito, contraído, adquirido o desarrollado, así como las atribuciones que otras leyes les asignen, serán asumidos por la “Agencia de Movilidad del Estado de Aguascalientes”, una vez que se encuentre formalmente instalada y registrada.
 
-**Artículo NOVENO.**
-
-El Ejecutivo del Estado, a través de la SEFI, podrá realizar las adecuaciones y reasignaciones presupuestales, que sean estrictamente indispensables para la implementación de este Decreto, para el ejercicio fiscal 2026.
+ARTÍCULO NOVENO. El Ejecutivo del Estado, a través de la SEFI, podrá realizar las adecuaciones y reasignaciones presupuestales, que sean estrictamente indispensables para la implementación de este Decreto, para el ejercicio fiscal 2026.
 
 Los programas aprobados en el Presupuesto de Egresos del Estado de Aguascalientes, para el Ejercicio Fiscal del año 2025, continuarán siendo ejecutados hasta la conclusión por la Coordinación General de Movilidad.
 
-**Artículo DÉCIMO.**
+ARTÍCULO DÉCIMO. El Fondo Estatal de Movilidad permanecerá vigente en los términos establecidos en la Ley que se abroga descrita en el artículo segundo transitorio del presente Decreto, hasta en tanto, la “Agencia de Movilidad del Estado de Aguascalientes” entre en funciones formalmente. En caso de que dicho Fondo cuente con recursos disponibles, no ejercidos, no comprometidos ni devengados, la Secretaría de Finanzas deberá transferir el saldo remanente a la cuenta que para tal efecto aperture la “Agencia de Movilidad del Estado de Aguascalientes” y en los términos establecidos en los acuerdos correspondientes.
 
-El Fondo Estatal de Movilidad permanecerá vigente en los términos establecidos en la Ley que se abroga descrita en el artículo segundo transitorio del presente Decreto, hasta en tanto, la “Agencia de Movilidad del Estado de Aguascalientes” entre en funciones formalmente. En caso de que dicho Fondo cuente con recursos disponibles, no ejercidos, no comprometidos ni devengados, la Secretaría de Finanzas deberá transferir el saldo remanente a la cuenta que para tal efecto aperture la “Agencia de Movilidad del Estado de Aguascalientes” y en los términos establecidos en los acuerdos correspondientes.
-
-**Artículo DÉCIMO PRIMERO.**
-
-Para la implementación de la Ley de Movilidad y Seguridad Vial del Estado de Aguascalientes, en materia de ingresos se estará a lo siguiente:
+ARTÍCULO DÉCIMO PRIMERO. Para la implementación de la Ley de Movilidad y Seguridad Vial del Estado de Aguascalientes, en materia de ingresos se estará a lo siguiente:
 
 I. Los ingresos previstos en la Ley de Ingresos del Estado de Aguascalientes del Ejercicio Fiscal que se encuentre vigente, serán recaudados a través de la Secretaría de Finanzas, hasta en tanto la Agencia de Movilidad del Estado de Aguascalientes entre formalmente en funciones;
 
@@ -6411,23 +6405,17 @@ II. Una vez que la “Agencia de Movilidad del Estado de Aguascalientes” inici
 
 III. Las referencias contenidas en la Ley de Ingresos del Estado de Aguascalientes del Ejercicio Fiscal que se encuentre vigente, a la Ley de Movilidad del Estado de Aguascalientes se entenderán hechas a la presente Ley y a sus artículos correlativos, para todos los efectos legales y administrativos aplicables.
 
-**Artículo DÉCIMO SEGUNDO.**
-
-Las obligaciones laborales de la Coordinación General de Movilidad, serán asumidas por la “Agencia de Movilidad del Estado de Aguascalientes”, respetando los derechos de las personas trabajadoras, en términos de las disposiciones legales aplicables, así como de los acuerdos administrativos que para tal efecto se expidan por parte de la Secretaría de Administración.
+ARTÍCULO DÉCIMO SEGUNDO. Las obligaciones laborales de la Coordinación General de Movilidad, serán asumidas por la “Agencia de Movilidad del Estado de Aguascalientes”, respetando los derechos de las personas trabajadoras, en términos de las disposiciones legales aplicables, así como de los acuerdos administrativos que para tal efecto se expidan por parte de la Secretaría de Administración.
 
 Los derechos laborales serán garantizados atendiendo a lo establecido en el Estatuto Jurídico de los Trabajadores al Servicio de los Gobiernos del Estado de Aguascalientes, sus Municipios, Órganos Constitucionales Autónomos y Organismos Descentralizados, en la transferencia institucional que se realice a la Dependencia o Entidad que corresponda.
 
-**Artículo DÉCIMO TERCERO.**
-
-La Junta de Gobierno de la Agencia de Movilidad del Estado de Aguascalientes, deberá solicitar a la persona titular del Poder Ejecutivo del Estado, la aprobación y expedición del Programa Estatal de Movilidad, el cual deberá estar actualizado a las disposiciones del presente Decreto, y dejará sin efectos el Programa Estatal de Movilidad vigente.
+ARTÍCULO DÉCIMO TERCERO. La Junta de Gobierno de la Agencia de Movilidad del Estado de Aguascalientes, deberá solicitar a la persona titular del Poder Ejecutivo del Estado, la aprobación y expedición del Programa Estatal de Movilidad, el cual deberá estar actualizado a las disposiciones del presente Decreto, y dejará sin efectos el Programa Estatal de Movilidad vigente.
 
 Así mismo, se deberán llevar a cabo todas aquellas actualizaciones a los distintos instrumentos de planeación y programación.
 
 Para la expedición del Programa Estatal de Movilidad, se deberá llevar a cabo la instalación del Observatorio Ciudadano, en los términos establecidos por el presente Decreto.
 
-**Artículo DÉCIMO CUARTO.**
-
-Las concesiones otorgadas bajo el imperio de las disposiciones que se derogan, continuarán su vigencia hasta su conclusión en los términos en que fueron otorgadas, de acuerdo con las siguientes reglas:
+ARTÍCULO DÉCIMO CUARTO. Las concesiones otorgadas bajo el imperio de las disposiciones que se derogan, continuarán su vigencia hasta su conclusión en los términos en que fueron otorgadas, de acuerdo con las siguientes reglas:
 
 I. Las obligaciones que esta Ley determina para los concesionarios, permisionarios, titulares de autorizaciones y operadores serán exigibles desde la entrada en vigor de la presente normatividad y su incumplimiento será sancionado en los términos previstos en este Decreto;
 
@@ -6435,15 +6423,11 @@ II. Las concesiones y permisos otorgadas bajo el imperio de las leyes que se der
 
 III. Los trámites administrativos en materia de concesiones, permisos y autorizaciones que actualmente se encuentren en trámite o pendientes de resolución, seguirán hasta su conclusión apegándose a las formas y procedimientos de los ordenamientos jurídicos que les dieron origen.
 
-**Artículo DÉCIMO QUINTO.**
-
-Quedan sin efectos todas aquellas disposiciones que se opongan al contenido del presente Decreto.
+ARTÍCULO DÉCIMO QUINTO. Quedan sin efectos todas aquellas disposiciones que se opongan al contenido del presente Decreto.
 
 *ADICIONADO, P.O. 22 DE MAYO DE 2026*
 
-**Artículo DÉCIMO SEXTO.**
-
-Se autoriza y faculta a la Agencia de Movilidad del Estado de Aguascalientes a lo siguiente:
+ARTÍCULO DÉCIMO SEXTO. Se autoriza y faculta a la Agencia de Movilidad del Estado de Aguascalientes a lo siguiente:
 
 I. Convenir con el Instituto Mexicano del Seguro Social para que se incorpore a las personas trabajadoras a su servicio, en términos de la Incorporación Voluntaria al Régimen Obligatorio del Seguro Social;
 
@@ -6483,38 +6467,24 @@ P.O. 4 DE MAYO DE 2026.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 463.- SE REFORMA LA LEY DE MOVILIDAD Y SEGURIDAD VIAL DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrara en vigor al día siguiente de su publicación.
 
-El presente Decreto entrara en vigor al día siguiente de su publicación.
+ARTÍCULO SEGUNDO.- Los beneficios mencionados deberán contemplarse desde el ejercicio fiscal vigente al momento de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-**Artículo SEGUNDO.**
-
-Los beneficios mencionados deberán contemplarse desde el ejercicio fiscal vigente al momento de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo TERCERO.**
-
-En un plazo no mayor a noventa días naturales contados a partir de la entrada en vigor del presente Decreto, la autoridad competente deberá emitir los lineamientos para la acreditación, identificación y operación del beneficio a favor de mujeres embarazadas.
+ARTÍCULO TERCERO.- En un plazo no mayor a noventa días naturales contados a partir de la entrada en vigor del presente Decreto, la autoridad competente deberá emitir los lineamientos para la acreditación, identificación y operación del beneficio a favor de mujeres embarazadas.
 
 P.O. 18 DE MAYO DE 2026.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 506.- SE REFORMA LA LEY DE MOVILIDAD Y SEGURIDAD VIAL DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO SEGUNDO.- El Poder Ejecutivo tendrá 90 días naturales para armonizar reglamentos y emitir los criterios administrativos, operativos y tecnológicos necesarios, a fin de establecer el procedimiento ágil para el registro, asignación y expedición de placas de motocicletas al momento de la venta.
 
-**Artículo SEGUNDO.**
-
-El Poder Ejecutivo tendrá 90 días naturales para armonizar reglamentos y emitir los criterios administrativos, operativos y tecnológicos necesarios, a fin de establecer el procedimiento ágil para el registro, asignación y expedición de placas de motocicletas al momento de la venta.
-
-**Artículo TERCERO.**
-
-Quedan sin efectos todas aquellas disposiciones que se opongan al presente Decreto.
+ARTÍCULO TERCERO.- Quedan sin efectos todas aquellas disposiciones que se opongan al presente Decreto.
 
 P.O. 22 DE MAYO DE 2026.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 518.- SE REFORMA LA LEY DE MOVILIDAD Y SEGURIDAD VIAL DEL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.

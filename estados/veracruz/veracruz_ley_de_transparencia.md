@@ -7,26 +7,17 @@ jurisdiction: Veracruz
 published: '2025-06-30'
 last_reform: '2026-11-24'
 articles: 169
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=180668&tPub=1
-publisher: Suprema Corte de Justicia de la Nación y actualizado con el que publica el congreso del estado
+source: https://www.legisver.gob.mx/leyes/LeyesPDF/LEYDETRANSPARENCIAACCESOALAINFORMACIONPUBLICA24112026.pdf
+publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
-audit_date: '2026-12-19'
-congress_source: https://www.legisver.gob.mx/leyes/LeyesPDF/LEYDETRANSPARENCIAACCESOALAINFORMACIONPUBLICA24112026.pdf
-updated_articles:
-- Artículo 2
-- Artículo 3
-- Artículo 6
-- Artículo 58
-- Artículo 61
-- Artículo 149
-- Artículo 162
+audit_date: '2026-12-23'
 audit_note: La Suprema Corte invalidó porciones de los artículos 2, 3, 6, 58, 61, 149 y 162 (controversia 205/2025).
 ---
 
 # Ley Número 250 de Transparencia y Acceso a la Información Pública del Estado de Veracruz de Ignacio de la Llave
 
-### Título PRIMERO · DISPOSICIONES GENERALES
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 #### Capítulo I · Disposiciones Preliminares
 
@@ -38,11 +29,9 @@ La presente Ley es reglamentaria del artículo 6 de la Constitución Política d
 
 Esta Ley tiene por objeto:
 
-*NOTA: EL 13 DE ABRIL DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 205/2025, DECLARÓ LA INVALIDEZ DE LAS PORCIONES NORMATIVAS DE LA FRACCIÓN I DE ESTE ARTÍCULO INDICADAS CON MAYUSCULAS, LA CUAL SURTIÓ EFECTOS EL 22 DE ABRIL DE 2026, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+I. Establecer los principios, bases y procedimientos para garantizar el derecho de acceso a la información pública en posesión de cualquier autoridad, agencia, comisión, comité, corporación, ente, entidad, institución, órgano, organismo de los poderes Ejecutivo, Legislativo y Judicial del Estado de Veracruz de Ignacio de la Llave, organismos autónomos del Estado, Ayuntamientos, partidos políticos, fideicomisos y fondos públicos, así como de cualquier persona física, moral o sindicato que reciba y ejerza recursos públicos o realice actos de autoridad del Estado y de sus municipios;
 
-I. Establecer los principios, bases y procedimientos para garantizar el derecho de acceso a la información pública en posesión de cualquier autoridad, agencia, comisión, comité, corporación, ente, entidad, institución, órgano, organismo de los poderes Ejecutivo, Legislativo y Judicial del Estado de Veracruz de Ignacio de la Llave, organismos autónomos del Estado, Ayuntamientos, PARTIDOS POLÍTICOS, fideicomisos y fondos públicos, así como de cualquier persona física, moral O SINDICATO que reciba y ejerza recursos públicos o realice actos de autoridad del Estado y de sus municipios;
-
-*Nota de Editor: A través de la Sentencia de la Controversia Constitucionalidad número 205/2025, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación, declaró en su resolutivo Tercero la invalidez del artículo 2, fracción I en las porciones normativas “partidos políticos” y “ o sindicato” de la Ley número 250 de Transparencia y Acceso a la Información Pública del Estado de Veracruz de Ignacio de la Llave, publicada en la respectiva Gaceta Oficial el treinta de junio del dos mil veinticinco. La declaratoria de invalidez surtirá sus efectos partir de la notificación de los puntos resolutivos de dicha Sentencia al Poder Legislativo del Estado, la cual tuvo verificativo el día 24 de noviembre de 2026. (Ver las anotaciones contenidas en la parte final de este documento, en la sección de registro de reformas y modificaciones.)*
+Nota de Editor: A través de la Sentencia de la Controversia Constitucionalidad número 205/2025, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación, declaró en su resolutivo Tercero la invalidez del artículo 2, fracción I en las porciones normativas “partidos políticos” y “ o sindicato” de la Ley número 250 de Transparencia y Acceso a la Información Pública del Estado de Veracruz de Ignacio de la Llave, publicada en la respectiva Gaceta Oficial el treinta de junio del dos mil veinticinco. La declaratoria de invalidez surtirá sus efectos partir de la notificación de los puntos resolutivos de dicha Sentencia al Poder Legislativo del Estado, la cual tuvo verificativo el día 24 de noviembre de 2026. (Ver las anotaciones contenidas en la parte final de este documento, en la sección de registro de reformas y modificaciones.)
 
 II. Establecer las bases que regirán los procedimientos para garantizar el ejercicio del derecho de acceso a la información pública;
 
@@ -59,6 +48,10 @@ VII. Promover, fomentar y difundir la cultura de la transparencia en el ejercici
 VIII. Propiciar la participación ciudadana en los procesos de toma de decisiones públicas, con el fin de fortalecer la democracia; y
 
 IX. Establecer los mecanismos necesarios para garantizar el cumplimiento de las disposiciones de esta Ley, a través de la aplicación efectiva de medidas de apremio y sanciones que correspondan.
+
+*NOTA: EL 13 DE ABRIL DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 205/2025, DECLARÓ LA INVALIDEZ DE LAS PORCIONES NORMATIVAS DE LA FRACCIÓN I DE ESTE ARTÍCULO INDICADAS CON MAYUSCULAS, LA CUAL SURTIÓ EFECTOS EL 22 DE ABRIL DE 2026, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+
+*Nota de Editor: A través de la Sentencia de la Controversia Constitucionalidad número 205/2025, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación, declaró en su resolutivo Tercero la invalidez del artículo 2, fracción I en las porciones normativas “partidos políticos” y “ o sindicato” de la Ley número 250 de Transparencia y Acceso a la Información Pública del Estado de Veracruz de Ignacio de la Llave, publicada en la respectiva Gaceta Oficial el treinta de junio del dos mil veinticinco. La declaratoria de invalidez surtirá sus efectos partir de la notificación de los puntos resolutivos de dicha Sentencia al Poder Legislativo del Estado, la cual tuvo verificativo el día 24 de noviembre de 2026. (Ver las anotaciones contenidas en la parte final de este documento, en la sección de registro de reformas y modificaciones.)*
 
 ###### Artículo 3.
 
@@ -120,15 +113,17 @@ XVII. Sistema Nacional: Sistema Nacional de Acceso a la Información Pública;
 
 XVIII. Subsistema de Transparencia: Subsistema de Transparencia del Estado de Veracruz de Ignacio de la Llave;
 
-*NOTA: EL 13 DE ABRIL DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 205/2025, DECLARÓ LA INVALIDEZ DE LAS PORCIONES NORMATIVAS DE LA FRACCIÓN XIX DE ESTE ARTÍCULO INDICADAS CON MAYUSCULAS, LA CUAL SURTIÓ EFECTOS EL 22 DE ABRIL DE 2026, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+XIX. Sujetos obligados: Cualquier autoridad, agencia, comisión, comité, corporación, ente, entidad, institución, órgano, organismo o equivalente de los poderes Ejecutivo, Legislativo y Judicial, organismos autónomos del Estado, Ayuntamientos, partidos políticos, fideicomisos y fondos públicos, así como cualquier persona física, moral o sindicato que reciba y ejerza recursos públicos o realice actos de autoridad en los referidos niveles y órdenes de gobierno;
 
-XIX. Sujetos obligados: Cualquier autoridad, agencia, comisión, comité, corporación, ente, entidad, institución, órgano, organismo o equivalente de los poderes Ejecutivo, Legislativo y Judicial, organismos autónomos del Estado, Ayuntamientos, PARTIDOS POLÍTICOS, fideicomisos y fondos públicos, así como cualquier persona física, moral O SINDICATO que reciba y ejerza recursos públicos o realice actos de autoridad en los referidos niveles y órdenes de gobierno;
-
-*Nota de Editor: A través de la Sentencia de la Controversia Constitucionalidad número 205/2025, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación, declaró en su resolutivo Tercero la invalidez del artículo 3, fracción XIX en las porciones normativas “partidos políticos” y “ o sindicato” de la Ley número 250 de Transparencia y Acceso a la Información Pública del Estado de Veracruz de Ignacio de la Llave, publicada en la respectiva Gaceta Oficial el treinta de junio del dos mil veinticinco. La declaratoria de invalidez surtirá sus efectos partir de la notificación de los puntos resolutivos de dicha Sentencia al Poder Legislativo del Estado, la cual tuvo verificativo el día 24 de noviembre de 2026. (Ver las anotaciones contenidas en la parte final de este documento, en la sección de registro de reformas y modificaciones.)*
+Nota de Editor: A través de la Sentencia de la Controversia Constitucionalidad número 205/2025, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación, declaró en su resolutivo Tercero la invalidez del artículo 3, fracción XIX en las porciones normativas “partidos políticos” y “ o sindicato” de la Ley número 250 de Transparencia y Acceso a la Información Pública del Estado de Veracruz de Ignacio de la Llave, publicada en la respectiva Gaceta Oficial el treinta de junio del dos mil veinticinco. La declaratoria de invalidez surtirá sus efectos partir de la notificación de los puntos resolutivos de dicha Sentencia al Poder Legislativo del Estado, la cual tuvo verificativo el día 24 de noviembre de 2026. (Ver las anotaciones contenidas en la parte final de este documento, en la sección de registro de reformas y modificaciones.)
 
 XX. Unidad de Transparencia: Instancia a la que hace referencia el artículo 32 de esta Ley; y
 
 XXI. Versión Pública: Documento o expediente en el que se otorga acceso a la información pública, previa eliminación u omisión de aquellas partes o secciones que se encuentren clasificadas conforme a la Ley.
+
+*NOTA: EL 13 DE ABRIL DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 205/2025, DECLARÓ LA INVALIDEZ DE LAS PORCIONES NORMATIVAS DE LA FRACCIÓN XIX DE ESTE ARTÍCULO INDICADAS CON MAYUSCULAS, LA CUAL SURTIÓ EFECTOS EL 22 DE ABRIL DE 2026, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+
+*Nota de Editor: A través de la Sentencia de la Controversia Constitucionalidad número 205/2025, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación, declaró en su resolutivo Tercero la invalidez del artículo 3, fracción XIX en las porciones normativas “partidos políticos” y “ o sindicato” de la Ley número 250 de Transparencia y Acceso a la Información Pública del Estado de Veracruz de Ignacio de la Llave, publicada en la respectiva Gaceta Oficial el treinta de junio del dos mil veinticinco. La declaratoria de invalidez surtirá sus efectos partir de la notificación de los puntos resolutivos de dicha Sentencia al Poder Legislativo del Estado, la cual tuvo verificativo el día 24 de noviembre de 2026. (Ver las anotaciones contenidas en la parte final de este documento, en la sección de registro de reformas y modificaciones.)*
 
 ###### Artículo 4.
 
@@ -148,7 +143,9 @@ Ninguna persona podrá ser objeto de inquisición judicial o administrativa deri
 
 *NOTA: EL 13 DE ABRIL DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 205/2025, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LAS PORCIONES NORMATIVAS DE ESTE ARTÍCULO INDICADAS CON MAYUSCULAS, LA CUAL SURTIÓ EFECTOS EL 22 DE ABRIL DE 2026, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
 
-El Estado garantizará el efectivo acceso de toda persona a la información en posesión de cualquier autoridad, agencia, comisión, comité, corporación, ente, entidad, institución, órgano, organismo o equivalente de los poderes Ejecutivo, Legislativo y Judicial, organismos autónomos del Estado, PARTIDOS POLÍTICOS, fideicomisos y fondos públicos, así como de cualquier persona física, moral O SINDICATO que reciba o ejerza recursos públicos o realice actos de autoridad del Estado o de sus municipios.
+El Estado garantizará el efectivo acceso de toda persona a la información en posesión de cualquier autoridad, agencia, comisión, comité, corporación, ente, entidad, institución, órgano, organismo o equivalente de los poderes Ejecutivo, Legislativo y Judicial, organismos autónomos del Estado, partidos políticos, fideicomisos y fondos públicos, así como de cualquier persona física, moral o sindicato que reciba o ejerza recursos públicos o realice actos de autoridad del Estado o de sus municipios.
+
+Nota de Editor: A través de la Sentencia de la Controversia Constitucionalidad número 205/2025, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación, declaró en su resolutivo Cuarto la invalidez del artículo 6, en las porciones normativas “partidos políticos” y “o sindicato” de la Ley número 250 de Transparencia y Acceso a la Información Pública del Estado de Veracruz de Ignacio de la Llave publicada en la respectiva Gaceta Oficial el treinta de junio del dos mil veinticinco. La declaratoria de invalidez surtirá sus efectos partir de la notificación de los puntos resolutivos de dicha Sentencia al Poder Legislativo del Estado, la cual tuvo verificativo el día 24 de noviembre de 2026. (Ver las anotaciones contenidas en la parte final de este documento, en la sección de registro de reformas y modificaciones.)
 
 *Nota de Editor: A través de la Sentencia de la Controversia Constitucionalidad número 205/2025, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación, declaró en su resolutivo Cuarto la invalidez del artículo 6, en las porciones normativas “partidos políticos” y “o sindicato” de la Ley número 250 de Transparencia y Acceso a la Información Pública del Estado de Veracruz de Ignacio de la Llave publicada en la respectiva Gaceta Oficial el treinta de junio del dos mil veinticinco. La declaratoria de invalidez surtirá sus efectos partir de la notificación de los puntos resolutivos de dicha Sentencia al Poder Legislativo del Estado, la cual tuvo verificativo el día 24 de noviembre de 2026. (Ver las anotaciones contenidas en la parte final de este documento, en la sección de registro de reformas y modificaciones.)*
 
@@ -302,7 +299,7 @@ Los sujetos obligados serán responsables del cumplimiento de las obligaciones, 
 
 Los fideicomisos y fondos públicos que no cuenten con estructura orgánica y, por lo tanto, no sean considerados una entidad paraestatal, así como de los mandatos públicos y demás contratos análogos, deberán cumplir con las obligaciones de esta Ley a través de la unidad administrativa responsable de coordinar su operación.
 
-### Título SEGUNDO · RESPONSABLES EN MATERIA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN
+### TÍTULO SEGUNDO · RESPONSABLES EN MATERIA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN
 
 #### Capítulo I · Del Subsistema de Transparencia
 
@@ -482,7 +479,7 @@ Las Unidades de Transparencia deben contar con las condiciones mínimas de opera
 
 Los sujetos obligados deberán capacitar al personal que integra las Unidades de Transparencia, de conformidad con los lineamientos que para dicho efecto emita el Sistema Nacional.
 
-### Título TERCERO · CULTURA DE TRANSPARENCIA Y APERTURA INSTITUCIONAL
+### TÍTULO TERCERO · CULTURA DE TRANSPARENCIA Y APERTURA INSTITUCIONAL
 
 #### Capítulo I · De la promoción de la Transparencia y el Derecho de Acceso a la Información
 
@@ -506,7 +503,7 @@ IV. Proponer, entre las instituciones públicas y privadas de educación superio
 
 V. Establecer, entre las instituciones públicas de educación, acuerdos para la elaboración y publicación de materiales que fomenten la cultura del derecho de acceso a la información y rendición de cuentas;
 
-VI. Promoverla (sic) participación ciudadana y de organizaciones sociales en talleres, seminarios y actividades que tengan por objeto la difusión de los temas de transparencia y derecho de acceso a la información;
+VI. Promoverla participación ciudadana y de organizaciones sociales en talleres, seminarios y actividades que tengan por objeto la difusión de los temas de transparencia y derecho de acceso a la información;
 
 VII. Desarrollar, programas de formación de personas usuarias de este derecho para incrementar su ejercicio y aprovechamiento, privilegiando a integrantes de grupos de atención prioritaria;
 
@@ -556,7 +553,7 @@ II. Implementar tecnología y datos abiertos incluyendo, en la digitalización d
 
 III. Procurar mecanismos que fortalezcan la participación y la colaboración de las personas particulares en asuntos económicos, sociales, culturales y políticos del Estado.
 
-### Título CUARTO · OBLIGACIONES DE TRANSPARENCIA
+### TÍTULO CUARTO · OBLIGACIONES DE TRANSPARENCIA
 
 #### Capítulo I · De las Disposiciones Generales
 
@@ -1190,6 +1187,8 @@ XXXII. Los informes anuales de campaña, así como los de los procesos internos 
 
 XXXIII. Los gastos de campaña.
 
+Nota de Editor: A través de la Sentencia de la Controversia Constitucionalidad número 205/2025, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación, declaró en su resolutivo Cuarto la invalidez del artículo 58, de la Ley número 250 de Transparencia y Acceso a la Información Pública del Estado de Veracruz de Ignacio de la Llave publicada en la respectiva Gaceta Oficial el treinta de junio del dos mil veinticinco. La declaratoria de invalidez surtirá sus efectos partir de la notificación de los puntos resolutivos de dicha Sentencia al Poder Legislativo del Estado, la cual tuvo verificativo el día 24 de noviembre de 2026. (Ver las anotaciones contenidas en la parte final de este documento, en la sección de registro de reformas y modificaciones.)
+
 *Nota de Editor: A través de la Sentencia de la Controversia Constitucionalidad número 205/2025, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación, declaró en su resolutivo Cuarto la invalidez del artículo 58, de la Ley número 250 de Transparencia y Acceso a la Información Pública del Estado de Veracruz de Ignacio de la Llave publicada en la respectiva Gaceta Oficial el treinta de junio del dos mil veinticinco. La declaratoria de invalidez surtirá sus efectos partir de la notificación de los puntos resolutivos de dicha Sentencia al Poder Legislativo del Estado, la cual tuvo verificativo el día 24 de noviembre de 2026. (Ver las anotaciones contenidas en la parte final de este documento, en la sección de registro de reformas y modificaciones.)*
 
 ###### Artículo 59.
@@ -1274,7 +1273,9 @@ VII. El acta de la asamblea en que se hubiese elegido la directiva.
 
 Por lo que se refiere a los documentos que obran en el expediente de registro de las asociaciones, únicamente estará clasificada como información confidencial la relativa a los domicilios de los trabajadores señalados en los padrones de socios.
 
-Los sujetos obligados que asignen recursos públicos a los sindicatos deberán habilitar un espacio en sus páginas de Internet para que estos cumplan con sus obligaciones de transparencia y dispongan de la infraestructura tecnológica para el uso y acceso a la Plataforma Nacional. En todo momento el sindicato será el responsable de la publicación, actualización y accesibilidad de la información.
+Los sujetos obligados que asignen recursos públicos a los sindicatosdeberán habilitar un espacio en sus páginas de Internet para que estos cumplan con sus obligaciones de transparencia y dispongan de la infraestructura tecnológica para el uso y acceso a la Plataforma Nacional. En todo momento el sindicato será el responsable de la publicación, actualización y accesibilidad de la información.
+
+Nota de Editor: A través de la Sentencia de la Controversia Constitucionalidad número 205/2025, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación, declaró en su resolutivo Tercero la invalidez del artículo 61, de la Ley número 250 de Transparencia y Acceso a la Información Pública del Estado de Veracruz de Ignacio de la Llave, publicada en la respectiva Gaceta Oficial el treinta de junio del dos mil veinticinco. La declaratoria de invalidez surtirá sus efectos partir de la notificación de los puntos resolutivos de dicha Sentencia al Poder Legislativo del Estado, la cual tuvo verificativo el día 24 de noviembre de 2026. (Ver las anotaciones contenidas en la parte final de este documento, en la sección de registro de reformas y modificaciones.)
 
 *Nota de Editor: A través de la Sentencia de la Controversia Constitucionalidad número 205/2025, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación, declaró en su resolutivo Tercero la invalidez del artículo 61, de la Ley número 250 de Transparencia y Acceso a la Información Pública del Estado de Veracruz de Ignacio de la Llave, publicada en la respectiva Gaceta Oficial el treinta de junio del dos mil veinticinco. La declaratoria de invalidez surtirá sus efectos partir de la notificación de los puntos resolutivos de dicha Sentencia al Poder Legislativo del Estado, la cual tuvo verificativo el día 24 de noviembre de 2026. (Ver las anotaciones contenidas en la parte final de este documento, en la sección de registro de reformas y modificaciones.)*
 
@@ -1296,7 +1297,7 @@ Las Autoridades garantes, determinarán los casos en que las personas físicas o
 
 Los sujetos obligados correspondientes deberán enviar a las Autoridades garantes un listado de las personas físicas o morales a los que, por cualquier motivo, asignaron recursos públicos o, en los términos que establezcan las disposiciones aplicables, ejercen actos de autoridad.
 
-Para resolver sobre el cumplimento (sic) de lo señalado en el párrafo anterior, las Autoridades garantes tomarán en cuenta si realiza una función gubernamental, el nivel de financiamiento público, el nivel de regulación e involucramiento gubernamental y si el gobierno participó en su creación.
+Para resolver sobre el cumplimento de lo señalado en el párrafo anterior, las Autoridades garantes tomarán en cuenta si realiza una función gubernamental, el nivel de financiamiento público, el nivel de regulación e involucramiento gubernamental y si el gobierno participó en su creación.
 
 ###### Artículo 64.
 
@@ -1444,7 +1445,7 @@ El sujeto obligado deberá cumplir con la resolución en un plazo de quince día
 
 ###### Artículo 82.
 
-Transcurrido el plazo señalado en el artículo anterior, el sujeto obligado deberá informar a la Autoridad garante correspondiente sobre el cumplimento (sic) de la resolución.
+Transcurrido el plazo señalado en el artículo anterior, el sujeto obligado deberá informar a la Autoridad garante correspondiente sobre el cumplimento de la resolución.
 
 Las Autoridades garantes verificarán el cumplimiento a la resolución; si fuera procedente se emitirá un acuerdo de cumplimiento y se ordenará el cierre del Expediente.
 
@@ -1454,7 +1455,7 @@ Cuando las Autoridades garantes consideren que existe un incumplimiento total o 
 
 En caso de que las Autoridades garantes consideren que subsiste el incumplimiento total o parcial de la resolución, en un plazo no mayor a cinco días posteriores al aviso de incumplimiento al superior jerárquico de la persona servidora pública responsable del mismo, se emitirá un acuerdo de incumplimiento y, en su caso, se impondrán las medidas de apremio o determinaciones que resulten procedentes.
 
-### Título QUINTO · INFORMACIÓN CLASIFICADA
+### TÍTULO QUINTO · INFORMACIÓN CLASIFICADA
 
 #### Capítulo I · De las Disposiciones Generales de la Clasificación y Desclasificación de la Información
 
@@ -1646,7 +1647,7 @@ Los sujetos obligados deberán procurar que los sistemas o medios empleados para
 
 En las versiones públicas no podrá omitirse la información que constituya obligaciones de transparencia previstas en la presente Ley.
 
-### Título SEXTO · PROCEDIMIENTOS DE ACCESO A LA INFORMACIÓN PÚBLICA
+### TÍTULO SEXTO · PROCEDIMIENTOS DE ACCESO A LA INFORMACIÓN PÚBLICA
 
 #### Capítulo I · Del Procedimiento de Acceso a la Información
 
@@ -1802,13 +1803,13 @@ III. El pago de la certificación de los documentos, cuando proceda.
 
 Las cuotas de los derechos aplicables deberán establecerse en el Código de Derechos para el Estado de Veracruz de Ignacio de la Llave, en las Leyes de Ingresos de los Municipios o en los Códigos Hacendarios Municipales, según corresponda, los cuales se publicarán en los sitios de Internet de los sujetos obligados. En su determinación se deberá considerar que los montos permitan o faciliten el ejercicio del derecho de acceso a la información, y se establecerá la obligación de fijar una cuenta bancaria única y exclusivamente para que la persona solicitante realice el pago íntegro del costo de la información que solicitó.
 
-Los sujetos obligados a los que no les sean aplicables los ordenamientos señalados en el párrafo anterior establecerán cuotas que no deberán ser mayores a las dispuestas en los mismos, así como el procedimiento para cobrarlas.
+Los sujetos obligados a los que no les sean aplicableslos ordenamientos señalados en el párrafo anteriorestablecerán cuotas que no deberán ser mayores a las dispuestas en los mismos, así como el procedimiento para cobrarlas.
 
 La información deberá ser entregada sin costo, cuando implique la entrega de no más de veinte hojas simples. Las Unidades de Transparencia podrán exceptuar el pago de reproducción y envío atendiendo a las circunstancias socioeconómicas de la persona solicitante.
 
 En la formulación y aprobación de los proyectos de las leyes anuales de ingresos municipales se observará lo previsto en este artículo.
 
-### Título SÉPTIMO · DE LOS PROCEDIMIENTOS DE IMPUGNACIÓN
+### TÍTULO SÉPTIMO · DE LOS PROCEDIMIENTOS DE IMPUGNACIÓN
 
 #### Capítulo I · Del Recurso de Revisión
 
@@ -1816,9 +1817,7 @@ En la formulación y aprobación de los proyectos de las leyes anuales de ingres
 
 La persona solicitante podrá interponer, por sí mismo o por conducto de su representante, de manera física o por medios electrónicos, recurso de revisión ante la Autoridad garante que corresponda, o ante la Unidad de Transparencia que haya conocido de la solicitud dentro de los quince días siguientes a la fecha de la notificación de la respuesta, o del vencimiento del plazo para su notificación.
 
-En el caso de que se interponga ante la Unidad de Transparencia, esta deberá remitir el recurso de revisión a la Autoridad garante que corresponda a más tardar al día siguiente de haberlo recibido.
-
-Para el caso de personas que posean algún tipo de discapacidad que les dificulte una comunicación clara y precisa o de personas que sean hablantes de lengua indígena, se procurará proporcionarles gratuitamente un traductor o intérprete.
+En el caso de que se interponga ante la Unidad de Transparencia, esta deberá remitir el recurso de revisión a la Autoridad garante que corresponda a más tardar al día siguiente de haberlo recibido. Para el caso de personas que posean algún tipo de discapacidad que les dificulte una comunicación clara y precisa o de personas que sean hablantes de lengua indígena, se procurará proporcionarles gratuitamente un traductor o intérprete.
 
 Asimismo, cuando el recurso sea presentado por una persona con discapacidad ante la Unidad de Transparencia, dicha circunstancia deberá ser notificada a la Autoridad garante, para que determine mediante acuerdo los ajustes razonables que garanticen la tutela efectiva del derecho de acceso a la información.
 
@@ -1950,7 +1949,7 @@ Las resoluciones establecerán, en su caso, los plazos y términos para su cumpl
 
 ###### Artículo 137.
 
-En las resoluciones las Autoridades garantes podrán señalarles a los sujetos obligados que la información que deben proporcionar sea considerada como obligación de transparencia de conformidad con el Capítulo II del Título Cuarto, denominado "De las Obligaciones de Transparencia Comunes" de la presente Ley, atendiendo a la relevancia de la información, la incidencia de las solicitudes sobre la misma y el sentido reiterativo de las resoluciones.
+En las resoluciones las Autoridades garantes podrán señalarles a los sujetos obligados que la información que deben proporcionar sea considerada como obligación de transparencia de conformidad con el Capítulo II del Título Cuarto, denominado “De las Obligaciones de Transparencia Comunes” de la presente Ley, atendiendo a la relevancia de la información, la incidencia de las solicitudes sobre la misma y el sentido reiterativo de las resoluciones.
 
 ###### Artículo 138.
 
@@ -2040,7 +2039,7 @@ Los criterios se compondrán de un rubro, un texto y el precedente o precedentes
 
 Todo criterio que emita la Autoridad garante local debe contener una clave de control para su debida identificación.
 
-### Título OCTAVO · MEDIDAS DE APREMIO Y SANCIONES
+### TÍTULO OCTAVO · MEDIDAS DE APREMIO Y SANCIONES
 
 #### Capítulo I · De las Medidas de Apremio
 
@@ -2048,13 +2047,15 @@ Todo criterio que emita la Autoridad garante local debe contener una clave de co
 
 *NOTA: EL 13 DE ABRIL DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 205/2025, DECLARÓ LA INVALIDEZ DE LAS PORCIONES NORMATIVAS DEL PRIMER PÁRRAFO DE ESTE ARTÍCULO INDICADAS CON MAYUSCULAS, LA CUAL SURTIÓ EFECTOS EL 22 DE ABRIL DE 2026, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
 
-Las Autoridades garantes, en sus respectivos ámbitos de competencia, podrán imponer a la persona servidora pública encargada de cumplir con la resolución, O A LAS Y LOS MIEMBROS DE LOS SINDICATOS, PARTIDOS POLÍTICOS o a la persona física o moral responsable, las siguientes medidas de apremio para asegurar el cumplimiento de sus determinaciones:
+Las Autoridades garantes, en sus respectivos ámbitos de competencia, podrán imponer a la persona servidora pública encargada de cumplir con la resolución, o a las y los miembros de los sindicatos, partidos políticos o a la persona física o moral responsable, las siguientes medidas de apremio para asegurar el cumplimiento de sus determinaciones:
 
-*Nota de Editor: A través de la Sentencia de la Controversia Constitucionalidad número 205/2025, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación, declaró en su resolutivo Tercero la invalidez del artículo 149, primer párrafo en las porciones normativas “partidos políticos” y “ o a las y los miembros de los sindicatos” de la Ley número 250 de Transparencia y Acceso a la Información Pública del Estado de Veracruz de Ignacio de la Llave, publicada en la respectiva Gaceta Oficial el treinta de junio del dos mil veinticinco. La declaratoria de invalidez surtirá sus efectos partir de la notificación de los puntos resolutivos de dicha Sentencia al Poder Legislativo del Estado, la cual tuvo verificativo el día 24 de noviembre de 2026. (Ver las anotaciones contenidas en la parte final de este documento, en la sección de registro de reformas y modificaciones.)*
+Nota de Editor: A través de la Sentencia de la Controversia Constitucionalidad número 205/2025, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación, declaró en su resolutivo Tercero la invalidez del artículo 149, primer párrafo en las porciones normativas “partidos políticos” y “ o a las y los miembros de los sindicatos” de la Ley número 250 de Transparencia y Acceso a la Información Pública del Estado de Veracruz de Ignacio de la Llave, publicada en la respectiva Gaceta Oficial el treinta de junio del dos mil veinticinco. La declaratoria de invalidez surtirá sus efectos partir de la notificación de los puntos resolutivos de dicha Sentencia al Poder Legislativo del Estado, la cual tuvo verificativo el día 24 de noviembre de 2026. (Ver las anotaciones contenidas en la parte final de este documento, en la sección de registro de reformas y modificaciones.)
 
 I. Amonestación pública; o
 
 II. Multa, de ciento cincuenta hasta mil quinientas veces la Unidad de Medida y Actualización vigente al momento en que se cometa el incumplimiento.
+
+*Nota de Editor: A través de la Sentencia de la Controversia Constitucionalidad número 205/2025, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación, declaró en su resolutivo Tercero la invalidez del artículo 149, primer párrafo en las porciones normativas “partidos políticos” y “ o a las y los miembros de los sindicatos” de la Ley número 250 de Transparencia y Acceso a la Información Pública del Estado de Veracruz de Ignacio de la Llave, publicada en la respectiva Gaceta Oficial el treinta de junio del dos mil veinticinco. La declaratoria de invalidez surtirá sus efectos partir de la notificación de los puntos resolutivos de dicha Sentencia al Poder Legislativo del Estado, la cual tuvo verificativo el día 24 de noviembre de 2026. (Ver las anotaciones contenidas en la parte final de este documento, en la sección de registro de reformas y modificaciones.)*
 
 ###### Artículo 150.
 
@@ -2172,11 +2173,13 @@ Para tales efectos, las Autoridades garantes podrán denunciar ante las autorida
 
 *NOTA: EL 13 DE ABRIL DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 205/2025, DECLARÓ LA INVALIDEZ DEL PRIMER PÁRRAFO DE ESTE ARTÍCULO INDICADO CON MAYUSCULAS, LA CUAL SURTIÓ EFECTOS EL 22 DE ABRIL DE 2026, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
 
-ANTE INCUMPLIMIENTOS EN MATERIA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN POR PARTE DE LOS PARTIDOS POLÍTICOS, LAS AUTORIDADES GARANTES DARÁN VISTA, SEGÚN CORRESPONDA, AL ORGANISMO PÚBLICO LOCAL ELECTORAL DE VERACRUZ, O INCLUSIVE AL INSTITUTO NACIONAL ELECTORAL, PARA QUE RESUELVAN LO CONDUCENTE, SIN PERJUICIO DE LAS SANCIONES ESTABLECIDAS PARA LOS PARTIDOS POLÍTICOS EN LAS LEYES APLICABLES.
+Ante incumplimientos en materia de transparencia y acceso a la información por parte de los partidos políticos, las Autoridades garantes darán vista, según corresponda, al Organismo Público Local Electoral de Veracruz, o inclusive al Instituto Nacional Electoral, para que resuelvan lo conducente, sin perjuicio de las sanciones establecidas para los partidos políticos en las leyes aplicables.
+
+En el caso de probables infracciones relacionadas con fideicomisos o fondos públicos, sindicatos o personas físicas o morales que reciban y ejerzan recursos públicos o realicen actos de autoridad, las Autoridades garantes deberán dar vista al órgano interno de control del sujeto obligado relacionado con estos, cuando sean personas servidoras públicas, con el fin de que instrumenten los procedimientos administrativos a que haya lugar.
+
+Nota de Editor: A través de la Sentencia de la Controversia Constitucionalidad número 205/2025, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación, declaró en su resolutivo Tercero la invalidez del artículo 162, párrafo primero y de la porción normativa “sindicatos” del párrafo segundo de la Ley número 250 de Transparencia y Acceso a la Información Pública del Estado de Veracruz de Ignacio de la Llave, publicada en la respectiva Gaceta Oficial el treinta de junio del dos mil veinticinco. La declaratoria de invalidez surtirá sus efectos partir de la notificación de los puntos resolutivos de dicha Sentencia al Poder Legislativo del Estado, la cual tuvo verificativo el día 24 de noviembre de 2026. (Ver las anotaciones contenidas en la parte final de este documento, en la sección de registro de reformas y modificaciones.)
 
 *NOTA: EL 13 DE ABRIL DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 205/2025, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA DEL SEGUNDO PÁRRAFO DE ESTE ARTÍCULO INDICADA CON MAYUSCULAS, LA CUAL SURTIÓ EFECTOS EL 22 DE ABRIL DE 2026, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
-
-En el caso de probables infracciones relacionadas con fideicomisos o fondos públicos, SINDICATOS o personas físicas o morales que reciban y ejerzan recursos públicos o realicen actos de autoridad, las Autoridades garantes deberán dar vista al órgano interno de control del sujeto obligado relacionado con estos, cuando sean personas servidoras públicas, con el fin de que instrumenten los procedimientos administrativos a que haya lugar.
 
 *Nota de Editor: A través de la Sentencia de la Controversia Constitucionalidad número 205/2025, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación, declaró en su resolutivo Tercero la invalidez del artículo 162, párrafo primero y de la porción normativa “sindicatos” del párrafo segundo de la Ley número 250 de Transparencia y Acceso a la Información Pública del Estado de Veracruz de Ignacio de la Llave, publicada en la respectiva Gaceta Oficial el treinta de junio del dos mil veinticinco. La declaratoria de invalidez surtirá sus efectos partir de la notificación de los puntos resolutivos de dicha Sentencia al Poder Legislativo del Estado, la cual tuvo verificativo el día 24 de noviembre de 2026. (Ver las anotaciones contenidas en la parte final de este documento, en la sección de registro de reformas y modificaciones.)*
 
@@ -2228,76 +2231,114 @@ Las personas físicas o morales que reciban y ejerzan recursos públicos o ejerz
 
 ## TRANSITORIOS
 
-**Transitorio PRIMERO.**
+PRIMERO. La presente Ley entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano de Gobierno del Estado.
 
-La presente Ley entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano de Gobierno del Estado.
+SEGUNDO. A la entrada en vigor de la presente Ley se abroga la Ley de Transparencia y Acceso a la Información Pública para el Estado de Veracruz de Ignacio de la Llave, publicada en la Gaceta Oficial, Órgano del Gobierno del Estado el 29 de septiembre de 2016.
 
-**Transitorio SEGUNDO.**
+TERCERO. Las menciones, atribuciones o funciones contenidas en otras leyes, reglamentos y, en general, en cualquier disposición normativa, respecto al Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales se entenderán hechas o conferidas a los entes públicos que adquieren tales atribuciones o funciones, según corresponda.
 
-A la entrada en vigor de la presente Ley se abroga la Ley de Transparencia y Acceso a la Información Pública para el Estado de Veracruz de Ignacio de la Llave, publicada en la Gaceta Oficial, Órgano del Gobierno del Estado el 29 de septiembre de 2016.
-
-**Transitorio TERCERO.**
-
-Las menciones, atribuciones o funciones contenidas en otras leyes, reglamentos y, en general, en cualquier disposición normativa, respecto al Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales se entenderán hechas o conferidas a los entes públicos que adquieren tales atribuciones o funciones, según corresponda.
-
-**Transitorio CUARTO.**
-
-Los procedimientos iniciados con anterioridad a la entrada en vigor de esta Ley ante el Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales, en materia de acceso a la información pública, se sustanciarán ante la Contraloría General del Estado de Veracruz de Ignacio de la Llave conforme a las disposiciones aplicables vigentes al momento de su inicio.
+CUARTO. Los procedimientos iniciados con anterioridad a la entrada en vigor de esta Ley ante el Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales, en materia de acceso a la información pública, se sustanciarán ante la Contraloría General del Estado de Veracruz de Ignacio de la Llave conforme a las disposiciones aplicables vigentes al momento de su inicio.
 
 La defensa legal ante autoridades administrativas, jurisdiccionales o judiciales de los actos administrativos y jurídicos emitidos por el Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales, así como el seguimiento de los que se encuentren en trámite, incluso los procedimientos penales y laborales, se llevarán a cabo por la Contraloría General del Estado de Veracruz de Ignacio de la Llave.
 
 La Contraloría General del Estado podrá remitir a la Autoridad garante competente aquellos asuntos que se mencionan en los párrafos anteriores que le corresponda conforme al ámbito de sus atribuciones para su atención.
 
-**Transitorio QUINTO.**
+QUINTO. Los municipios deberán cumplir con las obligaciones a su cargo en materia de transparencia y acceso a la información, en los términos previstos por el artículo Décimo Primero Transitorio de la Ley General de Transparencia y Acceso a la Información Pública.
 
-Los municipios deberán cumplir con las obligaciones a su cargo en materia de transparencia y acceso a la información, en los términos previstos por el artículo Décimo Primero Transitorio de la Ley General de Transparencia y Acceso a la Información Pública.
+SEXTO. La persona titular del Poder Ejecutivo del Estado deberá realizar las adecuaciones correspondientes a los reglamentos y demás disposiciones aplicables, dentro de los noventa días naturales siguientes a la entrada en vigor de la presente Ley, a fin de armonizarlos a lo previsto en la misma.
 
-**Transitorio SEXTO.**
-
-La persona titular del Poder Ejecutivo del Estado deberá realizar las adecuaciones correspondientes a los reglamentos y demás disposiciones aplicables, dentro de los noventa días naturales siguientes a la entrada en vigor de la presente Ley, a fin de armonizarlos a lo previsto en la misma.
-
-**Transitorio SÉPTIMO.**
-
-Los expedientes y archivos que a la entrada en vigor de la presente Ley estén a cargo del Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales para el ejercicio de sus facultades sustantivas, competencias o funciones, de conformidad con la Ley General de Archivos y demás disposiciones jurídicas aplicables, serán transferidos a la Contraloría General del Estado dentro de los veinte días hábiles siguientes a la entrada en vigor de esta Ley.
+SÉPTIMO. Los expedientes y archivos que a la entrada en vigor de la presente Ley estén a cargo del Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales para el ejercicio de sus facultades sustantivas, competencias o funciones, de conformidad con la Ley General de Archivos y demás disposiciones jurídicas aplicables, serán transferidos a la Contraloría General del Estado dentro de los veinte días hábiles siguientes a la entrada en vigor de esta Ley.
 
 La Contraloría General del Estado, dentro de los treinta días naturales siguientes contados a partir de que se reciban los expedientes y archivos que se mencionan en el párrafo anterior, podrá transferirlos a la autoridad correspondiente.
 
-**Transitorio OCTAVO.**
+OCTAVO. El Órgano Interno de Control del Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales queda extinto y sus asuntos y procedimientos que a la entrada en vigor de la presente Ley estén a su cargo, así como los expedientes y archivos, serán transferidos a la Contraloría General del Estado de Veracruz dentro de los veinte días hábiles siguientes a su entrada en vigor, y serán tramitados y resueltos por dicho órgano conforme a las disposiciones jurídicas vigentes al momento de su inicio.
 
-El Órgano Interno de Control del Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales queda extinto y sus asuntos y procedimientos que a la entrada en vigor de la presente Ley estén a su cargo, así como los expedientes y archivos, serán transferidos a la Contraloría General del Estado de Veracruz dentro de los veinte días hábiles siguientes a su entrada en vigor, y serán tramitados y resueltos por dicho órgano conforme a las disposiciones jurídicas vigentes al momento de su inicio.
+NOVENO. El Comité del Subsistema de Transparencia deberá instalarse a más tardar en sesenta días naturales a partir de la entrada en vigor de la presente Ley, previa convocatoria que al efecto emita la Contraloría General del Estado.
 
-**Transitorio NOVENO.**
-
-El Comité del Subsistema de Transparencia deberá instalarse a más tardar en sesenta días naturales a partir de la entrada en vigor de la presente Ley, previa convocatoria que al efecto emita la Contraloría General del Estado.
-
-**Transitorio DÉCIMO.**
-
-El Poder Judicial del Estado, el Poder Legislativo de la entidad, los Organismos Constitucionales Autónomos y el Organismo Público Local Electoral, en un plazo máximo de treinta días naturales contados a partir de la entrada en vigor de esta Ley, deberán realizar las adecuaciones necesarias a su normativa interna para dar cumplimiento a lo dispuesto en este instrumento.
+DÉCIMO. El Poder Judicial del Estado, el Poder Legislativo de la entidad, los Organismos Constitucionales Autónomos y el Organismo Público Local Electoral, en un plazo máximo de treinta días naturales contados a partir de la entrada en vigor de esta Ley, deberán realizar las adecuaciones necesarias a su normativa interna para dar cumplimiento a lo dispuesto en este instrumento.
 
 Para efectos de lo previsto en este transitorio, se suspenden por un plazo de noventa días naturales contados a partir de la entrada en vigor de este Decreto todos y cada uno de los trámites, procedimientos y demás medios de impugnación, establecidos en este instrumento y demás normativa aplicable, con excepción de la recepción y atención de las solicitudes de información que se tramitan a través de la Plataforma Nacional de Transparencia por las autoridades que se mencionan en el párrafo anterior.
 
-**Transitorio DÉCIMO PRIMERO.**
-
-Con la entrada en vigor de la presente Ley, se crea la Comisión de Transición en materia de Transparencia del Estado de Veracruz de Ignacio de la Llave, integrada por la persona titular de la Secretaría Ejecutiva del Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales que se encuentren en funciones previo a la entrada en vigor de este ordenamiento y las personas titulares de la Secretaría de Finanzas y Planeación y la Contraloría General del Estado ambas del Estado de Veracruz de Ignacio de la Llave y será presidida por la persona titular de esta última dependencia.
+DÉCIMO PRIMERO. Con la entrada en vigor de la presente Ley, se crea la Comisión de Transición en materia de Transparencia del Estado de Veracruz de Ignacio de la Llave, integrada por la persona titular de la Secretaría Ejecutiva del Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales que se encuentren en funciones previo a la entrada en vigor de este ordenamiento y las personas titulares de la Secretaría de Finanzas y Planeación y la Contraloría General del Estado ambas del Estado de Veracruz de Ignacio de la Llave y será presidida por la persona titular de esta última dependencia.
 
 La Comisión de Transición en materia de Transparencia del Estado acordará y coordinará las acciones encaminadas a realizar una transición ordenada de las facultades, obligaciones, presupuestos, recursos materiales, tecnológicos, financieros, archivos y capital humano que se realicen con motivo de lo dispuesto en esta Ley.
 
 La Comisión de Transición estará vigente por un periodo máximo de 30 días naturales, en el que sus integrantes participarán con las diversas autoridades competentes para recibir los asuntos que se señalan en los transitorios antes citados y realizar las demás acciones que se consideren necesarias para dichos efectos.
 
-**Transitorio DÉCIMO SEGUNDO.**
-
-Se derogan todas las disposiciones que se opongan a la presente Ley.
+DÉCIMO SEGUNDO. Se derogan todas las disposiciones que se opongan a la presente Ley.
 
 DADA EN EL SALÓN DE SESIONES DE LA LXVII LEGISLATURA DEL HONORABLE CONGRESO DEL ESTADO, EN LA CIUDAD DE XALAPA-ENRÍQUEZ, VERACRUZ DE IGNACIO DE LA LLAVE, A LOS VEINTISÉIS DÍAS DEL MES DE JUNIO DEL AÑO DOS MIL VEINTICINCO.
 
-TANYA CAROLA VIVEROS CHÁZARO
+TANYA CAROLA VIVEROS CHÁZARO DIPUTADA PRESIDENTA RÚBRICA
 
-DIPUTADA PRESIDENTA
+FELIPE PINEDA BARRADAS DIPUTADO SECRETARIO RÚBRICA
 
-RÚBRICA.
+folio 0986
 
-FELIPE PINEDA BARRADAS
+NOTA DEL EDITOR:
 
-DIPUTADO SECRETARIO
+A CONTINUACIÓN SE CITAN EN ORDEN CRONOLÓGICO LOS DIVERSOS DECRETOS DE REFORMAS A LA LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE; PRESENTADOS EN FICHAS DONDE SE INDICA EL NÚMERO DE DECRETO, LA FECHA DE SU PUBLICACIÓN EN LA GACETA OFICIAL, EL SENTIDO DEL DECRETO, LOS ARTÍCULOS TRANSITORIOS DEL MISMO, NOTAS (CUANDO ASÍ PROCEDA) Y EL LINK A LA VERSIÓN ELECTRÓNICA DE LA GACETA OFICIAL DEL ESTADO EN LA CUAL SE PUBLICÓ EL DECRETO CORRESPONDIENTE.
 
-RÚBRICA.
+EN TÉRMINOS DE LO DISPUESTO POR LOS ARTÍCULOS 2 Y 6 DE LA LEY DE LA GACETA OFICIAL DEL GOBIERNO DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE Y 2º DEL CÓDIGO CIVIL DEL ESTADO DE VERACRUZ, LA VERSIÓN DE LA LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE NO REPRESENTA UNA VERSIÓN OFICIAL CON VALIDEZ, CONTENIDO, NI EFECTOS JURÍDICOS, YA QUE LA ÚNICA VERSIÓN VÁLIDA PARA ESOS EFECTOS DE DERECHO, ES LA VERSIÓN DE DICHA NORMA Y SUS DECRETOS DE MODIFICACIÓN PUBLICADOS EN LA GACETA OFICIAL DEL ESTADO.
+
+Cabe señalar que la enumeración de la reforma que se presenta en la columna izquierda de cada ficha, solo tiene efectos didácticos para una mejor apreciación del número de modificaciones a la normativa.
+
+LEY 250 G.O. 30 DE JUNIO DE 2025
+
+DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE
+
+**TRANSITORIOS**
+
+PRIMERO. La presente Ley entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano de Gobierno del Estado.
+
+SEGUNDO. A la entrada en vigor de la presente Ley se abroga la Ley de Transparencia y Acceso a la Información Pública para el Estado de Veracruz de Ignacio de la Llave, publicada en la Gaceta Oficial, Órgano del Gobierno del Estado el 29 de septiembre de 2016.
+
+TERCERO. Las menciones, atribuciones o funciones contenidas en otras leyes, reglamentos y, en general, en cualquier disposición normativa, respecto al Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales se entenderán hechas o conferidas a los entes públicos que adquieren tales atribuciones o funciones, según corresponda.
+
+CUARTO. Los procedimientos iniciados con anterioridad a la entrada en vigor de esta Ley ante el Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales, en materia de acceso a la información pública, se sustanciarán ante la Contraloría General del Estado de Veracruz de Ignacio de la Llave conforme a las disposiciones aplicables vigentes al momento de su inicio.
+
+La defensa legal ante autoridades administrativas, jurisdiccionales o judiciales de los actos administrativos y jurídicos emitidos por el Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales, así como el seguimiento de los que se encuentren en trámite, incluso los procedimientos penales y laborales, se llevarán a cabo por la Contraloría General del Estado de Veracruz de Ignacio de la Llave.
+
+La Contraloría General del Estado podrá remitir a la Autoridad garante competente aquellos asuntos que se mencionan en los párrafos anteriores que le corresponda conforme al ámbito de sus atribuciones para su atención.
+
+QUINTO. Los municipios deberán cumplir con las obligaciones a su cargo en materia de transparencia y acceso a la información, en los términos previstos por el artículo Décimo Primero Transitorio de la Ley General de Transparencia y Acceso a la Información Pública.
+
+SEXTO. La persona titular del Poder Ejecutivo del Estado deberá realizar las adecuaciones correspondientes a los reglamentos y demás disposiciones aplicables, dentro de los noventa días naturales siguientes a la entrada en vigor de la presente Ley, a fin de armonizarlos a lo previsto en la misma.
+
+SÉPTIMO. Los expedientes y archivos que a la entrada en vigor de la presente Ley estén a cargo del Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales para el ejercicio de sus facultades sustantivas, competencias o funciones, de conformidad con la Ley General de Archivos y demás disposiciones jurídicas aplicables, serán transferidos a la Contraloría General del Estado dentro de los veinte días hábiles siguientes a la entrada en vigor de esta Ley.
+
+La Contraloría General del Estado, dentro de los treinta días naturales siguientes contados a partir de que se reciban los expedientes y archivos que se mencionan en el párrafo anterior, podrá transferirlos a la autoridad correspondiente.
+
+OCTAVO. El Órgano Interno de Control del Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales queda extinto y sus asuntos y procedimientos que a la entrada en vigor de la presente Ley estén a su cargo, así como los expedientes y archivos, serán transferidos a la Contraloría General del Estado de Veracruz dentro de los veinte días hábiles siguientes a su entrada en vigor, y serán tramitados y resueltos por dicho órgano conforme a las disposiciones jurídicas vigentes al momento de su inicio.
+
+NOVENO. El Comité del Subsistema de Transparencia deberá instalarse a más tardar en sesenta días naturales a partir de la entrada en vigor de la presente Ley, previa convocatoria que al efecto emita la Contraloría General del Estado.
+
+DÉCIMO. El Poder Judicial del Estado, el Poder Legislativo de la entidad, los Organismos Constitucionales Autónomos y el Organismo Público Local Electoral, en un plazo máximo de treinta días naturales contados a partir de la entrada en vigor de esta Ley, deberán realizar las adecuaciones necesarias a su normativa interna para dar cumplimiento a lo dispuesto en este instrumento.
+
+Para efectos de lo previsto en este transitorio, se suspenden por un plazo de noventa días naturales contados a partir de la entrada en vigor de este Decreto todos y cada uno de los trámites, procedimientos y demás medios de impugnación, establecidos en este instrumento y demás normativa aplicable, con excepción de la recepción y atención de las solicitudes de información que se tramitan a través de la Plataforma Nacional de Transparencia por las autoridades que se mencionan en el párrafo anterior.
+
+DÉCIMO PRIMERO. Con la entrada en vigor de la presente Ley, se crea la Comisión de Transición en materia de Transparencia del Estado de Veracruz de Ignacio de la Llave, integrada por la persona titular de la Secretaría Ejecutiva del Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales que se encuentren en funciones previo a la entrada en vigor de este ordenamiento y las personas titulares de la Secretaría de Finanzas y Planeación y la Contraloría General del Estado ambas del Estado de Veracruz de Ignacio de la Llave y será presidida por la persona titular de esta última dependencia.
+
+La Comisión de Transición en materia de Transparencia del Estado acordará y coordinará las acciones encaminadas a realizar una transición ordenada de las facultades, obligaciones, presupuestos, recursos materiales, tecnológicos, financieros, archivos y capital humano que se realicen con motivo de lo dispuesto en esta Ley.
+
+La Comisión de Transición estará vigente por un periodo máximo de 30 días naturales, en el que sus integrantes participarán con las diversas autoridades competentes para recibir los asuntos que se señalan en los transitorios antes citados y realizar las demás acciones que se consideren necesarias para dichos efectos.
+
+DÉCIMO SEGUNDO. Se derogan todas las disposiciones que se opongan a la presente Ley.
+
+Nota de Editor:
+
+En sesión de trece de abril de dos mil veintiséis, el Pleno de la Suprema Corte de Justicia de la Nación declaró la invalidez de diversas disposiciones de la Ley Número 250 de Transparencia y Acceso a la Información Pública del Estado de Veracruz de Ignacio de la Llave, notificando el día 24 de noviembre de 2026 los resolutivos siguientes:
+
+“PRIMERO. Es procedente y parcialmente fundada la presente controversia constitucional.
+
+SEGUNDO. Se reconoce la validez del artículo séptimo transitorio de la Ley número 250 de Transparencia y Acceso a la Información Pública del Estado de Veracruz de Ignacio de la Llave, publicada en la Gaceta Oficial de dicha entidad el treinta de junio del dos mil veinticinco.
+
+TERCERO. Se declara la invalidez de los artículos 2, fracción I, en las porciones normativas “partidos políticos” y “o sindicato”; 3, fracción XIX, en las porciones normativas “partidos políticos” y “o sindicatos”, 61, 149, primer párrafo, en las porciones normativas “partidos políticos” y “o a las y los miembros de los sindicatos”; y 162, párrafo primero y de la porción normativa “sindicatos” del párrafo segundo, todos de la Ley número 250 de Transparencia y Acceso a la Información Pública del Estado de Veracruz de Ignacio de la Llave, publicada en la respectiva Gaceta Oficial el treinta de junio del dos mil veinticinco.
+
+CUARTO. Se declara la invalidez por extensión de las porciones normativas “y sindicatos de cualquiera de éstos” y “organizaciones políticas” del párrafo octavo del artículo 6 de la Constitución Política del Estado Libre y Soberano de Veracruz de Ignacio de la Llave, así como de los artículos 6, en las porciones normativas “partidos políticos” y “o sindicato”, 58, todos de la Ley número 250 de Transparencia y Acceso a la Información Pública del Estado de Veracruz de Ignacio de la Llave y 2, fracción IV, en su porción normativa “partidos políticos”, y 3, fracción XXVII, en su porción normativa “partidos políticos”, de la Ley Número 251 de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Veracruz de Ignacio de la Llave, publicadas en la Gaceta Oficial de dicha entidad el treinta de junio del dos mil veinticinco.
+
+QUINTO. La declaratoria de invalidez surtirá efectos a partir de la notificación de los puntos resolutivos de esta sentencia al Congreso del Estado de Veracruz de Ignacio de la Llave.
+
+SEXTO. Publíquese esta resolución en el Diario Oficial de la Federación, en la Gaceta Oficial del Estado de Veracruz de Ignacio de la Llave, así como en el Semanario Judicial de la Federación y su Gaceta.”
+
+https://www2.scjn.gob.mx/ConsultasTematica/detalle/355091

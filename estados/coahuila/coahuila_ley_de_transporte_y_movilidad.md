@@ -7,11 +7,11 @@ jurisdiction: Coahuila
 published: '2017-11-10'
 last_reform: '2025-05-20'
 articles: 382
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=127505&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://congresocoahuila.gob.mx/transparencia/03/Leyes_Coahuila/coa259.docx
+publisher: H. Congreso del Estado de Coahuila de Zaragoza
+captured: '2026-12-23'
 audit: atrasado
-audit_date: '2026-12-22'
+audit_date: '2026-12-23'
 pending_reforms:
 - published: '2026-12-04'
   gazette: Periódico Oficial del Estado de Coahuila
@@ -23,9 +23,9 @@ pending_reforms:
 
 # Ley de Transporte y Movilidad Sustentable para el Estado de Coahuila de Zaragoza
 
-### Título PRIMERO · DISPOSICIONES GENERALES
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-#### Capítulo I · GENERALIDADES
+#### CAPÍTULO I · GENERALIDADES
 
 ###### Artículo 1.
 
@@ -73,7 +73,7 @@ XII. Consejo: Consejo de Transporte y Movilidad Sustentable del Estado de Coahui
 
 XIII. Contingente o Pelotón Ciclista: Ciclistas pertenecientes a grupos organizados, colectivos, asociaciones civiles, empresas o particulares y, en su caso, acompañantes de ruta, que transitan juntos muy cerca unos de otros de forma ordenada hacia una misma dirección con unidad de propósito, con fines de recreación, deporte o esparcimiento.
 
-XIV. Empresas de redes de transporte: Aquellas sociedades mercantiles constituidas conforme a las leyes mexicanas que intermedian el acuerdo entre usuarios y conductores prestadores del servicio de transporte entre particulares a través de aplicaciones móviles.
+XIV Empresas de redes de transporte: Aquellas sociedades mercantiles constituidas conforme a las leyes mexicanas que intermedian el acuerdo entre usuarios y conductores prestadores del servicio de transporte entre particulares a través de aplicaciones móviles.
 
 a. También podrán ser consideradas como Empresas de Redes de Transporte aquellas sociedades que, por virtud de acuerdos comerciales vigentes, promuevan el uso de tecnologías o aplicaciones tecnológicas, propias o de terceros que permitan mediar el acuerdo entre usuarios y conductores prestadores de servicios de transporte entre particulares.
 
@@ -101,7 +101,7 @@ XXIII. Paraderos: Espacio de la vía pública delimitado y señalizado que funge
 
 XXIV. Parque vehicular: Conjunto de unidades vehiculares destinados a la prestación de servicios de transporte;
 
-XXV. Peatón: Persona que transita por la vialidad a pie o que utiliza de (sic) ayudas técnicas por su condición de movilidad limitada, así como en patines, patineta u otros vehículos recreativos;
+XXV. Peatón: Persona que transita por la vialidad a pie o que utiliza de ayudas técnicas por su condición de movilidad limitada, así como en patines, patineta u otros vehículos recreativos;
 
 XXVI. Permisionario: Persona física o moral que al amparo de un permiso otorgado por la Secretaría, realiza la prestación del servicio público, privado, mercantil o particular de transporte de pasajeros o de carga, sujetándose a las disposiciones de la presente Ley;
 
@@ -125,17 +125,17 @@ XXXIV. Tarifa: La contraprestación que pagan los usuarios en efectivo, o a trav
 
 XXXV. Unidad: Todo vehículo autorizado para prestar el servicio de transporte en los términos de esta Ley;
 
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2018*
+*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2018*
 
 Por Año o fecha de fabricación se entenderá el modelo del vehículo señalado en la factura de compra del mismo;
 
-XXXVI. Usuario: Persona que utiliza el servicio público de transporte en cualquiera de sus modalidades, así como del equipamiento auxiliar y de las vialidades;
+XXXVI. Usuario: Persona que utiliza el servicio público de transporte en cualquiera de sus modalidades, así como del equipamiento auxiliar y de las vialidades;
 
 XXXVII. Vehículo: Todo medio automotor que se usa para transportar personas o bienes;
 
 XXXVIII. Vialidad: Conjunto integrado de vías de uso común que conforman la traza urbana de una ciudad o centro de población, cuya función es facilitar el tránsito eficiente y seguro de personas y vehículos;
 
-XXXIX. Vía pública: Acera, avenida, boulevard, calle, callejón, calzada, caminos, carreteras, carril confinado, ciclovía, circuito, corredor, corredor de transporte masivo, paseo, periférico, viaducto en la que circulen personas, semovientes, vehículos y bicicletas.
+XXXIX Vía pública: Acera, avenida, boulevard, calle, callejón, calzada, caminos, carreteras, carril confinado, ciclovía, circuito, corredor, corredor de transporte masivo, paseo, periférico, viaducto en la que circulen personas, semovientes, vehículos y bicicletas.
 
 *ADICIONADA, P.O. 22 DE OCTUBRE DE 2019*
 
@@ -205,7 +205,7 @@ VI. Usuarios de transporte particular automotor.
 
 Las autoridades en materia de movilidad deben contemplar lo dispuesto en este artículo como referencia en la elaboración de políticas públicas y programas, procurando en todo momento su cumplimiento y protección.
 
-#### Capítulo II · DE LAS AUTORIDADES COMPETENTES
+#### CAPÍTULO II · DE LAS AUTORIDADES COMPETENTES
 
 ###### Artículo 8.
 
@@ -267,7 +267,7 @@ VII. En coordinación con la entidad federativa colindante que corresponda, en r
 
 VIII. Instrumentar en coordinación con otras dependencias, programas y campañas permanentes de educación vial y cortesía urbana, encaminados a mejorar las condiciones bajo las cuales se presta el servicio de transporte en el Estado, así como la prevención de accidentes a través de la formación de una conciencia social de los problemas viales y una cultura urbana en la población;
 
-*REFORMADA, P.O. 21 DE DICIEMBRE DE 2018*
+*REFORMADA, P.O. 21 DE DICIEMBRE DE 2018) (REFORMADA, P.O. 26 DE DICIEMBRE DE 2017*
 
 IX. En coordinación con la Secretaría de Medio Ambiente; en el ámbito de sus respectivas atribuciones, promover, impulsar, y fomentar el uso de vehículos limpios, no motorizados y eficientes, sistemas con tecnologías sustentables, así como el uso de otros medios de transporte amigables con el medio ambiente, utilizando los avances científicos y tecnológicos;
 
@@ -335,9 +335,11 @@ XXI. Hacer cumplir las decisiones y resoluciones que conforme a esta Ley se emit
 
 XXII. Las demás que le confieran esta Ley y sus normas reglamentarias.
 
-#### Capítulo III · DE LOS INSTRUMENTOS DE PLANEACIÓN DE TRANSPORTE Y MOVILIDAD SUSTENTABLE
+#### CAPÍTULO III · DE LOS INSTRUMENTOS DE PLANEACIÓN DE TRANSPORTE Y MOVILIDAD SUSTENTABLE
 
-##### Sección I · DEL PROGRAMA DE TRANSPORTE Y MOVILIDAD SUSTENTABLE
+##### SECCIÓN I · DEL PROGRAMA DE TRANSPORTE Y MOVILIDAD SUSTENTABLE
+
+*REFORMADA SU DENOMINACIÓN, P.O. 31 DE DICIEMBRE DE 2019*
 
 ###### Artículo 13.
 
@@ -381,7 +383,7 @@ VII. Las organizaciones ciudadanas debidamente constituidas, cuyo objeto primord
 
 El Programa de Transporte y Movilidad Sustentable deberá elaborarse en total armonía y concordancia con el Plan Estatal de Desarrollo.
 
-##### Sección II · DE LOS PROGRAMAS MUNICIPALES DE TRANSPORTE Y MOVILIDAD SUSTENTABLE
+##### SECCIÓN II · DE LOS PROGRAMAS MUNICIPALES DE TRANSPORTE Y MOVILIDAD SUSTENTABLE
 
 ###### Artículo 18.
 
@@ -407,9 +409,9 @@ VIII. La información necesaria para que la ciudadanía pueda identificar con fa
 
 Los programas municipales de transporte y movilidad sustentable, una vez publicados, no podrán ser modificados a menos que se trate de situaciones extraordinarias, para lo cual, la autoridad responsable deberá acreditar de forma pública y precisa las causas, y dar a conocer la modificación a la ciudadanía.
 
-### Título SEGUNDO · DEL SERVICIO DE TRANSPORTE
+### TÍTULO SEGUNDO · DEL SERVICIO DE TRANSPORTE
 
-#### Capítulo I · DE LA CLASIFICACIÓN DEL TRANSPORTE
+#### CAPÍTULO I · DE LA CLASIFICACIÓN DEL TRANSPORTE
 
 ###### Artículo 20.
 
@@ -495,7 +497,7 @@ VII. Transporte de agua potable: el que comprende el transporte y distribución 
 
 Los servicios de transporte de pasajeros y de carga a que se refiere el presente capítulo, buscarán su integración y desarrollo en un sistema integrado de transporte, sujetando su operación a las disposiciones contenidas en el presente ordenamiento legal y las demás disposiciones aplicables.
 
-#### Capítulo II · DEL SERVICIO DE TRANSPORTE MASIVO DE PASAJEROS
+#### CAPÍTULO II · DEL SERVICIO DE TRANSPORTE MASIVO DE PASAJEROS
 
 ###### Artículo 24.
 
@@ -519,7 +521,7 @@ IV. Organismo Regulador: El Organismo de la Administración Pública Estatal, qu
 
 V. Ruta Alimentadora: Ruta proveniente de la periferia de un centro poblacional, así como de las zonas aledañas o de influencia de una ruta troncal, encargadas de captar y distribuir la demanda de usuarios hasta las terminales de transferencia, la cual está integrada operativa y tarifariamente y que se sirve de autobuses convencionales o de cualquier otra clase de vehículos de transporte público autorizado para su operación;
 
-VI. Ruta Integrada: Ruta que utiliza una parte del corredor troncal y circula entre colonias por vías primarias o secundarias sin adecuación física, con vehículos grandes o convencionales y que cuentan con dispositivos de validación de pago electrónico a bordo;
+VI. Ruta Integrada. Ruta que utiliza una parte del corredor troncal y circula entre colonias por vías primarias o secundarias sin adecuación física, con vehículos grandes o convencionales y que cuentan con dispositivos de validación de pago electrónico a bordo;
 
 VII. Ruta Troncal: Se refiere a aquel Servicio Público de Transporte Masivo que es prestado de manera exclusiva en una vialidad con carriles reservados o confinados para el transporte público, total o parcialmente confinados, capaz de transportar a más de 90 personas a la vez y con tecnologías para su control y operación;
 
@@ -529,7 +531,7 @@ IX. Sistema de Despacho: se refiere al sistema que controla las frecuencias de p
 
 X. Sistema de Recaudo: Conjunto de bienes tangibles e intangibles incluyendo los mecanismos, procesos y procedimientos que permiten la identificación, captura, almacenamiento, comunicación, procesamiento y generación de informes de operación relativos al Servicio Público de Transporte Masivo; así como distribuir y vender la Tarjeta Multimodal, y recolectar el dinero por la tarifa que los usuarios pagan;
 
-XI. Sistema Integrado de Transporte Público Masivo o SIT: Se refiere en su conjunto a todos y cada uno de los servicios que se prestan en los Corredores de Transporte Masivo, que están articulados de manera física, operacional, informativa, de imagen y que tienen un mismo medio de pago;
+XI. Sistema Integrado de Transporte Público Masivo o SIT; Se refiere en su conjunto a todos y cada uno de los servicios que se prestan en los Corredores de Transporte Masivo, que están articulados de manera física, operacional, informativa, de imagen y que tienen un mismo medio de pago;
 
 XII. Terminal de Transporte Masivo: Lugar en el que por disposición de la autoridad competente deben concentrarse las unidades de servicio de transporte para efectuar el ascenso y descenso de pasajeros al inicio o cierre del circuito, así como en su caso, el resguardo de las unidades, talleres y estaciones de combustible.
 
@@ -617,7 +619,7 @@ Las concesiones y contratos que se otorguen para el Servicio Público de Transpo
 
 Al término de la concesión o del contrato, los bienes objeto de la concesión o contrato, pasarán al dominio del Estado sin costo alguno y libres de todo gravamen.
 
-##### Sección I · DE LAS CONCESIONES Y CONTRATOS DEL TRASPORTE PÚBLICO MASIVO DE PASAJEROS
+##### SECCIÓN I · DE LAS CONCESIONES Y CONTRATOS DEL TRASPORTE PÚBLICO MASIVO DE PASAJEROS
 
 ###### Artículo 32.
 
@@ -641,7 +643,7 @@ Las concesiones para la prestación y operación del Servicio Público de Transp
 
 Las concesiones para la prestación y operación del Servicio Público de Transporte Masivo de Pasajeros sólo podrán ser otorgadas por parte del Organismo Regulador mediante acuerdo que emita esté último, a personas morales, constituidas bajo las leyes mexicanas, en sociedades mercantiles integradas por mexicanos con cláusula de exclusión de extranjeros, debiendo conservar durante la vigencia de la concesión, el tipo de sociedad, objeto social, personalidad jurídica y razón social con la que obtuvo la concesión.
 
-Las sociedades mercantiles solamente podrán constituirse, una vez que el proyecto de acta constitutiva sea aprobada (sic) por parte de la Secretaría a través del Organismo Regulador, en donde su objeto social se centre en la prestación de los servicios de transporte público de pasajeros.
+Las sociedades mercantiles solamente podrán constituirse, una vez que el proyecto de acta constitutiva sea aprobada por parte de la Secretaría a través del Organismo Regulador, en donde su objeto social se centre en la prestación de los servicios de transporte público de pasajeros.
 
 La concesión otorgada incluirá el número de unidades para que la prestación del servicio concesionado se preste de manera adecuada.
 
@@ -739,7 +741,7 @@ En las concesiones para prestar y operar el Servicio Público de Transporte Masi
 
 El Servicio Público de Transporte Masivo de Pasajeros se prestará en autobuses y vehículos que cumplan con las especificaciones y condiciones que se establezcan en la concesión respectiva y las unidades no podrán tener más de 10 años de antigüedad, a partir de su fecha de fabricación.
 
-##### Sección II · DE LAS CONCESIONES Y/O CONTRATOS PARA LA INFRAESTRUCTURA DEL SERVICIO PÚBLICO DE TRANSPORTE MASIVO DE PASAJEROS
+##### SECCIÓN II · DE LAS CONCESIONES Y/O CONTRATOS PARA LA INFRAESTRUCTURA DEL SERVICIO PÚBLICO DE TRANSPORTE MASIVO DE PASAJEROS
 
 ###### Artículo 42.
 
@@ -757,7 +759,7 @@ A. Licitación Pública:
 
 I. La Secretaría a través del Organismo Regulador expedirá la convocatoria pública para que, en un plazo razonable, se presenten proposiciones en sobre cerrado, que será abierto en día prefijado y en presencia de los interesados;
 
-II. La convocatoria se publicará simultáneamente en el Periódico Oficial del Gobierno (sic) Estado y en un periódico de amplia circulación nacional;
+II. La convocatoria se publicará simultáneamente en el Periódico Oficial del Gobierno Estado y en un periódico de amplia circulación nacional;
 
 III. Las bases de la licitación incluirán como mínimo las características técnicas del proyecto del Corredor, así como los servicios solicitados, los plazos del procedimiento de concurso, los requisitos de calidad de la construcción y operación de los servicios y/o equipos; así como los criterios para su otorgamiento.
 
@@ -813,7 +815,7 @@ XI. Contraprestación o forma de pago al concesionario o contratista;
 
 XII. Seguros.
 
-##### Sección III · DE LA TERMINACIÓN, REVOCACIÓN Y RESCATE DE LAS CONCESIONES Y/O CONTRATOS PARA EL SERVICIO PÚBLICO DE TRANSPORTE MASIVO
+##### SECCIÓN III · DE LA TERMINACIÓN, REVOCACIÓN Y RESCATE DE LAS CONCESIONES Y/O CONTRATOS PARA EL SERVICIO PÚBLICO DE TRANSPORTE MASIVO
 
 ###### Artículo 46.
 
@@ -871,7 +873,7 @@ V. Las demás que se establezcan en los respectivos contratos, leyes, reglamento
 
 Los efectos de la terminación anticipada de los contratos y de la revocación de las concesiones se determinarán en cada uno de estos. En caso de que se rescinda el contrato o se revoque la concesión, por causas no imputables al contratista o al concesionario, se procederá al reembolso del monto de las inversiones que demuestre haber realizado durante el periodo de inversión, siempre que éstos sean razonables, estén debidamente comprobados y los mismos se relacionen directamente con el objeto de la concesión o contrato.
 
-##### Sección IV · DEL SERVICIO DE TRANSPORTE METROPOLITANO DE PASAJEROS
+##### SECCIÓN IV · DEL SERVICIO DE TRANSPORTE METROPOLITANO DE PASAJEROS
 
 ###### Artículo 50.
 
@@ -881,7 +883,7 @@ El servicio de transporte metropolitano es el que se presta en las zonas metropo
 
 Los municipios que conforman las zonas metropolitanas del Estado y éste, en coordinación con las entidades federativas colindantes, pondrán especial atención en el control, ubicación, mantenimiento y preservación de los corredores viales metropolitanos, para implementar los proyectos de vialidad necesarios, conforme a los estudios técnicos correspondientes, las reglas de operación y los convenios celebrados para tal efecto.
 
-#### Capítulo III · DEL SERVICIO DE TRANSPORTE COLECTIVO DE PASAJEROS
+#### CAPÍTULO III · DEL SERVICIO DE TRANSPORTE COLECTIVO DE PASAJEROS
 
 ###### Artículo 52.
 
@@ -919,7 +921,7 @@ El servicio público de transporte colectivo podrá prestarse con vehículos que
 
 Queda prohibido convertir o adaptar vehículos de carga para la prestación de este tipo de servicio, así como utilizar vehículos con menos de veintidós asientos o longitud menor a seis metros, salvo en los casos en los que la autoridad competente emita un dictamen basándose en lo previsto en esta Ley y en las disposiciones reglamentarias que de la misma emanen, en el que justifiquen la necesidad de modificación conforme a la demanda de usuarios y condición geográfica que dificulte la prestación del servicio con vehículos de mayor dimensión y capacidad.
 
-##### Sección I · DEL SERVICIO DE TRANSPORTE COLECTIVO URBANO DE PASAJEROS
+##### SECCIÓN I · DEL SERVICIO DE TRANSPORTE COLECTIVO URBANO DE PASAJEROS
 
 ###### Artículo 55.
 
@@ -929,7 +931,7 @@ El servicio de transporte colectivo urbano de pasajeros, es aquel que se presta 
 
 Para la protección y resguardo de los usuarios se construirán bahías para el ascenso y descenso de pasajeros, así como paraderos cuya instalación y explotación podrá concesionarse a particulares.
 
-##### Sección II · DEL SERVICIO DE TRANSPORTE COLECTIVO SUBURBANO DE PASAJEROS
+##### SECCIÓN II · DEL SERVICIO DE TRANSPORTE COLECTIVO SUBURBANO DE PASAJEROS
 
 ###### Artículo 57.
 
@@ -947,7 +949,7 @@ El servicio de transporte colectivo suburbano de pasajeros, se prestará en veh�
 
 La tarifa de este tipo de servicio será fijada en los términos de la presente Ley, considerando además que el costo de cada viaje sea de manera proporcional a la distancia y tipo del camino recorrido, así como la utilización, en su caso, de la incorporación del usuario al sistema de rutas integradas.
 
-##### Sección III · DEL SERVICIO DE TRANSPORTE COLECTIVO INTERMUNICIPAL DE PASAJEROS
+##### SECCIÓN III · DEL SERVICIO DE TRANSPORTE COLECTIVO INTERMUNICIPAL DE PASAJEROS
 
 ###### Artículo 60.
 
@@ -967,7 +969,7 @@ Los vehículos del servicio de transporte colectivo intermunicipal de pasajeros 
 
 Las rutas del servicio de transporte colectivo intermunicipal de pasajeros podrán integrarse de manera tarifaria con rutas del servicio urbano.
 
-#### Capítulo IV · DEL SERVICIO DE TRANSPORTE DE PASAJEROS EN TAXI
+#### CAPÍTULO IV · DEL SERVICIO DE TRANSPORTE DE PASAJEROS EN TAXI
 
 ###### Artículo 64.
 
@@ -1041,7 +1043,7 @@ Solo podrán ser titulares de una autorización para sitio o base de control las
 
 Las concesiones para el servicio de taxi con la modalidad de sitio no podrán explotarse si el vehículo no está adscrito a algún sitio.
 
-#### Capítulo V · DEL SERVICIO DE TRANSPORTE ESPECIALIZADO
+#### CAPÍTULO V · DEL SERVICIO DE TRANSPORTE ESPECIALIZADO
 
 ###### Artículo 74.
 
@@ -1055,7 +1057,7 @@ Para la prestación del servicio de transporte especializado en cualquiera de la
 
 Los vehículos para prestar el servicio de transporte especializado deberán cumplir con los lineamientos y características técnicas y de operación que para cada modalidad determine el reglamento que de esta Ley se derive.
 
-##### Sección I · DEL TRANSPORTE ESCOLAR
+##### SECCIÓN I · DEL TRANSPORTE ESCOLAR
 
 ###### Artículo 77.
 
@@ -1085,7 +1087,7 @@ I. Constancia de la institución o plantel educativo en el que prestará el serv
 
 II. Aprobar la revisión físico mecánica de la unidad que prestará el servicio;
 
-III. (DEROGADA, P.O. 21 DE DICIEMBRE DE 2018)
+III. (DEROGADA, P.O. 21 DE DICIEMBRE DE 2018);
 
 IV. Póliza de seguro vigente o fondo de contingencia que cubra la responsabilidad de daños a usuarios y terceros;
 
@@ -1095,7 +1097,7 @@ VI. Los demás que señale la Secretaría conforme a las disposiciones aplicable
 
 ###### Artículo 81.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE OCTUBRE DE 2019*
+*REFORMADO, PRIMER PÁRRAFO, P.O. 22 DE OCTUBRE DE 2019*
 
 Los operadores del servicio de transporte especializado escolar deberán cursar y acreditar una capacitación para el correcto trato de niñas, niños y adolescentes, así como de primeros auxilios.
 
@@ -1131,7 +1133,7 @@ Se prohíbe modificar vehículos respecto a sus características originales de f
 
 Los usuarios de este servicio no podrán ir de pie y cada uno dispondrá de su propio asiento.
 
-##### Sección II · DEL TRANSPORTE DE PERSONAL
+##### SECCIÓN II · DEL TRANSPORTE DE PERSONAL
 
 ###### Artículo 83.
 
@@ -1155,7 +1157,7 @@ I. Copia del contrato o convenio celebrado para prestar este servicio con la emp
 
 II. Aprobar la revisión físico mecánica de la unidad que prestará el servicio;
 
-III. (DEROGADA, P.O. 21 DE DICIEMBRE DE 2018)
+III. (DEROGADA, P.O. 21 DE DICIEMBRE DE 2018);
 
 IV. Póliza de seguro o fondo de contingencia vigente que cubra la responsabilidad de daños a los usuarios y terceros;
 
@@ -1197,9 +1199,9 @@ X. Deberán portar en el exterior de manera visible el número económico que se
 
 XI. Solo se permitirá su circulación cuando la póliza de seguro que cubra la responsabilidad de los daños a usuarios y terceros se encuentre vigente;
 
-XII. Los demás que se (sic) señale el reglamento de la presente Ley.
+Los demás que se señale el reglamento de la presente Ley.
 
-##### Sección III · DEL TRANSPORTE TURÍSTICO
+##### SECCIÓN III · DEL TRANSPORTE TURÍSTICO
 
 ###### Artículo 88.
 
@@ -1211,7 +1213,7 @@ Para la prestación del servicio especializado de transporte turístico se reque
 
 Este tipo de transporte se limitará al traslado de personas que viajen con fines de esparcimiento, recreo o estudio a los lugares de interés turístico, arquitectónico, arqueológico, histórico, cultural o artístico dentro del Estado.
 
-##### Sección IV · DEL TRANSPORTE DE PERSONAS CON DISCAPACIDAD
+##### SECCIÓN IV · DEL TRANSPORTE DE PERSONAS CON DISCAPACIDAD
 
 ###### Artículo 90.
 
@@ -1219,13 +1221,13 @@ El servicio especial de transporte para personas con discapacidad, se presta con
 
 La prestación de éste servicio, requiere de permiso otorgado por la Secretaría en los términos que fije la presente Ley, con horarios y tarifas que determine la autoridad competente.
 
-##### Sección V · DEL TRANSPORTE EN AMBULANCIAS
+##### SECCIÓN V · DEL TRANSPORTE EN AMBULANCIAS
 
 ###### Artículo 91.
 
 El servicio especial de ambulancias, es el destinado al traslado de personas exclusivamente hacia Centros de Salud, que se presta por instituciones públicas o privadas para el traslado de personas enfermas o accidentadas, siempre y cuando cumplan con las características establecidas en la presente Ley, en sus disposiciones reglamentarias y en las normas oficiales mexicanas correspondientes.
 
-##### Sección VI · DEL TRANSPORTE EJECUTIVO
+##### SECCIÓN VI · DEL TRANSPORTE EJECUTIVO
 
 ###### Artículo 92.
 
@@ -1233,13 +1235,13 @@ El servicio especial de ambulancias, es el destinado al traslado de personas exc
 
 El servicio de transporte especializado ejecutivo, es aquél que se presta a través de vehículos con capacidad de cinco hasta siete pasajeros incluido el operador, que se realiza a través de un contrato de prestación de servicios u orden de compra con una empresa para el traslado de su personal en lugares y horas determinadas, que se presta con vehículos con una antigüedad máxima de diez años contados a partir de la fecha de fabricación del mismo, siempre y cuando cumplan con las características establecidas en la presente Ley y en sus disposiciones reglamentarias.
 
-##### Sección VII · DEL TRANSPORTE MIXTO DE PASAJE Y CARGA
+##### SECCIÓN VII · DEL TRANSPORTE MIXTO DE PASAJE Y CARGA
 
 ###### Artículo 93.
 
 El servicio de transporte mixto de pasaje y carga es el que se presta con vehículos de doble cabina con capacidad de cinco pasajeros y carga de hasta 1,500 kilogramos, de acuerdo a la certificación del fabricante; o bien con vehículos adaptados con compartimientos específicos para el transporte de pasaje y carga en condiciones óptimas de seguridad, comodidad e higiene, realizándose en vehículos con una antigüedad máxima de quince años contados a partir de la fecha de fabricación del mismo.
 
-#### Capítulo VI · DEL SERVICIO DE TRANSPORTE DE CARGA
+#### CAPÍTULO VI · DEL SERVICIO DE TRANSPORTE DE CARGA
 
 ###### Artículo 94.
 
@@ -1251,7 +1253,7 @@ El servicio de transporte de carga se prestará en vehículos cerrados o abierto
 
 En el caso de vehículos para carga especializada, se aplicarán las normas de seguridad establecidas por las autoridades competentes en materia de protección del medio ambiente, seguridad y protección civil.
 
-#### Capítulo VII · DEL SERVICIO DE TRANSPORTE ENTRE PARTICULARES
+#### CAPÍTULO VII · DEL SERVICIO DE TRANSPORTE ENTRE PARTICULARES
 
 ###### Artículo 96.
 
@@ -1409,9 +1411,9 @@ III. Por realizar alguna de las prohibiciones que se establecen en el artículo 
 
 Las anteriores sanciones, se aplicarán sin perjuicio de las que resulten aplicables por infracciones a la presente ley o a su reglamento.
 
-### Título TERCERO · DE LAS CONCESIONES Y PERMISOS
+### TÍTULO TERCERO · DE LAS CONCESIONES Y PERMISOS
 
-#### Capítulo I · DE LAS CONCESIONES
+#### CAPÍTULO I · DE LAS CONCESIONES
 
 ###### Artículo 108.
 
@@ -1441,7 +1443,7 @@ II. De Carga:
 
 2\. Materiales para la construcción;
 
-3\. (DEROGADO, P.O. 21 DE DICIEMBRE DE 2018)
+3\. (DEROGADO, P.O. 21 DE DICIEMBRE DE 2018).
 
 ###### Artículo 110.
 
@@ -1659,7 +1661,7 @@ VII. Las personas a quienes se les haya revocado una concesión para la prestaci
 
 VIII. Las personas que hayan cedido los derechos de su concesión con o sin autorización de la autoridad competente en los términos de esta Ley.
 
-#### Capítulo II · DE LA SOLICITUD, REQUISITOS Y PROCEDIMIENTO PARA OTORGAR LAS CONCESIONES
+#### CAPÍTULO II · DE LA SOLICITUD, REQUISITOS Y PROCEDIMIENTO PARA OTORGAR LAS CONCESIONES
 
 ###### Artículo 126.
 
@@ -1837,7 +1839,7 @@ Ninguna concesión se otorgará, si con ello se establece una competencia ruinos
 
 Se considera que existe competencia ruinosa, cuando se sobrepasen rutas en itinerarios con el mismo sentido de circulación, siempre que de acuerdo con los estudios técnicos realizados se haya llegado a la conclusión, de que la densidad demográfica usuaria encuentre satisfecha sus exigencias con el servicio prestado por la o las rutas establecidas previamente; en la inteligencia que la autoridad competente, teniendo en cuenta la necesidad de la comunidad podrá modificar los itinerarios o rutas correspondientes a fin de mejorar el servicio y la implementación de nuevas rutas.
 
-#### Capítulo III · DE LOS PERMISOS
+#### CAPÍTULO III · DE LOS PERMISOS
 
 ###### Artículo 134.
 
@@ -1845,7 +1847,7 @@ Se considera que existe competencia ruinosa, cuando se sobrepasen rutas en itine
 
 Los servicios de transporte de pasajeros y de carga en cualquiera de sus modalidades que señalan los artículos 21 y 22 de la presente Ley y que no se encuentren contemplados por los artículos 109 y 110 del presente ordenamiento, requerirán de la expedición de un permiso por parte de la Secretaría sin sujetarse a licitación y tendrán vigencia de un año, excepto los otorgados para los servicios especializados de personal, escolar y de personas con discapacidad que tendrán una vigencia de cinco años. Todo tipo de permiso se podrá prorrogar por un plazo igual al que fue conferido, siempre y cuando subsistan las condiciones que dieron origen a su otorgamiento.
 
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 21 DE DICIEMBRE DE 2018*
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 2018*
 
 Los permisos, se entenderán refrendados, renovados o revalidados con la presentación del pago de los derechos correspondientes.
 
@@ -1853,11 +1855,11 @@ La autoridad competente contará con un plazo de tres meses a partir del refrend
 
 Transcurrido el plazo señalado en el párrafo anterior sin que se haya subsanado el incumplimiento, procederá la cancelación del permiso correspondiente.
 
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 21 DE DICIEMBRE DE 2018*
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 2018*
 
 Para el refrendo, renovación o revalidación del permiso, los interesados no estarán obligados a proporcionar copias adicionales de documentos entregados previamente a la autoridad ante la que se realicen.
 
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 21 DE DICIEMBRE DE 2018*
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 2018*
 
 Los permisos no podrán otorgarse a las personas señaladas en el artículo 125 de la presente Ley.
 
@@ -1913,7 +1915,7 @@ Cualquier acto que implique la enajenación o transmisión de los derechos deriv
 
 Los permisos se materializarán a través de los documentos correspondientes, de la matriculación de los vehículos afectos al servicio a que se refiera el permiso y los elementos que exterioricen la matrícula, tales como placas, engomados, tarjetas y cualquiera otro que al efecto se expida.
 
-##### Sección I · DE LOS PERMISOS TEMPORALES PARA PRESTAR EL SERVICIO DE TRANSPORTE
+##### SECCIÓN I · DE LOS PERMISOS TEMPORALES PARA PRESTAR EL SERVICIO DE TRANSPORTE
 
 ###### Artículo 140.
 
@@ -1939,7 +1941,7 @@ Los vehículos destinados a la prestación del servicio público de transporte a
 
 La autoridad competente podrá revocar los permisos temporales que haya otorgado por las mismas causas que dispone el artículo 158 de la presente Ley.
 
-#### Capítulo IV · DE LAS AUTORIZACIONES COMPLEMENTARIAS PARA LA PRESTACIÓN DE SERVICIOS INTERESTATALES EN ÁREAS METROPOLITANAS O CONURBADAS CON OTRAS ENTIDADES FEDERATIVAS
+#### CAPÍTULO IV · DE LAS AUTORIZACIONES COMPLEMENTARIAS PARA LA PRESTACIÓN DE SERVICIOS INTERESTATALES EN ÁREAS METROPOLITANAS O CONURBADAS CON OTRAS ENTIDADES FEDERATIVAS
 
 ###### Artículo 146.
 
@@ -2013,7 +2015,7 @@ IV. Por revocarse, modificarse o extinguirse los derechos de la concesión o per
 
 Las autorizaciones complementarias, se sujetan al cumplimiento de los requisitos que para la prestación del servicio en la misma modalidad establezca esta Ley y las que deriven del Convenio de Colaboración que se celebre.
 
-#### Capítulo V · DE LAS CAUSAS DE EXTINCIÓN, CADUCIDAD Y REVOCACIÓN DE LAS CONCESIONES Y PERMISOS
+#### CAPÍTULO V · DE LAS CAUSAS DE EXTINCIÓN, CADUCIDAD Y REVOCACIÓN DE LAS CONCESIONES Y PERMISOS
 
 ###### Artículo 156.
 
@@ -2091,7 +2093,7 @@ XVII. No inscribir el titular de la concesión o permiso los derechos y document
 
 XVIII. Las demás que se establezcan en los respectivos títulos de concesión, Leyes, reglamentos, decretos, convenios, acuerdos y otras disposiciones de la materia vigentes.
 
-#### Capítulo VI · DEL PROCEDIMIENTO DE REVOCACIÓN Y SUSPENSIÓN DE LAS CONCESIONES Y PERMISOS
+#### CAPÍTULO VI · DEL PROCEDIMIENTO DE REVOCACIÓN Y SUSPENSIÓN DE LAS CONCESIONES Y PERMISOS
 
 ###### Artículo 159.
 
@@ -2119,9 +2121,9 @@ La autoridad competente que determine la revocación de una concesión del servi
 
 En el caso del párrafo anterior, el nuevo concesionario tendrá derecho de explotar la concesión por el resto del plazo de vigencia de la concesión que no haya sido utilizada y tendrá, en su caso, derecho a que se le pueda prorrogar siempre y cuando cumpla con lo establecido por el artículo 122 de este ordenamiento legal.
 
-### Título CUARTO · DE LA OPERACIÓN DE LOS SERVICIOS PÚBLICOS DE TRANSPORTE
+### TÍTULO CUARTO · DE LA OPERACIÓN DE LOS SERVICIOS PÚBLICOS DE TRANSPORTE
 
-#### Capítulo I · DE LAS RUTAS, ITINERARIOS Y HORARIOS
+#### CAPÍTULO I · DE LAS RUTAS, ITINERARIOS Y HORARIOS
 
 ###### Artículo 160.
 
@@ -2165,13 +2167,13 @@ Los itinerarios deberán contener el número o nombre de la ruta de que se trate
 
 Los itinerarios y los horarios, serán determinados por la autoridad competente, de acuerdo al dictamen técnico respectivo.
 
-##### Sección I · DE LA MODIFICACIÓN DE RUTAS, ITINERARIOS Y HORARIOS DEL SERVICIO
+##### SECCIÓN I · DE LA MODIFICACIÓN DE RUTAS, ITINERARIOS Y HORARIOS DEL SERVICIO
 
 ###### Artículo 166.
 
-La autoridad competente podrá variar temporalmente el itinerario de una ruta sin alterar su origen y destino, cuando resulte necesario por la ejecución de una obra pública, la realización de algún evento cívico, religioso, cultural, deportivo o por caso fortuito o fuerza mayor. Esta modificación no formará parte del título (sic) concesión.
+La autoridad competente podrá variar temporalmente el itinerario de una ruta sin alterar su origen y destino, cuando resulte necesario por la ejecución de una obra pública, la realización de algún evento cívico, religioso, cultural, deportivo o por caso fortuito o fuerza mayor. Esta modificación no formará parte del título concesión.
 
-Cuando la variación sea de carácter definitivo por alguna de las causas anteriores o por el cambio de sentido de circulación vial, la autoridad competente podrá autorizar la modificación de ruta. Ésta modificación se incluirá en el título (sic) concesión.
+Cuando la variación sea de carácter definitivo por alguna de las causas anteriores o por el cambio de sentido de circulación vial, la autoridad competente podrá autorizar la modificación de ruta. Ésta modificación se incluirá en el título concesión.
 
 ###### Artículo 167.
 
@@ -2193,7 +2195,7 @@ La autoridad competente podrá modificar los horarios de una ruta, cuando deriva
 
 Los concesionarios podrán solicitar a la autoridad competente la modificación de los horarios de una ruta, debiendo presentar la justificación técnica que compruebe la necesidad, misma que será dictaminada por dicha autoridad.
 
-##### Sección II · DE LA REESTRUCTURACIÓN DE RUTAS
+##### SECCIÓN II · DE LA REESTRUCTURACIÓN DE RUTAS
 
 ###### Artículo 171.
 
@@ -2203,7 +2205,7 @@ Las concesiones podrán transitar de la competencia municipal a la estatal o vic
 
 Los concesionarios a los que se les extinga una concesión en virtud de la reestructuración de rutas para la implementación del servicio de transporte masivo, tendrán derecho de preferencia para el otorgamiento de las concesiones de este servicio, siempre y cuando se integren a una persona moral que se constituya para tal efecto y cumplan con los requerimientos del capítulo respectivo de esta ley.
 
-#### Capítulo II · DE LAS BASES DE ENCIERRO
+#### CAPÍTULO II · DE LAS BASES DE ENCIERRO
 
 ###### Artículo 172.
 
@@ -2235,7 +2237,7 @@ La autoridad competente evaluará la solicitud respectiva y emitirá la resoluci
 
 Cuando se incumplan los reglamentos de uso de suelo o de construcciones la autoridad competente dará vista a la dependencia municipal que corresponda.
 
-#### Capítulo III · DE LAS TARIFAS
+#### CAPÍTULO III · DE LAS TARIFAS
 
 ###### Artículo 175.
 
@@ -2321,7 +2323,7 @@ Los concesionarios podrán solicitar a la autoridad competente la revisión de l
 
 La autoridad analizará la información proporcionada por los concesionarios para determinar la factibilidad del incremento, tomando como base el estudio técnico que a su vez realice.
 
-##### Sección I · DE LOS TIPOS DE TARIFA
+##### SECCIÓN I · DE LOS TIPOS DE TARIFA
 
 ###### Artículo 183.
 
@@ -2369,9 +2371,9 @@ IV. Los niños y niñas menores de doce años: credencial emitida por parte del 
 
 La autoridad competente determinará las medidas para que los niños, niñas y adolescentes cuya estatura no sobrepase los ciento diez centímetros tengan acceso al servicio sin costo.
 
-### Título QUINTO · DE LOS DERECHOS Y OBLIGACIONES
+### TÍTULO QUINTO · DE LOS DERECHOS Y OBLIGACIONES
 
-#### Capítulo I · DERECHOS Y OBLIGACIONES DE LOS CONCESIONARIOS Y PERMISIONARIOS
+#### CAPÍTULO I · DERECHOS Y OBLIGACIONES DE LOS CONCESIONARIOS Y PERMISIONARIOS
 
 ###### Artículo 187.
 
@@ -2481,7 +2483,7 @@ El servicio se deberá proporcionar sin costo a los elementos de las corporacion
 
 Los concesionarios y permisionarios están obligados a prestar el servicio a todo el público que lo requiera y cubra las tarifas autorizadas, sin establecer distinciones entre los usuarios.
 
-#### Capítulo II · DERECHOS Y OBLIGACIONES DE LOS OPERADORES DEL SERVICIO PÚBLICO DE TRANSPORTE
+#### CAPÍTULO II · DERECHOS Y OBLIGACIONES DE LOS OPERADORES DEL SERVICIO PÚBLICO DE TRANSPORTE
 
 ###### Artículo 191.
 
@@ -2561,9 +2563,9 @@ V. Acreditar con la constancia correspondiente emitida por una institución púb
 
 VI. Los demás que establezca la presente Ley y reglamentos.
 
-#### Capítulo III · DERECHOS Y OBLIGACIONES DE LOS PEATONES, CICLISTAS Y USUARIOS DEL SERVICIO PÚBLICO DE TRANSPORTE
+#### CAPÍTULO III · DERECHOS Y OBLIGACIONES DE LOS PEATONES, CICLISTAS Y USUARIOS DEL SERVICIO PÚBLICO DE TRANSPORTE
 
-##### Sección I · DE LOS DERECHOS Y OBLIGACIONES
+##### SECCIÓN I · DE LOS DERECHOS Y OBLIGACIONES
 
 ###### Artículo 195.
 
@@ -2711,7 +2713,7 @@ VI. Fumar a bordo del vehículo;
 
 VII. Las demás que se deriven de la Ley y de reglamentos.
 
-##### Sección II · DEL FOMENTO A LA BICICULTURA
+##### SECCIÓN II · DEL FOMENTO A LA BICICULTURA
 
 ###### Artículo 201.
 
@@ -2855,7 +2857,7 @@ Se exceptúa de lo anterior aquellos eventos deportivos o rodadas que previament
 
 ###### Artículo 215.
 
-Las personas que transporten bicicletas, bicimotos o triciclos en el exterior de vehículos automotores, están obligados (sic) a sujetarlos a sus defensas, o mantenerlas fijas sobre el toldo o sobre la caja, empleando mecanismos adecuados que eviten riesgos a los ocupantes del mismo vehículo, así como a los demás usuarios de la vía pública.
+Las personas que transporten bicicletas, bicimotos o triciclos en el exterior de vehículos automotores, están obligados a sujetarlos a sus defensas, o mantenerlas fijas sobre el toldo o sobre la caja, empleando mecanismos adecuados que eviten riesgos a los ocupantes del mismo vehículo, así como a los demás usuarios de la vía pública.
 
 ###### Artículo 216.
 
@@ -2907,7 +2909,7 @@ Las autoridades en el ámbito de sus competencias, determinarán normas para la 
 
 ###### Artículo 224.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE DICIEMBRE DE 2018*
+*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE DICIEMBRE DE 2018) (REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La Secretaría conjuntamente con la Secretaría de Medio Ambiente, y con asesoría del Consejo, elaborarán e implementarán un programa permanente para el fomento y promoción del uso de la bicicleta.
 
@@ -2961,7 +2963,7 @@ La Secretaría, tendrá la misma obligación contenida en el párrafo que antece
 
 La violación a los preceptos y principios contenidos en esta sección se sancionarán conforme a lo previsto en esta ley y en las disposiciones reglamentarias de la materia y serán determinadas e impuestas por el Estado y los municipios en el ámbito de su competencia.
 
-#### Capítulo IV · DE LA PUBLICIDAD EN EL SERVICIO DE TRANSPORTE PÚBLICO
+#### CAPÍTULO IV · DE LA PUBLICIDAD EN EL SERVICIO DE TRANSPORTE PÚBLICO
 
 ###### Artículo 229.
 
@@ -2995,7 +2997,7 @@ Se prohíbe la instalación de mensajes publicitarios cuyo contenido sea contrar
 
 El procedimiento para obtener la autorización para la instalación de publicidad deberá ajustarse a lo dispuesto por las normas reglamentarias que de esta Ley se deriven.
 
-#### Capítulo V · DE LA PARTICIPACIÓN CIUDADANA
+#### CAPÍTULO V · DE LA PARTICIPACIÓN CIUDADANA
 
 ###### Artículo 236.
 
@@ -3019,9 +3021,9 @@ Asimismo, toda la ciudadanía estará facultada para reportar a las autoridades 
 
 Cuando se reporten violaciones, la autoridad competente deberá aplicar las sanciones correspondientes. Los reportes o quejas se presentarán por escrito, de manera verbal, telefónica o por medio electrónico ante la autoridad competente, quién estará facultada para investigar las irregularidades que se hubiera presentado con motivo de la prestación del servicio público de transporte. El procedimiento se sustanciará garantizando el derecho de audiencia del denunciado, estando facultada la autoridad competente para ordenar la práctica de inspecciones y visitas domiciliarias. Conforme a las constancias que obren en el expediente, la autoridad competente resolverá lo que proceda y en su caso impondrá las sanciones previstas en esta Ley.
 
-### Título SEXTO · DE LA CIRCULACIÓN Y EL TRÁNSITO DE LOS VEHÍCULOS
+### TÍTULO SEXTO · DE LA CIRCULACIÓN Y EL TRÁNSITO DE LOS VEHÍCULOS
 
-#### Capítulo I · DE LAS LICENCIAS DE CONDUCIR
+#### CAPÍTULO I · DE LAS LICENCIAS DE CONDUCIR
 
 ###### Artículo 239.
 
@@ -3053,7 +3055,7 @@ IV. Tipo D: Conductores de Empresas de Redes de Transporte, se otorgará a las p
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2019*
 
-Las licencias de conducir que se otorguen a las personas en la modalidad Tipo B chofer de transporte público y Tipo D chofer de empresas de redes de transporte, autoriza (sic) a su portador a conducir cualquier tipo de vehículo del servicio particular, por lo que no será necesario que se le exija otro tipo de licencia para la clase de vehículo que conduzca, con excepción de motocicleta.
+Las licencias de conducir que se otorguen a las personas en la modalidad Tipo B chofer de transporte público y Tipo D chofer de empresas de redes de transporte, autoriza a su portador a conducir cualquier tipo de vehículo del servicio particular, por lo que no será necesario que se le exija otro tipo de licencia para la clase de vehículo que conduzca, con excepción de motocicleta.
 
 ###### Artículo 242.
 
@@ -3203,7 +3205,9 @@ La base de datos de las licencias se integrará al Registro Estatal, para inclui
 
 La autoridad estatal elaborará y mantendrá actualizado este registro incorporando información por medio de las respectivas unidades administrativas encargadas de la movilidad y vialidad, estatal y municipales. El Estado garantizará la seguridad en el registro y el uso de estos datos limitándolos a los fines que esta Ley dispone, deberá también desarrollar y utilizar las herramientas tecnológicas necesarias para el manejo adecuado de la información.
 
-#### Capítulo II · DE LOS TARJETONES DE IDENTIFICACIÓN PARA LOS OPERADORES DEL SERVICIO PÚBLICO DE TRANSPORTE Y DE LOS CONDUCTORES DEL SERVICIO DE TRANSPORTE ENTRE PARTICULARES
+#### CAPÍTULO II · DE LOS TARJETONES DE IDENTIFICACIÓN PARA LOS OPERADORES DEL SERVICIO PÚBLICO DE TRANSPORTE Y DE LOS CONDUCTORES DEL SERVICIO DE TRANSPORTE ENTRE PARTICULARES
+
+*REFORMADA SU DENOMINACIÓN, P.O. 31 DE DICIEMBRE DE 2019*
 
 ###### Artículo 253.
 
@@ -3225,7 +3229,7 @@ La expedición de los tarjetones a que se refiere este ordenamiento, queda sujet
 
 Los tarjetones que se expidan en cumplimiento a esta Ley, tendrán una vigencia de un año y deberán renovarse al término de la misma.
 
-#### Capítulo III · DE LOS REQUISITOS PARA CIRCULAR EN LA VÍA PÚBLICA
+#### CAPÍTULO III · DE LOS REQUISITOS PARA CIRCULAR EN LA VÍA PÚBLICA
 
 ###### Artículo 256.
 
@@ -3255,7 +3259,7 @@ II. Que quien solicite las placas sea la persona con discapacidad, su cónyuge, 
 
 Asimismo, los sujetos antes mencionados deberán acreditar con información testimonial ante la autoridad administrativa, que son los encargados de la transportación de la persona con discapacidad y que el vehículo para el que se está solicitando las placas sirve para el cumplimiento de dicho objeto.
 
-III. Se otorgará únicamente un juego de placas por persona con discapacidad, que se expedirá a éste o a su cónyuge, compañero civil, concubino, familiar o la persona encargada de su cuidado, siempre que acredite lo establecido en el inciso (sic) anterior.
+III. Se otorgará únicamente un juego de placas por persona con discapacidad, que se expedirá a éste o a su cónyuge, compañero civil, concubino, familiar o la persona encargada de su cuidado, siempre que acredite lo establecido en el inciso anterior.
 
 IV. Tratándose de personas morales que atiendan a personas con discapacidad y utilicen vehículos para su traslado, deberán acreditar dicha situación; en este caso no aplicará la limitante de un solo vehículo.
 
@@ -3265,11 +3269,11 @@ Lo anterior, con independencia de los demás requisitos necesarios para el trám
 
 ###### Artículo 258 BIS.
 
-*ADICIONADO, P.O. 5 DE JULIO DE 2019*
+*ADICIONADO, P.O. 05 DE JULIO DE 2019*
 
 Las autoridades de salud se coordinarán con las de transporte y recaudación en el Estado para la expedición de permisos temporales de estacionamiento para las personas que tengan alguna discapacidad motora de manera temporal y, en virtud de su condición de discapacidad temporal, no necesariamente requieran de placas especiales para personas con discapacidad.
 
-El permiso temporal consistirá en la expedición de un gancho colgante para el retrovisor de automóviles, el cual permitirá el uso de estacionamientos exclusivos para personas con discapacitad (sic) motora.
+El permiso temporal consistirá en la expedición de un gancho colgante para el retrovisor de automóviles, el cual permitirá el uso de estacionamientos exclusivos para personas con discapacidad motora.
 
 El permiso temporal para estacionamiento por discapacidad motora tendrá una vigencia no mayor de ciento ochenta días contados a partir del día siguiente al de su expedición.
 
@@ -3303,7 +3307,7 @@ Los vehículos registrados en el extranjero podrán circular en el Estado, si su
 
 A los vehículos registrados en otra entidad federativa, para circular en las vías públicas del Estado no se les exigirán requisitos diferentes o adicionales a los que deban de satisfacer en su lugar de procedencia; su cumplimiento se comprobará mediante los documentos que expidan las autoridades de su jurisdicción.
 
-##### Sección I · DE LA REVISIÓN FÍSICO MECÁNICA DE LAS UNIDADES EN QUE SE PRESTA EL SERVICIO DE TRANSPORTE PÚBLICO
+##### SECCIÓN I · DE LA REVISIÓN FÍSICO MECÁNICA DE LAS UNIDADES EN QUE SE PRESTA EL SERVICIO DE TRANSPORTE PÚBLICO
 
 ###### Artículo 263.
 
@@ -3323,7 +3327,7 @@ Para ello, es responsabilidad de los propietarios y, en su caso, de los operador
 
 Cuando los vehículos no reúnan las condiciones de funcionamiento adecuadas para prestar el servicio a que estén destinados, o no satisfagan las normas técnicas que determinen las autoridades correspondientes, sin perjuicio de la aplicación de las sanciones que correspondan, se concederá a los propietarios de los mismos un plazo que no excederá de treinta días para llevar a cabo la regularización respectiva. En caso de incumplimiento o cuando no se presenten a revisión, se prohibirá la circulación del vehículo.
 
-##### Sección II · DE LA PROTECCIÓN DEL MEDIO AMBIENTE
+##### SECCIÓN II · DE LA PROTECCIÓN DEL MEDIO AMBIENTE
 
 ###### Artículo 267.
 
@@ -3339,11 +3343,11 @@ Los propietarios de vehículos prestadores del servicio de transporte público d
 
 La autoridad competente, podrá concesionar mediante el procedimiento de licitación correspondiente, a particulares, personas físicas o morales que cuenten con la capacidad técnica, administrativa y financiera, el establecimiento y operación de los centros de verificación en aquellos municipios en que se estime conveniente.
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2018*
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 2018) (REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
 La operación de los centros de verificación a que se refiere el presente artículo, deberá sujetarse a las disposiciones y normas técnicas que para tal efecto emita la Secretaría de Medio Ambiente, así como a las demás previstas por otras disposiciones aplicables.
 
-#### Capítulo IV · DE LOS ESTACIONAMIENTOS PÚBLICOS Y CICLOESTACIONAMIENTOS
+#### CAPÍTULO IV · DE LOS ESTACIONAMIENTOS PÚBLICOS Y CICLOESTACIONAMIENTOS
 
 ###### Artículo 270.
 
@@ -3393,7 +3397,7 @@ III. Privados: los establecidos en áreas, inmuebles, edificaciones o instalacio
 
 En estos casos, no se requiere licencia o permiso para su establecimiento y funcionamiento;
 
-IV. Temporales: los estacionamientos que, generalmente al aire libre, se crean para la guarda de bicicletas, motocicletas y vehículos de personas que asisten a eventos públicos como: ferias, festejos patrios, verbenas populares, eventos deportivos, circos, presentaciones artísticas y otras actividades similares. Este tipo de estacionamientos siempre serán de carácter gratuito para los asistentes al evento y en su caso, para las personas que determinen los organizadores.
+IV Temporales: los estacionamientos que, generalmente al aire libre, se crean para la guarda de bicicletas, motocicletas y vehículos de personas que asisten a eventos públicos como: ferias, festejos patrios, verbenas populares, eventos deportivos, circos, presentaciones artísticas y otras actividades similares. Este tipo de estacionamientos siempre serán de carácter gratuito para los asistentes al evento y en su caso, para las personas que determinen los organizadores.
 
 ###### Artículo 277.
 
@@ -3455,7 +3459,7 @@ Para el inicio de operaciones, el interesado deberá acreditar que tiene la prop
 
 ###### Artículo 283.
 
-La tarifa por el servicio de estacionamiento será cobrado (sic) por minuto efectivamente utilizado y en ningún caso por fracción de hora.
+La tarifa por el servicio de estacionamiento será cobrado por minuto efectivamente utilizado y en ningún caso por fracción de hora.
 
 ###### Artículo 284.
 
@@ -3475,9 +3479,9 @@ El horario de operación de los estacionamientos públicos gratuitos y públicos
 
 Las empresas, las entidades de la administración pública, y en general todos los patrones públicos y privados, de acuerdo a sus posibilidades de infraestructura y presupuesto, brindarán el espacio y, en su caso las facilidades necesarias para que sus trabajadores y empleados que se transporten en bicicleta o motocicleta puedan estacionarlas en lugares seguros durante sus horarios laborales.
 
-### Título SÉPTIMO · DE LA VIGILANCIA Y EVALUACIÓN DEL SERVICIO PÚBLICO DE TRANSPORTE
+### TÍTULO SÉPTIMO · DE LA VIGILANCIA Y EVALUACIÓN DEL SERVICIO PÚBLICO DE TRANSPORTE
 
-#### Capítulo I · DE LA INSPECCIÓN Y VIGILANCIA
+#### CAPÍTULO I · DE LA INSPECCIÓN Y VIGILANCIA
 
 ###### Artículo 286.
 
@@ -3527,7 +3531,7 @@ IV. Las demás obligaciones inherentes a su carácter de servidores públicos, l
 
 La autoridad competente podrá, en las visitas de inspección que practique, verificar bienes, documentos y vehículos, con el objeto de comprobar el cumplimiento de las disposiciones contenidas en la presente Ley y sus reglamentos.
 
-#### Capítulo II · DE LA EVALUACIÓN DEL SERVICIO
+#### CAPÍTULO II · DE LA EVALUACIÓN DEL SERVICIO
 
 ###### Artículo 291.
 
@@ -3551,7 +3555,7 @@ Los conceptos comprendidos en cada indicador serán los determinados por las nor
 
 El valor para cada indicador será fijado de manera previa por la Secretaría conforme a las normas reglamentarias que de esta Ley se deriven.
 
-#### Capítulo III · DE LOS CONSEJOS DE TRANSPORTE Y MOVILIDAD SUSTENTABLE
+#### CAPÍTULO III · DE LOS CONSEJOS DE TRANSPORTE Y MOVILIDAD SUSTENTABLE
 
 ###### Artículo 293.
 
@@ -3573,7 +3577,7 @@ V. Emitir opinión sobre el otorgamiento, modificación, revocación y cancelaci
 
 VI. Recibir, y en su caso, canalizar a las autoridades correspondientes las denuncias o quejas sobre el incumplimiento de las normas, reglamentos, planes y metas en materia de movilidad sustentable;
 
-VII. Emitir recomendaciones a las autoridades estatales y municipales para garantizar los derechos de los peatones, ciclistas, motociclistas, personas con discapacidad y adultos mayores a transitar con agilidad, eficiencia y seguridad por la (sic) vías del Estado y los municipios;
+VII. Emitir recomendaciones a las autoridades estatales y municipales para garantizar los derechos de los peatones, ciclistas, motociclistas, personas con discapacidad y adultos mayores a transitar con agilidad, eficiencia y seguridad por la vías del Estado y los municipios;
 
 VIII. Fomentar la participación ciudadana en la elaboración de planes y acciones sobre movilidad;
 
@@ -3597,9 +3601,9 @@ a) Un diputado, electo de entre los miembros del Congreso del Estado;
 
 b) El o la titular de la Secretaría de Gobierno;
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2018*
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 2018) (REFORMADO, P.O. 26 DE DICIEMBRE DE 2017*
 
-c) El o la titular de la Secretaría de Medio Ambiente;
+c) El o la titular de la Secretaría del Medio Ambiente;
 
 d) Un representante de cada municipio, cuando los asuntos a discutir en el Consejo incidan en el ámbito territorial de éstos;
 
@@ -3679,9 +3683,9 @@ II. Un Secretario Técnico, designado por el Presidente del Consejo Municipal;
 
 III. Los vocales que los municipios consideren necesarios para la integración del Consejo, previa invitación y aceptación correspondiente, por aquellos miembros del sector público, social y privado, relacionado con la materia objeto de esta Ley.
 
-### Título OCTAVO · DEL REGISTRO PÚBLICO DE TRANSPORTE
+### TÍTULO OCTAVO · DEL REGISTRO PÚBLICO DE TRANSPORTE
 
-#### Capítulo I · DE SU OBJETO Y FUNCIONES
+#### CAPÍTULO I · DE SU OBJETO Y FUNCIONES
 
 ###### Artículo 300.
 
@@ -3757,13 +3761,15 @@ Los concesionarios, permisionarios y operadores presentarán los documentos que 
 
 ###### Artículo 306.
 
-Los interesados deberán solicitar los registros correspondientes de la concesión, permiso o licencia de operador. Los registros deberán realizarse dentro de los quince días hábiles siguientes a la fecha de la solicitud; si dentro de dicho término no se rechazare, se considerará aprobada y se procederá a su inscripción.
+Los interesados deberán solicitar los registros correspondientes de la concesión, permiso o licencia de operador.
+
+Los registros deberán realizarse dentro de los quince días hábiles siguientes a la fecha de la solicitud; si dentro de dicho término no se rechazare, se considerará aprobada y se procederá a su inscripción.
 
 ###### Artículo 307.
 
 Ningún vehículo del servicio público de transporte podrá circular en las vías públicas si no se encuentra inscrito en el Registro. Las autoridades estatales competentes y, en su caso, las autoridades municipales, están facultadas para impedir la circulación de los vehículos en mención.
 
-#### Capítulo II · DE LA INTEGRACIÓN Y FUNCIONAMIENTO DEL REGISTRO PÚBLICO DE TRANSPORTE
+#### CAPÍTULO II · DE LA INTEGRACIÓN Y FUNCIONAMIENTO DEL REGISTRO PÚBLICO DE TRANSPORTE
 
 ###### Artículo 308.
 
@@ -3773,15 +3779,19 @@ La organización y administración del Registro Público de Transporte, estará 
 
 El o la titular del Registro deberá reunir los siguientes requisitos:
 
-*NOTA: EL 23 DE JULIO DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 157/2017, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA DE LA FRACCIÓN I DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 28 DE JULIO DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+I. Ser mexicano por nacimiento, tener 25 años cumplidos y estar en pleno ejercicio de sus derechos;
 
-I. Ser mexicano POR NACIMIENTO, tener 25 años cumplidos y estar en pleno ejercicio de sus derechos;
+“El artículo 309, en su porción normativa ”por nacimiento” de la fracción I fue declarado inválido por sentencia de la SCJN, en el expediente relativo a la Acción de Inconstitucionalidad No. 157/2017, con efectos a partir de la notificación de sus puntos resolutivos al Congreso del Estado de Coahuila de Zaragoza, la cual se realizó el 28de julio del 2020.”
 
 II. Ser licenciado en derecho, con título legalmente expedido;
 
-*NOTA: EL 23 DE JULIO DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 157/2017, DECLARÓ LA INVALIDEZ DE LA FRACCIÓN III DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 28 DE JULIO DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+III. No tener antecedentes penales.
 
-III. NO TENER ANTECEDENTES PENALES.
+“El artículo 309, en su fracción III, fue declarado inválido por sentencia de la SCJN, en el expediente relativo a la Acción de Inconstitucionalidad No. 157/2017, con efectos a partir de la notificación de sus puntos resolutivos al Congreso del Estado de Coahuila de Zaragoza, la cual se realizó el 28de julio del 2020.”
+
+*NOTA: EL 23 DE JULIO DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 157/2017, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA DE LA FRACCIÓN I DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 28 DE JULIO DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+
+*NOTA: EL 23 DE JULIO DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 157/2017, DECLARÓ LA INVALIDEZ DE LA FRACCIÓN III DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 28 DE JULIO DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
 
 ###### Artículo 310.
 
@@ -3797,7 +3807,7 @@ IV. Resolver las dudas de los interesados al requerir solicitudes de inscripció
 
 V. Las demás que les confieran y las que le señalen la presente Ley, reglamentos y otras disposiciones legales aplicables.
 
-#### Capítulo III · DE LAS INSCRIPCIONES EN GENERAL
+#### CAPÍTULO III · DE LAS INSCRIPCIONES EN GENERAL
 
 ###### Artículo 311.
 
@@ -3821,9 +3831,9 @@ El o la titular del Registro autorizará con su firma y sello todas las inscripc
 
 En las inscripciones se hará referencia a los anexos que se agreguen a los apéndices correspondientes en los términos de Ley, hecha la inscripción se podrán hacer las anotaciones correspondientes las cuales serán legibles, claras y concisas.
 
-#### Capítulo IV · DE LAS INSCRIPCIONES EN LAS DIVERSAS SECCIONES
+#### CAPÍTULO IV · DE LAS INSCRIPCIONES EN LAS DIVERSAS SECCIONES
 
-##### Sección I · DE LOS CONCESIONARIOS Y PERMISIONARIOS
+##### SECCIÓN I · DE LOS CONCESIONARIOS Y PERMISIONARIOS
 
 ###### Artículo 316.
 
@@ -3869,7 +3879,7 @@ V. En su caso, la última declaración del impuesto sobre nóminas estatal de ca
 
 VI. En su caso, constancia de inscripción como patrón ante el Instituto Mexicano del Seguro Social.
 
-##### Sección II · DE LAS CONCESIONES Y PERMISOS
+##### SECCIÓN II · DE LAS CONCESIONES Y PERMISOS
 
 ###### Artículo 319.
 
@@ -3887,7 +3897,7 @@ II. Original y copia del otorgamiento o último acuerdo de prorroga vigente de c
 
 III. Original y copia de los documentos que acrediten la autorización.
 
-##### Sección III · DE LOS VEHÍCULOS DEL SERVICIO PÚBLICO
+##### SECCIÓN III · DE LOS VEHÍCULOS DEL SERVICIO PÚBLICO
 
 ###### Artículo 321.
 
@@ -3905,13 +3915,13 @@ V. Ruta, sitio o lugar en que se preste el servicio.
 
 A la solicitud deberá acompañarse original y copia de la factura o, en su caso, carta factura que ampare la propiedad del vehículo.
 
-##### Sección IV · DE LOS OPERADORES DE VEHÍCULOS DEL SERVICIO PÚBLICO
+##### SECCIÓN IV · DE LOS OPERADORES DE VEHÍCULOS DEL SERVICIO PÚBLICO
 
 ###### Artículo 322.
 
 En esta sección estarán inscritos los operadores, indicando el servicio público que prestan y el lugar en que se lleva a cabo dicho servicio, la antigüedad que tienen como tales y en su caso el sindicato o agrupación a que pertenecen. La antigüedad, deberá ser demostrada mediante oficio elaborado por el correspondiente sindicato o agrupación en caso de no estar afiliado a una agrupación, en especial la antigüedad deberá ser comprobada por medio de documentación idónea y fidedigna a juicio de la Secretaría.
 
-#### Capítulo V · DE LA RECTIFICACIÓN DE INSCRIPCIONES
+#### CAPÍTULO V · DE LA RECTIFICACIÓN DE INSCRIPCIONES
 
 ###### Artículo 323.
 
@@ -3933,7 +3943,7 @@ Si los errores materiales o de concepto se contienen en el documento relativo al
 
 La rectificación surtirá sus efectos una vez hecha a partir de la fecha de la inscripción rectificada.
 
-#### Capítulo VI · DE LA ANULACIÓN O CANCELACIÓN DE LAS INSCRIPCIONES
+#### CAPÍTULO VI · DE LA ANULACIÓN O CANCELACIÓN DE LAS INSCRIPCIONES
 
 ###### Artículo 327.
 
@@ -3943,9 +3953,9 @@ Las inscripciones se podrán cancelar por resolución judicial o por resolución
 
 Cuando una autoridad judicial notifique la nulidad o cancelación de una inscripción, o de un gravamen que se constituyó o del documento que la motivó, el o la titular del Registro procederá a hacer la inscripción.
 
-### Título NOVENO · DE LAS MEDIDAS DE SEGURIDAD, INFRACCIONES Y SANCIONES
+### TÍTULO NOVENO · DE LAS MEDIDAS DE SEGURIDAD, INFRACCIONES Y SANCIONES
 
-#### Capítulo I · DE LAS MEDIDAS DE SEGURIDAD
+#### CAPÍTULO I · DE LAS MEDIDAS DE SEGURIDAD
 
 ###### Artículo 329.
 
@@ -4023,7 +4033,7 @@ Cuando por sus condiciones físicas o mecánicas los vehículos no garanticen la
 
 En caso de que no se subsane la omisión, la unidad será retirada del servicio en forma definitiva, concediendo al concesionario, permisionario o conductor del servicio de trasporte entre particulares, un término improrrogable de noventa días naturales para que substituya el vehículo. De no hacerlo así, se revocará la concesión o se cancelará el permiso.
 
-#### Capítulo II · DE LAS INFRACCIONES Y SANCIONES
+#### CAPÍTULO II · DE LAS INFRACCIONES Y SANCIONES
 
 ###### Artículo 333.
 
@@ -4151,9 +4161,9 @@ En la comisión de las infracciones establecidas en la presente Ley, se consider
 
 En caso de reincidencia dentro del período de un año se duplicará la multa. Para los efectos de esta Ley, se entiende por reincidencia la comisión de las infracciones previstas en la misma en dos ocasiones o más, en un plazo de tres meses.
 
-###### Artículo 335 BIS.
+###### Artículo 335 bis.
 
-*ADICIONADO, P.O. 5 DE JULIO DE 2019*
+*ADICIONADO, P.O. 05 DE JULIO DE 2019*
 
 La utilización de cajones de estacionamiento, que para su fácil identificación deberán señalizarse con franjas, símbolos y letreros, tanto a nivel de piso, como verticales, destinados a vehículos que transporten personas con discapacidad sin contar con las placas y permisos a que se refieren los artículos 258 y 258 bis de la presente Ley, se sancionará de acuerdo a lo previsto por los reglamentos municipales en la materia. En caso de que algún municipio del Estado no cuente con su propio ordenamiento, se sancionará con multa de cincuenta a doscientas veces el valor diario de la Unidad de Medida y Actualización vigente.
 
@@ -4199,9 +4209,9 @@ Cuando el presunto infractor impugne los actos de la autoridad competente, se su
 
 Se hará acreedor a multa de trescientos a quinientas veces el valor diario de la Unidad de Medida y Actualización vigente, quien ofrezca o preste el servicio de transporte público de cualquier modalidad, y carezca de concesión o permiso otorgados por la autoridad competente.
 
-### Título DÉCIMO · DE LOS MEDIOS DE DEFENSA
+### TÍTULO DÉCIMO · DE LOS MEDIOS DE DEFENSA
 
-#### Capítulo ÚNICO · DE LOS RECURSOS
+#### CAPÍTULO ÚNICO · DE LOS RECURSOS
 
 ###### Artículo 341.
 
@@ -4209,9 +4219,9 @@ Se hará acreedor a multa de trescientos a quinientas veces el valor diario de l
 
 Las resoluciones y acuerdos administrativos, así como las sanciones por infracciones a esta Ley y reglamentos que dicten las autoridades competentes, que los interesados estimen ilegales, podrán ser recurridos mediante el recurso administrativo previsto en la Ley de Procedimiento Administrativo para el Estado de Coahuila de Zaragoza o cuando proceda, intentar la vía jurisdiccional conforme a la Ley del Procedimiento Contencioso Administrativo para el Estado de Coahuila de Zaragoza.
 
-### Título DÉCIMO PRIMERO · DEL ASEGURAMIENTO, ADMINISTRACIÓN, ENAJENACIÓN Y DISPOSICIÓN FINAL DE VEHÍCULOS AUTOMOTORES, ACCESORIOS O COMPONENTES ABANDONADOS
+### TÍTULO DÉCIMO PRIMERO · DEL ASEGURAMIENTO, ADMINISTRACIÓN, ENAJENACIÓN Y DISPOSICIÓN FINAL DE VEHÍCULOS AUTOMOTORES, ACCESORIOS O COMPONENTES ABANDONADOS
 
-#### Capítulo ÚNICO · DEL ASEGURAMIENTO Y DISPOSICIÓN FINAL DE VEHÍCULOS ABANDONADOS
+#### CAPÍTULO ÚNICO · DEL ASEGURAMIENTO Y DISPOSICIÓN FINAL DE VEHÍCULOS ABANDONADOS
 
 ###### Artículo 342.
 
@@ -4349,9 +4359,7 @@ Los vehículos no motorizados, como bicicletas y similares que acompañaren al v
 
 ###### Artículo 361.
 
-Una vez transcurrido el plazo de treinta días naturales, contados a partir de la fecha del aseguramiento, la Comisión deberá publicar en el Periódico Oficial del Estado, (sic)
-
-(sic) en un periódico de los de mayor circulación en el Estado, y en la página de internet que para el efecto sea designada, la Declaratoria de Abandono, otorgando un término de quince días hábiles para efecto de que, quien se considere interesado o su legítimo representante, manifieste lo que a su derecho convenga.
+Una vez transcurrido el plazo de treinta días naturales, contados a partir de la fecha del aseguramiento, la Comisión deberá publicar en el Periódico Oficial del Estado, en un periódico de los de mayor circulación en el Estado, y en la página de internet que para el efecto sea designada, la Declaratoria de Abandono, otorgando un término de quince días hábiles para efecto de que, quien se considere interesado o su legítimo representante, manifieste lo que a su derecho convenga.
 
 ###### Artículo 362.
 
@@ -4467,59 +4475,33 @@ Los supuestos no previstos en la presente Ley, para el caso del aseguramiento, a
 
 ## TRANSITORIOS
 
-**Transitorio PRIMERO.**
+PRIMERO.- La presente Ley entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-La presente Ley entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+SEGUNDO.- Se abroga la Ley de Tránsito y Transporte del Estado de Coahuila de Zaragoza, publicada en el Periódico Oficial del Gobierno del Estado el 19 de enero de 1996.
 
-**Transitorio SEGUNDO.**
+TERCERO.- Se abroga la Ley de Movilidad Sustentable para el Estado de Coahuila de Zaragoza, publicada en el Periódico Oficial del Gobierno del Estado el 26 de diciembre de 2014.
 
-Se abroga la Ley de Tránsito y Transporte del Estado de Coahuila de Zaragoza, publicada en el Periódico Oficial del Gobierno del Estado el 19 de enero de 1996.
+CUARTO.- Las concesiones para el transporte y distribución de agua potable expedidas conforme a las disposiciones de la Ley de Tránsito y Transporte del Estado de Coahuila de Zaragoza que se abroga, continuarán vigentes por el plazo para el cual fueron otorgadas.
 
-**Transitorio TERCERO.**
+QUINTO.- Los vehículos que actualmente se encuentren prestando el servicio de transporte especializado de personal y escolar con permiso vigente podrán seguir proporcionándolo, hasta en tanto concluya la vigencia del permiso correspondiente.
 
-Se abroga la Ley de Movilidad Sustentable para el Estado de Coahuila de Zaragoza, publicada en el Periódico Oficial del Gobierno del Estado el 26 de diciembre de 2014.
+SEXTO.- La vigencia de las licencias de conducir expedidas de conformidad con la Ley que se abroga en el artículo transitorio segundo del presente Decreto, continuarán vigentes por el plazo por el cual fueron otorgadas.
 
-**Transitorio CUARTO.**
+SÉPTIMO.- En un plazo no mayor a noventa días posteriores a la publicación de este ordenamiento, deberán de expedirse las adecuaciones a las Leyes y demás disposiciones reglamentarias y administrativas que resulten necesarias para la aplicación de la presente Ley.
 
-Las concesiones para el transporte y distribución de agua potable expedidas conforme a las disposiciones de la Ley de Tránsito y Transporte del Estado de Coahuila de Zaragoza que se abroga, continuarán vigentes por el plazo para el cual fueron otorgadas.
-
-**Transitorio QUINTO.**
-
-Los vehículos que actualmente se encuentren prestando el servicio de transporte especializado de personal y escolar con permiso vigente podrán seguir proporcionándolo, hasta en tanto concluya la vigencia del permiso correspondiente.
-
-**Transitorio SEXTO.**
-
-La vigencia de las licencias de conducir expedidas de conformidad con la Ley que se abroga en el artículo transitorio segundo del presente Decreto, continuarán vigentes por el plazo por el cual fueron otorgadas.
-
-**Transitorio SÉPTIMO.**
-
-En un plazo no mayor a noventa días posteriores a la publicación de este ordenamiento, deberán de expedirse las adecuaciones a las Leyes y demás disposiciones reglamentarias y administrativas que resulten necesarias para la aplicación de la presente Ley.
-
-**Transitorio OCTAVO.**
-
-Posterior a la publicación de la presente Ley, deberán instalarse el Consejo de Transporte y Movilidad Sustentable del Estado de Coahuila de Zaragoza y los Consejos Municipales de Transporte y Movilidad Sustentable.
+OCTAVO.- Posterior a la publicación de la presente Ley, deberán instalarse el Consejo de Transporte y Movilidad Sustentable del Estado de Coahuila de Zaragoza y los Consejos Municipales de Transporte y Movilidad Sustentable.
 
 Los consejos instalados conforme a las disposiciones de las leyes abrogadas por el presente Decreto, continuarán su funcionamiento ejerciendo las facultadas que de acuerdo a su naturaleza les correspondan en el presente ordenamiento hasta en tanto sean constituidos los establecidos en la presente Ley.
 
-**Transitorio NOVENO.**
+NOVENO.- Las concesiones otorgadas conforme a la Ley de Tránsito y Transporte del Estado de Coahuila de Zaragoza que abroga el artículo segundo transitorio de este Decreto, caducarán al término señalado en el título de concesión correspondiente. Al concluir su vigencia, el titular podrá solicitar a la autoridad competente el otorgamiento de una nueva concesión sin sujetarse a concurso, siempre y cuando se cumpla con los requisitos previstos en este ordenamiento para su expedición y su solicitud sea presentada dentro de los sesenta días hábiles anteriores a su vencimiento.
 
-Las concesiones otorgadas conforme a la Ley de Tránsito y Transporte del Estado de Coahuila de Zaragoza que abroga el artículo segundo transitorio de este Decreto, caducarán al término señalado en el título de concesión correspondiente. Al concluir su vigencia, el titular podrá solicitar a la autoridad competente el otorgamiento de una nueva concesión sin sujetarse a concurso, siempre y cuando se cumpla con los requisitos previstos en este ordenamiento para su expedición y su solicitud sea presentada dentro de los sesenta días hábiles anteriores a su vencimiento.
+DÉCIMO.- Los asuntos que se encuentren en trámite a la entrada en vigor de la presente Ley, serán resueltos por las autoridades competentes, en los términos del ordenamiento que se abroga.
 
-**Transitorio DÉCIMO.**
+DÉCIMO PRIMERO.- Las disposiciones reglamentarias derivadas de las leyes abrogadas por el presente Decreto, continuarán aplicándose en tanto no contravengan las disposiciones de esta Ley, hasta en tanto se expidan los reglamentos correspondientes.
 
-Los asuntos que se encuentren en trámite a la entrada en vigor de la presente Ley, serán resueltos por las autoridades competentes, en los términos del ordenamiento que se abroga.
+DÉCIMO SEGUNDO.- Por única vez, a la publicación de la presente reforma, la Comisión para la Supervisión y Control de la Administración de Vehículos Abandonados, definirá un procedimiento urgente para el destino final de los vehículos que se encuentran en los establecimientos de depósito por más de un año, a fin de detener el proceso de hacinamiento que provoca riesgos a la seguridad, medio ambiente y salud pública.
 
-**Transitorio DÉCIMO PRIMERO.**
-
-Las disposiciones reglamentarias derivadas de las leyes abrogadas por el presente Decreto, continuarán aplicándose en tanto no contravengan las disposiciones de esta Ley, hasta en tanto se expidan los reglamentos correspondientes.
-
-**Transitorio DÉCIMO SEGUNDO.**
-
-Por única vez, a la publicación de la presente reforma, la Comisión para la Supervisión y Control de la Administración de Vehículos Abandonados, definirá un procedimiento urgente para el destino final de los vehículos que se encuentran en los establecimientos de depósito por más de un año, a fin de detener el proceso de hacinamiento que provoca riesgos a la seguridad, medio ambiente y salud pública.
-
-**Transitorio DÉCIMO TERCERO.**
-
-La Secretaría tendrá un plazo no mayor a treinta días hábiles para dar cumplimiento a su obligación de distribuir la Cartilla de Derechos y Obligaciones de los Ciclistas al momento de expedir las licencias de conducir.
+DÉCIMO TERCERO.- La Secretaría tendrá un plazo no mayor a treinta días hábiles para dar cumplimiento a su obligación de distribuir la Cartilla de Derechos y Obligaciones de los Ciclistas al momento de expedir las licencias de conducir.
 
 DADO en el Salón de Sesiones del Congreso del Estado, en la Ciudad de Saltillo, Coahuila de Zaragoza, a los diecisiete días del mes de octubre del año dos mil diecisiete.
 
@@ -4529,17 +4511,7 @@ SERGIO GARZA CASTILLO.
 
 (RÚBRICA)
 
-DIPUTADA SECRETARIA
-
-MARTHA HORTENCIA GARAY CADENA.
-
-(RÚBRICA)
-
-DIPUTADA SECRETARIA
-
-CLAUDIA ELENA MORALES SALAZAR.
-
-(RÚBRICA)
+DIPUTADA SECRETARIA MARTHA HORTENCIA GARAY CADENA. (RÚBRICA) | DIPUTADA SECRETARIA CLAUDIA ELENA MORALES SALAZAR. (RÚBRICA)
 
 IMPRÍMASE, COMUNÍQUESE Y OBSÉRVESE
 
@@ -4547,65 +4519,41 @@ Saltillo, Coahuila de Zaragoza, a 6 de noviembre de 2017
 
 EL GOBERNADOR CONSTITUCIONAL DEL ESTADO
 
-RUBÉN IGNACIO MOREIRA VALDEZ.
+RUBÉN IGNACIO MOREIRA VALDEZ
 
 (RÚBRICA)
 
-EL SECRETARIO DE GOBIERNO
+EL SECRETARIO DE GOBIERNO VÍCTOR MANUEL ZAMORA RODRÍGUEZ (RÚBRICA) |
 
-VÍCTOR MANUEL ZAMORA RODRÍGUEZ
+*N. DE E. A CONTINUACION SE TRANSCRIBEN LOS ARTICULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS A LA PRESENTE LEY.*
 
-(RÚBRICA)
+P.O. 103 / 26 DE DICIEMBRE DE 2017 / DECRETO 1177
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado, sin perjuicio de lo dispuesto en los transitorios siguientes.
 
-P.O. 26 DE DICIEMBRE DE 2017.
+SEGUNDO. La Ley Orgánica de la Comisión Estatal de Seguridad Pública del Estado de Coahuila de Zaragoza continuará vigente, en lo que no se oponga al presente decreto, hasta la entrada en vigor del Reglamento Interior de la Secretaría de Seguridad Pública.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO 1177.- POR EL QUE "SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE TRANSPORTE Y MOVILIDAD SUSTENTABLE PARA EL ESTADO DE COAHUILA DE ZARAGOZA".]*
+TERCERO. La reforma a las disposiciones relativas a la Procuraduría para Niños, Niñas y la Familia como organismo público descentralizado que se crea mediante el presente decreto, entrarán en vigor una vez instalado su órgano de gobierno y se realice la entrega recepción con la dependencia centralizada de la administración pública estatal denominada de la misma forma a la cual sustituye.
 
-**Transitorio PRIMERO.**
+CUARTO. La reforma a las disposiciones relativas al órgano desconcentrado Instituto Registral y Catastral del Estado de Coahuila de Zaragoza, el cual sustituye al Instituto Coahuilense del Catastro y la Información Territorial y al Registro Público del Estado de Coahuila de Zaragoza, entrarán en vigor una vez que sea nombrado su titular y se realice la entrega recepción correspondiente.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado, sin perjuicio de lo dispuesto en los transitorios siguientes.
+Las disposiciones relativas al Instituto de Coahuilense de las Mujeres e Instituto Coahuilense de la Juventud entrarán en vigor una vez que se nombre a sus respectivos titulares y se realice la entrega recepción correspondiente.
 
-**Transitorio SEGUNDO.**
-
-La Ley Orgánica de la Comisión Estatal de Seguridad Pública del Estado de Coahuila de Zaragoza continuará vigente, en lo que no se oponga al presente decreto, hasta la entrada en vigor del Reglamento Interior de la Secretaría de Seguridad Pública.
-
-**Transitorio TERCERO.**
-
-La reforma a las disposiciones relativas a la Procuraduría para Niños, Niñas y la Familia como organismo público descentralizado que se crea mediante el presente decreto, entrarán en vigor una vez instalado su órgano de gobierno y se realice la entrega recepción con la dependencia centralizada de la administración pública estatal denominada de la misma forma a la cual sustituye.
-
-**Transitorio CUARTO.**
-
-La reforma a las disposiciones relativas al órgano desconcentrado Instituto Registral y Catastral del Estado de Coahuila de Zaragoza, el cual sustituye al Instituto Coahuilense del Catastro y la Información Territorial y al Registro Público del Estado de Coahuila de Zaragoza, entrarán en vigor una vez que sea nombrado su titular y se realice la entrega recepción correspondiente.
-
-Las disposiciones relativas al Instituto de (sic) Coahuilense de las Mujeres e Instituto Coahuilense de la Juventud entrarán en vigor una vez que se nombre a sus respectivos titulares y se realice la entrega recepción correspondiente.
-
-**Transitorio QUINTO.**
-
-La Secretaría de Finanzas en coordinación con la Secretaría de Fiscalización y Rendición de Cuentas, deberá realizar las acciones conducentes para extinguir el organismo descentralizado Instituto Coahuilense del Catastro y la Información Territorial, en términos de las disposiciones legales y administrativas aplicables.
+QUINTO. La Secretaría de Finanzas en coordinación con la Secretaría de Fiscalización y Rendición de Cuentas, deberá realizar las acciones conducentes para extinguir el organismo descentralizado Instituto Coahuilense del Catastro y la Información Territorial, en términos de las disposiciones legales y administrativas aplicables.
 
 SÉXTO. La Secretaría de Finanzas y la Secretaría de Fiscalización y Rendición de Cuentas en el ámbito de sus atribuciones, en coordinación con las dependencias o entidades competentes, deberán implementar la entrega recepción y las acciones necesarias para que los recursos humanos, materiales, financieros y presupuestales que corresponden a la Secretaría de la Juventud, a la Secretaría de las Mujeres, a la Comisión Estatal de Seguridad, al Instituto Coahuilense del Catastro y la Información Territorial, el Registro Público del Estado de Coahuila de Zaragoza y a la Procuraduría para Niños, Niñas y la Familia como dependencias de la administración pública centralizada, sean reasignados a las dependencias y entidades que los sustituyan y asuman sus atribuciones, de acuerdo a este decreto, a la Ley Orgánica de la Administración Pública del Estado de Coahuila de Zaragoza y demás disposiciones legales y administrativas.
 
 Los trabajadores que con motivo del cumplimiento del presente decreto deban quedar adscritos a una dependencia o entidad diferente a su actual centro de trabajo, en ninguna forma resultarán afectados en sus derechos laborales.
 
-**Transitorio SÉPTIMO.**
+SÉPTIMO. La Secretaría de Finanzas en coordinación con las autoridades competentes, deberá realizar las gestiones necesarias para las adecuaciones o modificaciones presupuestales para la implementación de este decreto.
 
-La Secretaría de Finanzas en coordinación con las autoridades competentes, deberá realizar las gestiones necesarias para las adecuaciones o modificaciones presupuestales para la implementación de este decreto.
+OCTAVO. La Secretaría de Gobierno, deberá llevar a cabo las acciones para dotar de recursos materiales, humanos y financieros al Instituto Registral y Catastral del Estado de Coahuila de Zaragoza, para su adecuado funcionamiento y debido cumplimiento de su objeto.
 
-**Transitorio OCTAVO.**
+Una vez que inicie sus funciones el Instituto Registral y Catastral del Estado de Coahuila de Zaragoza, como órgano desconcentrado de la Secretaría de Gobierno, los sistemas, la papelería, sellos y demás materiales de trabajo que tengan el nombre de Instituto Coahuilense del Catastro y la Información Territorial, y del Registro Público del Estado de Coahuila de Zaragoza respectivamente, serán válidos y se seguirán usando, hasta en tanto se realicen los ajustes procedentes a los sistemas y se adquieran los materiales o insumos antes mencionados, adecuados al presente decreto.
 
-La Secretaría de Gobierno, deberá llevar a cabo las acciones para dotar de recursos materiales, humanos y financieros al Instituto Registral y Catastral del Estado de Coahuila de Zaragoza, para su adecuado funcionamiento y debido cumplimiento de su objeto.
+NOVENO. El Reglamento Interior del Instituto Registral y Catastral del Estado de Coahuila de Zaragoza, se deberá expedir dentro del plazo de sesenta días hábiles, contados a partir de la fecha en que se nombre al titular del Instituto, como órgano desconcentrado de la Secretaría de Gobierno.
 
-Una vez que inicie sus funciones el Instituto Registral y Catastral del Estado de Coahuila de Zaragoza, como órgano desconcentrado de la Secretaría de Gobierno, los sistemas, la papelería,sellosydemás (sic) materialesdetrabajoquetenganel (sic) nombre de Instituto Coahuilense del Catastro y la Información Territorial, y del Registro Público del Estado de Coahuila de Zaragoza respectivamente, serán válidos y seseguiránusando (sic), hasta en tanto se realicen los ajustes procedentes a los sistemas y se adquieran los materiales o insumos antes mencionados, adecuados al presente decreto.
-
-**Transitorio NOVENO.**
-
-El Reglamento Interior del Instituto Registral y Catastral del Estado de Coahuila de Zaragoza, se deberá expedir dentro del plazo de sesenta días hábiles, contados a partir de la fecha en que se nombre al titular del Instituto, como órgano desconcentrado de la Secretaría de Gobierno.
-
-**Transitorio DÉCIMO.**
-
-Cuando en alguna disposición legal o administrativa otorguen facultades o se hagan menciones a la Secretaría de Desarrollo Social, a la Secretaría de Medio Ambiente, a la Secretaría de la Juventud, a la Secretaría de las Mujeres, a la Comisión Estatal de Seguridad, al Instituto Coahuilense del Catastro y la Información Territorial, y al Registro Público del Estado de Coahuila de Zaragoza, se entenderán conferidas o referidas de la siguiente forma:
+DÉCIMO. Cuando en alguna disposición legal o administrativa otorguen facultades o se hagan menciones a la Secretaría de Desarrollo Social, a la Secretaría de Medio Ambiente, a la Secretaría de la Juventud, a la Secretaría de las Mujeres, a la Comisión Estatal de Seguridad, al Instituto Coahuilense del Catastro y la Información Territorial, y al Registro Público del Estado de Coahuila de Zaragoza, se entenderán conferidas o referidas de la siguiente forma:
 
 Secretaría de Desarrollo Social a la Secretaría de Inclusión y Desarrollo Social.
 
@@ -4619,122 +4567,90 @@ Comisión Estatal de Seguridad a la Secretaría de Seguridad Pública.
 
 Instituto Coahuilense del Catastro y la Información Territorial o al Registro Público del Estado de Coahuila de Zaragoza al Instituto Registral y Catastral del Estado de Coahuila de Zaragoza.
 
-**Transitorio DÉCIMO PRIMERO.**
+DÉCIMO PRIMERO. Los asuntos en trámite que se encuentren pendientes en la Secretaría de Desarrollo Social, la Secretaría de Medio Ambiente, la Secretaría de la Juventud, la Secretaría de las Mujeres, la Comisión Estatal de Seguridad, el Instituto Coahuilense del Catastro y la Información Territorial, el Registro Público del Estado de Coahuila de Zaragoza y la Procuraduría para Niños, Niñas y la Familia, serán tramitados por las dependencias y entidades que corresponda de acuerdo al segundo párrafo del transitorio décimo primero, hasta su conclusión.
 
-Los asuntos en trámite que se encuentren pendientes en la Secretaría de Desarrollo Social, la Secretaría de Medio Ambiente, la Secretaría de la Juventud, la Secretaría de las Mujeres, la Comisión Estatal de Seguridad, el Instituto Coahuilense del Catastro y la Información Territorial, el Registro Público del Estado de Coahuila de Zaragoza y la Procuraduría para Niños, Niñas y la Familia, serán tramitados por las dependencias y entidades que corresponda de acuerdo al segundo párrafo del transitorio décimo primero, hasta su conclusión.
+DÉCIMO SEGUNDO. Los derechos y obligaciones derivados de convenios celebrados por la Secretaría de Desarrollo Social, la Secretaría de Medio Ambiente, la Secretaría de la Juventud, la Secretaría de las Mujeres, la Comisión Estatal de Seguridad, el Instituto Coahuilense del Catastro y la Información Territorial, el Registro Público del Estado de Coahuila de Zaragoza y la Procuraduría para Niños, Niñas y la Familia, serán asumidos por las dependencias y entidades que corresponda de acuerdo al segundo párrafo del transitorio décimo primero.
 
-**Transitorio DÉCIMO SEGUNDO.**
+DÉCIMO TERCERO. Los reglamentos interiores de las dependencias a que se refiere el presente decreto, deberán adecuarse dentro de los noventa días siguientes a la entrada en vigor del presente decreto.
 
-Los derechos y obligaciones derivados de convenios celebrados por la Secretaría de Desarrollo Social, la Secretaría de Medio Ambiente, la Secretaría de la Juventud, la Secretaría de las Mujeres, la Comisión Estatal de Seguridad, el Instituto Coahuilense del Catastro y la Información Territorial, el Registro Público del Estado de Coahuila de Zaragoza y la Procuraduría para Niños, Niñas y la Familia, serán asumidos por las dependencias y entidades que corresponda de acuerdo al segundo párrafo del transitorio décimo primero.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veintidós días del mes de diciembre del año dos mil diecisiete.
 
-**Transitorio DÉCIMO TERCERO.**
+P.O. 102 / 21 DE DICIEMBRE DE 2018 / DECRETO 97
 
-Los reglamentos interiores de las dependencias a que se refiere el presente decreto, deberán adecuarse dentro de los noventa días siguientes a la entrada en vigor del presente decreto.
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-P.O. 21 DE DICIEMBRE DE 2018.
+SEGUNDO.- Se derogan las disposiciones que se opongan al presente decreto.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 97.- SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE TRANSPORTE Y MOVILIDAD SUSTENTABLE PARA EL ESTADO DE COAHUILA DE ZARAGOZA”.]*
+TERCERO.- Los permisionarios y concesionarios del transporte público de pasajeros o de carga, contarán con un plazo que no excederá del primero de enero del año dos mil veinte, para cumplir con la antigüedad que establece la presente Ley para los vehículos afectos a la prestación del servicio, siempre que la unidad respectiva cuente con las condiciones físico mecánicas y de seguridad que la modalidad del servicio requiere para su adecuado funcionamiento y garantía de la seguridad de los usuarios
 
-**Transitorio PRIMERO.**
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los cuatro días del mes de diciembre del año dos mil dieciocho.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+P.O. 54 / 05 DE JULIO DE 2019 / DECRETO 296
 
-**Transitorio SEGUNDO.**
+PRIMERO - El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-Se derogan las disposiciones que se opongan al presente decreto.
+SEGUNDO.- La Secretaría de Salud deberá adecuar en sus gestiones relacionadas con la emisión del Certificado de Discapacidad, los lineamientos que, para tal efecto emita el Sector Salud del Gobierno Federal, así como observar lo dispuesto en las Normas Oficiales Mexicanas correspondientes.
 
-**Transitorio TERCERO.**
+TERCERO.- La Secretaría de Salud, en coordinación con la Secretaría de Infraestructura, Desarrollo Urbano y Movilidad y la Administración Fiscal General del Gobierno del Estado de Coahuila de Zaragoza, deberán realizar las gestiones necesarias para la implementación y emisión del permiso temporal de estacionamiento por discapacidad motora, en un plazo de hasta ciento ochenta días naturales contados a partir de la entrada en vigor del presente decreto.
 
-Los permisionarios y concesionarios del transporte público de pasajeros o de carga, contarán con un plazo que no excederá del primero de enero del año dos mil veinte, para cumplir con la antigüedad que establece la presente Ley para los vehículos afectos a la prestación del servicio, siempre que la unidad respectiva cuente con las condiciones físico mecánicas y de seguridad que la modalidad del servicio requiere para su adecuado funcionamiento y garantía de la seguridad de los usuarios
+CUARTO.- Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se cubrirán con cargo al presupuesto aprobado a las dependencias y entidades involucradas para el ejercicio fiscal respectivo y subsecuentes.
 
-P.O. 5 DE JULIO DE 2019.
+QUINTO.- Se dejan sin efectos las disposiciones que se opongan a lo previsto en el presente decreto.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 296.- SE MODIFICA EL ARTÍCULO 257 Y SE ADICIONAN LOS ARTÍCULOS 258 BIS, 258 BIS 1, 259 BIS Y 259 BIS 1 A LA LEY ESTATAL DE SALUD; SE ADICIONAN LOS ARTÍCULO (SIC) 258 BIS, 258 BIS (SIC) 335 BIS A LA LEY DE TRANSPORTE Y MOVILIDAD SUSTENTABLE PARA EL ESTADO DE COAHUILA DE ZARAGOZA”.]*
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los doce días del mes de junio del año dos mil diecinueve.
 
-**Transitorio PRIMERO.**
+P.O. 85 / 22 DE OCTUBRE DE 2019 / DECRETO 362
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Transitorio SEGUNDO.**
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veinticinco días del mes de septiembre del año dos mil diecinueve.
 
-La Secretaría de Salud deberá adecuar en sus gestiones relacionadas con la emisión del Certificado de Discapacidad, los lineamientos que, para tal efecto emita el Sector Salud del Gobierno Federal, así como observar lo dispuesto en las Normas Oficiales Mexicanas correspondientes.
+P.O. 94 / 22 DE NOVIEMBRE DE 2019 / DECRETO 369
 
-**Transitorio TERCERO.**
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-La Secretaría de Salud, en coordinación con la Secretaría de Infraestructura, Desarrollo Urbano y Movilidad y la Administración Fiscal General del Gobierno del Estado de Coahuila de Zaragoza, deberán realizar las gestiones necesarias para la implementación y emisión del permiso temporal de estacionamiento por discapacidad motora, en un plazo de hasta ciento ochenta días naturales contados a partir de la entrada en vigor del presente decreto.
+SEGUNDO.-Se derogan las disposiciones que se opongan al presente decreto.
 
-**Transitorio CUARTO.**
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los dieciséis días del mes de octubre del año dos mil diecinueve.
 
-Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se cubrirán con cargo al presupuesto aprobado a las dependencias y entidades involucradas para el ejercicio fiscal respectivo y subsecuentes.
+P.O. 105 / 31 DE DICIEMBRE DE 2019 / DECRETO 527
 
-**Transitorio QUINTO.**
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-Se dejan sin efectos las disposiciones que se opongan a lo previsto en el presente decreto.
-
-P.O. 22 DE OCTUBRE DE 2019.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO 362.- SE ADICIONA LA FRACCIÓN XL DEL ARTÍCULO 3 Y REFORMAN EL ARTÍCULO 81 Y 184, ASÍ COMO LA FRACCIÓN IV DEL ARTÍCULO 185, EL ARTÍCULO 186, LA FRACCIÓN VI DEL ARTÍCULO 213 Y LA FRACCIÓN II DEL ARTÍCULO 216, DE LA LEY DE TRANSPORTE Y MOVILIDAD SUSTENTABLE PARA EL ESTADO DE COAHUILA DE ZARAGOZA”.]*
-
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-P.O. 22 DE NOVIEMBRE DE 2019.
-
-*[N. DE E. TRANSITORIOS DEL "DECRETO 369.- SE REFORMA LA FRACCIÓN VI DEL ARTÍCULO 100, ASÍ MISMO SE ADICIONA LA FRACCIÓN XII DEL ARTÍCULO 178, AMBOS DE LA LEY DE TRANSPORTE Y MOVILIDAD SUSTENTABLE PARA EL ESTADO DE COAHUILA DE ZARAGOZA".]*
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Transitorio SEGUNDO.**
-
-Se derogan las disposiciones que se opongan al presente decreto.
-
-P.O. 31 DE DICIEMBRE DE 2019.
-
-*[N. DE E. TRANSITORIOS DEL "DECRETO 527.- SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE TRANSPORTE Y MOVILIDAD SUSTENTABLE PARA EL ESTADO DE COAHUILA DE ZARAGOZA".]*
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Transitorio SEGUNDO.**
-
-Las unidades o vehículos que se utilicen para la prestación del servicio especializado escolar, deberán cumplir con la antigüedad que señala la presente Ley en forma gradual. En razón de lo anterior a partir de la entrada en vigor del presente decreto y hasta el 31 de diciembre del año dos mil veintidós la antigüedad de los vehículos que prestan el servicio en esta modalidad será de veinte años.
+SEGUNDO.- Las unidades o vehículos que se utilicen para la prestación del servicio especializado escolar, deberán cumplir con la antigüedad que señala la presente Ley en forma gradual. En razón de lo anterior a partir de la entrada en vigor del presente decreto y hasta el 31 de diciembre del año dos mil veintidós la antigüedad de los vehículos que prestan el servicio en esta modalidad será de veinte años.
 
 A partir del primero de enero del año dos mil veintitrés y hasta el 31 de diciembre del año dos mil veinticuatro la antigüedad que deberán cumplir será de dieciocho años y comenzando el primero de enero del año dos mil veinticinco la antigüedad del vehículo deberá ser de quince años.
 
 Este beneficio solo lo podrán obtener aquéllas unidades que derivado de la revisión física mecánica de la misma, se encuentren en condiciones óptimas para su adecuado funcionamiento y garantía de la seguridad de los usuarios que la modalidad del servicio requiere.
 
-**Transitorio TERCERO.**
+TERCERO.- Los conductores que prestan el servicio de transporte entre particulares por medio de una plataforma tecnológica, desde antes de la entrada en vigor del presente decreto, no les será exigible portar la licencia de conducir Tipo D, sino hasta que expire la vigencia de su licencia de conducir.
 
-Los conductores que prestan el servicio de transporte entre particulares por medio de una plataforma tecnológica, desde antes de la entrada en vigor del presente decreto, no les será exigible portar la licencia de conducir Tipo D, sino hasta que expire la vigencia de su licencia de conducir.
+CUARTO.- Se derogan las disposiciones que se opongan al presente decreto.
 
-**Transitorio CUARTO.**
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veintisiete días del mes de diciembre del año dos mil diecinueve.
 
-Se derogan las disposiciones que se opongan al presente decreto.
+P.O. 65 / 14 DE AGOSTO DE 2020 / DECRETO 662
 
-P.O. 14 DE AGOSTO DE 2020.
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 662.- SE REFORMA LA FRACCIÓN VI DEL ARTÍCULO 251 DE LA LEY DE TRANSPORTE Y MOVILIDAD SUSTENTABLE PARA EL ESTADO DE COAHUILA DE ZARAGOZA”.]*
+ARTÍCULO SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente decreto.
 
-**Artículo PRIMERO.**
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los treinta días del mes de junio del año dos mil veinte.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+P.O. 40 / 20 DE MAYO DE 2025 / DECRETO 248
 
-**Artículo SEGUNDO.**
+Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-Se derogan todas las disposiciones que se opongan al presente decreto.
+Segundo.- Se derogan todas las disposiciones que se opongan al presente decreto.
 
-P.O. 20 DE MAYO DE 2025.
+DADO en el Salón de Sesiones del Congreso del Estado, en la Ciudad de Saltillo, Coahuila de Zaragoza, a los ocho días del mes de abril del año dos mil veinticinco.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 248.- SE ADICIONA LA FRACCIÓN V AL ARTÍCULO 164 DE LA LEY DE TRANSPORTE Y MOVILIDAD SUSTENTABLE PARA EL ESTADO DE COAHUILA DE ZARAGOZA”.]*
+OFICIO DE NOTIFICACIÓN EMITIDO POR LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, DONDE SE INFORMAN DE LOS PUNTOS RESOLUTIVOS DE LA SENTENCIA DICTADA DENTRO DE LOS AUTOS DE LA ACCIÓN DE INCONSTITUCIONALIDAD 157/2017, RECIBIDO POR EL CONGRESO DEL ESTADO DE COAHUILA DE ZARAGOZA EN FECHA 28 DE JULIO DE 2020, PUNTOS RESOLUTIVOS CONTENIDOS EN EL OFICIO NÚM. SGA/MOKM/233/2020, MISMO QUE SEÑALA LO SIGUIENTE:
 
-**Transitorio Primero.**
+“El Tribunal Pleno, en su sesión celebrada el veinte tres de julio del dos mil veinte, resolvió la acción de inconstitucionalidad 157/2017, promovida por la Comisión Nacional de Derechos Humanos, en los términos siguientes:
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+“PRIMERO. Es procedente y fundada la presente acción de inconstitucionalidad.
 
-**Transitorio Segundo.**
+SEGUNDO. Se declara la invalidez de los artículos 309, fracciones I, en su porción normativa “por nacimiento”, y III, de la Ley de Transporte y Movilidad Sustentable para el estado de Coahuila de Zaragoza, expedida mediante el Decreto 976, Publicado en el Periódico Oficial de dicha entidad federativa el diez de noviembre del dos mil diecisiete, de conformidad con lo expuesto en el apartado VI de esta decisión, la cual surtirá sus efectos a partir de la notificación de los puntos resolutivos de esta sentencia al Congreso del Estado de Coahuila de Zaragoza, en los términos precisados en el apartado VII de esta determinación.
 
-Se derogan todas las disposiciones que se opongan al presente decreto.
+TERCERO. Publíquese esta resolución en el Diario Oficial de la Federación, en el Periódico Oficial del Estado de Coahuila de Zaragoza, así como en el Semanario Judicial de la Federación y su Gaceta.”.

@@ -5,22 +5,18 @@ slug: jalisco_ley_de_movilidad
 kind: ley
 jurisdiction: Jalisco
 published: '2022-10-19'
-last_reform: '2026-10-29'
-articles: 430
+last_reform: '2026-12-04'
+articles: 431
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=160670&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-10'
-audit: atrasado
-audit_date: '2026-12-22'
-pending_reforms:
-- published: '2026-12-04'
-  gazette: Periódico Oficial «El Estado de Jalisco»
-  decree: 30217/LXIV/26
-  in_force: '2026-12-05'
-  articles:
-  - '5'
-  - '119'
-  - 376 Bis
+publisher: Suprema Corte de Justicia de la Nación y actualizado con el que publica el congreso del estado
+captured: '2026-12-23'
+audit: coincide
+audit_date: '2026-12-23'
+congress_source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20de%20Movilidad,%20Seguridad%20Vial%20y%20Transporte%20del%20Estado%20de%20Jalisco-141226.doc
+updated_articles:
+- Artículo 5
+- Artículo 119
+- Artículo 376 Bis
 ---
 
 # Ley de Movilidad, Seguridad Vial y Transporte del Estado de Jalisco
@@ -131,11 +127,7 @@ V. Que se establezcan protocolos, procesos y lineamientos que prioricen a las pe
 
 ###### Artículo 5.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 1 DE AGOSTO DE 2023*
-
 Glosario.
-
-*REFORMADO [N. DE E. REPUBLICADO ESTE PÁRRAFO], P.O. 1 DE AGOSTO DE 2023*
 
 1\. Para efectos de esta Ley, se entenderá por:
 
@@ -150,8 +142,6 @@ IV. Ajustes razonables: Modificaciones y adaptaciones necesarias y adecuadas que
 V. Alcancía: Dispositivo de cobro de la tarifa del transporte público que coexiste con el sistema de prepago automatizado o electrónico.
 
 VI. Alcoholímetro: Aparato para medir la cantidad de alcohol presente en el aire espirado por una persona.
-
-*REFORMADA, P.O. 1 DE AGOSTO DE 2023*
 
 VII. Aplicación Móvil: Programa informático o plataforma electrónica de geolocalización para la búsqueda y contacto virtual de prestadores del servicio de transporte privado de punto a punto, ejecutada en dispositivos fijos o móviles, mediante el uso de Internet;
 
@@ -181,15 +171,9 @@ XIX. Banqueta: Espacio público que comprende del inicio del arroyo vial al lím
 
 XX. Base de Datos sobre Movilidad y Seguridad Vial: Las bases de datos a la que se refieren los artículos 94 y 95 de la presente Ley.
 
-*REFORMADA, P.O. 29 DE OCTUBRE DE 2026*
-
 XXI. Bicicleta: Vehículo de dos o más ruedas, alineadas o no, destinado a la movilidad activa, propulsado exclusivamente por la fuerza humana mediante pedales.
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 29 DE OCTUBRE DE 2026*
-
 XXI Bis. Bicicleta Eléctrica: Vehículo de circulación para la movilidad activa, de propulsión principalmente humana mediante pedales, asistido por un motor eléctrico auxiliar de baja potencia, con batería u otro mecanismo equivalente, cuya asistencia se interrumpe al alcanzar la velocidad máxima prevista de veinticinco kilómetros por hora.
-
-*REFORMADA, P.O. 1 DE AGOSTO DE 2023*
 
 XXII. Botón de auxilio: Herramienta o aplicación de respuesta y acción inmediata, automatizada con vinculación a las autoridades, que se acciona en situaciones de riesgo que ponga en peligro la vida, libertad, integridad o cualquier tipo de emergencia que requiera de una atención inmediata, disponible para las personas usuarias del servicio de transporte público y del servicio de transporte privado de punto a punto, mismo que debe encontrarse de manera visible y accesible, diseñado para proporcionar seguridad a las personas usuarias, en los términos de la presente Ley, su reglamento y demás disposiciones legales y normativas aplicables.
 
@@ -201,7 +185,7 @@ XXV. Calidad del servicio: Niveles cualitativos y cuantitativos de la eficiencia
 
 XXVI. Calle: Las superficies de terreno que son destinadas dentro de una población para la circulación de personas peatonas, vehículos no motorizados y vehículos motorizados; incluye áreas de espacio público no sólo destinadas al tránsito sino a la estancia y disfrute, como banquetas y camellones.
 
-XXVII. Calle completa: Aquella diseñada para facilitar el tránsito seguro de las personas usuarias de las vías, de conformidad con la jerarquía de la movilidad, que propician la convivencia y los desplazamientos accesibles y eficientes. Consideran criterios de diseño universal, la ampliación de banquetas o espacios compartidos de circulación peatonal y vehicular libres de obstáculos, el redimensionamiento de carriles para promover velocidades seguras. carriles exclusivos para el transporte público, infraestructura ciclista, así como señalética adecuada y visible en todo momento.
+XXVII. Calle completa: Aquella diseñada para facilitar el tránsito seguro de las personas usuarias de las vías, de conformidad con la jerarquía de la movilidad, que propician la convivencia y los desplazamientos accesibles y eficientes. Consideran criterios de diseño universal, la ampliación de banquetas o espacios compartidos de circulación peatonal y vehicular libres de obstáculos, el redimensionamiento de carriles para promover velocidades seguras, carriles exclusivos para el transporte público, infraestructura ciclista, así como señalética adecuada y visible en todo momento.
 
 XXVIII. Calzadas: Las calles con amplitud de avenidas, en las que existe camellón o jardín separador de los sentidos de la circulación o las así definidas por la autoridad municipal.
 
@@ -252,8 +236,6 @@ L. Dispositivo de control de tránsito: Conjunto de señales, marcas, dispositiv
 LI. Dispositivo de seguridad: Aditamento, sistema o mecanismo dispuesto para las personas en favor de la seguridad de la vida, la salud y la integridad durante sus traslados.
 
 LII. Educación vial: Actividad cuya finalidad es promover una cultura vial en la población, dirigida a todas las personas usuarias de la vía, con el objeto de generar cambios en los patrones de comportamiento social.
-
-*REFORMADA [N. DE E. ADICIONADA], P.O. 1 DE AGOSTO DE 2023*
 
 LII Bis. Empresas de Redes de transporte: Son las sociedades mercantiles constituidas en los términos que establezca la Ley, para operar en los Estados Unidos Mexicanos, cuyo objeto sea entre otros, la prestación del Servicio de Transporte Privado de personas, mediante la administración, operación o promoción de aplicaciones móviles y plataformas informáticas, desarrollo de programas de cómputo o prestación de servicios tecnológicos de su propiedad o sus subsidiarias o filiales, basadas en el desarrollo de las tecnologías de los dispositivos inteligentes y los sistemas de posicionamiento global, conocido como Servicio de Transporte Privado de Punto a Punto.
 
@@ -309,6 +291,8 @@ LXXVII. Intersección: Superficie común donde convergen dos o más flujos en do
 
 LXXVIII. Interseccionalidad: Conjunto de desigualdades múltiples que coinciden o interceptan en una persona o grupo, aumentando su situación desfavorecida, riesgo, exposición o vulnerabilidad al hacer uso de la vía.
 
+LXXVIII Bis. Intimidación vial: El uso de un vehículo motorizado o automotor, sea de servicio público o particular, ya sea de manera negligente, deliberada o agresiva, con la intención clara, mediante conductas que busquen generar miedo, presión o sometimiento en personas usuarias de la vía con derecho preferente, sin que sea necesario que se produzca un daño físico directo.
+
 LXXIX. Inventario vial: Levantamiento sobre características básicas de secciones, geometrías y el estado actual de una calle en un plano, así como la ubicación de mobiliario, infraestructura, o cualquier otra característica del espacio que se requiera para el anteproyecto de una nueva vía.
 
 LXXX. Lengua de Señas Mexicana: Sistema lingüístico que consiste en una serie de signos gestuales articulados con las manos y acompañados de expresiones faciales, mirada intencional y movimiento corporal, dotados de función lingüística.
@@ -327,7 +311,7 @@ LXXXVI. Maquinaria agrícola: Es aquella autopropulsada o remolcada, que tiene c
 
 LXXXVII. Motocicleta: Vehículo motorizado, de dos o más ruedas utilizado para el transporte de personas pasajeras o de carga, propulsado por un motor de combustión interna, eléctrico o algún otro tipo de mecanismo que utilice otro tipo de energía que proporcione una potencia continua normal mayor a un kilómetro (1.34HP), o cuyo motor de combustión tenga un volumen desplazado mayor a cuarenta centímetros cúbicos. Sin ser limitativo, sino enunciativo, una motocicleta puede incluir denominaciones de bicimoto, motocicleta sidecar, trimoto y cuatrimoto, con capacidad de operar tanto en carretera como en otras superficies.
 
-LXXXVIII. Motociclistas (sic): Persona que conduce un vehículo motorizado denominado motocicleta.
+LXXXVIII. Motociclistas: (sic) Persona que conduce un vehículo motorizado denominado motocicleta.
 
 LXXXIX. Motopuerto: Espacio de estacionamiento destinado para el uso exclusivo de motocicletas.
 
@@ -415,11 +399,7 @@ CXXX. Señalización: Conjunto de dispositivos, marcas y señales que indican la
 
 CXXXI. Servicio de transporte: Actividad mediante la cual la autoridad competente otorga un permiso o autorización a personas físicas o morales para que suministren el servicio de transporte para satisfacer las necesidades de movilidad de las personas, bienes y mercancías, de conformidad con la normatividad aplicable.
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 1 DE AGOSTO DE 2023*
-
 CXXXI Bis. Servicio de Transporte Privado de Punto a Punto: Es el servicio que se oferta, contrata y paga a través de una aplicación móvil administrada por empresas de redes de transporte previamente registradas ante la Secretaría.
-
-*REFORMADA, P.O. 1 DE AGOSTO DE 2023*
 
 CXXXII. Servicio de transporte público: Actividad mediante la cual la autoridad competente satisface las necesidades de transporte accesible e incluyente, dentro del área de su jurisdicción.
 
@@ -477,8 +457,6 @@ CLVIII. Vehículo motorizado: Vehículo de transporte terrestre de personas pasa
 
 CLIX. Vehículo no motorizado: Vehículo de tracción humana como bicicleta, monociclo, triciclo, cuatriciclo; vehículos recreativos como patines, patinetas o monopatines; incluye aquellos asistidos por motor de baja potencia no susceptible de alcanzar velocidades mayores a veinticinco kilómetros por hora y los que son utilizados por personas con discapacidad.
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 29 DE OCTUBRE DE 2026*
-
 CLIX Bis. VEMP: Vehículo Eléctrico de Movilidad Personal dispositivos de dos o más ruedas, propulsados por motor eléctrico o cualquier mecanismo que utilice otro tipo de energía para su impulso, diseñados para el transporte individual en distancias cortas, que no requieren asiento ni cabina cerrada. Desarrollan velocidades de operación superiores de seis kilómetros por hora hasta veinticinco kilómetros por hora, los que superen dicha velocidad serán considerados vehículos motorizados de operación individual. La norma técnica definirá las características particulares de las unidades previstas en la presente fracción.
 
 CLX. Vehículo pesado o de carga: Vehículo automotor de operación libre, destinado al transporte de carga, mayor a dos ejes.
@@ -522,8 +500,6 @@ CLXXVIII. Víctimas: Personas físicas que hayan sufrido algún daño o menoscab
 CLXXIX. Zona prohibida: Los espacios donde se encuentren señalamientos restrictivos de circulación y/o estacionamiento.
 
 CLXXX. Zonas peatonales: Son las que sirven exclusivamente para el tránsito, disfrute, permanencia o resguardo de personas peatonas, debiendo quedar cerradas al acceso de vehículos motorizados o que por su velocidad pueda ocasionar riesgo a las personas peatonas. En algunos casos, los vehículos no motorizados tampoco serán permitidos.
-
-*REFORMADA [N. DE E. ADICIONADA], P.O. 29 DE OCTUBRE DE 2026*
 
 CLXXXI. Zona de Circulación Preferente: Área específica, debidamente delimitada, declarada y señalizada por la autoridad competente, en la que se otorga prioridad operativa adicional a uno o más modos de transporte sustentable, seguro o estratégico como lo es para las personas peatonas, bicicletas, bicicletas eléctricas, vehículos eléctricos de movilidad personal, transporte público, vehículos de emergencia o unidades de carga con autorización específica, entre otros; bajo condiciones y horarios determinados, con el fin de reducir siniestros viales mediante velocidades seguras, optimizar la movilidad, disminuir emisiones y garantizar el acceso equitativo.
 
@@ -2869,7 +2845,7 @@ De los requisitos.
 
 5\. Las ambulancias deberán cumplir con lo establecido en la norma oficial aplicable, así como la regulación de los servicios de salud y atención médica prehospitalaria, según las diferentes clasificaciones y deberán portar placas que las identifiquen como prestadoras del servicio específico en los términos del reglamento de la presente Ley.
 
-6\. El transporte público y particular deberá rebasar a la persona ciclista por el carril de la izquierda o guardando al menos metro y medio de distancia, conservará al menos siete metros cuando la persona ciclista esté en movimiento y al menos cinco metros cuando se encuentre detenido en espera de su derecho de paso.
+6\. Las personas conductoras de vehículos motorizados o automotor o motocicleta, público o particular, deberán rebasar a la persona ciclista por el carril de la izquierda guardando al menos metro y medio de distancia, conservará al menos siete metros cuando la persona ciclista este en movimiento y al menos cinco metros cuando se encuentre detenido en espera de su derecho de paso.
 
 ###### Artículo 120.
 
@@ -6627,6 +6603,28 @@ VI. La licencia o permiso de la persona conductora podrá ser suspendido a la pe
 
 2\. La Secretaría de Seguridad en coordinación con la Secretaría, en el ámbito de sus respectivas competencias, integrarán un registro de personas sancionadas por la conducción de vehículos en los términos previstos en el presente artículo y del numeral 1 fracción III del artículo 386 de esta Ley.
 
+###### Artículo 376 Bis.
+
+Arresto administrativo por intimidación vial.
+
+1\. Se sancionará con arresto administrativo de veinticuatro a treinta y seis horas a las personas conductoras de vehículos motorizados o automotor o motocicleta, público o particular que cometan alguna de las siguientes conductas de intimidación vial en contra de las personas con derecho de preferencia señaladas en el artículo 27 de esta Ley:
+
+I. Dirigir o aproximar el vehículo de manera abrupta, o realizar aceleraciones y desaceleraciones innecesarias dentro del espacio de seguridad de las personas ciclistas que se refiere el artículo 119 numeral 6, o del resto de las personas con derecho de preferencia;
+
+II. Seguir o perseguir de manera persistente y hostil a personas con derecho de preferencia por una distancia superior a 100 metros o durante más de 60 segundos, manteniendo una proximidad menor al derecho de preferencia señaladas en el artículo 27 de esta Ley;
+
+III. Embestir o simular una trayectoria de impacto contra personas con derecho de preferencia o su medio de transporte en más de una ocasión consecutiva, sin que se llegue a producir un contacto físico;
+
+IV. Accionar el dispositivo sonoro (claxon) o proyectar ráfagas de luz en más de dos ocasiones, con el único objeto de coaccionar o presionar para obligar a ceder el espacio de circulación.
+
+2\. La sanción de arresto a que se refiere el numeral anterior podrá ser conmutada por la autoridad calificante, a petición de la persona infractora, por noventa horas de trabajo en favor de la comunidad, orientadas al mantenimiento de la infraestructura ciclista o peatonal del Estado.
+
+Para que proceda dicha conmutación, se deberá acreditar la asistencia y aprobación del curso de sensibilización sobre los derechos de las personas ciclistas y usuarias de la vía, de conformidad con el artículo 367, numeral 2 de esta Ley. En caso de incumplimiento de las jornadas o del curso, se estará a lo dispuesto por el artículo 394, numeral 2.
+
+3\. Cuando las conductas descritas en el numeral 1 de este artículo se cometan por razones de género o medie reincidencia, la conmutación de la sanción no eximirá a la persona infractora de la obligación de asistir y acreditar los cursos de sensibilización y capacitación dictados por la Secretaría de Igualdad Sustantiva entre Mujeres y Hombres.
+
+4\. Las personas con derecho de preferencia señaladas en el artículo 27 contarán con el auxilio y apoyo inmediato de las autoridades viales estatales, municipales y metropolitanas en caso de ser víctimas de intimidación vial.
+
 ###### Artículo 377.
 
 Cancelación de la licencia de conducir.
@@ -7390,3 +7388,69 @@ c) Generar proyectos para la adecuación de la señalización vial aplicable a v
 **Transitorio CUARTO.**
 
 La Agencia Metropolitana de Servicios de Infraestructura para la Movilidad en el ámbito de sus respectivas competencias, dispondrán de un plazo de 365 días naturales a partir de la entrada en vigor del presente decreto, para adecuar la señalización vial aplicable a vehículos no motorizados o activos, bicicletas eléctricas y vehículos eléctricos de movilidad personal en los corredores metropolitanos en caso de viabilidad técnica y financiera.
+
+ARTÍCULOS TRANSITORIOS DEL DECRETO 30217/LXIV/26**
+
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
+
+SEGUNDO. La Secretaría de Transporte en coordinación con la Secretaría de Seguridad y los municipios de la entidad, deberán emitir en un plazo no mayor a ciento ochenta días naturales posteriores a la entrada de vigor del presente decreto:
+
+Los protocolos de actuación para la identificación, registro y documentación de las conductas tipificadas en el Artículo 376 Bis. Dichos los protocolos deberán establecer que la intervención de los elementos operativos de seguridad se circunscriba exclusivamente a la detección de la conducta, la protección inmediata de la persona afectada, la documentación de los hechos y, en su caso, la presentación de la persona probable infractora ante la autoridad competente, sin asumir funciones de calificación o sanción.
+
+Las modificaciones al curso de sensibilización sobre los derechos de las personas ciclistas, el cual deberá incluir perspectiva de género y derechos humanos.
+
+Los lineamientos para la supervisión y acreditación del trabajo comunitario a que se refiere el presente artículo.
+
+TERCERO. La Secretaría de Transporte, la Secretaría de Seguridad y los municipios de la entidad deberán adecuar lo correspondiente en un plazo no mayor a ciento ochenta días naturales sus reglamentos en materia de seguridad vial y movilidad, a fin de armonizarlos con las disposiciones establecidas en el presente decreto y garantizar su aplicación efectiva en el ámbito de sus respectivas competencias.
+
+CUARTO. La Secretaría de Transporte, la Secretaría de Seguridad y los municipios de la entidad deberá implementar una campaña de difusión sobre el contenido y alcances del presente Decreto, dirigida tanto a la ciudadanía en general como a los servidores públicos encargados de su aplicación, la cual deberá permanecer activa durante el tiempo que consideren necesario a la entrada en vigor del presente decreto.
+
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 30242/LXIV/26**
+
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
+
+SEGUNDO. El Poder Ejecutivo del Estado, a través de sus dependencias competentes, contará con un plazo de ciento ochenta días naturales a partir de la entrada en vigor del presente decreto para:
+
+Realizar la adecuación del reglamento de la presente Ley conforme este decreto.
+
+Elaborar la norma técnica de vehículos eléctricos de movilidad personal y vehículos motorizados de operación personal conforme las características de los mismos.
+
+Establecer criterios generales para el registro simplificado previsto en el presente decreto.
+
+TERCERO. Los 125 municipios del Estado de Jalisco, en el ámbito de sus respectivas competencias, dispondrán de un plazo máximo de ciento ochenta días naturales a partir de la entrada en vigor del presente decreto, para:
+
+Adecuar y en su caso adicionar en sus reglamentos las disposiciones que garanticen las condiciones mínimas de seguridad y el uso de los vehículos de movilidad personal y de motor de operación individual, en materia de circulación y estacionamiento.
+
+Desarrollar los protocolos de actuación para la identificación, registro y documentación de las medidas sancionadoras que se establezcan en los reglamentos.
+
+Generar proyectos para la adecuación de la señalización vial aplicable a vehículos no motorizados o activos, bicicletas eléctricas y vehículos eléctricos de movilidad personal.
+
+CUARTO. La Agencia Metropolitana de Servicios de Infraestructura para la Movilidad en el ámbito de sus respectivas competencias, dispondrán de un plazo de 365 días naturales a partir de la entrada en vigor del presente decreto, para adecuar la señalización vial aplicable a vehículos no motorizados o activos, bicicletas eléctricas y vehículos eléctricos de movilidad personal en los corredores metropolitanos en caso de viabilidad técnica y financiera.
+
+TABLA DE REFORMAS Y ADICIONES
+
+28864/LXIII/22. Se reforman los artículos 189, 360, 363, 366 y 367 de la Ley de Movilidad, Seguridad Vial y Transporte del Estado de Jalisco.- Oct. 29 de 2022, sec. V.
+
+ACLARACIÓN DE ERROR 202/LXIII/23.- Se reforma el artículo 366 numeral 1 fracción II de la Ley de Movilidad, Seguridad Vial y Transporte del Estado de Jalisco.- Jun. 6 de 2023.
+
+29236/LXIII/23.- Se reforman los artículos 5, 44, 48, 50, 62, 94, 96, 99, 130, 139, 179, 180, 193, 237, 241, 257, 258, 259, 264, 340, 361, 362, 363, 366, 374, 381 y 385; se deroga el Capítulo XIII del Título Décimo, derogando sus artículos 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311 y 312; se derogan los artículos 343 y 384; se adiciona el artículo 44-A; se adiciona el Título Décimo Bis con los artículos 357-A, 357-B, 357-C, 357-D, 357-E, 357-F, 357-G, 357-H y el artículo 357-I, todos los anteriores de la Ley de Movilidad, Seguridad Vial y Transporte del Estado de Jalisco.- Ago. 1 de 2023, sec. V.
+
+30192/LXIV/26.- Se reforman los artículos 31 y 385 de la Ley de Movilidad, Seguridad Vial y Transporte del Estado de Jalisco.- Jun. 18 de 2026, sec. VII.
+
+30202/LXIV/26.- Se reforma el artículo 44 de la Ley de Movilidad, Seguridad Vial y Transporte del Estado de Jalisco.- Jun. 27 de 2026, sec. IV.
+
+30164/LXIV/26.- Se reforma el artículo 57 de la Ley de Movilidad, Seguridad Vial y Transporte del Estado de Jalisco.- Ago. 15 de 2026, sec. VI.
+
+30217/LXIV/26.- Se adiciona la fracción LXXVIII bis, al artículo 5, reforma el numeral 6 del artículo 119, y adiciona el artículo 376 bis, sobre Intimidación vial al Título Décimo Primero De las Infracciones, Sanciones y Medidas de Seguridad en Materia de Movilidad, Seguridad Vial y Transporte de la Ley de Movilidad, Seguridad Vial y Transporte del Estado de Jalisco.- Dic. 4 de 2026, sec. IV.
+
+30242/LXIV/26.- Se reforman los artículos 5, 25, 31, 32, 61, 121, 173, 174, 195, 196, 198, 199, 200 y 205; de la Ley de Movilidad, Seguridad Vial y Transporte del Estado de Jalisco.- Oct. 29 de 2026, sec. VII.
+
+LEY DE MOVILIDAD, SEGURIDAD VIAL Y TRANSPORTE DEL ESTADO DE JALISCO
+
+APROBACIÓN: 15 de octubre de 2022
+
+PUBLICACIÓN: 19 de octubre de 2022 sec. BIS
+
+VIGENCIA: 20 de octubre de 2022
+
+PAGE7

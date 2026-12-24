@@ -7,11 +7,17 @@ jurisdiction: Querétaro
 published: '2014-07-21'
 last_reform: '2025-12-23'
 articles: 228
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=101805&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-10-15'
-audit: coincide
-audit_date: '2026-12-19'
+source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Codigos/COD-ID-05.pdf
+publisher: Legislatura del Estado de Querétaro
+captured: '2026-12-23'
+audit: atrasado
+audit_date: '2026-12-23'
+pending_reforms:
+- published: '2026-12-21'
+  gazette: La Sombra de Arteaga, Periódico Oficial del Estado de Querétaro
+  in_force: '2027-01-01'
+  articles:
+  - 105 Bis
 ---
 
 # Código Fiscal del Estado de Querétaro
@@ -40,9 +46,7 @@ V. La Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétar
 
 VI. Las demás leyes que contengan disposiciones de carácter hacendario.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2021*
-
-La aplicación de las disposiciones a que se refiere este artículo le corresponderá al Poder Ejecutivo del Estado por conducto de la Secretaría de Finanzas y demás autoridades administrativas que prevengan las leyes.
+La aplicación de las disposiciones a que se refiere este artículo le corresponderá al Poder Ejecutivo del Estado por conducto de la Secretaría de Finanzas y demás autoridades administrativas que prevengan las leyes. (Ref. P. O No. 87, 30-IX-21)
 
 ###### Artículo 3.
 
@@ -64,9 +68,7 @@ A falta de disposición expresa en las leyes fiscales y siempre que no se contra
 
 ###### Artículo 6 Bis.
 
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2014*
-
-Sólo mediante ley podrá destinarse una contribución a un gasto público específico.
+Sólo mediante ley podrá destinarse una contribución a un gasto público específico. (Adición P. O. No. 77, 20-XII-14)
 
 ###### Artículo 7.
 
@@ -78,57 +80,43 @@ Son autoridades fiscales del Estado:
 
 I. El Gobernador del Estado;
 
-*REFORMADA, P.O. 30 DE SEPTIEMBRE DE 2021*
+II. El Secretario de Finanzas; (Ref. P. O No. 87, 30-IX-21)
 
-II. El Secretario de Finanzas;
+III. El Subsecretario de Política Fiscal e Ingresos; (Ref. P. O. No. 89, 22-XII-22)
 
-*REFORMADA, P.O. 22 DE DICIEMBRE DE 2022*
-
-III. El Subsecretario de Política Fiscal e Ingresos;
-
-*REFORMADA, P.O. 22 DE DICIEMBRE DE 2022*
-
-IV. El Procurador Fiscal;
+IV. El Procurador Fiscal; (Ref. P. O. No. 89, 22-XII-22)
 
 V. El Director de Fiscalización;
 
-*ADICIONADA, P.O. 22 DE DICIEMBRE DE 2022*
+VI. El Director de Ingresos; (Adición P. O. No. 89, 22-XII-22)
 
-VI. El Director de Ingresos;
+VII. Los titulares de las dependencias encargadas de las finanzas públicas de los municipios; (Ref. P. O. No. 89, 22-XII-22)
 
-VII. Los titulares de las dependencias encargadas de las finanzas públicas de los municipios;
+VIII. El Director de Ingresos o el titular de la unidad administrativa encargada de la recaudación de los ingresos, así como los funcionarios que mediante acuerdo autorice el titular de la dependencia encargada de las finanzas públicas municipales; y (Ref. P. O. No. 89, 22-
 
-VIII. El Director de Ingresos o el titular de la unidad administrativa encargada de la recaudación de los ingresos, así como los funcionarios que mediante acuerdo autorice el titular de la dependencia encargada de las finanzas públicas municipales; y
+XII-22)
 
-*REFORMADA, P.O. 23 DE DICIEMBRE DE 2021*
-
-IX. Las demás que la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro y el Reglamento Interior de la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro señalen.
+IX. Las demás que la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro y el Reglamento Interior de la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro señalen. (Ref. P. O. No. 89, 22-XII-22)
 
 Las autoridades señaladas en este artículo, se considerarán autoridades fiscales estatales o municipales en el ejercicio de las facultades que se establezcan en los convenios que celebren el Estado y los Municipios, y sólo procederán los recursos y medios de defensa que establecen las leyes fiscales correspondientes.
 
 ###### Artículo 9.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2021*
-
-La administración y recaudación de las contribuciones que establezca la Ley de Ingresos será competencia de la Secretaría de Finanzas, sus dependencias y órganos auxiliares.
+La administración y recaudación de las contribuciones que establezca la Ley de Ingresos será competencia de la Secretaría de Finanzas, sus dependencias y órganos auxiliares. (Ref. P. O No. 87, 30-IX-21)
 
 Para lograr un mejor y más exacto cumplimiento de las disposiciones de carácter fiscal se considerará como auxiliares de las dependencias receptoras a todas las autoridades del Estado, ya sean judiciales o administrativas.
 
 ###### Artículo 10.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE DICIEMBRE DE 2023*
-
-Para efectos fiscales se entenderá por Estado de Querétaro, el que conforme al artículo 11 de la Constitución Política del Estado Libre y Soberano de Querétaro integra el territorio estatal.
+Para efectos fiscales se entenderá por Estado de Querétaro, el que conforme al artículo 11 de la Constitución Política del Estado Libre y Soberano de Querétaro integra el territorio estatal. (Ref. P. O. No. 102, 27-XII-23)
 
 Para el ejercicio de sus facultades, las autoridades fiscales del Estado señaladas en el artículo 8 del presente Código tendrán la siguiente competencia:
 
-*REFORMADA, P.O. 27 DE DICIEMBRE DE 2023*
+I. Las comprendidas en las fracciones I, II, III, IV, V, VI y IX, en todo el territorio del Estado de Querétaro; y (Ref. P. O. No. 102, 27-XII-23)
 
-I. Las comprendidas en las fracciones I, II, III, IV, V, VI y IX, en todo el territorio del Estado de Querétaro; y
+II. Las autoridades a que se refieren las fracciones VII y VIII, dentro del territorio que en términos de las disposiciones aplicables corresponda al municipio de su adscripción. (Ref.
 
-*REFORMADA, P.O. 27 DE DICIEMBRE DE 2023*
-
-II. Las autoridades a que se refieren las fracciones VII y VIII, dentro del territorio que en términos de las disposiciones aplicables corresponda al municipio de su adscripción.
+P. O. No. 102, 27-XII-23)
 
 ###### Artículo 11.
 
@@ -140,9 +128,7 @@ a) Cuando se realicen actividades empresariales, el local en el que se encuentre
 
 b) Cuando no realicen las actividades señaladas en el inciso anterior, el local que utilicen para el desempeño de sus actividades.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2021*
-
-c) Únicamente en los casos en que la persona física, que realice actividades señaladas en los incisos anteriores no cuente con un local, su casa habitación. Para estos efectos, las autoridades fiscales harán del conocimiento del contribuyente en su casa habitación o a través de los medios digitales autorizados por la autoridad fiscal, que cuenta con un plazo de cinco días para acreditar que su domicilio corresponde a uno de los supuestos previstos en los incisos a) o b) de esta fracción;
+c) Únicamente en los casos en que la persona física, que realice actividades señaladas en los incisos anteriores no cuente con un local, su casa habitación. Para estos efectos, las autoridades fiscales harán del conocimiento del contribuyente en su casa habitación o a través de los medios digitales autorizados por la autoridad fiscal, que cuenta con un plazo de cinco días para acreditar que su domicilio corresponde a uno de los supuestos previstos en los incisos a) o b) de esta fracción; (Ref. P. O. No. 109, 23-XII-21)
 
 II. En el caso de personas morales, el local en donde se encuentre la administración principal del negocio o, en su defecto, el que designe;
 
@@ -150,17 +136,13 @@ III. Si se trata de sucursales o agencias de negociaciones radicadas fuera del E
 
 IV. Tratándose de personas físicas o morales residentes fuera del territorio del Estado y que realicen actividades gravadas en esa entidad, el de su representante y a falta de este, el lugar en que se hubiere realizado el hecho generador de la obligación fiscal.
 
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2014*
+Siempre que los contribuyentes no hayan manifestado alguno de los domicilios citados en las fracciones anteriores o no hayan sido localizados en los mismos, se considerará como domicilio fiscal el que hayan manifestado a las entidades financieras o a las sociedades cooperativas de ahorro y préstamo, cuando sean usuarios de los servicios que presten éstas. (Adición P. O. No. 77, 20-XII- 14)
 
-Siempre que los contribuyentes no hayan manifestado alguno de los domicilios citados en las fracciones anteriores o no hayan sido localizados en los mismos, se considerará como domicilio fiscal el que hayan manifestado a las entidades financieras o a las sociedades cooperativas de ahorro y préstamo, cuando sean usuarios de los servicios que presten éstas.
+Las autoridades fiscales podrán practicar diligencias en el lugar que se hubiere designado como domicilio fiscal y, en su caso, en el que conforme a este artículo se considere domicilio fiscal del contribuyente. (Ref. P. O. No. 77, 20-XII-14)
 
-Las autoridades fiscales podrán practicar diligencias en el lugar que se hubiere designado como domicilio fiscal y, en su caso, en el que conforme a este artículo se considere domicilio fiscal del contribuyente.
+Cuando los contribuyentes no hayan designado un domicilio fiscal estando obligados a ello o hubieran designado como tal un lugar distinto al que les corresponda de acuerdo con lo dispuesto en este mismo precepto o cuando hayan manifestado un domicilio ficticio, las autoridades fiscales podrán practicar diligencias en cualquier lugar en el que realicen sus actividades o en el lugar que conforme a este artículo se considere su domicilio, indistintamente. (Ref. P. O. No. 77, 20-XII-14)
 
-Cuando los contribuyentes no hayan designado un domicilio fiscal estando obligados a ello o hubieran designado como tal un lugar distinto al que les corresponda de acuerdo con lo dispuesto en este mismo precepto o cuando hayan manifestado un domicilio ficticio, las autoridades fiscales podrán practicar diligencias en cualquier lugar en el que realicen sus actividades o en el lugar que conforme a este artículo se considere su domicilio, indistintamente.
-
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2025*
-
-Las autoridades fiscales, en la verificación de la existencia y localización del domicilio fiscal, podrán utilizar servicios, medios tecnológicos o cualquier otra herramienta tecnológica que proporcionen georreferenciación, vistas panorámicas o satelitales, cuya información podrá ser utilizada para la elaboración y diseño de un marco geográfico fiscal, así como para la actualización de la información en el registro de contribuyentes que establezcan las autoridades fiscales, referente al domicilio fiscal de los contribuyentes.
+Las autoridades fiscales, en la verificación de la existencia y localización del domicilio fiscal, podrán utilizar servicios, medios tecnológicos o cualquier otra herramienta tecnológica que proporcionen georreferenciación, vistas panorámicas o satelitales, cuya información podrá ser utilizada para la elaboración y diseño de un marco geográfico fiscal, así como para la actualización de la información en el registro de contribuyentes que establezcan las autoridades fiscales, referente al domicilio fiscal de los contribuyentes. (Reforma P. O. No. 101, 23-XII-25)
 
 ###### Artículo 12.
 
@@ -170,13 +152,9 @@ Las autoridades fiscales para la práctica de diligencias, podrán habilitar los
 
 ###### Artículo 13.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE DICIEMBRE DE 2023*
+Para la presentación de declaraciones, promociones, avisos o documentos ante las oficinas de las autoridades fiscales y sus dependencias se considerarán días hábiles sólo aquellos en que se encuentren abiertas al público las oficinas fiscales, durante el horario normal. La existencia de personal de guardia no habilitará los días en que se suspendan las labores. (Ref. P. O. No. 102, 27-XII-23)
 
-Para la presentación de declaraciones, promociones, avisos o documentos ante las oficinas de las autoridades fiscales y sus dependencias se considerarán días hábiles sólo aquellos en que se encuentren abiertas al público las oficinas fiscales, durante el horario normal. La existencia de personal de guardia no habilitará los días en que se suspendan las labores.
-
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2024*
-
-Para efectos de este Código son días hábiles todos los días del año, con exclusión de los sábados y domingos, el 1o. de enero; el primer lunes de febrero en conmemoración del 5 de febrero; el tercer lunes de marzo en conmemoración del 21 de marzo; el 1o. y 5 de mayo; el 16 de septiembre; el 1o. de octubre de cada 6 años, cuando corresponda a la transmisión del Poder Ejecutivo del Estado de Querétaro y a la transmisión del Poder Ejecutivo Federal; el tercer lunes de noviembre en conmemoración del 20 de noviembre; y el 25 de diciembre.
+Para efectos de este Código son días hábiles todos los días del año, con exclusión de los sábados y domingos, el 1o. de enero; el primer lunes de febrero en conmemoración del 5 de febrero; el tercer lunes de marzo en conmemoración del 21 de marzo; el 1o. y 5 de mayo; el 16 de septiembre; el 1o. de octubre de cada 6 años, cuando corresponda a la transmisión del Poder Ejecutivo del Estado de Querétaro y a la transmisión del Poder Ejecutivo Federal; el tercer lunes de noviembre en conmemoración del 20 de noviembre; y el 25 de diciembre. (Ref. P. O. No. 120, 23-XII-24)
 
 En los plazos establecidos por periodos y aquellos en que se señale una fecha determinada para su extinción se computarán todos los días.
 
@@ -192,9 +170,7 @@ Las oficinas a que se refiere el párrafo primero, recibirán las declaraciones,
 
 ###### Artículo 13 Bis.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2025*
-
-Para los casos en que las promociones deban enviarse a través del buzón tributario, el horario de recepción será de las 00:00 a las 23:59 horas en términos de los artículos 12 y 13, así como la Sección Quinta del Capítulo Segundo del Título Segundo de este Código, se regirán conforme al horario de la Zona Centro de México de conformidad con la Ley de los Husos Horarios en los Estados Unidos Mexicanos.
+Para los casos en que las promociones deban enviarse a través del buzón tributario, el horario de recepción será de las 00:00 a las 23:59 horas en términos de los artículos 12 y 13, así como la Sección Quinta del Capítulo Segundo del Título Segundo de este Código, se regirán conforme al horario de la Zona Centro de México de conformidad con la Ley de los Husos Horarios en los Estados Unidos Mexicanos. (Ref. P. O. No. 101, 23-XII-25)
 
 ###### Artículo 14.
 
@@ -240,11 +216,9 @@ En las operaciones de arrendamiento financiero, el contrato respectivo deberá c
 
 ###### Artículo 15 Bis.
 
-*ADICIONADO, P.O. 19 DE DICIEMBRE DE 2017*
+Para los efectos de este Código, se entenderá como entidad financiera a las instituciones de crédito, instituciones de seguros que ofrecen seguros de vida, administradoras de fondos para el retiro, uniones de crédito, casas de bolsa, sociedades financieras populares, sociedades de inversión en renta variable, sociedades de inversión en instrumentos de deuda, sociedades operadoras de sociedades de inversión y sociedades que presten servicios de distribución de acciones de sociedades de inversión. (Adición P. O. No. 89, 19-XII-17)
 
-Para los efectos de este Código, se entenderá como entidad financiera a las instituciones de crédito, instituciones de seguros que ofrecen seguros de vida, administradoras de fondos para el retiro, uniones de crédito, casas de bolsa, sociedades financieras populares, sociedades de inversión en renta variable, sociedades de inversión en instrumentos de deuda, sociedades operadoras de sociedades de inversión y sociedades que presten servicios de distribución de acciones de sociedades de inversión.
-
-Para ser consideradas como entidades financieras, las sociedades cooperativas de ahorro y préstamo autorizadas para operar en los términos de la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo deberán cumplir con todas las obligaciones aplicables a las entidades financieras señaladas en el párrafo anterior.
+Para ser consideradas como entidades financieras, las sociedades cooperativas de ahorro y préstamo autorizadas para operar en los términos de la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo deberán cumplir con todas las obligaciones aplicables a las entidades financieras señaladas en el párrafo anterior. (Adición P. O. No. 89, 19-XII- 17)
 
 ###### Artículo 16.
 
@@ -302,65 +276,65 @@ Las autoridades encargadas de determinar en cantidad líquida las contribuciones
 
 ###### Artículo 22.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2014*
+Son responsables solidarios con los contribuyentes: (Ref. P. O. No. 77, 20-XII-14)
 
-Son responsables solidarios con los contribuyentes:
+I. Los retenedores y las personas a quienes las leyes impongan la obligación de recaudar contribuciones a cargo de los contribuyentes hasta por el monto de dichas contribuciones; (Ref. P. O. No. 77, 20-XII-14)
 
-I. Los retenedores y las personas a quienes las leyes impongan la obligación de recaudar contribuciones a cargo de los contribuyentes hasta por el monto de dichas contribuciones;
+II. Las personas que estén obligadas a efectuar pagos provisionales por cuenta del contribuyente, hasta por el monto de estos pagos; (Ref. P. O. No. 77, 20-XII-14)
 
-II. Las personas que estén obligadas a efectuar pagos provisionales por cuenta del contribuyente, hasta por el monto de estos pagos;
+III. Los liquidadores y síndicos por las contribuciones que debieron pagar a cargo de la sociedad en liquidación o quiebra, así como de aquellas que se causaron durante su gestión; (Ref. P. O. No. 77, 20-XII-14)
 
-III. Los liquidadores y síndicos por las contribuciones que debieron pagar a cargo de la sociedad en liquidación o quiebra, así como de aquellas que se causaron durante su gestión;
+No será aplicable lo dispuesto en el párrafo anterior, cuando la sociedad en liquidación cumpla con las obligaciones de presentar los avisos y de proporcionar los informes previstos por este Código. (Ref. P. O. No. 77, 20-XII-14)
 
-No será aplicable lo dispuesto en el párrafo anterior, cuando la sociedad en liquidación cumpla con las obligaciones de presentar los avisos y de proporcionar los informes previstos por este Código.
+La persona o personas cualquiera que sea el nombre con que se les designe, que tengan o hubieren tenido conferida la dirección general, la gerencia general, o la administración única de las personas morales, serán responsables solidarios por las contribuciones causadas o no retenidas por dichas personas morales durante su gestión, así como por las que debieron pagarse o enterarse durante la misma, en la parte del interés fiscal que no alcance a ser garantizada con los bienes de la persona moral que dirigen, cuando dicha persona moral incurra en cualquiera de los siguientes supuestos: (Ref. P. O. No. 77, 20-XII-14)
 
-La persona o personas cualquiera que sea el nombre con que se les designe, que tengan o hubieren tenido conferida la dirección general, la gerencia general, o la administración única de las personas morales, serán responsables solidarios por las contribuciones causadas o no retenidas por dichas personas morales durante su gestión, así como por las que debieron pagarse o enterarse durante la misma, en la parte del interés fiscal que no alcance a ser garantizada con los bienes de la persona moral que dirigen, cuando dicha persona moral incurra en cualquiera de los siguientes supuestos:
+a) No solicite su inscripción en los registros de contribuyentes previstos en las disposiciones fiscales aplicables. (Ref. P. O. No. 77, 20-XII-14)
 
-a) No solicite su inscripción en los registros de contribuyentes previstos en las disposiciones fiscales aplicables.
+b) Cambie su domicilio sin presentar el aviso correspondiente en los términos de este Código, siempre que dicho cambio se efectúe después de que se le hubiera notificado el inicio del ejercicio de las facultades de comprobación previstas en este Código y antes de que se haya notificado la resolución que se dicte con motivo de dicho ejercicio, o cuando el cambio se realice después de que se le hubiera notificado un crédito fiscal y antes de que éste se haya cubierto o hubiera quedado sin efectos. (Ref.
 
-b) Cambie su domicilio sin presentar el aviso correspondiente en los términos de este Código, siempre que dicho cambio se efectúe después de que se le hubiera notificado el inicio del ejercicio de las facultades de comprobación previstas en este Código y antes de que se haya notificado la resolución que se dicte con motivo de dicho ejercicio, o cuando el cambio se realice después de que se le hubiera notificado un crédito fiscal y antes de que éste se haya cubierto o hubiera quedado sin efectos.
+P. O. No. 77, 20-XII-14)
 
-c) No lleve contabilidad, la oculte o la destruya.
+c) No lleve contabilidad, la oculte o la destruya. (Ref. P. O. No. 77, 20-XII-14)
 
-d) Cuando el domicilio que haya señalado como domicilio fiscal no actualice alguno de los supuestos que establece este Código para ser considerado como tal.
+d) Cuando el domicilio que haya señalado como domicilio fiscal no actualice alguno de los supuestos que establece este Código para ser considerado como tal. (Ref. P. O. No. 77, 20-XII-14)
 
-e) Desocupe el local donde tenga su domicilio fiscal, sin presentar el aviso de cambio de domicilio en los términos de este Código;
+e) Desocupe el local donde tenga su domicilio fiscal, sin presentar el aviso de cambio de domicilio en los términos de este Código; (Ref. P. O. No. 77, 20-XII-14)
 
-IV. Los adquirentes de negociaciones, respecto de las contribuciones que se hubieran causado en relación con las actividades realizadas en la negociación, cuando pertenecía a otra persona, sin que la responsabilidad exceda del valor de la misma;
+IV. Los adquirentes de negociaciones, respecto de las contribuciones que se hubieran causado en relación con las actividades realizadas en la negociación, cuando pertenecía a otra persona, sin que la responsabilidad exceda del valor de la misma; (Ref. P. O. No. 77, 20-XII-14)
 
-V. Los representantes, sea cual fuere el nombre con que se les designe, de personas no residentes en el Estado, con cuya intervención éstas efectúen actividades por las que deban pagarse contribuciones, hasta por el monto de dichas contribuciones;
+V. Los representantes, sea cual fuere el nombre con que se les designe, de personas no residentes en el Estado, con cuya intervención éstas efectúen actividades por las que deban pagarse contribuciones, hasta por el monto de dichas contribuciones; (Ref. P. O. No. 77, 20-XII-14)
 
-VI. Quienes ejerzan la patria potestad o la tutela, por las contribuciones a cargo de su representado;
+VI. Quienes ejerzan la patria potestad o la tutela, por las contribuciones a cargo de su representado; (Ref. P. O. No. 77, 20-XII-14)
 
-VII. Los legatarios y los donatarios a título particular respecto de las obligaciones fiscales que se hubieran causado en relación con los bienes legados o donados, hasta por el monto de éstos;
+VII. Los legatarios y los donatarios a título particular respecto de las obligaciones fiscales que se hubieran causado en relación con los bienes legados o donados, hasta por el monto de éstos; (Ref. P. O. No. 77, 20-XII-14)
 
-VIII. Quienes manifiesten su voluntad de asumir responsabilidad solidaria;
+VIII. Quienes manifiesten su voluntad de asumir responsabilidad solidaria; (Ref. P. O. No. 77, 20-XII-14)
 
-IX. Los terceros que para garantizar el interés fiscal constituyan depósito, prenda o hipoteca o permitan el secuestro de bienes, hasta por el valor de los dados en garantía, sin que en ningún caso su responsabilidad exceda del monto del interés garantizado;
+IX. Los terceros que para garantizar el interés fiscal constituyan depósito, prenda o hipoteca o permitan el secuestro de bienes, hasta por el valor de los dados en garantía, sin que en ningún caso su responsabilidad exceda del monto del interés garantizado; (Ref. P. O. No. 77, 20-XII-14)
 
-X. Los socios o accionistas, respecto de las contribuciones que se hubieran causado en relación con las actividades realizadas por la sociedad cuando tenía tal calidad, en la parte del interés fiscal que no alcance a ser garantizada con los bienes de la misma, exclusivamente en los casos en que dicha sociedad incurra en cualquiera de los supuestos a que se refieren los incisos a), b), c), d) y e) de la fracción III de este artículo, sin que la responsabilidad exceda de la participación que tenían en el capital social de la sociedad durante el período o a la fecha de que se trate.
+X. Los socios o accionistas, respecto de las contribuciones que se hubieran causado en relación con las actividades realizadas por la sociedad cuando tenía tal calidad, en la parte del interés fiscal que no alcance a ser garantizada con los bienes de la misma, exclusivamente en los casos en que dicha sociedad incurra en cualquiera de los supuestos a que se refieren los incisos a), b), c), d) y e) de la fracción III de este artículo, sin que la responsabilidad exceda de la participación que tenían en el capital social de la sociedad durante el período o a la fecha de que se trate. (Ref. P. O. No. 77, 20-XII-14)
 
-La responsabilidad solidaria a que se refiere el párrafo anterior se calculará multiplicando el porcentaje de participación que haya tenido el socio o accionista en el capital social suscrito al momento de la causación, por la contribución omitida, en la parte que no se logre cubrir con los bienes de la empresa.
+La responsabilidad solidaria a que se refiere el párrafo anterior se calculará multiplicando el porcentaje de participación que haya tenido el socio o accionista en el capital social suscrito al momento de la causación, por la contribución omitida, en la parte que no se logre cubrir con los bienes de la empresa. (Ref. P. O. No. 77, 20-XII-14)
 
-La responsabilidad a que se refiere esta fracción únicamente será aplicable a los socios o accionistas que tengan o hayan tenido el control efectivo de la sociedad, respecto de las contribuciones que se hubieran causado en relación con las actividades realizadas por la sociedad cuando tenían tal calidad.
+La responsabilidad a que se refiere esta fracción únicamente será aplicable a los socios o accionistas que tengan o hayan tenido el control efectivo de la sociedad, respecto de las contribuciones que se hubieran causado en relación con las actividades realizadas por la sociedad cuando tenían tal calidad. (Ref. P. O. No. 77, 20-XII-14)
 
-Se entenderá por control efectivo la capacidad de una persona o grupo de personas, de llevar a cabo cualquiera de los actos siguientes:
+Se entenderá por control efectivo la capacidad de una persona o grupo de personas, de llevar a cabo cualquiera de los actos siguientes: (Ref. P. O. No. 77, 20-XII-14)
 
-a) Imponer decisiones en las asambleas generales de accionistas, de socios u órganos equivalentes, o nombrar o destituir a la mayoría de los consejeros, administradores o sus equivalentes, de una persona moral.
+a) Imponer decisiones en las asambleas generales de accionistas, de socios u órganos equivalentes, o nombrar o destituir a la mayoría de los consejeros, administradores o sus equivalentes, de una persona moral. (Ref. P. O. No. 77, 20-XII-14)
 
-b) Mantener la titularidad de derechos que permitan ejercer el voto respecto de más del cincuenta por ciento del capital social de una persona moral.
+b) Mantener la titularidad de derechos que permitan ejercer el voto respecto de más del cincuenta por ciento del capital social de una persona moral. (Ref. P. O. No. 77, 20-
 
-c) Dirigir la administración, la estrategia o las principales políticas de una persona moral, ya sea a través de la propiedad de valores, por contrato o de cualquier otra forma;
+XII-14)
 
-XI. Los asociantes, respecto de las contribuciones que se hubieran causado en relación con las actividades realizadas mediante la asociación en participación, cuando tenían tal calidad, en la parte del interés fiscal que no alcance a ser garantizada por los bienes de la misma, siempre que la asociación en participación incurra en cualquiera de los supuestos a que se refieren los incisos a), b), c), d) y e) de la fracción III de este artículo, sin que la responsabilidad exceda de la aportación hecha a la asociación en participación durante el período o la fecha de que se trate.
+c) Dirigir la administración, la estrategia o las principales políticas de una persona moral, ya sea a través de la propiedad de valores, por contrato o de cualquier otra forma; (Ref. P. O. No. 77, 20-XII-14)
 
-XII. Los albaceas o representantes de la sucesión, por las contribuciones que se causaron o se debieron pagar durante el período de su encargo;
+XI. Los asociantes, respecto de las contribuciones que se hubieran causado en relación con las actividades realizadas mediante la asociación en participación, cuando tenían tal calidad, en la parte del interés fiscal que no alcance a ser garantizada por los bienes de la misma, siempre que la asociación en participación incurra en cualquiera de los supuestos a que se refieren los incisos a), b), c), d) y e) de la fracción III de este artículo, sin que la responsabilidad exceda de la aportación hecha a la asociación en participación durante el período o la fecha de que se trate. (Ref. P. O. No. 77, 20-XII-14)
 
-XIII. Los funcionarios públicos y notarios que autoricen algún acto jurídico o den trámite a algún documento si no se cercioran de que estén cubiertos los impuestos o derechos respectivos, o no den cumplimiento a las disposiciones correspondientes que regulan el pago del gravamen, y
+XII. Los albaceas o representantes de la sucesión, por las contribuciones que se causaron o se debieron pagar durante el período de su encargo; (Ref. P. O. No. 77, 20-XII-14)
 
-XIV. Las demás personas que señalen las leyes fiscales.
+XIII. Los funcionarios públicos y notarios que autoricen algún acto jurídico o den trámite a algún documento si no se cercioran de que estén cubiertos los impuestos o derechos respectivos, o no den cumplimiento a las disposiciones correspondientes que regulan el pago del gravamen, y (Ref. P. O. No. 77, 20-XII-14)
 
-La responsabilidad solidaria comprenderá los accesorios, con excepción de las multas. Lo dispuesto en este párrafo no impide que los responsables solidarios puedan ser sancionados por los actos u omisiones propios.
+XIV. Las demás personas que señalen las leyes fiscales. (Ref. P. O. No. 77, 20-XII-14) La responsabilidad solidaria comprenderá los accesorios, con excepción de las multas. Lo dispuesto en este párrafo no impide que los responsables solidarios puedan ser sancionados por los actos u omisiones propios. (Ref. P. O. No. 77, 20-XII-14)
 
 #### Capítulo Segundo · De los Ingresos del Estado
 
@@ -379,8 +353,6 @@ Los recargos, las sanciones, los gastos de ejecución y la indemnización a que 
 Son impuestos las contribuciones establecidas en ley que deben pagar las personas físicas y morales que se encuentren en la situación jurídica o de hecho prevista por la misma y que sean distintas de las señaladas en los artículos 26 y 27 de este Código.
 
 ###### Artículo 26.
-
-*[N. DE E. DE CONFORMIDAD CON EL ARTÍCULO NOVENO DE LA LEY PUBLICADA EN EL P. O. DE 22 DE DICIEMBRE DE 2019, QUE DEROGA AL ARTÍCULO TERCERO DE LA LEY QUE CREA EL INSTITUTO DE LA FUNCIÓN REGISTRAL DEL ESTADO DE QUERÉTARO Y REFORMA, ADICIONA Y DEROGA DIVERSOS ORDENAMIENTOS, PUBLICADA EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUERÉTARO “LA SOMBRA DE ARTEAGA” DEL 03 DE OCTUBRE DE 2018 Y REFORMADA MEDIANTE DECRETOS PUBLICADOS EN EL MISMO ÓRGANO DE DIFUSIÓN OFICIAL EN FECHAS 19 DE DICIEMBRE DE 2018 Y 30 DE JUNIO DE 2019, EN CONSECUENCIA SE RESTITUYE EL TEXTO DE DEL PRESENTE PÁRRAFO PRIMERO POR EL TEXTO DE LA REFORMA INMEDIATA ANTERIOR AL 3 DE OCTUBRE DE 2018.]*
 
 Derechos son las contribuciones establecidas en Ley por el uso o aprovechamiento de los bienes del dominio público del Estado, así como por recibir servicios que presta el Estado en sus funciones de derecho público.
 
@@ -444,9 +416,7 @@ A falta de disposición expresa, el cumplimiento de obligaciones fiscales distin
 
 ###### Artículo 35.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2021*
-
-Las contribuciones se pagan en la fecha o dentro del plazo señalado en las disposiciones respectivas. A falta de disposición expresa, el pago deberá hacerse mediante declaración que se presentará ante las oficinas o medios electrónicos autorizados, dentro del plazo que a continuación se indica:
+Las contribuciones se pagan en la fecha o dentro del plazo señalado en las disposiciones respectivas. A falta de disposición expresa, el pago deberá hacerse mediante declaración que se presentará ante las oficinas o medios electrónicos autorizados, dentro del plazo que a continuación se indica: (Ref. P. O. No. 109, 23-XII-21)
 
 I. Si la contribución se calcula por períodos establecidos en ley y en los casos de retención o de recaudación de contribuciones, los contribuyentes, retenedores o las personas a quienes las leyes impongan la obligación de recaudarlas, las enterarán a más tardar el día 20 del mes de calendario inmediato posterior al de terminación del período de la retención o de la recaudación, respectivamente; y
 
@@ -468,41 +438,33 @@ Pago es el cumplimiento de una obligación fiscal determinada en cantidad líqui
 
 ###### Artículo 38.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2014*
+Las contribuciones y sus accesorios se causarán y pagarán en moneda nacional. (Ref.
 
-Las contribuciones y sus accesorios se causarán y pagarán en moneda nacional.
+P. O. No. 77, 20-XII-14)
 
-En los casos en que las leyes fiscales así lo establezcan, a fin de determinar las contribuciones y sus accesorios se aplicará el Índice Nacional de Precios al Consumidor, calculado por el Instituto Nacional de Estadística y Geografía publicado en el Diario Oficial de la Federación de conformidad con las disposiciones aplicables.
+En los casos en que las leyes fiscales así lo establezcan, a fin de determinar las contribuciones y sus accesorios se aplicará el Índice Nacional de Precios al Consumidor, calculado por el Instituto Nacional de Estadística y Geografía publicado en el Diario Oficial de la Federación de conformidad con las disposiciones aplicables. (Ref. P. O. No. 77, 20-XII-14)
 
-Se aceptarán como medios de pago los siguientes:
+Se aceptarán como medios de pago los siguientes: (Ref. P. O. No. 77, 20-XII-14)
 
-I. El efectivo;
+I. El efectivo; (Ref. P. O. No. 77, 20-XII-14)
 
-II. Los cheques certificados o de caja;
+II. Los cheques certificados o de caja; (Ref. P. O. No. 77, 20-XII-14)
 
-*REFORMADA, P.O. 23 DE DICIEMBRE DE 2021*
+III. Los cheques de cuentas personales de los contribuyentes, siempre que cumplan con los requisitos que establezcan las autoridades fiscales mediante resoluciones de carácter general y se expidan a favor del Poder Ejecutivo del Estado de Querétaro o del municipio que corresponda; (Ref. P. O. No. 109, 23-XII-21)
 
-III. Los cheques de cuentas personales de los contribuyentes, siempre que cumplan con los requisitos que establezcan las autoridades fiscales mediante resoluciones de carácter general y se expidan a favor del Poder Ejecutivo del Estado de Querétaro o del municipio que corresponda;
+IV. Los medios y las transferencias electrónicas de fondos a favor del Poder Ejecutivo del Estado de Querétaro o del municipio que corresponda. (Ref. P. O. No. 109, 23-XII-21) Se entiende por transferencia electrónica de fondos, el pago de las contribuciones y aprovechamientos que por instrucción de los contribuyentes, a través de la afectación de fondos de su cuenta bancaria a favor del Poder Ejecutivo del Estado de Querétaro o del municipio de que se trate, se realiza por las instituciones de crédito, en forma electrónica, y (Ref. P. O. No. 109, 23-XII-21)
 
-*REFORMADA, P.O. 23 DE DICIEMBRE DE 2021*
-
-IV. Los medios y las transferencias electrónicas de fondos a favor del Poder Ejecutivo del Estado de Querétaro o del municipio que corresponda.
-
-Se entiende por transferencia electrónica de fondos, el pago de las contribuciones y aprovechamientos que por instrucción de los contribuyentes, a través de la afectación de fondos de su cuenta bancaria a favor del Poder Ejecutivo del Estado de Querétaro o del municipio de que se trate, se realiza por las instituciones de crédito, en forma electrónica, y
-
-V. Las tarjetas de crédito y débito.
+V. Las tarjetas de crédito y débito. (Ref. P. O. No. 77, 20-XII-14)
 
 ###### Artículo 38 Bis.
 
-*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2022*
+Para determinar las contribuciones y sus accesorios se considerará el tipo de cambio a que se haya adquirido la moneda extranjera de que se trate y no habiendo adquisición, se estará al tipo de cambio que el Banco de México publique en el Diario Oficial de la Federación el día anterior a aquél en que se causen las contribuciones. Los días en que el Banco de México no publique dicho tipo de cambio se aplicará el último tipo de cambio publicado con anterioridad al día en que se causen las contribuciones. (Adición P. O. No. 89, 22-XII-22)
 
-Para determinar las contribuciones y sus accesorios se considerará el tipo de cambio a que se haya adquirido la moneda extranjera de que se trate y no habiendo adquisición, se estará al tipo de cambio que el Banco de México publique en el Diario Oficial de la Federación el día anterior a aquél en que se causen las contribuciones. Los días en que el Banco de México no publique dicho tipo de cambio se aplicará el último tipo de cambio publicado con anterioridad al día en que se causen las contribuciones.
+Cuando las disposiciones fiscales permitan el acreditamiento de impuestos o de cantidades equivalentes a éstos, pagados en moneda extranjera, se considerará el tipo de cambio que corresponda conforme a lo señalado en el párrafo anterior, referido a la fecha en que se causó el impuesto que se traslada o en su defecto cuando se pague. (Adición P. O. No. 89, 22-XII-22)
 
-Cuando las disposiciones fiscales permitan el acreditamiento de impuestos o de cantidades equivalentes a éstos, pagados en moneda extranjera, se considerará el tipo de cambio que corresponda conforme a lo señalado en el párrafo anterior, referido a la fecha en que se causó el impuesto que se traslada o en su defecto cuando se pague.
+Para determinar las contribuciones y sus accesorios se considerará el tipo de cambio a que se haya adquirido la moneda extranjera de que se trate y no habiendo adquisición, se estará al tipo de cambio que el Banco de México publique en el Diario Oficial de la Federación el día anterior a aquél en que se causen las contribuciones. Los días en que el Banco de México no publique dicho tipo de cambio se aplicará el último tipo de cambio publicado con anterioridad al día en que se causen las contribuciones. Cuando las disposiciones fiscales permitan el acreditamiento de impuestos o de cantidades equivalentes a éstos, pagados en moneda extranjera, se considerará el tipo de cambio que corresponda conforme a lo señalado en el párrafo anterior, referido a la fecha en que se causó el impuesto que se traslada o en su defecto cuando se pague. (Adición P. O. No. 89, 22-XII-22)
 
-Para determinar las contribuciones y sus accesorios se considerará el tipo de cambio a que se haya adquirido la moneda extranjera de que se trate y no habiendo adquisición, se estará al tipo de cambio que el Banco de México publique en el Diario Oficial de la Federación el día anterior a aquél en que se causen las contribuciones. Los días en que el Banco de México no publique dicho tipo de cambio se aplicará el último tipo de cambio publicado con anterioridad al día en que se causen las contribuciones. Cuando las disposiciones fiscales permitan el acreditamiento de impuestos o de cantidades equivalentes a éstos, pagados en moneda extranjera, se considerará el tipo de cambio que corresponda conforme a lo señalado en el párrafo anterior, referido a la fecha en que se causó el impuesto que se traslada o en su defecto cuando se pague.
-
-La equivalencia del peso mexicano con monedas extranjeras distintas al dólar de los Estado Unidos de América que regirá para efectos fiscales, se calculará multiplicando el tipo de cambio a que se refiere el párrafo tercero del presente artículo, por el equivalente en dólares de la moneda de que se trate, de acuerdo con la tabla que mensualmente publique el Banco México durante la primera semana del mes inmediato siguiente a aquél al que corresponda.
+La equivalencia del peso mexicano con monedas extranjeras distintas al dólar de los Estado Unidos de América que regirá para efectos fiscales, se calculará multiplicando el tipo de cambio a que se refiere el párrafo tercero del presente artículo, por el equivalente en dólares de la moneda de que se trate, de acuerdo con la tabla que mensualmente publique el Banco México durante la primera semana del mes inmediato siguiente a aquél al que corresponda. (Adición P. O. No. 89, 22-XII-22)
 
 ###### Artículo 39.
 
@@ -510,9 +472,7 @@ La determinación de los créditos fiscales y de las bases para su liquidación,
 
 Las autoridades fiscales tendrán las funciones que en relación con las diversas materias tributarias determinen las leyes y reglamentos.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2021*
-
-La recaudación proveniente de todos los ingresos del Estado, aun y cuando se destinen a un fin específico, se hará por la Secretaría de Finanzas, a través de la Dirección de Ingresos o por las autoridades que dicha dependencia determine expresamente.
+La recaudación proveniente de todos los ingresos del Estado, aun y cuando se destinen a un fin específico, se hará por la Secretaría de Finanzas, a través de la Dirección de Ingresos o por las autoridades que dicha dependencia determine expresamente. (Ref. P. O No. 87, 30-IX-21)
 
 ###### Artículo 40.
 
@@ -524,9 +484,7 @@ El factor de actualización deberá calcularse hasta el diezmilésimo. Las contr
 
 Las cantidades actualizadas conservan la naturaleza jurídica que tenían antes de la actualización. El monto de ésta, no será deducible o acreditable.
 
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2014*
-
-En ningún caso las autoridades fiscales podrán liberar a los contribuyentes de la actualización de las contribuciones.
+En ningún caso las autoridades fiscales podrán liberar a los contribuyentes de la actualización de las contribuciones. (Adición P. O. No. 77, 20-XII-14)
 
 ###### Artículo 41.
 
@@ -554,27 +512,19 @@ Cuando el contribuyente interponga algún medio de defensa impugnando alguno de 
 
 Para determinar las contribuciones se considerarán, incluso, las fracciones del peso. No obstante lo anterior, para efectuar su pago, el monto se ajustará para que las que contengan cantidades que incluyan de 1 hasta 50 centavos se ajusten a la unidad inmediata anterior y las que contengan cantidades de 51 a 99 centavos, se ajusten a la unidad inmediata superior.
 
-*DEROGADO CUARTO PÁRRAFO, P.O. 20 DE DICIEMBRE DE 2014*
-
 ###### Artículo 43.
 
 Cuando se trate de contribuciones que se causen periódicamente y se adeuden las correspondientes a diversos períodos, si los pagos relativos a esas contribuciones no cubren la totalidad del adeudo, se aplicarán a cuenta de los adeudos que correspondan a los períodos más antiguos.
 
 ###### Artículo 44.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE DICIEMBRE DE 2014*
-
-Cuando no se cubran las contribuciones o aprovechamientos en la fecha o dentro del plazo fijado para el pago de las mismas por las leyes fiscales del Estado, su pago extemporáneo dará lugar al cobro de recargos, por concepto de indemnización a la Hacienda Pública del Estado por falta de pago oportuno, de acuerdo a las tasas que para el pago a plazos que establezca la Ley de Ingresos de la Federación. Dichos recargos se calcularán aplicando al monto de las contribuciones o de los aprovechamientos actualizados por el periodo a que se refiere el primer párrafo del artículo 40 de este Código, la tasa que resulte de sumar las aplicables en cada año para cada uno de los meses transcurridos en el periodo de actualización de la contribución o aprovechamiento de que se trate. La tasa de recargos para cada uno de los meses de mora será la que resulte de incrementar en 50% a la que mediante ley fije anualmente el Congreso de la Unión, para tal efecto, la tasa se considerará hasta la centésima y, en su caso, se ajustará a la centésima inmediata superior cuando el dígito de la milésima sea igual o mayor a 5 y cuando la milésima sea menor a 5 se mantendrá la tasa a la centésima que haya resultado.
+Cuando no se cubran las contribuciones o aprovechamientos en la fecha o dentro del plazo fijado para el pago de las mismas por las leyes fiscales del Estado, su pago extemporáneo dará lugar al cobro de recargos, por concepto de indemnización a la Hacienda Pública del Estado por falta de pago oportuno, de acuerdo a las tasas que para el pago a plazos que establezca la Ley de Ingresos de la Federación. Dichos recargos se calcularán aplicando al monto de las contribuciones o de los aprovechamientos actualizados por el periodo a que se refiere el primer párrafo del artículo 40 de este Código, la tasa que resulte de sumar las aplicables en cada año para cada uno de los meses transcurridos en el periodo de actualización de la contribución o aprovechamiento de que se trate. La tasa de recargos para cada uno de los meses de mora será la que resulte de incrementar en 50% a la que mediante ley fije anualmente el Congreso de la Unión, para tal efecto, la tasa se considerará hasta la centésima y, en su caso, se ajustará a la centésima inmediata superior cuando el dígito de la milésima sea igual o mayor a 5 y cuando la milésima sea menor a 5 se mantendrá la tasa a la centésima que haya resultado. (Ref. P. O. No. 77, 20-XII-14)
 
 En los casos de garantía de obligaciones fiscales a cargo de terceros, los recargos se causarán sobre el monto de lo requerido y hasta el límite de lo garantizado, cuando no se pague dentro del plazo legal.
 
 Cuando el pago hubiera sido menor al que corresponda, los recargos se computarán sobre la diferencia.
 
-*DEROGADO CUARTO PÁRRAFO, P.O. 20 DE DICIEMBRE DE 2014*
-
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2014*
-
-Cuando se obtenga autorización para pagar a plazos, ya sea en forma diferida o en parcialidades, se causarán además de los recargos establecidos en este artículo, aquellos establecidos en el artículo 91 del presente Código, por la parte diferida o parcializada.
+Cuando se obtenga autorización para pagar a plazos, ya sea en forma diferida o en parcialidades, se causarán además de los recargos establecidos en este artículo, aquellos establecidos en el artículo 91 del presente Código, por la parte diferida o parcializada. (Ref. P. O. No. 77, 20-XII-14)
 
 Los recargos se causarán hasta por cinco años, salvo en los casos a que se refiere el artículo 93 de este Código, supuestos en los cuales los recargos se causarán hasta en tanto no se extingan las facultades de las autoridades fiscales para determinar contribuciones o aprovechamientos omitidos y sus accesorios, y se calcularán sobre el total del crédito fiscal, excluyendo los propios recargos, la indemnización a que se refiere el artículo 41 de este Código, los gastos de ejecución y las multas a las disposiciones fiscales.
 
@@ -582,9 +532,7 @@ En el caso de aprovechamientos, los recargos se calcularán de conformidad con l
 
 Cuando los recargos determinados por el contribuyente sean inferiores a los que calcule la autoridad recaudadora, ésta deberá aceptar el pago y procederá a exigir el remanente.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2021*
-
-El Secretario de Finanzas, podrá reducir hasta en un cincuenta por ciento el importe de los recargos que se hubiesen generado a cargo de los contribuyentes por la falta de pago oportuno de sus contribuciones.
+El Secretario de Finanzas, podrá reducir hasta en un cincuenta por ciento el importe de los recargos que se hubiesen generado a cargo de los contribuyentes por la falta de pago oportuno de sus contribuciones. (Ref. P. O No. 87, 30-IX-21)
 
 ###### Artículo 45.
 
@@ -600,21 +548,17 @@ Cuando la presentación de la declaración que contenga el saldo a favor o la re
 
 ###### Artículo 46.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2014*
+El crédito fiscal se extingue por prescripción en el término de cinco años. (Ref. P. O. No. 77, 20-XII-14)
 
-El crédito fiscal se extingue por prescripción en el término de cinco años.
+El término de la prescripción se inicia a partir de la fecha en que el pago pudo ser legalmente exigido y se podrá oponer como excepción en los recursos administrativos o a través del juicio contencioso administrativo. El término para que se consume la prescripción se interrumpe con cada gestión de cobro que el acreedor notifique o haga saber al deudor o por el reconocimiento expreso o tácito de éste respecto de la existencia del crédito. Se considera gestión de cobro cualquier actuación de la autoridad dentro del procedimiento administrativo de ejecución, siempre que se haga del conocimiento del deudor. (Ref. P. O. No. 77, 20-XII-14)
 
-El término de la prescripción se inicia a partir de la fecha en que el pago pudo ser legalmente exigido y se podrá oponer como excepción en los recursos administrativos o a través del juicio contencioso administrativo. El término para que se consume la prescripción se interrumpe con cada gestión de cobro que el acreedor notifique o haga saber al deudor o por el reconocimiento expreso o tácito de éste respecto de la existencia del crédito. Se considera gestión de cobro cualquier actuación de la autoridad dentro del procedimiento administrativo de ejecución, siempre que se haga del conocimiento del deudor.
+Cuando se suspenda el procedimiento administrativo de ejecución, en los términos del artículo 143 de este Código, también se suspenderá el plazo de la prescripción. (Ref. P. O. No. 77, 20-XII-14)
 
-Cuando se suspenda el procedimiento administrativo de ejecución, en los términos del artículo 143 de este Código, también se suspenderá el plazo de la prescripción.
+Asimismo, se suspenderá dicho plazo cuando el contribuyente hubiere desocupado su domicilio fiscal sin haber presentado el aviso de cambio correspondiente o cuando hubiere señalado de manera incorrecta su domicilio fiscal, hasta que se le localice. (Ref. P. O. No. 77, 20-XII-14)
 
-Asimismo, se suspenderá dicho plazo cuando el contribuyente hubiere desocupado su domicilio fiscal sin haber presentado el aviso de cambio correspondiente o cuando hubiere señalado de manera incorrecta su domicilio fiscal, hasta que se le localice.
+El plazo para que se configure la prescripción, en ningún caso, incluyendo cuando éste se haya interrumpido, podrá exceder de diez años contados a partir de que el crédito fiscal pudo ser legalmente exigido. En dicho plazo no se computarán los periodos en los que se encontraba suspendido por las causas previstas en este artículo. (Adición P. O. No. 89, 19-XII-17)
 
-*ADICIONADO, P.O. 19 DE DICIEMBRE DE 2017*
-
-El plazo para que se configure la prescripción, en ningún caso, incluyendo cuando éste se haya interrumpido, podrá exceder de diez años contados a partir de que el crédito fiscal pudo ser legalmente exigido. En dicho plazo no se computarán los periodos en los que se encontraba suspendido por las causas previstas en este artículo.
-
-La declaratoria de prescripción de los créditos fiscales deberá realizarse a petición del contribuyente.
+La declaratoria de prescripción de los créditos fiscales deberá realizarse a petición del contribuyente. (Ref. P. O. No. 89, 19-XII-17)
 
 ###### Artículo 47.
 
@@ -622,7 +566,7 @@ La prescripción en favor del fisco del Estado a que se refiere el artículo 60,
 
 ###### Artículo 48.
 
-(DEROGADO, P.O. 20 DE DICIEMBRE DE 2014)
+Derogado. (P. O. No. 77, 20-XII-14)
 
 ##### Sección Tercera · De la Cancelación
 
@@ -630,17 +574,13 @@ La prescripción en favor del fisco del Estado a que se refiere el artículo 60,
 
 Las autoridades fiscales, podrán cancelar créditos fiscales en las cuentas públicas, por incosteabilidad en el cobro o por insolvencia del deudor o de los responsables solidarios.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2025*
-
-Se consideran créditos de cobro incosteable, aquéllos cuyo importe sea inferior o igual al equivalente en moneda nacional a 2,000 unidades de inversión, aquéllos cuyo importe sea inferior o igual al equivalente en moneda nacional a 20,000 unidades de inversión y cuyo costo de recuperación rebase el 75 por ciento del importe del crédito, así como aquéllos cuyo costo de recuperación sea igual o mayor a su importe; con excepción del ejercicio de facultades delegadas a las autoridades fiscales estatales.
+Se consideran créditos de cobro incosteable, aquéllos cuyo importe sea inferior o igual al equivalente en moneda nacional a 2,000 unidades de inversión, aquéllos cuyo importe sea inferior o igual al equivalente en moneda nacional a 20,000 unidades de inversión y cuyo costo de recuperación rebase el 75 por ciento del importe del crédito, así como aquéllos cuyo costo de recuperación sea igual o mayor a su importe; con excepción del ejercicio de facultades delegadas a las autoridades fiscales estatales. (Ref. P. O. No. 101, 23-XII-25)
 
 Se consideran insolventes los deudores o los responsables solidarios cuando no tengan bienes embargables para cubrir el crédito o éstos ya se hubieran realizado, cuando no se puedan localizar o cuando hubieran fallecido sin dejar bienes que puedan ser objeto del procedimiento administrativo de ejecución.
 
 Cuando el deudor tenga dos o más créditos a su cargo, todos ellos se sumarán para determinar si se cumplen los requisitos señalados. Los importes a que se refiere el segundo párrafo de este artículo, se determinarán de conformidad con las disposiciones aplicables.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2021*
-
-La Secretaría de Finanzas dará a conocer las reglas de carácter general para la aplicación de este artículo.
+La Secretaría de Finanzas dará a conocer las reglas de carácter general para la aplicación de este artículo. (Ref. P. O No. 87, 30-IX-21)
 
 La cancelación de los créditos a que se refiere este artículo no libera de su pago.
 
@@ -648,9 +588,7 @@ La cancelación de los créditos a que se refiere este artículo no libera de su
 
 ###### Artículo 50.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2021*
-
-El titular del Poder Ejecutivo del Estado, por sí o a través de la Secretaría de Finanzas, mediante resoluciones de carácter general podrá:
+El titular del Poder Ejecutivo del Estado, por sí o a través de la Secretaría de Finanzas, mediante resoluciones de carácter general podrá: (Ref. P. O No. 87, 30-IX-21)
 
 I. Condonar o eximir, total o parcialmente, el pago de contribuciones y sus accesorios, autorizar su pago a plazo, diferido o en parcialidades, cuando se haya afectado o trate de impedir que se afecte la situación de algún lugar o región del Estado, una rama de actividad, la producción o venta de productos, o la realización de una actividad, así como en casos de catástrofes sufridas por fenómenos meteorológicos, plagas o epidemias;
 
@@ -674,89 +612,71 @@ Sólo procederá la condonación en los términos de este artículo, cuando las 
 
 ##### Sección Quinta · De los Medios Digitales
 
+(Adición P. O. No. 109, 23-XII-21)
+
 ###### Artículo 51 Bis.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2021*
+Cuando las disposiciones fiscales obliguen a presentar documentos, éstos deberán ser digitales y contener la firma electrónica del autor regulada conforme a la Ley Estatal en la materia, salvo los casos que establezcan una regla diferente. (Adición P. O. No. 109, 23-XII-21)
 
-Cuando las disposiciones fiscales obliguen a presentar documentos, éstos deberán ser digitales y contener la firma electrónica del autor regulada conforme a la Ley Estatal en la materia, salvo los casos que establezcan una regla diferente.
+Para los efectos mencionados en el párrafo anterior, se deberá contar con un certificado que confirme el vínculo entre un firmante y los datos de creación de una firma electrónica, conforme a las disposiciones que para tal efecto se expidan. (Adición P. O. No. 109, 23-XII-21)
 
-Para los efectos mencionados en el párrafo anterior, se deberá contar con un certificado que confirme el vínculo entre un firmante y los datos de creación de una firma electrónica, conforme a las disposiciones que para tal efecto se expidan.
-
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2025*
-
-Se entiende por documento electrónico cualquier información que se crea, envía, recibe o almacena utilizando medios electrónicos, como computadoras e internet, así como todo soporte escrito con caracteres alfanuméricos, archivo de imagen, video, audio o cualquier otro formato tecnológicamente disponible, que contenga información en lenguaje natural o convencional, intercambiado por medios digitales, con el que sea posible dar constancia de un hecho, el cual ha sido firmado con un certificado con validez jurídica.
+Se entiende por documento electrónico cualquier información que se crea, envía, recibe o almacena utilizando medios electrónicos, como computadoras e internet, así como todo soporte escrito con caracteres alfanuméricos, archivo de imagen, video, audio o cualquier otro formato tecnológicamente disponible, que contenga información en lenguaje natural o convencional, intercambiado por medios digitales, con el que sea posible dar constancia de un hecho, el cual ha sido firmado con un certificado con validez jurídica. (Adición P. O. No. 101, 23-XII-25)
 
 ###### Artículo 51 Bis-1.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2021*
-
-En los documentos electrónicos, una firma electrónica amparada por un certificado vigente sustituirá a la firma autógrafa del firmante, garantizará la integridad del documento y producirá los mismos efectos que las leyes otorgan a los documentos con firma autógrafa, teniendo el mismo valor probatorio.
+En los documentos electrónicos, una firma electrónica amparada por un certificado vigente sustituirá a la firma autógrafa del firmante, garantizará la integridad del documento y producirá los mismos efectos que las leyes otorgan a los documentos con firma autógrafa, teniendo el mismo valor probatorio. (Adición P. O. No. 109, 23-XII-21)
 
 ###### Artículo 51 Bis-2.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2021*
+Para la generación de la Firma Electrónica Avanzada, los contribuyentes realizarán el trámite respectivo ante la Unidad de Firma Electrónica, de conformidad con lo establecido en la Ley Estatal de la materia. (Adición P. O. No. 109, 23-XII-21)
 
-Para la generación de la Firma Electrónica Avanzada, los contribuyentes realizarán el trámite respetivo ante la Unidad de Firma Electrónica, de conformidad con lo establecido en la Ley Estatal de la materia.
+Para tales efectos, los contribuyentes deberán proporcionar la información relacionada con su identidad y domicilio fiscal; de no hacerlo, la autoridad podrá negar el otorgamiento de la firma electrónica avanzada; siendo facultad de la autoridad fiscal, la verificación de la información proporcionada por el contribuyente, para los efectos del buzón tributario y aquellos relacionados, conforme a la normativa aplicable. (Adición P. O. No. 101, 23-XII-25)
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2025*
-
-Para tales efectos, los contribuyentes deberán proporcionar la información relacionada con su identidad y domicilio fiscal; de no hacerlo, la autoridad podrá negar el otorgamiento de la firma electrónica avanzada; siendo facultad de la autoridad fiscal, la verificación de la información proporcionada por el contribuyente, para los efectos del buzón tributario y aquellos relacionados, conforme a la normativa aplicable.
-
-Las autoridades fiscales, mediante reglas de carácter general y de conformidad con las disposiciones e instrumentos jurídicos aplicables, podrán autorizar el uso de otras firmas electrónicas cuyos servicios sean administrados por autoridades certificadoras diversas.
+Las autoridades fiscales, mediante reglas de carácter general y de conformidad con las disposiciones e instrumentos jurídicos aplicables, podrán autorizar el uso de otras firmas electrónicas cuyos servicios sean administrados por autoridades certificadoras diversas. (Adición P. O. No. 109, 23-XII- 21)
 
 ### Título Tercero · De los Derechos y Obligaciones de los Contribuyentes
 
-#### Capítulo Único · Capítulo Único
+#### Capítulo Único
 
 ###### Artículo 52.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2014*
+Toda promoción que se presente ante las autoridades fiscales, deberá estar firmada por el interesado o por quien esté legalmente autorizado para ello, a menos que el promovente no sepa o no pueda firmar, caso en el que imprimirá su huella digital. (Ref. P. O. No. 77, 20-XII-14)
 
-Toda promoción que se presente ante las autoridades fiscales, deberá estar firmada por el interesado o por quien esté legalmente autorizado para ello, a menos que el promovente no sepa o no pueda firmar, caso en el que imprimirá su huella digital.
+En ningún trámite administrativo se admitirá la gestión de negocios. La representación de las personas físicas o morales ante las autoridades fiscales se hará mediante escritura pública o mediante carta poder firmada ante dos testigos. En ambos supuestos se deberá acompañar de la identificación oficial del contribuyente y su representante o apoderado legal, previo cotejo con su original. Tratándose de carta poder deberá anexarse además la de los testigos. (Ref. P. O. No. 77, 20-XII-14) En los casos a los que se refiere el párrafo anterior las autoridades fiscales podrán solicitar que la firma del otorgante y los testigos se ratifiquen ante ellas. (Ref. P. O. No. 77, 20-XII-14)
 
-En ningún trámite administrativo se admitirá la gestión de negocios. La representación de las personas físicas o morales ante las autoridades fiscales se hará mediante escritura pública o mediante carta poder firmada ante dos testigos. En ambos supuestos se deberá acompañar de la identificación oficial del contribuyente y su representante o apoderado legal, previo cotejo con su original. Tratándose de carta poder deberá anexarse además la de los testigos.
+En caso de que la firma no sea legible o se dude de su autenticidad, las autoridades fiscales requerirán al promovente a fin de que, en el plazo de diez días contados a partir de la notificación del requerimiento, se presente a ratificar la firma plasmada en la promoción. Asimismo, podrán solicitar la ratificación del contenido de la promoción. (Ref. P. O. No. 77, 20-XII-14)
 
-En los casos a los que se refiere el párrafo anterior las autoridades fiscales podrán solicitar que la firma del otorgante y los testigos se ratifiquen ante ellas.
+Las promociones deberán presentarse en las formas que al efecto aprueben las autoridades fiscales, en el número de ejemplares que establezca la forma oficial y acompañando los anexos que en su caso ésta requiera. Cuando no existan formas aprobadas, el documento que se formule deberá presentarse con el número de ejemplares que señalen las autoridades fiscales y cumplir por lo menos con los siguientes requisitos: (Ref. P. O. No. 77, 20-XII-14)
 
-En caso de que la firma no sea legible o se dude de su autenticidad, las autoridades fiscales requerirán al promovente a fin de que, en el plazo de diez días contados a partir de la notificación del requerimiento, se presente a ratificar la firma plasmada en la promoción. Asimismo, podrán solicitar la ratificación del contenido de la promoción.
+I. Constar por escrito y/o a través de la utilización de herramientas electrónicas autorizadas por las autoridades fiscales; (Ref. P. O. No. 102, 27-XII-23)
 
-Las promociones deberán presentarse en las formas que al efecto aprueben las autoridades fiscales, en el número de ejemplares que establezca la forma oficial y acompañando los anexos que en su caso ésta requiera. Cuando no existan formas aprobadas, el documento que se formule deberá presentarse con el número de ejemplares que señalen las autoridades fiscales y cumplir por lo menos con los siguientes requisitos:
+II. El nombre, la denominación o razón social y el domicilio fiscal manifestado al registro de contribuyentes, para el efecto de fijar la competencia de la autoridad; (Ref. P. O. No. 77, 20-XII-14)
 
-*REFORMADA, P.O. 27 DE DICIEMBRE DE 2023*
+III. Señalar la autoridad a la que se dirige y el propósito u objeto de la promoción; (Ref. P. O. No. 77, 20-XII-14)
 
-I. Constar por escrito y/o a través de la utilización de herramientas electrónicas autorizadas por las autoridades fiscales;
+IV. En su caso, el domicilio para oír y recibir notificaciones y el nombre de la persona autorizada para recibirlas, las cuales podrán ofrecer y rendir pruebas y presentar promociones relacionadas con estos propósitos; (Ref. P. O. No. 77, 20-XII-14)
 
-II. El nombre, la denominación o razón social y el domicilio fiscal manifestado al registro de contribuyentes, para el efecto de fijar la competencia de la autoridad;
+V. Señalar los números telefónicos y correos electrónicos del contribuyente y el de los autorizados en los términos de este artículo, y (Ref. P. O. No. 77, 20-XII-14)
 
-III. Señalar la autoridad a la que se dirige y el propósito u objeto de la promoción;
+VI. Describir la actividad a la que se dedica. (Ref. P. O. No. 77, 20-XII-14)
 
-IV. En su caso, el domicilio para oír y recibir notificaciones y el nombre de la persona autorizada para recibirlas, las cuales podrán ofrecer y rendir pruebas y presentar promociones relacionadas con estos propósitos;
-
-V. Señalar los números telefónicos y correos electrónicos del contribuyente y el de los autorizados en los términos de este artículo, y
-
-VI. Describir la actividad a la que se dedica.
-
-Cuando no se cumplan los requisitos a que se refiere este artículo, las autoridades fiscales requerirán al promovente a fin de que, en el plazo de 10 días hábiles, cumpla con el requisito omitido, en caso de no subsanarse la omisión en dicho plazo se tendrá por no presentada la promoción.
+Cuando no se cumplan los requisitos a que se refiere este artículo, las autoridades fiscales requerirán al promovente a fin de que, en el plazo de 10 días hábiles, cumpla con el requisito omitido, en caso de no subsanarse la omisión en dicho plazo se tendrá por no presentada la promoción. (Ref. P. O. No. 77, 20-XII-14)
 
 ###### Artículo 52-Bis.
 
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2014*
+En el caso de consultas que se presenten ante las autoridades fiscales, además de lo señalado en el artículo anterior, deberá cumplirse con lo siguiente: (Adición P. O. No. 77, 20-XII- 14)
 
-En el caso de consultas que se presenten ante las autoridades fiscales, además de lo señalado en el artículo anterior, deberá cumplirse con lo siguiente:
+I. Indicar si los hechos o circunstancias sobre los que versa la promoción han sido previamente planteados ante la misma autoridad u otra distinta, o han sido materia de medios de defensa ante autoridades administrativas o jurisdiccionales y, en su caso, el sentido de la resolución. (Adición P. O. No. 77, 20-XII-14)
 
-I. Indicar si los hechos o circunstancias sobre los que versa la promoción han sido previamente planteados ante la misma autoridad u otra distinta, o han sido materia de medios de defensa ante autoridades administrativas o jurisdiccionales y, en su caso, el sentido de la resolución.
+II. Indicar si el contribuyente se encuentra sujeto al ejercicio de las facultades de comprobación por parte de alguna autoridad fiscal federal, estatal o municipal, señalando los periodos y las contribuciones, objeto de la revisión. Asimismo, deberá mencionar si se encuentra dentro del plazo para que las autoridades fiscales emitan la resolución determinativa. (Adición P. O. No. 77, 20-XII-14)
 
-II. Indicar si el contribuyente se encuentra sujeto al ejercicio de las facultades de comprobación por parte de alguna autoridad fiscal federal, estatal o municipal, señalando los periodos y las contribuciones, objeto de la revisión. Asimismo, deberá mencionar si se encuentra dentro del plazo para que las autoridades fiscales emitan la resolución determinativa.
+III. Señalar todos los hechos y circunstancias relacionados con la promoción, así como acompañar los documentos e información que los acrediten. (Adición P. O. No. 77, 20-
 
-III. Señalar todos los hechos y circunstancias relacionados con la promoción, así como acompañar los documentos e información que los acrediten.
-
-Cuando no se cumplan los requisitos a que se refiere este artículo, se estará a lo dispuesto en el último párrafo del artículo 52 de este Código.
+XII-14) Cuando no se cumplan los requisitos a que se refiere este artículo, se estará a lo dispuesto en el último párrafo del artículo 52 de este Código. (Adición P. O. No. 77, 20-XII-14)
 
 ###### Artículo 52 Ter.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2025*
-
-En el caso de promociones, instancias, consultas y peticiones que deban promoverse y sustanciarse a través de medios digitales y, en su caso, del Buzón Tributario, se estará a lo previsto por las disposiciones aplicables.
+En el caso de promociones, instancias, consultas y peticiones que deban promoverse y sustanciarse a través de medios digitales y, en su caso, del Buzón Tributario, se estará a lo previsto por las disposiciones aplicables. (Ref. P. O. No. 101, 23-XII-25)
 
 ###### Artículo 53.
 
@@ -782,107 +702,97 @@ Cuando se requiera al promovente que cumpla los requisitos omitidos o proporcion
 
 ###### Artículo 55.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2014*
+Son obligaciones de los contribuyentes: (Ref. P. O. No. 77, 20-XII-14)
 
-Son obligaciones de los contribuyentes:
+I. Inscribirse en el registro de contribuyentes que establezcan las autoridades fiscales, debiendo proporcionar información relacionada con su identidad, su domicilio y en general sobre su situación fiscal, mediante los avisos que se señalan en la fracción III de este artículo. (Ref. P. O. No. 77, 20-XII-14)
 
-I. Inscribirse en el registro de contribuyentes que establezcan las autoridades fiscales, debiendo proporcionar información relacionada con su identidad, su domicilio y en general sobre su situación fiscal, mediante los avisos que se señalan en la fracción III de este artículo.
+Igual obligación tendrán los retenedores de impuestos estatales; (Ref. P. O. No. 77, 20-
 
-Igual obligación tendrán los retenedores de impuestos estatales;
+XII-14)
 
-II. Manifestar al registro de contribuyentes que corresponda, su domicilio fiscal; en el caso de cambio de domicilio fiscal, deberán presentar el aviso correspondiente, dentro del mes siguiente al día en el que tenga lugar dicho cambio salvo que al contribuyente se le hayan iniciado facultades de comprobación y no se le haya notificado la resolución a que se refiere el artículo 77 de este Código, en cuyo caso deberá presentar el aviso previo a dicho cambio con cinco días de anticipación. La autoridad fiscal podrá considerar como domicilio fiscal del contribuyente aquél en el que se verifique alguno de los supuestos establecidos en el artículo 11 de este Código, cuando el manifestado en las solicitudes y avisos a que se refiere este artículo no corresponda a alguno de los supuestos de dicho precepto;
+II. Manifestar al registro de contribuyentes que corresponda, su domicilio fiscal; en el caso de cambio de domicilio fiscal, deberán presentar el aviso correspondiente, dentro del mes siguiente al día en el que tenga lugar dicho cambio salvo que al contribuyente se le hayan iniciado facultades de comprobación y no se le haya notificado la resolución a que se refiere el artículo 77 de este Código, en cuyo caso deberá presentar el aviso previo a dicho cambio con cinco días de anticipación. La autoridad fiscal podrá considerar como domicilio fiscal del contribuyente aquél en el que se verifique alguno de los supuestos establecidos en el artículo 11 de este Código, cuando el manifestado en las solicitudes y avisos a que se refiere este artículo no corresponda a alguno de los supuestos de dicho precepto; (Ref. P. O. No. 77, 20-XII-14)
 
-III. Presentar los siguientes avisos:
+III. Presentar los siguientes avisos: (Ref. P. O. No. 77, 20-XII-14)
 
-a) Cambio de nombre, denominación o razón social, dentro del mes siguiente al día en que ocurra.
+a) Cambio de nombre, denominación o razón social, dentro del mes siguiente al día en que ocurra. (Ref. P. O. No. 77, 20-XII-14)
 
-Tratándose de personas morales, para tales efectos deberán exhibir el instrumento público en que conste dicha modificación.
+Tratándose de personas morales, para tales efectos deberán exhibir el instrumento público en que conste dicha modificación. (Ref. P. O. No. 77, 20-XII-14)
 
-b) Cambio de domicilio.
+b) Cambio de domicilio. (Ref. P. O. No. 77, 20-XII-14)
 
-c) Aumento o disminución de obligaciones fiscales, suspensión o reanudación de actividades, dentro del mes siguiente a la fecha en que ocurra el hecho que da origen a la nueva situación del contribuyente.
+c) Aumento o disminución de obligaciones fiscales, suspensión o reanudación de actividades, dentro del mes siguiente a la fecha en que ocurra el hecho que da origen a la nueva situación del contribuyente. (Ref. P. O. No. 77, 20-XII-14)
 
-d) Liquidación o fusión de personas morales.
+d) Liquidación o fusión de personas morales. (Ref. P. O. No. 77, 20-XII-14)
 
-e) Apertura de sucesión.
+e) Apertura de sucesión. (Ref. P. O. No. 77, 20-XII-14)
 
-f) Cancelación en el registro de contribuyentes.
+f) Cancelación en el registro de contribuyentes. (Ref. P. O. No. 77, 20-XII-14)
 
-g) Suspensión.
+g) Suspensión. (Ref. P. O. No. 77, 20-XII-14)
 
-h) Apertura o cierre de establecimientos o de locales que utilicen como base fija para el desempeño de sus actividades.
+h) Apertura o cierre de establecimientos o de locales que utilicen como base fija para el desempeño de sus actividades. (Ref. P. O. No. 77, 20-XII-14)
 
-i) Apertura o cierre de establecimientos, sucursales, locales, puestos fijos o semifijos, para la realización de actividades empresariales, de lugares en donde se almacene mercancía o de locales que se utilicen como establecimiento para el desempeño de servicios personales independientes.
+i) Apertura o cierre de establecimientos, sucursales, locales, puestos fijos o semifijos, para la realización de actividades empresariales, de lugares en donde se almacene mercancía o de locales que se utilicen como establecimiento para el desempeño de servicios personales independientes. (Ref. P. O. No. 77, 20-XII-14)
 
-j) Cambio de representante legal;
+j) Cambio de representante legal; (Ref. P. O. No. 77, 20-XII-14)
 
-*REFORMADA, P.O. 23 DE DICIEMBRE DE 2025*
+IV. Señalar ante las autoridades una cuenta de correo electrónico y un número telefónico del contribuyente, o bien, los medios de contacto que, en su caso, determine la autoridad fiscal a través de reglas de carácter general y deberá realizar su actualización en caso de cambios, dentro del mes siguiente al día en que ocurra; (Ref. P. O. No. 101, 23-XII-25)
 
-IV. Señalar ante las autoridades una cuenta de correo electrónico y un número telefónico del contribuyente, o bien, los medios de contacto que, en su caso, determine la autoridad fiscal a través de reglas de carácter general y deberá realizar su actualización en caso de cambios, dentro del mes siguiente al día en que ocurra;
+V. Presentar las declaraciones de los impuestos establecidos en la ley de la materia, así como, declarar y pagar los créditos fiscales en la forma y plazos en que dispongan las leyes respectivas. Las declaraciones deberán presentarse aun en los casos en que no resulte monto a pagar; (Ref. P. O. No. 101, 23-XII-25)
 
-*REFORMADA, P.O. 23 DE DICIEMBRE DE 2025*
+VI. Firmar las promociones y documentos que se presenten ante las autoridades fiscales, bajo protesta de decir verdad; (Ref. P. O. No. 77, 20-XII-14)
 
-V. Presentar las declaraciones de los impuestos establecidos en la ley de la materia, así como, declarar y pagar los créditos fiscales en la forma y plazos en que dispongan las leyes respectivas. Las declaraciones deberán presentarse aun en los casos en que no resulte monto a pagar;
+VII. Llevar los libros y registros previstos en las disposiciones fiscales y mantenerlos a disposición de las autoridades fiscales; (Ref. P. O. No. 77, 20-XII-14)
 
-VI. Firmar las promociones y documentos que se presenten ante las autoridades fiscales, bajo protesta de decir verdad;
+VIII. Registrar los asientos correspondientes de las operaciones efectuadas en los libros legalmente autorizados, dentro de los 60 días siguientes a la fecha en que hayan sido realizadas, describiendo las circunstancias y carácter de cada operación y el resultado que produzcan a su cargo o descargo; (Ref. P. O. No. 77, 20-XII-14)
 
-VII. Llevar los libros y registros previstos en las disposiciones fiscales y mantenerlos a disposición de las autoridades fiscales;
+IX. Conservar la documentación relativa al cumplimiento de las obligaciones fiscales en su domicilio fiscal; (Ref. P. O. No. 77, 20-XII-14)
 
-VIII. Registrar los asientos correspondientes de las operaciones efectuadas en los libros legalmente autorizados, dentro de los 60 días siguientes a la fecha en que hayan sido realizadas, describiendo las circunstancias y carácter de cada operación y el resultado que produzcan a su cargo o descargo;
+X. Cuando las autoridades fiscales en ejercicio de sus facultades de comprobación mantengan en su poder la contabilidad de la persona por un plazo mayor de un mes, ésta deberá continuar llevando su contabilidad cumpliendo con los requisitos que establezca este Código. (Ref. P. O. No. 77, 20-XII-14)
 
-IX. Conservar la documentación relativa al cumplimiento de las obligaciones fiscales en su domicilio fiscal;
+Quedan incluidos en la contabilidad los registros y cuentas especiales a que obliguen las disposiciones fiscales, los que lleven los contribuyentes aun cuando no sean obligatorios y los libros y registros sociales a que obliguen otras leyes. (Ref. P. O. No. 77, 20-XII-14)
 
-X. Cuando las autoridades fiscales en ejercicio de sus facultades de comprobación mantengan en su poder la contabilidad de la persona por un plazo mayor de un mes, ésta deberá continuar llevando su contabilidad cumpliendo con los requisitos que establezca este Código.
+En los casos en que las demás disposiciones de este Código hagan referencia a la contabilidad, se entenderá que la misma se integra por los sistemas y registros contables a que se refiere la fracción VII de este artículo, por los registros, cuentas especiales, libros y registros sociales señalados en el párrafo precedente, por los equipos y sistemas electrónicos de registro fiscal y sus registros, así como por la documentación comprobatoria de los asientos respectivos y los comprobantes de haber cumplido con las disposiciones fiscales; (Ref. P. O. No. 77, 20-XII-14)
 
-Quedan incluidos en la contabilidad los registros y cuentas especiales a que obliguen las disposiciones fiscales, los que lleven los contribuyentes aun cuando no sean obligatorios y los libros y registros sociales a que obliguen otras leyes.
+XI. Proporcionar a las autoridades fiscales los datos, información o documentación que se les soliciten dentro del plazo fijado para ello; (Ref. P. O. No. 77, 20-XII-14)
 
-En los casos en que las demás disposiciones de este Código hagan referencia a la contabilidad, se entenderá que la misma se integra por los sistemas y registros contables a que se refiere la fracción VII de este artículo, por los registros, cuentas especiales, libros y registros sociales señalados en el párrafo precedente, por los equipos y sistemas electrónicos de registro fiscal y sus registros, así como por la documentación comprobatoria de los asientos respectivos y los comprobantes de haber cumplido con las disposiciones fiscales;
+XII. Devolver la placa, cédula o documento de empadronamiento que ampara el número de cuenta en caso de clausura, cambio de objeto, giro, nombre o razón social en un plazo de diez días hábiles; (Ref. P. O. No. 77, 20-XII-14)
 
-XI. Proporcionar a las autoridades fiscales los datos, información o documentación que se les soliciten dentro del plazo fijado para ello;
+XIII. Las personas que hagan los pagos a los que se refiere el Capítulo Séptimo del Título Tercero de la Ley de Hacienda del Estado de Querétaro, deberán solicitar la inscripción de los contribuyentes a los que hagan dichos pagos, para tal efecto éstos deberán proporcionarles los datos necesarios, y (Ref. P. O. No. 77, 20-XII-14)
 
-XII. Devolver la placa, cédula o documento de empadronamiento que ampara el número de cuenta en caso de clausura, cambio de objeto, giro, nombre o razón social en un plazo de diez días hábiles;
+XIV. Las demás que dispongan las leyes de la materia. (Ref. P. O. No. 77, 20-XII-14)
 
-XIII. Las personas que hagan los pagos a los que se refiere el Capítulo Séptimo del Título Tercero de la Ley de Hacienda del Estado de Querétaro, deberán solicitar la inscripción de los contribuyentes a los que hagan dichos pagos, para tal efecto éstos deberán proporcionarles los datos necesarios, y
+Las personas que ejerzan patria potestad, tutela, desempeñen el cargo de albacea, así como sus legítimos representantes, sea cual fuere el nombre con que se les designe, efectúen actividades en el Estado de contribuyentes domiciliados fuera de él, deberán cumplir con las obligaciones, señaladas en el presente artículo, que correspondan a sus representados. (Ref. P. O. No. 77, 20-
 
-XIV. Las demás que dispongan las leyes de la materia.
+XII-14)
 
-Las personas que ejerzan patria potestad, tutela, desempeñen el cargo de albacea, así como sus legítimos representantes, sea cual fuere el nombre con que se les designe, efectúen actividades en el Estado de contribuyentes domiciliados fuera de él, deberán cumplir con las obligaciones, señaladas en el presente artículo, que correspondan a sus representados.
+Los fedatarios públicos exigirán a los otorgantes de las escrituras públicas en que se hagan constar actas constitutivas, de fusión, escisión o de liquidación de personas morales que comprueben dentro del mes siguiente a la firma que han presentado solicitud de inscripción, o aviso de liquidación o de cancelación, según sea el caso, en el registro de contribuyentes de la persona moral de que se trate, debiendo asentar en su protocolo la fecha de su presentación, en caso contrario, el fedatario deberá informar de dicha omisión a la Secretaría de Finanzas, dentro del mes siguiente a la autorización de la escritura. (Ref. P. O No. 87, 30-IX-21)
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2021*
+Las personas inscritas en el registro a que se refiere la fracción I de este artículo, deberán conservar la documentación que compruebe el cumplimiento de las disposiciones fiscales. (Ref. P. O. No. 77, 20-XII-14)
 
-Los fedatarios públicos exigirán a los otorgantes de las escrituras públicas en que se hagan constar actas constitutivas, de fusión, escisión o de liquidación de personas morales que comprueben dentro del mes siguiente a la firma que han presentado solicitud de inscripción, o aviso de liquidación o de cancelación, según sea el caso, en el registro de contribuyentes de la persona moral de que se trate, debiendo asentar en su protocolo la fecha de su presentación, en caso contrario, el fedatario deberá informar de dicha omisión a la Secretaría de Finanzas, dentro del mes siguiente a la autorización de la escritura.
+La documentación a que se refiere el párrafo anterior y la contabilidad, deberán conservarse en el domicilio fiscal del contribuyente y en los establecimientos registrados en los padrones de contribuyentes previstos en las disposiciones fiscales, durante un plazo de cinco años, contado a partir de la fecha en la que se presentaron o debieron haberse presentado las declaraciones con ellas relacionadas. Tratándose de la contabilidad y de la documentación correspondiente a actos cuyos efectos fiscales se prolonguen en el tiempo, el plazo de referencia comenzará a computarse a partir del día en el que se presente la última declaración fiscal del ejercicio en que se hayan producido dichos efectos. Cuando se trate de la documentación correspondiente a aquellos conceptos respecto de los cuales se hubiera promovido algún recurso o juicio, el plazo para conservarla se computará a partir de la fecha en la que quede firme la resolución que les ponga fin. Tratándose de las actas constitutivas de las personas morales, de los contratos de asociación en participación, de las actas en las que se haga constar el aumento o la disminución del capital social, la fusión o la escisión de sociedades, de las constancias que emitan o reciban las personas morales al distribuir dividendos o utilidades, así como de las declaraciones de pagos provisionales y del ejercicio, de las contribuciones, dicha documentación deberá conservarse por todo el tiempo en el que subsista la sociedad o contrato de que se trate. (Ref. P. O. No. 77, 20-XII-14)
 
-Las personas inscritas en el registro a que se refiere la fracción I de este artículo, deberán conservar la documentación que compruebe el cumplimiento de las disposiciones fiscales.
+Tratándose de establecimientos, sucursales, locales, puestos fijos o semifijos, para la realización de sus actividades, de lugares en donde se almacenen mercancías o de locales que se utilicen como establecimiento para el desempeño de servicios personales independientes, los contribuyentes deberán presentar aviso de apertura o cierre de dichos lugares en la forma prevista en la fracción III de este artículo y conservarlos en los lugares de apertura, debiendo exhibirlo a las autoridades fiscales cuando estas lo soliciten. (Ref. P. O. No. 77, 20-XII-14)
 
-La documentación a que se refiere el párrafo anterior y la contabilidad, deberán conservarse en el domicilio fiscal del contribuyente y en los establecimientos registrados en los padrones de contribuyentes previstos en las disposiciones fiscales, durante un plazo de cinco años, contado a partir de la fecha en la que se presentaron o debieron haberse presentado las declaraciones con ellas relacionadas. Tratándose de la contabilidad y de la documentación correspondiente a actos cuyos efectos fiscales se prolonguen en el tiempo, el plazo de referencia comenzará a computarse a partir del día en el que se presente la última declaración fiscal del ejercicio en que se hayan producido dichos efectos. Cuando se trate de la documentación correspondiente a aquellos conceptos respecto de los cuales se hubiera promovido algún recurso o juicio, el plazo para conservarla se computará a partir de la fecha en la que quede firme la resolución que les ponga fin. Tratándose de las actas constitutivas de las personas morales, de los contratos de asociación en participación, de las actas en las que se haga constar el aumento o la disminución del capital social, la fusión o la escisión de sociedades, de las constancias que emitan o reciban las personas morales al distribuir dividendos o utilidades, así como de las declaraciones de pagos provisionales y del ejercicio, de las contribuciones, dicha documentación deberá conservarse por todo el tiempo en el que subsista la sociedad o contrato de que se trate.
+La solicitud o los avisos a que se refiere este artículo que se presenten en forma extemporánea surtirán sus efectos a partir de la fecha en que sean presentados. Tratándose del aviso de cambio de domicilio fiscal, éste no surtirá efectos cuando en el nuevo domicilio manifestado por el contribuyente no se le localice o cuando dicho domicilio no exista. (Ref. P. O. No. 77, 20-XII-14)
 
-Tratándose de establecimientos, sucursales, locales, puestos fijos o semifijos, para la realización de sus actividades, de lugares en donde se almacenen mercancías o de locales que se utilicen como establecimiento para el desempeño de servicios personales independientes, los contribuyentes deberán presentar aviso de apertura o cierre de dichos lugares en la forma prevista en la fracción III de este artículo y conservarlos en los lugares de apertura, debiendo exhibirlo a las autoridades fiscales cuando estas lo soliciten.
+La Secretaría de Finanzas llevará registros de contribuyentes basándose en los datos que las personas le proporcionen de conformidad con este artículo y en los que dicha dependencia obtenga por cualquier otro medio. (Ref. P. O No. 87, 30-IX-21)
 
-La solicitud o los avisos a que se refiere este artículo que se presenten en forma extemporánea surtirán sus efectos a partir de la fecha en que sean presentados. Tratándose del aviso de cambio de domicilio fiscal, éste no surtirá efectos cuando en el nuevo domicilio manifestado por el contribuyente no se le localice o cuando dicho domicilio no exista.
+Sin perjuicio de lo establecido en el presente artículo, los contribuyentes estarán obligados, en cada ejercicio fiscal, a actualizar ante la Secretaría de Finanzas la información proporcionada sobre su situación fiscal, en términos de las disposiciones aplicables. (Ref. P. O No. 101, 23-XII-25)
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2021*
+###### Artículo 55 BIS.
 
-La Secretaría de Finanzas llevará registros de contribuyentes basándose en los datos que las personas le proporcionen de conformidad con este artículo y en los que dicha dependencia obtenga por cualquier otro medio.
+Las personas físicas y morales inscritas en el padrón de contribuyentes del Estado tendrán asignado un buzón tributario, consistente en un sistema de comunicación electrónico ubicado en la página de Internet que en su caso autorice la autoridad fiscal. (Adición P. O No. 101, 23-XII-25)
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2025*
+El Buzón Tributario es el medio de comunicación estatal habilitado en el portal de Internet de la autoridad fiscal, de carácter oficial entre las autoridades fiscales estatales y los sujetos a la aplicación de las leyes fiscales en el Estado, así como a disposiciones generales de carácter hacendario, a través del cual se llevarán a cabo notificaciones, citatorios, emplazamientos, requerimientos, solicitudes de informes y en general cualquier acto o actuación electrónica que implique notificación personal, de conformidad con lo establecido en el presente Código, así como las resoluciones derivadas de éste que dicten las autoridades fiscales para el mejor cumplimiento de sus atribuciones a través de disposiciones de carácter general y demás normativa de naturaleza legal o reglamentaria que resulte aplicable. (Adición P. O No. 101, 23-XII-25)
 
-Sin perjuicio de lo establecido en el presente artículo, los contribuyentes estarán obligados, en cada ejercicio fiscal, a actualizar ante la Secretaría de Finanzas la información proporcionada sobre su situación fiscal, en términos de las disposiciones aplicables.
+Las personas físicas y morales que tengan asignado un buzón tributario deberán consultarlo dentro de los tres días hábiles siguientes a aquél en que reciban un aviso electrónico enviado por las autoridades fiscales a cualquiera de los medios de contacto que el contribuyente registre en el Estado, de los que se den a conocer mediante reglas de carácter general. La autoridad enviará por única ocasión, mediante los mecanismos elegidos, un aviso de confirmación que servirá para corroborar la autenticidad y correcto funcionamiento de éste. (Adición P. O No. 101, 23-XII-25)
 
-###### Artículo 55 Bis.
+En caso de que las personas físicas y morales que tengan asignado un buzón tributario omitan consultarlo dentro del plazo señalado en el párrafo que antecede, la notificación electrónica se tendrá por legalmente realizada a partir del día hábil siguiente al del vencimiento de dicho término. (Adición P. O No. 101, 23-XII-25)
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2025*
+Para efectos de lo previsto en el párrafo tercero del presente artículo, los contribuyentes deberán habilitar el buzón tributario, registrar y mantener actualizados los medios de contacto, de acuerdo con el procedimiento que al efecto establezca la autoridad fiscal mediante reglas de carácter general. (Adición P. O No. 101, 23-XII-25)
 
-Las personas físicas y morales inscritas en el padrón de contribuyentes del Estado tendrán asignado un buzón tributario, consistente en un sistema de comunicación electrónico ubicado en la página de Internet que en su caso autorice la autoridad fiscal.
-
-El Buzón Tributario es el medio de comunicación estatal habilitado en el portal de Internet de la autoridad fiscal, de carácter oficial entre las autoridades fiscales estatales y los sujetos a la aplicación de las leyes fiscales en el Estado, así como a disposiciones generales de carácter hacendario, a través del cual se llevarán a cabo notificaciones, citatorios, emplazamientos, requerimientos, solicitudes de informes y en general cualquier acto o actuación electrónica que implique notificación personal, de conformidad con lo establecido en el presente Código, así como las resoluciones derivadas de éste que dicten las autoridades fiscales para el mejor cumplimiento de sus atribuciones a través de disposiciones de carácter general y demás normativa de naturaleza legal o reglamentaria que resulte aplicable.
-
-Las personas físicas y morales que tengan asignado un buzón tributario deberán consultarlo dentro de los tres días hábiles siguientes a aquél en que reciban un aviso electrónico enviado por las autoridades fiscales a cualquiera de los medios de contacto que el contribuyente registre en el Estado, de los que se den a conocer mediante reglas de carácter general. La autoridad enviará por única ocasión, mediante los mecanismos elegidos, un aviso de confirmación que servirá para corroborar la autenticidad y correcto funcionamiento de éste.
-
-En caso de que las personas físicas y morales que tengan asignado un buzón· tributario omitan consultarlo dentro del plazo señalado en el párrafo que antecede, la notificación electrónica se tendrá por legalmente realizada a partir del día hábil siguiente al del vencimiento de dicho término.
-
-Para efectos de lo previsto en el párrafo tercero del presente artículo, los contribuyentes deberán habilitar el buzón tributario, registrar y mantener actualizados los medios de contacto, de acuerdo con el procedimiento que al efecto establezca la autoridad fiscal mediante reglas de carácter general.
-
-Cuando el contribuyente incumpla la obligación de habilitar el buzón tributario que le corresponda o señale medios de contacto erróneos o inexistentes, o bien, no los mantenga actualizados, se entenderá que se opone a la notificación y la autoridad podrá notificarle conforme a lo señalado en el artículo 132, fracción II, inciso b) de este Código.
+Cuando el contribuyente incumpla la obligación de habilitar el buzón tributario que le corresponda o señale medios de contacto erróneos o inexistentes, o bien, no los mantenga actualizados, se entenderá que se opone a la notificación y la autoridad podrá notificarle conforme a lo señalado en el artículo 132, fracción II, inciso b) de este Código. (Adición P. O No. 101, 23-XII-25)
 
 ###### Artículo 56.
 
@@ -890,81 +800,69 @@ Salvo disposición en contrario, cuando las disposiciones fiscales señalen la o
 
 ###### Artículo 56-Bis.
 
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2014*
+Las declaraciones que presenten los contribuyentes serán definitivas y sólo se podrán modificar por el propio contribuyente hasta en tres ocasiones, siempre que no se haya iniciado el ejercicio de las facultades de comprobación. (Adición P. O. No. 77, 20-XII-14)
 
-Las declaraciones que presenten los contribuyentes serán definitivas y sólo se podrán modificar por el propio contribuyente hasta en tres ocasiones, siempre que no se haya iniciado el ejercicio de las facultades de comprobación.
+No obstante lo dispuesto en el párrafo anterior, el contribuyente podrá modificar en más de tres ocasiones las declaraciones correspondientes, aun cuando se hayan iniciado las facultades de comprobación, en los siguientes casos: (Adición P. O. No. 77, 20-XII-14)
 
-No obstante lo dispuesto en el párrafo anterior, el contribuyente podrá modificar en más de tres ocasiones las declaraciones correspondientes, aun cuando se hayan iniciado las facultades de comprobación, en los siguientes casos:
+I. Cuando sólo incrementen sus ingresos o el valor de sus actos o actividades. (Adición P.
 
-I. Cuando sólo incrementen sus ingresos o el valor de sus actos o actividades.
+O. No. 77, 20-XII-14)
 
-II. Cuando sólo disminuyan sus deducciones o reduzcan las cantidades acreditables o compensadas o de contribuciones a cuenta.
+II. Cuando sólo disminuyan sus deducciones o reduzcan las cantidades acreditables o compensadas o de contribuciones a cuenta. (Adición P. O. No. 77, 20-XII-14)
 
-III. Cuando la presentación de la declaración que modifica a la original se establezca como obligación por disposición expresa de Ley.
+III. Cuando la presentación de la declaración que modifica a la original se establezca como obligación por disposición expresa de Ley. (Adición P. O. No. 77, 20-XII-14)
 
-*ADICIONADA, P.O. 23 DE DICIEMBRE DE 2025*
+IV. Cuando se incrementen las bases gravables de la contribución, monto o valor sobre la cual se calcula la contribución. (Adición P.O. No. 101, 23-XII-25)
 
-IV. Cuando se incrementen las bases gravables de la contribución, monto o valor sobre la cual se calcula la contribución.
+Lo dispuesto en este precepto no limita las facultades de comprobación de las autoridades fiscales. (Adición P. O. No. 77, 20-XII-14)
 
-Lo dispuesto en este precepto no limita las facultades de comprobación de las autoridades fiscales.
+La modificación de las declaraciones a que se refiere este artículo se efectuará mediante la presentación de la declaración que sustituya a la anterior, debiendo contener todos los datos que requiera la declaración, aun cuando sólo se modifique alguno de ellos. (Adición P. O. No. 77, 20-XII- 14)
 
-La modificación de las declaraciones a que se refiere este artículo se efectuará mediante la presentación de la declaración que sustituya a la anterior, debiendo contener todos los datos que requiera la declaración, aun cuando sólo se modifique alguno de ellos.
+Iniciado el ejercicio de facultades de comprobación, únicamente se podrá presentar declaración complementaria, cuando así lo permitan las disposiciones legales aplicables, debiendo pagarse las multas previstas en el artículo 103 de este Código. (Adición P. O. No. 77, 20-XII-14)
 
-Iniciado el ejercicio de facultades de comprobación, únicamente se podrá presentar declaración complementaria, cuando así lo permitan las disposiciones legales aplicables, debiendo pagarse las multas previstas en el artículo 103 de este Código.
+Si en la declaración complementaria se determina que el pago efectuado fue menor al que correspondía, los recargos se computarán sobre la diferencia, en los términos del artículo 44 de este Código, a partir de la fecha en que se debió hacer el pago. (Adición P. O. No. 77, 20-XII-14)
 
-Si en la declaración complementaria se determina que el pago efectuado fue menor al que correspondía, los recargos se computarán sobre la diferencia, en los términos del artículo 44 de este Código, a partir de la fecha en que se debió hacer el pago.
-
-Para los efectos de este artículo, una vez que las autoridades fiscales hayan iniciado el ejercicio de sus facultades de comprobación no tendrán efectos las declaraciones complementarias de ejercicios anteriores que presenten los contribuyentes revisados cuando éstas tengan alguna repercusión en el ejercicio que se esté revisando.
+Para los efectos de este artículo, una vez que las autoridades fiscales hayan iniciado el ejercicio de sus facultades de comprobación no tendrán efectos las declaraciones complementarias de ejercicios anteriores que presenten los contribuyentes revisados cuando éstas tengan alguna repercusión en el ejercicio que se esté revisando. (Adición P. O. No. 77, 20-XII-14)
 
 ###### Artículo 57.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2021*
+Cuando las solicitudes relacionadas con el cumplimiento de obligaciones fiscales formales, así como los avisos que en términos de las disposiciones fiscales estén obligados a presentar los contribuyentes, se presenten con errores, omisiones o empleando de manera equivocada las formas oficiales aprobadas por la Secretaría de Finanzas, los contribuyentes podrán rectificarlos presentando nuevamente el aviso respectivo dentro de los diez días hábiles siguientes a aquel en que se presentó. (Ref. P. O No. 87, 30-IX-21)
 
-Cuando las solicitudes relacionadas con el cumplimiento de obligaciones fiscales formales, así como los avisos que en términos de las disposiciones fiscales estén obligados a presentar los contribuyentes, se presenten con errores, omisiones o empleando de manera equivocada las formas oficiales aprobadas por la Secretaría de Finanzas, los contribuyentes podrán rectificarlos presentando nuevamente el aviso respectivo dentro de los diez días hábiles siguientes a aquel en que se presentó.
-
-La Secretaría de Finanzas dará a conocer mediante publicación en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”, las formas aprobadas para tales efectos.
+La Secretaría de Finanzas dará a conocer mediante publicación en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”, las formas aprobadas para tales efectos. (Ref. P. O No. 87, 30-IX-21)
 
 ###### Artículo 57 Bis.
 
-*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2022*
+Los Poderes Ejecutivo, Legislativo y Judicial del Estado; los entes autónomos, los Ayuntamientos de los Municipios del Estado y las Entidades de la Administración Pública Paraestatal, ya sean estatales o municipales, previamente a realizar la contratación de adquisiciones, arrendamientos, servicios u obra pública con personas físicas, morales o entes jurídicos, deberán solicitar la opinión de cumplimiento de obligaciones fiscales estatales que emitirá la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro. (Adición P. O. No. 89, 22-XII-22)
 
-Los Poderes Ejecutivo, Legislativo y Judicial del Estado; los entes autónomos, los Ayuntamientos de los Municipios del Estado y las Entidades de la Administración Pública Paraestatal, ya sean estatales o municipales, previamente a realizar la contratación de adquisiciones, arrendamientos, servicios u obra pública con personas físicas, morales o entes jurídicos, deberán solicitar la opinión de cumplimiento de obligaciones fiscales estatales que emitirá la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro.
+Los sujetos señalados en el párrafo anterior, en ningún caso contratarán adquisiciones, arrendamientos, servicios u obra pública con proveedores y contratistas que: (Ref. P. O. No. 5, 27-I- 23)
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 27 DE ENERO DE 2023*
+I. Tengan a su cargo créditos fiscales firmes o exigibles, determinados, que no se encuentren pagados o garantizados en alguna de las formas permitidas por este Código. (Adición P. O. No. 89, 22-XII-22)
 
-Los sujetos señalados en el párrafo anterior, en ningún caso contratarán adquisiciones, arrendamientos, servicios u obra pública con proveedores y contratistas que:
+II. No se encuentren inscritos en el registro de contribuyentes que establezcan las autoridades fiscales estatales, estando obligado para ello. (Adición P. O. No. 89, 22-XII- 22)
 
-I. Tengan a su cargo créditos fiscales firmes o exigibles, determinados, que no se encuentren pagados o garantizados en alguna de las formas permitidas por este Código.
+III. Habiendo vencido el plazo para presentar alguna declaración, provisional o no, y con independencia de que en la misma resulte o no cantidad a pagar, ésta no haya sido presentada. (Adición P. O. No. 89, 22-XII-22)
 
-II. No se encuentren inscritos en el registro de contribuyentes que establezcan las autoridades fiscales estatales, estando obligado para ello.
+IV. Estando inscritos en el Registro Federal de Contribuyentes, se encuentren como no localizados. (Adición P. O. No. 89, 22-XII-22)
 
-III. Habiendo vencido el plazo para presentar alguna declaración, provisional o no, y con independencia de que en la misma resulte o no cantidad a pagar, ésta no haya sido presentada.
+V. Tengan sentencia condenatoria firme por algún delito fiscal. El impedimento para contratar será por un periodo igual al de la pena impuesta, a partir de que cause firmeza la sentencia. (Adición P. O. No. 89, 22-XII-22)
 
-IV. Estando inscritos en el Registro Federal de Contribuyentes, se encuentren como no localizados.
+VI. Incumplan con las obligaciones establecidas en las reglas de carácter general establecidas para este fin. (Adición P. O. No. 89, 22-XII-22)
 
-V. Tengan sentencia condenatoria firme por algún delito fiscal. El impedimento para contratar será por un periodo igual al de la pena impuesta, a partir de que cause firmeza la sentencia.
+Los sujetos establecidos en el primer párrafo de este artículo que tengan a su cargo la aplicación de subsidios o estímulos deberán abstenerse de aplicarlos a las personas que se ubiquen en los supuestos previstos en las fracciones del presente artículo. (Adición P. O. No. 89, 22-XII-22)
 
-VI. Incumplan con las obligaciones establecidas en las reglas de carácter general establecidas para este fin.
+Quienes se ubiquen en los supuestos de la fracción I de este artículo, no se consideran comprendidos cuando celebren convenio con las autoridades fiscales en los términos que este Código establece para cubrir a plazos, ya sea como pago diferido o en parcialidades, los adeudos fiscales que tengan a su cargo. (Adición P. O. No. 89, 22-XII-22) Cuando se ubiquen en los supuestos de las fracciones II y III, contarán con un plazo de quince días para corregir su situación fiscal, a partir del día siguiente a aquél en que la autoridad les notifique la irregularidad detectada. (Adición P. O. No. 89, 22-XII-22)
 
-Los sujetos establecidos en el primer párrafo de este artículo que tengan a su cargo la aplicación de subsidios o estímulos deberán abstenerse de aplicarlos a las personas que se ubiquen en los supuestos previstos en las fracciones del presente artículo.
+Los proveedores a quienes se adjudique el contrato, para poder subcontratar, deberán solicitar y entregar a la contratante la opinión de cumplimiento de obligaciones fiscales estatales del subcontratante. (Adición P. O. No. 89, 22-XII-22)
 
-Quienes se ubiquen en los supuestos de la fracción I de este artículo, no se consideran comprendidos cuando celebren convenio con las autoridades fiscales en los términos que este Código establece para cubrir a plazos, ya sea como pago diferido o en parcialidades, los adeudos fiscales que tengan a su cargo.
+Los contribuyentes que requieran obtener la opinión de cumplimiento de obligaciones fiscales estatales para realizar alguna operación comercial o de servicios, para obtener subsidios y estímulos, para realizar algún trámite fiscal estatal, así como para las contrataciones por adquisición de bienes, arrendamiento, prestación de servicio y obra pública que vayan a realizar con los sujetos señalados en el primer párrafo de este artículo, deberán hacerlo mediante el procedimiento que establezca la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro, mediante las reglas de carácter general establecidas para este fin. (Adición P. O. No. 89, 22-XII-22)
 
-Cuando se ubiquen en los supuestos de las fracciones II y III, contarán con un plazo de quince días para corregir su situación fiscal, a partir del día siguiente a aquél en que la autoridad les notifique la irregularidad detectada.
+En los contratos de adquisiciones, arrendamientos, servicios u obra pública podrá pactarse una cláusula de retención, en la que el proveedor o contratista en el supuesto de que tenga a su cargo créditos fiscales exigibles, respecto de contribuciones estatales, al momento en que deba recibir la contraprestación correspondiente al contrato, reconoce la procedencia preferente del pago del crédito fiscal, por lo que una vez cubierto el adeudo de las contribuciones omitidas y sus accesorios, se procederá con la entrega de las contraprestaciones establecidas en el contrato. Los pagos de los créditos fiscales realizados en términos del presente párrafo, serán tomados a cuenta del importe del precio o contraprestación establecida en el contrato suscrito con el contratista o proveedor. (Ref.
 
-Los proveedores a quienes se adjudique el contrato, para poder subcontratar, deberán solicitar y entregar a la contratante la opinión de cumplimiento de obligaciones fiscales estatales del subcontratante.
+P. O. No. 5, 27-I-23)
 
-Los contribuyentes que requieran obtener la opinión de cumplimiento de obligaciones fiscales estatales para realizar alguna operación comercial o de servicios, para obtener subsidios y estímulos, para realizar algún trámite fiscal estatal, así como para las contrataciones por adquisición de bienes, arrendamiento, prestación de servicio y obra pública que vayan a realizar con los sujetos señalados en el primer párrafo de este artículo, deberán hacerlo mediante el procedimiento que establezca la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro, mediante las reglas de carácter general establecidas para este fin.
+Para efectos del otorgamiento de subsidios o estímulos establecidos en los ordenamientos aplicables en el Estado de Querétaro, las dependencias y entidades competentes deberán solicitar como requisito la constancia de situación fiscal estatal que acredite haber dado cumplimiento a sus obligaciones fiscales estatales o, en su caso, constancia de la autoridad competente de que se encuentran en vías de cumplimiento. (Adición P. O. No. 89, 22-XII-22)
 
-*REFORMADO, P.O. 27 DE ENERO DE 2023*
-
-En los contratos de adquisiciones, arrendamientos, servicios u obra pública podrá pactarse una cláusula de retención, en la que el proveedor o contratista en el supuesto de que tenga a su cargo créditos fiscales exigibles, respecto de contribuciones estatales, al momento en que deba recibir la contraprestación correspondiente al contrato, reconoce la procedencia preferente del pago del crédito fiscal, por lo que una vez cubierto el adeudo de las contribuciones omitidas y sus accesorios, se procederá con la entrega de las contraprestaciones establecidas en el contrato. Los pagos de los créditos fiscales realizados en términos del presente párrafo, serán tomados a cuenta del importe del precio o contraprestación establecida en el contrato suscrito con el contratista o proveedor.
-
-Para efectos del otorgamiento de subsidios o estímulos establecidos en los ordenamientos aplicables en el Estado de Querétaro, las dependencias y entidades competentes deberán solicitar como requisito la constancia de situación fiscal estatal que acredite haber dado cumplimiento a sus obligaciones fiscales estatales o, en su caso, constancia de la autoridad competente de que se encuentran en vías de cumplimiento.
-
-*ADICIONADO, P.O. 27 DE ENERO DE 2023*
-
-Tratándose del octavo párrafo de este artículo, las autoridades fiscales estatales podrán requerir la información de los contratistas y proveedores con los que se hubiesen celebrado las contrataciones, a fin de estar en aptitud de comunicar a las dependencias y entidades la procedencia de la aplicación de la cláusula de retención.
+Tratándose del octavo párrafo de este artículo, las autoridades fiscales estatales podrán requerir la información de los contratistas y proveedores con los que se hubiesen celebrado las contrataciones, a fin de estar en aptitud de comunicar a las dependencias y entidades la procedencia de la aplicación de la cláusula de retención. (Adición P. O. No. 5, 27-I-23)
 
 ###### Artículo 58.
 
@@ -982,9 +880,7 @@ Las autoridades fiscales devolverán las cantidades pagadas indebidamente y las 
 
 I. Que medie solicitud por escrito de parte interesada, a la que se acompañe original o copia certificada del recibo oficial en el cual conste el pago de la cantidad respecto de la cual se solicita la devolución;
 
-*REFORMADA, P.O. 22 DE DICIEMBRE DE 2019*
-
-II. Encontrarse al corriente en el cumplimiento de sus obligaciones fiscales estatales y que no cuente con créditos fiscales firmes. Las cantidades pagadas de forma indebida se aplicarán al pago de los citados créditos;
+II. Encontrarse al corriente en el cumplimiento de sus obligaciones fiscales estatales y que no cuente con créditos fiscales firmes. Las cantidades pagadas de forma indebida se aplicarán al pago de los citados créditos; (Ref. P. O. No. 91, 22-XII-19)
 
 III. Que la acción para reclamar la devolución no haya prescrito en los términos del artículo 60 de este Código;
 
@@ -1022,9 +918,7 @@ b) La orden de devolución no implicará resolución favorable al contribuyente.
 
 c) Si la devolución se hubiera efectuado y no procediera, se causarán recargos en los términos del artículo 44 de este Código sobre las cantidades actualizadas, tanto por las devueltas indebidamente como por las de los posibles intereses pagados por las autoridades fiscales, a partir de la fecha de la devolución.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2025*
-
-Cuando el contribuyente tenga habilitado el buzón tributario, los requerimientos a que se refiere este artículo podrán formularse por la autoridad fiscal en documento digital que se notificará al contribuyente a través del mismo, el cual deberá atenderse por los contribuyentes mediante este medio de comunicación.
+Cuando el contribuyente tenga habilitado el buzón tributario, los requerimientos a que se refiere este artículo podrán formularse por la autoridad fiscal en documento digital que se notificará al contribuyente a través del mismo, el cual deberá atenderse por los contribuyentes mediante este medio de comunicación. (Adición P. O. No. 101, 23-XII-25)
 
 ###### Artículo 60.
 
@@ -1072,111 +966,117 @@ III. Cuando quien pretenda hacer la compensación no tenga derecho a obtener su 
 
 ###### Artículo 63-Bis.
 
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2014*
+Las autoridades fiscales podrán emplear las medidas de apremio que se indican a continuación, cuando los contribuyentes, los responsables solidarios o terceros relacionados con ellos, impidan de cualquier forma o por cualquier medio el inicio o desarrollo de sus facultades, observando estrictamente el siguiente orden: (Adición P. O. No. 77, 20-XII-14)
 
-Las autoridades fiscales podrán emplear las medidas de apremio que se indican a continuación, cuando los contribuyentes, los responsables solidarios o terceros relacionados con ellos, impidan de cualquier forma o por cualquier medio el inicio o desarrollo de sus facultades, observando estrictamente el siguiente orden:
+I. Solicitar el auxilio de la fuerza pública. (Adición P. O. No. 77, 20-XII-14)
 
-I. Solicitar el auxilio de la fuerza pública.
+Para los efectos de esta fracción, los cuerpos de seguridad o policiales deberán prestar en forma expedita el apoyo que solicite la autoridad fiscal, de conformidad con el segundo párrafo del artículo 9 de este Código. (Adición P. O. No. 77, 20-XII-14)
 
-Para los efectos de esta fracción, los cuerpos de seguridad o policiales deberán prestar en forma expedita el apoyo que solicite la autoridad fiscal, de conformidad con el segundo párrafo del artículo 9 de este Código.
+El apoyo a que se refiere el párrafo anterior consistirá en efectuar las acciones necesarias para que las autoridades fiscales ingresen al domicilio fiscal, establecimientos, sucursales, oficinas, locales, puestos fijos o semifijos, lugares en donde se almacenen mercancías y en general cualquier local o establecimiento que los contribuyentes utilicen para el desempeño de sus actividades, así como para brindar la seguridad necesaria al personal actuante, y se solicitará en términos de los ordenamientos que regulan la seguridad pública de la Federación, de las entidades federativas o de los municipios o, en su caso, de conformidad con los acuerdos de colaboración administrativa que tengan celebrados el Estado y sus municipios. (Adición P. O. No. 77, 20-XII-14)
 
-El apoyo a que se refiere el párrafo anterior consistirá en efectuar las acciones necesarias para que las autoridades fiscales ingresen al domicilio fiscal, establecimientos, sucursales, oficinas, locales, puestos fijos o semifijos, lugares en donde se almacenen mercancías y en general cualquier local o establecimiento que los contribuyentes utilicen para el desempeño de sus actividades, así como para brindar la seguridad necesaria al personal actuante, y se solicitará en términos de los ordenamientos que regulan la seguridad pública de la Federación, de las entidades federativas o de los municipios o, en su caso, de conformidad con los acuerdos de colaboración administrativa que tengan celebrados el Estado y sus municipios.
+II. Imponer la multa que corresponda en los términos de este Código. (Adición P. O. No. 77, 20-XII-14)
 
-II. Imponer la multa que corresponda en los términos de este Código.
+III. Practicar el aseguramiento precautorio de los bienes o de la negociación del contribuyente o responsable solidario, respecto de los actos, solicitudes de información o requerimientos de documentación dirigidos a éstos, conforme lo establecido en el artículo 63 Ter de este Código; (Ref. P. O. No. 89, 19-XII-17)
 
-*REFORMADA, P.O. 19 DE DICIEMBRE DE 2017*
+IV. Solicitar a la autoridad competente se proceda por desobediencia o resistencia, por parte del contribuyente, responsable solidario o tercero relacionado con ellos, a un mandato legítimo de autoridad competente. (Adición P. O. No. 77, 20-XII-14)
 
-III. Practicar el aseguramiento precautorio de los bienes o de la negociación del contribuyente o responsable solidario, respecto de los actos, solicitudes de información o requerimientos de documentación dirigidos a éstos, conforme lo establecido en el artículo 63 Ter de este Código;
+Las autoridades fiscales no aplicarán la medida de apremio prevista en la fracción I, cuando los contribuyentes, responsables solidarios o terceros relacionados con ellos, no atiendan las solicitudes de información o los requerimientos de documentación que les realicen las autoridades fiscales, o al atenderlos no proporcionen lo solicitado; cuando se nieguen a proporcionar la contabilidad con la cual acrediten el cumplimiento de las disposiciones fiscales a que estén obligados, o cuando destruyan o alteren la misma. (Adición P. O. No. 77, 20-XII-14)
 
-IV. Solicitar a la autoridad competente se proceda por desobediencia o resistencia, por parte del contribuyente, responsable solidario o tercero relacionado con ellos, a un mandato legítimo de autoridad competente.
-
-Las autoridades fiscales no aplicarán la medida de apremio prevista en la fracción I, cuando los contribuyentes, responsables solidarios o terceros relacionados con ellos, no atiendan las solicitudes de información o los requerimientos de documentación que les realicen las autoridades fiscales, o al atenderlos no proporcionen lo solicitado; cuando se nieguen a proporcionar la contabilidad con la cual acrediten el cumplimiento de las disposiciones fiscales a que estén obligados, o cuando destruyan o alteren la misma.
-
-No se aplicarán medidas de apremio cuando los contribuyentes, responsables solidarios o terceros relacionados con ellos, manifiesten por escrito a la autoridad, que se encuentran impedidos de atender completa o parcialmente la solicitud realizada por causa de fuerza mayor o caso fortuito, y lo acrediten exhibiendo las pruebas correspondientes.
+No se aplicarán medidas de apremio cuando los contribuyentes, responsables solidarios o terceros relacionados con ellos, manifiesten por escrito a la autoridad, que se encuentran impedidos de atender completa o parcialmente la solicitud realizada por causa de fuerza mayor o caso fortuito, y lo acrediten exhibiendo las pruebas correspondientes. (Adición P. O. No. 77, 20-XII-14)
 
 ###### Artículo 63 Ter.
 
-*ADICIONADO, P.O. 19 DE DICIEMBRE DE 2017*
+El aseguramiento precautorio de los bienes o de la negociación de los contribuyentes o los responsables solidarios, a que se refiere la fracción III del artículo 63-Bis de este Código, así como el levantamiento del mismo, en su caso, se realizará conforme a lo siguiente: (Adición P. O. No. 89, 19-XII-17)
 
-El aseguramiento precautorio de los bienes o de la negociación de los contribuyentes o los responsables solidarios, a que se refiere la fracción III del artículo 63-Bis de este Código, así como el levantamiento del mismo, en su caso, se realizará conforme a lo siguiente:
+I. Se practicará una vez agotadas las medidas de apremio a que se refieren las fracciones I y II del artículo 63-Bis de este ordenamiento, salvo en los casos siguientes: (Adición P.
 
-I. Se practicará una vez agotadas las medidas de apremio a que se refieren las fracciones I y II del artículo 63-Bis de este ordenamiento, salvo en los casos siguientes:
+O. No. 89, 19-XII-17)
 
-a) Cuando no puedan iniciarse o desarrollarse las facultades de las autoridades fiscales derivado de que los contribuyentes, los responsables solidarios, no sean localizables en su domicilio fiscal; desocupen o abandonen el mismo sin presentar el aviso correspondiente; hayan desaparecido o se ignore su domicilio.
+a) Cuando no puedan iniciarse o desarrollarse las facultades de las autoridades fiscales derivado de que los contribuyentes, los responsables solidarios, no sean localizables en su domicilio fiscal; desocupen o abandonen el mismo sin presentar el aviso correspondiente; hayan desaparecido o se ignore su domicilio. (Adición P. O. No. 89, 19-XII-17)
 
-b) Cuando las autoridades fiscales practiquen visitas a contribuyentes con locales, puestos fijos o semifijos en la vía pública y éstos no puedan demostrar que se encuentran inscritos en el Registro Federal de Contribuyentes o, en su caso, no exhiban los comprobantes que amparen la legal posesión o propiedad de las mercancías que enajenen en dichos lugares.
+b) Cuando las autoridades fiscales practiquen visitas a contribuyentes con locales, puestos fijos o semifijos en la vía pública y éstos no puedan demostrar que se encuentran inscritos en el Registro Federal de Contribuyentes o, en su caso, no exhiban los comprobantes que amparen la legal posesión o propiedad de las mercancías que enajenen en dichos lugares. (Adición P. O. No. 89, 19-XII-17)
 
-c) Cuando una vez iniciadas las facultades de comprobación, exista riesgo inminente de que los contribuyentes o los responsables solidarios oculten, enajenen o dilapiden sus bienes;
+c) Cuando una vez iniciadas las facultades de comprobación, exista riesgo inminente de que los contribuyentes o los responsables solidarios oculten, enajenen o dilapiden sus bienes; (Adición P. O. No. 89, 19-XII-17)
 
-II. La autoridad practicará el aseguramiento precautorio hasta por el monto de la determinación provisional de adeudos fiscales presuntos que ella misma realice, únicamente para estos efectos. Para lo anterior, se podrá utilizar cualquiera de los procedimientos establecidos en los artículos 82 y 83 de este Código.
+II. La autoridad practicará el aseguramiento precautorio hasta por el monto de la determinación provisional de adeudos fiscales presuntos que ella misma realice, únicamente para estos efectos. Para lo anterior, se podrá utilizar cualquiera de los procedimientos establecidos en los artículos 82 y 83 de este Código. (Adición P. O. No. 89, 19-XII-17)
 
-La autoridad fiscal que practique el aseguramiento precautorio levantará acta circunstanciada en la que precise las razones por las cuales realiza dicho aseguramiento, misma que se notificará al contribuyente en ese acto;
+La autoridad fiscal que practique el aseguramiento precautorio levantará acta circunstanciada en la que precise las razones por las cuales realiza dicho
 
-III. El aseguramiento precautorio se sujetará al orden siguiente:
+aseguramiento, misma que se notificará al contribuyente en ese acto; (Adición P. O. No. 89, 19-XII-17)
 
-a) Bienes inmuebles, en este caso, el contribuyente o su representante legal deberá manifestar, bajo protesta de decir verdad, si dichos bienes reportan cualquier gravamen real, aseguramiento o embargo anterior, se encuentran en copropiedad o pertenecen a sociedad conyugal alguna. Cuando la diligencia se entienda con un tercero, se deberá requerir a éste para que, bajo protesta de decir verdad, manifieste si tiene conocimiento de que el bien que pretende asegurarse es propiedad del contribuyente y, en su caso, proporcione la documentación con la que cuente para acreditar su dicho.
+III. El aseguramiento precautorio se sujetará al orden siguiente: (Adición P. O. No. 89, 19-
 
-b) Cuentas por cobrar, acciones, bonos, cupones vencidos, valores mobiliarios y, en general, créditos de inmediato y fácil cobro a cargo de entidades o dependencias de la Federación, estados y municipios, y de instituciones o empresas de reconocida solvencia.
+XII-17)
 
-c) Derechos de autor sobre obras literarias, artísticas o científicas, patentes de invención y registros de modelos de utilidad, diseños industriales, marcas y avisos comerciales.
+a) Bienes inmuebles, en este caso, el contribuyente o su representante legal deberá manifestar, bajo protesta de decir verdad, si dichos bienes reportan cualquier gravamen real, aseguramiento o embargo anterior, se encuentran en copropiedad o pertenecen a sociedad conyugal alguna. Cuando la diligencia se entienda con un tercero, se deberá requerir a éste para que, bajo protesta de decir verdad, manifieste si tiene conocimiento de que el bien que pretende asegurarse es propiedad del contribuyente y, en su caso, proporcione la documentación con la que cuente para acreditar su dicho. (Adición P. O. No. 89, 19-XII-17)
 
-d) Obras artísticas, colecciones científicas, joyas, medallas, armas, antigüedades, así como instrumentos de artes y oficios, indistintamente.
+b) Cuentas por cobrar, acciones, bonos, cupones vencidos, valores mobiliarios y, en general, créditos de inmediato y fácil cobro a cargo de entidades o dependencias de la Federación, estados y municipios, y de instituciones o empresas de reconocida solvencia. (Adición P. O. No. 89, 19-XII-17)
 
-e) Dinero y metales preciosos.
+c) Derechos de autor sobre obras literarias, artísticas o científicas, patentes de invención y registros de modelos de utilidad, diseños industriales, marcas y avisos comerciales. (Adición P. O. No. 89, 19-XII-17)
 
-f) Depósitos bancarios, componentes de ahorro o inversión asociados a seguros de vida que no formen parte de la prima que haya de erogarse para el pago de dicho seguro o cualquier otro depósito, componente, producto o instrumento de ahorro o inversión en moneda nacional o extranjera que se realicen en cualquier tipo de cuenta o contrato que tenga a su nombre el contribuyente en alguna de las entidades financieras o sociedades cooperativas de ahorro y préstamo, salvo los depósitos que una persona tenga en su cuenta individual de ahorro para el retiro hasta por el monto de las aportaciones que se hayan realizado de manera obligatoria conforme a la Ley de la materia y las aportaciones voluntarias y complementarias hasta por un monto de 20 UMA elevados al año, tal como establece la Ley de los Sistemas de Ahorro para el Retiro.
+d) Obras artísticas, colecciones científicas, joyas, medallas, armas, antigüedades, así como instrumentos de artes y oficios, indistintamente. (Adición P. O. No. 89, 19-XII- 17)
 
-g) Los bienes muebles no comprendidos en las fracciones anteriores.
+e) Dinero y metales preciosos. (Adición P. O. No. 89, 19-XII-17)
 
-h) La negociación del contribuyente.
+f) Depósitos bancarios, componentes de ahorro o inversión asociados a seguros de vida que no formen parte de la prima que haya de erogarse para el pago de dicho seguro o cualquier otro depósito, componente, producto o instrumento de ahorro o inversión en moneda nacional o extranjera que se realicen en cualquier tipo de cuenta o contrato que tenga a su nombre el contribuyente en alguna de las entidades financieras o sociedades cooperativas de ahorro y préstamo, salvo los depósitos que una persona tenga en su cuenta individual de ahorro para el retiro hasta por el monto de las aportaciones que se hayan realizado de manera obligatoria conforme a la Ley de la materia y las aportaciones voluntarias y complementarias hasta por un monto de 20 UMA elevados al año, tal como establece la Ley de los Sistemas de Ahorro para el Retiro. (Adición P. O. No. 89, 19-XII-17)
 
-Los contribuyentes, responsables solidarios o terceros relacionados con ellos, deberán acreditar la propiedad de los bienes sobre los que se practique el aseguramiento precautorio.
+g) Los bienes muebles no comprendidos en las fracciones anteriores. (Adición P. O. No. 89, 19-XII-17)
 
-Cuando los contribuyentes, responsables solidarios o terceros relacionados con ellos no cuenten o, bajo protesta de decir verdad, manifiesten no contar con alguno de los bienes a asegurar conforme al orden establecido, se asentará en el acta circunstanciada referida en el segundo párrafo de la fracción II de este artículo.
+h) La negociación del contribuyente. (Adición P. O. No. 89, 19-XII-17)
 
-En el supuesto de que el valor del bien a asegurar, conforme al orden establecido, exceda del monto de la determinación provisional de adeudos fiscales presuntos efectuada por la autoridad, se podrá practicar el aseguramiento sobre el siguiente bien en el orden de prelación.
+Los contribuyentes, responsables solidarios o terceros relacionados con ellos, deberán acreditar la propiedad de los bienes sobre los que se practique el aseguramiento precautorio. (Adición P. O. No. 89, 19-XII-17)
 
-Cuando no puedan iniciarse o desarrollarse las facultades de las autoridades fiscales derivado de que los contribuyentes, los responsables solidarios o terceros relacionados con ellos no sean localizables en su domicilio fiscal, desocupen o abandonen el mismo sin presentar el aviso correspondiente, hayan desaparecido o se ignore su domicilio, el aseguramiento se practicará sobre los bienes a que se refiere el inciso f) de esta fracción.
+Cuando los contribuyentes, responsables solidarios o terceros relacionados con ellos no cuenten o, bajo protesta de decir verdad, manifiesten no contar con alguno de los bienes a asegurar conforme al orden establecido, se asentará en el acta circunstanciada referida en el segundo párrafo de la fracción II de este artículo. (Adición P. O. No. 89, 19-XII-17)
 
-Tratándose de las visitas a contribuyentes con locales, puestos fijos o semifijos en la vía pública a que se refiere el inciso b) de la fracción I de este artículo, el aseguramiento se practicará sobre las mercancías que se enajenen en dichos lugares, sin que sea necesario establecer un monto de la determinación provisional de adeudos fiscales presuntos;
+En el supuesto de que el valor del bien a asegurar, conforme al orden establecido, exceda del monto de la determinación provisional de adeudos fiscales presuntos efectuada por la autoridad, se podrá practicar el aseguramiento sobre el siguiente bien en el orden de prelación. (Adición P. O. No. 89, 19-XII-17)
 
-IV. El aseguramiento de los bienes a que se refiere el inciso f) de la fracción III de este artículo, se realizará conforme a lo siguiente:
+Cuando no puedan iniciarse o desarrollarse las facultades de las autoridades fiscales derivado de que los contribuyentes, los responsables solidarios o terceros relacionados con ellos no sean localizables en su domicilio fiscal, desocupen o abandonen el mismo sin presentar el aviso correspondiente, hayan desaparecido o se ignore su domicilio, el aseguramiento se practicará sobre los bienes a que se refiere el inciso f) de esta
 
-La solicitud de aseguramiento precautorio se formulará mediante oficio dirigido a la Comisión Nacional Bancaria y de Valores, a la Comisión Nacional de Seguros y Fianzas o a la Comisión Nacional del Sistema de Ahorro para el Retiro, según proceda, o bien, a la entidad financiera o sociedad cooperativa de ahorro y préstamo que corresponda.
+fracción. (Adición P. O. No. 89, 19-XII-17)
 
-Cuando la solicitud de aseguramiento se realice a través de las comisiones señaladas en el párrafo anterior, éstas contarán con un plazo de tres días para ordenar a la entidad financiera o sociedad cooperativa de ahorro y préstamo que corresponda, que practique el aseguramiento precautorio.
+Tratándose de las visitas a contribuyentes con locales, puestos fijos o semifijos en la vía pública a que se refiere el inciso b) de la fracción I de este artículo, el aseguramiento se practicará sobre las mercancías que se enajenen en dichos lugares, sin que sea necesario establecer un monto de la determinación provisional de adeudos fiscales
 
-La entidad financiera o sociedad cooperativa de ahorro y préstamo que corresponda contará con un plazo de tres días, contado a partir de la recepción de la solicitud respectiva, ya sea a través de la comisión de que se trate, o bien, de la autoridad fiscal, según sea el caso, para practicar el aseguramiento precautorio.
+presuntos; (Adición P. O. No. 89, 19-XII-17)
 
-Una vez practicado el aseguramiento precautorio, la entidad financiera o sociedad cooperativa de ahorro y préstamo de que se trate, deberá informar a la autoridad fiscal que ordenó la medida a más tardar al tercer día siguiente a aquél en que lo haya realizado, las cantidades aseguradas en una o más cuentas o contratos del contribuyente, responsable solidario o tercero relacionado con ellos.
+IV. El aseguramiento de los bienes a que se refiere el inciso f) de la fracción III de este artículo, se realizará conforme a lo siguiente: (Adición P. O. No. 89, 19-XII-17)
 
-En ningún caso procederá el aseguramiento precautorio de los depósitos bancarios, otros depósitos o seguros del contribuyente por un monto mayor al de la determinación provisional de adeudos fiscales presuntos que la autoridad fiscal realice para efectos del aseguramiento, ya sea que se practique sobre una sola cuenta o contrato o más de uno. Lo anterior, siempre y cuando previo al aseguramiento, la autoridad fiscal cuente con información de las cuentas o contratos y los saldos que existan en los mismos;
+La solicitud de aseguramiento precautorio se formulará mediante oficio dirigido a la Comisión Nacional Bancaria y de Valores, a la Comisión Nacional de Seguros y Fianzas o a la Comisión Nacional del Sistema de Ahorro para el Retiro, según proceda, o bien, a la entidad financiera o sociedad cooperativa de ahorro y préstamo que corresponda. (Adición P. O. No. 89, 19-XII-17)
 
-V. La autoridad fiscal notificará al contribuyente, responsable solidario o tercero relacionado con ellos, a más tardar el tercer día siguiente a aquél en que se haya practicado el aseguramiento, señalando la conducta que lo originó y, en su caso, el monto sobre el cual procedió el mismo. La notificación se hará personalmente al contribuyente, responsable solidario o tercero relacionado con ellos;
+Cuando la solicitud de aseguramiento se realice a través de las comisiones señaladas en el párrafo anterior, éstas contarán con un plazo de tres días para ordenar a la entidad financiera o sociedad cooperativa de ahorro y préstamo que corresponda, que practique el aseguramiento precautorio. (Adición P. O. No. 89, 19-XII-17)
 
-VI. Los bienes asegurados precautoriamente podrán, desde el momento en que se notifique el aseguramiento precautorio y hasta que el mismo se levante, dejarse en posesión del contribuyente, responsable solidario o tercero relacionado con ellos, siempre que para estos efectos actúe como depositario en los términos establecidos en el artículo 168 de este Código.
+La entidad financiera o sociedad cooperativa de ahorro y préstamo que corresponda contará con un plazo de tres días, contado a partir de la recepción de la solicitud respectiva, ya sea a través de la comisión de que se trate, o bien, de la autoridad fiscal, según sea el caso, para practicar el aseguramiento precautorio. (Adición P. O. No. 89, 19-XII-17)
 
-El contribuyente, responsable solidario o tercero relacionado con ellos que actúe como depositario, deberá rendir cuentas mensuales a la autoridad fiscal competente respecto de los bienes que se encuentren bajo su custodia.
+Una vez practicado el aseguramiento precautorio, la entidad financiera o sociedad cooperativa de ahorro y préstamo de que se trate, deberá informar a la autoridad fiscal que ordenó la medida a más tardar al tercer día siguiente a aquél en que lo haya realizado, las cantidades aseguradas en una o más cuentas o contratos del contribuyente, responsable solidario o tercero relacionado con ellos. (Adición P. O. No. 89, 19-XII-17)
 
-Lo establecido en esta fracción no será aplicable tratándose del aseguramiento que se practique sobre los bienes a que se refieren los incisos e) y f) de la fracción III de este artículo, así como sobre las mercancías que se enajenen en los locales, puestos fijos o semifijos en la vía pública, cuando el contribuyente visitado no demuestre estar inscrito en el registro federal de contribuyentes, o bien, no exhiba los comprobantes que amparen la legal posesión o propiedad de dichas mercancías; y
+En ningún caso procederá el aseguramiento precautorio de los depósitos bancarios, otros depósitos o seguros del contribuyente por un monto mayor al de la determinación provisional de adeudos fiscales presuntos que la autoridad fiscal realice para efectos del aseguramiento, ya sea que se practique sobre una sola cuenta o contrato o más de uno. Lo anterior, siempre y cuando previo al aseguramiento, la autoridad fiscal cuente con información de las cuentas o contratos y los saldos que existan en los mismos; (Adición P. O. No. 89, 19-XII-17)
 
-VII. Cuando el ejercicio de facultades de comprobación no se concluya dentro de los plazos que establece este Código, se acredite fehacientemente que ha cesado la conducta que dio origen al aseguramiento precautorio, o bien, exista orden de suspensión emitida por autoridad competente que el contribuyente haya obtenido, la autoridad deberá ordenar que se levante la medida a más tardar el tercer día siguiente a que ello suceda.
+V. La autoridad fiscal notificará al contribuyente, responsable solidario o tercero relacionado con ellos, a más tardar el tercer día siguiente a aquél en que se haya practicado el aseguramiento, señalando la conducta que lo originó y, en su caso, el monto sobre el cual procedió el mismo. La notificación se hará personalmente al contribuyente, responsable solidario o tercero relacionado con ellos; (Adición P. O. No. 89, 19-XII-17)
 
-En el caso de que se hayan asegurado los bienes a que se refiere el inciso f) de la fracción III de este artículo, el levantamiento del aseguramiento se realizará conforme a lo siguiente:
+VI. Los bienes asegurados precautoriamente podrán, desde el momento en que se notifique el aseguramiento precautorio y hasta que el mismo se levante, dejarse en posesión del contribuyente, responsable solidario o tercero relacionado con ellos, siempre que para estos efectos actúe como depositario en los términos establecidos en el artículo 168 de este Código. (Adición P. O. No. 89, 19-XII-17)
 
-La solicitud para el levantamiento del aseguramiento precautorio se formulará mediante oficio dirigido a la Comisión Nacional Bancaria y de Valores, a la Comisión Nacional de Seguros y Fianzas o a la Comisión Nacional del Sistema de Ahorro para el Retiro, según proceda, o bien, a la entidad financiera o sociedad cooperativa de ahorro y préstamo que corresponda, dentro del plazo de tres días siguientes a aquél en que se actualice alguno de los supuestos a que se refiere el primer párrafo de esta fracción.
+El contribuyente, responsable solidario o tercero relacionado con ellos que actúe como depositario, deberá rendir cuentas mensuales a la autoridad fiscal competente respecto de los bienes que se encuentren bajo su custodia. (Adición P. O. No. 89, 19-XII-17)
 
-Cuando la solicitud de levantamiento del aseguramiento se realice a través de las comisiones señaladas en el párrafo anterior, estas contarán con un plazo de tres días, contado a partir de que surta efectos la notificación a las mismas, para ordenar a la entidad financiera o sociedad cooperativa de ahorro y préstamo que corresponda, que levante el aseguramiento precautorio.
+Lo establecido en esta fracción no será aplicable tratándose del aseguramiento que se practique sobre los bienes a que se refieren los incisos e) y f) de la fracción III de este artículo, así como sobre las mercancías que se enajenen en los locales, puestos fijos o semifijos en la vía pública, cuando el contribuyente visitado no demuestre estar inscrito en el registro federal de contribuyentes, o bien, no exhiba los comprobantes que amparen la legal posesión o propiedad de dichas mercancías; y (Adición P. O. No. 89, 19-XII-17)
 
-La entidad financiera o sociedad cooperativa de ahorro y préstamo de que se trate contará con un plazo de tres días, contado a partir de la recepción de la solicitud respectiva, ya sea a través de la comisión que corresponda, o bien, de la autoridad fiscal, según sea el caso, para levantar el aseguramiento precautorio.
+VII. Cuando el ejercicio de facultades de comprobación no se concluya dentro de los plazos que establece este Código, se acredite fehacientemente que ha cesado la conducta que dio origen al aseguramiento precautorio, o bien, exista orden de suspensión emitida por autoridad competente que el contribuyente haya obtenido, la autoridad deberá ordenar que se levante la medida a más tardar el tercer día siguiente a que ello suceda. (Adición P. O. No. 89, 19-XII-17)
 
-Una vez levantado el aseguramiento precautorio, la entidad financiera o sociedad cooperativa de ahorro y préstamo de que se trate, deberá informar del cumplimiento de dicha medida a la autoridad fiscal que ordenó el levantamiento, a más tardar al tercer día siguiente a aquél en que lo haya realizado.
+En el caso de que se hayan asegurado los bienes a que se refiere el inciso f) de la fracción III de este artículo, el levantamiento del aseguramiento se realizará conforme a lo siguiente: (Adición P. O. No. 89, 19-XII-17)
 
-Cuando la autoridad constate que el aseguramiento precautorio se practicó por una cantidad mayor a la debida, únicamente ordenará su levantamiento hasta por el monto excedente, observando para ello lo dispuesto en los párrafos que anteceden.
+La solicitud para el levantamiento del aseguramiento precautorio se formulará mediante oficio dirigido a la Comisión Nacional Bancaria y de Valores, a la Comisión Nacional de Seguros y Fianzas o a la Comisión Nacional del Sistema de Ahorro para el Retiro, según proceda, o bien, a la entidad financiera o sociedad cooperativa de ahorro y préstamo que corresponda, dentro del plazo de tres días siguientes a aquél en que se actualice alguno de los supuestos a que se refiere el primer párrafo de esta fracción. (Adición P. O. No. 89, 19-XII-17)
 
-Tratándose de los supuestos establecidos en el inciso b) de la fracción I de este artículo, el aseguramiento precautorio quedará sin efectos cuando se acredite la inscripción al Registro Federal de Contribuyentes o se acredite la legal posesión o propiedad de la mercancía, según sea el caso.
+Cuando la solicitud de levantamiento del aseguramiento se realice a través de las comisiones señaladas en el párrafo anterior, estas contarán con un plazo de tres días, contado a partir de que surta efectos la notificación a las mismas, para ordenar a la entidad financiera o sociedad cooperativa de ahorro y préstamo que corresponda, que levante el aseguramiento precautorio. (Adición P. O. No. 89, 19-XII-17)
 
-Para la práctica del aseguramiento precautorio se observarán las disposiciones contenidas en el Título Sexto, Capítulo Quinto, Sección Segunda de este Código, en aquello que no se oponga a lo previsto en este artículo.
+La entidad financiera o sociedad cooperativa de ahorro y préstamo de que se trate contará con un plazo de tres días, contado a partir de la recepción de la solicitud respectiva, ya sea a través de la comisión que corresponda, o bien, de la autoridad fiscal, según sea el caso, para levantar el aseguramiento precautorio. (Adición P. O. No. 89, 19-XII-17)
+
+Una vez levantado el aseguramiento precautorio, la entidad financiera o sociedad cooperativa de ahorro y préstamo de que se trate, deberá informar del cumplimiento de dicha medida a la autoridad fiscal que ordenó el levantamiento, a más tardar al tercer día siguiente a aquél en que lo haya realizado. (Adición P. O. No. 89, 19-XII-17)
+
+Cuando la autoridad constate que el aseguramiento precautorio se practicó por una cantidad mayor a la debida, únicamente ordenará su levantamiento hasta por el monto excedente, observando para ello lo dispuesto en los párrafos que anteceden. (Adición P.
+
+O. No. 89, 19-XII-17)
+
+Tratándose de los supuestos establecidos en el inciso b) de la fracción I de este artículo, el aseguramiento precautorio quedará sin efectos cuando se acredite la inscripción al Registro Federal de Contribuyentes o se acredite la legal posesión o propiedad de la mercancía, según sea el caso. (Adición P. O. No. 89, 19-XII-17)
+
+Para la práctica del aseguramiento precautorio se observarán las disposiciones contenidas en el Título Sexto, Capítulo Quinto, Sección Segunda de este Código, en aquello que no se oponga a lo previsto en este artículo. (Adición P. O. No. 89, 19-XII-17)
 
 ### Título Cuarto · Facultades de las Autoridades Fiscales
 
@@ -1214,9 +1114,7 @@ Si el documento a que se refiere el párrafo anterior se exhibe en el momento de
 
 Los funcionarios fiscales facultados debidamente, podrán expedir circulares para dar a conocer a las diversas dependencias el criterio de la autoridad superior que deberán seguir, en cuanto a la aplicación de las normas tributarias. De dichas circulares no nacen obligaciones ni derechos para los particulares.
 
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2023*
-
-Las autoridades fiscales, para el mejor cumplimiento de sus facultades, podrán emitir anualmente las resoluciones dictadas por las mismas, que establezcan disposiciones de carácter general, agrupándolas de manera que faciliten su conocimiento por parte de los contribuyentes; se podrán emitir aisladamente aquellas disposiciones cuyos efectos se limitan a periodos inferiores a un año. Las resoluciones que se emitan conforme a este párrafo y que se refieran a sujeto, objeto, base, tasa o tarifa y época de pago, no generarán obligaciones o cargas adicionales a las establecidas en las propias leyes fiscales.
+Las autoridades fiscales, para el mejor cumplimiento de sus facultades, podrán emitir anualmente las resoluciones dictadas por las mismas, que establezcan disposiciones de carácter general, agrupándolas de manera que faciliten su conocimiento por parte de los contribuyentes; se podrán emitir aisladamente aquellas disposiciones cuyos efectos se limitan a periodos inferiores a un año. Las resoluciones que se emitan conforme a este párrafo y que se refieran a sujeto, objeto, base, tasa o tarifa y época de pago, no generarán obligaciones o cargas adicionales a las establecidas en las propias leyes fiscales. (Adición P. O. No. 102, 27-XII-23)
 
 ###### Artículo 68.
 
@@ -1234,19 +1132,15 @@ V. Allegarse las pruebas necesarias para formular la denuncia, querella o declar
 
 VI. Las autoridades fiscales podrán solicitar a los contribuyentes la información necesaria para su inscripción en el registro a que se refiere la fracción I del artículo 55 de este Código e inscribir a quienes de conformidad con las disposiciones fiscales deban estarlo y no cumplan con este requisito, así como para la actualización de los datos que obren en dicho registro; y
 
-VII. Practicar visitas domiciliarias a los contribuyentes, a fin de verificar el cumplimiento de sus obligaciones fiscales en materia (sic) placas de demostración.
+VII. Practicar visitas domiciliarias a los contribuyentes, a fin de verificar el cumplimiento de sus obligaciones fiscales en materia placas de demostración.
 
 Las autoridades fiscales podrán ejercer estas facultades conjunta, indistinta o sucesivamente, entendiéndose que se inician con el primer acto que se notifique al contribuyente.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2025*
-
-Las autoridades fiscales que estén ejerciendo alguna de las facultades previstas en las fracciones II, III y VII de este artículo y detecten hechos u omisiones que puedan implicar un incumplimiento en el pago de contribuciones, lo podrán informar a través del buzón tributario al contribuyente o su representante legal, y en el caso de las personas morales a sus órganos de dirección por conducto de aquel; para lo cual el contribuyente en un plazo de al menos diez días hábiles previos al del levantamiento de la última acta parcial, del oficio de onservaciones o de la resolución definitiva en el caso de revisiones electrónicas, podrá ejercer el derecho que tienen para acudir a las oficinas que estén llevando a cabo el procedimiento de que se trate, para cononocer los hechos y omisiones que hayan detectado.
+Las autoridades fiscales que estén ejerciendo alguna de las facultades previstas en las fracciones II, III y VII de este artículo y detecten hechos u omisiones que puedan implicar un incumplimiento en el pago de contribuciones, lo podrán informar a través del buzón tributario al contribuyente o su representante legal, y en el caso de las personas morales a sus órganos de dirección por conducto de aquel; para lo cual el contribuyente en un plazo de al menos diez días hábiles previos al del levantamiento de la última acta parcial, del oficio de observaciones o de la resolución definitiva en el caso de revisiones electrónicas, podrá ejercer el derecho que tienen para acudir a las oficinas que estén llevando a cabo el procedimiento de que se trate, para conocer los hechos y omisiones que hayan detectado. (Adición P. O. No. 101, 23-XII-25)
 
 ###### Artículo 69.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE DICIEMBRE DE 2022*
-
-Las autoridades fiscales podrán solicitar a los contribuyentes, responsables solidarios o terceros, datos, informes o documentos adicionales, que consideren necesarios para aclarar la información asentada en las declaraciones de pago provisional o definitivo, del ejercicio y complementarias, así como en la solicitud de compensación correspondiente, siempre que se soliciten en un plazo no mayor a un año siguientes (sic) a la presentación de las citadas declaraciones y solicitudes. Las personas antes mencionadas deberán proporcionar la información solicitada dentro de los quince días siguientes a la fecha en la que surta efectos la notificación de la solicitud correspondiente.
+Las autoridades fiscales podrán solicitar a los contribuyentes, responsables solidarios o terceros, datos, informes o documentos adicionales, que consideren necesarios para aclarar la información asentada en las declaraciones de pago provisional o definitivo, del ejercicio y complementarias, así como en la solicitud de compensación correspondiente, siempre que se soliciten en un plazo no mayor a un año siguientes a la presentación de las citadas declaraciones y solicitudes. Las personas antes mencionadas deberán proporcionar la información solicitada dentro de los quince días siguientes a la fecha en la que surta efectos la notificación de la solicitud correspondiente. (Ref. P. O. No. 89, 22-XII-22)
 
 No se considerará que las autoridades fiscales inician el ejercicio de sus facultades de comprobación, cuando únicamente soliciten los datos, informes y documentos a que se refiere este artículo, pudiendo ejercerlas en cualquier momento.
 
@@ -1254,19 +1148,11 @@ No se considerará que las autoridades fiscales inician el ejercicio de sus facu
 
 En la orden de visita, además de los requisitos a que se refiere el artículo 131 de este Código, se deberá indicar:
 
-*REFORMADA, P.O. 19 DE DICIEMBRE DE 2017*
+I. El lugar o lugares donde debe efectuarse la visita. El aumento de lugares a visitar deberá notificarse al visitado; (Ref. P. O. No. 89, 19-XII-17)
 
-I. El lugar o lugares donde debe efectuarse la visita. El aumento de lugares a visitar deberá notificarse al visitado;
+II. El nombre de la persona o personas que deban efectuar la visita, las cuales podrán ser sustituidas, aumentadas o reducidas en su número, en cualquier tiempo por la autoridad competente. La sustitución o aumento de las personas que deban efectuar la visita se notificará al visitado; y (Ref. P. O. No. 89, 19-XII-17)
 
-*REFORMADA, P.O. 19 DE DICIEMBRE DE 2017*
-
-II. El nombre de la persona o personas que deban efectuar la visita, las cuales podrán ser sustituidas, aumentadas o reducidas en su número, en cualquier tiempo por la autoridad competente. La sustitución o aumento de las personas que deban efectuar la visita se notificará al visitado; y
-
-*ADICIONADA, P.O. 19 DE DICIEMBRE DE 2017*
-
-III. Tratándose de las visitas domiciliarias a que refiere el artículo 71 de este Código, las órdenes de visita deberán contener impreso el nombre del visitado.
-
-Las personas designadas para efectuar la visita la podrán hacer conjunta o separadamente.
+III. Tratándose de las visitas domiciliarias a que refiere el artículo 71 de este Código, las órdenes de visita deberán contener impreso el nombre del visitado. (Adición P. O. No. 89, 19-XII-17) Las personas designadas para efectuar la visita la podrán hacer conjunta o separadamente.
 
 ###### Artículo 71.
 
@@ -1288,15 +1174,13 @@ VII. Las autoridades fiscales podrán solicitar el auxilio de otras autoridades 
 
 ###### Artículo 72.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2017*
+Los visitados, sus representantes o la persona con quien se entienda la visita en el domicilio fiscal, están obligados a permitir a los visitadores designados por las autoridades fiscales el acceso al lugar o lugares objeto de la misma, así como mantener a su disposición la contabilidad y demás papeles que acrediten el cumplimiento de las disposiciones fiscales de los que los visitadores podrán sacar copias para que previo cotejo con sus originales se certifiquen por éstos y sean anexados a las actas finales o parciales que levanten con motivo de la visita. También deberán permitir la verificación de bienes y mercancías, así como de los documentos, estados de cuentas bancarias, discos, cintas o cualquier otro medio procesable de almacenamiento de datos que tenga el contribuyente en los lugares visitados. (Ref. P. O. No. 89, 19-XII-17)
 
-Los visitados, sus representantes o la persona con quien se entienda la visita en el domicilio fiscal, están obligados a permitir a los visitadores designados por las autoridades fiscales el acceso al lugar o lugares objeto de la misma, así como mantener a su disposición la contabilidad y demás papeles que acrediten el cumplimiento de las disposiciones fiscales de los que los visitadores podrán sacar copias para que previo cotejo con sus originales se certifiquen por éstos y sean anexados a las actas finales o parciales que levanten con motivo de la visita. También deberán permitir la verificación de bienes y mercancías, así como de los documentos, estados de cuentas bancarias, discos, cintas o cualquier otro medio procesable de almacenamiento de datos que tenga el contribuyente en los lugares visitados.
+Cuando los visitados lleven su contabilidad o parte de ella con el sistema de registro electrónico o microfilmen o graben en discos ópticos o en cualquier otro medio que autorice las autoridades fiscales, deberán poner a disposición de los visitadores el equipo de cómputo y sus operadores, para que los auxilien en el desarrollo de la visita, así como entregar a la autoridad los archivos electrónicos donde conste dicha contabilidad. (Ref. P. O. No. 89, 19-XII-17) En el caso de que los visitadores obtengan copias certificadas de la contabilidad deberán levantar acta parcial al respecto, la cual deberá reunir los requisitos que establece el artículo 73 de este Código, con la que podrá terminar la visita domiciliaria en el domicilio o establecimientos del visitado, pudiéndose continuar el ejercicio de las facultades de comprobación en el domicilio del visitado o en las oficinas de las autoridades fiscales, donde se levantará el acta final, con las formalidades a que se refiere el citado artículo. (Ref. P. O. No. 89, 19-XII-17)
 
-Cuando los visitados lleven su contabilidad o parte de ella con el sistema de registro electrónico o microfilmen o graben en discos ópticos o en cualquier otro medio que autorice (sic) las autoridades fiscales, deberán poner a disposición de los visitadores el equipo de cómputo y sus operadores, para que los auxilien en el desarrollo de la visita, así como entregar a la autoridad los archivos electrónicos donde conste dicha contabilidad.
+Lo dispuesto en el párrafo anterior no es aplicable cuando los visitadores obtengan copias de sólo parte de la contabilidad. En este caso, se levantará el acta parcial señalando los documentos de los que se obtuvieron copias, pudiéndose continuar la visita en el domicilio o establecimientos del visitado. En ningún caso las autoridades fiscales podrán recoger la contabilidad del visitado. (Ref. P.
 
-En el caso de que los visitadores obtengan copias certificadas de la contabilidad deberán levantar acta parcial al respecto, la cual deberá reunir los requisitos que establece el artículo 73 de este Código, con la que podrá terminar la visita domiciliaria en el domicilio o establecimientos del visitado, pudiéndose continuar el ejercicio de las facultades de comprobación en el domicilio del visitado o en las oficinas de las autoridades fiscales, donde se levantará el acta final, con las formalidades a que se refiere el citado artículo.
-
-Lo dispuesto en el párrafo anterior no es aplicable cuando los visitadores obtengan copias de sólo parte de la contabilidad. En este caso, se levantará el acta parcial señalando los documentos de los que se obtuvieron copias, pudiéndose continuar la visita en el domicilio o establecimientos del visitado. En ningún caso las autoridades fiscales podrán recoger la contabilidad del visitado.
+O. No. 89, 19-XII-17)
 
 ###### Artículo 73.
 
@@ -1310,37 +1194,31 @@ III. Durante el desarrollo de la visita los visitadores a fin de asegurar la con
 
 IV. Con las mismas formalidades a que se refieren las fracciones anteriores, se podrán levantar actas parciales o complementarias en las que se hagan constar hechos, omisiones o circunstancias de carácter concreto, de los que se tenga conocimiento en el desarrollo de una visita. Una vez levantada el acta final, no se podrán levantar actas complementarias sin que exista una nueva orden de visita.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2017*
+Cuando en el desarrollo de una visita las autoridades fiscales conozcan hechos u omisiones que puedan entrañar incumplimiento de las disposiciones fiscales, los consignarán en forma circunstanciada en actas parciales. También se consignarán en dichas actas los hechos u omisiones que se conozcan de terceros. En la última acta parcial que al efecto se levante se hará mención expresa de tal circunstancia y entre ésta y el acta final deberán transcurrir cuando menos veinte días, durante los cuales el contribuyente podrá presentar los documentos, libros o registros que desvirtúen los hechos u omisiones, así como optar por corregir su situación fiscal. Cuando se trate de más de un ejercicio revisado o fracción de éste, se ampliará el plazo por quince días más, siempre que el contribuyente presente aviso dentro del plazo inicial de veinte días. (Ref.
 
-Cuando en el desarrollo de una visita las autoridades fiscales conozcan hechos u omisiones que puedan entrañar incumplimiento de las disposiciones fiscales, los consignarán en forma circunstanciada en actas parciales. También se consignarán en dichas actas los hechos u omisiones que se conozcan de terceros. En la última acta parcial que al efecto se levante se hará mención expresa de tal circunstancia y entre ésta y el acta final deberán transcurrir cuando menos veinte días, durante los cuales el contribuyente podrá presentar los documentos, libros o registros que desvirtúen los hechos u omisiones, así como optar por corregir su situación fiscal. Cuando se trate de más de un ejercicio revisado o fracción de éste, se ampliará el plazo por quince días más, siempre que el contribuyente presente aviso dentro del plazo inicial de veinte días.
+P. O. No. 89, 19-XII-17)
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2025*
+Los visitadores tendrán la facultad para realizar la valoración de los documentos o informes obtenidos de terceros durante el desarrollo de la visita, así como de los libros, registros o, en su caso, los documentos que presente el contribuyente dentro de los plazos establecidos en el párrafo anterior para desvirtuar los hechos u omisiones mencionados en la última acta parcial. La valoración comprenderá la idoneidad y alcance de los documentos, libros, registros o informes de referencia, como resultado del análisis, revisión, comparación, evaluación o apreciación, realizadas en lo individual o integral, con el objeto de desvirtuar o no los citados hechos u omisiones. (Adición P. O. No. 101, 23-
 
-Los visitadores tendrán la facultad para realizar la valoración de los documentos o informes obtenidos de terceros durante el desarrollo de la visita, así como de los libros, registros o, en su caso, los documentos que presente el contribuyente dentro de los plazos establecidos en el párrafo anterior para desvirtuar los hechos u omisiones mencionados en la última acta parcial. La valoración comprenderá la idoneidad y alcance de los documentos, libros, registros o informes de referencia, como resultado del análisis, revisión, comparación, evaluación o apreciación, realizadas en lo individual o integral, con el objeto de desvirtuar o no los citados hechos u omisiones.
+XII-25)
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2017*
+Se tendrán por consentidos los hechos consignados en las actas a que se refiere el párrafo anterior, si antes del cierre del acta final el contribuyente no presenta los documentos, libros o registros de referencia o no señale el lugar en que se encuentren, siempre que éste sea el domicilio fiscal o el lugar autorizado para llevar su contabilidad o no prueba que éstos se encuentran en poder de una autoridad; (Ref. P. O. No. 89, 19-
 
-Se tendrán por consentidos los hechos consignados en las actas a que se refiere el párrafo anterior, si antes del cierre del acta final el contribuyente no presenta los documentos, libros o registros de referencia o no señale el lugar en que se encuentren, siempre que éste sea el domicilio fiscal o el lugar autorizado para llevar su contabilidad o no prueba que éstos se encuentran en poder de una autoridad;
+XII-17)
 
 V. Cuando resulte imposible continuar o concluir el ejercicio de las facultades de comprobación en los establecimientos del visitado, las actas en las que se haga constar el desarrollo de una visita en el domicilio fiscal podrán levantarse en las oficinas de las autoridades fiscales. En este caso se deberá notificar previamente esta circunstancia a la persona con quien se entiende la diligencia, excepto en el supuesto de que el visitado hubiere desaparecido del domicilio fiscal durante el desarrollo de la visita;
 
 VI. Si en el cierre del acta final de la visita no estuviere presente el visitado o su representante, se le dejará citatorio para que este presente a una hora determinada del día siguiente, si no se presentare, el acta final se levantará ante quien estuviere presente en el lugar visitado; en ese momento cualquiera de los visitadores que haya intervenido en la visita, el visitado o la persona con quien se entiende la diligencia y los testigos firmarán el acta de la que se dejará copia al visitado. Si el visitado, la persona con quien se entendió la diligencia o los testigos no comparecen a firmar el acta, se niegan a firmarla, o el visitado o la persona con quien se entendió la diligencia se niegan a aceptar copia del acta, dicha circunstancia se asentará en la propia acta sin que esto afecte la validez y valor probatorio de la misma;
 
-*REFORMADA, P.O. 19 DE DICIEMBRE DE 2017*
+VII. Se entenderá que las actas parciales forman parte integrante del acta final de la visita, aunque no se señale así expresamente; (Ref. P. O. No. 89, 19-XII-17)
 
-VII. Se entenderá que las actas parciales forman parte integrante del acta final de la visita, aunque no se señale así expresamente;
+VIII. Concluida la visita en el domicilio fiscal, para iniciar otra a la misma persona, se requerirá nueva orden, inclusive cuando las facultades de comprobación sean para el mismo ejercicio y por las mismas contribuciones o aprovechamientos; y (Ref. P. O. No. 89, 19-
 
-*REFORMADA, P.O. 19 DE DICIEMBRE DE 2017*
+XII-17)
 
-VIII. Concluida la visita en el domicilio fiscal, para iniciar otra a la misma persona, se requerirá nueva orden, inclusive cuando las facultades de comprobación sean para el mismo ejercicio y por las mismas contribuciones o aprovechamientos; y
+IX. Cuando de la revisión de las actas de visita y demás documentos vinculada a éstas, se observe que el procedimiento no se ajustó a las normas aplicables, que pudieran afectar la legalidad de la determinación del crédito fiscal, la autoridad podrá, de oficio, por una sola vez, reponer el procedimiento, a partir de la violación formal cometida. (Adición P. O. No. 89, 19-XII-17)
 
-*ADICIONADA, P.O. 19 DE DICIEMBRE DE 2017*
-
-IX. Cuando de la revisión de las actas de visita y demás documentos vinculada (sic) a éstas, se observe que el procedimiento no se ajustó a las normas aplicables, que pudieran afectar la legalidad de la determinación del crédito fiscal, la autoridad podrá, de oficio, por una sola vez, reponer el procedimiento, a partir de la violación formal cometida.
-
-*[N. DE E. PERTENECE A LA FRACCIÓN IX, P.O. 19 DE DICIEMBRE DE 2017]*
-
-Lo señalado en el párrafo anterior, será sin perjuicio de la responsabilidad en que pueda incurrir el servidor público que motivó la violación.
+Lo señalado en el párrafo anterior, será sin perjuicio de la responsabilidad en que pueda incurrir el servidor público que motivó la violación. (Adición P. O. No. 89, 19-XII-17)
 
 ###### Artículo 74.
 
@@ -1352,23 +1230,15 @@ I. Huelga, a partir de que se suspenda temporalmente el trabajo y hasta que term
 
 II. Fallecimiento del contribuyente, hasta en tanto se designe al representante legal de la sucesión;
 
-*REFORMADA, P.O. 19 DE DICIEMBRE DE 2017*
+III. Cuando el contribuyente desocupe su domicilio fiscal sin haber presentado el aviso de cambio correspondiente o cuando no se le localice en el que haya señalado, hasta que se le localice; (Ref. P. O. No. 89, 19-XII-17)
 
-III. Cuando el contribuyente desocupe su domicilio fiscal sin haber presentado el aviso de cambio correspondiente o cuando no se le localice en el que haya señalado, hasta que se le localice;
+IV. Cuando el contribuyente no atienda el requerimiento de datos, informes o documentos solicitados por las autoridades fiscales para verificar el cumplimiento de sus obligaciones fiscales, durante el período que transcurra entre el día del vencimiento del plazo otorgado en el requerimiento y hasta el día en que conteste o atienda el requerimiento, sin que la suspensión pueda exceder de seis meses. En el caso de dos o más solicitudes de información, se sumarán los distintos períodos de suspensión y en ningún caso el período de suspensión podrá exceder de un año; (Ref. P. O. No. 89, 19-XII-17)
 
-*REFORMADA, P.O. 19 DE DICIEMBRE DE 2017*
+V. Tratándose de la fracción IX del artículo anterior, el plazo se suspenderá a partir de que la autoridad informe al contribuyente la reposición del procedimiento. (Adición P. O. No. 89, 19-XII-17)
 
-IV. Cuando el contribuyente no atienda el requerimiento de datos, informes o documentos solicitados por las autoridades fiscales para verificar el cumplimiento de sus obligaciones fiscales, durante el período que transcurra entre el día del vencimiento del plazo otorgado en el requerimiento y hasta el día en que conteste o atienda el requerimiento, sin que la suspensión pueda exceder de seis meses. En el caso de dos o más solicitudes de información, se sumarán los distintos períodos de suspensión y en ningún caso el período de suspensión podrá exceder de un año;
+Dicha suspensión no podrá exceder de un plazo de dos meses contados a partir de que la autoridad notifique al contribuyente la reposición del procedimiento; y (Adición P. O. No. 89, 19-XII-17)
 
-*ADICIONADA, P.O. 19 DE DICIEMBRE DE 2017*
-
-V. Tratándose de la fracción IX del artículo anterior, el plazo se suspenderá a partir de que la autoridad informe al contribuyente la reposición del procedimiento.
-
-Dicha suspensión no podrá exceder de un plazo de dos meses contados a partir de que la autoridad notifique al contribuyente la reposición del procedimiento; y
-
-*ADICIONADA, P.O. 19 DE DICIEMBRE DE 2017*
-
-VI. Cuando la autoridad se vea impedida para continuar con el ejercicio de sus facultades de comprobación por caso fortuito o fuerza mayor, hasta que la causa desaparezca, lo cual se deberá publicar en el Periódico Oficial del Gobierno del Estado de Querétaro "La Sombra de Arteaga".
+VI. Cuando la autoridad se vea impedida para continuar con el ejercicio de sus facultades de comprobación por caso fortuito o fuerza mayor, hasta que la causa desaparezca, lo cual se deberá publicar en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”. (Adición P. O. No. 89, 19-XII-17)
 
 Si durante el plazo para concluir la visita domiciliaria o la revisión de la contabilidad del contribuyente en las oficinas de las propias autoridades, los contribuyentes interponen algún medio de defensa en el país o en el extranjero contra los actos o actividades que deriven del ejercicio de sus facultades de comprobación, dichos plazos se suspenderán desde la fecha en que se interpongan los citados medios de defensa hasta que se dicte resolución definitiva de los mismos.
 
@@ -1378,23 +1248,17 @@ Cuando las autoridades no levanten el acta final de visita o no notifiquen el of
 
 Cuando las autoridades fiscales soliciten de los contribuyentes, responsables solidarios o terceros, informes, datos o documentos o pidan la presentación de la contabilidad o parte de ella, para el ejercicio de sus facultades de comprobación, fuera de una visita domiciliaria, se estará a lo siguiente:
 
-*REFORMADA, P.O. 19 DE DICIEMBRE DE 2017*
-
-I. La solicitud se notificará al contribuyente de conformidad con lo establecido en el artículo 132 del presente ordenamiento;
+I. La solicitud se notificará al contribuyente de conformidad con lo establecido en el artículo 132 del presente ordenamiento; (Ref. P. O. No. 89, 19-XII-17)
 
 II. En la solicitud se indicará el lugar y el plazo en el cual se debe proporcionar los informes o documentos;
 
 III. Los informes, libros o documentos requeridos deberán ser proporcionados por la persona a quien se dirigió la solicitud o por su representante;
 
-*REFORMADA, P.O. 19 DE DICIEMBRE DE 2017*
-
-IV. Como consecuencia de la revisión de los informes, datos, contabilidad o documentos requeridos a los contribuyentes, responsables solidarios o terceros, las autoridades fiscales formularán oficio de observaciones, en el cual harán constar en forma circunstanciada los hechos u omisiones que se hubiesen conocido y entrañen incumplimiento de las disposiciones fiscales del contribuyente o responsable solidario, quien podrá ser notificado de conformidad con lo establecido en el artículo 132 de este Código;
+IV. Como consecuencia de la revisión de los informes, datos, contabilidad o documentos requeridos a los contribuyentes, responsables solidarios o terceros, las autoridades fiscales formularán oficio de observaciones, en el cual harán constar en forma circunstanciada los hechos u omisiones que se hubiesen conocido y entrañen incumplimiento de las disposiciones fiscales del contribuyente o responsable solidario, quien podrá ser notificado de conformidad con lo establecido en el artículo 132 de este Código; (Ref. P. O. No. 89, 19-XII-17)
 
 V. Cuando no hubiera observaciones, la autoridad fiscalizadora comunicará al contribuyente o responsable solidario, mediante oficio, la conclusión de la revisión de gabinete de los documentos presentados;
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 19 DE DICIEMBRE DE 2017*
-
-VI. El oficio de observaciones a que se refiere la fracción IV de este artículo, se notificará cumpliendo con lo señalado en la fracción I del presente numeral, y en el lugar especificado en esta última fracción. El contribuyente o responsable solidario contará con un plazo de veinte días, contados a partir del día siguiente al en que surta efectos la notificación del oficio de observaciones, para presentar los documentos, libros o registros que desvirtúen los hechos u omisiones asentados en el mismo, así como para optar por corregir su situación fiscal. Cuando se trate de más de un ejercicio revisado o cuando la revisión abarque además de uno o varios ejercicios revisados, fracciones de otro ejercicio, se ampliará el plazo por quince días más, siempre que el contribuyente presente aviso dentro del plazo inicial de veinte días.
+VI. El oficio de observaciones a que se refiere la fracción IV de este artículo, se notificará cumpliendo con lo señalado en la fracción I del presente numeral, y en el lugar especificado en esta última fracción. El contribuyente o responsable solidario contará con un plazo de veinte días, contados a partir del día siguiente al en que surta efectos la notificación del oficio de observaciones, para presentar los documentos, libros o registros que desvirtúen los hechos u omisiones asentados en el mismo, así como para optar por corregir su situación fiscal. Cuando se trate de más de un ejercicio revisado o cuando la revisión abarque además de uno o varios ejercicios revisados, fracciones de otro ejercicio, se ampliará el plazo por quince días más, siempre que el contribuyente presente aviso dentro del plazo inicial de veinte días. (Ref. P. O. No. 89, 19-XII-17)
 
 Se tendrán por consentidos los hechos u omisiones consignados en el oficio de observaciones, si en el plazo probatorio el contribuyente no presenta documentación comprobatoria que los desvirtúe.
 
@@ -1426,9 +1290,7 @@ La resolución a que se refiere el párrafo anterior, deberá emitirse en un té
 
 ###### Artículo 77.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2021*
-
-Las autoridades fiscales que al practicar visitas a los contribuyentes o al ejercer las facultades de comprobación a que se refiere el artículo 75 de este Código, conozcan de hechos u omisiones que entrañen incumplimiento de las disposiciones fiscales, determinarán las contribuciones omitidas mediante resolución que se notificará al contribuyente de conformidad con lo establecido en el artículo 132 del presente ordenamiento, dentro de un plazo máximo de seis meses contado a partir de la fecha en que se levante el acta final de la visita o, tratándose de la revisión de la contabilidad de los contribuyentes que se efectúe en las oficinas de las autoridades fiscales, a partir de la fecha en que concluyan los plazos a que se refiere la fracción VI del citado artículo 75.
+Las autoridades fiscales que al practicar visitas a los contribuyentes o al ejercer las facultades de comprobación a que se refiere el artículo 75 de este Código, conozcan de hechos u omisiones que entrañen incumplimiento de las disposiciones fiscales, determinarán las contribuciones omitidas mediante resolución que se notificará al contribuyente de conformidad con lo establecido en el artículo 132 del presente ordenamiento, dentro de un plazo máximo de seis meses contado a partir de la fecha en que se levante el acta final de la visita o, tratándose de la revisión de la contabilidad de los contribuyentes que se efectúe en las oficinas de las autoridades fiscales, a partir de la fecha en que concluyan los plazos a que se refiere la fracción VI del citado artículo 75. (Ref. P. O. No. 109, 23-XII-21)
 
 El plazo para emitir la resolución a que se refiere este artículo se suspenderá en los casos previstos en las fracciones I, II y III del artículo 74 de este Código.
 
@@ -1442,11 +1304,9 @@ Siempre se podrá volver a determinar contribuciones o aprovechamientos omitidos
 
 ###### Artículo 78.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2017*
+Las autoridades fiscales que al ejercer las facultades de comprobación a que se refiere el artículo 75 de este Código, conozcan de hechos u omisiones que entrañen incumplimiento de las disposiciones fiscales, determinarán las contribuciones o aprovechamientos omitidos mediante resolución. (Ref. P. O. No. 89, 19-XII-17)
 
-Las autoridades fiscales que al ejercer las facultades de comprobación a que se refiere el artículo 75 de este Código, conozcan de hechos u omisiones que entrañen incumplimiento de las disposiciones fiscales, determinarán las contribuciones o aprovechamientos omitidos mediante resolución.
-
-Cuando las autoridades fiscales conozcan de terceros, hechos u omisiones que puedan entrañar incumplimiento de las obligaciones fiscales de un contribuyente o responsable solidario sujeto a las facultades de comprobación a que se refiere el artículo 75 del presente Código, le darán a conocer a éste el resultado de aquella actuación mediante oficio de observaciones, para que pueda presentar documentación a fin de desvirtuar los hechos consignados en el mismo, dentro de los plazos a que se refiere la fracción VI del numeral en cita.
+Cuando las autoridades fiscales conozcan de terceros, hechos u omisiones que puedan entrañar incumplimiento de las obligaciones fiscales de un contribuyente o responsable solidario sujeto a las facultades de comprobación a que se refiere el artículo 75 del presente Código, le darán a conocer a éste el resultado de aquella actuación mediante oficio de observaciones, para que pueda presentar documentación a fin de desvirtuar los hechos consignados en el mismo, dentro de los plazos a que se refiere la fracción VI del numeral en cita. (Ref. P. O. No. 89, 19-XII-17)
 
 ###### Artículo 79.
 
@@ -1520,21 +1380,21 @@ Lo dispuesto en este artículo será aplicable también para determinar presunti
 
 ###### Artículo 84.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 19 DE DICIEMBRE DE 2017*
-
-Para la comprobación de los ingresos, del valor de los actos, actividades o activos por los que se deban pagar contribuciones, así como de la actualización de las hipótesis para la aplicación de las tasas establecidas en las disposiciones fiscales, las autoridades fiscales presumirán, salvo prueba en contrario:
+Para la comprobación de los ingresos, del valor de los actos, actividades o activos por los que se deban pagar contribuciones, así como de la actualización de las hipótesis para la aplicación de las tasas establecidas en las disposiciones fiscales, las autoridades fiscales presumirán, salvo prueba en contrario: (Ref. P. O. No. 89, 19-XII-17)
 
 I. Que la información contenida en la contabilidad, documentación comprobatoria y correspondencia que se encuentren en poder del contribuyente, corresponde a operaciones celebradas por él, aun cuando aparezcan sin su nombre o a nombre de otra persona, siempre que se logre demostrar que al menos una de las operaciones o actividades contenidas en tales elementos, fue realizada por el contribuyente;
 
 II. Que la información contenida en los sistemas de contabilidad, a nombre del contribuyente, localizados en poder de personas a su servicio, o de accionistas o propietarios de la empresa, corresponde a operaciones del contribuyente;
 
-*REFORMADA, P.O. 19 DE DICIEMBRE DE 2017*
+III. Que los depósitos en la cuenta bancaria del contribuyente que no correspondan a registros de su contabilidad que esté obligado a llevar, son ingresos y valor de actos o actividades por los que se deben pagar contribuciones. (Ref. P. O. No. 89, 19-XII-17)
 
-III. Que los depósitos en la cuenta bancaria del contribuyente que no correspondan a registros de su contabilidad que esté obligado a llevar, son ingresos y valor de actos o actividades por los que se deben pagar contribuciones.
+Para los efectos de esta fracción, se considera que el contribuyente no registró en su contabilidad los depósitos en su cuenta bancaria cuando, estando obligado a llevarla, no la presente a la autoridad cuando ésta ejerza sus facultades de comprobación. (Ref. P.
 
-Para los efectos de esta fracción, se considera que el contribuyente no registró en su contabilidad los depósitos en su cuenta bancaria cuando, estando obligado a llevarla, no la presente a la autoridad cuando ésta ejerza sus facultades de comprobación.
+O. No. 89, 19-XII-17)
 
-También se presumirá que los depósitos que se efectúen en un ejercicio fiscal, cuya suma sea superior a 17,030.997 UMA en las cuentas bancarias de una persona que no está inscrita en el Registro Federal de Contribuyentes o en los padrones de contribuyentes que prevean las leyes fiscales estatales o que no está obligada a llevar contabilidad, son ingresos y valor de actos o actividades por los que se deben pagar contribuciones;
+También se presumirá que los depósitos que se efectúen en un ejercicio fiscal, cuya suma sea superior a 17,030.997 UMA en las cuentas bancarias de una persona que no está inscrita en el Registro Federal de Contribuyentes o en los padrones de contribuyentes que prevean las leyes fiscales estatales o que no está obligada a llevar contabilidad, son ingresos y valor de actos o actividades por los que se deben pagar contribuciones; (Ref.
+
+P. O. No. 89, 19-XII-17)
 
 IV. Que son ingresos y valor de actos o actividades de la empresa por los que se deben pagar contribuciones, los depósitos hechos en cuenta de cheques personal de los gerentes, administradores o terceros, cuando efectúen pagos de deudas de la empresa con cheques de dicha cuenta o depositen en la misma, cantidades que correspondan a la empresa y ésta no los registre en contabilidad;
 
@@ -1584,43 +1444,31 @@ IV. Se refieran a cobros o pagos efectuados por el contribuyente o por su cuenta
 
 ###### Artículo 88.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2014*
+Los hechos que se conozcan con motivo del ejercicio de las facultades de comprobación previstas en este Código o en las leyes fiscales, o bien que consten en los expedientes, documentos o bases de datos que lleven, tengan acceso o en su poder las autoridades fiscales, así como aquéllos proporcionados por otras autoridades, podrán servir para motivar las resoluciones de las autoridades fiscales. (Ref. P. O. No. 77, 20-XII-14)
 
-Los hechos que se conozcan con motivo del ejercicio de las facultades de comprobación previstas en este Código o en las leyes fiscales, o bien que consten en los expedientes, documentos o bases de datos que lleven, tengan acceso o en su poder las autoridades fiscales, así como aquéllos proporcionados por otras autoridades, podrán servir para motivar las resoluciones de las autoridades fiscales.
+Cuando otras autoridades proporcionen expedientes o documentos a las autoridades fiscales conforme a lo dispuesto en el párrafo anterior, estas últimas deberán conceder a los contribuyentes un plazo de quince días, contado a partir de la fecha en la que les den a conocer tales expedientes o documentos, para manifestar por escrito lo que a su derecho convenga, lo cual formará parte del expediente administrativo correspondiente. (Adición P. O. No. 89, 19-XII-17)
 
-*ADICIONADO, P.O. 19 DE DICIEMBRE DE 2017*
+Las mencionadas autoridades estarán a lo dispuesto en el primer párrafo de este artículo, sin perjuicio de su obligación de mantener la confidencialidad de la información proporcionada por terceros independientes que afecte su posición competitiva, a que se refiere el artículo 89 de este Código. (Ref. P. O. No. 89, 19-XII-17)
 
-Cuando otras autoridades proporcionen expedientes o documentos a las autoridades fiscales conforme a lo dispuesto en el párrafo anterior, estas últimas deberán conceder a los contribuyentes un plazo de quince días, contado a partir de la fecha en la que les den a conocer tales expedientes o documentos, para manifestar por escrito lo que a su derecho convenga, lo cual formará parte del expediente administrativo correspondiente.
+Las copias, impresiones o reproducciones que deriven del microfilm, disco óptico, medios magnéticos, digitales, electrónicos o magneto ópticos de documentos que tengan en su poder las autoridades, tienen el mismo valor probatorio que tendrían los originales, siempre que dichas copias, impresiones o reproducciones sean certificadas por funcionario competente para ello, sin necesidad de cotejo con los originales. (Ref. P. O. No. 89, 19-XII-17)
 
-Las mencionadas autoridades estarán a lo dispuesto en el primer párrafo de este artículo, sin perjuicio de su obligación de mantener la confidencialidad de la información proporcionada por terceros independientes que afecte su posición competitiva, a que se refiere el artículo 89 de este Código.
-
-Las copias, impresiones o reproducciones que deriven del microfilm, disco óptico, medios magnéticos, digitales, electrónicos o magneto ópticos de documentos que tengan en su poder las autoridades, tienen el mismo valor probatorio que tendrían los originales, siempre que dichas copias, impresiones o reproducciones sean certificadas por funcionario competente para ello, sin necesidad de cotejo con los originales.
-
-Las autoridades fiscales presumirán como cierta la información contenida en los comprobantes fiscales digitales por Internet y en las bases de datos que lleven o tengan en su poder o a las que tengan acceso.
+Las autoridades fiscales presumirán como cierta la información contenida en los comprobantes fiscales digitales por Internet y en las bases de datos que lleven o tengan en su poder o a las que tengan acceso. (Ref. P. O. No. 89, 19-XII-17)
 
 ###### Artículo 89.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE DICIEMBRE DE 2016*
-
-El personal oficial que intervenga en los diversos trámites relativos a la aplicación de las disposiciones tributarias estará obligado a guardar absoluta reserva en lo que concierne a las declaraciones y datos suministrados por los contribuyentes o por terceros con ellos relacionados, así como los obtenidos en el ejercicio de las facultades de comprobación.
-
-*REFORMADO, P.O. 16 DE DICIEMBRE DE 2016*
-
-Dicha reserva, no comprenderá los casos que señalen las leyes fiscales y aquellos en que deban suministrarse datos a funcionarios, encargados de la administración y de la defensa de los intereses fiscales estatales, a las autoridades judiciales en procesos del orden penal o a los tribunales competentes que conozcan de pensiones alimenticias o en el supuesto previsto en el artículo 88 de este Código. La reserva tampoco comprenderá la información relativa a los créditos fiscales firmes de los contribuyentes, que las autoridades fiscales proporcionen a las sociedades de información crediticia que obtengan autorización de la Secretaría de Hacienda y Crédito Público de conformidad con la Ley para Regular las Sociedades de Información Crediticia.
+El personal oficial que intervenga en los diversos trámites relativos a la aplicación de las disposiciones tributarias estará obligado a guardar absoluta reserva en lo que concierne a las declaraciones y datos suministrados por los contribuyentes o por terceros con ellos relacionados, así como los obtenidos en el ejercicio de las facultades de comprobación. (Ref. P. O. No. 69, 16-XII-16) Dicha reserva, no comprenderá los casos que señalen las leyes fiscales y aquellos en que deban suministrarse datos a funcionarios, encargados de la administración y de la defensa de los intereses fiscales estatales, a las autoridades judiciales en procesos del orden penal o a los tribunales competentes que conozcan de pensiones alimenticias o en el supuesto previsto en el artículo 88 de este Código. La reserva tampoco comprenderá la información relativa a los créditos fiscales firmes de los contribuyentes, que las autoridades fiscales proporcionen a las sociedades de información crediticia que obtengan autorización de la Secretaría de Hacienda y Crédito Público de conformidad con la Ley para Regular las Sociedades de Información Crediticia. (Ref. P. O. No. 69, 16-XII-16)
 
 Se podrá proporcionar a otras autoridades para el cumplimiento de sus funciones, la información siguiente: nombre, domicilio, comprobante de registro vehicular o cualquier otro tendiente a la identificación del contribuyente; así como los datos de carácter estadístico no individualizados que soliciten las dependencias encargadas de la elaboración de informes estadísticos.
 
-*ADICIONADO, P.O. 16 DE DICIEMBRE DE 2016*
+La reserva a que se refiere el primer párrafo de este artículo no resulta aplicable respecto del nombre, denominación o razón social y clave del Registro Federal de Contribuyentes de aquellos contribuyentes que se encuentren en los siguientes supuestos: (Adición P. O. No. 69, 16-XII-16)
 
-La reserva a que se refiere el primer párrafo de este artículo no resulta aplicable respecto del nombre, denominación o razón social y clave del Registro Federal de Contribuyentes de aquellos contribuyentes que se encuentren en los siguientes supuestos:
+I. Que tengan a su cargo créditos fiscales firmes; (Adición P. O. No. 69, 16-XII-16)
 
-I. Que tengan a su cargo créditos fiscales firmes;
+II. Que tengan a su cargo créditos fiscales determinados, que, siendo exigibles, no se encuentren pagados o garantizados en alguna de las formas permitidas por este Código; (Adición P. O. No. 69, 16-XII-16)
 
-II. Que tengan a su cargo créditos fiscales determinados, que, siendo exigibles, no se encuentren pagados o garantizados en alguna de las formas permitidas por este Código;
+III. Que no se encuentren al corriente en el cumplimiento de sus obligaciones fiscales estatales, que el Estado de Querétaro recaude y/o administre, y (Adición P. O. No. 69, 16-XII-16)
 
-III. Que no se encuentren al corriente en el cumplimiento de sus obligaciones fiscales estatales, que el Estado de Querétaro recaude y/o administre, y
-
-IV. Que estando inscritos ante los registros de contribuyentes establecidos por las autoridades fiscales, se encuentren como no localizados.
+IV. Que estando inscritos ante los registros de contribuyentes establecidos por las autoridades fiscales, se encuentren como no localizados. (Adición P. O. No. 69, 16-XII- 16)
 
 ###### Artículo 90.
 
@@ -1710,9 +1558,9 @@ IX. Las personas físicas y morales, que tengan créditos fiscales por impuestos
 
 ###### Artículo 92.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE DICIEMBRE DE 2023*
+Las resoluciones favorables a los particulares no podrán ser revocadas o nulificadas, salvo que así lo resuelva el Tribunal de Justicia Administrativa del Estado. (Ref. P. O. No. 102, 27-
 
-Las resoluciones favorables a los particulares no podrán ser revocadas o nulificadas, salvo que así lo resuelva el Tribunal de Justicia Administrativa del Estado.
+XII-23)
 
 Las autoridades fiscales podrán, discrecionalmente, revisar las resoluciones administrativas de carácter individual no favorables a un particular, emitidas por sus subordinados jerárquicamente y, en el supuesto de que se demuestre fehacientemente que las mismas se hubieran emitido en contravención a las disposiciones fiscales, podrán, por una sola vez, modificarlas o revocarlas en beneficio del contribuyente, siempre y cuando estos no hubieren interpuesto medios de defensa, hubieren transcurrido los plazos para presentarlos, y sin que haya prescrito el crédito fiscal.
 
@@ -1720,35 +1568,23 @@ Lo señalado en el párrafo anterior, no constituirá instancia y las resolucion
 
 ###### Artículo 93.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE DICIEMBRE DE 2014*
+Las facultades de las autoridades fiscales para determinar las contribuciones o aprovechamientos y sus accesorios, así como para imponer sanciones por infracciones a las disposiciones fiscales, se extinguen en el plazo de cinco años contados a partir del día siguiente a aquél en que: (Ref. P. O. No. 77, 20-XII-14)
 
-Las facultades de las autoridades fiscales para determinar las contribuciones o aprovechamientos y sus accesorios, así como para imponer sanciones por infracciones a las disposiciones fiscales, se extinguen en el plazo de cinco años contados a partir del día siguiente a aquél en que:
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE DICIEMBRE DE 2014*
-
-I. Se presentó la declaración del ejercicio, cuando se tenga obligación de hacerlo. En este caso, las facultades se extinguirán por años calendario completos incluyendo aquellas facultades relacionadas con la exigibilidad de las obligaciones distintas de la de presentar la declaración del ejercicio.
+I. Se presentó la declaración del ejercicio, cuando se tenga obligación de hacerlo. En este caso, las facultades se extinguirán por años calendario completos incluyendo aquellas facultades relacionadas con la exigibilidad de las obligaciones distintas de la de presentar la declaración del ejercicio. (Ref. P. O. No. 77, 20-XII-14)
 
 No obstante lo anterior, cuando se presenten declaraciones complementarias el plazo empezará a computarse a partir del día siguiente a aquél en que se presenten, por lo que hace a los conceptos modificados en relación a la última declaración de esa misma contribución en el ejercicio;
 
-*REFORMADA, P.O. 20 DE DICIEMBRE DE 2014*
+II. Se presentó la declaración o aviso que corresponda a una contribución que no se calcule por ejercicios o a partir de que se causaron las contribuciones cuando no exista la obligación de pagarlas mediante declaración; (Ref. P. O. No. 77, 20-XII-14)
 
-II. Se presentó la declaración o aviso que corresponda a una contribución que no se calcule por ejercicios o a partir de que se causaron las contribuciones cuando no exista la obligación de pagarlas mediante declaración;
+III. Se hubiere cometido la infracción a las disposiciones fiscales; pero si la infracción fuese de carácter continuo o continuado, el término correrá a partir del día siguiente al en que hubiese cesado la consumación o se hubiese realizado la última conducta o hecho, respectivamente, y (Ref. P. O. No. 77, 20-XII-14)
 
-*REFORMADA, P.O. 20 DE DICIEMBRE DE 2014*
-
-III. Se hubiere cometido la infracción a las disposiciones fiscales; pero si la infracción fuese de carácter continuo o continuado, el término correrá a partir del día siguiente al en que hubiese cesado la consumación o se hubiese realizado la última conducta o hecho, respectivamente, y
-
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2014*
-
-El plazo a que se refiere este artículo será de diez años, cuando el contribuyente no haya presentado su solicitud en el registro a que se refiere la fracción I del artículo 55 del Código Fiscal del Estado de Querétaro, no lleve contabilidad o no la conserve durante el plazo que establece este Código.
+El plazo a que se refiere este artículo será de diez años, cuando el contribuyente no haya presentado su solicitud en el registro a que se refiere la fracción I del artículo 55 del Código Fiscal del Estado de Querétaro, no lleve contabilidad o no la conserve durante el plazo que establece este Código. (Adición P. O. No. 77, 20-XII-14)
 
 El plazo señalado en este artículo no está sujeto a interrupción sólo podrá suspenderse cuando:
 
 a) La autoridad fiscal ejerza las facultades de comprobación, a que se refieren las fracciones II y III del artículo 68 de este Código.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2014*
-
-El plazo de caducidad que se suspende con motivo del ejercicio de las facultades de comprobación antes mencionadas inicia con la notificación de su ejercicio y concluye cuando se notifique la resolución definitiva por parte de la autoridad fiscal, de no emitirse la resolución, se entenderá que no hubo suspensión, asimismo se suspenderá en los casos de huelga, a partir de que se suspenda temporalmente el trabajo y hasta que termine la huelga y en el de fallecimiento del contribuyente, hasta en tanto se designe al representante legal de la sucesión.
+El plazo de caducidad que se suspende con motivo del ejercicio de las facultades de comprobación antes mencionadas inicia con la notificación de su ejercicio y concluye cuando se notifique la resolución definitiva por parte de la autoridad fiscal, de no emitirse la resolución, se entenderá que no hubo suspensión, asimismo se suspenderá en los casos de huelga, a partir de que se suspenda temporalmente el trabajo y hasta que termine la huelga y en el de fallecimiento del contribuyente, hasta en tanto se designe al representante legal de la sucesión. (Ref. P. O. No. 77, 20-XII-14)
 
 b) Se interponga algún recurso administrativo o juicio.
 
@@ -1760,9 +1596,9 @@ Las facultades de las autoridades fiscales para investigar hechos constitutivos 
 
 Los contribuyentes, transcurridos los plazos a que se refiere este artículo, podrán solicitar ante las autoridades fiscales que se encuentren facultadas para ello, conforme a las leyes fiscales o sus reglamentos, que se declare que se han extinguido las facultades de estas.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2014*
+En los casos de responsabilidad solidaria a que se refiere el artículo 22, fracciones III, X y XI, de este Código, el plazo para que se extingan las facultades de las autoridades a que se refiere este artículo, se computará, a partir de que la garantía del interés fiscal resulte insuficiente. (Ref. P. O. No. 77, 20-
 
-En los casos de responsabilidad solidaria a que se refiere el artículo 22, fracciones III, X y XI, de este Código, el plazo para que se extingan las facultades de las autoridades a que se refiere este artículo, se computará, a partir de que la garantía del interés fiscal resulte insuficiente.
+XII-14)
 
 ### Título Quinto · De las Infracciones, de las Sanciones y de los Delitos Fiscales
 
@@ -1802,13 +1638,11 @@ Si la infracción se cometiere por inexactitud o falsedad de los datos proporcio
 
 IX. Cuando la liquidación de alguna contribución esté encomendada a funcionarios o empleados públicos estatales o municipales aquellos serán responsables de las infracciones que se cometan y se les aplicarán las sanciones que correspondan quedando únicamente obligados los contribuyentes a pagar la prestación omitida, excepto en los casos en que este Código o alguna ley fiscal disponga que no se podrá exigir al contribuyente dicho pago; y
 
-*REFORMADA, P.O. 20 DE DICIEMBRE DE 2014*
+X. No se impondrán multas cuando se cumplan en forma espontánea las obligaciones fiscales fuera de los plazos señalados por las disposiciones fiscales o cuando se haya incurrido en infracción a causa de fuerza mayor o de caso fortuito. Se considerará que el cumplimiento no es espontáneo en el caso de que: (Ref. P. O. No. 77, 20-XII-14)
 
-X. No se impondrán multas cuando se cumplan en forma espontánea las obligaciones fiscales fuera de los plazos señalados por las disposiciones fiscales o cuando se haya incurrido en infracción a causa de fuerza mayor o de caso fortuito. Se considerará que el cumplimiento no es espontáneo en el caso de que:
+a. La omisión sea descubierta por las autoridades fiscales. (Ref. P. O. No. 77, 20-XII-14)
 
-a. La omisión sea descubierta por las autoridades fiscales.
-
-b. La omisión haya sido corregida por el contribuyente después de que las autoridades fiscales hubieren notificado una orden de visita domiciliaria, o haya mediado requerimiento o cualquier otra gestión notificada por las mismas, tendientes a la comprobación del cumplimiento de la obligación omitida.
+b. La omisión haya sido corregida por el contribuyente después de que las autoridades fiscales hubieren notificado una orden de visita domiciliaria, o haya mediado requerimiento o cualquier otra gestión notificada por las mismas, tendientes a la comprobación del cumplimiento de la obligación omitida. (Ref. P. O. No. 77, 20-XII-14)
 
 ###### Artículo 97.
 
@@ -1820,9 +1654,7 @@ II. Obtener o usar más de un número del registro que corresponda, para el cump
 
 III. Utilizar interpósita persona para manifestar negociaciones propias o para percibir ingresos gravables, dejando de pagar las contribuciones correspondientes;
 
-*REFORMADA, P.O. 16 DE DICIEMBRE DE 2016*
-
-IV. No solicitar oportunamente los permisos, cédulas de registro, o cualquier otro documento exigido por las disposiciones fiscales; no tenerlos en los lugares que señalen dichas disposiciones; no devolverlos oportunamente dentro del plazo establecido; o no citar su número de registro o de cuenta, en declaraciones, manifestaciones, avisos o cualquiera otras gestiones o solicitudes que hagan ante las autoridades fiscales;
+IV. No solicitar oportunamente los permisos, cédulas de registro, o cualquier otro documento exigido por las disposiciones fiscales; no tenerlos en los lugares que señalen dichas disposiciones; no devolverlos oportunamente dentro del plazo establecido; o no citar su número de registro o de cuenta, en declaraciones, manifestaciones, avisos o cualquiera otras gestiones o solicitudes que hagan ante las autoridades fiscales; (Ref. P. O. No. 69, 16-XII-16)
 
 V. Emprender cualquier explotación sin obtener previamente el permiso, o sin llenar los requisitos exigidos por los ordenamientos fiscales;
 
@@ -1858,21 +1690,13 @@ XIX. Resistirse por cualquier medio a las visitas de inspección; no suministrar
 
 XX. No conservar los libros, documentos y correspondencia que les sean dejados en calidad de depositarios, por los visitadores al estarse practicando visitas domiciliarias;
 
-*REFORMADA, P.O. 16 DE DICIEMBRE DE 2016*
+XXI. Infringir otras disposiciones fiscales en forma no prevista en las fracciones precedentes; (Ref. P. O. No. 69, 16-XII-16)
 
-XXI. Infringir otras disposiciones fiscales en forma no prevista en las fracciones precedentes;
+XXII. Trasladar indebidamente las contribuciones a su cargo, cuando la ley o la naturaleza de las mismas no lo permitan; (Ref. P. O. No. 101, 23-XII-25)
 
-*REFORMADA, P.O. 23 DE DICIEMBRE DE 2025*
+XXIII. No devolver las placas metálicas de circulación que se hubieran asignado, para el caso de baja o canje de placas, o cualquier otro supuesto establecido en ley, por el que se requiera su entrega; y (Ref. P. O. No. 101, 23-XII-25)
 
-XXII. Trasladar indebidamente las contribuciones a su cargo, cuando la ley o la naturaleza de las mismas no lo permitan;
-
-*REFORMADA, P.O. 23 DE DICIEMBRE DE 2025*
-
-XXIII. No devolver las placas metálicas de circulación que se hubieran asignado, para el caso de baja o canje de placas, o cualquier otro supuesto establecido en ley, por el que se requiera su entrega; y
-
-*ADICIONADA, P.O. 23 DE DICIEMBRE DE 2025*
-
-XXIV. Oponerse a que se practique la visita en el domicilio fiscal o a la revisión de la contabilidad que se efectúe en las oficinas de las propias autoridades, así como no suministrar los datos e informes que legalmente exijan las autoridades fiscales; no proporcionar la contabilidad o parte de ella, el contenido de las cajas de valores y en general, los elementos que se requieran para comprobar el cumplimiento de obligaciones propias o de terceros, o no aportar la documentación requerida por la autoridad.
+XXIV. Oponerse a que se practique la visita en el domicilio fiscal o a la revisión de la contabilidad que se efectúe en las oficinas de las propias autoridades, así como no suministrar los datos e informes que legalmente exijan las autoridades fiscales; no proporcionar la contabilidad o parte de ella, el contenido de las cajas de valores y en general, los elementos que se requieran para comprobar el cumplimiento de obligaciones propias o de terceros, o no aportar la documentación requerida por la autoridad. (Adición P.O. No.101, 23-XII-25)
 
 ###### Artículo 98.
 
@@ -1994,9 +1818,7 @@ Las autoridades fiscales impondrán las sanciones que señalan los ordenamientos
 
 ###### Artículo 102.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE DICIEMBRE DE 2016*
-
-Tomando como base la UMA, se impondrá multa por cada infracción de las previstas en los artículos 97, 98, 99 y 100 del presente Código, como sigue:
+Tomando como base la UMA, se impondrá multa por cada infracción de las previstas en los artículos 97, 98, 99 y 100 del presente Código, como sigue: (Ref. P. O. No. 69, 16-XII-16)
 
 I. De 10 a 50 veces:
 
@@ -2008,15 +1830,11 @@ A las fracciones I, II, III, IV, V, VI, VII, VIII, X, XI, XII, XIII, XIV, XV y X
 
 II. De 50 a 150 veces:
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2025*
-
-A las fracciones I, II, III, VI, IX, XI, XII, XVI, XIX y XXIV del artículo 97.
+A las fracciones I, II, III, VI, IX, XI, XII, XVI, XIX y XXIV del artículo 97. (Ref. P.O. No. 101, 23-XII-25)
 
 A las fracciones I, II, III, IV, V, VI, VII, VIII, IX y XIV del artículo 98.
 
-*REFORMADO, P.O. 16 DE DICIEMBRE DE 2016*
-
-A las fracciones II, VII, VIII, IX, X, XI y XII del artículo 99;
+A las fracciones II, VII, VIII, IX, X, XI y XII del artículo 99; (Ref. P. O. No. 69, 16-XII-16)
 
 III. De 150 a 300 veces:
 
@@ -2026,19 +1844,15 @@ A las fracciones X, XI, XII y XIII del artículo 98.
 
 A las fracciones III, IV, V, VI, XIII, XIV, y XV del artículo 99.
 
-*REFORMADO, P.O. 16 DE DICIEMBRE DE 2016*
+A las fracciones IX, XVI, XVII y XVIII del artículo 100, y (Ref. P. O. No. 69, 16-XII-16)
 
-A las fracciones IX, XVI, XVII y XVIII del artículo 100, y
+IV. Para la fracción XXIII del artículo 97 la multa corresponderá de la siguiente manera por tipo de vehículo: (Ref. P. O. No. 101, 23-XII-25)
 
-*REFORMADA, P.O. 23 DE DICIEMBRE DE 2025*
+36 UMA para automóviles, camiones y ómnibus. (Ref. P. O. No. 101, 23-XII-25)
 
-IV. Para la fracción XXIII del artículo 97 la multa corresponderá de la siguiente manera por tipo de vehículo:
+15 UMA para motocicletas y remolques. (Ref. P. O. No. 101, 23-XII-25)
 
-36 UMA para automóviles, camiones y ómnibus.
-
-15 UMA para motocicletas y remolques.
-
-55 UMA para placas de tipo demostración.
+55 UMA para placas de tipo demostración. (Ref. P. O. No. 101, 23-XII-25)
 
 ###### Artículo 103.
 
@@ -2050,9 +1864,7 @@ Si el infractor paga las contribuciones omitidas junto con sus accesorios, despu
 
 Si las autoridades fiscales determinan contribuciones omitidas mayores que las consideradas por el contribuyente para calcular la multa en los términos del segundo y tercer párrafos de este artículo, aplicarán el porcentaje que corresponda en los términos del primer párrafo de este artículo sobre el remanente no pagado de las contribuciones.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2021*
-
-El pago de las multas en los términos del segundo y tercer párrafos de este artículo se podrá efectuar en forma total o parcial por el infractor sin necesidad de que las autoridades dicten resolución al respecto, utilizando para ello las formas especiales que apruebe la Secretaría de Finanzas.
+El pago de las multas en los términos del segundo y tercer párrafos de este artículo se podrá efectuar en forma total o parcial por el infractor sin necesidad de que las autoridades dicten resolución al respecto, utilizando para ello las formas especiales que apruebe la Secretaría de Finanzas. (Ref. P. O No. 87, 30-IX-21)
 
 También se aplicarán las multas a que se refiere este precepto, cuando las infracciones consistan en devoluciones, acreditamientos o compensaciones indebidos o en cantidad mayor de la que corresponda. En estos casos, las multas se calcularán sobre el monto del beneficio obtenido, lo anterior, sin perjuicio de lo dispuesto en el primer párrafo del artículo 40 de este Código.
 
@@ -2060,63 +1872,57 @@ Si el infractor paga las contribuciones omitidas o devuelve el beneficio indebid
 
 ###### Artículo 104.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2014*
+Dentro de los límites fijados por este Código, las autoridades fiscales al imponer multas por la comisión de las infracciones señaladas en las leyes fiscales, deberán fundar y motivar su resolución y tener en cuenta lo siguiente: (Ref. P. O. No. 77, 20-XII-14)
 
-Dentro de los límites fijados por este Código, las autoridades fiscales al imponer multas por la comisión de las infracciones señaladas en las leyes fiscales, deberán fundar y motivar su resolución y tener en cuenta lo siguiente:
+I. Se considerará como agravante el hecho de que el infractor sea reincidente. Se da la reincidencia en los siguientes casos: (Ref. P. O. No. 77, 20-XII-14)
 
-I. Se considerará como agravante el hecho de que el infractor sea reincidente. Se da la reincidencia en los siguientes casos:
+a) Tratándose de infracciones que tengan como consecuencia la omisión en el pago de contribuciones, la segunda o posteriores veces que se sancione al infractor por la comisión de una infracción que tenga esa consecuencia. (Ref. P. O. No. 77, 20-XII- 14)
 
-a) Tratándose de infracciones que tengan como consecuencia la omisión en el pago de contribuciones, la segunda o posteriores veces que se sancione al infractor por la comisión de una infracción que tenga esa consecuencia.
+b) Tratándose de infracciones que no impliquen omisión en el pago de contribuciones, la segunda o posteriores veces que se sancione al infractor, por la comisión de la misma infracción. (Ref. P. O. No. 77, 20-XII-14)
 
-b) Tratándose de infracciones que no impliquen omisión en el pago de contribuciones, la segunda o posteriores veces que se sancione al infractor, por la comisión de la misma infracción.
+Para determinar la reincidencia, se considerarán únicamente las infracciones cometidas dentro de los últimos cinco años; (Ref. P. O. No. 77, 20-XII-14)
 
-Para determinar la reincidencia, se considerarán únicamente las infracciones cometidas dentro de los últimos cinco años;
+II. También será agravante en la comisión de una infracción, cuando se dé alguno de los siguientes supuestos: (Ref. P. O. No. 77, 20-XII-14)
 
-II. También será agravante en la comisión de una infracción, cuando se dé alguno de los siguientes supuestos:
+a) Que se haga uso de documentos falsos o en los que hagan constar operaciones inexistentes. (Ref. P. O. No. 77, 20-XII-14)
 
-a) Que se haga uso de documentos falsos o en los que hagan constar operaciones inexistentes.
+b) Que se utilicen, sin derecho a ello, documentos expedidos a nombre de un tercero para deducir su importe al calcular las contribuciones o para acreditar cantidades trasladadas por concepto de contribuciones. (Ref. P. O. No. 77, 20-XII-14)
 
-b) Que se utilicen, sin derecho a ello, documentos expedidos a nombre de un tercero para deducir su importe al calcular las contribuciones o para acreditar cantidades trasladadas por concepto de contribuciones.
+c) Que se lleven dos o más sistemas de contabilidad con distinto contenido. (Ref. P. O. No. 77, 20-XII-14)
 
-c) Que se lleven dos o más sistemas de contabilidad con distinto contenido.
+d) Se lleven dos o más libros sociales similares con distinto contenido; (Ref. P. O. No. 77, 20-XII-14)
 
-d) Se lleven dos o más libros sociales similares con distinto contenido;
+e) Que se destruya, ordene o permita la destrucción total o parcial de la contabilidad. (Ref. P. O. No. 77, 20-XII-14)
 
-e) Que se destruya, ordene o permita la destrucción total o parcial de la contabilidad.
+III. Se considera también agravante, la omisión en el entero de contribuciones que se hayan retenido o recaudado de los contribuyentes; (Ref. P. O. No. 77, 20-XII-14)
 
-III. Se considera también agravante, la omisión en el entero de contribuciones que se hayan retenido o recaudado de los contribuyentes;
+IV. Igualmente es agravante, el que la comisión de la infracción sea en forma continuada, y (Ref. P. O. No. 77, 20-XII-14)
 
-IV. Igualmente es agravante, el que la comisión de la infracción sea en forma continuada, y
+V. Cuando por un acto o una omisión se infrinjan diversas disposiciones fiscales de carácter formal a las que correspondan varias multas, sólo se aplicará la que corresponda a la infracción cuya multa sea mayor. (Ref. P. O. No. 77, 20-XII-14)
 
-V. Cuando por un acto o una omisión se infrinjan diversas disposiciones fiscales de carácter formal a las que correspondan varias multas, sólo se aplicará la que corresponda a la infracción cuya multa sea mayor.
+Asimismo, cuando por un acto o una omisión se infrinjan diversas disposiciones fiscales que establezcan obligaciones formales y se omita total o parcialmente el pago de contribuciones, a las que correspondan varias multas, sólo se aplicará la que corresponda a la infracción cuya multa sea mayor. (Ref. P. O. No. 77, 20-XII-14)
 
-Asimismo, cuando por un acto o una omisión se infrinjan diversas disposiciones fiscales que establezcan obligaciones formales y se omita total o parcialmente el pago de contribuciones, a las que correspondan varias multas, sólo se aplicará la que corresponda a la infracción cuya multa sea mayor.
+Tratándose de la presentación de declaraciones o avisos cuando por diferentes contribuciones se deba presentar una misma forma oficial y se omita hacerlo por alguna de ellas, se aplicará una multa por cada contribución no declarada u obligación no cumplida. (Ref. P. O. No. 77, 20-XII-14)
 
-Tratándose de la presentación de declaraciones o avisos cuando por diferentes contribuciones se deba presentar una misma forma oficial y se omita hacerlo por alguna de ellas, se aplicará una multa por cada contribución no declarada u obligación no cumplida.
-
-En el caso de que la multa se pague dentro de los veinte días siguientes al en que haya surtido sus efectos la notificación de la misma, la multa se reducirá en un 20% de su monto sin necesidad de que la autoridad que la impuso dicte una nueva resolución.
+En el caso de que la multa se pague dentro de los veinte días siguientes al en que haya surtido sus efectos la notificación de la misma, la multa se reducirá en un 20% de su monto sin necesidad de que la autoridad que la impuso dicte una nueva resolución. (Ref. P. O. No. 77, 20-XII-14)
 
 ###### Artículo 105.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2014*
+En los casos a que se refiere el artículo anterior, las multas se podrán aumentar conforme a las siguientes reglas: (Ref. P. O. No. 77, 20-XII-14)
 
-En los casos a que se refiere el artículo anterior, las multas se podrán aumentar conforme a las siguientes reglas:
+I. De un 20% hasta un 50% del monto de las contribuciones omitidas o del beneficio indebido, cada vez que el infractor haya reincidido o cuando se trate del agravante señalado en la fracción IV del artículo anterior, y (Ref. P. O. No. 77, 20-XII-14)
 
-I. De un 20% hasta un 50% del monto de las contribuciones omitidas o del beneficio indebido, cada vez que el infractor haya reincidido o cuando se trate del agravante señalado en la fracción IV del artículo anterior, y
-
-II. De un 60% hasta un 100% del monto de las contribuciones omitidas o del beneficio indebido cuando en la comisión de la infracción se dé alguno de los agravantes señalados en las fracciones II y III del artículo anterior.
+II. De un 60% hasta un 100% del monto de las contribuciones omitidas o del beneficio indebido cuando en la comisión de la infracción se dé alguno de los agravantes señalados en las fracciones II y III del artículo anterior. (Ref. P. O. No. 77, 20-XII-14)
 
 #### Capítulo Tercero · De los Delitos Fiscales
 
 ###### Artículo 106.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2021*
+Para proceder penalmente por los delitos previstos en este Capítulo, será necesario que la Secretaría de Finanzas o la equivalente en los Municipios, declare que el fisco del Estado o Municipal según corresponda, ha sufrido o pudo sufrir perjuicios y formule querella tratándose de los delitos tipificados en los artículos 117, 118, 122, 123 y 126 de este Código. En los demás casos, bastará la denuncia de los hechos ante la Fiscalía General del Estado. (Ref. P. O No. 87, 30-IX-21)
 
-Para proceder penalmente por los delitos previstos en este Capítulo, será necesario que la Secretaría de Finanzas o la equivalente en los Municipios, declare que el fisco del Estado o Municipal según corresponda, ha sufrido o pudo sufrir perjuicios y formule querella tratándose de los delitos tipificados en los artículos 117, 118, 122, 123 y 126 de este Código. En los demás casos, bastará la denuncia de los hechos ante la Fiscalía General del Estado.
+Los procesos por los delitos fiscales a que se refiere el párrafo anterior serán sobreseídos discrecionalmente en los casos en que la Secretaría de Finanzas o la equivalente en los Municipios lo solicite por conducto del Fiscal General del Estado, antes de que la Fiscalía formule conclusiones. (Ref. P. O No. 87, 30-IX-21)
 
-Los procesos por los delitos fiscales a que se refiere el párrafo anterior serán sobreseídos discrecionalmente en los casos en que la Secretaría de Finanzas o la equivalente en los Municipios lo solicite por conducto del Fiscal General del Estado, antes de que la Fiscalía formule conclusiones.
-
-Sólo podrá pedirse el sobreseimiento si los procesados pagan las contribuciones omitidas por el hecho imputado, con las sanciones y los recargos respectivos, o bien, cuando a juicio de la propia Secretaría de Finanzas o de la equivalente en los Municipios, ha quedado garantizado el interés fiscal
+Sólo podrá pedirse el sobreseimiento si los procesados pagan las contribuciones omitidas por el hecho imputado, con las sanciones y los recargos respectivos, o bien, cuando a juicio de la propia Secretaría de Finanzas o de la equivalente en los Municipios, ha quedado garantizado el interés fiscal (Ref. P. O No. 87, 30-IX-21)
 
 ###### Artículo 107.
 
@@ -2132,11 +1938,9 @@ En todo lo no previsto en el presente Capítulo serán aplicables las reglas se�
 
 ###### Artículo 110.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2021*
+La acción penal que nazca de los delitos fiscales perseguibles por querella de la Secretaría de Finanzas o de la dependencia municipal competente, prescribirá en tres años contados a partir del día en que dicha Secretaría o la dependencia municipal competente, tengan conocimiento del delito y del presunto responsable del mismo. A falta de dicho conocimiento en cinco años contados a partir de la fecha en que se cometió el delito. (Ref. P. O No. 87, 30-IX-21)
 
-La acción penal que nazca de los delitos fiscales perseguibles por querella de la Secretaría de Finanzas o de la dependencia municipal competente, prescribirá en tres años contados a partir del día en que dicha Secretaría o la dependencia municipal competente, tengan conocimiento del delito y del presunto responsable del mismo. A falta de dicho conocimiento en cinco años contados a partir de la fecha en que se cometió el delito.
-
-Si el delito fiscal fuere de tracto sucesivo prescribirá en tres años a partir del último acto conocido por la Secretaría de Finanzas o de la autoridad municipal competente.
+Si el delito fiscal fuere de tracto sucesivo prescribirá en tres años a partir del último acto conocido por la Secretaría de Finanzas o de la autoridad municipal competente. (Ref. P. O No. 87, 30-IX-21)
 
 ###### Artículo 111.
 
@@ -2192,13 +1996,9 @@ Se impondrá de tres meses a seis años de prisión, a los funcionarios o emplea
 
 Se impondrá de tres a doce años de prisión a quien:
 
-*REFORMADA, P.O. 30 DE SEPTIEMBRE DE 2021*
+I. Grabe o manufacture sin autorización de la Secretaría de Finanzas matrices, punzones, dados, clichés o negativos, semejantes a los que la propia Secretaría usa para imprimir, grabar o troquelar comprobantes de pago de prestaciones fiscales u objetos que se utilicen oficialmente como medios de control fiscal; (Ref. P. O No. 87, 30-IX-21)
 
-I. Grabe o manufacture sin autorización de la Secretaría de Finanzas matrices, punzones, dados, clichés o negativos, semejantes a los que la propia Secretaría usa para imprimir, grabar o troquelar comprobantes de pago de prestaciones fiscales u objetos que se utilicen oficialmente como medios de control fiscal;
-
-*REFORMADA, P.O. 30 DE SEPTIEMBRE DE 2021*
-
-II. Imprima, grabe o troquele sin autorización de la Secretaría de Finanzas, placas, tarjetones o comprobantes de pago de prestaciones fiscales u objetos que se utilicen oficialmente como medios de control fiscal;
+II. Imprima, grabe o troquele sin autorización de la Secretaría de Finanzas, placas, tarjetones o comprobantes de pago de prestaciones fiscales u objetos que se utilicen oficialmente como medios de control fiscal; (Ref. P. O No. 87, 30-IX-21)
 
 III. Altere placas, tarjetas, comprobantes que acrediten el pago de contribuciones, así como cualquier otro documento u objeto que se utilice como medio de control fiscal; o
 
@@ -2210,9 +2010,9 @@ Esta sanción se aplicará aún cuando el infractor no se haya propuesto obtener
 
 Se impondrá de seis meses a tres años de prisión a quien cometa el delito de uso de placas, tarjetones o medios de control fiscal falsificados a:
 
-*REFORMADA, P.O. 30 DE SEPTIEMBRE DE 2021*
+I. El particular o empleado público que, a sabiendas de que fueron impresos o grabados sin autorización de la Secretaría de Finanzas, los posea, venda, ponga en circulación o, en su caso, los utilice para ostentar el pago de alguna contribución; (Ref. P. O No. 87, 30-
 
-I. El particular o empleado público que, a sabiendas de que fueron impresos o grabados sin autorización de la Secretaría de Finanzas, los posea, venda, ponga en circulación o, en su caso, los utilice para ostentar el pago de alguna contribución;
+IX-21)
 
 II. El particular o empleado público que los posea, venda, ponga en circulación o los utilice para ostentar el pago de alguna contribución fiscal, estando alteradas sus características a sabiendas de esta circunstancia; o
 
@@ -2220,9 +2020,7 @@ III. Quien venda, ponga en circulación o en alguna otra forma comercie con dich
 
 ###### Artículo 120.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2021*
-
-Para la comprobación de los delitos previstos en los artículos 116, 122 y 123 de este Código, se debe recabar en la carpeta de investigación, el dictamen de los peritos designados por la Secretaría de Finanzas o de la autoridad municipal competente.
+Para la comprobación de los delitos previstos en los artículos 116, 122 y 123 de este Código, se debe recabar en la carpeta de investigación, el dictamen de los peritos designados por la Secretaría de Finanzas o de la autoridad municipal competente. (Ref. P. O No. 87, 30-IX-21)
 
 ###### Artículo 121.
 
@@ -2282,17 +2080,11 @@ II. Desocupe el local donde tenga su domicilio fiscal, sin presentar el aviso de
 
 III. Registre sus operaciones contables, fiscales o sociales en dos o más libros o en dos o más sistemas de contabilidad con diferentes contenidos;
 
-*REFORMADA, P.O. 23 DE DICIEMBRE DE 2025*
+IV. Oculte, altere o destruya, total o parcialmente los sistemas y registros contables, así como la documentación relativa a los asientos respectivos, que conforme a las leyes fiscales esté obligado a llevar; (Ref. P.O. No. 101. 23-XII-25)
 
-IV. Oculte, altere o destruya, total o parcialmente los sistemas y registros contables, así como la documentación relativa a los asientos respectivos, que conforme a las leyes fiscales esté obligado a llevar;
+V. No lleve los registros a que se refieren los artículos 73, fracción III y 83, inciso b) de la Ley de Hacienda del Estado de Querétaro, los altere o los destruya; o (Ref. P. O. Np. 101, 23-XII-25)
 
-*REFORMADA, P.O. 23 DE DICIEMBRE DE 2025*
-
-V. No lleve los registros a que se refieren los artículos 73, fracción III y 83, inciso b) de la Ley de Hacienda del Estado de Querétaro, los altere o los destruya; o
-
-*ADICIONADA, P.O. 23 DE DICIEMBRE DE 2025*
-
-VI. Modifique, destruya o provoque la pérdida de la información que contenga el buzón tributario con el objeto de obtener indebidamente un beneficio propio o para terceras personas en perjuicio del fisco estatal, o bien ingrese de manera no autorizada a dicho buzón, a fin de obtener información de terceros.
+VI. Modifique, destruya o provoque la pérdida de la información que contenga el buzón tributario con el objeto de obtener indebidamente un beneficio propio o para terceras personas en perjuicio del fisco estatal, o bien ingrese de manera no autorizada a dicho buzón, a fin de obtener información de terceros. (Adición P. O. No. 101, 23-XII-25)
 
 No se formulará querella si, quien encontrándose en los supuestos anteriores, subsana la omisión o informa del hecho a la autoridad fiscal antes de que ésta lo descubra o medie requerimiento, orden de visita o cualquier otra gestión notificada por la misma, tendiente a la comprobación del cumplimiento de las disposiciones fiscales, o si el contribuyente conserva otros establecimientos en los lugares que tenga manifestados al registro de contribuyentes que corresponda en el caso de la fracción II de este artículo.
 
@@ -2310,9 +2102,7 @@ Los empleados o funcionarios públicos incurrirán en el encubrimiento si no int
 
 Se impondrá de tres meses a seis años de prisión al depositario o interventor designado por las autoridades fiscales que con perjuicio del erario público disponga para sí o para otro del bien depositado, de sus productos o de las garantías que de cualquier crédito fiscal se hubieren constituido, si el valor de lo dispuesto no excede de 150 veces el salario mínimo vigente de la zona económica, cuando exceda de esta cantidad la sanción será de tres a nueve años de prisión.
 
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2014*
-
-Igual sanción, de acuerdo al valor de dichos bienes, se aplicará al depositario que los oculte o no los ponga a disposición de la autoridad competente.
+Igual sanción, de acuerdo al valor de dichos bienes, se aplicará al depositario que los oculte o no los ponga a disposición de la autoridad competente. (Adición P. O. No. 77, 20-XII-14)
 
 ###### Artículo 127.
 
@@ -2346,27 +2136,21 @@ Por los incapacitados, los concursados, los ausentes y las sucesiones, comparece
 
 Los actos que se deban notificar deberán tener por lo menos los siguientes requisitos:
 
-*REFORMADA, P.O. 23 DE DICIEMBRE DE 2025*
+I. Constar por escrito en documento impreso o, en su caso, electrónico. (Ref. P.O. No. 101, 23-XII-25)
 
-I. Constar por escrito en documento impreso o, en su caso, electrónico.
-
-Tratándose de actos administrativos que consten en documentos electrónicos y deban ser notificados por medio del buzón tributario, deberán transmitirse codificados a los destinatarios;
+Tratándose de actos administrativos que consten en documentos electrónicos y deban ser notificados por medio del buzón tributario, deberán transmitirse codificados a los destinatarios; (Ref. P. O. No. 101, 23-XII-25)
 
 II. Señalar la autoridad que lo emite;
 
 III. Estar fundado y motivado y expresar la resolución, objeto o propósito de que se trate;
 
-*REFORMADA, P.O. 16 DE DICIEMBRE DE 2016*
-
-IV. Ostentar la firma autógrafa o electrónica del funcionario competente, y
+IV. Ostentar la firma autógrafa o electrónica del funcionario competente, y (Ref. P. O. No. 69, 16-XII-16)
 
 V. El nombre o nombres de las personas a las que vaya dirigido. Cuando se ignore el nombre de la persona a la que va dirigido, se señalarán los datos suficientes que permitan su identificación.
 
 Si se trata de resoluciones que determinen la responsabilidad solidaria, se señalará además la causa legal de la responsabilidad.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2025*
-
-Para los efectos de la fracción I, párrafo segundo del presente artículo, en caso de que el contribuyente ingrese a su buzón tributario para consultar los documentos electrónicos pendientes de notificar en día u hora inhábil, generando el acuse de recibo electrónico, la notificación se tendrá por practicada al día hábil siguiente.
+Para los efectos de la fracción I, párrafo segundo del presente artículo, en caso de que el contribuyente ingrese a su buzón tributario para consultar los documentos electrónicos pendientes de notificar en día u hora inhábil, generando el acuse de recibo electrónico, la notificación se tendrá por practicada al día hábil siguiente. (Adición P. O. No. 101, 23-XII-25)
 
 ###### Artículo 132.
 
@@ -2376,9 +2160,7 @@ I. A las autoridades por medio de oficio y excepcionalmente por la vía telegrá
 
 II. A los particulares:
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2025*
-
-a) Por buzón tributario, personalmente o por correo certificado, cuando se trate de citatorios, requerimientos, solicitudes de informes o documentos y de actos administrativos que puedan ser recurridos.
+a) Por buzón tributario, personalmente o por correo certificado, cuando se trate de citatorios, requerimientos, solicitudes de informes o documentos y de actos administrativos que puedan ser recurridos. (Ref. P.O. 101, 23-XII-25)
 
 b) Por estrados, cuando la persona a quien deba notificarse no sea localizable en el domicilio que haya señalado para efectos de los padrones estatales, se ignore su domicilio o el de su representante, desaparezca, o se oponga a la diligencia de notificación.
 
@@ -2386,15 +2168,13 @@ También se realizará notificación por estrados, cuando la persona a quien deb
 
 Tratándose de personas morales que hubieran realizado actividades por las que deban pagar contribuciones, haya transcurrido más de un año contado a partir de la fecha en que legalmente se tenga obligación de presentar dicho aviso.
 
-*REFORMADO, P.O. 16 DE DICIEMBRE DE 2016*
-
-Las notificaciones por estrados se harán fijando durante cinco días consecutivos el documento que se pretenda notificar en un sitio abierto al público de las oficinas de la autoridad que efectúe la notificación o publicando el documento citado durante el mismo plazo, en la página electrónica que al efecto establezcan las autoridades fiscales, dicho plazo se contará a partir del día siguiente a aquél en que el documento fue fijado o publicado según corresponda. La autoridad dejará constancia de ello en el expediente respectivo. En estos casos, se tendrá como fecha de notificación la del sexto día contado a partir del día siguiente a aquél en el que se hubiera fijado o publicado el documento.
+Las notificaciones por estrados se harán fijando durante cinco días consecutivos el documento que se pretenda notificar en un sitio abierto al público de las oficinas de la autoridad que efectúe la notificación o publicando el documento citado durante el mismo plazo, en la página electrónica que al efecto establezcan las autoridades fiscales, dicho plazo se contará a partir del día siguiente a aquél en que el documento fue fijado o publicado según corresponda. La autoridad dejará constancia de ello en el expediente respectivo. En estos casos, se tendrá como fecha de notificación la del sexto día contado a partir del día siguiente a aquél en el que se hubiera fijado o publicado el documento. (Ref. P. O. No. 69, 16-XII-16)
 
 c) Por edictos, en el caso de que la persona a quien deba notificarse hubiera fallecido y no se conozca al representante de la sucesión.
 
 Las notificaciones por edictos se harán mediante publicaciones en cualquiera de los siguientes medios:
 
-1\. Dos publicaciones en el Periódico Oficial de Gobierno del Estado de Querétaro "La Sombra de Arteaga".
+1\. Dos publicaciones en el Periódico Oficial de Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
 
 2\. Por un día en uno de los periódicos de mayor circulación del Estado.
 
@@ -2426,17 +2206,11 @@ En los casos de sociedades en liquidación, cuando se hubieran nombrado varios l
 
 ###### Artículo 135.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2021*
+Cuando la notificación se efectúe personalmente y el notificador no encuentre a quien deba notificar, le dejará citatorio en el domicilio, señalando el día y la hora en que se actúa, y que el objeto del mismo es para que el destinatario de la notificación espere en dicho lugar a una hora fija del día hábil posterior que se señale en el mismo; en caso de que en el domicilio no se encuentre alguna persona con quien pueda llevarse a cabo la diligencia o quien se encuentre se niegue a recibir el citatorio, éste se fijará en el acceso principal de dicho lugar y de ello, el notificador levantará una constancia. (Ref. P. O. No. 109, 23-XII-21)
 
-Cuando la notificación se efectúe personalmente y el notificador no encuentre a quien deba notificar, le dejará citatorio en el domicilio, señalando el día y la hora en que se actúa, y que el objeto del mismo es para que el destinatario de la notificación espere en dicho lugar a una hora fija del día hábil posterior que se señale en el mismo; en caso de que en el domicilio no se encuentre alguna persona con quien pueda llevarse a cabo la diligencia o quien se encuentre se niegue a recibir el citatorio, éste se fijará en el acceso principal de dicho lugar y de ello, el notificador levantará una constancia.
+El día y hora de la cita, el notificador deberá constituirse en el domicilio del interesado, y deberá requerir nuevamente la presencia del destinatario y notificarlo, pero si la persona citada o su representante legal no acudieran a la cita, se practicará la diligencia con quien se encuentre en el domicilio o en su defecto con un vecino. En caso de que estos últimos se negasen a recibir la notificación, ésta se hará por medio de instructivo que se fijará en lugar visible de dicho domicilio, debiendo el notificador asentar razón de tal circunstancia para dar cuenta a la autoridad fiscal exactora. (Ref. P. O. No. 109, 23-XII-21)
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2021*
-
-El día y hora de la cita, el notificador deberá constituirse en el domicilio del interesado, y deberá requerir nuevamente la presencia del destinatario y notificarlo, pero si la persona citada o su representante legal no acudiera a la cita, se practicará la diligencia con quien se encuentre en el domicilio o en su defecto con un vecino. En caso de que estos últimos se negasen a recibir la notificación, ésta se hará por medio de instructivo que se fijará en lugar visible de dicho domicilio, debiendo el notificador asentar razón de tal circunstancia para dar cuenta a la autoridad fiscal exactora.
-
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2017*
-
-Cuando se deje sin efectos una notificación practicada ilegalmente, se impondrá al notificador responsable una multa equivalente de diez veces la Unidad de Medida y Actualización.
+Cuando se deje sin efectos una notificación practicada ilegalmente, se impondrá al notificador responsable una multa equivalente de diez veces la Unidad de Medida y Actualización. (Ref. P. O. No. 89, 19-XII-17)
 
 ###### Artículo 136.
 
@@ -2446,39 +2220,27 @@ Si las notificaciones se refieren a requerimientos para el cumplimiento de oblig
 
 ###### Artículo 137.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2025*
+Los contribuyentes podrán garantizar el interés fiscal, conforme a lo siguiente: (Ref.
 
-Los contribuyentes podrán garantizar el interés fiscal, conforme a lo siguiente:
+P. O. No. 101, 23-XII-25)
 
-*REFORMADA, P.O. 30 DE SEPTIEMBRE DE 2021*
+I. Depósito de dinero ante la Secretaría de Finanzas o de la autoridad municipal competente; (Ref. P. O No. 87, 30-IX-21)
 
-I. Depósito de dinero ante la Secretaría de Finanzas o de la autoridad municipal competente;
+II. Hipoteca, a excepción de los inmuebles con características de predios rústicos o prenda, excepto los bienes intangibles. Mediante reglas de carácter general, la autoridad fiscal podrá establecer las características y demás tipo de bienes que se podrán ofrecer en cualquiera de estas modalidades; (Ref. P.O. No. 101, 23-XII-25)
 
-*REFORMADA, P.O. 23 DE DICIEMBRE DE 2025*
+III. Fianza otorgada por institución autorizada, la que no gozará de los beneficios de orden y excusión. (Ref. P. O. No. 91, 22-XII-19)
 
-II. Hipoteca, a excepción de los inmuebles con características de predios rústicos o prenda, excepto los bienes intangibles. Mediante reglas de carácter general, la autoridad fiscal podrá establecer las características y demás tipo de bienes que se podrán ofrecer en cualquiera de estas modalidades;
+Para los efectos fiscales, en el caso de que la póliza de fianza se exhiba en documento digital, deberá contener la firma electrónica avanzada o el sello digital de la afianzadora; (Ref. P. O. No. 91, 22-XII-19)
 
-*REFORMADA, P.O. 22 DE DICIEMBRE DE 2019*
+IV. Obligación solidaria asumida por terceros que comprueben su idoneidad y solvencia; y (Ref. P. O. No. 101, 23-XII-25)
 
-III. Fianza otorgada por institución autorizada, la que no gozará de los beneficios de orden y excusión.
-
-Para los efectos fiscales, en el caso de que la póliza de fianza se exhiba en documento digital, deberá contener la firma electrónica avanzada o el sello digital de la afianzadora;
-
-*REFORMADA Y REUBICADA [N. DE E. ANTES FRACCIÓN V], P.O. 23 DE DICIEMBRE DE 2025*
-
-IV. Obligación solidaria asumida por terceros que comprueben su idoneidad y solvencia; y
-
-*REFORMADA [N. DE E. REUBICADA ANTES FRACCIÓN IV], P.O. 23 DE DICIEMBRE DE 2025*
-
-V. Embargo en la vía administrativa de bienes muebles tangibles e inmuebles, excepto predios rústicos, así como negociaciones.
+V. Embargo en la vía administrativa de bienes muebles tangibles e inmuebles, excepto predios rústicos, así como negociaciones. (Re. P.O. No. 101, 23-XII-25)
 
 La garantía de un crédito fiscal deberá comprender, además de las contribuciones adeudadas actualizadas, los accesorios causados, así como de los que se causen en los doce meses siguientes a su otorgamiento, al terminar este período y en tanto no se cubra el crédito, deberá ampliarse su importe cada año y ampliarse la garantía para que cubra el crédito actualizado y el importe de los recargos, incluso los correspondientes a los doce meses siguientes.
 
 Al terminar este período y en tanto no se cubra el crédito, deberá ampliarse la garantía por el importe de los recargos correspondientes a los doce meses siguientes.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2014*
-
-La autoridad fiscal vigilará que sean suficientes tanto en el momento de su aceptación como con posterioridad y, si no lo fueren, exigirá su ampliación. En los casos en que los contribuyentes, a requerimiento de la autoridad fiscal, no lleven a cabo la ampliación o sustitución de garantía suficiente, ésta procederá al secuestro o embargo de otros bienes suficientes para garantizar el interés fiscal.
+La autoridad fiscal vigilará que sean suficientes tanto en el momento de su aceptación como con posterioridad y, si no lo fueren, exigirá su ampliación. En los casos en que los contribuyentes, a requerimiento de la autoridad fiscal, no lleven a cabo la ampliación o sustitución de garantía suficiente, ésta procederá al secuestro o embargo de otros bienes suficientes para garantizar el interés fiscal. (Ref. P. O. No. 77, 20-XII-14)
 
 Sólo podrá dispensarse el otorgamiento de la garantía del interés fiscal, en los casos previstos en el artículo 91 fracción V, incisos a) y b) del presente Código.
 
@@ -2488,13 +2250,11 @@ La garantía del interés fiscal se otorgará a favor de las autoridades fiscale
 
 Las garantías subsistirán hasta que proceda su cancelación en los términos del presente ordenamiento.
 
-*ADICIONADO, P.O. 19 DE DICIEMBRE DE 2017*
+Los gastos que se originen con motivo del ofrecimiento de la garantía del interés fiscal deberán ser cubiertos por el interesado de manera previa a la calificación de esta última, inclusive los que se generen cuando sea necesario realizar la práctica de avalúos. (Adición P. O. No. 89, 19-XII-17)
 
-Los gastos que se originen con motivo del ofrecimiento de la garantía del interés fiscal deberán ser cubiertos por el interesado de manera previa a la calificación de esta última, inclusive los que se generen cuando sea necesario realizar la práctica de avalúos.
+En los casos en que, de acuerdo con la Ley de Procedimiento Contencioso Administrativo del Estado de Querétaro, o en su caso, la Ley de Amparo, o ante el órgano jurisdiccional competente proceda la suspensión contra actos relativos a determinación, liquidación, ejecución o cobro de contribuciones, aprovechamientos y otros créditos de naturaleza fiscal, el interés fiscal se deberá garantizar ante la autoridad exactora por cualquiera de los medios previstos en este Código. (Ref. P.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2021*
-
-En los casos en que, de acuerdo con la Ley de Procedimiento Contencioso Administrativo del Estado de Querétaro, o en su caso, la Ley de Amparo, o ante el órgano jurisdiccional competente proceda la suspensión contra actos relativos a determinación, liquidación, ejecución o cobro de contribuciones, aprovechamientos y otros créditos de naturaleza fiscal, el interés fiscal se deberá garantizar ante la autoridad exactora por cualquiera de los medios previstos en este Código.
+O. No. 109, 23-XII-21)
 
 ###### Artículo 138.
 
@@ -2530,9 +2290,7 @@ Las garantías constituidas para asegurar el interés fiscal, a que se refieren 
 
 Si la garantía consiste en depósito de dinero ante las autoridades fiscales, una vez que el crédito fiscal quede firme, éstas aplicarán el monto de la misma al pago del crédito fiscal.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 30 DE SEPTIEMBRE DE 2021*
-
-Tratándose de la garantía señalada en la fracción III del artículo 137, ésta se hará a favor de la Secretaría de Finanzas o de la autoridad municipal competente, y al hacerse exigible se aplicará el procedimiento administrativo de ejecución con la modalidad siguiente:
+Tratándose de la garantía señalada en la fracción III del artículo 137, ésta se hará a favor de la Secretaría de Finanzas o de la autoridad municipal competente, y al hacerse exigible se aplicará el procedimiento administrativo de ejecución con la modalidad siguiente: (Ref. P. O No. 87, 30-IX-21)
 
 a) La afianzadora designará un apoderado para recibir requerimientos de pago y el domicilio para dicho efecto, debiendo informar de los cambios que se produzcan dentro de los quince días siguientes al en que ocurran. Se notificará por estrados cuando no se haga alguno de los señalamientos mencionados.
 
@@ -2544,9 +2302,7 @@ En caso de que las instituciones de fianzas interpongan medios de defensa en con
 
 ###### Artículo 141.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2025*
-
-Para los efectos del artículo 137, fracción IV de este Código, para que un tercero asuma la obligación de garantizar el interés fiscal, deberá sujetarse a lo siguiente:
+Para los efectos del artículo 137, fracción IV de este Código, para que un tercero asuma la obligación de garantizar el interés fiscal, deberá sujetarse a lo siguiente: (Ref. P.O. No. 101, 23-XII-25)
 
 I. Manifestar su voluntad de asumir la obligación solidaria, mediante escrito firmado ante fedatario público o ante la autoridad fiscal que tenga encomendado el cobro del crédito fiscal, en este último caso la manifestación deberá realizarse ante la presencia de dos testigos;
 
@@ -2556,9 +2312,7 @@ II. Tratándose de personas morales, el monto de la garantía deberá ser menor 
 
 III. Tratándose de persona física, el monto de la garantía deberá ser menor al 10% de sus ingresos declarados en el ejercicio fiscal, sin incluir el 75% de los ingresos declarados para los efectos del Impuesto Sobre la Renta como actividades empresariales o del 10% del capital afecto a su actividad empresarial, en su caso.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2025*
-
-Para que un tercero asuma la obligación de garantizar el interés fiscal por cuenta de otro en alguna de las formas a que se refiere el artículo 137, fracciones II y V de este Código, deberá cumplir con los requisitos siguientes:
+Para que un tercero asuma la obligación de garantizar el interés fiscal por cuenta de otro en alguna de las formas a que se refiere el artículo 137, fracciones II y V de este Código, deberá cumplir con los requisitos siguientes: (Ref. P.O. No. 101, 23-XII-25)
 
 a) La hipoteca se constituirá sobre bienes inmuebles por el 75% del valor de avalúo o del valor catastral. A la solicitud respectiva se deberá acompañar el certificado del Registro Público de la Propiedad que corresponda, expedido con un máximo de tres meses de anticipación a la fecha de la solicitud, en el que no aparezca anotado algún gravamen ni afectación urbanística o agraria.
 
@@ -2576,13 +2330,9 @@ c) El embargo en la vía administrativa se sujetará a los trámites y requisito
 
 ###### Artículo 142.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2025*
+Para los efectos de los artículos 137, fracción V y 141, inciso c) de este Código, el embargo en la vía administrativa se sujetará a las siguientes reglas: (Ref. P. O No. 101, 23-XII-25)
 
-Para los efectos de los artículos 137, fracción V y 141, inciso c) de este Código, el embargo en la vía administrativa se sujetará a las siguientes reglas:
-
-*REFORMADA, P.O. 30 DE SEPTIEMBRE DE 2021*
-
-I. Se practicará a solicitud del contribuyente, quien deberá presentar los documentos y cumplir con los requisitos que la Secretaría de Finanzas establezca mediante reglas de carácter general;
+I. Se practicará a solicitud del contribuyente, quien deberá presentar los documentos y cumplir con los requisitos que la Secretaría de Finanzas establezca mediante reglas de carácter general; (Ref. P. O No. 87, 30-IX-21)
 
 II. El contribuyente señalará los bienes de su propiedad sobre los que deba trabarse el embargo, debiendo ser suficientes para garantizar el interés fiscal y cumplir los requisitos y porcentajes que establecen los incisos a) y b) del artículo 141 de este Código. No serán susceptibles de embargo los bienes a que se refiere el artículo 172, fracción II, inciso c) de este Código;
 
@@ -2594,27 +2344,25 @@ V. Antes de la práctica de la diligencia de embargo en la vía administrativa, 
 
 ###### Artículo 143.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2014*
+No se ejecutarán los actos administrativos cuando se garantice el interés fiscal, satisfaciendo los requisitos legales. Tampoco se ejecutará el acto que determine un crédito fiscal hasta que venza el plazo de veinte días siguientes a la fecha en que surta efectos su notificación. Si a más tardar al vencimiento del plazo citado se acredita la impugnación que se hubiere intentado y se garantiza el interés fiscal satisfaciendo los requisitos legales, se suspenderá el procedimiento administrativo de ejecución. (Ref. P. O. No. 77, 20-XII-14)
 
-No se ejecutarán los actos administrativos cuando se garantice el interés fiscal, satisfaciendo los requisitos legales. Tampoco se ejecutará el acto que determine un crédito fiscal hasta que venza el plazo de veinte días siguientes a la fecha en que surta efectos su notificación. Si a más tardar al vencimiento del plazo citado se acredita la impugnación que se hubiere intentado y se garantiza el interés fiscal satisfaciendo los requisitos legales, se suspenderá el procedimiento administrativo de ejecución.
+Cuando el contribuyente hubiere interpuesto en tiempo y forma el recurso de revocación previsto en este Código, no estará obligado a exhibir la garantía correspondiente, sino hasta que sea resuelto. (Ref. P. O. No. 77, 20-XII-14)
 
-Cuando el contribuyente hubiere interpuesto en tiempo y forma el recurso de revocación previsto en este Código, no estará obligado a exhibir la garantía correspondiente, sino hasta que sea resuelto.
+Para efectos del párrafo anterior, el contribuyente contará con un plazo de diez días siguientes a aquél en que haya surtido efectos la notificación de la resolución que recaiga al recurso de revocación; para pagar o garantizar los créditos fiscales en términos de lo dispuesto en este Código. (Ref. P. O. No. 77, 20-XII-14)
 
-Para efectos del párrafo anterior, el contribuyente contará con un plazo de diez días siguientes a aquél en que haya surtido efectos la notificación de la resolución que recaiga al recurso de revocación; para pagar o garantizar los créditos fiscales en términos de lo dispuesto en este Código.
+Si se controvierten sólo algunos conceptos de la resolución administrativa que determinó el crédito fiscal, el particular pagará la parte consentida del crédito y los recargos correspondientes y garantizará la parte controvertida y sus recargos. (Ref. P. O. No. 77, 20-XII-14)
 
-Si se controvierten sólo algunos conceptos de la resolución administrativa que determinó el crédito fiscal, el particular pagará la parte consentida del crédito y los recargos correspondientes y garantizará la parte controvertida y sus recargos.
+En el supuesto del párrafo anterior, la autoridad exigirá la cantidad que corresponda a la parte consentida, sin necesidad de emitir otra resolución. (Ref. P. O. No. 77, 20-XII-14)
 
-En el supuesto del párrafo anterior, la autoridad exigirá la cantidad que corresponda a la parte consentida, sin necesidad de emitir otra resolución.
+Si se confirma en forma definitiva la validez de la resolución impugnada, la autoridad procederá a exigir la diferencia no cubierta, con los recargos causados. (Ref. P. O. No. 77, 20-XII-14)
 
-Si se confirma en forma definitiva la validez de la resolución impugnada, la autoridad procederá a exigir la diferencia no cubierta, con los recargos causados.
+No se exigirá garantía adicional si en el procedimiento administrativo de ejecución ya se hubieran embargado bienes suficientes para garantizar el interés fiscal o cuando el contribuyente declare bajo protesta de decir verdad que son los únicos que posee. En el caso de que la autoridad compruebe por cualquier medio que esta declaración es falsa podrá exigir garantía adicional, sin perjuicio de las sanciones que correspondan. En todo caso, se observará lo dispuesto en el segundo párrafo del artículo 137 de este Código. (Ref. P. O. No. 77, 20-XII-14)
 
-No se exigirá garantía adicional si en el procedimiento administrativo de ejecución ya se hubieran embargado bienes suficientes para garantizar el interés fiscal o cuando el contribuyente declare bajo protesta de decir verdad que son los únicos que posee. En el caso de que la autoridad compruebe por cualquier medio que esta declaración es falsa podrá exigir garantía adicional, sin perjuicio de las sanciones que correspondan. En todo caso, se observará lo dispuesto en el segundo párrafo del artículo 137 de este Código.
+También se suspenderá la ejecución del acto que determine un crédito fiscal cuando los tribunales competentes notifiquen a las autoridades fiscales sentencia de concurso mercantil dictada en términos de la ley de la materia y siempre que se hubiese notificado previamente a dichas autoridades la presentación de la demanda correspondiente. (Ref. P. O. No. 77, 20-XII-14)
 
-También se suspenderá la ejecución del acto que determine un crédito fiscal cuando los tribunales competentes notifiquen a las autoridades fiscales sentencia de concurso mercantil dictada en términos de la ley de la materia y siempre que se hubiese notificado previamente a dichas autoridades la presentación de la demanda correspondiente.
+Las autoridades fiscales continuarán con el procedimiento administrativo de ejecución a fin de obtener el pago del crédito fiscal, cuando en el procedimiento judicial de concurso mercantil se hubiere celebrado convenio estableciendo el pago de los créditos fiscales y éstos no sean pagados dentro de los cinco días siguientes a la celebración de dicho convenio o cuando no se dé cumplimiento al pago con la prelación establecida en este Código. Asimismo, las autoridades fiscales podrán continuar con dicho procedimiento cuando se inicie la etapa de quiebra en el procedimiento de concurso mercantil en los términos de la ley correspondiente. (Ref. P. O. No. 77, 20-XII-14)
 
-Las autoridades fiscales continuarán con el procedimiento administrativo de ejecución a fin de obtener el pago del crédito fiscal, cuando en el procedimiento judicial de concurso mercantil se hubiere celebrado convenio estableciendo el pago de los créditos fiscales y éstos no sean pagados dentro de los cinco días siguientes a la celebración de dicho convenio o cuando no se dé cumplimiento al pago con la prelación establecida en este Código. Asimismo, las autoridades fiscales podrán continuar con dicho procedimiento cuando se inicie la etapa de quiebra en el procedimiento de concurso mercantil en los términos de la ley correspondiente.
-
-En caso de negativa o violación a la suspensión del procedimiento administrativo de ejecución, los interesados podrán ocurrir al superior jerárquico de la autoridad ejecutora, acompañando los documentos en que conste el medio de defensa hecho valer y la garantía del interés fiscal. El superior ordenará a la autoridad ejecutora que suspenda provisionalmente el procedimiento administrativo de ejecución y rinda informe en un plazo de tres días debiendo resolver la cuestión dentro de los cinco días siguientes a su recepción.
+En caso de negativa o violación a la suspensión del procedimiento administrativo de ejecución, los interesados podrán ocurrir al superior jerárquico de la autoridad ejecutora, acompañando los documentos en que conste el medio de defensa hecho valer y la garantía del interés fiscal. El superior ordenará a la autoridad ejecutora que suspenda provisionalmente el procedimiento administrativo de ejecución y rinda informe en un plazo de tres días debiendo resolver la cuestión dentro de los cinco días siguientes a su recepción. (Ref. P. O. No. 77, 20-XII-14)
 
 ###### Artículo 144.
 
@@ -2632,7 +2380,7 @@ La garantía podrá disminuirse o sustituirse por una menor, en la misma proporc
 
 Para los efectos de este artículo, el contribuyente o el tercero que tenga interés jurídico deberá presentar solicitud de cancelación de garantía ante la autoridad recaudadora que la haya exigido o recibido, acompañando los documentos que en la misma se señalen.
 
-La cancelación de las garantías en las que con motivo de su otorgamiento se hubiera efectuado inscripción en (sic) Registro Público, se hará mediante oficio de la autoridad recaudadora al Registro Público que corresponda.
+La cancelación de las garantías en las que con motivo de su otorgamiento se hubiera efectuado inscripción en Registro Público, se hará mediante oficio de la autoridad recaudadora al Registro Público que corresponda.
 
 #### Capítulo Cuarto · Del Recurso Administrativo de Revocación
 
@@ -2684,9 +2432,7 @@ Cuando un recurso se interponga ante autoridad fiscal incompetente, ésta lo tur
 
 El escrito de interposición del recurso deberá presentarse ante la autoridad que emitió o ejecutó el acto impugnado, dentro de los veinte días hábiles siguientes a aquél en que haya surtido sus efectos la notificación.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2025*
-
-En caso de tener habilitado el buzón tributario en términos del artículo 55 BIS del presente Código, el escrito de interposición del recurso deberá presentarse a través del citado buzón, dentro de los veinte días siguientes a aquel en que haya surtido efectos su notificación, excepto lo dispuesto en el artículo 147 de este Código, en que el escrito del recurso deberá presentarse dentro del plazo que en el mismo se señala.
+En caso de tener habilitado el buzón tributario en términos del artículo 55 BIS del presente Código, el escrito de interposición del recurso deberá presentarse a través del citado buzón, dentro de los veinte días siguientes a aquel en que haya surtido efectos su notificación, excepto lo dispuesto en el artículo 147 de este Código, en que el escrito del recurso deberá presentarse dentro del plazo que en el mismo se señala. (Adición P.O. No. 101, 23-XII-25)
 
 Si el particular tiene su domicilio fuera de la población en que radique la autoridad que emitió o ejecutó el acto impugnado el escrito de interposición del recurso podrá presentarse en la oficina exactora más cercana a dicho domicilio o enviarlo a la autoridad que emitió o ejecutó el acto, por correo certificado con acuse de recibo, siempre que el envío se efectúe desde el lugar en que resida el recurrente. En estos casos, se tendrá como fecha de presentación del escrito respectivo, la del día en que se entregue a la oficina exactora o se deposite en la oficina de correos.
 
@@ -2734,9 +2480,7 @@ Es improcedente el recurso cuando se haga valer contra actos administrativos:
 
 I. Que no afecten el interés jurídico del recurrente;
 
-*REFORMADA, P.O. 27 DE DICIEMBRE DE 2023*
-
-II. Que sean resoluciones dictadas en recurso administrativo o en cumplimiento a éstos o de sentencias dictadas por el Tribunal de Justicia Administrativa del Estado;
+II. Que sean resoluciones dictadas en recurso administrativo o en cumplimiento a éstos o de sentencias dictadas por el Tribunal de Justicia Administrativa del Estado; (Ref. P. O. No. 102, 27-XII-23)
 
 III. Que se hayan consentido, entendiéndose por consentimiento aquellos contra los que no se promovió el recurso en el plazo señalado al efecto;
 
@@ -2744,33 +2488,21 @@ IV. Que sean conexos a otro que haya sido impugnado por medio de algún recurso 
 
 V. Si son revocados los actos por la autoridad;
 
-*REFORMADA, P.O. 23 DE DICIEMBRE DE 2025*
+VI. Contra actos que tengan por objeto hacer efectivas fianzas otorgadas en garantía de obligaciones fiscales a cargo de terceros; (Ref. P.O. No. 101, 23-XII-25)
 
-VI. Contra actos que tengan por objeto hacer efectivas fianzas otorgadas en garantía de obligaciones fiscales a cargo de terceros;
+VII. Que el contribuyente manifieste desconocer; (Adición P.O. No. 101, 23-XII-25)
 
-*ADICIONADA, P.O. 23 DE DICIEMBRE DE 2025*
+VIII. Que exijan el pago de créditos fiscales determinados en resoluciones liquidatorias que hubieren sido impugnadas y hayan quedado firmes por resolución de autoridad competente; (Adición P.O. No. 101, 23-XII-25)
 
-VII. Que el contribuyente manifieste desconocer;
+IX. Que resuelvan sobre solicitudes de prescripción de créditos fiscales determinados en resoluciones liquidatorias que hubieren sido impugnadas y hayan quedado firmes por resolución de autoridad competente; o (Adición P.O. No. 101, 23-XII-25)
 
-*ADICIONADA, P.O. 23 DE DICIEMBRE DE 2025*
-
-VIII. Que exijan el pago de créditos fiscales determinados en resoluciones liquidatorias que hubieren sido impugnadas y hayan quedado firmes por resolución de autoridad competente;
-
-*ADICIONADA, P.O. 23 DE DICIEMBRE DE 2025*
-
-IX. Que resuelvan sobre solicitudes de prescripción de créditos fiscales determinados en resoluciones liquidatorias que hubieren sido impugnadas y hayan quedado firmes por resolución de autoridad competente; o
-
-*REFORMADA, P.O. 27 DE DICIEMBRE DE 2023*
-
-X. En los demás casos en que la improcedencia resulte de alguna disposición de este Código o de otra Ley Fiscal.
+X. En los demás casos en que la improcedencia resulte de alguna disposición de este Código o de otra Ley Fiscal. (Ref. P. O. No. 102, 27-XII-23)
 
 ##### Sección Segunda · De la Opción de Interponer el Recurso de Revocación
 
 ###### Artículo 154.
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2023*
-
-Será optativo para el interesado la interposición del recurso de revocación o acudir directamente sin agotar éste al Tribunal de Justicia Administrativa del Estado.
+Será optativo para el interesado la interposición del recurso de revocación o acudir directamente sin agotar éste al Tribunal de Justicia Administrativa del Estado. (Ref. P. O. No. 102, 27-XII-23)
 
 ##### Sección Tercera · Del Sobreseimiento
 
@@ -2786,15 +2518,13 @@ III. Cuando de las constancias que obran en el expediente administrativo quede d
 
 IV. Cuando hayan cesado los efectos del acto o resolución impugnada; y
 
-*REFORMADA, P.O. 27 DE DICIEMBRE DE 2023*
-
-V. En los demás casos en que por disposición legal haya impedimento para emitir resolución en cuanto al fondo.
+V. En los demás casos en que por disposición legal haya impedimento para emitir resolución en cuanto al fondo. (Ref. P. O. No. 102, 27-XII-23)
 
 ##### Sección Cuarta · De la Impugnación de las Notificaciones
 
 ###### Artículo 156.
 
-(DEROGADO, P.O. 22 DE DICIEMBRE DE 2022)
+Derogado. (P. O No. 87, 30-IX-21)
 
 ##### Sección Quinta · Del trámite y resolución del Recurso
 
@@ -2848,83 +2578,87 @@ Si la resolución ordena un determinado acto o iniciar la reposición del proced
 
 ###### Artículo 161.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2014*
+Las autoridades fiscales exigirán el pago de los créditos fiscales que no hubieren sido cubiertos o garantizados dentro de los plazos señalados por la Ley, mediante procedimiento administrativo de ejecución. (Ref. P. O. No. 77, 20-XII-14)
 
-Las autoridades fiscales exigirán el pago de los créditos fiscales que no hubieren sido cubiertos o garantizados dentro de los plazos señalados por la Ley, mediante procedimiento administrativo de ejecución.
+Se podrá practicar embargo precautorio, sobre los bienes o la negociación del contribuyente conforme a lo siguiente: (Ref. P. O. No. 77, 20-XII-14)
 
-Se podrá practicar embargo precautorio, sobre los bienes o la negociación del contribuyente conforme a lo siguiente:
+I. Procederá el embargo precautorio cuando el contribuyente: (Ref. P. O. No. 77, 20-XII-14)
 
-I. Procederá el embargo precautorio cuando el contribuyente:
+a) Haya desocupado el domicilio fiscal sin haber presentado el aviso de cambio de domicilio, después de haberse emitido la determinación respectiva. (Ref. P. O. No. 77, 20-XII-14)
 
-a) Haya desocupado el domicilio fiscal sin haber presentado el aviso de cambio de domicilio, después de haberse emitido la determinación respectiva.
+b) Se oponga a la práctica de la notificación de la determinación de los créditos fiscales correspondientes. (Ref. P. O. No. 77, 20-XII-14)
 
-b) Se oponga a la práctica de la notificación de la determinación de los créditos fiscales correspondientes.
+c) Tenga créditos fiscales que debieran estar garantizados y no lo estén o la garantía resulte insuficiente, excepto cuando haya declarado, bajo protesta de decir verdad, que son los únicos bienes que posee. (Ref. P. O. No. 77, 20-XII-14)
 
-c) Tenga créditos fiscales que debieran estar garantizados y no lo estén o la garantía resulte insuficiente, excepto cuando haya declarado, bajo protesta de decir verdad, que son los únicos bienes que posee.
+d) Se podrá practicar embargo precautorio, sobre los bienes o la negociación del contribuyente para asegurar el interés fiscal, cuando el crédito fiscal no sea exigible pero haya sido determinado por el contribuyente o por la autoridad en el ejercicio de sus facultades de comprobación, cuando a juicio de ésta exista peligro inminente de que el obligado realice cualquier maniobra tendiente a evadir su cumplimiento; (Ref.
 
-d) Se podrá practicar embargo precautorio, sobre los bienes o la negociación del contribuyente para asegurar el interés fiscal, cuando el crédito fiscal no sea exigible pero haya sido determinado por el contribuyente o por la autoridad en el ejercicio de sus facultades de comprobación, cuando a juicio de ésta exista peligro inminente de que el obligado realice cualquier maniobra tendiente a evadir su cumplimiento;
+P. O. No. 77, 20-XII-14)
 
-II. La autoridad trabará el embargo precautorio por un monto equivalente al de la contribución o contribuciones determinadas incluyendo sus accesorios. Si el pago se hiciere dentro de los plazos legales, el contribuyente no estará obligado a cubrir los gastos que origine la diligencia de pago y embargo y se levantará dicho embargo.
+II. La autoridad trabará el embargo precautorio por un monto equivalente al de la contribución o contribuciones determinadas incluyendo sus accesorios. Si el pago se hiciere dentro de los plazos legales, el contribuyente no estará obligado a cubrir los gastos que origine la diligencia de pago y embargo y se levantará dicho embargo. (Ref. P. O. No. 77, 20-XII-14)
 
-La autoridad que practique el embargo precautorio levantará acta circunstanciada en la que precise las razones por las cuales realiza el embargo, misma que se notificará al contribuyente en ese acto;
+La autoridad que practique el embargo precautorio levantará acta circunstanciada en la que precise las razones por las cuales realiza el embargo, misma que se notificará al contribuyente en ese acto; (Ref. P. O. No. 77, 20-XII-14)
 
-III. El embargo precautorio se sujetará al orden siguiente:
+III. El embargo precautorio se sujetará al orden siguiente: (Ref. P. O. No. 77, 20-XII-14)
 
-a) Bienes inmuebles. En este caso, el contribuyente o la persona con quien se entienda la diligencia, deberá manifestar, bajo protesta de decir verdad, si dichos bienes reportan cualquier gravamen real, embargo anterior, se encuentran en copropiedad o pertenecen a sociedad conyugal alguna.
+a) Bienes inmuebles. En este caso, el contribuyente o la persona con quien se entienda la diligencia, deberá manifestar, bajo protesta de decir verdad, si dichos bienes reportan cualquier gravamen real, embargo anterior, se encuentran en copropiedad o pertenecen a sociedad conyugal alguna. (Ref. P. O. No. 77, 20-XII-14)
 
-b) Acciones, bonos, cupones vencidos, valores mobiliarios y, en general, créditos de inmediato y fácil cobro a cargo de entidades o dependencias de la Federación, estados y municipios y de instituciones o empresas de reconocida solvencia.
+b) Acciones, bonos, cupones vencidos, valores mobiliarios y, en general, créditos de inmediato y fácil cobro a cargo de entidades o dependencias de la Federación, estados y municipios y de instituciones o empresas de reconocida solvencia. (Ref. P. O. No. 77, 20-XII-14)
 
-c) Derechos de autor sobre obras literarias, artísticas o científicas; patentes de invención y registros de modelos de utilidad, diseños industriales, marcas y avisos comerciales.
+c) Derechos de autor sobre obras literarias, artísticas o científicas; patentes de invención y registros de modelos de utilidad, diseños industriales, marcas y avisos comerciales. (Ref. P. O. No. 77, 20-XII-14)
 
-d) Obras artísticas, colecciones científicas, joyas, medallas, armas, antigüedades, así como instrumentos de arte y oficios, indistintamente.
+d) Obras artísticas, colecciones científicas, joyas, medallas, armas, antigüedades, así como instrumentos de arte y oficios, indistintamente. (Ref. P. O. No. 77, 20-XII-14)
 
-e) Dinero y metales preciosos.
+e) Dinero y metales preciosos. (Ref. P. O. No. 77, 20-XII-14)
 
-f) Depósitos bancarios, componentes de ahorro o inversión asociados a seguros de vida que no formen parte de la prima que haya de erogarse para el pago de dicho seguro, o cualquier otro depósito en moneda nacional o extranjera que se realicen en cualquier tipo de cuenta o contrato que tenga a su nombre el contribuyente en alguna de las entidades financieras o sociedades cooperativas de ahorro y préstamo, salvo los depósitos que una persona tenga en su cuenta individual de ahorro para el retiro hasta por el monto de las aportaciones que se hayan realizado de manera obligatoria conforme a la ley de la materia y las aportaciones voluntarias y complementarias hasta por un monto de 20 salarios mínimos elevados al año, tal como establece la Ley de los Sistemas de Ahorro para el Retiro.
+f) Depósitos bancarios, componentes de ahorro o inversión asociados a seguros de vida que no formen parte de la prima que haya de erogarse para el pago de dicho seguro, o cualquier otro depósito en moneda nacional o extranjera que se realicen en cualquier tipo de cuenta o contrato que tenga a su nombre el contribuyente en alguna de las entidades financieras o sociedades cooperativas de ahorro y préstamo, salvo los depósitos que una persona tenga en su cuenta individual de ahorro para el retiro hasta por el monto de las aportaciones que se hayan realizado de manera obligatoria conforme a la ley de la materia y las aportaciones voluntarias y complementarias hasta por un monto de 20 salarios mínimos elevados al año, tal como establece la Ley de los Sistemas de Ahorro para el Retiro. (Ref. P. O. No. 77, 20-XII-14)
 
-g) Los bienes muebles no comprendidos en las fracciones anteriores.
+g) Los bienes muebles no comprendidos en las fracciones anteriores. (Ref. P. O. No. 77, 20-XII-14)
 
-h) La negociación del contribuyente.
+h) La negociación del contribuyente. (Ref. P. O. No. 77, 20-XII-14) Los contribuyentes, responsables solidarios o terceros, deberán acreditar el valor del bien o los bienes sobre los que se practique el embargo precautorio. (Ref. P. O. No. 77, 20-XII- 14)
 
-Los contribuyentes, responsables solidarios o terceros, deberán acreditar el valor del bien o los bienes sobre los que se practique el embargo precautorio.
+En caso de que los contribuyentes, responsables solidarios o terceros no cuenten con alguno de los bienes a asegurar o, bajo protesta de decir verdad, manifiesten no contar con ellos conforme al orden establecido en esta fracción o, en su caso, no acrediten el valor de los mismos, ello se asentará en el acta circunstanciada referida en el segundo párrafo de la fracción II de este artículo; (Ref. P. O. No. 77, 20-XII-14)
 
-En caso de que los contribuyentes, responsables solidarios o terceros no cuenten con alguno de los bienes a asegurar o, bajo protesta de decir verdad, manifiesten no contar con ellos conforme al orden establecido en esta fracción o, en su caso, no acrediten el valor de los mismos, ello se asentará en el acta circunstanciada referida en el segundo párrafo de la fracción II de este artículo;
+IV. La autoridad fiscal ordenará mediante oficio dirigido a la unidad administrativa competente de la Comisión Nacional Bancaria y de Valores, de la Comisión Nacional de Seguros y Fianzas o de la Comisión Nacional del Sistema de Ahorro para el Retiro, según proceda, o bien a la entidad financiera o sociedad cooperativa de ahorro y préstamo a la que corresponda la cuenta, que procedan a inmovilizar y conservar los bienes señalados en el inciso f) de la fracción III de este artículo, a más tardar al tercer día siguiente a la recepción de la solicitud de embargo precautorio correspondiente formulada por la autoridad fiscal. Para efectos de lo anterior, la inmovilización deberá realizarse dentro de los tres días siguientes a aquél en que les fue notificado el oficio de la autoridad fiscal. (Ref. P. O. No. 77, 20-XII-14)
 
-IV. La autoridad fiscal ordenará mediante oficio dirigido a la unidad administrativa competente de la Comisión Nacional Bancaria y de Valores, de la Comisión Nacional de Seguros y Fianzas o de la Comisión Nacional del Sistema de Ahorro para el Retiro, según proceda, o bien a la entidad financiera o sociedad cooperativa de ahorro y préstamo a la que corresponda la cuenta, que procedan a inmovilizar y conservar los bienes señalados en el inciso f) de la fracción III de este artículo, a más tardar al tercer día siguiente a la recepción de la solicitud de embargo precautorio correspondiente formulada por la autoridad fiscal. Para efectos de lo anterior, la inmovilización deberá realizarse dentro de los tres días siguientes a aquél en que les fue notificado el oficio de la autoridad fiscal.
+Las entidades financieras o sociedades de ahorro y préstamo o de inversiones y valores que hayan ejecutado la inmovilización en una o más cuentas del contribuyente, deberán informar del cumplimiento de dicha medida a la autoridad fiscal que la ordenó a más tardar al tercer día siguiente a la fecha en que se haya ejecutado, señalando los números de las cuentas, así como el importe total que fue inmovilizado. (Ref. P. O. No. 77, 20-XII- 14)
 
-Las entidades financieras o sociedades de ahorro y préstamo o de inversiones y valores que hayan ejecutado la inmovilización en una o más cuentas del contribuyente, deberán informar del cumplimiento de dicha medida a la autoridad fiscal que la ordenó a más tardar al tercer día siguiente a la fecha en que se haya ejecutado, señalando los números de las cuentas, así como el importe total que fue inmovilizado.
+En los casos en que el contribuyente, la entidad financiera, sociedades de ahorro y préstamo o de inversiones y valores, hagan del conocimiento de la autoridad fiscal que la inmovilización se realizó en una o más cuentas del contribuyente por un importe mayor al señalado en el segundo párrafo de este artículo, ésta deberá ordenar dentro de los tres días siguientes a aquél en que hubiere tenido conocimiento de la inmovilización en exceso, que se libere la cantidad correspondiente. Dichas entidades o sociedades cooperativas de ahorro y préstamo o de inversiones y valores, deberán liberar los recursos inmovilizados en exceso, a más tardar a los tres días siguientes a aquél en que surta efectos la notificación del oficio de la autoridad fiscal. (Ref. P. O. No. 77, 20-XII-14)
 
-En los casos en que el contribuyente, la entidad financiera, sociedades de ahorro y préstamo o de inversiones y valores, hagan del conocimiento de la autoridad fiscal que la inmovilización se realizó en una o más cuentas del contribuyente por un importe mayor al señalado en el segundo párrafo de este artículo, ésta deberá ordenar dentro de los tres días siguientes a aquél en que hubiere tenido conocimiento de la inmovilización en exceso, que se libere la cantidad correspondiente. Dichas entidades o sociedades cooperativas de ahorro y préstamo o de inversiones y valores, deberán liberar los recursos inmovilizados en exceso, a más tardar a los tres días siguientes a aquél en que surta efectos la notificación del oficio de la autoridad fiscal.
+En ningún caso procederá embargar precautoriamente los depósitos bancarios, otros depósitos o seguros del contribuyente, por un monto mayor al del crédito fiscal actualizado, junto con sus accesorios legales, ya sea que el embargo se trabe sobre una sola cuenta o en más de una. Lo anterior, siempre y cuando previo al embargo, la autoridad fiscal cuente con información de las cuentas y los saldos que existan en las mismas. (Ref. P. O. No. 77, 20-XII-14)
 
-En ningún caso procederá embargar precautoriamente los depósitos bancarios, otros depósitos o seguros del contribuyente, por un monto mayor al del crédito fiscal actualizado, junto con sus accesorios legales, ya sea que el embargo se trabe sobre una sola cuenta o en más de una. Lo anterior, siempre y cuando previo al embargo, la autoridad fiscal cuente con información de las cuentas y los saldos que existan en las mismas.
+Al acreditarse que ha cesado la conducta que dio origen al embargo precautorio, o bien, cuando exista orden de suspensión que el contribuyente haya obtenido emitida por autoridad competente, la autoridad deberá ordenar que se levante la medida dentro del plazo de tres días. (Ref. P. O. No. 77, 20-XII-14)
 
-Al acreditarse que ha cesado la conducta que dio origen al embargo precautorio, o bien, cuando, exista orden de suspensión que el contribuyente haya obtenido emitida por autoridad competente, la autoridad deberá ordenar que se levante la medida dentro del plazo de tres días.
+La autoridad fiscal deberá ordenar a las entidades financieras, sociedades de ahorro y préstamo o de inversiones y valores, la desinmovilización de los bienes señalados en el inciso f) de la fracción III de este artículo, dentro de los tres días siguientes a aquél en que se acredite que cesó la conducta que dio origen al embargo precautorio o bien, que existe orden de suspensión emitida por autoridad competente. (Ref. P. O. No. 77, 20-XII- 14) Las entidades financieras o sociedades cooperativas de ahorro y préstamo contarán con un plazo de tres días a partir de la recepción de la instrucción respectiva, ya sea a través de la Comisión de que se trate, o bien, de la autoridad fiscal, según sea el caso, para la liberación de los bienes embargados, y (Ref. P. O. No. 77, 20-XII-14)
 
-La autoridad fiscal deberá ordenar a las entidades financieras, sociedades de ahorro y préstamo o de inversiones y valores, la desinmovilización de los bienes señalados en el inciso f) de la fracción III de este artículo, dentro de los tres días siguientes a aquél en que se acredite que cesó la conducta que dio origen al embargo precautorio o bien, que existe orden de suspensión emitida por autoridad competente.
+V. Con excepción de los bienes a que se refiere el inciso f) de la fracción III de este artículo, los bienes embargados precautoriamente podrán, desde el momento en que se notifique el mismo y hasta que se levante, dejarse en posesión del contribuyente, siempre que para estos efectos actúe como depositario en los términos establecidos en el artículo 168, del presente Código, salvo lo indicado en su segundo párrafo. (Ref. P. O. No. 77, 20-XII-14)
 
-Las entidades financieras o sociedades cooperativas de ahorro y préstamo contarán con un plazo de tres días a partir de la recepción de la instrucción respectiva, ya sea a través de la Comisión de que se trate, o bien, de la autoridad fiscal, según sea el caso, para la liberación de los bienes embargados, y
+El contribuyente que actúe como depositario, deberá rendir cuentas mensuales a la
 
-V. Con excepción de los bienes a que se refiere el inciso f) de la fracción III de este artículo, los bienes embargados precautoriamente podrán, desde el momento en que se notifique el mismo y hasta que se levante, dejarse en posesión del contribuyente, siempre que para estos efectos actúe como depositario en los términos establecidos en el artículo 168, del presente Código, salvo lo indicado en su segundo párrafo.
+autoridad fiscal competente respecto de los bienes que se encuentren bajo su custodia. (Ref. P. O. No. 77, 20-XII-14)
 
-El contribuyente que actúe como depositario, deberá rendir cuentas mensuales a la autoridad fiscal competente respecto de los bienes que se encuentren bajo su custodia.
+Salvo tratándose de los bienes a que se refiere el inciso f) de la fracción III de este
 
-Salvo tratándose de los bienes a que se refiere el inciso f) de la fracción III de este artículo, la autoridad fiscal deberá ordenar el levantamiento del embargo precautorio a más tardar al tercer día siguiente a aquél en que se acredite que cesó la conducta que dio origen al embargo precautorio, o bien, que existe orden de suspensión emitida por autoridad competente.
+artículo, la autoridad fiscal deberá ordenar el levantamiento del embargo precautorio a más tardar al tercer día siguiente a aquél en que se acredite que cesó la conducta que dio origen al embargo precautorio, o bien, que existe orden de suspensión emitida por autoridad competente. (Ref. P. O. No. 77, 20-XII-14)
 
-La autoridad requerirá al obligado para que dentro del término de diez días desvirtúe el monto por el que se realizó el embargo. El embargo quedará sin efecto cuando el contribuyente cumpla con el requerimiento.
+La autoridad requerirá al obligado para que dentro del término de diez días desvirtúe el monto por el que se realizó el embargo. El embargo quedará sin efecto cuando el contribuyente cumpla con el requerimiento. (Ref. P. O. No. 77, 20-XII-14)
 
-Una vez practicado el embargo precautorio, el contribuyente afectado podrá ofrecer a la autoridad exactora alguna de las garantías que establece el artículo 137 de este Código, a fin de que el crédito fiscal y sus accesorios queden garantizados y se ordene el levantamiento del embargo trabado sobre los depósitos bancarios, otros depósitos o seguros del contribuyente.
+Una vez practicado el embargo precautorio, el contribuyente afectado podrá ofrecer a la autoridad exactora alguna de las garantías que establece el artículo 137 de este
 
-El embargo precautorio se convertirá en definitivo al momento de la exigibilidad de dicho crédito fiscal y se aplicará el procedimiento administrativo de ejecución, sujetándose a las disposiciones que este Código establece.
+Código, a fin de que el crédito fiscal y sus accesorios queden garantizados y se ordene el levantamiento del embargo trabado sobre los depósitos bancarios, otros depósitos o seguros del contribuyente. (Ref. P. O. No. 77, 20-XII-14)
 
-Son aplicables al embargo precautorio a que se refiere este artículo, las disposiciones establecidas para el embargo y para la intervención en el procedimiento administrativo de ejecución que, conforme a su naturaleza, le sean aplicables y no contravengan a lo dispuesto en este artículo.
+El embargo precautorio se convertirá en definitivo al momento de la exigibilidad de dicho crédito fiscal y se aplicará el procedimiento administrativo de ejecución,
 
-En ningún caso se aplicará el procedimiento administrativo de ejecución para cobrar créditos derivados de productos.
+sujetándose a las disposiciones que este Código establece. (Ref. P. O. No. 77, 20-XII- 14)
+
+Son aplicables al embargo precautorio a que se refiere este artículo, las disposiciones establecidas para el embargo y para la intervención en el procedimiento administrativo de ejecución que, conforme a su naturaleza, le sean aplicables y no contravengan a lo dispuesto en este artículo. (Ref. P. O. No. 77, 20-XII-14)
+
+En ningún caso se aplicará el procedimiento administrativo de ejecución para cobrar
+
+créditos derivados de productos. (Ref. P. O. No. 77, 20-XII-14)
 
 ###### Artículo 162.
 
-*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2022*
-
-Tratándose del cobro persuasivo de los adeudos a favor de la Hacienda Pública del Estado, la Secretaría de Finanzas, podrá auxiliarse de terceros.
+Tratándose del cobro persuasivo de los adeudos a favor de la Hacienda Pública del Estado, la Secretaría de Finanzas, podrá auxiliarse de terceros. (Adición P. O. No. 89, 22-XII-22)
 
 ###### Artículo 163.
 
@@ -2938,9 +2672,7 @@ III. Por la de remate, enajenación fuera de remate o adjudicación al fisco est
 
 IV. Cuando el requerimiento y el embargo a que se refieren las fracciones que anteceden, se lleven a cabo en una misma diligencia, se efectuará un solo cobro por concepto de gastos de ejecución.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2017*
-
-Asimismo, se pagarán por concepto de gastos de ejecución las erogaciones extraordinarias en que se incurra con motivo del procedimiento administrativo de ejecución, las que únicamente comprenderán los gastos de transporte de los bienes embargados, de avalúos, de impresión y publicación de convocatorias y edictos, de investigaciones, de inscripciones, de cancelaciones o de solicitudes de información en el registro público que corresponda, los erogados por la obtención del certificado de liberación de gravámenes, los honorarios de los depositarios y de los peritos, salvo cuando dichos depositarios renuncien expresamente al cobro de tales honorarios, así como los honorarios de las personas que contraten los interventores, los devengados por concepto de escrituración y las contribuciones que origine la transmisión de dominio de los bienes inmuebles que sean adjudicados a favor del Estado y las contribuciones que se paguen por el Estado para liberar de cualquier gravamen a los bienes que sean objeto de remate.
+Asimismo, se pagarán por concepto de gastos de ejecución las erogaciones extraordinarias en que se incurra con motivo del procedimiento administrativo de ejecución, las que únicamente comprenderán los gastos de transporte de los bienes embargados, de avalúos, de impresión y publicación de convocatorias y edictos, de investigaciones, de inscripciones, de cancelaciones o de solicitudes de información en el registro público que corresponda, los erogados por la obtención del certificado de liberación de gravámenes, los honorarios de los depositarios y de los peritos, salvo cuando dichos depositarios renuncien expresamente al cobro de tales honorarios, así como los honorarios de las personas que contraten los interventores, los devengados por concepto de escrituración y las contribuciones que origine la transmisión de dominio de los bienes inmuebles que sean adjudicados a favor del Estado y las contribuciones que se paguen por el Estado para liberar de cualquier gravamen a los bienes que sean objeto de remate. (Ref. P. O. No. 89, 19-XII-17)
 
 En ningún caso los gastos de ejecución por cada una de las diligencias a que se refiere este artículo, excluyendo las erogaciones extraordinarias, y las contribuciones que se paguen por las autoridades fiscales para liberar de cualquier gravamen a los bienes objeto de remate, podrán exceder de la cantidad equivalente a un salario mínimo general de la zona económica elevado al año.
 
@@ -2962,9 +2694,7 @@ III. La vigencia y exigibilidad en cantidad líquida del derecho del crédito cu
 
 ###### Artículo 165.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE DICIEMBRE DE 2023*
-
-Las controversias que surjan entre el fisco estatal y los fiscos municipales relativas al derecho de preferencia para recibir el pago de los créditos fiscales se resolverán por el Tribunal de Justicia Administrativa del Estado tomando en cuenta las garantías constituidas y conforme a las siguientes reglas:
+Las controversias que surjan entre el fisco estatal y los fiscos municipales relativas al derecho de preferencia para recibir el pago de los créditos fiscales se resolverán por el Tribunal de Justicia Administrativa del Estado tomando en cuenta las garantías constituidas y conforme a las siguientes reglas: (Ref. P. O. No. 102, 27-XII-23)
 
 I. La preferencia en el pago corresponderá al primer embargante, si ninguno de los créditos tiene garantía real;
 
@@ -2976,13 +2706,9 @@ III. Si ambos o todos los acreedores públicos poseen derechos reales, la prefer
 
 ###### Artículo 166.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE DICIEMBRE DE 2014*
+Las autoridades fiscales, para hacer efectivo un crédito fiscal exigible y el importe de sus accesorios legales, requerirán de pago al deudor y, en caso de no hacerlo en el acto, procederán como sigue: (Ref. P. O. No. 77, 20-XII-14)
 
-Las autoridades fiscales, para hacer efectivo un crédito fiscal exigible y el importe de sus accesorios legales, requerirán de pago al deudor y, en caso de no hacerlo en el acto, procederán como sigue:
-
-*REFORMADA, P.O. 20 DE DICIEMBRE DE 2014*
-
-I. A embargar bienes suficientes para, en su caso, rematarlos, enajenarlos fuera de subasta o adjudicarlos en favor del fisco, en los términos de ley o a embargar los depósitos o seguros a que se refiere el artículo 170, fracción I del presente Código, a fin de que se realicen las transferencias de fondos para satisfacer el crédito fiscal y sus accesorios legales, y
+I. A embargar bienes suficientes para, en su caso, rematarlos, enajenarlos fuera de subasta o adjudicarlos en favor del fisco, en los términos de ley o a embargar los depósitos o seguros a que se refiere el artículo 170, fracción I del presente Código, a fin de que se realicen las transferencias de fondos para satisfacer el crédito fiscal y sus accesorios legales, y (Ref. P. O. No. 77, 20-XII-14)
 
 II. A embargar negociaciones con todo lo que de hecho y por derecho les corresponda, a fin de obtener mediante la intervención de ellas, los ingresos necesarios que permitan satisfacer el crédito fiscal y los accesorios legales.
 
@@ -3004,17 +2730,13 @@ En el caso de actos de inspección y vigilancia se procederá al aseguramiento d
 
 Los bienes o negociaciones embargadas se dejarán bajo la guarda del o de los depositarios que fueren necesarios; los jefes de las oficinas ejecutoras bajo su responsabilidad nombrarán y removerán libremente a los depositarios, quienes desempeñarán su cargo conforme a las disposiciones legales.
 
-*ADICIONADO, P.O. 19 DE DICIEMBRE DE 2017*
+Cuando se efectúe la remoción del depositario, éste deberá poner a disposición de la autoridad ejecutora los bienes que fueron objeto de la depositaría, pudiendo ésta realizar la sustracción de los bienes para depositarlos en almacenes bajo su resguardo o entregarlos al nuevo depositario. (Adición P. O. No. 89, 19-XII-17)
 
-Cuando se efectúe la remoción del depositario, éste deberá poner a disposición de la autoridad ejecutora los bienes que fueron objeto de la depositaría, pudiendo ésta realizar la sustracción de los bienes para depositarlos en almacenes bajo su resguardo o entregarlos al nuevo depositario.
+La responsabilidad de los depositarios cesará con la entrega de los bienes embargados, a satisfacción de las autoridades fiscales. (Ref. P. O. No. 89, 19-XII-17)
 
-La responsabilidad de los depositarios cesará con la entrega de los bienes embargados, a satisfacción de las autoridades fiscales.
+El ejecutor podrá colocar sellos o marcas oficiales con los que se identifiquen los bienes embargados, lo cual se hará constar en el acta a que se refiere el primer párrafo del artículo 167 de este Código. (Adición P. O. No. 89, 19-XII-17)
 
-*ADICIONADO, P.O. 19 DE DICIEMBRE DE 2017*
-
-El ejecutor podrá colocar sellos o marcas oficiales con los que se identifiquen los bienes embargados, lo cual se hará constar en el acta a que se refiere el primer párrafo del artículo 167 de este Código.
-
-El depositario será designado por el ejecutor cuando no lo hubiere hecho el jefe de la oficina exactora, pudiendo recaer el nombramiento en el ejecutado.
+El depositario será designado por el ejecutor cuando no lo hubiere hecho el jefe de la oficina exactora, pudiendo recaer el nombramiento en el ejecutado. (Ref. P. O. No. 89, 19-XII-17)
 
 ###### Artículo 169.
 
@@ -3030,9 +2752,7 @@ II. Acciones, bonos, cupones vencidos, valores mobiliarios y en general, crédit
 
 III. Bienes muebles no comprendidos en las fracciones anteriores; y
 
-*REFORMADA, P.O. 20 DE DICIEMBRE DE 2014*
-
-IV. Bienes inmuebles. En este caso, el deudor o la persona con quien se entienda la diligencia deberán manifestar, bajo protesta de decir verdad, si dichos bienes reportan cualquier gravamen real, embargo anterior, se encuentran en copropiedad o pertenecen a sociedad conyugal alguna.
+IV. Bienes inmuebles. En este caso, el deudor o la persona con quien se entienda la diligencia deberán manifestar, bajo protesta de decir verdad, si dichos bienes reportan cualquier gravamen real, embargo anterior, se encuentran en copropiedad o pertenecen a sociedad conyugal alguna. (Ref. P. O. No. 77, 20-XII-14)
 
 La persona con quien se entienda la diligencia de embargo podrá designar dos testigos y si no lo hiciere o al terminar la diligencia los testigos designados se negaren a firmar, así lo hará constar el ejecutor en el acta, sin que tales circunstancias afecten la legalidad del embargo.
 
@@ -3052,9 +2772,7 @@ En tanto el crédito fiscal garantizado no quede firme, el contribuyente titular
 
 ###### Artículo 172.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE DICIEMBRE DE 2014*
-
-El ejecutor podrá señalar bienes sin sujetarse al orden establecido en el artículo 170 del presente Código, cuando el deudor o la persona con quien se entienda la diligencia:
+El ejecutor podrá señalar bienes sin sujetarse al orden establecido en el artículo 170 del presente Código, cuando el deudor o la persona con quien se entienda la diligencia: (Ref. P. O. No. 77, 20-XII-14)
 
 I. No señale bienes suficientes a juicio del ejecutor o no haya seguido dicho orden al hacer el señalamiento; y
 
@@ -3066,9 +2784,7 @@ b) Bienes que ya reporten cualquier gravamen real o algún embargo anterior.
 
 c) Bienes de fácil descomposición o deterioro o materias inflamables.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2014*
-
-El ejecutor deberá señalar, invariablemente, bienes que sean de fácil realización o venta. En el caso de bienes inmuebles, el ejecutor solicitará al deudor o a la persona con quien se entienda la diligencia que manifieste bajo protesta de decir verdad si dichos bienes reportan cualquier gravamen real, embargo anterior, se encuentran en copropiedad o pertenecen a sociedad conyugal alguna. Para estos efectos, el deudor o la persona con quien se entienda la diligencia, deberán acreditar fehacientemente dichos hechos dentro de los 15 días siguientes a aquél en que se inició la diligencia correspondiente, haciéndose constar esta situación en el acta que se levante o bien, su negativa.
+El ejecutor deberá señalar, invariablemente, bienes que sean de fácil realización o venta. En el caso de bienes inmuebles, el ejecutor solicitará al deudor o a la persona con quien se entienda la diligencia que manifieste bajo protesta de decir verdad si dichos bienes reportan cualquier gravamen real, embargo anterior, se encuentran en copropiedad o pertenecen a sociedad conyugal alguna. Para estos efectos, el deudor o la persona con quien se entienda la diligencia, deberán acreditar fehacientemente dichos hechos dentro de los 15 días siguientes a aquél en que se inició la diligencia correspondiente, haciéndose constar esta situación en el acta que se levante o bien, su negativa. (Ref. P. O. No. 77, 20-XII-14)
 
 ###### Artículo 173.
 
@@ -3108,35 +2824,33 @@ La resolución dictada tendrá el carácter de provisional y deberá ser sometid
 
 Cuando los bienes señalados para la traba estuvieren ya embargados por otras autoridades no fiscales o sujetos a cédula hipotecaria, se practicará no obstante la diligencia. Dichos bienes se entregarán al depositario por la oficina ejecutora o por el ejecutor y se dará aviso a la autoridad correspondiente para que él o los interesados puedan demostrar su derecho de prelación en el cobro.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2021*
+Si los bienes señalados para la ejecución hubieran sido ya embargados por parte de las autoridades fiscales municipales, se practicará la diligencia, entregándose los bienes al depositario que designe la autoridad estatal. En caso de inconformidad, la controversia será resuelta por el Tribunal Superior de Justicia del Estado. En tanto se resuelve el procedimiento respectivo, no se hará aplicación del producto, salvo que se garantice el interés fiscal a satisfacción de la Secretaría de Finanzas. (Ref.
 
-Si los bienes señalados para la ejecución hubieran sido ya embargados por parte de las autoridades fiscales municipales, se practicará la diligencia, entregándose los bienes al depositario que designe la autoridad estatal. En caso de inconformidad, la controversia será resuelta por el Tribunal Superior de Justicia del Estado. En tanto se resuelve el procedimiento respectivo, no se hará aplicación del producto, salvo que se garantice el interés fiscal a satisfacción de la Secretaría de Finanzas.
+P. O No. 87, 30-IX-21)
 
 ###### Artículo 176.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2021*
+El embargo de créditos será notificado directamente por la autoridad fiscal a los deudores del embargado, y se les requerirá con el objeto de que informen las características de la relación contractual con el contribuyente, apercibidos que de no comparecer en el término de tres días, se les impondrá una multa de 10 a 50 veces la Unidad de Medida y Actualización (UMA); asimismo, se les requerirá para que no efectúen el pago de las cantidades respectivas a éste sino a la autoridad fiscal, apercibidos de doble pago en caso de desobediencia. (Ref. P. O. No. 109, 23-XII- 21)
 
-El embargo de créditos será notificado directamente por la autoridad fiscal a los deudores del embargado, y se les requerirá con el objeto de que informen las características de la relación contractual con el contribuyente, apercibidos que de no comparecer en el término de tres días, se les impondrá una multa de 10 a 50 veces la Unidad de Medida y Actualización (UMA); asimismo, se les requerirá para que no efectúen el pago de las cantidades respectivas a éste sino a la autoridad fiscal, apercibidos de doble pago en caso de desobediencia.
+Si se tratare de títulos a la orden o al portador, el embargo solo podrá practicarse mediante la obtención física de los mismos. (Ref. P. O. No. 109, 23-XII-21)
 
-Si se tratare de títulos a la orden o al portador, el embargo solo podrá practicarse mediante la obtención física de los mismos.
+Si llegare a asegurarse el título mismo del crédito, se nombrará un depositario que lo conserve en guarda, quien tendrá la obligación de hacer todo lo necesario para que no se altere ni menoscabe el derecho que el título represente, y de intentar las acciones y recursos que la ley concede para hacer efectivo el crédito. (Ref. P. O. No. 109, 23-XII-21)
 
-Si llegare a asegurarse el título mismo del crédito, se nombrará un depositario que lo conserve en guarda, quien tendrá la obligación de hacer todo lo necesario para que no se altere ni menoscabe el derecho que el título represente, y de intentar las acciones y recursos que la ley concede para hacer efectivo el crédito.
+Una vez realizado el pago del crédito, por parte del deudor al embargado, la autoridad requerirá a éste para que, dentro de un plazo de tres días, entregue el comprobante fiscal por el concepto que haya sido motivo del pago realizado, apercibido de que, si no lo hace, la autoridad ejecutora emitirá el documento correspondiente en su rebeldía. (Ref. P. O. No. 109, 23-XII-21)
 
-Una vez realizado el pago del crédito, por parte del deudor al embargado, la autoridad requerirá a éste para que, dentro del lazo de tres días, entregue el comprobante fiscal por el concepto que haya sido motivo del pago realizado, apercibido de que, si no lo hace, la autoridad ejecutora emitirá el documento correspondiente en su rebeldía.
+Si en cumplimiento de lo dispuesto en el primer párrafo de este artículo, se paga un crédito cuya cancelación deba anotarse en el registro público que corresponda, la oficina ejecutora requerirá al titular de los créditos embargados para que, dentro de los cinco días siguientes al día en que surta efectos la notificación, firme la escritura de pago y cancelación o el documento en que deba constar el finiquito. (Ref. P. O. No. 109, 23-XII-21)
 
-Si en cumplimiento de lo dispuesto en el primer párrafo de este artículo, se paga un crédito cuya cancelación deba anotarse en el registro público que corresponda, la oficina ejecutora requerirá al titular de los créditos embargados para que, dentro de los cinco días siguientes al día en que surta efectos la notificación, firme la escritura de pago y cancelación o el documento en que deba constar el finiquito.
+En caso de abstención del titular de los créditos embargados, transcurrido el plazo indicado, el jefe de la oficina ejecutora firmará la escritura o documentos relativos en rebeldía de aquél y lo hará del conocimiento del registro público que corresponda, para los efectos procedentes. (Ref. P. O. No. 109, 23-XII-21)
 
-En caso de abstención del titular de los créditos embargados, transcurrido el plazo indicado, el jefe de la oficina ejecutora firmará la escritura o documento relativos en rebeldía de aquél y lo hará del conocimiento del registro público que corresponda, para los efectos procedentes.
+El incumplimiento en que incurra el deudor del embargado a lo indicado en el primer párrafo de este artículo, dentro del plazo que para tal efecto le haga del conocimiento la autoridad fiscal, hará exigible el monto respectivo a través del procedimiento administrativo de ejecución. (Ref. P. O. No. 109, 23-
 
-El incumplimiento en que incurra el deudor del embargado a lo indicado en el primer párrafo de este artículo, dentro del plazo que para tal efecto le haga del conocimiento la autoridad fiscal, hará exigible el monto respectivo a través del procedimiento administrativo de ejecución.
+XII-21)
 
 ###### Artículo 177.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE DICIEMBRE DE 2014*
+El dinero, metales preciosos, alhajas y valores mobiliarios embargados, se entregarán por el depositario a la oficina ejecutora, previo inventario, dentro de un plazo que no excederá de veinticuatro horas a partir de la fecha de embargo. Tratándose de los demás bienes, el plazo será de cinco días contados a partir de aquél en que fue hecho el requerimiento para tal efecto. (Ref. P.
 
-El dinero, metales preciosos, alhajas y valores mobiliarios embargados, se entregarán por el depositario a la oficina ejecutora, previo inventario, dentro de un plazo que no excederá de veinticuatro horas a partir de la fecha de embargo. Tratándose de los demás bienes, el plazo será de cinco días contados a partir de aquél en que fue hecho el requerimiento para tal efecto.
-
-Las sumas de dinero objeto del embargo, así como la cantidad que señale el propio ejecutado, la cual nunca podrá ser menor del 25% del importe de los frutos y productos de los bienes embargados, se aplicarán a cubrir el crédito fiscal al recibirse en la caja de la oficina ejecutora.
+O. No. 77, 20-XII-14) Las sumas de dinero objeto del embargo, así como la cantidad que señale el propio ejecutado, la cual nunca podrá ser menor del 25% del importe de los frutos y productos de los bienes embargados, se aplicarán a cubrir el crédito fiscal al recibirse en la caja de la oficina ejecutora.
 
 ###### Artículo 178.
 
@@ -3198,9 +2912,7 @@ La intervención se levantará cuando el crédito fiscal se hubiere satisfecho o
 
 ###### Artículo 187.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2014*
-
-Las autoridades fiscales podrán proceder a la enajenación de la negociación intervenida o a la enajenación de los bienes o derechos que componen la misma de forma separada, cuando lo recaudado en tres meses no alcance a cubrir por lo menos el 24% del crédito fiscal, salvo que se trate de negociaciones que obtengan sus ingresos en un determinado período del año, en cuyo caso el por ciento será el que corresponda al número de meses transcurridos a razón del 8% mensual y siempre que lo recaudado no alcance para cubrir el por ciento del crédito que resulte.
+Las autoridades fiscales podrán proceder a la enajenación de la negociación intervenida o a la enajenación de los bienes o derechos que componen la misma de forma separada, cuando lo recaudado en tres meses no alcance a cubrir por lo menos el 24% del crédito fiscal, salvo que se trate de negociaciones que obtengan sus ingresos en un determinado período del año, en cuyo caso el por ciento será el que corresponda al número de meses transcurridos a razón del 8% mensual y siempre que lo recaudado no alcance para cubrir el por ciento del crédito que resulte. (Ref. P. O. No. 77, 20-XII-14)
 
 ##### Sección Cuarta · Del Remate
 
@@ -3226,31 +2938,21 @@ La autoridad podrá designar otro lugar para la venta y ordenar que los bienes e
 
 La base para la enajenación de los bienes inmuebles embargados será el de avalúo, en caso de negociaciones lo será el avalúo pericial conforme lo señalado en este Código y en los demás casos, la que fijen de común acuerdo la autoridad y el embargado en un plazo de seis días computados a partir de la fecha en que se hubiera practicado el embargo. A falta de acuerdo, la autoridad practicará avalúo pericial notificando el resultado de la valuación.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2025*
-
-En todos los casos, la autoridad notificará personalmente o por medio del buzón tributario el avalúo practicado, en caso de tener habilitado el citado buzón en términos del artículo 55 BIS del presente Código.
+En todos los casos, la autoridad notificará personalmente o por medio del buzón tributario el avalúo practicado, en caso de tener habilitado el citado buzón en términos del artículo 55 BIS del presente Código. (Adición P.O. No. 101, 23-XII-25)
 
 El embargado o terceros acreedores que no estén conformes con la valuación hecha, podrán hacer valer el recurso de revocación a que se refiere el artículo 145 de este Código, dentro de los diez días siguientes a aquél en que surta sus efectos la notificación a que se refiere el párrafo anterior, debiendo designar en el mismo, como perito valuador de su parte a cualquiera de los valuadores señalados en este ordenamiento o a una empresa o institución dedicada a la compraventa y subasta de bienes, y la autoridad exactora lo nombrará en un plazo de cinco días.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2017*
-
-En los casos a que se refieren los párrafos que anteceden, los peritos valuadores deberán rendir su dictamen en un plazo de cinco días, si se trata de bienes muebles, quince días si son inmuebles y veinte días cuando sean negociaciones, contados a partir de la fecha de su aceptación del cargo.
+En los casos a que se refieren los párrafos que anteceden, los peritos valuadores deberán rendir su dictamen en un plazo de cinco días, si se trata de bienes muebles, quince días si son inmuebles y veinte días cuando sean negociaciones, contados a partir de la fecha de su aceptación del cargo. (Ref. P. O. No. 89, 19-XII-17)
 
 Cuando el embargado o terceros acreedores no interpongan el recurso dentro del plazo legal o habiéndolo hecho no designen perito valuador o habiéndose nombrado este por dichas personas, no se presente el dictamen dentro de los plazos a que se refiere el párrafo que antecede, se tendrá por aceptado el avalúo hecho por la autoridad.
 
 Cuando del dictamen rendido por el perito valuador del embargado o terceros acreedores resulte un valor superior en un 10 por ciento al determinado conforme al primer párrafo de este artículo, la autoridad exactora designará dentro del término de seis días, un perito tercero valuador o empresa o institución dedicada a la compraventa y subasta de bienes. El avalúo que se fije será la base para la enajenación de los bienes.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2017*
-
-Los avalúos que se practiquen para efectos fiscales tendrán vigencia de un año, contados a partir de la fecha en que queden firmes y deberán practicarse por las autoridades fiscales, por las instituciones de crédito, por corredores públicos o personas que cuenten con cédula profesional de valuadores expedida por la Secretaría de Educación Pública.
-
-En aquellos casos en que después de realizado el avalúo se lleven a cabo construcciones, instalaciones o mejoras permanentes al bien de que se trate, los valores consignados en dicho avalúo quedarán sin efecto, aun cuando no haya transcurrido el plazo señalado en el párrafo que antecede.
+Los avalúos que se practiquen para efectos fiscales tendrán vigencia de un año, contados a partir de la fecha en que queden firmes y deberán practicarse por las autoridades fiscales, por las instituciones de crédito, por corredores públicos o personas que cuenten con cédula profesional de valuadores expedida por la Secretaría de Educación Pública. (Ref. P. O. No. 89, 19-XII-17) En aquellos casos en que después de realizado el avalúo se lleven a cabo construcciones, instalaciones o mejoras permanentes al bien de que se trate, los valores consignados en dicho avalúo quedarán sin efecto, aun cuando no haya transcurrido el plazo señalado en el párrafo que antecede.
 
 ###### Artículo 191.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 19 DE DICIEMBRE DE 2017*
-
-El remate deberá ser convocado al día siguiente de haber quedado firme el avalúo, para que tenga verificativo dentro de los veinte días siguientes. La publicación de la convocatoria se hará cuando menos diez días antes del inicio del periodo señalado para el remate y la misma se mantendrá en los lugares o medios en que se haya fijado o dado a conocer hasta la conclusión del remate.
+El remate deberá ser convocado al día siguiente de haber quedado firme el avalúo, para que tenga verificativo dentro de los veinte días siguientes. La publicación de la convocatoria se hará cuando menos diez días antes del inicio del periodo señalado para el remate y la misma se mantendrá en los lugares o medios en que se haya fijado o dado a conocer hasta la conclusión del remate. (Ref. P. O. No. 89, 19-XII-17)
 
 La convocatoria se fijará en sitio visible y usual de la oficina ejecutora y en los lugares públicos que se juzguen convenientes, y se publicará en la página electrónica de las autoridades fiscales.
 
@@ -3258,9 +2960,9 @@ En la convocatoria se darán a conocer los bienes objeto del remate, el valor qu
 
 ###### Artículo 192.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2025*
+Los acreedores que aparezcan en el certificado de gravámenes correspondiente a los últimos diez años, el cual deberá obtenerse oportunamente, serán notificados personalmente o por medio del buzón tributario, en caso de tener habilitado éste, respecto del periodo de remate señalado en la convocatoria y, en caso de no ser factible hacerlo por alguna de las causas a que se refiere la fracción II, incisos b) y c) del artículo 132 de este Código, se tendrán como notificados de la fecha en que se efectuará el remate, en aquella en que la convocatoria se haya fijado en sitio visible en la oficina ejecutora, siempre que en dicha convocatoria se exprese el nombre de los acreedores. (Ref.
 
-Los acreedores que aparezcan en el certificado de gravámenes correspondiente a los últimos diez años, el cual deberá obtenerse oportunamente, serán notificados personalmente o por medio del buzón tributario, en caso de tener habilitado éste, respecto del periodo de remate señalado en la convocatoria y, en caso de no ser factible hacerlo por alguna de las causas a que se refiere la fracción II, incisos b) y c) del artículo 132 de este Código, se tendrán como notificados de la fecha en que se efectuará el remate, en aquella en que la convocatoria se haya fijado en sitio visible en la oficina ejecutora, siempre que en dicha convocatoria se exprese el nombre de los acreedores.
+P. O. No. 101, 23-XII-25)
 
 ###### Artículo 193.
 
@@ -3278,9 +2980,9 @@ La autoridad exactora podrá enajenar a plazo los bienes embargados en los casos
 
 ###### Artículo 196.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2021*
+Al escrito en que se haga la postura se acompañará necesariamente un certificado de depósito por el diez por ciento, cuando menos, del valor fijado a los bienes en la convocatoria expedido por la Secretaría de Finanzas, en las poblaciones donde no haya alguna de esas dependencias, el depósito se hará de contado en la propia oficina ejecutora. (Ref. P. O No. 87, 30-
 
-Al escrito en que se haga la postura se acompañará necesariamente un certificado de depósito por el diez por ciento, cuando menos, del valor fijado a los bienes en la convocatoria expedido por la Secretaría de Finanzas, en las poblaciones donde no haya alguna de esas dependencias, el depósito se hará de contado en la propia oficina ejecutora.
+IX-21)
 
 El importe de los depósitos que se constituyan, de acuerdo con lo que establece el presente artículo, servirá de garantía para el cumplimiento de las obligaciones que contraigan los postores por las adjudicaciones que se les hagan de los bienes rematados. Inmediatamente después de fincado el remate, previa orden de la autoridad ejecutora, se devolverán los certificados de depósito a los postores o las cantidades depositadas en la propia oficina, excepto el que corresponda al admitido, cuyo valor continuará como garantía del cumplimiento de su obligación y, en su caso, como parte del precio de venta.
 
@@ -3304,13 +3006,11 @@ Cuando existan varios postores que hayan ofrecido una suma igual y dicha suma se
 
 ###### Artículo 199.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2017*
+Cuando el postor en cuyo favor se hubiera fincado un remate no cumpla con las obligaciones contraídas y las que este Código señala, perderá el importe del depósito que hubiere constituido y la autoridad ejecutora lo aplicará de inmediato en favor del fisco estatal. (Ref. P. O. No. 89, 19-XII-17)
 
-Cuando el postor en cuyo favor se hubiera fincado un remate no cumpla con las obligaciones contraídas y las que este Código señala, perderá el importe del depósito que hubiere constituido y la autoridad ejecutora lo aplicará de inmediato en favor del fisco estatal.
+La autoridad podrá adjudicar el bien al postor que haya presentado la segunda postura de compra más alta y así sucesivamente, siempre que dicha postura sea mayor o igual al precio base de enajenación fijado. Al segundo o siguientes postores les serán aplicables los mismos plazos para el cumplimiento de las obligaciones del postor ganador. (Ref. P. O. No. 89, 19-XII-17)
 
-La autoridad podrá adjudicar el bien al postor que haya presentado la segunda postura de compra más alta y así sucesivamente, siempre que dicha postura sea mayor o igual al precio base de enajenación fijado. Al segundo o siguientes postores les serán aplicables los mismos plazos para el cumplimiento de las obligaciones del postor ganador.
-
-En caso de incumplimiento de los postores, se iniciará nuevamente la almoneda en la forma y plazos que señalan los artículos respectivos.
+En caso de incumplimiento de los postores, se iniciará nuevamente la almoneda en la forma y plazos que señalan los artículos respectivos. (Ref. P. O. No. 89, 19-XII-17)
 
 ###### Artículo 200.
 
@@ -3358,7 +3058,7 @@ II. A falta de pujas; y
 
 III. En caso de postura o pujas iguales.
 
-Cuando no hubiere postores o no se hubieren presentados (sic) posturas legales, la autoridad se adjudicará el bien. En estos casos el valor de adjudicación será el sesenta por ciento del valor de avalúo.
+Cuando no hubiere postores o no se hubieren presentados posturas legales, la autoridad se adjudicará el bien. En estos casos el valor de adjudicación será el sesenta por ciento del valor de avalúo.
 
 ###### Artículo 207.
 
@@ -3388,11 +3088,11 @@ I. El embargado proponga comprador antes del día en que se finque el remate, se
 
 II. Se trate de bienes de fácil descomposición o deterioro o de materiales inflamables, siempre que en la localidad no se puedan guardar o depositar en lugares apropiados para su conservación; y
 
-III. (DEROGADA, P.O. 19 DE DICIEMBRE DE 2017)
+III. Derogada. (P. O. No. 89, 19-XII-17)
 
 ###### Artículo 209.
 
-(DEROGADO, P.O. 19 DE DICIEMBRE DE 2017)
+Derogado. (P. O. No. 89, 19-XII-17)
 
 ###### Artículo 210.
 
@@ -3426,13 +3126,9 @@ IV. Se trate de bienes que por cualquier circunstancia se encuentren en depósit
 
 Se entenderá que los bienes se encuentran a disposición del interesado, a partir del día siguiente a aquél en que se le notifique la resolución correspondiente.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2025*
+Cuando los bienes hubieran causado abandono, las autoridades fiscales notificarán por cualquiera de las formas de notificación señaladas en el artículo 132 de este Código, que ha transcurrido el plazo de abandono y que, como consecuencia, pasan a propiedad del fisco estatal. En los casos en que no se hubiera señalado domicilio o el señalado no corresponda a la persona, la notificación se efectuará a través del buzón tributario o por estrados. (Ref. P. O. No. 101, 23-XII-25)
 
-Cuando los bienes hubieran causado abandono, las autoridades fiscales notificarán por cualquiera de las formas de notificación señaladas en el artículo 132 de este Código, que ha transcurrido el plazo de abandono y que, como consecuencia, pasan a propiedad del fisco estatal. En los casos en que no se hubiera señalado domicilio o el señalado no corresponda a la persona, la notificación se efectuará a través del buzón tributario o por estrados.
-
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2021*
-
-Los bienes que pasen a propiedad del fisco estatal conforme a este artículo se transferirán a la Oficialía Mayor del Poder Ejecutivo del Estado de Querétaro.
+Los bienes que pasen a propiedad del fisco estatal conforme a este artículo se transferirán a la Oficialía Mayor del Poder Ejecutivo del Estado de Querétaro. (Ref. P. O. No. 109, 23-XII-21)
 
 ###### Artículo 214.
 
@@ -3446,95 +3142,115 @@ II. Por consulta entre autoridades, si de dicha consulta depende la entrega de l
 
 ## TRANSITORIOS
 
-**Artículo Primero.**
+Artículo Primero. El presente Código entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial de Gobierno del Estado “La Sombra de Arteaga”.
 
-El presente Código entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial de (sic) Gobierno del Estado “La Sombra de Arteaga”.
+Artículo Segundo. Se abroga el Código Fiscal del Estado de Querétaro, publicado en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”, en fecha 13 de diciembre de 2008.
 
-**Artículo Segundo.**
+Artículo Tercero. Se derogan todas aquellas disposiciones de igual o menor jerarquía que se opongan a la presente Ley.
 
-Se abroga el Código Fiscal del Estado de Querétaro, publicado en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”, en fecha 13 de diciembre de 2008.
+Artículo Cuarto. Los asuntos que a la entrada en vigor de la presente Ley se encuentren en trámite, continuarán tramitándose hasta su resolución final conforme a las disposiciones aplicables vigentes a su inicio.
 
-**Artículo Tercero.**
-
-Se derogan todas aquellas disposiciones de igual o menor jerarquía que se opongan a la presente Ley.
-
-**Artículo Cuarto.**
-
-Los asuntos que a la entrada en vigor de la presente Ley se encuentren en trámite, continuarán tramitándose hasta su resolución final conforme a las disposiciones aplicables vigentes a su inicio.
-
-**Artículo Quinto.**
-
-Las referencias que en otras disposiciones se realicen respecto de los artículos correspondientes el (sic) Código que se abroga, se entenderán hechas a aquellos preceptos de esta Ley correlativos a los mismos.
+Artículo Quinto. Las referencias que en otras disposiciones se realicen respecto de los artículos correspondientes el Código que se abroga, se entenderán hechas a aquellos preceptos de esta Ley correlativos a los mismos.
 
 LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO DE QUERÉTARO Y MANDARÁ SE IMPRIMA, PUBLIQUE Y OBSERVE.
 
 DADO EN EL SALÓN DE SESIONES “CONSTITUYENTES DE 1916-1917” RECINTO OFICIAL DEL PODER LEGISLATIVO, A LOS DIECIOCHO DÍAS DEL MES DE JULIO DEL AÑO DOS MIL CATORCE.
 
-A T E N T A M E N T E
+ATENTAMENTE QUINCUAGÉSIMA SÉPTIMA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
 
-QUINCUAGÉSIMA SÉPTIMA LEGISLATURA DEL ESTADO DE QUERÉTARO
+DIP. BRAULIO MARIO GUERRA URBIOLA PRESIDENTE Rúbrica
 
-MESA DIRECTIVA
-
-DIP. BRAULIO MARIO GUERRA URBIOLA
-
-PRESIDENTE
-
-Rúbrica
-
-DIP. ALEJANDRO BOCANEGRA MONTES
-
-PRIMER SECRETARIO
-
-Rúbrica
+DIP. ALEJANDRO BOCANEGRA MONTES PRIMER SECRETARIO Rúbrica
 
 Lic. José Eduardo Calzada Rovirosa, Gobernador Constitucional del Estado de Querétaro, en ejercicio de lo dispuesto por los artículos 22 fracción I, 23 de la Constitución Política del Estado de Querétaro y 8 de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro; expido y promulgo el presente Código Fiscal del Estado de Querétaro.
 
 Dado en el Palacio de la Corregidora, sede del Poder Ejecutivo del Estado, en la ciudad de Santiago de Querétaro, Qro., el día dieciocho del mes de julio del año dos mil catorce, para su debida publicación y observancia.
 
-Lic. José Eduardo Calzada Rovirosa
+Lic. José Eduardo Calzada Rovirosa Gobernador Constitucional del Estado de Querétaro Rúbrica
 
-Gobernador Constitucional del Estado de Querétaro
+Lic. Jorge López Portillo Tostado Secretario de Gobierno Rúbrica
 
-Rúbrica
+Germán Giordano Bonilla Secretario de Planeación y Finanzas Rúbrica
 
-Lic. Jorge López Portillo Tostado
+CÓDIGO FISCAL DEL ESTADO DE QUERÉTARO: PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO “LA SOMBRA DE ARTEAGA”, EL 21 DE JULIO DE 2014 (P. O. No. 41)
 
-Secretario de Gobierno
+REFORMA, ADICIONA Y DEROGA
 
-Rúbrica
+• Ley que expide la Ley para el Manejo de los Recursos Públicos del Estado de Querétaro y reforma, adiciona y deroga diversos artículos de la Ley de Acceso a la Información Gubernamental del Estado de Querétaro, del Código Fiscal del Estado de Querétaro y del Código Penal para el Estado de Querétaro: publicada el 20 de diciembre de 2014 (P. O. No. 77)
 
-Germán Giordano Bonilla
+• Ley que reforma, adiciona y deroga diversos artículos de la Ley de Hacienda del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétaro y de la Ley para el Manejo de los Recursos Públicos del Estado de Querétaro: publicada el 20 de diciembre de 2014 (P. O. No. 77)
 
-Secretario de Planeación y Finanzas
+• Ley que reforma, adiciona y deroga diversas disposiciones de la Ley para el Manejo de los Recursos Públicos del Estado de Querétaro, de la Ley de Hacienda del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley del Factor de Cálculo del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de Adquisiciones, Enajenaciones, Arrendamientos y Contratación de Servicios del Estado de Querétaro, de la Ley de Obra Pública del Estado de Querétaro, de la Ley de la Administración Pública Paraestatal del Estado de Querétaro, de la Ley de Mejora Regulatoria del Estado de Querétaro, del Código Urbano del Estado de Querétaro y de la Ley de los Trabajadores del Estado de Querétaro: publicada el 16 de diciembre de 2016 (P. O. No. 69)
 
-Rúbrica
+• Ley que reforma las fracciones XVII y XVIII, y adiciona las fracciones XIX y XX al artículo cuarto transitorio de la Ley que reforma, adiciona y deroga diversas disposiciones de la Ley para el Manejo de los Recursos Públicos del Estado de Querétaro, de la Ley de Hacienda del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley del Factor de Cálculo del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de Adquisiciones, Enajenaciones, Arrendamientos y Contratación de Servicios del Estado de Querétaro, de la Ley de Obra Pública del Estado de Querétaro, de la Ley de la Administración Pública Paraestatal del Estado de Querétaro, de la Ley de Mejora Regulatoria del Estado de Querétaro, del Código Urbano del Estado de Querétaro y de la Ley de los Trabajadores del Estado de Querétaro: publicada el 1 de septiembre de 2017 (P. O. No. 61)
 
-N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.
+• Ley que reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley de Obra Pública del Estado de Querétaro, de la Ley de Adquisiciones, Enajenaciones, Arrendamientos y Contratación de Servicios del Estado de Querétaro, de la Ley de Deuda Pública del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de la Administración Pública Paraestatal del Estado de Querétaro y de la Ley para el Desarrollo de los Jóvenes del Estado de Querétaro: publicada el 19 de diciembre de 2017 (P. O. No. 89)
 
-P.O. 20 DE DICIEMBRE DE 2014.
+• Ley que expide la Ley que crea el Instituto de la Función Registral del Estado de Querétaro y
 
-LEY POR LA QUE SE REFORMAN LOS ARTÍCULOS 22; 38; 44, PRIMER Y QUINTO PÁRRAFOS; 46; 52; 55; 88; 93, PRIMER PÁRRAFO, FRACCIÓN I, PRIMER PÁRRAFO Y FRACCIONES II Y III, INCISO A), SEGUNDO Y ULTIMO PÁRRAFOS; 96, FRACCIÓN X; 104; 105; 135, PRIMER PÁRRAFO; 137, PRIMER Y CUARTO PÁRRAFOS; 143; 161; 166, PRIMER PÁRRAFO Y FRACCIÓN I; 170, FRACCIÓN IV; 172, PRIMERO Y SEGUNDO PÁRRAFOS; 177, PRIMER PÁRRAFO Y 187; SE ADICIONAN LOS ARTÍCULOS 11, CON UN NUEVO SEGUNDO PÁRRAFO, RECORRIÉNDOSE EN SU ORDEN LOS ACTUALES PÁRRAFOS SEGUNDO Y TERCERO, PASANDO A SER TERCERO Y CUARTO, RESPECTIVAMENTE; 40, QUINTO PÁRRAFO; 44, OCTAVO PÁRRAFO; 52-BIS; 56-BIS; 63-BIS; 93 CON UN NUEVO SEGUNDO PÁRRAFO Y SE RECORREN EN SU ORDEN LOS PÁRRAFOS SIGUIENTES; 126, SEGUNDO PÁRRAFO Y 137, NOVENO PÁRRAFO, Y SE DEROGAN LOS ARTÍCULOS 42, CUARTO PÁRRAFO; 44, CUARTO PÁRRAFO Y 48, TODOS ELLOS DEL CÓDIGO FISCAL DEL ESTADO DE QUERÉTARO.
+reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley del Notariado del Estado de Querétaro, del la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de Hacienda de los Municipios del Estado de Querétaro, de la Ley de Archivos del Estado de Querétaro, del Código Civil del Estado de Querétaro, del Código Urbano del Estado de Querétaro y de la Ley que reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley de Obra Pública del Estado de Querétaro, de la Ley de Adquisiciones, Enajenaciones, Arrendamientos y Contratación de Servicios del Estado de Querétaro, de la Ley de Deuda Pública del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de Administración Pública Paraestatal del Estado de Querétaro y de la Ley para el Desarrollo de los Jóvenes del Estado de Querétaro: publicada el 3 de octubre de 2018 (P. O. No. 87)
 
-**Artículo Primero.**
+• Ley que reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de Planeación del Estado de Querétaro, de la Ley que crea el Instituto de la Función Registral del Estado de Querétaro y de la Ley que expide la Ley que crea el Instituto de la Función Registral del Estado de Querétaro y reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley del
 
-La presente Ley entrará en vigor el 1° de enero de 2015.
+Notariado del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de Hacienda de los Municipios del Estado de Querétaro, de la Ley de Archivos del Estado de Querétaro, del Código Civil del Estado de Querétaro, del Código Urbano del Estado de Querétaro y de la Ley que reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley de Obra Pública del Estado de Querétaro, de la Ley de Adquisiciones, Enajenaciones, Arrendamientos y Contratación de Servicios del Estado de Querétaro, de la Ley de Deuda Pública del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de la Administración Pública Paraestatal del Estado de Querétaro y de la Ley para el Desarrollo de los Jóvenes del Estado de Querétaro: publicada el 19 de diciembre de 2018 (P. O. No. 110)
 
-**Artículo Segundo.**
+• Ley que reforma los artículos cuarto y quinto de la Ley que reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de Planeación del Estado de Querétaro, de la Ley que crea el Instituto de la Función Registral del Estado de Querétaro y de la Ley que expide la Ley que crea el Instituto de la Función Registral del Estado de Querétaro y reforma,
 
-Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
+adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley del Notariado del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de Hacienda de los Municipios del Estado de Querétaro, de la Ley de Archivos del Estado de Querétaro, del Código Civil del Estado de Querétaro, del Código Urbano del Estado de Querétaro y de la Ley que reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley de Obra Pública del Estado de Querétaro, de la Ley de Adquisiciones, Enajenaciones, Arrendamientos y Contratación de Servicios del Estado de Querétaro, de la Ley de Deuda Pública del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de la Administración Pública Paraestatal del Estado de Querétaro y de la Ley para el Desarrollo de los Jóvenes del Estado de Querétaro, publicada en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”, de fecha 19 de diciembre de 2018: publicada el 30 de junio de 2019 (P. O. No. 51)
 
-**Artículo Tercero.**
+• Ley que reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de Planeación del Estado de Querétaro, de la Ley para el Manejo de los Recursos Públicos del Estado de Querétaro, de la Ley de Adquisiciones, Enajenaciones, Arrendamientos y Contratación de Servicios del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley Orgánica Municipal del Estado de Querétaro, de la Ley de Cambio Climático para el Estado de Querétaro, y deroga diversas disposiciones de la Ley que expide la Ley que crea el Instituto de la Función Registral del Estado de Querétaro y reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley del Notariado del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de Hacienda de los Municipios del Estado de Querétaro, de la Ley de Archivos del Estado de Querétaro, del Código Civil del Estado de Querétaro, del Código Urbano del Estado de Querétaro y de la Ley que reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley de Obra Pública del Estado de Querétaro, de la Ley de Adquisiciones, Enajenaciones, Arrendamientos y Contratación de Servicios del Estado de Querétaro, de la Ley de Deuda Pública del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de Administración Pública Paraestatal del Estado de Querétaro y de la Ley para el Desarrollo de los Jóvenes del Estado de Querétaro, publicada en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga” del 03 de octubre de 2018 y reformada mediante decretos publicados en el mismo órgano de difusión oficial en fechas 19 de diciembre de 2018 y 30 de junio de 2019: publicada el 22 de diciembre de 2019 (P. O. No. 91)
 
-Las cuotas, tasas o tarifas de las contribuciones previstas en otros ordenamientos de carácter estatal, distintos de la Ley de Hacienda del Estado de Querétaro, se incrementarán en un veinticinco por ciento.
+• Ley que reforma, adiciona y deroga diversas disposiciones de la administración pública del Estado de Querétaro: publicada el 30 de septiembre de 2021 (P. O. No. 87)
+
+• Oficio SSP/235/21/LX, suscrito por la Presidenta de la Mesa Directiva de la LX Legislatura del Estado de Querétaro, mediante el cual se emite la fe de erratas a la Ley que reforma, adiciona y deroga diversas disposiciones de la administración pública del Estado de Querétaro: oficio publicado el 8 de octubre de 2021 (P. O. No. 91)
+
+• Ley que reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley para el Manejo de los Recursos Públicos del Estado de Querétaro, de la Ley de Adquisiciones, Enajenaciones, Arrendamientos y Contratación de Servicios del Estado de Querétaro, de la Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétaro, de la Ley de Catastro para el Estado de Querétaro y de la Ley de Obra Pública del Estado de Querétaro: publicada el 23 de diciembre de 2021 (P. O. No. 109)
+
+• Oficio SSP/283/22/LX, suscrito por la Presidenta de la Mesa Directiva de la LX Legislatura del Estado de Querétaro, mediante el cual se emite la fe de erratas a la Ley que reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley para el Manejo de los Recursos Públicos del Estado de Querétaro, de la Ley de Adquisiciones, Enajenaciones, Arrendamientos y Contratación de Servicios del Estado de Querétaro, de la Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétaro, de la Ley de Catastro para el Estado de Querétaro y de la Ley de Obra Pública del Estado de Querétaro: oficio publicado el 7 de enero de 2022 (P. O. No. 1)
+
+• Ley que reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de la Administración Pública Paraestatal del Estado de Querétaro, de la Ley de Hacienda de los Municipios del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley de Procedimientos Administrativos del Estado de Querétaro, de la Ley de Adquisiciones, Enajenaciones, Arrendamientos y Contratación de Servicios del Estado de Querétaro y de la Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétaro: publicada el 22 de diciembre de 2022 (P. O. No. 89)
+
+• Ley que adiciona un párrafo al artículo 38 Bis de la Ley de Educación del Estado de Querétaro y reforma diversas disposiciones en materia de tecnologías de la información: publicada el 27 de enero de 2023 (P. O. No. 5)
+
+• Oficio SSP/876/23/LX, suscrito por la Presidenta de la Mesa Directiva de la LX Legislatura del Estado de Querétaro, mediante el cual se emite la fe de erratas a la Ley que reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de la Administración Pública Paraestatal del Estado de Querétaro, de la Ley de Hacienda de los Municipios del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley de Procedimientos Administrativos del Estado de Querétaro, de la Ley de Adquisiciones, Enajenaciones, Arrendamientos y Contratación de Servicios del Estado de Querétaro y de la Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétaro: oficio publicado el 31 de marzo de 2023 (P. O. No. 21)
+
+• Ley que reforma, adiciona y deroga diversas disposiciones legislativas en materia fiscal y administrativa a partir del ejercicio fiscal 2024: publicada el 27 de diciembre de 2023 (P. O. No. 102)
+
+• Ley que reforma y adiciona diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley de Adquisiciones, Enajenaciones, Arrendamientos y Contratación de Servicios del Estado de Querétaro y de la Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétaro: publicada el 23 de diciembre de 2024 (P.O. No. 120)
+
+• Ley que reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, del Código Fiscal del Estado de Querétaro y de la Ley de Firma Electrónica Avanzada para el Estado de Querétaro: publicada el 23 de diciembre de 2025 (P.O. No.101)
+
+TRANSITORIOS 20 de diciembre de 2014 (P. O. No. 77)
+
+Artículo Primero. La presente Ley entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
+
+Artículo Segundo. Las disposiciones contenidas en el primer párrafo del artículo 36 de la Ley para el Manejo de los Recursos Públicos del Estado de Querétaro, comenzarán a regir el 1º de enero de 2015, por lo que resultará aplicables al procedimiento de presentación y aprobación de Tablas de Valores Unitarios de Suelo y Construcciones correspondiente al ejercicio fiscal 2016.
+
+Las propuestas de Tablas de Valores Unitarios de Suelo y Construcciones que servirán de base para el cobro de las contribuciones sobre la propiedad inmobiliaria, para el ejercicio fiscal 2015, serán remitidas por los ayuntamientos de los municipios del Estado de Querétaro a la Legislatura Local, a más tardar el 15 de noviembre de 2014.
+
+Artículo Tercero. Se abroga la Ley para el Manejo de los Recursos Públicos del Estado de Querétaro publicada el 13 de diciembre de 2008.
+
+Artículo Cuarto. Para efectos de lo dispuesto en la Ley para el Manejo de los Recursos Públicos del Estado de Querétaro, los sujetos de dicho ordenamiento, estarán obligados a dar cumplimiento a lo establecido en la presente Ley en materia de contabilidad gubernamental y presentación de la información financiera, de conformidad con los plazos que al efecto establezca el Congreso de la Unión en la Ley respectiva, así como aquellos que se prevean en la normatividad que emitan los órganos que la misma autorice para tal efecto.
+
+Artículo Quinto. Se derogan todas las disposiciones de igual o menor jerarquía que se opongan a lo dispuesto en la presente Ley.
+
+**TRANSITORIOS**
+
+20 de diciembre de 2014 (P. O. No. 77)
+
+Artículo Primero. La presente Ley entrará en vigor el 1° de enero de 2015.
+
+Artículo Segundo. Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
+
+Artículo Tercero. Las cuotas, tasas o tarifas de las contribuciones previstas en otros ordenamientos de carácter estatal, distintos de la Ley de Hacienda del Estado de Querétaro, se incrementarán en un veinticinco por ciento.
 
 Lo anterior no será aplicable tratándose de leyes que establezcan contribuciones que formen parte de la hacienda pública municipal.
 
-**Artículo Cuarto.**
+Artículo Cuarto. Las disposiciones de vigencia anual relativas a la Ley de Hacienda del Estado de Querétaro, para el ejercicio fiscal 2015, serán las siguientes:
 
-Las disposiciones de vigencia anual relativas a la Ley de Hacienda del Estado de Querétaro, para el ejercicio fiscal 2015, serán las siguientes:
+I. Siempre que se trate de vivienda de interés social o popular, los derechos que de
 
-I. Siempre que se trate de vivienda de interés social o popular, los derechos que de conformidad con la Ley de Hacienda del Estado Querétaro deban pagarse por los servicios que preste el Registro Público de la Propiedad y del Comercio que a continuación se describen, se causarán al 50 por ciento:
+conformidad con la Ley de Hacienda del Estado Querétaro deban pagarse por los servicios que preste el Registro Público de la Propiedad y del Comercio que a continuación se describen, se causarán al 50 por ciento:
 
 a) La inscripción de limitaciones de dominio; cancelación de reserva de dominio de bienes inmuebles; constitución o ejecución de fideicomisos traslativos de dominio; cesión de derechos inmobiliarios y donaciones, cuando se trate del primer adquirente;
 
@@ -3542,7 +3258,9 @@ b) La inscripción del acta administrativa que contenga el permiso de urbanizaci
 
 c) La expedición de certificados de no propiedad;
 
-II. Los derechos que de conformidad con lo previsto en la Ley de Hacienda del Estado de Querétaro deban pagarse por los servicios que preste el Registro Público de la Propiedad y del Comercio que a continuación se describen, se causarán al 25 por ciento:
+II. Los derechos que de conformidad con lo previsto en la Ley de Hacienda del Estado de
+
+Querétaro deban pagarse por los servicios que preste el Registro Público de la Propiedad y del Comercio que a continuación se describen, se causarán al 25 por ciento:
 
 a) La transmisión de propiedad de inmuebles destinados a la construcción de desarrollos habitacionales de interés social o popular;
 
@@ -3570,7 +3288,9 @@ c) El testimonio en el que conste la adquisición de negociaciones en operación
 
 d) La inscripción de la cancelación de licencia de ejecución de obras de urbanización y la cancelación de autorización para venta de lotes;
 
-V. Por la expedición de los oficios y certificaciones a que se refieren las fracciones III y IV del artículo 127 de la Ley de Hacienda del Estado de Querétaro, que realice la Dirección de Catastro respecto de bienes considerados como vivienda de interés social o popular, se causará un derecho equivalente a 1.25 VSMGZ;
+V. Por la expedición de los oficios y certificaciones a que se refieren las fracciones III y IV del
+
+artículo 127 de la Ley de Hacienda del Estado de Querétaro, que realice la Dirección de Catastro respecto de bienes considerados como vivienda de interés social o popular, se causará un derecho equivalente a 1.25 VSMGZ;
 
 VI. Cuando los avisos de testamentos a los que se refiere el artículo 113 de la Ley de Hacienda del Estado de Querétaro, se lleven a cabo en el periodo que al efecto establezca la Secretaría de Gobierno, no se causarán los derechos correspondientes;
 
@@ -3594,15 +3314,21 @@ La cancelación de los créditos a que se refiere este artículo no libera de su
 
 IX. Las personas adultas mayores, los jubilados o pensionados y las personas con alguna discapacidad física que presenten la constancia correspondiente emitida por el Sistema Estatal para el Desarrollo Integral de la Familia, estarán exceptuadas del pago de los derechos relativos a la expedición de la constancia única de propiedad por parte del Registro Público de la Propiedad y del Comercio para efectos de obtener los beneficios previstos en las leyes municipales en materia del impuesto predial;
 
-X. Los servicios prestados por la Secretaría de Seguridad Ciudadana del Poder Ejecutivo del Estado, contemplados en la fracción I del artículo 153, de la Ley de Hacienda del Estado de Querétaro, causarán y pagarán una cuota adicional equivalente a 0.50 VSMGZ al derecho que en dicho precepto se señala.
+X. Los servicios prestados por la Secretaría de Seguridad Ciudadana del Poder Ejecutivo del
 
-El recurso que se obtenga por concepto de esta contribución, se destinará para equipamiento de los cuerpos voluntarios de bomberos y de atención médica prehospitalaria, que comprueben estar legalmente constituidos en el Estado, de acuerdo con las necesidades que acrediten ante un comité que estará integrado por el Secretario de Seguridad Ciudadana del Poder Ejecutivo del Estado, el titular de la Unidad Estatal de Protección Civil y el Presidente de la Comisión de Seguridad Pública y Protección Civil del Poder Legislativo del Estado, pudiendo nombrarse un coordinador. Dichos recursos no podrán utilizarse para el gasto corriente de las corporaciones voluntarias a las que se refiere este artículo;
+Estado, contemplados en la fracción I del artículo 153, de la Ley de Hacienda del Estado de Querétaro, causarán y pagarán una cuota adicional equivalente a 0.50 VSMGZ al derecho que en dicho precepto se señala.
+
+El recurso que se obtenga por concepto de esta contribución, se destinará para equipamiento de los cuerpos voluntarios de bomberos y de atención médica
+
+prehospitalaria, que comprueben estar legalmente constituidos en el Estado, de acuerdo con las necesidades que acrediten ante un comité que estará integrado por el Secretario de Seguridad Ciudadana del Poder Ejecutivo del Estado, el titular de la Unidad Estatal de Protección Civil y el Presidente de la Comisión de Seguridad Pública y Protección Civil del Poder Legislativo del Estado, pudiendo nombrarse un coordinador. Dichos
+
+recursos no podrán utilizarse para el gasto corriente de las corporaciones voluntarias a las que se refiere este artículo;
 
 XI. Los derechos que correspondan a los servicios prestados por el Instituto del Deporte y la Recreación del Estado de Querétaro, a que se refiere el artículo 135 de la Ley de Hacienda del Estado de Querétaro, tendrán las siguientes reducciones:
 
 REDUCCIÓN SUPUESTO
 
-30% En los paquetes familiares (por lo menos tres personas en las diferentes disciplinas, previa entrega de una copia del acta de nacimiento de cada familiar).
+En los paquetes familiares (por lo menos tres personas en las diferentes disciplinas, previa entrega de una copia del acta de 30% nacimiento de cada familiar).
 
 Para adultos mayores.
 
@@ -3616,11 +3342,11 @@ En caso de que las personas a que se refieren los párrafos anteriores no acredi
 
 XIV. Por los servicios de control vehicular contemplados en las fracciones I y II del artículo 157, de la Ley de Hacienda del Estado de Querétaro, se causará y pagará una cuota adicional equivalente a 0.50 VSMGZ a los derechos que se señalan en las fracciones referidas de dicho precepto.
 
-El recurso que se obtenga por concepto de esta contribución, se destinará para equipamiento y/o gastos de operación de los cuerpos voluntarios de bomberos, de acuerdo con las necesidades que acrediten ante un comité que estará integrado por el Secretario de Seguridad Ciudadana del Poder Ejecutivo del Estado; el titular de la Unidad Estatal de Protección Civil y el Presidente de la Comisión de Seguridad Pública y Protección Civil del Poder Legislativo del Estado, pudiendo nombrarse un coordinador;
+El recurso que se obtenga por concepto de esta contribución, se destinará para equipamiento y/o gastos de operación de los cuerpos voluntarios de bomberos, de acuerdo con las necesidades que acrediten ante un comité que estará integrado por el Secretario de Seguridad Ciudadana del Poder Ejecutivo del Estado, el titular de la Unidad Estatal de Protección Civil y el Presidente de la Comisión de Seguridad Pública y Protección Civil del Poder Legislativo del Estado, pudiendo nombrarse un coordinador;
 
 XV. Por la prestación de los servicios previstos en la fracción I del artículo 157, de la Ley de Hacienda del Estado de Querétaro, adicionalmente al derecho que en dicho precepto se señala, se causará y pagará el equivalente a 0.85 VSMGZ.
 
-Los recursos que se obtengan por este concepto, se destinarán al Fondo para la Protección Ambiental y el Desarrollo Sustentable en Querétaro y su ejercicio se sujetará a las Reglas de Operación que al efecto establezca la Secretaría de Desarrollo Sustentable, previa aprobación de la Secretaría de Planeación y Finanzas. Dichas reglas serán publicadas en el Periódico Oficial del Gobierno del Estado de Querétaro "La Sombra de Arteaga".
+Los recursos que se obtengan por este concepto, se destinarán al Fondo para la Protección Ambiental y el Desarrollo Sustentable en Querétaro y su ejercicio se sujetará a las Reglas de Operación que al efecto establezca la Secretaría de Desarrollo Sustentable, previa aprobación de la Secretaría de Planeación y Finanzas. Dichas reglas serán publicadas en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
 
 En todo caso, las cantidades que se recauden en los términos de esta fracción se asignarán al desarrollo de políticas públicas, programas y proyectos que contribuyan a la disminución de las emisiones del dióxido de carbono y otros gases de efecto invernadero en el Estado, así como a aquellos que promuevan la sustentabilidad ambiental y la utilización de fuentes renovables de energía; y
 
@@ -3630,59 +3356,19 @@ Para efectos de lo anterior, los contribuyentes, tenedores o usuarios de vehícu
 
 Los citados contribuyentes, deberán comprobar la vigencia de la calcomanía y tarjeta de circulación señaladas en el primer párrafo de esta fracción, ante las autoridades que así se lo requieran, con el respectivo comprobante de pago conteniendo la cadena y sello digital que expida la autoridad fiscal.
 
-**Artículo Quinto.**
+Artículo Quinto. Los asuntos que a la entrada en vigor de la presente Ley se encuentren en trámite, se sustanciarán conforme a las disposiciones del Código Fiscal del Estado de Querétaro, vigentes al momento de su inicio.
 
-Los asuntos que a la entrada en vigor de la presente Ley se encuentren en trámite, se sustanciarán conforme a las disposiciones del Código Fiscal del Estado de Querétaro, vigentes al momento de su inicio.
+Artículo Sexto. Con respecto a la reforma del artículo 142 de la Ley de Hacienda del Estado de Querétaro, las leyes de ingresos de los municipios podrán establecer los derechos correspondientes al traslado del Oficial del Registro Civil, cuando a petición de los interesados, el registro de nacimiento se realice en el domicilio del solicitante, en términos de lo dispuesto por el artículo 120 de la Ley de Hacienda de los Municipios del Estado de Querétaro.
 
-**Artículo Sexto.**
+TRANSITORIOS 16 de diciembre de 2016 (P. O. No. 69)
 
-Con respecto a la reforma del artículo 142 de la Ley de Hacienda del Estado de Querétaro, las leyes de ingresos de los municipios podrán establecer los derechos correspondientes al traslado del Oficial del Registro Civil, cuando a petición de los interesados, el registro de nacimiento se realice en el domicilio del solicitante, en términos de lo dispuesto por el artículo 120 de la Ley de Hacienda de los Municipios del Estado de Querétaro.
+Artículo Primero. La presente Ley entrará en vigor el 1º de enero de 2017, con excepción del ARTÍCULO DÉCIMO PRIMERO, así como la reforma al artículo 54, fracción XVII, de la Ley de la Administración Pública Paraestatal del Estado de Querétaro, los cuales iniciarán su vigencia a partir de su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
 
-P.O. 20 DE DICIEMBRE DE 2014.
+Artículo Segundo. Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
 
-LEY POR LA QUE SE ADICIONA UN ARTÍCULO 6 BIS AL CÓDIGO FISCAL DEL ESTADO DE QUERÉTARO.
+Artículo Tercero. Las referencias que se hagan del salario mínimo, salario mínimo general de la zona o factor de cálculo en las normas locales vigentes, en tanto no se reformen para contemplar la Unidad de Medida y Actualización, incluso en aquellas pendientes de publicar o de entrar en vigor, se entenderán hechas a la Unidad de Medida y Actualización, a partir de la entrada en vigor de la presente Ley.
 
-**Artículo Primero.**
-
-La presente Ley entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro "La Sombra de Arteaga".
-
-**Artículo Segundo.**
-
-Las disposiciones contenidas en el primer párrafo del artículo 36 de la Ley para el Manejo de los Recursos Públicos del Estado de Querétaro, comenzarán a regir el 1° de enero de 2015, por lo que resultará (sic) aplicables al procedimiento de presentación y aprobación de Tablas de Valores Unitarios de Suelo y Construcciones correspondiente al ejercicio fiscal 2016.
-
-Las propuestas de Tablas de Valores Unitarios de Suelo y Construcciones que servirán de base para el cobro de las contribuciones sobre la propiedad inmobiliaria, para el ejercicio fiscal 2015, serán remitidas por los ayuntamientos de los municipios del Estado de Querétaro a la Legislatura Local, a más tardar el 15 de noviembre de 2014.
-
-**Artículo Tercero.**
-
-Se abroga la Ley para el Manejo de los Recursos Públicos del Estado de Querétaro publicada el 13 de diciembre de 2008.
-
-**Artículo Cuarto.**
-
-Para efectos de lo dispuesto en la Ley para el Manejo de los Recursos Públicos del Estado de Querétaro, los sujetos de dicho ordenamiento, estarán obligados a dar cumplimiento a lo establecido en la presente Ley en materia de contabilidad gubernamental y presentación de la información financiera, de conformidad con los plazos que al efecto establezca el Congreso de la Unión en la Ley respectiva, así como aquellos que se prevean en la normatividad que emitan los órganos que la misma autorice para tal efecto.
-
-**Artículo Quinto.**
-
-Se derogan todas las disposiciones de igual o menor jerarquía que se opongan a lo dispuesto en la presente Ley.
-
-P.O. 16 DE DICIEMBRE DE 2016.
-
-*[N. DE E. TRANSITORIOS DE LA "LEY QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY PARA EL MANEJO DE LOS RECURSOS PÚBLICOS DEL ESTADO DE QUERÉTARO, DE LA LEY DE HACIENDA DEL ESTADO DE QUERÉTARO, DEL CÓDIGO FISCAL DEL ESTADO DE QUERÉTARO, DE LA LEY DEL FACTOR DE CÁLCULO DEL ESTADO DE QUERÉTARO, DE LA LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE QUERÉTARO, DE LA LEY DE ADQUISICIONES, ENAJENACIONES, ARRENDAMIENTOS Y CONTRATACIÓN DE SERVICIOS DEL ESTADO DE QUERÉTARO, DE LA LEY DE OBRA PÚBLICA DEL ESTADO DE QUERÉTARO, DE LA LEY DE LA ADMINISTRACIÓN PÚBLICA PARAESTATAL DEL ESTADO DE QUERÉTARO, DE LA LEY DE MEJORA REGULATORIA DEL ESTADO DE QUERÉTARO, DEL CÓDIGO URBANO DEL ESTADO DE QUERÉTARO Y DE LA LEY DE LOS TRABAJADORES DEL ESTADO DE QUERÉTARO".]*
-
-**Artículo Primero.**
-
-La presente Ley entrará en vigor el 1° de enero de 2017, con excepción del ARTÍCULO DÉCIMO PRIMERO, así como la reforma al artículo 54, fracción XVII, de la Ley de la Administración Pública Paraestatal del Estado de Querétaro, los cuales iniciarán su vigencia a partir de su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro "La Sombra de Arteaga".
-
-**Artículo Segundo.**
-
-Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
-
-**Artículo Tercero.**
-
-Las referencias que se hagan del salario mínimo, salario mínimo general de la zona o factor de cálculo en las normas locales vigentes, en tanto no se reformen para contemplar la Unidad de Medida y Actualización, incluso en aquellas pendientes de publicar o de entrar en vigor, se entenderán hechas a la Unidad de Medida y Actualización, a partir de la entrada en vigor de la presente Ley.
-
-**Artículo Cuarto.**
-
-Las disposiciones de vigencia anual relativas a la Ley de Hacienda del Estado de Querétaro, para el ejercicio fiscal 2017, serán las siguientes:
+Artículo Cuarto. Las disposiciones de vigencia anual relativas a la Ley de Hacienda del Estado de Querétaro, para el ejercicio fiscal 2017, serán las siguientes:
 
 I. Siempre que se trate de vivienda de interés social o popular, los derechos que de conformidad con la Ley de Hacienda del Estado de Querétaro deban pagarse por los servicios que preste el Registro Público de la Propiedad y del Comercio que a continuación se describen, se causarán al 50 por ciento:
 
@@ -3754,9 +3440,11 @@ XI. Los derechos que correspondan a los servicios prestados por el Instituto del
 
 REDUCCIÓN SUPUESTO
 
-En los paquetes familiares (por lo menos tres
+En los paquetes familiares (por lo menos tres personas en las diferentes
 
-30% personas en las diferentes disciplinas, previa entrega de una copia del acta de nacimiento de cada familiar).
+30% disciplinas, previa entrega de una copia
+
+del acta de nacimiento de cada familiar).
 
 Para adultos mayores.
 
@@ -3768,7 +3456,7 @@ El recurso que se obtenga por concepto de esta contribución, se destinará para
 
 XIV. Por la prestación de los servicios previstos en las fracciones I y II del artículo 157, de la Ley de Hacienda del Estado de Querétaro, adicionalmente al derecho que en dicho precepto se señala, se causará y pagará el equivalente a 0.85 UMA.
 
-Los recursos que se obtengan por este concepto, se destinarán al Fondo para la Protección Ambiental y el Desarrollo Sustentable en Querétaro y su ejercicio se sujetará a las Reglas de Operación que al efecto establezca la Secretaría de Desarrollo Sustentable, previa aprobación de la Secretaría de Planeación y Finanzas. Dichas reglas serán publicadas en el Periódico Oficial del Gobierno del Estado de Querétaro "La Sombra de Arteaga".
+Los recursos que se obtengan por este concepto, se destinarán al Fondo para la Protección Ambiental y el Desarrollo Sustentable en Querétaro y su ejercicio se sujetará a las Reglas de Operación que al efecto establezca la Secretaría de Desarrollo Sustentable, previa aprobación de la Secretaría de Planeación y Finanzas. Dichas reglas serán publicadas en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
 
 En todo caso, las cantidades que se recauden en los términos de esta fracción se asignarán al desarrollo de políticas públicas, programas y proyectos que contribuyan a la disminución de las emisiones del dióxido de carbono y otros gases de efecto invernadero en el Estado, así como a aquellos que promuevan la sustentabilidad ambiental y la utilización de fuentes renovables de energía;
 
@@ -3780,59 +3468,33 @@ Los citados contribuyentes, deberán comprobar la vigencia de la calcomanía y t
 
 XVI. El impuesto sobre diversiones y espectáculos públicos a que se refiere el Capítulo Quinto, del Título Tercero, de la Ley de Hacienda del Estado de Querétaro, se reducirá en un 100%. En este caso, los contribuyentes no deberán cumplir con las obligaciones formales relativas a dicha contribución;
 
-*REFORMADA, P.O. 1 DE SEPTIEMBRE DE 2017*
+XVII. Las obligaciones formales y sustantivas de los contribuyentes del impuesto sobre loterías, rifas, sorteos, concursos y juegos con apuestas, previsto por el Capítulo Sexto, del Título Tercero, de la Ley de Hacienda del Estado de Querétaro, se tendrán por cumplidas en su totalidad, en aquellos casos en los que hubiesen determinado y enterado dicho tributo correspondiente a los ejercicios fiscales 2012, 2013 y 2014, aplicando las deducciones a que se refieren los artículos 65, fracciones V y VI y 66, de la mencionada norma hacendaria en vigor a partir del 1º de enero del 2015; (Ref. P. O. No. 61,1-IX-17)
 
-XVII. Las obligaciones formales y sustantivas de los contribuyentes del impuesto sobre loterías, rifas, sorteos, concursos y juegos con apuestas, previsto por el Capítulo Sexto, del Título Tercero, de la Ley de Hacienda del Estado de Querétaro, se tendrán por cumplidas en su totalidad, en aquellos casos en los que hubiesen determinado y enterado dicho tributo correspondiente a los ejercicios fiscales 2012, 2013 y 2014, aplicando las deducciones a que se refieren los artículos 65, fracciones V y VI y 66, de la mencionada norma hacendaria en vigor a partir del 1° de enero del 2015;
+XVIII. Los derechos previstos en los artículos 169 BIS y 169 TER de la Ley de Hacienda del Estado de Querétaro, podrán reducirse en los términos que establezca el Manual de Procedimientos del Querétaro Centro de Congresos y Querétaro Teatro Metropolitano; (Ref. P. O. No. 61,1-IX-17)
 
-*REFORMADA, P.O. 1 DE SEPTIEMBRE DE 2017*
+XIX. Los derechos por el refrendo anual de una concesión de servicio público de transporte en la modalidad de taxi, correspondiente al ejercicio fiscal 2017, previstos en el artículo 172 BIS, fracción I de la Ley de Hacienda del Estado de Querétaro, se causarán al 50% de su importe, siempre que el trámite de refrendo de dicha concesión, se lleve a cabo por los interesados, dentro del periodo del primero de septiembre al quince de diciembre del año dos mil diecisiete, cumpliendo con los requisitos que determine el Instituto Queretano del Transporte, y (Adición P. O. No. 61,1-IX-17)
 
-XVIII. Los derechos previstos en los artículos 169 BIS y 169 TER de la Ley de Hacienda del Estado de Querétaro, podrán reducirse en los términos que establezca el Manual de Procedimientos del Querétaro Centro de Congresos y Querétaro Teatro Metropolitano;
+XX. Los derechos por la cesión de concesiones de servicio público de transporte colectivo en la zona metropolitana de Querétaro, así como los relativos a la expedición de los títulos de concesión que se emitan con motivo de dicha cesión, previstos en la fracción I del artículo 172 BIS de la Ley de Hacienda del Estado de Querétaro, se reducirán en un 100% para el ejercicio fiscal 2017, siempre que la cesión se realice a favor de una sociedad mercantil en la que participen como socios las personas titulares de las concesiones sujetas a dicha cesión, previa autorización que al efecto emita el Instituto Queretano del Transporte en términos de las disposiciones jurídicas aplicables. (Adición P. O. No. 61,1-IX-17)
 
-*ADICIONADA, P.O. 1 DE SEPTIEMBRE DE 2017*
+Artículo Quinto. Remítase la presente Ley al titular del Poder Ejecutivo del Estado de Querétaro, para su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
 
-XIX. Los derechos por el refrendo anual de una concesión de servicio público de transporte en la modalidad de taxi, correspondiente al ejercicio fiscal 2017, previstos en el artículo 172 BIS, fracción I de la Ley de Hacienda del Estado de Querétaro, se causarán al 50% de su importe, siempre que el trámite de refrendo de dicha concesión, se lleve a cabo por los interesados, dentro del periodo del primero de septiembre al quince de diciembre del año dos mil diecisiete, cumpliendo con los requisitos que determine el Instituto Queretano del Transporte, y
+TRANSITORIOS 1 de septiembre de 2017 (P. O. No. 61)
 
-*ADICIONADA, P.O. 1 DE SEPTIEMBRE DE 2017*
+ARTÍCULO PRIMERO. La presente Ley entrará en vigor el día de su publicación en el Periódico Oficial de Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
 
-XX. Los derechos por la cesión de concesiones de servicio público de transporte colectivo en la zona metropolitana de Querétaro, así como los relativos a la expedición de los títulos de concesión que se emitan con motivo de dicha cesión, previstos en la fracción I del artículo 172 BIS de la Ley de Hacienda del Estado de Querétaro, se reducirán en un 100% para el ejercicio fiscal 2017, siempre que la cesión se realice a favor de una sociedad mercantil en la que participen como socios las personas titulares de las concesiones sujetas a dicha cesión, previa autorización que al efecto emita el Instituto Queretano del Transporte en términos de las disposiciones jurídicas aplicables.
+ARTÍCULO SEGUNDO. Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
 
-**Artículo Quinto.**
+TRANSITORIOS 19 de diciembre de 2017 (P. O. No. 89)
 
-Remítase la presente Ley al titular del Poder Ejecutivo del Estado de Querétaro, para su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro "La Sombra de Arteaga".
+Artículo Primero. La presente Ley entrará en vigor el 1 de enero de 2018, considerando lo previsto en los párrafos subsecuentes.
 
-P.O. 1 DE SEPTIEMBRE DE 2017.
-
-*[N. DE E. TRANSITORIOS DE LA "LEY QUE REFORMA LAS FRACCIONES XVII Y XVIII, Y ADICIONA LAS FRACCIONES XIX Y XX AL ARTÍCULO CUARTO TRANSITORIO DE LA LEY QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY PARA EL MANEJO DE LOS RECURSOS PÚBLICOS DEL ESTADO DE QUERÉTARO, DE LA LEY DE HACIENDA DEL ESTADO DE QUERÉTARO, DEL CÓDIGO FISCAL DEL ESTADO DE QUERÉTARO, DE LA LEY DEL FACTOR DE CÁLCULO DEL ESTADO DE QUERÉTARO, DE LA LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE QUERÉTARO, DE LA LEY DE ADQUISICIONES, ENAJENACIONES, ARRENDAMIENTOS Y CONTRATACIÓN DE SERVICIOS DEL ESTADO DE QUERÉTARO, DE LA LEY DE OBRA PÚBLICA DEL ESTADO DE QUERÉTARO, DE LA LEY DE LA ADMINISTRACIÓN PÚBLICA PARAESTATAL DEL ESTADO DE QUERÉTARO, DE LA LEY DE MEJORA REGULATORIA DEL ESTADO DE QUERÉTARO, DEL CÓDIGO URBANO DEL ESTADO DE QUERÉTARO Y DE LA LEY DE LOS TRABAJADORES DEL ESTADO DE QUERÉTARO".]*
-
-**Artículo Primero.**
-
-La presente Ley entrará en vigor el día de su publicación en el Periódico Oficial de Gobierno del Estado de Querétaro "La Sombra de Arteaga".
-
-**Artículo Segundo.**
-
-Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
-
-P.O. 19 DE DICIEMBRE DE 2017.
-
-*[N. DE E. TRANSITORIOS DE LA "LEY QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE HACIENDA DEL ESTADO DE QUERÉTARO, DEL CÓDIGO FISCAL DEL ESTADO DE QUERÉTARO, DE LA LEY DE OBRA PÚBLICA DEL ESTADO DE QUERÉTARO, DE LA LEY DE ADQUISICIONES, ENAJENACIONES, ARRENDAMIENTOS Y CONTRATACIÓN DE SERVICIOS DEL ESTADO DE QUERÉTARO, DE LA LEY DE DEUDA PÚBLICA DEL ESTADO DE QUERÉTARO, DE LA LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE QUERÉTARO, DE LA LEY DE LA ADMINISTRACIÓN PÚBLICA PARAESTATAL DEL ESTADO DE QUERÉTARO Y DE LA LEY PARA EL DESARROLLO DE LOS JÓVENES DEL ESTADO DE QUERÉTARO".]*
-
-**Artículo Primero.**
-
-La presente Ley entrará en vigor el 1 de enero de 2018, considerando lo previsto en los párrafos subsecuentes.
-
-La reforma y adición al artículo 6 bis de la Ley de Deuda Pública del Estado de Querétaro, iniciará su vigencia a partir del día de su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro "La Sombra de Arteaga".
+La reforma y adición al artículo 6 bis de la Ley de Deuda Pública del Estado de Querétaro, iniciará su vigencia a partir del día de su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
 
 Lo dispuesto en el artículo 150 de la Ley de Hacienda del Estado de Querétaro, estará en vigor hasta en tanto el Comité Coordinador del Sistema Nacional Anticorrupción establezca la operación del Sistema nacional de Servidores públicos y particulares sancionados, previsto por el artículo 49, fracción III, de la Ley General del Sistema Nacional Anticorrupción.
 
-**Artículo Segundo.**
+Artículo Segundo. Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
 
-Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
-
-**Artículo Tercero.**
-
-Las disposiciones de vigencia anual relativas a la Ley de Hacienda del Estado de Querétaro, para el ejercicio fiscal 2018, serán las siguientes:
-
-*[N. DE E. DE CONFORMIDAD CON EL ARTÍCULO NOVENO DE LA LEY PUBLICADA EN EL P. O. DE 22 DE DICIEMBRE DE 2019, QUE DEROGA AL ARTÍCULO DÉCIMO DE LA LEY QUE CREA EL INSTITUTO DE LA FUNCIÓN REGISTRAL DEL ESTADO DE QUERÉTARO Y REFORMA, ADICIONA Y DEROGA DIVERSOS ORDENAMIENTOS, PUBLICADA EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUERÉTARO “LA SOMBRA DE ARTEAGA” DEL 03 DE OCTUBRE DE 2018 Y REFORMADA MEDIANTE DECRETOS PUBLICADOS EN EL MISMO ÓRGANO DE DIFUSIÓN OFICIAL EN FECHAS 19 DE DICIEMBRE DE 2018 Y 30 DE JUNIO DE 2019, EN CONSECUENCIA SE RESTITUYE EL TEXTO DE LA PRESENTE FRACCIÓN POR EL TEXTO DE LA REFORMA INMEDIATA ANTERIOR AL 3 DE OCTUBRE DE 2018.]*
+Artículo Tercero. Las disposiciones de vigencia anual relativas a la Ley de Hacienda del Estado de Querétaro, para el ejercicio fiscal 2018, serán las siguientes:
 
 I. Siempre que se trate de vivienda de interés social o popular, los derechos que de conformidad con la Ley de Hacienda del Estado de Querétaro deban pagarse por los servicios que preste el Registro Público de la Propiedad y del Comercio que a continuación se describen, se causarán al 50 por ciento:
 
@@ -3841,8 +3503,6 @@ a) La inscripción de limitaciones de dominio; cancelación de reserva de domini
 b) La inscripción del acta administrativa que contenga el permiso de urbanización, venta provisional de lotes y recepción definitiva de fraccionamientos.
 
 c) La expedición de certificados de no propiedad;
-
-*[N. DE E. DE CONFORMIDAD CON EL ARTÍCULO NOVENO DE LA LEY PUBLICADA EN EL P. O. DE 22 DE DICIEMBRE DE 2019, QUE DEROGA AL ARTÍCULO DÉCIMO DE LA LEY QUE CREA EL INSTITUTO DE LA FUNCIÓN REGISTRAL DEL ESTADO DE QUERÉTARO Y REFORMA, ADICIONA Y DEROGA DIVERSOS ORDENAMIENTOS, PUBLICADA EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUERÉTARO “LA SOMBRA DE ARTEAGA” DEL 03 DE OCTUBRE DE 2018 Y REFORMADA MEDIANTE DECRETOS PUBLICADOS EN EL MISMO ÓRGANO DE DIFUSIÓN OFICIAL EN FECHAS 19 DE DICIEMBRE DE 2018 Y 30 DE JUNIO DE 2019, EN CONSECUENCIA SE RESTITUYE EL TEXTO DE LA PRESENTE FRACCIÓN POR EL TEXTO DE LA REFORMA INMEDIATA ANTERIOR AL 3 DE OCTUBRE DE 2018.]*
 
 II. Los derechos que de conformidad con lo previsto en la Ley de Hacienda del Estado de Querétaro deban pagarse por los servicios que preste el Registro Público de la Propiedad y del Comercio que a continuación se describen, se causarán al 25 por ciento:
 
@@ -3854,8 +3514,6 @@ c) Del contrato de hipoteca relacionado con la compraventa del inmueble de que s
 
 Se causará un derecho a razón de 5 UMA por la inscripción del acto en el que conste la adquisición de vivienda de interés social o popular, el otorgamiento de créditos a favor del primer adquirente de dichos bienes, así como las garantías reales que otorgue dicha persona;
 
-*[N. DE E. DE CONFORMIDAD CON EL ARTÍCULO NOVENO DE LA LEY PUBLICADA EN EL P. O. DE 22 DE DICIEMBRE DE 2019, QUE DEROGA AL ARTÍCULO DÉCIMO DE LA LEY QUE CREA EL INSTITUTO DE LA FUNCIÓN REGISTRAL DEL ESTADO DE QUERÉTARO Y REFORMA, ADICIONA Y DEROGA DIVERSOS ORDENAMIENTOS, PUBLICADA EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUERÉTARO “LA SOMBRA DE ARTEAGA” DEL 03 DE OCTUBRE DE 2018 Y REFORMADA MEDIANTE DECRETOS PUBLICADOS EN EL MISMO ÓRGANO DE DIFUSIÓN OFICIAL EN FECHAS 19 DE DICIEMBRE DE 2018 Y 30 DE JUNIO DE 2019, EN CONSECUENCIA SE RESTITUYE EL TEXTO DE LA PRESENTE FRACCIÓN POR EL TEXTO DE LA REFORMA INMEDIATA ANTERIOR AL 3 DE OCTUBRE DE 2018.]*
-
 III. Los derechos que de conformidad con lo previsto en la Ley de Hacienda del Estado de Querétaro deban pagarse por los servicios que preste el Registro Público de la Propiedad y del Comercio que a continuación se describen, se causarán al 50 por ciento:
 
 a) La inscripción del testimonio público en el que conste la adquisición de inmuebles efectuada por personas morales y personas físicas con actividades empresariales que tengan su domicilio fiscal en el Estado, siempre y cuando dichos inmuebles se destinen a actividades productivas y que con ello se propicie el mantenimiento de empleos.
@@ -3863,8 +3521,6 @@ a) La inscripción del testimonio público en el que conste la adquisición de i
 b) La inscripción de la escritura pública en la que conste la operación mediante la cual las personas morales y personas físicas con actividades empresariales que tengan su domicilio fiscal en el Estado, adquieran créditos, hipotequen bienes o fusionen predios.
 
 c) La inscripción de las actas de asamblea en las que se realicen aumentos de capital de personas morales que tengan su domicilio fiscal en el Estado;
-
-*[N. DE E. DE CONFORMIDAD CON EL ARTÍCULO NOVENO DE LA LEY PUBLICADA EN EL P. O. DE 22 DE DICIEMBRE DE 2019, QUE DEROGA AL ARTÍCULO DÉCIMO DE LA LEY QUE CREA EL INSTITUTO DE LA FUNCIÓN REGISTRAL DEL ESTADO DE QUERÉTARO Y REFORMA, ADICIONA Y DEROGA DIVERSOS ORDENAMIENTOS, PUBLICADA EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUERÉTARO “LA SOMBRA DE ARTEAGA” DEL 03 DE OCTUBRE DE 2018 Y REFORMADA MEDIANTE DECRETOS PUBLICADOS EN EL MISMO ÓRGANO DE DIFUSIÓN OFICIAL EN FECHAS 19 DE DICIEMBRE DE 2018 Y 30 DE JUNIO DE 2019, EN CONSECUENCIA SE RESTITUYE EL TEXTO DE LA PRESENTE FRACCIÓN POR EL TEXTO DE LA REFORMA INMEDIATA ANTERIOR AL 3 DE OCTUBRE DE 2018.]*
 
 IV. No se causarán los derechos previstos en la Ley de Hacienda del Estado de Querétaro, por los servicios de inscripción que preste el Registro Público de la Propiedad y del Comercio, respecto de:
 
@@ -3882,7 +3538,9 @@ VI. Cuando los avisos de testamentos a los que se refiere el artículo 113 de la
 
 VII. Los contribuyentes que realicen el pago de los derechos por refrendo de licencias para almacenaje, venta, porteo y consumo de bebidas alcohólicas, de manera anticipada al periodo establecido para tal efecto en el artículo 88 de la Ley de Hacienda del Estado de Querétaro, obtendrán los siguientes beneficios:
 
-MES DE PAGO DESCUENTO
+MES DE DESCUENTO
+
+PAGO
 
 Enero 10%
 
@@ -3892,11 +3550,13 @@ Marzo 5%
 
 VIII. Se cancelan los créditos fiscales por incosteabilidad en el cobro.
 
-Para efectos de esta fracción, se consideran créditos de cobro incosteable, aquellos cuyo importe histórico al 31 de diciembre de 2017, sea inferior o igual al equivalente en moneda nacional a 2000 unidades de inversión.
+Para efectos de esta fracción, se consideran créditos de cobro incosteable, aquellos
 
-Se cancelan los adeudos del Impuesto Sobre Tenencia o Uso de Vehículos, así como los derechos por control vehicular, previstos en la Ley de Hacienda del Estado de Querétaro, generados por los ejercicios fiscales 2013 y anteriores;
+cuyo importe histórico al 31 de diciembre de 2017, sea inferior o igual al equivalente en moneda nacional a 2000 unidades de inversión.
 
-*[N. DE E. DE CONFORMIDAD CON EL ARTÍCULO NOVENO DE LA LEY PUBLICADA EN EL P. O. DE 22 DE DICIEMBRE DE 2019, QUE DEROGA AL ARTÍCULO DÉCIMO DE LA LEY QUE CREA EL INSTITUTO DE LA FUNCIÓN REGISTRAL DEL ESTADO DE QUERÉTARO Y REFORMA, ADICIONA Y DEROGA DIVERSOS ORDENAMIENTOS, PUBLICADA EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUERÉTARO “LA SOMBRA DE ARTEAGA” DEL 03 DE OCTUBRE DE 2018 Y REFORMADA MEDIANTE DECRETOS PUBLICADOS EN EL MISMO ÓRGANO DE DIFUSIÓN OFICIAL EN FECHAS 19 DE DICIEMBRE DE 2018 Y 30 DE JUNIO DE 2019, EN CONSECUENCIA SE RESTITUYE EL TEXTO DE LA PRESENTE FRACCIÓN POR EL TEXTO DE LA REFORMA INMEDIATA ANTERIOR AL 3 DE OCTUBRE DE 2018.]*
+Se cancelan los adeudos del Impuesto Sobre Tenencia o Uso de Vehículos, así como los derechos por control vehicular, previstos en la Ley de Hacienda del Estado de
+
+Querétaro, generados por los ejercicios fiscales 2013 y anteriores;
 
 IX. Las personas adultas mayores, los jubilados o pensionados y las personas con alguna discapacidad física que presenten la constancia correspondiente emitida por el Sistema Estatal para el Desarrollo Integral de la Familia, estarán exceptuadas del pago de los derechos relativos a la expedición de la constancia única de propiedad por parte del Registro Público de la Propiedad y del Comercio para efectos de obtener los beneficios previstos en las leyes municipales en materia del Impuesto Predial;
 
@@ -3906,7 +3566,7 @@ XI. Las personas que resulten beneficiarias de los apoyos contenidos en el Progr
 
 XII. De los recursos que se obtengan por los servicios de control vehicular contemplados en las fracciones I y II del artículo 157 de la Ley de Hacienda del Estado de Querétaro, la cantidad equivalente a 0.50 UMA, por cada pago que se realice por dicho concepto, se destinará para equipamiento y/o gastos de operación de los cuerpos voluntarios de bomberos, de acuerdo con las necesidades que acrediten ante un comité que estará integrado por el Secretario de Seguridad Ciudadana del Poder Ejecutivo del Estado, el titular de la Coordinación Estatal de Protección Civil y el Presidente de la Comisión de Seguridad Pública y Protección Civil del Poder Legislativo del Estado, pudiendo nombrarse un coordinador;
 
-XIII. De los recursos que se obtengan por los servicios de control vehicular contemplados en las fracciones I y II del artículo 157 de la Ley de Hacienda del Estado de Querétaro, la cantidad equivalente a 0.85 UMA, por cada pago que se realice por dicho concepto, se destinarán al desarrollo de políticas públicas, programas y proyectos que contribuyan a la disminución de las emisiones del dióxido de carbono y otros gases de efecto invernadero en el Estado, así como a aquellos que promuevan la sustentabilidad ambiental y la utilización de fuentes renovables de energía, prioritariamente al Fondo para la Protección Ambiental y el Desarrollo Sustentable en Querétaro y su ejercicio se sujetará a las Reglas de Operación que al efecto establezca la Secretaría de Desarrollo Sustentable, previa aprobación de la Secretaría de Planeación y Finanzas. Dichas reglas serán publicadas en el Periódico Oficial del Gobierno del Estado de Querétaro "La Sombra de Arteaga";
+XIII. De los recursos que se obtengan por los servicios de control vehicular contemplados en las fracciones I y II del artículo 157 de la Ley de Hacienda del Estado de Querétaro, la cantidad equivalente a 0.85 UMA, por cada pago que se realice por dicho concepto, se destinarán al desarrollo de políticas públicas, programas y proyectos que contribuyan a la disminución de las emisiones del dióxido de carbono y otros gases de efecto invernadero en el Estado, así como a aquellos que promuevan la sustentabilidad ambiental y la utilización de fuentes renovables de energía, prioritariamente al Fondo para la Protección Ambiental y el Desarrollo Sustentable en Querétaro y su ejercicio se sujetará a las Reglas de Operación que al efecto establezca la Secretaría de Desarrollo Sustentable, previa aprobación de la Secretaría de Planeación y Finanzas. Dichas reglas serán publicadas en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”;
 
 XIV. Las autoridades fiscales podrán restituir las cantidades pagadas por los particulares por concepto de derechos contenidos en la Ley de Hacienda del Estado de Querétaro, siempre y cuando:
 
@@ -3918,67 +3578,45 @@ c) Las cantidades sujetas a restitución hayan sido efectivamente pagadas al fis
 
 d) El particular presente ante las autoridades jurisdiccionales competentes el escrito mediante el cual se desista del medio de defensa señalado en el inciso a) de esta fracción.
 
-Para efectos de lo anterior, previa opinión favorable de la Procuraduría Fiscal del Estado, se generará la orden de pago correspondiente.
+Para efectos de lo anterior, previa opinión favorable de la Procuraduría Fiscal del
+
+Estado, se generará la orden de pago correspondiente.
 
 La restitución prevista en esta fracción podrá realizarse antes de que se dicte sentencia que ponga fin al medio de defensa mencionado;
 
 XV. Las tarjetas de circulación a que hace referencia el artículo 157 de la Ley de Hacienda del Estado de Querétaro, que hubiesen sido expedidas para los ejercicios fiscales 2013, 2014, 2015, 2016 y 2017 continuarán vigentes hasta el 31 de marzo de 2019.
 
-Para efectos de lo anterior, los contribuyentes, tenedores o usuarios de vehículos deberán realizar el pago de los derechos correspondientes al ejercicio fiscal 2018, por los servicios de control vehicular y del Impuesto Sobre Tenencia o Uso de Vehículos que contempla la referida ley.
+Para efectos de lo anterior, los contribuyentes, tenedores o usuarios de vehículos
+
+deberán realizar el pago de los derechos correspondientes al ejercicio fiscal 2018, por los servicios de control vehicular y del Impuesto Sobre Tenencia o Uso de Vehículos que contempla la referida ley.
 
 Los citados contribuyentes, tenedores o usuarios, deberán comprobar la vigencia de las tarjetas de circulación señaladas en el primer párrafo de esta fracción, ante las autoridades que así se lo requieran, con el comprobante de pago respectivo;
 
 XVI. El impuesto sobre diversiones y espectáculos públicos a que se refiere el Capítulo Quinto, del Título Tercero, de la Ley de Hacienda del Estado de Querétaro, se reducirá en un 100%. En este caso, los contribuyentes no deberán cumplir con las obligaciones formales relativas a dicha contribución;
 
-XVII. Las obligaciones formales y sustantivas de los contribuyentes del Impuesto Sobre Loterías, Rifas, Sorteos, Concursos y Juegos con Apuestas, previsto por el Capítulo Sexto, del Título Tercero, de la Ley de Hacienda del Estado de Querétaro, se tendrán por cumplidas en su totalidad, en aquellos casos en los que hubiesen determinado y enterado dicho tributo correspondiente a los ejercicios fiscales 2012, 2013 y 2014, aplicando las deducciones a que se refieren los artículos 65, fracciones V y VI y 66, de la mencionada norma hacendaria en vigor a partir del 1° de enero del 2015; y
+XVII. Las obligaciones formales y sustantivas de los contribuyentes del Impuesto Sobre Loterías, Rifas, Sorteos, Concursos y Juegos con Apuestas, previsto por el Capítulo Sexto, del Título Tercero, de la Ley de Hacienda del Estado de Querétaro, se tendrán por cumplidas en su totalidad, en aquellos casos en los que hubiesen determinado y enterado dicho tributo correspondiente a los ejercicios fiscales 2012, 2013 y 2014, aplicando las deducciones a que se refieren los artículos 65, fracciones V y VI y 66, de la mencionada norma hacendaria en vigor a partir del 1º de enero del 2015; y
 
 XVIII. Los derechos previstos en los artículos 169 Bis y 169 Ter de la Ley de Hacienda del Estado de Querétaro, podrán reducirse en los términos que establezca el Manual de Procedimientos del Querétaro Centro de Congresos y Querétaro Teatro Metropolitano.
 
-**Artículo Cuarto.**
+Artículo Cuarto. Remítase al titular del Poder Ejecutivo del Estado de Querétaro, para su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
 
-Remítase al titular del Poder Ejecutivo del Estado de Querétaro, para su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro "La Sombra de Arteaga".
+TRANSITORIOS 3 de octubre de 2018 (P. O. No. 87)
 
-*[N. DE E. DE CONFORMIDAD CON EL ARTÍCULO NOVENO DE LA LEY PUBLICADA EN EL P. O. DE 22 DE DICIEMBRE DE 2019, SE DEROGA LA LEY QUE REFORMA, ADICIONA Y DEROGA DIVERSOS ORDENAMIENTOS PUBLICADA EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUERÉTARO "LA SOMBRA DE ARTEAGA" DEL 03 DE OCTUBRE DE 2018 Y REFORMADA MEDIANTE DECRETOS PUBLICADOS EN EL MISMO ÓRGANO DE DIFUSIÓN OFICIAL EN FECHAS 19 DE DICIEMBRE DE 2018 Y 30 DE JUNIO DE 2019, POR LO QUE ESTOS TRANSITORIOS QUEDAN DEROGADOS.]*
+Artículo Primero. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
 
-P.O. 3 DE OCTUBRE DE 2018.
+Artículo Segundo. Los artículos de instrucción Segundo al Décimo de la presente Ley, entrarán en vigor a partir del 01 de enero de 2020. (Ref. P. O. No. 51, 30-VI-19)
 
-*[N. DE E. TRANSITORIOS DE LA "LEY QUE EXPIDE LA LEY QUE CREA EL INSTITUTO DE LA FUNCIÓN REGISTRAL DEL ESTADO DE QUERÉTARO Y REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE HACIENDA DEL ESTADO DE QUERÉTARO, DEL CÓDIGO FISCAL DEL ESTADO DE QUERÉTARO, DE LA LEY DEL NOTARIADO DEL ESTADO DE QUERÉTARO, DEL (SIC) LA LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE QUERÉTARO, DE LA LEY DE HACIENDA DE LOS MUNICIPIOS DEL ESTADO DE QUERÉTARO, DE LA LEY DE ARCHIVOS DEL ESTADO DE QUERÉTARO, DEL CÓDIGO CIVIL DEL ESTADO DE QUERÉTARO, DEL CÓDIGO URBANO DEL ESTADO DE QUERÉTARO Y DE LA LEY QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE HACIENDA DEL ESTADO DE QUERÉTARO, DEL CÓDIGO FISCAL DEL ESTADO DE QUERÉTARO, DE LA LEY DE OBRA PÚBLICA DEL ESTADO DE QUERÉTARO, DE LA LEY DE ADQUISICIONES, ENAJENACIONES, ARRENDAMIENTOS Y CONTRATACIÓN DE SERVICIOS DEL ESTADO DE QUERÉTARO, DE LA LEY DE DEUDA PÚBLICA DEL ESTADO DE QUERÉTARO, DE LA LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE QUERÉTARO, DE LA LEY DE ADMINISTRACIÓN PÚBLICA PARAESTATAL DEL ESTADO DE QUERÉTARO Y DE LA LEY PARA EL DESARROLLO DE LOS JÓVENES DEL ESTADO DE QUERÉTARO".]*
+Artículo Tercero. Se derogan todas las disposiciones de igual o menor jerarquía que se opongan a este Decreto.
 
-**Artículo Primero.**
+TRANSITORIOS 19 de diciembre de 2018 (P. O. No. 110)
 
-La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro "La Sombra de Arteaga".
+ARTÍCULO PRIMERO. La presente Ley entrará en vigor el 1 de enero de 2019.
 
-*REFORMADO, P.O. 30 DE JUNIO DE 2019*
+ARTÍCULO SEGUNDO. Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
 
-**Artículo Segundo.**
+ARTÍCULO TERCERO. Para efecto de las reformas al artículo 27 de la Ley de Planeación del Estado de Querétaro, el titular del Ejecutivo del Estado emitirá las disposiciones reglamentarias que correspondan, en un plazo no mayor a ciento veinte días hábiles posteriores al inicio de la vigencia de la presente Ley.
 
-Los artículos de instrucción Segundo al Décimo de la presente Ley, entrarán en vigor a partir del 01 de enero de 2020.
-
-**Artículo Tercero.**
-
-Se derogan todas las disposiciones de igual o menor jerarquía que se opongan a este Decreto.
-
-*[N. DE E. DE CONFORMIDAD CON EL ARTÍCULO NOVENO DE LA LEY PUBLICADA EN EL P. O. DE 22 DE DICIEMBRE DE 2019, SE DEROGA LA LEY QUE REFORMA, ADICIONA Y DEROGA DIVERSOS ORDENAMIENTOS PUBLICADA EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUERÉTARO "LA SOMBRA DE ARTEAGA" DEL 03 DE OCTUBRE DE 2018 Y REFORMADA MEDIANTE DECRETOS PUBLICADOS EN EL MISMO ÓRGANO DE DIFUSIÓN OFICIAL EN FECHAS 19 DE DICIEMBRE DE 2018 Y 30 DE JUNIO DE 2019, POR LO QUE ESTOS TRANSITORIOS QUEDAN DEROGADOS.]*
-
-P.O. 19 DE DICIEMBRE DE 2018.
-
-*[N. DE E. TRANSITORIOS DE LA "LEY QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE HACIENDA DEL ESTADO DE QUERÉTARO, DE LA LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE QUERÉTARO, DE LA LEY DE PLANEACIÓN DEL ESTADO DE QUERÉTARO, DE LA LEY QUE CREA EL INSTITUTO DE LA FUNCIÓN REGISTRAL DEL ESTADO DE QUERÉTARO Y DE LA LEY QUE EXPIDE LA LEY QUE CREA EL INSTITUTO DE LA FUNCIÓN REGISTRAL DEL ESTADO DE QUERÉTARO Y REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE HACIENDA DEL ESTADO DE QUERÉTARO, DEL CÓDIGO FISCAL DEL ESTADO DE QUERÉTARO, DE LA LEY DEL NOTARIADO DEL ESTADO DE QUERÉTARO, DE LA LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE QUERÉTARO, DE LA LEY DE HACIENDA DE LOS MUNICIPIOS DEL ESTADO DE QUERÉTARO, DE LA LEY DE ARCHIVOS DEL ESTADO DE QUERÉTARO, DEL CÓDIGO CIVIL DEL ESTADO DE QUERÉTARO, DEL CÓDIGO URBANO DEL ESTADO DE QUERÉTARO Y DE LA LEY QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE HACIENDA DEL ESTADO DE QUERÉTARO, DEL CÓDIGO FISCAL DEL ESTADO DE QUERÉTARO, DE LA LEY DE OBRA PÚBLICA DEL ESTADO DE QUERÉTARO, DE LA LEY DE ADQUISICIONES, ENAJENACIONES, ARRENDAMIENTOS Y CONTRATACIÓN DE SERVICIOS DEL ESTADO DE QUERÉTARO, DE LA LEY DE DEUDA PÚBLICA DEL ESTADO DE QUERÉTARO, DE LA LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE QUERÉTARO, DE LA LEY DE LA ADMINISTRACIÓN PÚBLICA PARAESTATAL DEL ESTADO DE QUERÉTARO Y DE LA LEY PARA EL DESARROLLO DE LOS JÓVENES DEL ESTADO DE QUERÉTARO".]*
-
-**Artículo PRIMERO.**
-
-La presente Ley entrará en vigor el 1 de enero de 2019.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
-
-**Artículo TERCERO.**
-
-Para efecto de las reformas al artículo 27 de la Ley de Planeación del Estado de Querétaro, el titular del Ejecutivo del Estado emitirá las disposiciones reglamentarias que correspondan, en un plazo no mayor a ciento veinte días hábiles posteriores al inicio de la vigencia de la presente Ley.
-
-**Artículo CUARTO.**
-
-Las disposiciones de vigencia anual relativas a la Ley de Hacienda del Estado de Querétaro, para el ejercicio fiscal 2019, serán las siguientes:
+ARTÍCULO CUARTO. Las disposiciones de vigencia anual relativas a la Ley de Hacienda del Estado de Querétaro, para el ejercicio fiscal 2019, serán las siguientes:
 
 I. Por la expedición de los oficios y certificaciones a que se refieren las fracciones III y IV del artículo 127 de la Ley de Hacienda del Estado de Querétaro, que realice la Dirección de Catastro respecto de bienes considerados como vivienda de interés social o popular, se causará un derecho equivalente a 1.25 UMA;
 
@@ -4024,7 +3662,7 @@ VII. El impuesto sobre diversiones y espectáculos públicos a que se refiere el
 
 VIII. Las obligaciones formales y sustantivas de los contribuyentes del Impuesto Sobre Loterías, Rifas, Sorteos, Concursos y Juegos con Apuestas, previsto por el Capítulo Sexto, del Título Tercero, de la Ley de Hacienda del Estado de Querétaro, se tendrán por cumplidas en su totalidad, por lo que se refiere a los ejercicios 2012, 2013 y 2014, en aquellos casos en los que hubiesen determinado y enterado dicho tributo correspondiente a los citados ejercicios fiscales, aplicando las deducciones a que se refieren los artículos 65, fracciones V y VI y 66, de la mencionada norma hacendaria en vigor a partir del 1º de enero del 2015;
 
-IX. Los derechos previstos en los artículos 169 Bis y 169 Ter de la Ley de Hacienda del Estado de Querétaro, podrán reducirse en los términos que establezca el Manual de Procedimientos del (sic) Querétaro Centro de Congresos y Querétaro Teatro Metropolitano;
+IX. Los derechos previstos en los artículos 169 Bis y 169 Ter de la Ley de Hacienda del Estado de Querétaro, podrán reducirse en los términos que establezca el Manual de Procedimientos del Querétaro Centro de Congresos y Querétaro Teatro Metropolitano;
 
 X. Siempre que se trate de vivienda de interés social o popular, los derechos que de conformidad con la Ley de Hacienda del Estado de Querétaro deban pagarse por los servicios que preste el Registro Público de la Propiedad y del Comercio que a continuación se describen, se causarán al 50 por ciento:
 
@@ -4064,65 +3702,35 @@ d) La inscripción de la cancelación de licencia de ejecución de obras de urba
 
 XIV. Las personas adultas mayores, los jubilados o pensionados y las personas con alguna discapacidad física que presenten la constancia correspondiente emitida por el Sistema Estatal para el Desarrollo Integral de la Familia, estarán exceptuadas del pago de los derechos relativos a la expedición de la constancia única de propiedad por parte del Registro Público de la Propiedad y del Comercio para efectos de obtener los beneficios previstos en las leyes municipales en materia del Impuesto Predial.
 
-*[N. DE E. DE CONFORMIDAD CON EL ARTÍCULO NOVENO DE LA LEY PUBLICADA EN EL P. O. DE 22 DE DICIEMBRE DE 2019, SE DEROGA LA LEY QUE REFORMA, ADICIONA Y DEROGA DIVERSOS ORDENAMIENTOS PUBLICADA EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUERÉTARO "LA SOMBRA DE ARTEAGA" DEL 03 DE OCTUBRE DE 2018 Y REFORMADA MEDIANTE DECRETOS PUBLICADOS EN EL MISMO ÓRGANO DE DIFUSIÓN OFICIAL EN FECHAS 19 DE DICIEMBRE DE 2018 Y 30 DE JUNIO DE 2019, POR LO QUE ESTOS TRANSITORIOS QUEDAN DEROGADOS.]*
+TRANSITORIOS 30 de junio de 2019 (P. O. No. 51)
 
-P.O. 30 DE JUNIO DE 2019.
+ARTÍCULO PRIMERO. La presente Ley entrará en vigor a partir del 1 de julio de 2019.
 
-*[N. DE E. TRANSITORIOS DE LA "LEY QUE REFORMA LOS ARTÍCULOS CUARTO Y QUINTO DE LA LEY QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE HACIENDA DEL ESTADO DE QUERÉTARO, DE LA LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE QUERÉTARO, DE LA LEY DE PLANEACIÓN DEL ESTADO DE QUERÉTARO, DE LA LEY QUE CREA EL INSTITUTO DE LA FUNCIÓN REGISTRAL DEL ESTADO DE QUERÉTARO Y DE LA LEY QUE EXPIDE LA LEY QUE CREA EL INSTITUTO DE LA FUNCIÓN REGISTRAL DEL ESTADO DE QUERÉTARO Y REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE HACIENDA DEL ESTADO DE QUERÉTARO, DEL CÓDIGO FISCAL DEL ESTADO DE QUERÉTARO, DE LA LEY DEL NOTARIADO DEL ESTADO DE QUERÉTARO, DE LA LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE QUERÉTARO, DE LA LEY DE HACIENDA DE LOS MUNICIPIOS DEL ESTADO DE QUERÉTARO, DE LA LEY DE ARCHIVOS DEL ESTADO DE QUERÉTARO, DEL CÓDIGO CIVIL DEL ESTADO DE QUERÉTARO, DEL CÓDIGO URBANO DEL ESTADO DE QUERÉTARO Y DE LA LEY QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE HACIENDA DEL ESTADO DE QUERÉTARO, DEL CÓDIGO FISCAL DEL ESTADO DE QUERÉTARO, DE LA LEY DE OBRA PÚBLICA DEL ESTADO DE QUERÉTARO, DE LA LEY DE ADQUISICIONES, ENAJENACIONES, ARRENDAMIENTOS Y CONTRATACIÓN DE SERVICIOS DEL ESTADO DE QUERÉTARO, DE LA LEY DE DEUDA PÚBLICA DEL ESTADO DE QUERÉTARO, DE LA LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE QUERÉTARO, DE LA LEY DE LA ADMINISTRACIÓN PÚBLICA PARAESTATAL DEL ESTADO DE QUERÉTARO Y DE LA LEY PARA EL DESARROLLO DE LOS JÓVENES DEL ESTADO DE QUERÉTARO, PUBLICADA EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUERÉTARO "LA SOMBRA DE ARTEAGA", DE FECHA 19 DE DICIEMBRE DE 2018".]*
+ARTÍCULO SEGUNDO. Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
 
-**Artículo PRIMERO.**
+ARTÍCULO TERCERO. Se autoriza a la Secretaría de Planeación y Finanzas del Poder Ejecutivo del Estado de Querétaro, para realizar las adecuaciones presupuestales necesarias a efecto de dar cumplimiento a lo dispuesto en la presente Ley.
 
-La presente Ley entrará en vigor a partir del 1 de julio de 2019.
+ARTÍCULO CUARTO. Atento a lo establecido en los Artículos Transitorios Segundo y Cuarto, primer párrafo, de la Ley que crea el Instituto de la Función Registral del Estado de Querétaro, y de conformidad con la fracción III del artículo 54 de la Ley de la Administración Pública Paraestatal del Estado de Querétaro, el Consejo Directivo de dicho organismo descentralizado deberá sesionar, previo al 1 de enero de 2020.
 
-**Artículo SEGUNDO.**
+ARTÍCULO QUINTO. Remítase al titular del Poder Ejecutivo del Estado de Querétaro para su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
 
-Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
+TRANSITORIOS 22 de diciembre de 2019 (P. O. No. 91)
 
-**Artículo TERCERO.**
+ARTÍCULO PRIMERO. La presente Ley entrará en vigor el 1 de enero de 2020.
 
-Se autoriza a la Secretaría de Planeación y Finanzas del Poder Ejecutivo del Estado de Querétaro, para realizar las adecuaciones presupuestales necesarias a efecto de dar cumplimiento a lo dispuesto en la presente Ley.
+ARTÍCULO SEGUNDO. Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
 
-**Artículo CUARTO.**
-
-Atento a lo establecido en los Artículos Transitorios Segundo y Cuarto, primer párrafo, de la Ley que crea el Instituto de la Función Registral del Estado de Querétaro, y de conformidad con la fracción III del artículo 54 de la Ley de la Administración Pública Paraestatal del Estado de Querétaro, el Consejo Directivo de dicho organismo descentralizado deberá sesionar, previo al 1 de enero de 2020.
-
-**Artículo QUINTO.**
-
-Remítase al titular del Poder Ejecutivo del Estado de Querétaro para su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro "La Sombra de Arteaga".
-
-P.O. 22 DE DICIEMBRE DE 2019.
-
-[N. DE. E. TRANSITORIOS DE LA “LEY QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE HACIENDA DEL ESTADO DE QUERÉTARO, DE LA LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE QUERÉTARO, DE LA LEY DE PLANEACIÓN DEL ESTADO DE QUERÉTARO, DE LA LEY PARA EL MANEJO DE LOS RECURSOS PÚBLICOS DEL ESTADO DE QUERÉTARO, DE LA LEY DE ADQUISICIONES, ENAJENACIONES, ARRENDAMIENTOS Y CONTRATACIÓN DE SERVICIOS DEL ESTADO DE QUERÉTARO, DEL CÓDIGO FISCAL DEL ESTADO DE QUERÉTARO, DE LA LEY ORGÁNICA MUNICIPAL DEL ESTADO DE QUERÉTARO, DE LA LEY DE CAMBIO CLIMÁTICO PARA EL ESTADO DE QUERÉTARO, Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY QUE EXPIDE LA LEY QUE CREA EL INSTITUTO DE LA FUNCIÓN REGISTRAL DEL ESTADO DE QUERÉTARO Y REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE HACIENDA DEL ESTADO DE QUERÉTARO, DEL CÓDIGO FISCAL DEL ESTADO DE QUERÉTARO, DE LA LEY DEL NOTARIADO DEL ESTADO DE QUERÉTARO, DE LA LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE QUERÉTARO, DE LA LEY DE HACIENDA DE LOS MUNICIPIOS DEL ESTADO DE QUERÉTARO, DE LA LEY DE ARCHIVOS DEL ESTADO DE QUERÉTARO, DEL CÓDIGO CIVIL DEL ESTADO DE QUERÉTARO, DEL CÓDIGO URBANO DEL ESTADO DE QUERÉTARO Y DE LA LEY QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE HACIENDA DEL ESTADO DE QUERÉTARO, DEL CÓDIGO FISCAL DEL ESTADO DE QUERÉTARO, DE LA LEY DE OBRA PÚBLICA DEL ESTADO DE QUERÉTARO, DE LA LEY DE ADQUISICIONES, ENAJENACIONES, ARRENDAMIENTOS Y CONTRATACIÓN DE SERVICIOS DEL ESTADO DE QUERÉTARO, DE LA LEY DE DEUDA PÚBLICA DEL ESTADO DE QUERÉTARO, DE LA LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE QUERÉTARO, DE LA LEY DE ADMINISTRACIÓN PÚBLICA PARAESTATAL DEL ESTADO DE QUERÉTARO Y DE LA LEY PARA EL DESARROLLO DE LOS JÓVENES DEL ESTADO DE QUERÉTARO, PUBLICADA EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUERÉTARO "LA SOMBRA DE ARTEAGA" DEL 03 DE OCTUBRE DE 2018 Y REFORMADA MEDIANTE DECRETOS PUBLICADOS EN EL MISMO ÓRGANO DE DIFUSIÓN OFICIAL EN FECHAS 19 DE DICIEMBRE DE 2018 Y 30 DE JUNIO DE 2019”.]
-
-**Artículo PRIMERO.**
-
-La presente Ley entrará en vigor el 1 de enero de 2020.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas las disposiciones de igual o menor jerarquía que contravengan·a la presente Ley.
-
-**Artículo TERCERO.**
-
-Con relación a las reformas de los artículos 4 y 36 de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro relativas a la Unidad de Comunicación Social y Atención Ciudadana, las alusiones a la Coordinación de Comunicación Social contenidas en otras disposiciones legales y reglamentarias, administrativas, así como en cualquier otro instrumento jurídico, se entenderán hechas a dicha Unidad, debiéndose expedir las disposiciones reglamentarias que resulten necesarias para el cumplimiento de lo dispuesto en esta Ley.
+ARTÍCULO TERCERO. Con relación a las reformas de los artículos 4 y 36 de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro relativas a la Unidad de Comunicación Social y Atención Ciudadana, las alusiones a la Coordinación de Comunicación Social contenidas en otras disposiciones legales y reglamentarias, administrativas, así como en cualquier otro instrumento jurídico, se entenderán hechas a dicha Unidad, debiéndose expedir las disposiciones reglamentarias que resulten necesarias para el cumplimiento de lo dispuesto en esta Ley.
 
 Los asuntos en trámite o procedimientos iniciados ante la Coordinación de Comunicación Social que se encuentren pendientes de atender o de resolución a la entrada en vigor de la presente Ley, serán sustanciados por la Unidad de Comunicación Social y Atención Ciudadana.
 
-**Artículo CUARTO.**
+ARTÍCULO CUARTO. De conformidad con lo previsto en el Artículo Noveno de la presente Ley, se extingue el organismo público descentralizado del Poder Ejecutivo del Estado de Querétaro, denominado Instituto de la Función Registral del Estado de Querétaro, creado mediante Ley publicada el 3 de octubre de 2018 en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
 
-De conformidad con lo previsto en el Artículo Noveno de la presente Ley, se extingue el organismo público descentralizado del Poder Ejecutivo del Estado de Querétaro, denominado Instituto de la Función Registral del Estado de Querétaro, creado mediante Ley publicada el 3 de octubre de 2018 en el Periódico Oficial del Gobierno del Estado de Querétaro "La Sombra de Arteaga".
+ARTÍCULO QUINTO. Se autoriza al Director del Registro Público de la Propiedad y del Comercio a efecto de que realice los trámites correspondientes a la cancelación de los registros fiscales y administrativos que se hubiesen generado para efectos de la operación del Instituto de la Función Registral del Estado de Querétaro, así como para la terminación de los instrumentos jurídicos que se hubiesen celebrado con las instituciones financieras para su entrada en operación.
 
-**Artículo QUINTO.**
+ARTÍCULO SEXTO. Las alusiones al Instituto de la Función Registral del Estado de Querétaro contenidas en otras disposiciones legales y reglamentarias, administrativas, así como en cualquier otro instrumento jurídico, se entenderán hechas al Registro Público de la Propiedad y del Comercio, así como al Archivo General de Notarías, ambos del Estado Libre y Soberano de Querétaro, cuando de acuerdo al contexto y al ámbito competencial que corresponda, se refieran a dicho Registro o Archivo.
 
-Se autoriza al Director del Registro Público de la Propiedad y del Comercio a efecto de que realice los trámites correspondientes a la cancelación de los registros fiscales y administrativos que se hubiesen generado para efectos de la operación del Instituto de la Función Registral del Estado de Querétaro, así como para la terminación de los instrumentos jurídicos que se hubiesen celebrado con las instituciones financieras para su entrada en operación.
-
-**Artículo SEXTO.**
-
-Las alusiones al Instituto de la Función Registral del Estado de Querétaro contenidas en otras disposiciones legales y reglamentarias, administrativas, así como en cualquier otro instrumento jurídico, se entenderán hechas al Registro Público de la Propiedad y del Comercio, así como al Archivo General de Notarías, ambos del Estado Libre y Soberano de Querétaro, cuando de acuerdo al contexto y al ámbito competencial que corresponda, se refieran a dicho Registro o Archivo.
-
-**Artículo SÉPTIMO.**
-
-Las disposiciones de vigencia anual relativas a la Ley de Hacienda del Estado de Querétaro, para el ejercicio fiscal 2020, serán las siguientes:
+ARTÍCULO SÉPTIMO. Las disposiciones de vigencia anual relativas a la Ley de Hacienda del Estado de Querétaro, para el ejercicio fiscal 2020, serán las siguientes:
 
 I. Por la expedición de los oficios y certificaciones a que se refieren las fracciones III y IV del artículo 127 de la Ley de Hacienda del Estado de Querétaro, que realice la Dirección de Catastro respecto de bienes considerados como vivienda de interés social o popular, se causará un derecho equivalente a 1.25 UMA;
 
@@ -4168,7 +3776,7 @@ Los citados contribuyentes, tenedores o usuarios, para comprobar la vigencia de 
 
 VIII. El impuesto sobre diversiones y espectáculos públicos a que se refiere el Capítulo Quinto, del Título Tercero, de la Ley de Hacienda del Estado de Querétaro, se reducirá en un 100%. En este caso, los contribuyentes no deberán cumplir con las obligaciones formales relativas a dicha contribución;
 
-IX. Los derechos previstos en los artículos 169 Bis y 169 Ter de la Ley de Hacienda del Estado de Querétaro, podrán reducirse en los términos que establezca el Manual de Procedimientos del (sic) Querétaro Centro de Congresos y Querétaro Teatro Metropolitano;
+IX. Los derechos previstos en los artículos 169 Bis y 169 Ter de la Ley de Hacienda del Estado de Querétaro, podrán reducirse en los términos que establezca el Manual de Procedimientos del Querétaro Centro de Congresos y Querétaro Teatro Metropolitano;
 
 X. Siempre que se trate de vivienda de interés social o popular, los derechos que de conformidad con la Ley de Hacienda del Estado de Querétaro deban pagarse por los servicios que preste el Registro Público de la Propiedad y del Comercio que a continuación se describen, se causarán al 50 por ciento:
 
@@ -4210,79 +3818,51 @@ XIV. Las personas adultas mayores, los jubilados o pensionados y las personas co
 
 XV. Los recursos derivados de aprovechamientos relativos al concepto de multas y sanciones, por incumplimiento a las disposiciones en materia de verificación vehicular, se destinarán al Fondo para la Protección Ambiental y el Desarrollo Sustentable en Querétaro, a que se refiere la Ley de Protección Ambiental para el Desarrollo Sustentable del Estado de Querétaro y los Programas que se financien con dicho Fondo.
 
-P.O. 30 DE SEPTIEMBRE DE 2021.
+TRANSITORIOS 30 de septiembre de 2021 (P. O. No. 87)
 
-*[N. DE E. TRANSITORIOS DE LA “LEY QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA ADMINISTRACIÓN PÚBLICA DEL ESTADO DE QUERÉTARO”.]*
+ARTÍCULO PRIMERO. La presente Ley entrará en vigor el día 1 de octubre de 2021, salvo disposición en contrario.
 
-**Artículo PRIMERO.**
+ARTÍCULO SEGUNDO. Se derogan todas las disposiciones de igual o menor jerarquía que se opongan a la Presente Ley.
 
-La presente Ley entrará en vigor el día 1 de octubre de 2021, salvo disposición en contrario.
+ARTÍCULO TERCERO. Las referencias a la Secretaría de Planeación y Finanzas del Poder Ejecutivo, previstas en los ordenamientos legales, se entenderán a favor de la Secretaría de Finanzas del Poder Ejecutivo, salvo disposición expresa en contrario.
 
-**Artículo SEGUNDO.**
+ARTÍCULO CUARTO. Los procedimientos iniciados con anterioridad a la vigencia de la presente
 
-Se derogan todas las disposiciones de igual o menor jerarquía que se opongan a la Presente Ley.
+*reforma, por la Secretaría de Planeación y Finanzas del Poder Ejecutivo, serán concluidos con todos sus alcances, efectos y facultades por la Secretaría de Finanzas del Poder Ejecutivo, atendiendo a su competencia.*
 
-**Artículo TERCERO.**
+ARTÍCULO QUINTO. Las unidades administrativas de la Secretaría de Planeación y Finanzas conservan su denominación y atribuciones y se entenderán adscritas a la Secretaría de Finanzas del Poder Ejecutivo el Estado.
 
-Las referencias a la Secretaría de Planeación y Finanzas del Poder Ejecutivo, previstas en los ordenamientos legales, se entenderán a favor de la Secretaría de Finanzas del Poder Ejecutivo, salvo disposición expresa en contrario.
+ARTÍCULO SEXTO. Se instruye a todos los órganos y áreas de la presente Ley para que toda aquella papelería impresa con la denominación de Secretaría de Planeación y Finanzas continuará su uso hasta el 31 de diciembre de 2021; por lo que todos los trámites que se expidan en dicha temporalidad tendrán vigencia y reconocimiento en los términos y alcances de la normativa.
 
-**Artículo CUARTO.**
+ARTÍCULO SÉPTIMO. Todas las referencias previstas en otras disposiciones jurídicas a la Unidad de Comunicación Social y Atención Ciudadana se entenderán realizadas a la Unidad de Comunicación Social.
 
-Los procedimientos iniciados con anterioridad a la vigencia de la presente reforma, por la Secretaría de Planeación y Finanzas del Poder Ejecutivo, serán concluidos con todos sus alcances, efectos y facultades por la Secretaría de Finanzas del Poder Ejecutivo, atendiendo a su competencia.
+ARTÍCULO OCTAVO. Las investigaciones, procedimientos e impugnaciones que se encuentren en trámite ante la Secretaría de la Contraloría o por los Órganos Internos de Control de las dependencias del Poder Ejecutivo, serán concluidas por dichas autoridades, de conformidad con las disposiciones vigentes al momento de su inicio.
 
-**Artículo QUINTO.**
+ARTÍCULO NOVENO. Las referencias a la Oficina de la Gubernatura del Poder Ejecutivo, previstas en los ordenamientos legales, se entenderán a favor de la Jefatura de Gabinete, salvo disposición expresa en contrario.
 
-Las unidades administrativas de la Secretaría de Planeación y Finanzas conservan su denominación y atribuciones y se entenderán adscritas a la Secretaría de Finanzas del Poder Ejecutivo el (sic) Estado.
+ARTÍCULO DÉCIMO. Los procedimientos iniciados con anterioridad a la vigencia de la presente
 
-**Artículo SEXTO.**
+*reforma, por la Oficina de la Gubernatura del Poder Ejecutivo, serán concluidos por la Jefatura de Gabinete del Poder Ejecutivo, atendiendo a su competencia.*
 
-Se instruye a todos los órganos y áreas de la presente Ley para que toda aquella papelería impresa con la denominación de Secretaría de Planeación y Finanzas continuará su uso hasta el 31 de diciembre de 2021; por lo que todos los trámites que se expidan en dicha temporalidad tendrán vigencia y reconocimiento en los términos y alcances de la normativa.
-
-**Artículo SÉPTIMO.**
-
-Todas las referencias previstas en otras disposiciones jurídicas a la Unidad de Comunicación Social y Atención Ciudadana se entenderán realizadas a la Unidad de Comunicación Social.
-
-**Artículo OCTAVO.**
-
-Las investigaciones, procedimientos e impugnaciones que se encuentren en trámite ante la Secretaría de la Contraloría o por los Órganos Internos de Control de las dependencias del Poder Ejecutivo, serán concluidas por dichas autoridades, de conformidad con las disposiciones vigentes al momento de su inicio.
-
-**Artículo NOVENO.**
-
-Las referencias a la Oficina de la Gubernatura del Poder Ejecutivo, previstas en los ordenamientos legales, se entenderán a favor de la Jefatura de Gabinete, salvo disposición expresa en contrario.
-
-**Artículo DÉCIMO.**
-
-Los procedimientos iniciados con anterioridad a la vigencia de la presente reforma, por la Oficina de la Gubernatura del Poder Ejecutivo, serán concluidos por la Jefatura de Gabinete del Poder Ejecutivo, atendiendo a su competencia.
-
-**Artículo DÉCIMO PRIMERO.**
-
-Los recursos humanos, materiales y financieros con que cuenta la Comisión Estatal de Mejora Regulatoria, formarán parte de la Secretaría de Planeación y Participación Ciudadana del Poder Ejecutivo del Estado.
+ARTÍCULO DÉCIMO PRIMERO. Los recursos humanos, materiales y financieros con que cuenta la Comisión Estatal de Mejora Regulatoria, formarán parte de la Secretaría de Planeación y Participación Ciudadana del Poder Ejecutivo del Estado.
 
 Los trabajadores de la Comisión Estatal de Mejora Regulatoria, por virtud de la presente Ley, se transferirán a la Secretaría de Planeación y Participación Ciudadana del Poder Ejecutivo del Estado, conservando los de base sus derechos laborales, de conformidad con las disposiciones aplicables.
 
-**Artículo DÉCIMO SEGUNDO.**
-
-Los recursos humanos, materiales y financieros con que cuenta la Unidad de Transparencia del Poder Ejecutivo, formarán parte de la Secretaría de la Contraloría del Poder Ejecutivo del Estado.
+ARTÍCULO DÉCIMO SEGUNDO. Los recursos humanos, materiales y financieros con que cuenta la Unidad de Transparencia del Poder Ejecutivo, formarán parte de la Secretaría de la Contraloría del Poder Ejecutivo del Estado.
 
 Los trabajadores de la Unidad de Transparencia del Poder Ejecutivo del Estado, por virtud de la presente Ley, se transferirán a la Secretaría de la Contraloría del Poder Ejecutivo del Estado, conservando los de base sus derechos laborales, de conformidad con las disposiciones aplicables.
 
-(F. DE E., P.O. 8 DE OCTUBRE DE 2021)
+ARTÍCULO DÉCIMO TERCERO. Los recursos humanos, materiales y financieros con que cuenta la Coordinación de Atención Ciudadana de la Unidad de Comunicación Social, formarán parte de la Secretaría Particular, Órgano Adscrito a la Jefatura de Gabinete del Poder Ejecutivo del Estado. (Fe de erratas según oficio SSP/235/21/LX emitido por la Presidenta de la Mesa Directiva de la LX Legislatura del Estado de Querétaro, publicado en el P. O. No. 91, 8-X-21)
 
-**Artículo DÉCIMO TERCERO.**
+Los trabajadores de Coordinación de Atención Ciudadana de la Unidad de Comunicación Social, por virtud de la presente Ley, se transferirán a la Secretaría Particular, Órgano Adscrito a la Jefatura de Gabinete del Poder Ejecutivo del Estado, conservando los de base sus derechos laborales, de conformidad con las disposiciones aplicables. (Fe de erratas según oficio SSP/235/21/LX emitido por la Presidenta de la Mesa Directiva de la LX Legislatura del Estado de Querétaro, publicado en el P.
 
-Los recursos humanos, materiales y financieros con que cuenta la Coordinación de Atención Ciudadana de la Unidad de Comunicación Social, formarán parte de la Secretaría Particular, Órgano Adscrito a la Jefatura de Gabinete del Poder Ejecutivo del Estado.
+O. No. 91, 8-X-21)
 
-(F. DE E., P.O. 8 DE OCTUBRE DE 2021)
-
-Los trabajadores de (sic) Coordinación de Atención Ciudadana de la Unidad de Comunicación Social, por virtud de la presente Ley, se transferirán a la Secretaría Particular, Órgano Adscrito a la Jefatura de Gabinete del Poder Ejecutivo del Estado, conservando los de base sus derechos laborales, de conformidad con las disposiciones aplicables.
-
-**Artículo DÉCIMO CUARTO.**
-
-La reforma a la Ley de Transparencia y Acceso a la Información Pública del Estado de Querétaro entrará en vigor a partir del 1 de octubre de 2021, de conformidad con los siguientes términos:
+ARTÍCULO DÉCIMO CUARTO. La reforma a la Ley de Transparencia y Acceso a la Información Pública del Estado de Querétaro entrará en vigor a partir del 1 de octubre de 2021, de conformidad con los siguientes términos:
 
 I. Se incorporan a la Comisión de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Querétaro, los recursos materiales y financieros de la Comisión de Transparencia y Acceso a la Información Pública del Estado de Querétaro, así como los servidores públicos adscritos a ésta, los cuales conservarán sus derechos adquiridos.
 
-II. A partir de la entrada en vigor de la presente Ley, toda referencia que se haga en (sic) ley, reglamento, decreto o acuerdo, a la Comisión de Transparencia y Acceso a la Información Pública del Estado de Querétaro, se entenderá realizada a la Comisión de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Querétaro.
+II. A partir de la entrada en vigor de la presente Ley, toda referencia que se haga en ley, reglamento, decreto o acuerdo, a la Comisión de Transparencia y Acceso a la Información Pública del Estado de Querétaro, se entenderá realizada a la Comisión de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Querétaro.
 
 III. Se autoriza a la Secretaría de Finanzas del Poder Ejecutivo del Estado para realizar las adecuaciones presupuestales derivadas de los requerimientos de la Comisión de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Querétaro, como ente público autónomo.
 
@@ -4290,55 +3870,31 @@ IV. A partir del ejercicio fiscal 2022, se otorgará un presupuesto adecuado y s
 
 V. Dentro del plazo de 120 días hábiles contados a partir del inicio de vigencia de la presente Ley, se expedirán los reglamentos de la Comisión de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Querétaro. En tanto no se expidan las disposiciones reglamentarias a que hace referencia el presente artículo, estarán vigentes las disposiciones reglamentarias de la Comisión de Transparencia y Acceso a la Información Pública del Estado de Querétaro.
 
-**Artículo DÉCIMO QUINTO.**
+ARTÍCULO DÉCIMO QUINTO. Para la creación o modificación de las unidades administrativas que se contemplan dentro de la presente reforma, se procederá a realizar las adecuaciones presupuestales conforme a la disponibilidad financiera del presente ejercicio y lo correspondiente en el Presupuesto de Egresos del Estado de Querétaro para el ejercicio fiscal 2022.
 
-Para la creación o modificación de las unidades administrativas que se contemplan dentro de la presente reforma, se procederá a realizar las adecuaciones presupuestales conforme a la disponibilidad financiera del presente ejercicio y lo correspondiente en el Presupuesto de Egresos del Estado de Querétaro para el ejercicio fiscal 2022.
+ARTÍCULO DÉCIMO SEXTO. Para la creación de la Secretaría de Planeación y Participación Ciudadana del Poder Ejecutivo, así como las unidades administrativas que la conforman, la Secretaría de Finanzas del Poder Ejecutivo estará facultada para realizar las adecuaciones presupuestales conforme a la disponibilidad financiera del presente ejercicio y lo correspondiente en el Presupuesto de Egresos del Estado de Querétaro para el ejercicio fiscal 2022.
 
-**Artículo DÉCIMO SEXTO.**
+TRANSITORIOS 23 de diciembre de 2021 (P. O. No. 109)
 
-Para la creación de la Secretaría de Planeación y Participación Ciudadana del Poder Ejecutivo, así como las unidades administrativas que la conforman, la Secretaría de Finanzas del Poder Ejecutivo estará facultada para realizar las adecuaciones presupuestales conforme a la disponibilidad financiera del presente ejercicio y lo correspondiente en el Presupuesto de Egresos del Estado de Querétaro para el ejercicio fiscal 2022.
+ARTÍCULO PRIMERO. La presente Ley entrará en vigor el 1 de enero de 2022, bajo las modalidades previstas en los artículos subsecuentes.
 
-P.O. 23 DE DICIEMBRE DE 2021.
+ARTÍCULO SEGUNDO. Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
 
-[N. DE E. TRANSITORIOS DE LA “LEY QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE HACIENDA DEL ESTADO DE QUERÉTARO, DE LA LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE QUERÉTARO, DEL CÓDIGO FISCAL DEL ESTADO DE QUERÉTARO, DE LA LEY PARA EL MANEJO DE LOS RECURSOS PÚBLICOS DEL ESTADO DE QUERÉTARO, DE LA LEY DE ADQUISICIONES, ENAJENACIONES, ARRENDAMIENTOS Y CONTRATACIÓN DE SERVICIOS DEL ESTADO DE QUERÉTARO, DE LA LEY DE COORDINACIÓN FISCAL ESTATAL INTERMUNICIPAL DEL ESTADO DE QUERÉTARO, DE LA LEY DE CATASTRO PARA EL ESTADO DE QUERÉTARO Y DE LA LEY DE OBRA PÚBLICA DEL ESTADO DE QUERÉTARO”.
-
-**Artículo PRIMERO.**
-
-La presente Ley entrará en vigor el 1 de enero de 2022, bajo las modalidades previstas en los artículos subsecuentes.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
-
-**Artículo TERCERO.**
-
-Se abroga la Ley de Catastro para el Estado de Querétaro, publicada en el Periódico Oficial del Gobierno del Estado de Querétaro "La Sombra de Arteaga" de fecha 20 de marzo de 1997.
+ARTÍCULO TERCERO. Se abroga la Ley de Catastro para el Estado de Querétaro, publicada en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga” de fecha 20 de marzo de 1997.
 
 Los asuntos o procedimientos generados ante la Dirección de Catastro de la Secretaría de Finanzas del Poder Ejecutivo antes de la entrada en vigor de la presente Ley, serán sustanciados conforme a las disposiciones de la Ley de Catastro para el Estado de Querétaro vigentes al momento de su inicio, y a la que se hace referencia en el párrafo que antecede.
 
-**Artículo CUARTO.**
+ARTÍCULO CUARTO. Las disposiciones aplicables al uso de medios digitales por los servidores públicos y demás trámites y servicios, se implementarán gradualmente conforme a las bases y lineamientos que publique la Unidad Administrativa correspondiente, de conformidad con la suficiencia presupuestal y las capacidades para desarrollar la infraestructura tecnológica.
 
-Las disposiciones aplicables al uso de medios digitales por los servidores públicos y demás trámites y servicios, se implementarán gradualmente conforme a las bases y lineamientos que publique la Unidad Administrativa correspondiente, de conformidad con la suficiencia presupuestal y las capacidades para desarrollar la infraestructura tecnológica.
+ARTÍCULO QUINTO. Los sujetos obligados a los impuestos previstos en el Capítulo Noveno del Título Tercero de la Ley de Hacienda del Estado de Querétaro que hayan iniciado sus operaciones con anterioridad a la entrada en vigor de la presente Ley, darán cumplimiento a la obligación de empadronarse, dentro del mes siguiente a que cobre vigencia esta Ley.
 
-**Artículo QUINTO.**
+ARTÍCULO SEXTO. Los artículos 51 BIS, 51 BIS-1, 51 BIS-2 y 52 TER del Código Fiscal del Estado de Querétaro entrarán en vigor cuando cobren vigencia los instrumentos jurídicos respectivos.
 
-Los sujetos obligados a los impuestos previstos en el Capítulo Noveno del Título Tercero de la Ley de Hacienda del Estado de Querétaro que hayan iniciado sus operaciones con anterioridad a la entrada en vigor de la presente Ley, darán cumplimiento a la obligación de empadronarse, dentro del mes siguiente a que cobre vigencia esta Ley.
+ARTÍCULO SÉPTIMO. Tratándose de la Ley de Hacienda para el Estado de Querétaro y de la Ley de Ingresos para el Ejercicio Fiscal 2022, respecto de los recursos de libre disposición y las disponibilidades que no hayan sido comprometidos al 31 de diciembre de 2021, en términos de la Ley para el Manejo de los Recursos Públicos del Estado de Querétaro, podrán destinarlos para cubrir las necesidades señaladas en el cuarto párrafo del artículo 55 de dicha Ley, así como a la estabilidad de las finanzas del Estado, atendiendo a lo establecido en el Plan Estatal de Desarrollo del Estado de Querétaro 2021-2027, así como para la inversión pública productiva en términos de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
 
-**Artículo SEXTO.**
+ARTÍCULO OCTAVO. La recaudación obtenida con motivo del 1 por ciento (uno por ciento) adicional contenido en el artículo 72 de la Ley de Hacienda del Estado de Querétaro, será destinada preferentemente a proyectos de infraestructura, inversión pública productiva, obligaciones contraídas por el Estado, fondos de contingencia y fondos de reserva.
 
-Los artículos 51 BIS, 51 BIS-1, 51 B1S-2 y 52 TER del Código Fiscal del Estado de Querétaro entrarán en vigor cuando cobren vigencia los instrumentos jurídicos respectivos.
-
-**Artículo SÉPTIMO.**
-
-Tratándose de la Ley de Hacienda para el Estado de Querétaro y de la Ley de Ingresos para el Ejercicio Fiscal 2022, respecto de los recursos de libre disposición y las disponibilidades que no hayan sido comprometidos al 31 de diciembre de 2021, en términos de la Ley para el Manejo de los Recursos Públicos del Estado de Querétaro, podrán destinarlos para cubrir las necesidades señaladas en el cuarto párrafo del artículo 55 de dicha Ley, así como a la estabilidad de las finanzas del Estado, atendiendo a lo establecido en el Plan Estatal de Desarrollo del Estado de Querétaro 2021-2027, así como para la inversión pública productiva en términos de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
-
-**Artículo OCTAVO.**
-
-La recaudación obtenida con motivo del 1 por ciento (uno por ciento) adicional contenido en el artículo 72 de la Ley de Hacienda del Estado de Querétaro, será destinada preferentemente a proyectos de infraestructura, inversión pública productiva, obligaciones contraídas por el Estado, fondos de contingencia y fondos de reserva.
-
-**Artículo NOVENO.**
-
-Las disposiciones de vigencia anual relativas a la Ley de Hacienda del Estado de Querétaro, para el ejercicio fiscal 2022, serán las siguientes:
+ARTÍCULO NOVENO. Las disposiciones de vigencia anual relativas a la Ley de Hacienda del Estado de Querétaro, para el ejercicio fiscal 2022, serán las siguientes:
 
 I. Por la expedición de los oficios y certificaciones a que se refieren las fracciones III y IV del artículo 127 de la Ley de Hacienda del Estado de Querétaro, se autoriza a la Dirección de Catastro adscrita a la Secretaría de Finanzas, a realizar la aplicación del cobro del derecho equivalente a 1.25 UMA, respecto de bienes considerados como vivienda de interés social o popular.
 
@@ -4358,7 +3914,9 @@ c) La expedición de copias certificadas de actas del estado civil de las person
 
 IV. Los contribuyentes que realicen el pago de los derechos por refrendo de licencias para almacenaje, venta, porteo y consumo de bebidas alcohólicas, de manera anticipada al periodo establecido para tal efecto en el artículo 88 de la Ley de Hacienda del Estado de Querétaro, obtendrán los siguientes beneficios:
 
-PERIODO DE PAGO DESCUENTO
+PERIODO DE DESCUENTO
+
+PAGO
 
 Enero 2022 10 por ciento
 
@@ -4376,7 +3934,7 @@ Se autoriza a las autoridades fiscales la aplicación de la cancelación de los 
 
 VII. Las personas que resulten beneficiarias de los apoyos contenidos en el Programa de Apoyo a la Tenencia gozarán de una reducción en el impuesto sobre tenencia o uso de vehículos previsto en la Ley de Hacienda del Estado de Querétaro a su cargo, de hasta el noventa y nueve por ciento; debiendo la Secretaría de Finanzas realizar las autorizaciones a través de los lineamientos de aplicación correspondientes.
 
-VIII. Las autoridades fiscales podrán restituir las cantidades pagadas por los derechos particulares por concepto de derechos contenidos en la Ley de Hacienda del Estado de Querétaro, siempre y cuando:
+VIII. Las autoridades fiscales podrán restituir las cantidades pagadas por los particulares por concepto de derechos contenidos en la Ley de Hacienda del Estado de Querétaro, siempre y cuando:
 
 a) Los particulares hayan promovido un medio de defensa en materia de constitucionalidad, con motivo del pago de los derechos a que hace referencia el primer párrafo de esta fracción;
 
@@ -4392,15 +3950,15 @@ IX. Por la expedición de placas metálicas, tarjeta de circulación y calcoman�
 
 X. Para el pago de los derechos establecidos en la fracción II del artículo 157 de la Ley de Hacienda del Estado de Querétaro, causarán y pagarán con la aplicación de los siguientes beneficios durante el primer trimestre de 2022:
 
-LUGAR DE PAGO DESCUENTO
+DESCUENTO
 
-Enero a Marzo 2022
+LUGAR DE PAGO Enero a Marzo 2022
 
 Cajas recaudadoras en Oficinas 15 por ciento
 
-Medio digitales de pago 30 por ciento
+Medios digitales de pago 30 por ciento
 
-Establecimientos autorizados (instituciones bancarias, tiendas de autoservicio y conveniencia, entre otros) 30 por ciento
+Establecimientos autorizados (instituciones bancarias, tiendas de 30 por ciento autoservicio y conveniencia, entre otros)
 
 XI. Se autoriza a la Secretaría de Finanzas, para que respecto al impuesto sobre diversiones y espectáculos públicos a que se refiere el Capítulo Quinto, del Título Tercero, de la Ley de Hacienda del Estado de Querétaro, aplique un factor de reducción de hasta el 50 por ciento.
 
@@ -4436,7 +3994,7 @@ XVI. No se causarán los derechos previstos en la Ley de Hacienda del Estado de 
 
 a) El acto en el que conste la reestructuración de los créditos señalados en el artículo 100 de la Ley de Hacienda del Estado de Querétaro, siempre que en los archivos de dicho Registro se encuentre la anotación del crédito inicial.
 
-b) El testimonio en el que conste la adquisición de inmuebles, efectuada por personas morales y personas físicas con actividad empresarial, con excepción de aquellos cuyo fin u objeto social consista en la venta de bienes inmuebles, siempre que los inmuebles adquiridos se destinen para el establecimiento de sus instalaciones operativas o administrativas y propicien con ello la generación de empleos.
+b) El testimonio en el que conste la adquisición de inmuebles, efectuada por personas morales y personas físicas con actividad empresarial, con excepción de aquellas cuyo fin u objeto social consista en la venta de bienes inmuebles, siempre que los inmuebles adquiridos se destinen para el establecimiento de sus instalaciones operativas o administrativas y propicien con ello la generación de empleos.
 
 c) El testimonio en el que conste la adquisición de negociaciones en operación, por parte de personas morales y personas físicas con actividad empresarial, siempre que con ello se propicie el mantenimiento de empleos.
 
@@ -4446,7 +4004,7 @@ XVII. Las personas adultas mayores, los jubilados o pensionados y las personas c
 
 XVIII. Los recursos derivados de aprovechamientos relativos al concepto de multas y sanciones, por incumplimiento a las disposiciones en materia de verificación vehicular, se destinarán al Fondo para la Protección Ambiental y el Desarrollo Sustentable en Querétaro, a que se refiere el Código Ambiental del Estado de Querétaro y los Programas que se financien con dicho Fondo.
 
-XIX. Se autoriza a la Secretaría de Seguridad Ciudadana para la creación de Programas Estatales para para (sic) la aplicación de un factor de reducción de hasta el setenta y cinco por ciento del cobro por concepto de los derechos que, de conformidad con lo previsto en el Capítulo Décimo Primero del Título Cuarto de la Ley de Hacienda del Estado de Querétaro, deban pagarse por los servicios que preste la citada dependencia, previa validación de la Secretaría de Finanzas.
+XIX. Se autoriza a la Secretaría de Seguridad Ciudadana para la creación de Programas Estatales para para la aplicación de un factor de reducción de hasta el setenta y cinco por ciento del cobro por concepto de los derechos que, de conformidad con lo previsto en el Capítulo Décimo Primero del Título Cuarto de la Ley de Hacienda del Estado de Querétaro, deban pagarse por los servicios que preste la citada dependencia, previa validación de la Secretaría de Finanzas.
 
 XX. Se faculta al Titular de la Secretaría de Finanzas del Poder Ejecutivo para que, en el ejercicio de sus facultades, expida los acuerdos administrativos necesarios para el manejo de los asuntos financieros y tributarios del Estado.
 
@@ -4466,57 +4024,31 @@ Así mismo, en términos del numeral 170 de la Ley de Hacienda del Estado de Que
 
 XXV. Para los Asentamientos en proceso de regularización con la Comisión de Regularización de la Tenencia de la Tierra (CORETT), actualmente Instituto Nacional del Suelo Sustentable (INSUS), con el Instituto de la Vivienda del Estado de Querétaro (IVEQ) o la Secretaría de Desarrollo Social del Estado de Querétaro (SEDESOQ), o cualquier otro programa de regularización del Estado o de los Municipios en dicha materia podrán contar con estímulos fiscales previa validación de la Secretaría de Finanzas.
 
-**Artículo DÉCIMO.**
+ARTÍCULO DÉCIMO. Envíese al titular del Poder Ejecutivo del Estado, para su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
 
-Envíese al titular del Poder Ejecutivo del Estado, para su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro "La Sombra de Arteaga".
+TRANSITORIOS 22 de diciembre de 2022 (P. O. No. 89)
 
-P.O. 22 DE DICIEMBRE DE 2022.
+ARTÍCULO PRIMERO. La presente Ley entrará en vigor el 1 de enero de 2023, bajo las modalidades previstas en ésta disposición y los artículos subsecuentes. (Ref. P. O. No. 5, 27-I-23)
 
-*[N. DE E. TRANSITORIOS DE LA "LEY QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE HACIENDA DEL ESTADO DE QUERÉTARO, DE LA LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE QUERÉTARO, DE LA LEY DE LA ADMINISTRACIÓN PÚBLICA PARAESTATAL DEL ESTADO DE QUERÉTARO, DE LA LEY DE HACIENDA DE LOS MUNICIPIOS DEL ESTADO DE QUERÉTARO, DEL CÓDIGO FISCAL DEL ESTADO DE QUERÉTARO, DE LA LEY DE PROCEDIMIENTOS ADMINISTRATIVOS DEL ESTADO DE QUERÉTARO, DE LA LEY DE ADQUISICIONES, ENAJENACIONES, ARRENDAMIENTOS Y CONTRATACIÓN DE SERVICIOS DEL ESTADO DE QUERÉTARO Y DE LA LEY DE COORDINACIÓN FISCAL ESTATAL INTERMUNICIPAL DEL ESTADO DE QUERÉTARO".]*
+Las disposiciones referentes a las reformas y adiciones a las fracciones XXXIV y XXXIII del artículo 22 de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro y las reformas a las fracciones XIII del artículo 54 y VII del artículo 55 de la Ley de la Administración Pública Paraestatal del Estado de Querétaro, entrarán en vigor 6 seis meses después de la fecha indicada en el párrafo que antecede. (Ref. P. O. No. 5, 27-I-23)
 
-*REFORMADO, P.O. 27 DE ENERO DE 2023*
+ARTÍCULO SEGUNDO. Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
 
-**Artículo PRIMERO.**
+ARTÍCULO TERCERO. A partir de la entrada en vigor de la presente Ley, quedarán suspendidas para el Ejercicio Fiscal 2023, las disposiciones relativas al impuesto sobre diversiones y espectáculos públicos previsto en el Capítulo Quinto del Título Tercero de la Ley de Hacienda del Estado de Querétaro, respecto de la circunscripción territorial de aquellos Municipios en cuyas Leyes de Ingresos se prevea el impuesto de entretenimientos públicos municipales y que tengan celebrado convenio de colaboración en materia fiscal con el Poder Ejecutivo del Estado, en el que se establezcan las bases para la recaudación de dicho impuesto municipal, de conformidad con lo establecido en la Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétaro. (Fe de erratas según oficio SSP/876/23/LX emitido por la Presidenta de la Mesa Directiva de la LX Legislatura del Estado de Querétaro, publicado en el P. O. No. 21, 31-III-23)
 
-La presente Ley entrará en vigor el 1 de enero de 2023, bajo las modalidades previstas en ésta disposición y los artículos subsecuentes.
-
-Las disposiciones referentes a las reformas y adiciones a las fracciones XXXIV y XXXIII del artículo 22 de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro y las reformas a las fracciones XIII del artículo 54 y VII del artículo 55 de la Ley de la Administración Pública Paraestatal del Estado de Querétaro, entrarán en vigor 6 seis meses después de la fecha indicada en el párrafo que antecede.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
-
-(F. DE E., P.O. 31 DE MARZO DE 2023)
-
-**Artículo TERCERO.**
-
-A partir de la entrada en vigor de la presente Ley, quedarán suspendidas para el Ejercicio Fiscal 2023, las disposiciones relativas al impuesto sobre diversiones y espectáculos públicos previsto en el Capítulo Quinto del Título Tercero de la Ley de Hacienda del Estado de Querétaro, respecto de la circunscripción territorial de aquellos Municipios en cuyas Leyes de Ingresos se prevea el impuesto de entretenimientos públicos municipales y que tengan celebrado convenio de colaboración en materia fiscal con el Poder Ejecutivo del Estado, en el que se establezcan las bases para la recaudación de dicho impuesto municipal, de conformidad con lo establecido en la Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétaro.
-
-(F. DE E., P.O. 31 DE MARZO DE 2023)
-
-Las obligaciones nacidas antes de la entrada en vigor de la presente Ley por concepto del impuesto sobre diversiones y espectáculos públicos previsto en el Capítulo Quinto del Título Tercero de la Ley de Hacienda del Estado de Querétaro, deberán cumplirse en los términos previstos en dicha Ley respecto de los montos, formas y plazos establecidos, así como en las demás disposiciones fiscales estatales.
+Las obligaciones nacidas antes de la entrada en vigor de la presente Ley por concepto del impuesto sobre diversiones y espectáculos públicos previsto en el Capítulo Quinto del Título Tercero de la Ley de Hacienda del Estado de Querétaro, deberán cumplirse en los términos previstos en dicha Ley respecto de los montos, formas y plazos establecidos, así como en las demás disposiciones fiscales estatales. (Fe de erratas según oficio SSP/876/23/LX emitido por la Presidenta de la Mesa Directiva de la LX Legislatura del Estado de Querétaro, publicado en el P. O. No. 21, 31-III-23)
 
 Los procedimientos iniciados con anterioridad a la entrada en vigor de la presente Ley, deberán substanciarse y resolverse en términos de las disposiciones fiscales estatales vigentes hasta el 31 de diciembre de 2022.
 
-**Artículo CUARTO.**
+ARTÍCULO CUARTO. Los retenedores a que se refiere el artículo 44, párrafo tercero, de la Ley de Hacienda del Estado de Querétaro, que hayan iniciado operaciones de manera previa a la entrada en vigor de esta Ley, darán cumplimiento a la obligación prevista en el párrafo cuarto del citado numeral, dentro de los 10 días siguientes a que cobre vigencia la misma.
 
-Los retenedores a que se refiere el artículo 44, párrafo tercero, de la Ley de Hacienda del Estado de Querétaro, que hayan iniciado operaciones de manera previa a la entrada en vigor de esta Ley, darán cumplimiento a la obligación prevista en el párrafo cuarto del citado numeral, dentro de los 10 días siguientes a que cobre vigencia la misma.
+ARTÍCULO QUINTO. Derogado. (P. O. No. 5, 27-I-23)
 
-**Artículo QUINTO.**
+ARTÍCULO SEXTO. Derogado. (P. O. No. 5, 27-I-23)
 
-(DEROGADO, P.O. 27 DE ENERO DE 2023)
+ARTÍCULO SÉPTIMO. Derogado. (P. O. No. 5, 27-I-23)
 
-**Artículo SEXTO.**
-
-(DEROGADO, P.O. 27 DE ENERO DE 2023)
-
-**Artículo SÉPTIMO.**
-
-(DEROGADO, P.O. 27 DE ENERO DE 2023)
-
-**Artículo OCTAVO.**
-
-Dentro de los otros ingresos derivados del Sistema de Colaboración Administrativa Estatal Intermunicipal previstos en el segundo párrafo del artículo 2 de la Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétaro, se incluyen los relativos a la recaudación que obtenga el Estado por concepto del impuesto por la prestación del servicio de hospedaje establecido en la Ley de Hacienda del Estado de Querétaro, la cual será distribuida entre los municipios que cumplan con los siguientes elementos de elegibilidad:
+ARTÍCULO OCTAVO. Dentro de los otros ingresos derivados del Sistema de Colaboración Administrativa Estatal Intermunicipal previstos en el segundo párrafo del artículo 2 de la Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétaro, se incluyen los relativos a la recaudación que obtenga el Estado por concepto del impuesto por la prestación del servicio de hospedaje establecido en la Ley de Hacienda del Estado de Querétaro, la cual será distribuida entre los municipios que cumplan con los siguientes elementos de elegibilidad:
 
 I. Consideren en su Ley de Ingresos el cobro del impuesto que tenga por objeto el uso de la propiedad inmobiliaria destinada para la prestación de servicios de hospedaje.
 
@@ -4528,25 +4060,15 @@ La fórmula de distribución de la recaudación obtenida por concepto del impues
 
 La Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro pondrá a disposición de los municipios el convenio al que hace referencia el artículo 33 de la presente Ley para su firma en su caso, a más tardar el último día hábil del mes de enero de 2023.
 
-**Artículo NOVENO.**
+ARTÍCULO NOVENO. Para efectos del impuesto de entretenimientos públicos municipales previsto en la Ley de Hacienda de los Municipios del Estado de Querétaro, tratándose de entretenimientos públicos que se ofrezcan gratuitamente, pero que se condicione el acceso del público a la compra de un artículo en promoción, se tomará como base del impuesto el 50% del valor del artículo promocionado.
 
-Para efectos del impuesto de entretenimientos públicos municipales previsto en la Ley de Hacienda de los Municipios del Estado de Querétaro, tratándose de entretenimientos públicos que se ofrezcan gratuitamente, pero que se condicione el acceso del público a la compra de un artículo en promoción, se tomará como base del impuesto el 50% del valor del artículo promocionado.
+ARTÍCULO DÉCIMO. Derogado. (P. O. No. 5, 27-I-23)
 
-**Artículo DÉCIMO.**
+ARTÍCULO DÉCIMO PRIMERO. Respecto a la contribución obtenida por la prestación del servicio de transporte a demanda, se estará a lo dispuesto en el Título Tercero Bis de la Ley de la Agencia de Movilidad y Modalidades de Transporte Público para el Estado de Querétaro.
 
-(DEROGADO, P.O. 27 DE ENERO DE 2023)
+ARTÍCULO DÉCIMO SEGUNDO. Para efectos del artículo 57 BIS, del Código Fiscal del Estado de Querétaro, podrá tenerse como positiva la opinión de cumplimiento que genere la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro, respecto de aquellas obligaciones que se encuentren vinculadas con una autorización de pago, en parcialidades o diferido, de créditos fiscales, realizando las anotaciones correspondientes.
 
-**Artículo DÉCIMO PRIMERO.**
-
-Respecto a la contribución obtenida por la prestación del servicio de transporte a demanda, se estará a lo dispuesto en el Título Tercero Bis de la Ley de la Agencia de Movilidad y Modalidades de Transporte Público para el Estado de Querétaro.
-
-**Artículo DÉCIMO SEGUNDO.**
-
-Para efectos del artículo 57 BIS, del Código Fiscal del Estado de Querétaro, podrá tenerse como positiva la opinión de cumplimiento que genere la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro, respecto de aquellas obligaciones que se encuentren vinculadas con una autorización de pago, en parcialidades o diferido, de créditos fiscales, realizando las anotaciones correspondientes.
-
-**Artículo DÉCIMO TERCERO.**
-
-Las disposiciones de vigencia anual relativas a la Ley de Hacienda del Estado de Querétaro, para el ejercicio fiscal 2023, serán las siguientes:
+ARTÍCULO DÉCIMO TERCERO. Las disposiciones de vigencia anual relativas a la Ley de Hacienda del Estado de Querétaro, para el ejercicio fiscal 2023, serán las siguientes:
 
 I. Por la expedición de los oficios y certificaciones a que se refieren las fracciones III y IV del artículo 127 de la Ley de Hacienda del Estado de Querétaro, se autoriza a la Dirección de Catastro adscrita a la Secretaría de Finanzas, a realizar la aplicación del cobro del derecho equivalente a 1.25 UMA, respecto de bienes considerados como vivienda de interés social o popular;
 
@@ -4680,49 +4202,31 @@ XXXI. Los aprovechamientos generados por la Secretaría de Seguridad Ciudadana p
 
 XXXII. Para los Asentamientos en proceso de regularización con la Comisión de Regularización de la Tenencia de la Tierra (CORETT), actualmente Instituto Nacional del Suelo Sustentable (INSUS), con el Instituto de la Vivienda del Estado de Querétaro (IVEQ) o la Secretaría de Desarrollo Social del Estado de Querétaro (SEDESOQ), o cualquier otro programa de regularización del Estado o de los Municipios en dicha materia podrán contar con estímulos fiscales previa validación de la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro.
 
-**Artículo DECIMO.**
+ARTÍCULO DECIMO. Envíese al titular del Poder Ejecutivo del Estado, para su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
 
-(SIC). Envíese al titular del Poder Ejecutivo del Estado, para su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
+TRANSITORIOS 27 de enero de 2023 (P. O. No. 5)
 
-P.O. 27 DE ENERO DE 2023.
+Artículo Primero. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
 
-*[N. DE E. TRANSITORIOS DE LA “LEY QUE ADICIONA UN PÁRRAFO AL ARTÍCULO 38 BIS DE LA LEY DE EDUCACIÓN DEL ESTADO DE QUERÉTARO Y REFORMA DIVERSAS DISPOSICIONES EN MATERIA DE TECNOLOGÍAS DE LA INFORMACIÓN”.]*
+Artículo Segundo. Se derogan todas aquellas disposiciones de igual o menor jerarquía que se opongan a la presente Ley.
 
-**Artículo Primero.**
+Artículo Tercero. Envíese al titular del Poder Ejecutivo del Estado de Querétaro, para su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
 
-La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
+TRANSITORIOS 27 de diciembre de 2023 (P. O. No. 102)
 
-**Artículo Segundo.**
+Artículo Primero. La presente Ley entrará en vigor el 1 de enero de 2024, bajo las modalidades previstas en los artículos subsecuentes.
 
-Se derogan todas aquellas disposiciones de igual o menor jerarquía que se opongan a la presente Ley.
+Artículo Segundo. Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
 
-**Artículo Tercero.**
+Artículo Tercero. La suspensión prevista en el Artículo Tercero Transitorio de la Ley que reforma,
 
-Envíese al titular del Poder Ejecutivo del Estado de Querétaro, para su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
-
-P.O. 27 DE DICIEMBRE DE 2023.
-
-*[N. DE E. TRANSITORIOS DE LA “LEY QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES LEGISLATIVAS EN MATERIA FISCAL Y ADMINISTRATIVA A PARTIR DEL EJERCICIO FISCAL 2024”.]*
-
-**Artículo Primero.**
-
-La presente Ley entrará en vigor el 1 de enero de 2024, bajo las modalidades previstas en los artículos subsecuentes.
-
-**Artículo Segundo.**
-
-Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
-
-**Artículo Tercero.**
-
-La suspensión prevista en el Artículo Tercero Transitorio de la Ley que reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de la Administración Pública Paraestatal del Estado de Querétaro, de la Ley de Hacienda de los Municipios del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley de Procedimientos Administrativos del Estado de Querétaro, de la Ley de Adquisiciones, Enajenaciones, Arrendamientos y Contratación de Servicios del Estado de Querétaro y de la Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétaro, publicada el 22 de diciembre de 2022 en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”, continuará surtiendo sus efectos durante el Ejercicio Fiscal 2024, respecto de la circunscripción territorial de aquellos Municipios en cuyas Leyes de Ingresos se prevea el impuesto de entretenimientos públicos municipales, conforme a las obligaciones derivadas de la colaboración administrativa en materia fiscal con el Poder Ejecutivo del Estado, de acuerdo con lo establecido en la Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétaro.
+adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de la Administración Pública Paraestatal del Estado de Querétaro, de la Ley de Hacienda de los Municipios del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley de Procedimientos Administrativos del Estado de Querétaro, de la Ley de Adquisiciones, Enajenaciones, Arrendamientos y Contratación de Servicios del Estado de Querétaro y de la Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétaro, publicada el 22 de diciembre de 2022 en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”, continuará surtiendo sus efectos durante el Ejercicio Fiscal 2024, respecto de la circunscripción territorial de aquellos Municipios en cuyas Leyes de Ingresos se prevea el impuesto de entretenimientos públicos municipales, conforme a las obligaciones derivadas de la colaboración administrativa en materia fiscal con el Poder Ejecutivo del Estado, de acuerdo con lo establecido en la Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétaro.
 
 Las obligaciones nacidas con anterioridad al ejercicio fiscal 2023, por concepto del impuesto sobre diversiones y espectáculos públicos previsto en el Capítulo Quinto del Título Tercero de la Ley de Hacienda del Estado de Querétaro, deberán cumplirse en los términos previstos en dicha Ley respecto de los montos, formas y plazos establecidos, así como en las demás disposiciones fiscales estatales.
 
 Los procedimientos iniciados con anterioridad al 2023, deberán substanciarse y resolverse en términos de las disposiciones fiscales estatales vigentes conforme al ejercicio fiscal que corresponda.
 
-**Artículo Cuarto.**
-
-Dentro de los otros ingresos derivados del Sistema de Colaboración Administrativa Estatal Intermunicipal previstos en el segundo párrafo del artículo 2 de la Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétaro, se incluyen los relativos a la recaudación que obtenga el Estado por concepto del impuesto por la prestación del servicio de hospedaje establecido en la Ley de Hacienda del Estado de Querétaro, la cual será distribuida entre los municipios que cumplan con los siguientes elementos de elegibilidad:
+Artículo Cuarto. Dentro de los otros ingresos derivados del Sistema de Colaboración Administrativa Estatal Intermunicipal previstos en el segundo párrafo del artículo 2 de la Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétaro, se incluyen los relativos a la recaudación que obtenga el Estado por concepto del impuesto por la prestación del servicio de hospedaje establecido en la Ley de Hacienda del Estado de Querétaro, la cual será distribuida entre los municipios que cumplan con los siguientes elementos de elegibilidad:
 
 I. Consideren en su Ley de Ingresos el cobro del impuesto que tenga por objeto el uso de la propiedad inmobiliaria destinada para la prestación de servicios de hospedaje.
 
@@ -4732,13 +4236,9 @@ III. Suscriban convenio de colaboración administrativa con la Secretaría de Fi
 
 Para aquellos municipios que hayan suscrito el convenio en comento, se les participará el uno por ciento de los recursos autorizados por la Legislatura del Estado en el Decreto de Presupuesto de Egresos del Estado de Querétaro para el ejercicio fiscal 2024 por concepto del Impuesto por la Prestación del Servicio de Hospedaje, con relación a la circunscripción territorial del municipio de que se trate y en términos de la calendarización que para tal efecto realice la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro.
 
-**Artículo Quinto.**
+Artículo Quinto. Para efectos de lo establecido en el artículo 49 de la Ley de la Administración Pública Paraestatal del Estado de Querétaro, con relación a las disponibilidades de las Entidades de ejercicios fiscales anteriores, se destinarán como parte de las ministraciones calendarizadas del monto aprobado dentro del Decreto de Presupuesto de Egresos del Estado de Querétaro del ejercicio fiscal 2024, exceptuando de lo anterior a las entidades en materia de seguridad.
 
-Para efectos de lo establecido en el artículo 49 de la Ley de la Administración Pública Paraestatal del Estado de Querétaro, con relación a las disponibilidades de las Entidades de ejercicios fiscales anteriores, se destinarán como parte de las ministraciones calendarizadas del monto aprobado dentro del Decreto de Presupuesto de Egresos del Estado de Querétaro del ejercicio fiscal 2024, exceptuando de lo anterior a las entidades en materia de seguridad.
-
-**Artículo Sexto.**
-
-Las disposiciones de vigencia anual relativas a la Ley de Hacienda del Estado de Querétaro, para el ejercicio fiscal 2024, serán las siguientes:
+Artículo Sexto. Las disposiciones de vigencia anual relativas a la Ley de Hacienda del Estado de Querétaro, para el ejercicio fiscal 2024, serán las siguientes:
 
 I. Por la expedición de los oficios y certificaciones a que se refieren las fracciones III y IV del artículo 127 de la Ley de Hacienda del Estado de Querétaro, se autoriza al titular en materia de catastro para realizar la aplicación del cobro del derecho equivalente a 1.25 UMA, respecto de bienes considerados como vivienda de interés social o popular;
 
@@ -4888,33 +4388,21 @@ XXXIX. Se faculta a la Secretaría de Gobierno para emitir y autorizar programas
 
 XL. Para los Asentamientos en proceso de regularización con la Comisión de Regularización de la Tenencia de la Tierra (CORETT), actualmente Instituto Nacional del Suelo Sustentable (INSUS), con el Instituto de la Vivienda del Estado de Querétaro (IVEQ) o la Secretaría de Desarrollo Social del Estado de Querétaro (SEDESOQ), o cualquier otro programa de regularización del Estado o de los Municipios en dicha materia podrán contar con estímulos fiscales previa validación de la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro.
 
-**Artículo Séptimo.**
+Artículo Séptimo. Envíese al titular del Poder Ejecutivo del Estado, para su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
 
-Envíese al titular del Poder Ejecutivo del Estado, para su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
+TRANSITORIOS 23 de diciembre de 2024 (P. O. No. 120)
 
-P.O. 23 DE DICIEMBRE DE 2024.
+ARTÍCULO PRIMERO. La presente Ley entrará en vigor el 01 de enero de 2025, bajo las modalidades previstas en los artículos subsecuentes.
 
-*[N. DE E. TRANSITORIOS DE LA "LEY QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA LEY DE HACIENDA DEL ESTADO DE QUERÉTARO, DEL CÓDIGO FISCAL DEL ESTADO DE QUERÉTARO, DE LA LEY DE ADQUISICIONES, ENAJENACIONES, ARRENDAMIENTOS Y CONTRATACIÓN DE SERVICIOS DEL ESTADO DE QUERÉTARO Y DE LA LEY DE COORDINACIÓN FISCAL ESTATAL INTERMUNICIPAL DEL ESTADO DE QUERÉTARO".]*
+ARTÍCULO SEGUNDO. Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
 
-**Artículo PRIMERO.**
-
-La presente Ley entrará en vigor el 01 de enero de 2025, bajo las modalidades previstas en los artículos subsecuentes.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
-
-**Artículo TERCERO.**
-
-A partir de la entrada en vigor de la presente Ley, quedarán suspendidas para el ejercicio fiscal 2025, las disposiciones relativas al impuesto sobre diversiones y espectáculos públicos previsto (sic) en el Capítulo Quinto del Título Tercero de la Ley de Hacienda del Estado de Querétaro, respecto de la circunscripción territorial de aquellos Municipios en cuyas Leyes de Ingresos se prevea el impuesto de entretenimientos públicos municipales y que tengan celebrado convenio de colaboración en materia fiscal con el Poder Ejecutivo del Estado, en el que se establezcan las bases para la recaudación de dicho impuesto municipal, de conformidad con lo establecido en la Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétaro.
+ARTÍCULO TERCERO. A partir de la entrada en vigor de la presente Ley, quedarán suspendidas para el ejercicio fiscal 2025, las disposiciones relativas al impuesto sobre diversiones y espectáculos públicos previsto en el Capítulo Quinto del Título Tercero de la Ley de Hacienda del Estado de Querétaro, respecto de la circunscripción territorial de aquellos Municipios en cuyas Leyes de Ingresos se prevea el impuesto de entretenimientos públicos municipales y que tengan celebrado convenio de colaboración en materia fiscal con el Poder Ejecutivo del Estado, en el que se establezcan las bases para la recaudación de dicho impuesto municipal, de conformidad con lo establecido en la Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétaro.
 
 Las obligaciones nacidas antes de la entrada en vigor de la presente Ley por concepto del impuesto sobre diversiones y espectáculos públicos previsto en el Capítulo Quinto del Título Tercero de la Ley de Hacienda del Estado de Querétaro, deberán cumplirse en los términos previstos en dicha Ley respecto de los montos, formas y plazos establecidos, así como en las demás disposiciones fiscales estatales.
 
 Los procedimientos iniciados con anterioridad a la entrada en vigor de la presente Ley, deberán substanciarse y resolverse en términos de las disposiciones fiscales estatales vigentes conforme al ejercicio fiscal que corresponda.
 
-**Artículo CUARTO.**
-
-Dentro de los otros ingresos derivados del Sistema de Colaboración Administrativa Estatal Intermunicipal previstos en el segundo párrafo del artículo 2 de la Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétaro, se incluyen los relativos a la recaudación que obtenga el Estado por concepto del impuesto por la prestación del servicio de hospedaje establecido en la Ley de Hacienda del Estado de Querétaro, la cual será distribuida entre los municipios que cumplan con los siguientes elementos de elegibilidad:
+ARTÍCULO CUARTO. Dentro de los otros ingresos derivados del Sistema de Colaboración Administrativa Estatal Intermunicipal previstos en el segundo párrafo del artículo 2 de la Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétaro, se incluyen los relativos a la recaudación que obtenga el Estado por concepto del impuesto por la prestación del servicio de hospedaje establecido en la Ley de Hacienda del Estado de Querétaro, la cual será distribuida entre los municipios que cumplan con los siguientes elementos de elegibilidad:
 
 I. Consideren en su Ley de Ingresos el cobro del impuesto que tenga por objeto el uso de la propiedad inmobiliaria destinada para la prestación de servicios de hospedaje.
 
@@ -4924,15 +4412,11 @@ III. Suscriban convenio de colaboración administrativa con la Secretaría de Fi
 
 Para aquellos municipios que hayan suscrito el convenio en comento, se les participará el uno por ciento de los recursos autorizados por la Legislatura del Estado en el Decreto de Presupuesto de Egresos del Estado de Querétaro para el ejercicio fiscal 2025 por concepto del Impuesto por la Prestación del Servicio de Hospedaje, con relación a la circunscripción territorial del municipio de que se trate y en términos de la calendarización que para tal efecto realice la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro.
 
-La Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro pondrá a disposición de los municipios el convenio al que hace referencia el artículo 33 de (sic) Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétaro, para la suscripción correspondiente.
+La Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro pondrá a disposición de los municipios el convenio al que hace referencia el artículo 33 de Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétaro, para la suscripción correspondiente.
 
-**Artículo QUINTO.**
+ARTÍCULO QUINTO. Para efectos de lo establecido en el artículo 49 de la Ley de la Administración Pública Paraestatal del Estado de Querétaro, con relación a las disponibilidades de las Entidades de ejercicios fiscales anteriores, se destinarán como parte de las ministraciones calendarizadas del monto aprobado dentro del Decreto de Presupuesto de Egresos del Estado de Querétaro del ejercicio fiscal 2025, exceptuando de lo anterior a las entidades en materia de seguridad.
 
-Para efectos de lo establecido en el artículo 49 de la Ley de la Administración Pública Paraestatal del Estado de Querétaro, con relación a las disponibilidades de las Entidades de ejercicios fiscales anteriores, se destinarán como parte de las ministraciones calendarizadas del monto aprobado dentro del Decreto de Presupuesto de Egresos del Estado de Querétaro del ejercicio fiscal 2025, exceptuando de lo anterior a las entidades en materia de seguridad.
-
-**Artículo SEXTO.**
-
-Las disposiciones de vigencia anual relativas a la Ley de Hacienda del Estado de Querétaro, para el ejercicio fiscal 2025, serán las siguientes:
+ARTÍCULO SEXTO. Las disposiciones de vigencia anual relativas a la Ley de Hacienda del Estado de Querétaro, para el ejercicio fiscal 2025, serán las siguientes:
 
 I. Por la expedición de los oficios y certificaciones a que se refieren las fracciones III y IV del artículo 127 de la Ley de Hacienda del Estado de Querétaro, se autoriza al titular en materia de catastro para realizar la aplicación del cobro del derecho equivalente a 1.25 UMA, respecto de bienes considerados como vivienda de interés social o popular;
 
@@ -5090,43 +4574,27 @@ XXXIX. Se faculta a la Secretaría de Gobierno para emitir y autorizar programas
 
 XL. Para los Asentamientos en proceso de regularización con la Comisión de Regularización de la Tenencia de la Tierra (CORETT), actualmente Instituto Nacional del Suelo Sustentable (INSUS), con el Instituto de la Vivienda del Estado de Querétaro (IVEQ) o la Secretaría de Desarrollo Social del Estado de Querétaro (SEDESOQ), o cualquier otro programa de regularización del Estado o de los Municipios en dicha materia podrán contar con estímulos fiscales previa validación de la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro.
 
-**Artículo SÉPTIMO.**
+ARTÍCULO SÉPTIMO. De los recursos obtenidos por concepto de los derechos establecidos en las fracciones III a la XII del artículo 168 de la Ley de Hacienda del Estado de Querétaro se destinará, por cada operación realizada conforme a dichas disposiciones, un monto de \$5.00 (cinco pesos 00/100 M.N.), para la ejecución de acciones en materia de protección al ambiente, preservación y restauración del equilibrio ecológico de las entidades pertenecientes a la Comisión Ambiental de la Megalópolis durante la vigencia del convenio que para tal efecto se celebre entre el Poder Ejecutivo del Estado de Querétaro y la Secretaría de Medio Ambiente y Recursos Naturales.
 
-De los recursos obtenidos por concepto de los derechos establecidos en las fracciones III a la XII del artículo 168 de la Ley de Hacienda del Estado de Querétaro se destinará, por cada operación realizada conforme a dichas disposiciones, un monto de \$5.00 (cinco pesos 00/100 M.N.), para la ejecución de acciones en materia de protección al ambiente, preservación y restauración del equilibrio ecológico de las entidades pertenecientes a la Comisión Ambiental de la Megalópolis durante la vigencia del convenio que para tal efecto se celebre entre el Poder Ejecutivo del Estado de Querétaro y la Secretaría de Medio Ambiente y Recursos Naturales.
+ARTÍCULO OCTAVO. Envíese al titular del Poder Ejecutivo del Estado, para su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
 
-**Artículo OCTAVO.**
+TRANSITORIOS 23 de diciembre de 2025 (P. O. No. 101)
 
-Envíese al titular del Poder Ejecutivo del Estado, para su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
+ARTÍCULO PRIMERO. La presente Ley entrará en vigor el 01 de enero de 2026, bajo las modalidades previstas en los artículos subsecuentes.
 
-P.O. 23 DE DICIEMBRE DE 2025.
+ARTÍCULO SEGUNDO. Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
 
-*[N. DE E. TRANSITORIOS DE LA "LEY QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE HACIENDA DEL ESTADO DE QUERÉTARO, DEL CÓDIGO FISCAL DEL ESTADO DE QUERÉTARO Y DE LA LEY DE FIRMA ELECTRÓNICA AVANZADA PARA EL ESTADO DE QUERÉTARO".]*
-
-**Artículo PRIMERO.**
-
-La presente Ley entrará en vigor el 01 de enero de 2026, bajo las modalidades previstas en los artículos subsecuentes.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
-
-**Artículo TERCERO.**
-
-A partir de la entrada en vigor de la presente Ley, quedarán suspendidas para el ejercicio fiscal 2026, las disposiciones relativas al impuesto sobre diversiones y espectáculos públicos previsto en el Capítulo Quinto del Título Tercero de la Ley de Hacienda del Estado de Querétaro, respecto de la circunscripción territorial de aquellos Municipios en cuyas Leyes de Ingresos se prevea el impuesto de entretenimientos públicos municipales y que tengan celebrado convenio de colaboración en materia fiscal con el Poder Ejecutivo del Estado de Querétaro, en el que se establezcan las bases para la recaudación de dicho impuesto municipal, de conformidad con lo establecido en la Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétaro.
+ARTÍCULO TERCERO. A partir de la entrada en vigor de la presente Ley, quedarán suspendidas para el ejercicio fiscal 2026, las disposiciones relativas al impuesto sobre diversiones y espectáculos públicos previsto en el Capítulo Quinto del Título Tercero de la Ley de Hacienda del Estado de Querétaro, respecto de la circunscripción territorial de aquellos Municipios en cuyas Leyes de Ingresos se prevea el impuesto de entretenimientos públicos municipales y que tengan celebrado convenio de colaboración en materia fiscal con el Poder Ejecutivo del Estado de Querétaro, en el que se establezcan las bases para la recaudación de dicho impuesto municipal, de conformidad con lo establecido en la Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétaro.
 
 Las obligaciones nacidas antes de la entrada en vigor de la presente Ley por concepto del impuesto sobre diversiones y espectáculos públicos previsto en el Capítulo Quinto del Título Tercero de la Ley de Hacienda del Estado de Querétaro, deberán cumplirse en los términos previstos en dicha Ley respecto de los montos, formas y plazos establecidos, así como en las demás disposiciones fiscales estatales.
 
 Los procedimientos iniciados con anterioridad a la entrada en vigor de la presente Ley, deberán substanciarse y resolverse en términos de las disposiciones fiscales estatales vigentes conforme al ejercicio fiscal que corresponda.
 
-**Artículo CUARTO.**
-
-Dentro de los otros ingresos derivados del Sistema de Colaboración Administrativa Estatal Intermunicipal previstos en el segundo párrafo del artículo 2 de la Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétaro, estarán incluidos los relativos a la recaudación que obtenga el Estado por concepto del impuesto por la prestación de servicio de hospedaje establecido en la Ley de Hacienda del Estado de Querétaro, la cual será distribuida con los Municipios que acrediten haber recaudado ingresos por el impuesto en el ejercicio fiscal 2022, y hayan suscrito el Convenio de Colaboración en Materia Fiscal con la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro establecido en la fracción III del Artículo Octavo Transitorio de la Ley que reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de la Administración Pública Paraestatal del Estado de Querétaro, de la Ley de Hacienda de los Municipios del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley de Procedimientos Administrativos del Estado de Querétaro, de la Ley de Adquisiciones, Enajenaciones, Arrendamientos y Contratación de Servicios del Estado de Querétaro y de la Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétaro, publicada en el Periódico Oficial del Gobierno del Estado de Querétaro "La Sombra de Arteaga" el 22 de diciembre de 2022. Lo anterior, de conformidad con lo establecido en los artículos 1, 2, 8 y 43 al 49 de la Ley de Hacienda del Estado de Querétaro, cuya administración y recaudación corresponde a la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro.
+ARTÍCULO CUARTO. Dentro de los otros ingresos derivados del Sistema de Colaboración Administrativa Estatal Intermunicipal previstos en el segundo párrafo del artículo 2 de la Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétaro, estarán incluidos los relativos a la recaudación que obtenga el Estado por concepto del impuesto por la prestación de servicio de hospedaje establecido en la Ley de Hacienda del Estado de Querétaro, la cual será distribuida con los Municipios que acrediten haber recaudado ingresos por el impuesto en el ejercicio fiscal 2022, y hayan suscrito el Convenio de Colaboración en Materia Fiscal con la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro establecido en la fracción III del Artículo Octavo Transitorio de la Ley que reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de la Administración Pública Paraestatal del Estado de Querétaro, de la Ley de Hacienda de los Municipios del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley de Procedimientos Administrativos del Estado de Querétaro, de la Ley de Adquisiciones, Enajenaciones, Arrendamientos y Contratación de Servicios del Estado de Querétaro y de la Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétaro, publicada en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga” el 22 de diciembre de 2022. Lo anterior, de conformidad con lo establecido en los artículos 1, 2, 8 y 43 al 49 de la Ley de Hacienda del Estado de Querétaro, cuya administración y recaudación corresponde a la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro.
 
 Para aquellos municipios que acrediten haber recaudado ingresos por el impuesto en el ejercicio fiscal 2022 y hayan suscrito el convenio en comento, se les participará el uno por ciento de los recursos autorizados por la Legislatura del Estado en el Decreto de Presupuesto de Egresos del Estado de Querétaro para el ejercicio fiscal que corresponda por concepto del Impuesto por la Prestación de Servicio de Hospedaje, con relación a la circunscripción territorial del municipio de que se trate y en términos de la calendarización que para tal efecto realice la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro.
 
-**Artículo QUINTO.**
-
-Las disposiciones de vigencia anual relativas a la Ley de Hacienda del Estado de Querétaro, para el ejercicio fiscal 2026, serán las siguientes:
+ARTÍCULO QUINTO. Las disposiciones de vigencia anual relativas a la Ley de Hacienda del Estado de Querétaro, para el ejercicio fiscal 2026, serán las siguientes:
 
 I. Por la expedición de los oficios y certificaciones a que se refieren las fracciones III y IV del artículo 127 de la Ley de Hacienda del Estado de Querétaro, se autoriza al titular en materia de catastro para realizar la aplicación del cobro del derecho equivalente a 1.25 UMA, respecto de bienes considerados como vivienda de interés social o popular;
 
@@ -5138,7 +4606,7 @@ IV. Se autoriza a la Secretaría de Finanzas del Poder Ejecutivo del Estado de Q
 
 V. Se autoriza a la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro y al Instituto Registral y Catastral del Estado de Querétaro, la aplicación de estímulos fiscales en beneficio de la población derechohabiente y no derechohabiente en el pago de las contribuciones en materia registral y catastral, derivado de la celebración de convenios con la federación para la regularización de asentamientos humanos, no pudiendo ser inferior a 2 UMA;
 
-VI. Cuando los avisos de testamentos a los que se refiere el artículo 113 de la Ley de Hacienda del Estado de Querétaro, se lleven a cabo en el periodo y conforme a los requisitos que para tal efecto establezca la Secretaría de Gobierno del Poder Ejecutivo del Estado de Querétaro, se causará una tasa cero por los derechos correspondientes, debiendo dicha dependencia emitir el Acuerdo correspondiente, previa validación de la Secretaría de Finanzas, así como publicar el mismo en el Periódico Oficial del Gobierno del Estado de Querétaro "La Sombra de Arteaga", y notificarlo al titular en materia registral;
+VI. Cuando los avisos de testamentos a los que se refiere el artículo 113 de la Ley de Hacienda del Estado de Querétaro, se lleven a cabo en el periodo y conforme a los requisitos que para tal efecto establezca la Secretaría de Gobierno del Poder Ejecutivo del Estado de Querétaro, se causará una tasa cero por los derechos correspondientes, debiendo dicha dependencia emitir el Acuerdo correspondiente, previa validación de la Secretaría de Finanzas, así como publicar el mismo en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”, y notificarlo al titular en materia registral;
 
 VII. Durante el periodo que al efecto establezca la Secretaría de Gobierno del Poder Ejecutivo del Estado de Querétaro, del cual notificará a la Secretaría de Finanzas, se causará una tasa cero por la prestación de los servicios previstos en el artículo 142 de la Ley de Hacienda del Estado de Querétaro, de conformidad con lo siguiente:
 
@@ -5150,7 +4618,7 @@ b) Expedición de copias certificadas de actas del estado civil de las personas,
 
 2\. La expedición de una copia certificada de acta de nacimiento impresa en sistema braille, que soliciten las personas físicas ciegas o débiles visuales; y
 
-c) La expedición de copias certificadas de actas del estado civil de Ias personas, levantadas en otra entidad federativa, por medio de la Base de Datos Nacional a partir de la Conexión Interestatal, tratándose de copia certificada de acta de nacimiento impresa en sistema braille que soliciten las personas físicas ciegas o débiles visuales;
+c) La expedición de copias certificadas de actas del estado civil de las personas, levantadas en otra entidad federativa, por medio de la Base de Datos Nacional a partir de la Conexión Interestatal, tratándose de copia certificada de acta de nacimiento impresa en sistema braille que soliciten las personas físicas ciegas o débiles visuales;
 
 VIII. Los contribuyentes que realicen el pago de los derechos por refrendo de licencias para almacenaje, venta, porteo y consumo de bebidas alcohólicas, de manera anticipada al periodo establecido para tal efecto en el artículo 88 de la Ley de Hacienda del Estado de Querétaro, obtendrán los siguientes beneficios:
 
@@ -5196,13 +4664,13 @@ b) Las cantidades sujetas a restitución hayan sido efectivamente pagadas al fis
 
 Para efectos de lo anterior, previa opinión favorable de la Procuraduría Fiscal del Estado de la Subsecretaría de Política Fiscal e Ingresos de la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro, se generarán las acciones administrativas correspondientes;
 
-XVII. En caso de robo o extravío de placas metálicas, se causarán y pagarán, al cincuenta por ciento los derechos establecidos en el artículo 157, fracción II de la Ley de Hacienda del Estado de Querétaro para el ejercicio fiscal 2026, siempre y cuando el contribuyente acredite dicha circunstancia de conformidad con los criterios normativos autorizados por la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro.
+XVII. En caso de robo o extravío de placas metálicas, se causarán y pagarán al cincuenta por ciento los derechos establecidos en el artículo 157, fracción II de la Ley de Hacienda del Estado de Querétaro para el ejercicio fiscal 2026, siempre y cuando el contribuyente acredite dicha circunstancia de conformidad con los criterios normativos autorizados por la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro.
 
 Para el supuesto en que la unidad haya sido dada de baja del Padrón Vehicular Estatal, derivado de una solicitud oficial interestatal, y que el contribuyente acredite que ésta continúa en la Entidad Federativa, a través de los documentos correspondientes y de conformidad con los criterios normativos autorizados por la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro, se causará y pagará el cincuenta por ciento de los derechos por concepto de alta, siempre y cuando realice la entrega de las placas metálicas a la autoridad fiscal;
 
 XVIII. Se autoriza a la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro para realizar la aplicación del beneficio contemplado en el artículo 164 de la Ley de Hacienda del Estado de Querétaro, hasta por tres unidades vehiculares por cada contribuyente que actualice el supuesto previsto en dicho artículo, quedando facultada para autorizar la ampliación del beneficio de conformidad con los lineamientos que al efecto emita dicha Secretaría;
 
-XIX. Se autoriza al Centro de Congresos y Querétaro Teatro Metropolitano para que en términos de los artículos 169 Bis y 169 Ter de la Ley de Hacienda del Estado de Querétaro, apliquen un factor de reducción de hasta el cincuenta por ciento del cobro de los derechos respectivos, de conformidad a los lineamientos emitidos por el mismo Centro de Congresos y Teatro Metropolitano, previa validación de la Secretaría de Finanzas del Poder Ejecutivo del.Estado de Querétaro;
+XIX. Se autoriza al Centro de Congresos y Querétaro Teatro Metropolitano para que en términos de los artículos 169 Bis y 169 Ter de la Ley de Hacienda del Estado de Querétaro, apliquen un factor de reducción de hasta el cincuenta por ciento del cobro de los derechos respectivos, de conformidad a los lineamientos emitidos por el mismo Centro de Congresos y Teatro Metropolitano, previa validación de la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro;
 
 XX. A partir de la entrada en vigor de la presente Ley, quedarán suspendidas para el Ejercicio Fiscal 2026, las disposiciones relativas a los derechos establecidos en los artículos 172 TER y 172 QUÁTER del Capítulo Décimo Sexto del Título Cuarto de la Ley de Hacienda del Estado de Querétaro;
 
@@ -5276,9 +4744,7 @@ XXXV. Los recursos obtenidos en términos de lo previsto en el Capítulo Noveno 
 
 XXXVI. Se autoriza a la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro, para la aplicación de estímulos fiscales de hasta el veinte por ciento por concepto del impuesto por remediación ambiental causado por la erosión del suelo, establecido en el artículo 83 BIS-5 de la Ley de Hacienda del Estado de Querétaro, en términos de los lineamientos que para tal efecto se emitan;
 
-XXXVII. En el caso de los derechos que se causen en términos de la Ley de Hacienda del Estado de Querétaro, se utilizará la Unidad de Medida y Actualización para su determinación y cálculo, de conformidad con lo establecido en la Ley de la Unidad de Medida y Actualización del Estado de Querétaro y demás disposiciones que al efecto resulten aplicables.
-
-Así mismo, en términos de los numerales 169 QUÁTER y 170 de la Ley de Hacienda del Estado de Querétaro se fijan los derechos en pesos, a efecto de que su cobro resulte más dinámico;
+XXXVII. En el caso de los derechos que se causen en términos de la Ley de Hacienda del Estado de Querétaro, se utilizará la Unidad de Medida y Actualización para su determinación y cálculo, de conformidad con lo establecido en la Ley de la Unidad de Medida y Actualización del Estado de Querétaro y demás disposiciones que al efecto resulten aplicables. Así mismo, en términos de los numerales 169 QUÁTER y 170 de la Ley de Hacienda del Estado de Querétaro se fijan los derechos en pesos, a efecto de que su cobro resulte más dinámico;
 
 XXXVIII. Para el ejercicio fiscal 2026, se realizó la actualización del factor en términos del artículo 37 de la Ley de Hacienda del Estado de Querétaro, a fin de garantizar su cumplimiento; exceptuando aquellos conceptos que, conforme a su naturaleza conllevan afectación a la hacienda pública estatal, sin que ello constituya una suspensión general al mecanismo de actualización;
 
@@ -5290,18 +4756,12 @@ XLI. Para los Asentamientos en proceso de regularización con la Comisión de Re
 
 XLII. Para los Asentamientos en proceso de regularización o, en su caso, programas prioritarios vinculados a la vivienda a través de la Secretaría de Desarrollo Agrario, Territorial y Urbano (SEDATU), el Instituto Nacional del Suelo Sustentable (INSUS), la Comisión Nacional de Vivienda (CONAVI), el Instituto Nacional de la Vivienda para los Trabajadores (INFONAVIT) y/o cualquier otra autoridad que por su propia naturaleza cumpla con el objetivo, o cualquier otro programa de regularización de la Federación, Estado o de los Municipios en dicha materia podrán contar con estímulos fiscales previa validación de la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro, no pudiendo ser inferior a 2 UMA.
 
-**Artículo SEXTO.**
-
-De los recursos obtenidos por concepto de los derechos establecidos en las fracciones III a la VII del artículo 168 de la Ley de Hacienda del Estado de Querétaro, por cada operación realizada conforme a dichas disposiciones, se destinará los recursos que señale el Convenio de Coordinación de Acciones en materia de protección al ambiente, preservación y restauración del equilibrio ecológico de las entidades pertenecientes a la Comisión Ambiental de la Megalópolis, celebrado entre el Poder Ejecutivo del Estado de Querétaro y la Secretaría de Medio Ambiente y Recursos Naturales, durante la vigencia del mismo.
+ARTÍCULO SEXTO. De los recursos obtenidos por concepto de los derechos establecidos en las fracciones III a la VII del artículo 168 de la Ley de Hacienda del Estado de Querétaro, por cada operación realizada conforme a dichas disposiciones, se destinará los recursos que señale el Convenio de Coordinación de Acciones en materia de protección al ambiente, preservación y restauración del equilibrio ecológico de las entidades pertenecientes a la Comisión Ambiental de la Megalópolis, celebrado entre el Poder Ejecutivo del Estado de Querétaro y la Secretaría de Medio Ambiente y Recursos Naturales, durante la vigencia del mismo.
 
 Asimismo, el remanente de los recursos destinados a lo que se refiere el párrafo anterior, que en su caso subsistan, podrán ser destinados a obras, acciones, proyectos prioritarios y programas estatales vinculados al Plan Estatal de Desarrollo 2021-2027.
 
-**Artículo SÉPTIMO.**
-
-Las disposiciones relativas al buzón tributario establecidas en el Código Fiscal del Estado de Querétaro mediante la presente Ley, entrarán en vigor para personas físicas o morales en los términos, plazos y disposiciones que para tal efecto señale la autoridad fiscal.
+ARTÍCULO SÉPTIMO. Las disposiciones relativas al buzón tributario establecidas en el Código Fiscal del Estado de Querétaro mediante la presente Ley, entrarán en vigor para personas físicas o morales en los términos, plazos y disposiciones que para tal efecto señale la autoridad fiscal.
 
 En tanto adquieran vigencia las disposiciones referidas en el párrafo anterior, se informarán, notificarán y practicarán de conformidad con el artículo 132 del Código Fiscal del Estado de Querétaro, en los términos previos a la entrada en vigor de la presente Ley.
 
-**Artículo OCTAVO.**
-
-Remítase al Titular del Poder Ejecutivo del Estado, para su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro "La Sombra de Arteaga".
+ARTÍCULO OCTAVO. Remítase al Titular del Poder Ejecutivo del Estado, para su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.

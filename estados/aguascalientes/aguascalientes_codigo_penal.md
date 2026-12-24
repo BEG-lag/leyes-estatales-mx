@@ -7,27 +7,21 @@ jurisdiction: Aguascalientes
 published: '2013-05-20'
 last_reform: '2026-12-07'
 articles: 242
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=94225&tPub=1
-publisher: Suprema Corte de Justicia de la Nación y actualizado con el que publica el congreso del estado
-captured: '2026-12-19'
+source: https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/2481
+publisher: H. Congreso del Estado de Aguascalientes
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
-congress_source: https://congresoags.gob.mx/agenda_legislativa/leyes/descargarPdf/2481
-updated_articles:
-- ARTÍCULO 107
-- ARTÍCULO 145
-- ARTÍCULO 148
-- ARTÍCULO 157
+audit_date: '2026-12-23'
 audit_note: El congreso no publica en ese documento los transitorios de la última reforma.
 ---
 
 # Código Penal para el Estado de Aguascalientes
 
-## Libro PRIMERO · PARTE GENERAL
+## LIBRO PRIMERO · PARTE GENERAL
 
-### Título PRIMERO · PRINCIPIOS
+### TÍTULO PRIMERO · PRINCIPIOS
 
-#### Capítulo ÚNICO · Capítulo ÚNICO
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 1o.
 
@@ -75,9 +69,9 @@ En caso de delitos cometidos en contra de niñas, niños y adolescentes siempre 
 
 En caso de delitos cometidos en contra de personas adultas mayores, siempre se observará el principio de protección especial en los términos de la legislación de la materia en la aplicación de este Código.
 
-### Título SEGUNDO · LA LEY PENAL
+### TÍTULO SEGUNDO · LA LEY PENAL
 
-#### Capítulo I · Ámbitos de Aplicación de la Ley Penal
+#### CAPÍTULO I · Ámbitos de Aplicación de la Ley Penal
 
 ###### Artículo 7o.
 
@@ -99,7 +93,7 @@ Validez temporal. Para efectos de aplicación de la norma, se tendrá por ejecut
 
 Cuando entre la comisión de un hecho punible y la extinción de la pena o medida de seguridad aplicadas, entrare en vigor un nuevo precepto legal en materia penal o se modificare uno vigente, se aplicará aquella norma que mantenga un equilibrio adecuado entre los derechos constitucionales de la víctima y del inculpado, sin que se afecten notablemente aquellos, situación que siempre será resuelta por la autoridad judicial que conozca del caso.
 
-#### Capítulo II · Concurso Aparente de Normas
+#### CAPÍTULO II · Concurso Aparente de Normas
 
 ###### Artículo 10.
 
@@ -107,9 +101,9 @@ Regla de solución. Cuando una misma materia aparezca regulada por diversas disp
 
 Cuando se realicen conductas típicas contempladas en Leyes Generales expedidas por el Congreso de la Unión, y que por su disposición competa conocer y resolver a las autoridades del Estado, serán éstas las que se apliquen, observando las disposiciones generales de este Código en lo no previsto por tales leyes.
 
-### Título TERCERO · EL DELITO
+### TÍTULO TERCERO · EL DELITO
 
-#### Capítulo I · Elementos del Delito
+#### CAPÍTULO I · Elementos del Delito
 
 ###### Artículo 11.
 
@@ -129,7 +123,7 @@ Tratándose de sujetos declarados inimputables, para que se les pueda aplicar la
 
 Delito instantáneo, permanente y continuado. El delito es Instantáneo cuando su consumación se agota en el mismo momento en que se han realizado todos sus elementos constitutivos; es Permanente o Continuo cuando la consumación se prolonga en el tiempo; y Continuado cuando con unidad de propósito y pluralidad de conductas, se configura una misma figura típica en perjuicio de la misma víctima.
 
-#### Capítulo II · Conducta
+#### CAPÍTULO II · Conducta
 
 ###### Artículo 13.
 
@@ -335,7 +329,7 @@ XXXVIII. Asedio laboral; o
 
 XXXIX. Atentados a la salud pública.
 
-#### Capítulo III · Tipicidad
+#### CAPÍTULO III · Tipicidad
 
 ###### Artículo 22.
 
@@ -371,7 +365,7 @@ Atipicidad. No existe tipicidad cuando falte alguno de los elementos que integre
 
 Error de tipo. Tampoco existirá tipicidad cuando se ejecute la acción u omisión bajo un error invencible respecto de alguno de los elementos esenciales que integren la figura típica que corresponda.
 
-#### Capítulo IV · Antijuridicidad
+#### CAPÍTULO IV · Antijuridicidad
 
 ###### Artículo 26.
 
@@ -407,7 +401,7 @@ Para determinar la relación de suficiencia en los supuestos descritos en los do
 
 En los casos de exceso de legítima defensa se impondrá una cuarta parte de la sanción prevista para el delito de que se trate, quedando subsistente la imputación a título doloso.
 
-#### Capítulo V · Culpabilidad
+#### CAPÍTULO V · Culpabilidad
 
 ###### Artículo 28.
 
@@ -449,7 +443,7 @@ I. La sanción será la establecida en la figura típica culposa, si el hecho de
 
 II. En caso de que el hecho no admita configuración culposa, se aplicará al responsable hasta la mitad de la punibilidad prevista en la figura típica de que se trate.
 
-#### Capítulo VI · Circunstancias Modificadoras de la Punición
+#### CAPÍTULO VI · Circunstancias Modificadoras de la Punición
 
 ###### Artículo 33.
 
@@ -511,9 +505,9 @@ Cuando la realización de un hecho punible contemplado en este Código Penal, se
 
 Para efectos del párrafo anterior, se entenderá por sistemas de inteligencia artificial aquellos basados en máquinas que están diseñados para funcionar con distintos niveles de autonomía y que pueden mostrar capacidad de adaptación tras el despliegue, y que, para objetivos explícitos o implícitos, infiere de la información de entrada que recibe, la manera de generar resultados de salida, como predicciones, contenidos, recomendaciones o decisiones, que pueden influir en entornos físicos o virtuales. Esto considera softwares como asistentes virtuales, de análisis de imágenes, motores de búsqueda o sistemas de reconocimiento de voz y rostro; o inteligencia artificial integrada como robots, drones, vehículos autónomos o el internet de las cosas.
 
-### Título CUARTO · CONSECUENCIAS JURIDICAS DEL DELITO
+### TÍTULO CUARTO · CONSECUENCIAS JURIDICAS DEL DELITO
 
-#### Capítulo I · Individualización de las Sanciones
+#### CAPÍTULO I · Individualización de las Sanciones
 
 ###### Artículo 39.
 
@@ -521,7 +515,7 @@ Individualización de las sanciones. El juez al dictar la sentencia que correspo
 
 Para la adecuada aplicación de las sanciones, el juzgador deberá tomar conocimiento directo del inculpado y de la víctima, así como de las circunstancias de realización del hecho punible.
 
-#### Capítulo II · Las Penas
+#### CAPÍTULO II · Las Penas
 
 ###### Artículo 40.
 
@@ -537,7 +531,7 @@ IV. Reparación del daño; y
 
 V. Suspensión, privación o inhabilitación de derechos.
 
-#### Capítulo III · Prisión
+#### CAPÍTULO III · Prisión
 
 ###### Artículo 41.
 
@@ -649,7 +643,7 @@ Solicitud de la suspensión condicional. El sentenciado que considere que al dic
 
 Toda resolución relativa a sustitución de prisión u otorgamiento de suspensión condicional de pena de prisión, será notificada inmediatamente a la entidad dependiente del Poder Ejecutivo encargada de la ejecución de las penas y medidas de seguridad, para provocar la participación de ésta en lo que legalmente le corresponda, precisamente para informar si existen las condiciones operativas para llevarla a cabo.
 
-#### Capítulo IV · Multa
+#### CAPÍTULO IV · Multa
 
 ###### Artículo 54.
 
@@ -663,7 +657,7 @@ Equivalencia del día multa. El día multa equivale a la percepción neta diaria
 
 Si el responsable se negare a cubrir el importe de la multa que se le imponga, se hará efectiva en términos de la Ley de Ejecución de Sanciones Penales para el Estado de Aguascalientes.
 
-#### Capítulo V · Decomiso
+#### CAPÍTULO V · Decomiso
 
 ###### Artículo 56.
 
@@ -671,7 +665,7 @@ Decomiso. El decomiso consistirá en la pérdida de la propiedad, a favor de las
 
 El destino de los bienes decomisados atenderá a lo establecido por el Artículo 71 de este Código.
 
-#### Capítulo VI · Reparación de Daños y Perjuicios
+#### CAPÍTULO VI · Reparación de Daños y Perjuicios
 
 ###### Artículo 56 BIS.
 
@@ -681,27 +675,27 @@ Toda persona víctima u ofendida por un delito tiene derecho a la reparación de
 
 ###### Artículo 57.
 
-*REFORMADO, P.O. 20 DE OCTUBRE DE 2025*
+*REFORMADO , P.O. 20 DE OCTUBRE DE 2025*
 
 Reparación de daño y perjuicios. La reparación del daño debe ser oportuna, plena, integral, diferenciada, transformadora, adecuada, eficaz, efectiva y proporcional a la gravedad del daño causado y a la afectación del desarrollo integral de la víctima u ofendido y, según la naturaleza del delito de que se trate, comprenderá:
 
-I. ·El restablecimiento de las cosas en el estado en que se encontraban antes de cometer el delito o la restitución, en cuanto fuere posible, del bien obtenido por el delito en el estado que tenía antes de que se cometiera y sus frutos o accesiones, sí (sic) como el pago, en su caso, de deterioros y menoscabos sufridos o de la depreciación que en su valor comercial, físicos o funcional hubiere sufrido, o si no fuere posible, el pago del precio comercial de los mismos al momento en que se haga efectiva;
+I.-·El restablecimiento de las cosas en el estado en que se encontraban antes de cometer el delito o la restitución, en cuanto fuere posible, del bien obtenido por el delito en el estado que tenía antes de que se cometiera y sus frutos o accesiones, sí (sic) como el pago, en su caso, de deterioros y menoscabos sufridos o de la depreciación que en su valor comercial, físicos o funcional hubiere sufrido, o si no fuere posible, el pago del precio comercial de los mismos al momento en que se haga efectiva;
 
 Si se trata de bienes fungibles, el juez podrá condenar a la entrega de un objeto igual al que fuese materia de delito sin necesidad de recurrir a prueba pericial;
 
-II. La indemnización del daño físico, material, psicológico y moral causado. Incluirá, por lo menos, los costos de tratamiento médico, medicina, exámenes clínicos e intervenciones necesarias, rehabilitación física, prótesis o aparatos ortopédicos, asimismo la terapia o tratamiento psicoterapéutico, psiquiátrico, psicológico y rehabilitación social y ocupacional hasta la rehabilitación total de la víctima o del ofendido;
+II.- La indemnización del daño físico, material, psicológico y moral causado. Incluirá, por lo menos, los costos de tratamiento médico, medicina, exámenes clínicos e intervenciones necesarias, rehabilitación física, prótesis o aparatos ortopédicos, asimismo la terapia o tratamiento psicoterapéutico, psiquiátrico, psicológico y rehabilitación social y ocupacional hasta la rehabilitación total de la víctima o del ofendido;
 
 La indemnización por el daño moral, entendiéndose por éste la afectación que una persona sufre en sus sentimientos, afectos, creencias, decoro, honor, reputación, vida privada, configuración y aspecto físico, o bien en la consideración que de sí misma tienen los demás, y su monto será de uno a tres tantos del importe fijado para el pago de daño material, y cuando éste no se hubiese cuantificado o no pudiera cuantificarse, el tribunal fijará la indemnización correspondiente, de acuerdo con las circunstancias del caso, la cual será de tres a seis tantos de la multa impuesta al sentenciado por el delito de que se trate;
 
-III. El resarcimiento de los perjuicios ocasionados;
+III.- El resarcimiento de los perjuicios ocasionados;
 
 *REFORMADO [N. DE E. DEL ANÁLISIS A LA APLICACIÓN DEL DECRETO 371, SE ADVIERTE QUE EL CONTENIDO DEL SEGUNDO PÁRRAFO DE LA FRACCIÓN III, CORRESPONDE AL SEGUNDO PÁRRAFO DE LA FRACCIÓN II, VÉASE PROCESO LEGISLATIVO], P.O. 12 DE ENERO DE 2026*
 
 La reparación del daño moral, entendida conforme a lo dispuesto en la fracción II del artículo 64 de la Ley General de Víctimas, deberá ser proporcional a la gravedad del daño sufrido y no podrá implicar el enriquecimiento de la(s) persona(s) con derecho a esta. Será fijada por el tribunal con base en la gravedad de la conducta, la condición de la víctima, las pruebas aportadas, la capacidad económica del responsable y demás elementos objetivos y subjetivos que permitan determinar un monto adecuado para el resarcimiento y su cumplimiento; y
 
-IV. Tratándose de las figuras típicas que puedan concretizar los servidores públicos, la reparación de daños y perjuicios abarcará la restitución de la cosa o de su valor, y, además, hasta dos tantos el valor de la cosa o de los bienes obtenidos por el hecho delictivo específico; y
+IV.- Tratándose de las figuras típicas que puedan concretizar los servidores públicos, la reparación de daños y perjuicios abarcará la restitución de la cosa o de su valor, y, además, hasta dos tantos el valor de la cosa o de los bienes obtenidos por el hecho delictivo específico; y
 
-V. El pago de los alimentos caídos en términos del Código Civil del Estado de Aguascalientes, en relación con el artículo 131 del presente Código.
+V.- El pago de los alimentos caídos en términos del Código Civil del Estado de Aguascalientes, en relación con el artículo 131 del presente Código.
 
 ###### Artículo 58.
 
@@ -733,7 +727,7 @@ III. Las personas físicas o entidades privadas o públicas que acrediten haber 
 
 *ADICIONADA, P.O. 20 DE OCTUBRE DE 2025*
 
-IV. El Estado, cuando se trate de delitos cometidos en su contra.
+IV.-El Estado, cuando se trate de delitos cometidos en su contra.
 
 ###### Artículo 60.
 
@@ -805,7 +799,7 @@ Ejecución de la reparación del daño. Si el responsable se niega a pagar volun
 
 Cuando la reparación del daño se cubra con cargo al Fondo de Ayuda, Asistencia y Reparación Integral del Estado de Aguascalientes; esta situación no aprovechará a la persona sentenciada, salvo que esta reintegre el monto de la reparación del daño cubierto a favor de la víctima u ofendido a dicho Fondo.
 
-#### Capítulo VII · Suspensión, Privación e Inhabilitación de Derechos
+#### CAPÍTULO VII · Suspensión, Privación e Inhabilitación de Derechos
 
 ###### Artículo 66.
 
@@ -823,7 +817,7 @@ La Privación consiste en la pérdida definitiva de sus derechos, funciones, car
 
 La Inhabilitación implica la incapacidad legal, temporal o definitiva, del responsable, a obtener o ejercer derechos, funciones, cargos, empleos, comisiones o profesiones.
 
-#### Capítulo VIII · Medidas de Seguridad
+#### CAPÍTULO VIII · Medidas de Seguridad
 
 ###### Artículo 67.
 
@@ -847,7 +841,7 @@ V. Vigilancia de Autoridad; y
 
 VI. Tratamiento Psicológico.
 
-#### Capítulo IX · Confinamiento y Prohibición de ir a algún lugar o residir en el
+#### CAPÍTULO IX · Confinamiento y Prohibición de ir a algún lugar o residir en el
 
 ###### Artículo 68.
 
@@ -859,7 +853,7 @@ Prohibición de ir a algún lugar o residir en él. La autoridad jurisdiccional,
 
 Estas prohibiciones, como el confinamiento, se podrán fijar por un término de seis meses a tres años y se impondrán adicionalmente por la comisión de cualquier delito, e incluso en cualquier etapa del procedimiento, específicamente cuando el inculpado obtenga su libertad provisional bajo caución.
 
-#### Capítulo X · Aseguramiento, Destrucción y Pérdida de Objetos, Instrumentos y Productos del Delito
+#### CAPÍTULO X · Aseguramiento, Destrucción y Pérdida de Objetos, Instrumentos y Productos del Delito
 
 ###### Artículo 70.
 
@@ -883,13 +877,13 @@ II. Cuando su naturaleza lo permita serán aprovechados en beneficio de la procu
 
 III. Si los objetos no reúnen las características descritas en la fracción anterior, se enajenarán en subasta pública, conforme al procedimiento establecido para remates en el Código Fiscal del Estado, y el producto de la venta se aplicará a quien tenga derecho a recibirlo. Si notificado no se presenta dentro de los ciento veinte días siguientes a la fecha de la notificación, el producto de la venta se destinará al mejoramiento de la procuración o administración de justicia según sea el caso, previas las deducciones de los gastos ocasionados al respecto.
 
-#### Capítulo XI · Caución para no Ofender
+#### CAPÍTULO XI · Caución para no Ofender
 
 ###### Artículo 72.
 
 Caución para no ofender. La Caución consiste en la garantía sobre la posesión de las cosas y para no ofender. Será establecida en la sentencia por la autoridad jurisdiccional, a petición del Ministerio Público, en aquellos casos en que sea necesaria, y se hará efectiva cuando el sentenciado altere los objetos de que tenga posesión, o realice actos de molestia a las personas que se ordene no incomodar. El monto se fijará en base al valor de las cosas que se entreguen en posesión o de las características de la persona objeto de protección.
 
-#### Capítulo XII · Vigilancia de Autoridad
+#### CAPÍTULO XII · Vigilancia de Autoridad
 
 ###### Artículo 73.
 
@@ -905,7 +899,9 @@ Tratamiento Psicológico.- El tratamiento psicológico consiste en la aplicació
 
 El tratamiento psicológico no deberá exceder de la pena de prisión que hubiere sido impuesta, o de las medidas de Tratamiento en Libertad o Semilibertad precisadas en este Código.
 
-#### Capítulo XIII · Consecuencias Jurídicas Aplicables a Personas Jurídicas
+#### CAPÍTULO XIII · Consecuencias Jurídicas Aplicables a Personas Jurídicas
+
+*REFORMADA SU DENOMINACIÓN, P.O. 6 DE NOVIEMBRE DE 2023*
 
 ###### Artículo 74.
 
@@ -949,15 +945,17 @@ V. Remoción de sus funcionarios, solo por el tiempo indispensable para sustitui
 
 Con relación a la multa y al pago de reparación de daños y perjuicios se estará a lo dispuesto por este Código respecto a lo señalado para las personas físicas con las adecuaciones correspondientes tratándose de personas jurídicas en caso de multa.
 
-#### Capítulo XIV · Delitos Graves que Ameritan Prisión Preventiva Oficiosa
+#### CAPÍTULO XIV · Delitos Graves que Ameritan Prisión Preventiva Oficiosa
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 21 DE AGOSTO DE 2017*
 
 ###### Artículo 75-A.
 
 (DEROGADO, P.O. 31 DE MAYO DE 2021)
 
-### Título QUINTO · EXTINCIÓN DE LA PRETENSIÓN PUNITIVA Y DE LA POTESTAD DE EJECUTAR PENAS Y MEDIDA DE SEGURIDAD
+### TÍTULO QUINTO · EXTINCIÓN DE LA PRETENSIÓN PUNITIVA Y DE LA POTESTAD DE EJECUTAR PENAS Y MEDIDA DE SEGURIDAD
 
-#### Capítulo ÚNICO · Capítulo ÚNICO
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 76.
 
@@ -1037,11 +1035,11 @@ V. Estupro, prevista en el Artículo 118;
 
 *ADICIONADA, P.O. 27 DE ENERO DE 2025*
 
-V. A. Violación entre cónyuges o concubinos, prevista en el penúltimo párrafo del artículo 119.
+V.A. Violación entre cónyuges o concubinos, prevista en el penúltimo párrafo del artículo 119.
 
 *ADICIONADA, P.O. 27 DE ENERO DE 2025*
 
-V. B. Violación equiparada entre cónyuges o concubinos, prevista en el último párrafo del artículo 120.
+V.B. Violación equiparada entre cónyuges o concubinos, prevista en el último párrafo del artículo 120.
 
 VI. Fecundación Artificial Indebida prevista en el Artículo 125, únicamente cuando el cónyuge o concubinario de la víctima tenga algún grado de intervención en la comisión del hecho punible;
 
@@ -1059,7 +1057,7 @@ X. Allanamiento de Morada, prevista en el Artículo 137;
 
 *REFORMADA, P.O. 15 DE ENERO DE 2024*
 
-X. A. Amenazas, prevista en el artículo 139, con excepción de lo dispuesto en el párrafo tercero.
+X.A. Amenazas, prevista en el artículo 139, con excepción de lo dispuesto en el párrafo tercero.
 
 *ADICIONADA, P.O. 29 DE JUNIO DE 2026*
 
@@ -1195,11 +1193,13 @@ Tratándose del delito previsto en el artículo 131 de este Código, relativo al
 
 Resolución de la extinción. La extinción de la acción penal y de la potestad para ejecutar penas y medidas de seguridad, podrá resolverse de oficio o a petición de la parte interesada.
 
-## Libro SEGUNDO · PARTE ESPECIAL
+## LIBRO SEGUNDO
 
-### Título PRIMERO · FIGURAS TÍPICAS DOLOSAS
+## PARTE ESPECIAL
 
-#### Capítulo I · Tipos Penales Protectores de la Vida y la Salud Personales
+### TÍTULO PRIMERO · FIGURAS TÍPICAS DOLOSAS
+
+#### CAPÍTULO I · Tipos Penales Protectores de la Vida y la Salud Personales
 
 ###### Artículo 97.
 
@@ -1489,7 +1489,7 @@ VI. La conducta se realice por dos o más personas o por un grupo de manera coor
 
 VII. La conducta se realice en un lugar cerrado o con acceso restringido.
 
-#### Capítulo II · Tipos Penales Protectores de la Libertad Sexual, la Seguridad Sexual, el Normal Desarrollo Físico y Psicosexual, y el Libre Desarrollo de la Personalidad
+#### CAPÍTULO II · Tipos Penales Protectores de la Libertad Sexual, la Seguridad Sexual, el Normal Desarrollo Físico y Psicosexual, y el Libre Desarrollo de la Personalidad
 
 ###### Artículo 114.
 
@@ -1569,17 +1569,19 @@ Se entenderá por acto de naturaleza sexual, cualquier tocamiento corporal en lo
 
 *REFORMADO, P.O. 12 DE OCTUBRE DE 2026*
 
-También se equiparará a abuso sexual cuando se realicen los actos descritos en las fracciones I, II, III y IV del presente artículo, aun cuando exista consentimiento de la víctima, si ésta es menor de dieciocho años de edad, o cuando no tenga la capacidad para comprender el significado del hecho o para resistir la conducta del sujeto activo.
+También se equiparará a abuso sexual, cuando se realicen los actos descritos en las fracciones I, II, III y IV del presente artículo, aun cuando exista consentimiento de la víctima, si ésta es menor de dieciocho años de edad, o cuando no tenga la capacidad para comprender el significado del hecho o para resistir la conducta del sujeto activo.
 
 *REFORMADO, P.O. 12 DE OCTUBRE DE 2026*
 
-Al responsable del delito de Abuso sexual o Abuso sexual equiparado se le impondrá de 5 a 10 años de prisión y de 200 a 500 días multa, así como el pago de la reparación de los daños y perjuicios ocasionados.
+Al responsable del delito de Abuso sexual o Abuso sexual equiparado se le impondrá de 5 a 10 años de prisión y de 200 a 500 días de multa, así como el pago de la reparación de los daños y perjuicios ocasionados.
 
 *REFORMADO, P.O. 12 DE OCTUBRE DE 2026*
 
 Si la víctima es menor de dieciocho años de edad, o por cualquier causa no puede resistir la conducta del sujeto activo, las penas previstas para el delito de abuso sexual equiparado se incrementarán hasta en una mitad en sus mínimos y sus máximos; asimismo, se incrementarán en la misma proporción cuando el delito sea cometido con intervención directa e inmediata de dos o más personas o uso de violencia física o moral.
 
-*DEROGADO SEXTO PÁRRAFO, P.O. 12 DE OCTUBRE DE 2026*
+*DEROGADO, P.O. 12 DE OCTUBRE DE 2026*
+
+SE DEROGA
 
 ###### Artículo 116.
 
@@ -1715,17 +1717,17 @@ Violación equiparada. También se equiparan a la Violación, los hechos punible
 
 *REFORMADA, P.O. 5 DE JUNIO DE 2023*
 
-I. Realizar cópula con persona menor de quince años de edad sin hacer uso de la fuerza física o moral;
+I.- Realizar cópula con persona menor de quince años de edad sin hacer uso de la fuerza física o moral;
 
-II. Realizar cópula con persona que no tenga capacidad para comprender el significado del hecho, o que por cualquier causa no pueda resistirla, sin uso de la fuerza física o moral de parte del inculpado;
+II.- Realizar cópula con persona que no tenga capacidad para comprender el significado del hecho, o que por cualquier causa no pueda resistirla, sin uso de la fuerza física o moral de parte del inculpado;
 
-III. Introducir por vía vaginal o anal cualquier elemento o instrumento distinto del pene, mediante el uso de la fuerza física, moral o psicológica para el sometimiento de la víctima, sea cual fuere el sexo de ésta;
+III.- Introducir por vía vaginal o anal cualquier elemento o instrumento distinto del pene, mediante el uso de la fuerza física, moral o psicológica para el sometimiento de la víctima, sea cual fuere el sexo de ésta;
 
 *REFORMADA, P.O. 5 DE JUNIO DE 2023*
 
-IV. El llevar a cabo la introducción descrita en la Fracción III en persona menor de quince años de edad sin hacer uso de la fuerza física o moral; o
+IV.- El llevar a cabo la introducción descrita en la Fracción III en persona menor de quince años de edad sin hacer uso de la fuerza física o moral; o
 
-V. El llevar a cabo la introducción descrita en la Fracción III en persona que no tenga capacidad para comprender el significado del hecho, o que por cualquier causa no pueda resistirla, sin uso de la fuerza física o moral de parte del inculpado.
+V.- El llevar a cabo la introducción descrita en la Fracción III en persona que no tenga capacidad para comprender el significado del hecho, o que por cualquier causa no pueda resistirla, sin uso de la fuerza física o moral de parte del inculpado.
 
 *REFORMADO, P.O. 27 DE ENERO DE 2025*
 
@@ -1803,7 +1805,7 @@ Además de la pena de prisión la persona condenada será suspendida por el tér
 
 *REFORMADA, P.O. 12 DE ENERO DE 2026*
 
-II. En una mitad en sus mínimos y sus máximos, tratándose de violación equiparada o abuso sexual, si para llevar a cabo la conducta típica y obtener su resultado, se suministraron a la víctima sustancias estupefacientes, psicotrópicas o cualquiera otra que produzca efectos similares, o bien, tratándose de violación, violación equiparada o estupro se produjera el contagio de alguna infección de trasmisión sexual; o
+II.- En una mitad en sus mínimos y sus máximos, tratándose de violación equiparada o abuso sexual, si para llevar a cabo la conducta típica y obtener su resultado, se suministraron a la víctima sustancias estupefacientes, psicotrópicas o cualquiera otra que produzca efectos similares, o bien, tratándose de violación, violación equiparada o estupro se produjera el contagio de alguna infección de trasmisión sexual; o
 
 *REFORMADA, P.O. 12 DE ENERO DE 2026*
 
@@ -1837,7 +1839,7 @@ Sustracción de niñas, niños, adolescentes e incapaces. La sustracción de Ni�
 
 Al responsable de Sustracción de Menores e Incapaces se le aplicarán de 4 a 10 años de prisión y de 10 a 60 días multa, y al pago total de la reparación de las daños y perjuicios ocasionados. Si el responsable es familiar del menor o incapaz y no ejerce sobre él la custodia, la tutela o la guarda, se le aplicarán de 3 a 6 años de prisión y de 5 a 40 días multa, y al pago total de la reparación de los daños y perjuicios ocasionados.
 
-#### Capítulo III · Tipos Penales Protectores de la Familia
+#### CAPÍTULO III · Tipos Penales Protectores de la Familia
 
 ###### Artículo 128.
 
@@ -1997,7 +1999,7 @@ Exposición de menores, incapaces o adultos mayores. La exposición de menores, 
 
 Al responsable de Exposición de menores, incapaces o adultos mayores se le aplicarán de 4 a 7 años de prisión y de 50 a 100 días multa, además de perder la patria potestad o ser destituido de la tutela, según corresponda.
 
-#### Capítulo IV · Tipos Penales Protectores de la Libertad y Seguridad de las Personas
+#### CAPÍTULO IV · Tipos Penales Protectores de la Libertad y Seguridad de las Personas
 
 ###### Artículo 134.
 
@@ -2117,7 +2119,7 @@ IV. El sujeto activo se valga de armas o medios violentos para la comisión del 
 
 Este delito se perseguirá por querella, salvo que la víctima se encuentre en los supuestos de la fracción I de este artículo, en cuyo caso se perseguirá de oficio.
 
-#### Capítulo V · Tipos Penales Protectores del Patrimonio
+#### CAPÍTULO V · Tipos Penales Protectores del Patrimonio
 
 ###### Artículo 140.
 
@@ -2159,7 +2161,7 @@ II. Desmantele uno o más vehículos robados o comercialice conjunta o separadam
 
 III. Comercialice o trafique de cualquier manera con uno o más vehículos robados;
 
-*NOTA: EL 2 DE JUNIO DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 125/2017 Y SU ACUMULADA 127/2017, DECLARÓ LA INVALIDEZ DE LA FRACCIÓN IV DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 22 DE AGOSTO DE 2017, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 127, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+(NOTA: EL 2 DE JUNIO DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 125/2017 Y SU ACUMULADA 127/2017, DECLARÓ LA INVALIDEZ DE LA FRACCIÓN IV DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 22 DE AGOSTO DE 2017, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 127, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).
 
 *ADICIONADA, P.O. 21 DE AGOSTO DE 2017*
 
@@ -2182,6 +2184,8 @@ Se aplicarán de 4 a 6 años de prisión y de 200 a 400 días multa, y al pago t
 *REFORMADO, P.O. 18 DE JULIO DE 2022*
 
 Se aplicarán de 2 a 4 años de prisión y de 100 a 300 días multa, y al pago total de la reparación de los daños y perjuicios ocasionados, cuando el valor de la afectación patrimonial exceda de cien veces el valor diario de la unidad de medida y actualización; y de 6 meses a 2 años y de 50 a 150 días de multa cuando el valor de la afectación patrimonial no exceda de cien veces el valor diario de la unidad de medida y actualización, cuando se cometa en cualquiera de los supuestos previstos en las Fracciones IV, V y VI.
+
+*NOTA: EL 2 DE JUNIO DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 125/2017 Y SU ACUMULADA 127/2017, DECLARÓ LA INVALIDEZ DE LA FRACCIÓN IV DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 22 DE AGOSTO DE 2017, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 127, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
 ###### Artículo 142.
 
@@ -2245,23 +2249,17 @@ Si concurren dos o más calificativas, la punibilidad se aumenta hasta las dos t
 
 Abigeato. El Abigeato consiste en:
 
-*REFORMADA, P.O. 12 DE OCTUBRE DE 2026*
+*REFORMADO, P.O. 12 DE OCTUBRE DE 2026*
 
-I. El apoderamiento de una o más cabezas de ganado ajeno, cualquiera que sea su especie, independientemente del lugar en el que se encuentren y de que formen o no hato, sin consentimiento de quien legalmente pueda disponer de las mismas, o
+I. El apoderamiento de una o más cabezas de ganado ajeno, cualquiera que sea su especie, independientemente del lugar en el que se encuentren y de que formen o no hato, sin consentimiento de quien legalmente pueda disponer de las mismas; o
 
-*REFORMADA, P.O. 12 DE OCTUBRE DE 2026*
+*REFORMADO, P.O. 12 DE OCTUBRE DE 2026*
 
 II. El apoderamiento de una o más cabezas de ganado propio, cualquiera que sea su especie y de que formen o no hato, que se halle en poder de otro, en virtud de una relación contractual o por mandamiento de autoridad, en la medida que ello afecte el patrimonio de quien las detente.
 
-*REFORMADO, P.O. 12 DE OCTUBRE DE 2026*
-
 Al responsable de Abigeato contemplado en la Fracción I se le aplicarán de 6 a 15 años de prisión y de 200 a 500 días multa, y al pago total de la reparación de los daños y perjuicios ocasionados.
 
-*REFORMADO, P.O. 12 DE OCTUBRE DE 2026*
-
 Al responsable de Abigeato contemplado en la Fracción II se le aplicarán de 5 a 13 años de prisión y de 200 a 700 días multa, y al pago total de la reparación de los daños y perjuicios ocasionados.
-
-*REFORMADO, P.O. 8 DE MAYO DE 2023*
 
 Se considerará ganado, para los efectos de este delito, a las especies: bovina, caballar, asnal, mular, ovina, caprina, porcina o de una o más colmenas o colonias de abejas en un apiario; así como aquél domesticado, bravo, de pezuña, ganado mayor o ganado menor, independientemente de la actividad típica del animal.
 
@@ -2355,11 +2353,7 @@ IX. Comerciar, detentar, enajenar, traficar, almacenar o extraer aretes del Sist
 
 *ADICIONADA, P.O. 12 DE OCTUBRE DE 2026*
 
-X. Ocultar, encerrar o mantener en resguardo, dolosamente, una o más cabezas de ganado cuya procedencia ilícita sea conocida por el agente; o
-
-*ADICIONADA, P.O. 12 DE OCTUBRE DE 2026*
-
-XI. Inscribir en un padrón, base de datos, sistema de trazabilidad o registro oficial, una o más cabezas de ganado robadas, conociendo su origen ilícito.
+X. Ocultar, encerrar o mantener en resguardo, dolosamente, una o más cabezas de ganado cuya procedencia ilícita sea conocida por el agente; o XI. Inscribir en un padrón, base de datos, sistema de trazabilidad o registro oficial, una o más cabezas de ganado robadas, conociendo su origen ilícito.
 
 *ADICIONADA, P.O. 12 DE OCTUBRE DE 2026*
 
@@ -2467,13 +2461,13 @@ Al responsable del delito de usura se le aplicarán de 2 a 8 años de prisión y
 
 ###### Artículo 149.
 
-*NOTA: EL 31 DE AGOSTO DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 42/2026 Y SU ACUMULADA 45/2026, DECLARÓ LA INVALIDEZ DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 25 DE FEBRERO DE 2026 FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 405, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA https://www.scjn.gob.mx/).*
-
 *REFORMADO, P.O. 24 DE FEBRERO DE 2026*
+
+*NOTA: EL 31 DE AGOSTO DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 42/2026 Y SU ACUMULADA 45/2026, DECLARÓ LA INVALIDEZ DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 25 DE FEBRERO DE 2026 FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 405, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA https://www.scjn.gob.mx/).*
 
 Extorsión. Comete el delito de Extorsión quien, sin derecho, obligue a otro a dar, hacer, dejar de hacer o tolerar algo, obteniendo un beneficio o lucro para sí o para otro o causando a alguien un daño o perjuicio patrimonial, moral, físico o psicológico, y se le impondrán de quince a veinticinco años de prisión y una multa de trescientas a quinientas veces el valor diario de la Unidad de Medida y Actualización.
 
-I. Las penas previstas se aumentarán de cuatro a ocho años de prisión, cuando en la comisión del delito de extorsión, se presente alguna de las circunstancias siguientes:
+I.- Las penas previstas se aumentarán de cuatro a ocho años de prisión, cuando en la comisión del delito de extorsión, se presente alguna de las circunstancias siguientes:
 
 a) El sujeto activo manifieste su pretensión de obtener un beneficio en especie, dinero o bienes, por concepto del cobro de cuotas o prestaciones de cualquier índole, adicionales a los conseguidos originalmente por el ilícito;
 
@@ -2629,7 +2623,9 @@ IV. Si el daño se produce a la infraestructura o equipamiento urbano, así como
 
 V. Si el daño se produce a bienes destinados a la prestación del servicio de transporte público.
 
-#### Capítulo VI · Tipos Penales Protectores de la Estética Urbana
+#### CAPÍTULO VI · Tipos Penales Protectores de la Estética Urbana
+
+*DEROGADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 11 DE MAYO DE 2026*
 
 ###### Artículo 153.
 
@@ -2639,7 +2635,7 @@ V. Si el daño se produce a bienes destinados a la prestación del servicio de t
 
 (DEROGADO, P.O. 11 DE MAYO DE 2026)
 
-#### Capítulo VII · Tipos Penales Protectores del Desarrollo Urbano
+#### CAPÍTULO VII · Tipos Penales Protectores del Desarrollo Urbano
 
 ###### Artículo 155.
 
@@ -2687,7 +2683,7 @@ Al responsable de Atentados al Desarrollo Urbano Ordenado se le aplicarán de 5 
 
 En el caso previsto dentro de la Fracción I, es decir, en el supuesto del propietario de un predio rústico y/o urbano, que no cuenta con el permiso de la autoridad administrativa correspondiente, o sin atender los lineamientos o especificaciones del permiso obtenido, con el único objeto de ocuparlo y no de transferir la propiedad, posesión o cualquier otro derecho sobre él, será responsable de atentados al desarrollo urbano ordenado y se le aplicarán de 2 a 5 años de prisión y de 100 a 500 días de multa. Además de reparar a su costa el daño causado, devolviendo las cosas al estado que guardaban.
 
-#### Capítulo VIII · Tipos Penales Protectores del Ejercicio Profesional
+#### CAPÍTULO VIII · Tipos Penales Protectores del Ejercicio Profesional
 
 ###### Artículo 156.
 
@@ -2803,7 +2799,7 @@ Al responsable de la comisión de la presente figura típica se le aplicarán de
 
 Para efecto del presente artículo, se entiende como asesor jurídico a la persona profesional en derecho con cédula registrada ante la Secretaría de Educación Pública, encargada de brindar asesoría jurídica a las víctimas en materia penal.
 
-#### Capítulo IX · Tipos Penales Protectores de la Fe Pública
+#### CAPÍTULO IX · Tipos Penales Protectores de la Fe Pública
 
 ###### Artículo 160.
 
@@ -2843,7 +2839,7 @@ Al responsable de Usurpación de Profesiones se le aplicarán de 6 meses a 5 añ
 
 Cuando el imputado cometa Usurpación de Profesiones realizando actos propios de la profesión médica, se le aplicarán de 3 a 7 años de prisión, de 100 a 500 días multa, al pago total de la reparación de los daños y perjuicios ocasionados.
 
-#### Capítulo X · Tipos Penales Protectores de la Administración Pública
+#### CAPÍTULO X · Tipos Penales Protectores de la Administración Pública
 
 ###### Artículo 163 A.
 
@@ -3311,7 +3307,7 @@ Cuando el monto a que ascienda el enriquecimiento ilícito no exceda del equival
 
 Cuando el monto a que ascienda el enriquecimiento ilícito exceda del equivalente de 5,000 veces el valor diario de la Unidad de Medida y Actualización se impondrán de 2 años a 14 años de prisión y multa de 100 a 150 días multa.
 
-#### Capítulo XI · Tipos Penales Protectores de la Seguridad Pública
+#### CAPÍTULO XI · Tipos Penales Protectores de la Seguridad Pública
 
 ###### Artículo 177.
 
@@ -3453,7 +3449,9 @@ El presente delito se investigará y perseguirá de oficio.
 
 Uso indebido de sistemas de videovigilancia. Al que, sin la autorización o registro correspondiente ante la autoridad competente, instale, ubique, utilice u opere sistemas de videovigilancia en cualquier espacio público o privado, empleando uno o más de los siguientes distintivos o elementos: emblemas, siglas, cromática, carátulas, carcasas o dispositivos que simulen la apariencia de los utilizados oficialmente por las instituciones de seguridad pública del Estado o de los Municipios, induciendo al error sobre su carácter oficial, se le impondrá pena de 3 a 6 años de prisión, de 300 a 600 días multa y al pago total de la reparación de los daños y perjuicios ocasionados.
 
-#### Capítulo XII · Tipos Penales Protectores de la Confidencialidad, la Intimidad de la Información y la Identidad de la Persona
+#### CAPÍTULO XII · Tipos Penales Protectores de la Confidencialidad, la Intimidad de la Información y la Identidad de la Persona
+
+*REFORMADA SU DENOMINACIÓN, P.O. 21 DE AGOSTO DE 2017*
 
 ###### Artículo 179.
 
@@ -3539,7 +3537,7 @@ Se impondrán las mismas penas previstas en el párrafo anterior, a quien hacien
 
 Para efectos del párrafo anterior, se entenderá por Inteligencia Artificial las aplicaciones, programas o tecnología que analice fotografías, audios o videos y ofrece ajustes automáticos para hacerles alteraciones o modificaciones.
 
-#### Capítulo XIII · Tipos Penales Protectores de la Seguridad y Normal Funcionamiento de las Vías de Comunicación y de los Medios de Transporte
+#### CAPÍTULO XIII · Tipos Penales Protectores de la Seguridad y Normal Funcionamiento de las Vías de Comunicación y de los Medios de Transporte
 
 ###### Artículo 182.
 
@@ -3577,7 +3575,7 @@ Si para la ejecución de los hechos descritos en este Artículo se utilizan mate
 
 Tratándose de la conducta descrita en la fracción III de este artículo, cuando se perpetre sobre señales de jurisdicción local ubicadas en las inmediaciones de cruzamientos ferroviarios cuyo propósito sea informar la proximidad de dichos cruzamientos o la necesidad de disminuir la velocidad, las penas de prisión y de multa previstas en los dos párrafos anteriores, aumentarán hasta en una tercera parte en sus mínimos y máximos.
 
-#### Capítulo XIV · Tipos Penales Protectores de la Dignidad de los Muertos
+#### CAPÍTULO XIV · Tipos Penales Protectores de la Dignidad de los Muertos
 
 ###### Artículo 183.
 
@@ -3617,7 +3615,7 @@ Si quien comete este delito es servidor público o que por su trabajo o labores 
 
 Al responsable de las conductas descritas en las fracciones anteriores, tratándose de cuerpos sin vida o restos humanos de niñas, niños y adolescentes, las penas previstas en este artículo se incrementarán hasta en una mitad, en sus mínimos y máximos.
 
-#### Capítulo XV · Tipos Penales Protectores de la Seguridad Interior del Estado
+#### CAPÍTULO XV · Tipos Penales Protectores de la Seguridad Interior del Estado
 
 ###### Artículo 184.
 
@@ -3679,7 +3677,9 @@ III. Las funciones de las dependencias municipales, del Estado, organismos públ
 
 A los responsables de Sabotaje se les impondrán de 5 a 10 años de prisión y multa de 1,000 a 1,400 días multa, y al pago total de la reparación de los daños y perjuicios ocasionados.
 
-#### Capítulo XVI · Capítulo XVI
+#### CAPÍTULO XVI
+
+*DEROGADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 8 DE JUNIO DE 2015*
 
 ###### Artículo 188.
 
@@ -3689,7 +3689,7 @@ A los responsables de Sabotaje se les impondrán de 5 a 10 años de prisión y m
 
 (DEROGADO, P.O. 8 DE JUNIO DE 2015)
 
-#### Capítulo XVII · Tipos Penales Protectores del Fisco Estatal
+#### CAPÍTULO XVII · Tipos Penales Protectores del Fisco Estatal
 
 ###### Artículo 190.
 
@@ -3737,7 +3737,7 @@ Al responsable de Defraudación Fiscal se le aplicarán de 2 a 6 de prisión y d
 
 Cuando no se pueda determinar con exactitud la cuantía del crédito fiscal que se defraudó, se aplicarán de 6 meses a 2 años de prisión y de 10 a 100 días multa y al pago total de los daños y perjuicios ocasionados.
 
-#### Capítulo XVIII · Tipos Penales Protectores del Equilibrio Ecológico
+#### CAPÍTULO XVIII · Tipos Penales Protectores del Equilibrio Ecológico
 
 ###### Artículo 191.
 
@@ -3787,7 +3787,7 @@ Para los efectos de este artículo se entenderá por peleas de perros, el combat
 
 Para los efectos de este Artículo se entenderá por perro, a cualquier animal de la familia de los cánidos, con independencia de su raza o sexo.
 
-#### Capítulo XIX · Tipos Penales Protectores de la Dignidad de las Personas
+#### CAPÍTULO XIX · Tipos Penales Protectores de la Dignidad de las Personas
 
 ###### Artículo 192.
 
@@ -3849,7 +3849,7 @@ La sanción también se podrá incrementar en una mitad en cuanto a su mínimo y
 
 Este delito solo se perseguirá por querella.
 
-#### Capítulo XX · Tipos Penales Protectores de la Salud Pública
+#### CAPÍTULO XX · Tipos Penales Protectores de la Salud Pública
 
 ###### Artículo 193.
 
@@ -3871,7 +3871,7 @@ En el caso de los atentados a la Salud Pública a que se refieren las Fracciones
 
 Se exceptúa la responsabilidad del sujeto activo derivada de la Fracción IV, cuando no tenga conocimiento de que la carne o productos animales para consumo humano que comercializa o expende se encuentren contaminados con sustancias beta-agonistas.
 
-#### Capítulo XXI · Tipos Penales Protectores de la Movilización de los Sistemas de Respuesta de Emergencia
+#### CAPÍTULO XXI · Tipos Penales Protectores de la Movilización de los Sistemas de Respuesta de Emergencia
 
 ###### Artículo 194.
 
@@ -3895,9 +3895,9 @@ Al responsable del Uso Indebido de Llamadas Telefónicas para movilizar los sist
 
 Tratándose de la conducta prevista en la Fracción II de este Artículo, se impondrán de 3 a 8 años de prisión y de 200 a 300 días multa y al pago total de los daños y perjuicios causados, si la conducta del infractor provoca un accidente o daños a consecuencia de la falsedad de dicha comunicación.
 
-### Título SEGUNDO · FIGURAS TÍPICAS CULPOSAS
+### TÍTULO SEGUNDO · FIGURAS TÍPICAS CULPOSAS
 
-#### Capítulo I · Tipos Penales Protectores de la Vida y Salud Personales
+#### CAPÍTULO I · Tipos Penales Protectores de la Vida y Salud Personales
 
 ###### Artículo 195.
 
@@ -3941,7 +3941,7 @@ Si las Lesiones Culposas se cometen por la conducción de vehículos de motor en
 
 Al responsable de la conducta referida en el párrafo anterior, también se le sancionará con la inhabilitación para obtener licencia para conducir de 2 a 5 años, o en su caso, suspensión de la licencia para conducir de 2 a 5 años.
 
-#### Capítulo II · Tipos Penales Protectores del Patrimonio
+#### CAPÍTULO II · Tipos Penales Protectores del Patrimonio
 
 ###### Artículo 198.
 
@@ -3953,7 +3953,7 @@ Al responsable de Daño en las Cosas Culposo se le aplicarán de 3 meses a 2 añ
 
 Si el Daño en las Cosas Culposo se comete por la conducción de vehículos de motor en estado de ebriedad o bajo el influjo de substancias tóxicas que produzcan en el autor efectos similares, se aplicarán al responsable de 2 a 5 años de prisión, de 40 a 150 días multa, al pago total de la reparación de los daños y perjuicios ocasionados, así como inhabilitación para obtener licencia para conducir de 2 a 5 años, o en su caso, suspensión de la licencia para conducir de 2 a 5 años.
 
-#### Capítulo III · Tipos Penales Protectores de la Seguridad y el Normal Funcionamiento de las Vías de Comunicación y de los Medios de Transporte
+#### CAPÍTULO III · Tipos Penales Protectores de la Seguridad y el Normal Funcionamiento de las Vías de Comunicación y de los Medios de Transporte
 
 ###### Artículo 199.
 
@@ -3963,7 +3963,7 @@ Para la adecuada aplicación de la presente figura típica, se entiende por vía
 
 Al responsable de Ataques a las Vías de Comunicación y a los Medios de Transporte Culposos se le aplicarán de 3 meses a 2 años de prisión y de 10 a 200 días multa, y al pago total de la reparación de los daños y perjuicios ocasionados.
 
-#### Capítulo IV · Tipos Penales Protectores del Equilibrio Ecológico
+#### CAPÍTULO IV · Tipos Penales Protectores del Equilibrio Ecológico
 
 ###### Artículo 200.
 
@@ -3973,11 +3973,17 @@ Atentados al equilibrio ecológico culposos. Los Atentados al Equilibrio Ecológ
 
 Al responsable de Atentados al Equilibrio Ecológico Culposos, se le aplicarán de 6 meses a 4 años de prisión, de 10 a 100 días multa, reparación total de los daños y perjuicios causados.
 
-## Libro TERCERO · INDEMNIZACIONES
+## LIBRO TERCERO · INDEMNIZACIONES
 
-### Título ÚNICO · PROCEDENCIA DE LA INDEMNIZACIÓN POR PRIVACIÓN DE LA LIBERTAD O CONDENA INJUSTA
+*ADICIONADO CON EL TÍTULO, CAPÍTULO Y ARTÍCULOS QUE LO INTEGRAN, P.O. 7 DE NOVIEMBRE DE 2016*
 
-#### Capítulo ÚNICO · Capítulo ÚNICO
+### TÍTULO ÚNICO · PROCEDENCIA DE LA INDEMNIZACIÓN POR PRIVACIÓN DE LA LIBERTAD O CONDENA INJUSTA
+
+*ADICIONADO CON EL CAPÍTULO Y ARTÍCULOS QUE LO INTEGRAN, P.O. 7 DE NOVIEMBRE DE 2016*
+
+#### CAPÍTULO ÚNICO
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 7 DE NOVIEMBRE DE 2016*
 
 ###### Artículo 201.
 
@@ -4053,73 +4059,57 @@ En ningún caso, la Secretaría de Finanzas del Estado podrá disponer del capit
 
 ## TRANSITORIOS
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto iniciará su vigencia a los sesenta días naturales contados a partir de su publicación en el Periódico Oficial del Estado, a excepción del Código de Procedimientos Penales para el Estado de Aguascalientes contenido en el Artículo Tercero.
 
-El presente Decreto iniciará su vigencia a los sesenta días naturales contados a partir de su publicación en el Periódico Oficial del Estado, a excepción del Código de Procedimientos Penales para el Estado de Aguascalientes contenido en el Artículo Tercero.
+ARTÍCULO SEGUNDO.- Se deroga la Legislación Penal para el Estado de Aguascalientes publicada en el Periódico Oficial del Estado el 21 de julio de 2003 mediante decreto número 97.
 
-**Artículo SEGUNDO.**
-
-Se deroga la Legislación Penal para el Estado de Aguascalientes publicada en el Periódico Oficial del Estado el 21 de julio de 2003 mediante decreto número 97.
-
-**Artículo TERCERO.**
-
-La incorporación del sistema procesal penal acusatorio en el Estado de Aguascalientes será gradual, y en consecuencia la vigencia y aplicación del Código de Procedimientos Penales para el Estado de Aguascalientes contenido en el Artículo Tercero del presente Decreto será progresiva, conforme a las siguientes fechas:
+ARTÍCULO TERCERO.- La incorporación del sistema procesal penal acusatorio en el Estado de Aguascalientes será gradual, y en consecuencia la vigencia y aplicación del Código de Procedimientos Penales para el Estado de Aguascalientes contenido en el Artículo Tercero del presente Decreto será progresiva, conforme a las siguientes fechas:
 
 *REFORMADA, P.O. 11 DE NOVIEMBRE DE 2013*
 
-I. El 16 de junio de 2014 en el tercer partido judicial con sede en Pabellón de Arteaga, respecto de los hechos punibles considerados de querella previstos en el Artículo 166 del Código de Procedimientos Penales contenido en el Artículo Tercero, y de hechos punibles patrimoniales no violentos;
+I.- El 16 de junio de 2014 en el tercer partido judicial con sede en Pabellón de Arteaga, respecto de los hechos punibles considerados de querella previstos en el Artículo 166 del Código de Procedimientos Penales contenido en el Artículo Tercero, y de hechos punibles patrimoniales no violentos;
 
 *REFORMADA, P.O. 11 DE NOVIEMBRE DE 2013*
 
-II. El 5 de enero de 2015 en el cuarto y quinto partidos judiciales con sede en Rincón de Romos y Jesús María, respecto de los hechos punibles considerados de querella previstos en el Artículo 166 del Código de Procedimientos Penales contenido en el Artículo Tercero, y de hechos punibles patrimoniales no violentos;
+II.- El 5 de enero de 2015 en el cuarto y quinto partidos judiciales con sede en Rincón de Romos y Jesús María, respecto de los hechos punibles considerados de querella previstos en el Artículo 166 del Código de Procedimientos Penales contenido en el Artículo Tercero, y de hechos punibles patrimoniales no violentos;
 
-III. El 1 de junio de 2015 en el primer y segundo partidos judiciales con sede en Aguascalientes y Calvillo, respecto de los hechos punibles considerados de querella previstos en el Artículo 166 del Código de Procedimientos Penales contenido en el Artículo Tercero, y de hechos punibles patrimoniales no violentos;
-
-*REFORMADA, P.O. 11 DE NOVIEMBRE DE 2013*
-
-IV. El 1° de junio de 2015 en el tercer partido judicial con sede en Pabellón de Arteaga, respecto de los hechos punibles no considerados de prisión preventiva oficiosa;
+III.- El 1 de junio de 2015 en el primer y segundo partidos judiciales con sede en Aguascalientes y Calvillo, respecto de los hechos punibles considerados de querella previstos en el Artículo 166 del Código de Procedimientos Penales contenido en el Artículo Tercero, y de hechos punibles patrimoniales no violentos;
 
 *REFORMADA, P.O. 11 DE NOVIEMBRE DE 2013*
 
-V. El 4 de enero de 2016 en el tercer partido judicial con sede en Pabellón de Arteaga, respecto de la totalidad de hechos punibles;
+IV.- El 1° de junio de 2015 en el tercer partido judicial con sede en Pabellón de Arteaga, respecto de los hechos punibles no considerados de prisión preventiva oficiosa;
 
 *REFORMADA, P.O. 11 DE NOVIEMBRE DE 2013*
 
-VI. El 4 de enero de 2016 en el cuarto y quinto partidos judiciales con sede en Rincón de Romos y Jesús María, respecto de los hechos punibles no considerados de prisión preventiva oficiosa; y
+V.- El 4 de enero de 2016 en el tercer partido judicial con sede en Pabellón de Arteaga, respecto de la totalidad de hechos punibles;
 
 *REFORMADA, P.O. 11 DE NOVIEMBRE DE 2013*
 
-VII. El 18 de junio de 2016, en el primer, segundo, cuarto y quinto partidos judiciales con sede en Aguascalientes, Calvillo, Rincón de Romos y Jesús María, respecto de la totalidad de hechos punibles.
+VI.- El 4 de enero de 2016 en el cuarto y quinto partidos judiciales con sede en Rincón de Romos y Jesús María, respecto de los hechos punibles no considerados de prisión preventiva oficiosa; y
+
+*REFORMADA, P.O. 11 DE NOVIEMBRE DE 2013*
+
+VII.- El 18 de junio de 2016, en el primer, segundo, cuarto y quinto partidos judiciales con sede en Aguascalientes, Calvillo, Rincón de Romos y Jesús María, respecto de la totalidad de hechos punibles.
 
 Lo anterior con la salvedad del caso de que ya se hubiere incorporado alguna fase, principios procesales o derechos en legislaciones vigentes relacionadas con el Sistema Penal Acusatorio.
 
-**Artículo CUARTO.**
+ARTÍCULO CUARTO.- Las disposiciones del Código de Procedimientos Penales contenido en el Artículo Tercero del presente Decreto, se aplicarán a hechos que ocurran a partir de las cero horas de las fechas y partidos judiciales en que de manera progresiva entre en vigencia el sistema procesal penal acusatorio, de acuerdo a lo dispuesto en el Artículo Segundo Transitorio.
 
-Las disposiciones del Código de Procedimientos Penales contenido en el Artículo Tercero del presente Decreto, se aplicarán a hechos que ocurran a partir de las cero horas de las fechas y partidos judiciales en que de manera progresiva entre en vigencia el sistema procesal penal acusatorio, de acuerdo a lo dispuesto en el Artículo Segundo Transitorio.
+ARTÍCULO QUINTO.- Quedarán derogados los preceptos del Código de Procedimientos Penales para el Estado de Aguascalientes contenido en el Artículo Segundo del presente Decreto de manera progresiva y gradual, conforme a la incorporación del sistema procesal penal acusatorio en términos del Artículo Tercero Transitorio, con la salvedad de los procedimientos que se estén tramitando con base en sus disposiciones, en cuyo caso se seguirán aplicando hasta su resolución.
 
-**Artículo QUINTO.**
-
-Quedarán derogados los preceptos del Código de Procedimientos Penales para el Estado de Aguascalientes contenido en el Artículo Segundo del presente Decreto de manera progresiva y gradual, conforme a la incorporación del sistema procesal penal acusatorio en términos del Artículo Tercero Transitorio, con la salvedad de los procedimientos que se estén tramitando con base en sus disposiciones, en cuyo caso se seguirán aplicando hasta su resolución.
-
-**Artículo SEXTO.**
-
-A partir de que entre en vigencia el presente Decreto, en los trámites iniciados conforme a la Legislación Penal para el Estado de Aguascalientes abrogada, las autoridades que conozcan de la etapa procesal que corresponda, podrán efectuar la traslación y aplicación de las nuevas disposiciones procedimentales en la medida que sean conducentes.
+ARTÍCULO SEXTO.- A partir de que entre en vigencia el presente Decreto, en los trámites iniciados conforme a la Legislación Penal para el Estado de Aguascalientes abrogada, las autoridades que conozcan de la etapa procesal que corresponda, podrán efectuar la traslación y aplicación de las nuevas disposiciones procedimentales en la medida que sean conducentes.
 
 En el caso del Código Penal para el Estado de Aguascalientes, si éste denomina, penaliza o agrava de forma diversa descripciones típicas previstas en la Legislación Penal para el Estado de Aguascalientes abrogada, se estará a lo siguiente:
 
-I. Instaurado el proceso y sin que aún no se formulen conclusiones acusatorias, el Ministerio Público las formulará de conformidad con la traslación del tipo que resulte; y
+I.- Instaurado el proceso y sin que aún no se formulen conclusiones acusatorias, el Ministerio Público las formulará de conformidad con la traslación del tipo que resulte; y
 
-II. En los procesos pendientes de dictarse sentencia en primera y segunda instancia, el juez o el Tribunal respectivamente, podrán efectuar la traslación del tipo de conformidad con la conducta descrita en el Código Penal para el Estado de Aguascalientes.
+II.- En los procesos pendientes de dictarse sentencia en primera y segunda instancia, el juez o el Tribunal respectivamente, podrán efectuar la traslación del tipo de conformidad con la conducta descrita en el Código Penal para el Estado de Aguascalientes.
 
 Las reglas establecidas en este transitorio también se aplicarán en lo conducente a los procedimientos tramitados con base en la Ley del Sistema de Justicia para Adolescentes del Estado de Aguascalientes.
 
-**Artículo SÉPTIMO.**
+ARTÍCULO SÉPTIMO.- El Congreso del Estado preverá una partida especial para solventar las erogaciones necesarias para la adecuada implementación del sistema procesal penal acusatorio.
 
-El Congreso del Estado preverá una partida especial para solventar las erogaciones necesarias para la adecuada implementación del sistema procesal penal acusatorio.
-
-**Artículo OCTAVO.**
-
-A partir del inicio de vigencia del presente Decreto, toda referencia a la Legislación Penal para el Estado de Aguascalientes que se realice en otras leyes se entenderá hecha al Código Penal para el Estado de Aguascalientes o al Código de Procedimientos Penales para el Estado de Aguascalientes, según corresponda.
+ARTÍCULO OCTAVO.- A partir del inicio de vigencia del presente Decreto, toda referencia a la Legislación Penal para el Estado de Aguascalientes que se realice en otras leyes se entenderá hecha al Código Penal para el Estado de Aguascalientes o al Código de Procedimientos Penales para el Estado de Aguascalientes, según corresponda.
 
 Al Ejecutivo para su promulgación y publicación.
 
@@ -4143,9 +4133,7 @@ PRIMER SECRETARIO
 
 Dip. Mario Antonio Guevara Palomino,
 
-**Transitorio SEGUNDO.**
-
-SECRETARIO
+SEGUNDO SECRETARIO
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 46 de la Constitución Política del Estado de Aguascalientes y para su debida publicación y observancia, promulgo el presente Decreto en la Residencia del Poder Ejecutivo del Estado, en la Ciudad de Aguascalientes, Ags., a 9 de mayo de 2013.- Carlos Lozano de la Torre.- Rúbrica.- El Jefe de Gabinete, Antonio Javier Aguilera García.- Rúbrica.
 
@@ -4153,105 +4141,69 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 46 de la Consti
 
 P.O. 11 DE NOVIEMBRE DE 2013.
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 19 DE FEBRERO DE 2014.
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 28 DE JULIO DE 2014.
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 29 DE SEPTIEMBRE DE 2014.
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 2 DE FEBRERO DE 2015.
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO SEGUNDO.- Los procedimientos penales iniciados con antelación a la entrada en vigor de este Decreto, se regirán por las disposiciones vigentes al momento de su inicio.
 
-**Artículo SEGUNDO.**
+ARTÍCULO TERCERO.- A partir del inicio de la vigencia del presente Decreto, toda referencia al Código de Procedimientos Penales para el Estado de Aguascalientes que se realice en otras leyes, se entenderá hecha al Código Nacional de Procedimientos Penales.
 
-Los procedimientos penales iniciados con antelación a la entrada en vigor de este Decreto, se regirán por las disposiciones vigentes al momento de su inicio.
+ARTÍCULO CUARTO.- Los procedimientos penales iniciados por las conductas descritas en los tipos penales contemplados en los Artículos 122 y 123 del Código Penal para el Estado de Aguascalientes, que se derogan en el presente Decreto, se seguirán en los mismos términos, sin que a ello importe que haya traslación de tipo y sean ahora contemplados con sus mismos elementos típicos y sus mismas sanciones en las modalidades de la violación equiparada del Artículo 120 del mismo ordenamiento.
 
-**Artículo TERCERO.**
+ARTÍCULO QUINTO.- En tanto no inicie su vigencia la autonomía de la Fiscalía General del Estado, las referencias tanto a la Fiscalía General del Estado como al Fiscal General del Estado del presente Decreto, se entenderán hechas a la Procuraduría General de Justicia y al Procurador General de Justicia respectivamente.
 
-A partir del inicio de la vigencia del presente Decreto, toda referencia al Código de Procedimientos Penales para el Estado de Aguascalientes que se realice en otras leyes, se entenderá hecha al Código Nacional de Procedimientos Penales.
-
-**Artículo CUARTO.**
-
-Los procedimientos penales iniciados por las conductas descritas en los tipos penales contemplados en los Artículos 122 y 123 del Código Penal para el Estado de Aguascalientes, que se derogan en el presente Decreto, se seguirán en los mismos términos, sin que a ello importe que haya traslación de tipo y sean ahora contemplados con sus mismos elementos típicos y sus mismas sanciones en las modalidades de la violación equiparada del Artículo 120 del mismo ordenamiento.
-
-**Artículo QUINTO.**
-
-En tanto no inicie su vigencia la autonomía de la Fiscalía General del Estado, las referencias tanto a la Fiscalía General del Estado como al Fiscal General del Estado del presente Decreto, se entenderán hechas a la Procuraduría General de Justicia y al Procurador General de Justicia respectivamente.
-
-**Artículo SEXTO.**
-
-En tanto no inicie su vigencia el Sistema Penal Acusatorio las referencias hechas en el presente Decreto a delitos de prisión preventiva oficiosa se entenderán realizada (sic) a delitos graves, según sea el caso.
+ARTÍCULO SEXTO.- En tanto no inicie su vigencia el Sistema Penal Acusatorio las referencias hechas en el presente Decreto a delitos de prisión preventiva oficiosa se entenderán realizada (sic) a delitos graves, según sea el caso.
 
 P.O. 23 DE MARZO DE 2015.
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 8 DE JUNIO DE 2015.
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado, a excepción de lo dispuesto por el siguiente Artículo.
 
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado, a excepción de lo dispuesto por el siguiente Artículo.
-
-**Artículo SEGUNDO.**
-
-Las reformas a la Ley Orgánica del Poder Judicial iniciarán su vigencia una vez que haya sido instalado el Tribunal Electoral del Estado, en términos del Artículo Séptimo de las disposiciones transitorias del Decreto Número 152 que contiene el Código Electoral del Estado de Aguascalientes.
+ARTÍCULO SEGUNDO.- Las reformas a la Ley Orgánica del Poder Judicial iniciarán su vigencia una vez que haya sido instalado el Tribunal Electoral del Estado, en términos del Artículo Séptimo de las disposiciones transitorias del Decreto Número 152 que contiene el Código Electoral del Estado de Aguascalientes.
 
 P.O. 8 DE AGOSTO DE 2016.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NUMERO 360.- SE REFORMAN LOS ARTÍCULOS 55, 140, 146, 147, 150, 151 Y 190, DEL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 22 DE AGOSTO DE 2016.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 374.- SE ADICIONA EL ARTÍCULO 38 BIS AL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 7 DE NOVIEMBRE DE 2016.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 417.- SE REFORMA EL ARTÍCULO 164, DEL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 7 DE NOVIEMBRE DE 2016.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 420.- SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 117 Y 181 DEL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto iniciará su vigencia dentro del término de 120 días naturales contados a partir del día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto iniciará su vigencia dentro del término de 120 días naturales contados a partir del día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-La Fiscalía General del Estado constituirá la Unidad Especializada en Delitos Informáticos, dentro del término de 120 días naturales contados a partir del día siguiente de la publicación del presente Decreto en el Periódico Oficial del Estado de Aguascalientes; dicha Unidad estará encargada de auxiliar al Ministerio Público en la investigación de las conductas relacionadas con el presente Decreto y otros tipos penales cometidos a través de plataformas informáticas.
+ARTÍCULO SEGUNDO.- La Fiscalía General del Estado constituirá la Unidad Especializada en Delitos Informáticos, dentro del término de 120 días naturales contados a partir del día siguiente de la publicación del presente Decreto en el Periódico Oficial del Estado de Aguascalientes; dicha Unidad estará encargada de auxiliar al Ministerio Público en la investigación de las conductas relacionadas con el presente Decreto y otros tipos penales cometidos a través de plataformas informáticas.
 
 Dentro del término referido en el párrafo anterior, la Fiscalía General del Estado deberá realizar los ajustes pertinentes al Reglamento de la Ley Orgánica de la Fiscalía General del Estado y a toda su normatividad interna, a efecto de constituir y poner en funcionamiento a la Unidad Especializada en Delitos Informáticos.
 
@@ -4259,29 +4211,19 @@ P.O. 7 DE NOVIEMBRE DE 2016.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 421.- SE ADICIONA UN LIBRO TERCERO DENOMINADO “INDEMNIZACIONES” AL CAPÍTULO ÚNICO Y LOS ARTÍCULOS 201, 202, 203, 204 Y 205 AL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-El Fondo para la Indemnización de Sentenciados Absueltos referido en el Artículo 204 de este Decreto, es el mismo que prevé el Artículo 303 del Código de Procedimientos Penales para el Estado de Aguascalientes contenido en el Artículo Segundo del Decreto 331 publicado en el Periódico Oficial del Estado el 20 de mayo de 2013.
+ARTÍCULO SEGUNDO.- El Fondo para la Indemnización de Sentenciados Absueltos referido en el Artículo 204 de este Decreto, es el mismo que prevé el Artículo 303 del Código de Procedimientos Penales para el Estado de Aguascalientes contenido en el Artículo Segundo del Decreto 331 publicado en el Periódico Oficial del Estado el 20 de mayo de 2013.
 
 P.O. 8 DE MAYO DE 2017.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 79.- LEY DEL SISTEMA ESTATAL ANTICORRUPCIÓN DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, sin perjuicio de lo previsto en los transitorios siguientes.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, sin perjuicio de lo previsto en los transitorios siguientes.
+ARTÍCULO SEGUNDO.- Dentro de los 180 días siguientes a la entrada en vigor del presente Decreto, el Congreso del Estado deberá expedir las leyes y realizar las adecuaciones normativas correspondientes, de conformidad con lo previsto en el presente Decreto.
 
-**Artículo SEGUNDO.**
-
-Dentro de los 180 días siguientes a la entrada en vigor del presente Decreto, el Congreso del Estado deberá expedir las leyes y realizar las adecuaciones normativas correspondientes, de conformidad con lo previsto en el presente Decreto.
-
-**Artículo TERCERO.**
-
-Dentro de los treinta días hábiles siguientes a la entrada en vigor del presente Decreto, el Congreso del Estado deberá designar a los primeros integrantes de la Comisión de Selección.
+ARTÍCULO TERCERO.- Dentro de los treinta días hábiles siguientes a la entrada en vigor del presente Decreto, el Congreso del Estado deberá designar a los primeros integrantes de la Comisión de Selección.
 
 La Comisión de Selección nombrará a los integrantes del Comité de Participación Ciudadana, en los términos siguientes:
 
@@ -4307,1130 +4249,786 @@ P.O. 21 DE AGOSTO DE 2017.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 127.- SE ADICIONA Y REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 25 DE DICIEMBRE DE 2017.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 218.- SE REFORMAN LOS ARTÍCULOS 114, 163 Y 164; Y SE ADICIONA EL ARTÍCULO 27, DEL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguientes (sic) de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguientes (sic) de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 11 DE JUNIO DE 2018.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 306.- SE REFORMAN LOS ARTÍCULOS 97-A, 107, 124, 157, 169, 179, 180, 181, 181 A, 192 Y 194; SE ADICIONAN LOS ARTÍCULOS 97-A, 100, 114, 124, 157 Y 158; SE DEROGA LA FRACCIÓN IX DEL SEGUNDO PÁRRAFO DEL ARTÍCULO 97 A, LA FRACCIÓN VII DEL ARTÍCULO 107 Y EL ARTÍCULO 113 DEL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 11 DE JUNIO DE 2018.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 315 ARTÍCULO PRIMERO.- SE REFORMA Y ADICIONA EL ARTÍCULO 155 DEL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES; ARTÍCULO SEGUNDO.- SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 43 DE LA LEY DE RESPONSABILIDADES ADMINISTRATIVAS DEL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigencia al día siguiente de su publicación.
 
-El presente Decreto entrará en vigencia al día siguiente de su publicación.
-
-**Artículo SEGUNDO.**
-
-La situación jurídica de las personas procesadas, sentenciadas y que estén compurgando una pena, así como los procedimientos iniciados con anterioridad a la entrada en vigor del presente Decreto, se seguirán y resolverán con base en la norma vigente al momento en el que ocurrieron los hechos materia de ellos.
+ARTÍCULO SEGUNDO.- La situación jurídica de las personas procesadas, sentenciadas y que estén compurgando una pena, así como los procedimientos iniciados con anterioridad a la entrada en vigor del presente Decreto, se seguirán y resolverán con base en la norma vigente al momento en el que ocurrieron los hechos materia de ellos.
 
 P.O. 2 DE JULIO DE 2018.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 332.- SE REFORMAN EL PRIMER PÁRRAFO Y LA FRACCIÓN V DEL ARTÍCULO 107; LAS FRACCIONES XVII Y XVIII DEL ARTÍCULO 142; LA FRACCIÓN IV DEL ARTÍCULO 150; LAS FRACCIONES XI Y XII DEL ARTÍCULO 157; Y EL SEGUNDO PÁRRAFO DEL ARTÍCULO 192 A. ASÍ COMO SE ADICIONA UNA FRACCIÓN XIX AL ARTÍCULO 142; UNA FRACCIÓN XIII AL ARTÍCULO 157; Y UN TERCER PÁRRAFO AL ARTÍCULO 163, AL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
+[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 332.- SE REFORMAN EL PRIMER PÁRRAFO Y LA FRACCIÓN V DEL ARTÍCULO 107; LAS FRACCIONES XVII Y XVIII DEL ARTÍCULO 142; LA FRACCIÓN IV DEL ARTÍCULO 150; LAS FRACCIONES XI Y XII DEL ARTÍCULO 157; Y EL SEGUNDO PÁRRAFO DEL ARTÍCULO 192 A. ASÍ COMO SE ADICIONA UNA FRACCIÓN XIX AL ARTÍCULO 142; UNA FRACCIÓN XIII AL ARTÍCULO 157; Y UN TERCER PÁRRAFO AL ARTÍCULO 163, AL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 9 DE JULIO DE 2018.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 342.- SE REFORMAN LAS FRACCIONES XI Y XII DEL ARTÍCULO 75-A DEL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 17 DE SEPTIEMBRE DE 2018.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 344.- SE REFORMA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 82, Y EL PRIMER PÁRRAFO DEL ARTÍCULO 82 A DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-Cumplidos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTICULO ÚNICO.- Cumplidos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 3 DE JUNIO DE 2019.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 162.- SE REFORMAN LOS ARTÍCULOS 138, 141, Y SE DEROGA LA FRACCIÓN XV DEL ARTÍCULO 142 DEL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 8 DE JULIO DE 2019.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 177.- ARTÍCULO ÚNICO.- SE REFORMAN LAS FRACCIONES V, XII, XIII Y XIV DEL ARTÍCULO 75-A, SE ADICIONAN LAS FRACCIONES XV, XVI Y XVII AL ARTÍCULO 75-A; UNA FRACCIÓN VII Y SE REFORMA EL ÚLTIMO PÁRRAFO AL ARTÍCULO 107; SE ADICIONA UN TERCER PÁRRAFO AL ARTÍCULO 150 Y SE RECORRE EL SUBSECUENTE; TODOS DEL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
-
-**Artículo SEGUNDO.**
-
-Se derogan las disposiciones que se opongan a lo establecido en el presente Decreto.
+ARTÍCULO SEGUNDO.- Se derogan las disposiciones que se opongan a lo establecido en el presente Decreto.
 
 P.O. 30 DE SEPTIEMBRE DE 2019.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 206.- SE ADICIONA EL ARTÍCULO 178 A AL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 11 DE NOVIEMBRE DE 2019.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 238.- ARTÍCULO ÚNICO.- SE ADICIONA UN TERCER PÁRRAFO AL ARTÍCULO 131 DEL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 28 DE NOVIEMBRE DE 2019.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 244.- ARTÍCULO PRIMERO.- SE REFORMAN EL PRIMER PÁRRAFO Y LAS FRACCIONES XIX Y XX DEL ARTÍCULO 3°; LA FRACCIÓN I, VIII Y IX DEL ARTÍCULO 8°; LA FRACCIÓN XV DEL ARTÍCULO 36; Y LA FRACCIÓN XIV DEL ARTÍCULO 48; ASÍ MISMO SE ADICIONAN LA FRACCIÓN XXI AL ARTÍCULO 3° Y LA FRACCIÓN X DEL ARTÍCULO 8° DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA PARA EL ESTADO DE AGUASCALIENTES; ARTÍCULO SEGUNDO.- SE REFORMAN LOS PÁRRAFOS SEGUNDO Y TERCERO DEL ARTÍCULO 181, Y SE ADICIONA EL ARTÍCULO 181 B DEL CÓDIGO PENAL DEL ESTADO DE AGUASCALIENTES”.]*
+[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 244.- ARTÍCULO PRIMERO.- SE REFORMAN EL PRIMER PÁRRAFO Y LAS FRACCIONES XIX Y XX DEL ARTÍCULO 3°; LA FRACCIÓN I, VIII Y IX DEL ARTÍCULO 8°; LA FRACCIÓN XV DEL ARTÍCULO 36; Y LA FRACCIÓN XIV DEL ARTÍCULO 48; ASÍ MISMO SE ADICIONAN LA FRACCIÓN XXI AL ARTÍCULO 3° Y LA FRACCIÓN X DEL ARTÍCULO 8° DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA PARA EL ESTADO DE AGUASCALIENTES; ARTÍCULO SEGUNDO.- SE REFORMAN LOS PÁRRAFOS SEGUNDO Y TERCERO DEL ARTÍCULO 181, Y SE ADICIONA EL ARTÍCULO 181 B DEL CÓDIGO PENAL DEL ESTADO DE AGUASCALIENTES”.]
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 23 DE DICIEMBRE DE 2019.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 290.- ARTÍCULO ÚNICO.- SE REFORMAN LAS FRACCIONES I, II, III, Y SE ADICIONA LA FRACCIÓN IV AL ARTÍCULO 145 DEL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 23 DE DICIEMBRE DE 2019.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 291.- ARTÍCULO ÚNICO.- SE REFORMAN LAS FRACCIONES II, III, IV Y IX DEL ARTÍCULO 97 A DEL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 30 DE DICIEMBRE DE 2019.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 297.- ARTÍCULO ÚNICO.- SE REFORMA LA FRACCIÓN I DEL ARTÍCULO 142 DEL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 30 DE DICIEMBRE DE 2019.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 298.- ARTÍCULO ÚNICO.- SE REFORMAN LAS FRACCIONES I, II, III Y IV Y SE ADICIONAN LAS FRACCIONES V Y VI, ASÍ COMO UN TERCER PÁRRAFO AL ARTÍCULO 183 DEL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 30 DE MARZO DE 2020.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 316.- ARTÍCULO ÚNICO.- SE REFORMAN EL PÁRRAFO PRIMERO DEL ARTÍCULO 118, LA FRACCIÓN I DEL ARTÍCULO 120 Y EL PÁRRAFO PRIMERO DEL ARTÍCULO 133, TODOS DEL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Aquellos procedimientos judiciales que se estén llevando a cabo respecto de los tipos penales que se reforman, deberán continuarse conforme a la legislación vigente al momento de la Comisión del hecho punible, en los términos del Artículo 9° del Código Penal para el Estado de Aguascalientes.
+ARTÍCULO SEGUNDO.- Aquellos procedimientos judiciales que se estén llevando a cabo respecto de los tipos penales que se reforman, deberán continuarse conforme a la legislación vigente al momento de la Comisión del hecho punible, en los términos del Artículo 9° del Código Penal para el Estado de Aguascalientes.
 
 P.O. 29 DE JUNIO DE 2020.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 354.- ARTÍCULO ÚNICO.- SE REFORMA LA FRACCIÓN V DEL ARTÍCULO 107 DEL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Aquellos procedimientos judiciales que se estén llevando a cabo respecto de los tipos penales que se reforman, deberán continuarse conforme a la legislación vigente al momento de la Comisión del hecho punible, en los términos del Artículo 9° del Código Penal para el Estado de Aguascalientes.
+ARTÍCULO SEGUNDO.- Aquellos procedimientos judiciales que se estén llevando a cabo respecto de los tipos penales que se reforman, deberán continuarse conforme a la legislación vigente al momento de la Comisión del hecho punible, en los términos del Artículo 9° del Código Penal para el Estado de Aguascalientes.
 
 P.O. 29 DE JUNIO DE 2020.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 355.- ARTÍCULO ÚNICO.- SE REFORMAN LAS FRACCIONES IV Y V DEL ARTICULO 67, Y SE ADICIONA UNA FRACCIÓN VI, AL ARTÍCULO 67, Y EL ARTÍCULO 73 A, DEL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Aquellos procedimientos judiciales que se estén llevando a cabo respecto de los tipos penales que se reforman, deberán continuarse conforme a la legislación vigente al momento de la Comisión del hecho punible, en los términos del Artículo 9° del Código Penal para el Estado de Aguascalientes.
+ARTÍCULO SEGUNDO.- Aquellos procedimientos judiciales que se estén llevando a cabo respecto de los tipos penales que se reforman, deberán continuarse conforme a la legislación vigente al momento de la Comisión del hecho punible, en los términos del Artículo 9° del Código Penal para el Estado de Aguascalientes.
 
 P.O. 29 DE JUNIO DE 2020.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 356".]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 22 DE MARZO DE 2021.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 509.- SE REFORMAN LAS FRACCIONES V Y VII DEL ARTÍCULO 107 DEL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 22 DE MARZO DE 2021.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 510.- SE REFORMAN LAS FRACCIONES III Y IV DEL ARTÍCULO 146, Y SE ADICIONAN (SIC) LA FRACCIÓN V AL ARTÍCULO 146 DEL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El Presente decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El Presente decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 22 DE MARZO DE 2021.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 511.- SE REFORMAN LAS FRACCIONES II Y IV DEL ARTÍCULO 75 DEL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 29 DE MARZO DE 2021.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 517.- SE REFORMA EL ARTÍCULO 133-A DEL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Aquellos procedimientos judiciales que se estén llevando a cabo respecto del tipo penal que se reforman, deberán continuarse conforme a la legislación vigente al momento de la comisión del hecho punible, en los términos del Artículo 9º del Código Penal para el Estado de Aguascalientes.
+ARTÍCULO SEGUNDO.- Aquellos procedimientos judiciales que se estén llevando a cabo respecto del tipo penal que se reforman, deberán continuarse conforme a la legislación vigente al momento de la comisión del hecho punible, en los términos del Artículo 9º del Código Penal para el Estado de Aguascalientes.
 
 P.O. 19 DE ABRIL DE 2021.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 527.- SE REFORMA LA FRACCIÓN IV DEL ARTÍCULO 107 Y SE ADICIONA EL ARTÍCULO 113 AL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
-
-**Artículo SEGUNDO.**
-
-Aquellos procedimientos judiciales que se estén llevando a cabo respecto de los tipos penales que se reforman, deberán continuarse conforme a la legislación vigente al momento de la comisión del hecho punible, en los términos del Artículo 9° del Código Penal para el Estado de Aguascalientes.
+ARTÍCULO SEGUNDO.- Aquellos procedimientos judiciales que se estén llevando a cabo respecto de los tipos penales que se reforman, deberán continuarse conforme a la legislación vigente al momento de la comisión del hecho punible, en los términos del Artículo 9° del Código Penal para el Estado de Aguascalientes.
 
 P.O. 31 DE MAYO DE 2021.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 557.- SE DEROGA EL ARTÍCULO 75-A DEL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO. El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 3 DE ENERO DE 2022.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 53.- SE REFORMA EL TERCER PÁRRAFO DEL ARTÍCULO 132 Y EL SEGUNDO PÁRRAFO DEL ARTÍCULO 133 DEL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTICULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 11 DE ABRIL DE 2022.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 109.- SE REFORMAN LOS ARTÍCULOS 87 SEGUNDO PÁRRAFO Y 88 DEL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo UNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO UNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 18 DE ABRIL DE 2022.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 112.- SE REFORMA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 193 DEL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO. – El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 16 DE MAYO DE 2022.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 124.- SE REFORMAN LAS FRACCIONES II Y III Y SE ADICIONA UNA FRACCIÓN IV AL ARTÍCULO 152 DEL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo UNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO UNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 18 DE JULIO DE 2022.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 155.- "SE REFORMA EL PRIMER PÁRRAFO Y LAS FRACCIONES I Y II, Y SE ADICIONA UNA FRACCIÓN III AL ARTÍCULO 192 DEL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo UNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO UNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 18 DE JULIO DE 2022.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 160.- SE REFORMAN LAS FRACCIONES II Y III DEL PÁRRAFO SEXTO Y EL PÁRRAFO SÉPTIMO DEL ARTÍCULO 97-A; EL ARTÍCULO 99; LOS INCISOS B) Y C) DE LA FRACCIÓN I DEL ARTÍCULO 124; Y SE ADICIONA UNA FRACCIÓN IV AL PÁRRAFO SEXTO DEL ARTÍCULO 97-A Y UN INCISO D) DE LA FRACCIÓN I DEL ARTÍCULO 124 DEL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
-
-**Artículo SEGUNDO.**
-
-Los hechos que pudieran encuadrar en las modificaciones aprobadas, se enjuiciarán y sentenciarán conforme a las leyes que les eran aplicables al momento de su comisión, sin que les resulten aplicables las disposiciones contenidas en el presente Decreto.
+ARTÍCULO SEGUNDO.- Los hechos que pudieran encuadrar en las modificaciones aprobadas, se enjuiciarán y sentenciarán conforme a las leyes que les eran aplicables al momento de su comisión, sin que les resulten aplicables las disposiciones contenidas en el presente Decreto.
 
 P.O. 18 DE JULIO DE 2022.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 161.- SE REFORMA LA FRACCIÓN V Y EL ÚLTIMO PÁRRAFO DEL ARTÍCULO 141, AL CUAL TAMBIÉN SE LE ADICIONA UNA FRACCIÓN VI; Y SE REFORMA LA FRACCIÓN V DEL ARTÍCULO 142, TODOS DEL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente al de supublicación (sic) en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente al de supublicación (sic) en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 17 DE OCTUBRE DE 2022.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 195.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al siguiente día de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTICULO ÚNICO. El presente Decreto entrará en vigor al siguiente día de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 17 DE OCTUBRE DE 2022.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 197.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 7 DE NOVIEMBRE DE 2022.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 221.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO. - El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 23 DE ENERO DE 2023.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 259.- SE REFORMA LA LEY DE CAMBIO CLIMÁTICO PARA EL ESTADO DE AGUASCALIENTES; LA LEY DE LA JUVENTUD DEL ESTADO DE AGUASCALIENTES; LA LEY DE PROTECCIÓN Y FOMENTO DEL PATRIMONIO CULTURAL DEL ESTADO DE AGUASCALIENTES; Y DIVERSOS ORDENAMIENTOS".]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 8 DE MAYO DE 2023.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 322.- REFORMA AL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES, Y, REFORMA A LA LEY PARA EL DESARROLLO PECUARIO DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 8 DE MAYO DE 2023.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 323.- REFORMA AL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 15 DE MAYO DE 2023.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 332.- REFORMA AL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO - El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 30 DE MAYO DE 2023.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 341.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente al de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente al de su publicación en el Periódico Oficial del Estado.
 
 P.O. 30 DE MAYO DE 2023.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 342.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 5 DE JUNIO DE 2023.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 351.- SE REFORMAN EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto iniciará su vigencia al día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto iniciará su vigencia al día siguiente al de su publicación en el Periódico Oficial del Estado.
-
-**Artículo SEGUNDO.**
-
-La situación jurídica de las personas procesadas, sentenciadas y que estén compurgando una pena, así como los procedimientos iniciados con anterioridad a la entrada en vigor del presente Decreto, se seguirán y resolverán con base en la norma vigente al momento en el que ocurrieron los hechos materia de ellos.
+ARTÍCULO SEGUNDO.- La situación jurídica de las personas procesadas, sentenciadas y que estén compurgando una pena, así como los procedimientos iniciados con anterioridad a la entrada en vigor del presente Decreto, se seguirán y resolverán con base en la norma vigente al momento en el que ocurrieron los hechos materia de ellos.
 
 P.O. 12 DE JUNIO DE 2023.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 358.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrara en vigor el día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes
+ARTICULO ÚNICO.- El presente Decreto entrara en vigor el día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes
 
 P.O. 19 DE JUNIO DE 2023.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 366.- SE REFORMAN LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA PARA EL ESTADO DE AGUASCALIENTES; EL CÓDIGO CIVIL DEL ESTADO DE AGUASCALIENTES; LA LEY DE LOS DERECHOS DE LAS NIÑAS, NIÑOS Y ADOLESCENTES PARA EL ESTADO DE AGUASCALIENTES; Y, EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Con la entrada en vigor del presente Decreto, quedan sin efectos las disposiciones legales y reglamentarias que se opongan al mismo.
+ARTÍCULO SEGUNDO.- Con la entrada en vigor del presente Decreto, quedan sin efectos las disposiciones legales y reglamentarias que se opongan al mismo.
 
 P.O. 26 DE JUNIO DE 2023.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 368.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente al de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente al de su publicación en el Periódico Oficial del Estado.
 
 P.O. 3 DE JULIO DE 2023.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 378.- SE ADICIONA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente al de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente al de su publicación en el Periódico Oficial del Estado.
 
 P.O. 17 DE JULIO DE 2023.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 387.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.– El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Los procesos penales iniciados durante la vigencia del artículo 136 del Código Penal para el Estado de Aguascalientes, deberán seguirse conforme al tipo penal y sus sanciones respectivas, según lo previsto en la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas, previa reposición del procedimiento, sin que ello signifique la doble sanción por un mismo hecho delictivo en perjuicio del particular.
+ARTÍCULO SEGUNDO.– Los procesos penales iniciados durante la vigencia del artículo 136 del Código Penal para el Estado de Aguascalientes, deberán seguirse conforme al tipo penal y sus sanciones respectivas, según lo previsto en la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas, previa reposición del procedimiento, sin que ello signifique la doble sanción por un mismo hecho delictivo en perjuicio del particular.
 
 P.O. 7 DE AGOSTO DE 2023.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 410.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO.- El presente Decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Con la entrada en vigor del presente Decreto, quedan sin efectos las disposiciones legales y reglamentos que se opongan al mismo.
+ARTICULO SEGUNDO.- Con la entrada en vigor del presente Decreto, quedan sin efectos las disposiciones legales y reglamentos que se opongan al mismo.
 
 P.O. 7 DE AGOSTO DE 2023.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 413.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo UNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el periódico Oficial del Estado de Aguascalientes.
+ARTICULO UNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el periódico Oficial del Estado de Aguascalientes.
 
 P.O. 4 DE OCTUBRE DE 2023.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 426.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Transitorio ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial de (sic) Estado de Aguascalientes.
+ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial de (sic) Estado de Aguascalientes.
 
 P.O. 23 DE OCTUBRE DE 2023.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 423.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto iniciara su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto iniciara su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Aquellos procedimientos judiciales que se estén llevando a cabo respecto de los tipos penales que se reforman, deberán continuarse conforme a la legislación vigente al momento de la comisión del hecho punible, en los términos del Artículo 9° del Código Penal para el Estado de Aguascalientes.
+ARTÍCULO SEGUNDO.- Aquellos procedimientos judiciales que se estén llevando a cabo respecto de los tipos penales que se reforman, deberán continuarse conforme a la legislación vigente al momento de la comisión del hecho punible, en los términos del Artículo 9° del Código Penal para el Estado de Aguascalientes.
 
 P.O. 23 DE OCTUBRE DE 2023.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 427.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto iniciara su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto iniciara su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Aquellos procedimientos judiciales que se estén llevando a cabo respecto de los tipos penales que se reforman, deberán continuarse conforme a la legislación vigente al momento de la comisión del hecho punible, en los términos del Artículo 9° del Código Penal para el Estado de Aguascalientes.
+ARTÍCULO SEGUNDO.- Aquellos procedimientos judiciales que se estén llevando a cabo respecto de los tipos penales que se reforman, deberán continuarse conforme a la legislación vigente al momento de la comisión del hecho punible, en los términos del Artículo 9° del Código Penal para el Estado de Aguascalientes.
 
 P.O. 6 DE NOVIEMBRE DE 2023.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 462.- SE REFORMA Y ADICIONA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO.- El presente Decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Aquellos procedimientos judiciales, que se estén llevando a cabo respecto de los tipos penales que se reforman, deberán continuarse conforme a la legislación vigente al momento de la comisión del hecho punible, en los términos del Artículo 9° del Código Penal para el Estado de Aguascalientes.
+ARTICULO SEGUNDO.- Aquellos procedimientos judiciales, que se estén llevando a cabo respecto de los tipos penales que se reforman, deberán continuarse conforme a la legislación vigente al momento de la comisión del hecho punible, en los términos del Artículo 9° del Código Penal para el Estado de Aguascalientes.
 
 P.O. 6 DE NOVIEMBRE DE 2023.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 464.- SE REFORMA Y ADICIONA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 27 DE NOVIEMBRE DE 2023.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 480.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente al de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente al de su publicación en el Periódico Oficial del Estado.
 
 P.O. 11 DE DICIEMBRE DE 2023.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 504.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO.- El presente Decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Con la entrada en vigor del presente Decreto, quedan sin efectos las disposiciones legales y reglamentos que se opongan al mismo.
+ARTICULO SEGUNDO.- Con la entrada en vigor del presente Decreto, quedan sin efectos las disposiciones legales y reglamentos que se opongan al mismo.
 
 P.O. 27 DE DICIEMBRE DE 2023.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 573.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo Primero.**
-
-El presente Decreto iniciará su vigencia al siguiente día de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+Artículo Primero.- El presente Decreto iniciará su vigencia al siguiente día de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 15 DE ENERO DE 2024.
 
 [N. DE. TRANSITORIOS DEL “DECRETO NÚMERO 543.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 8 DE ENERO DE 2024.
 
 [N. DE. TRANSITORIOS DEL “DECRETO NÚMERO 533.- SE REFORMA Y ADICIONA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO.- El presente Decreto iniciará su vigencia al día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto iniciará su vigencia al día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Aquellos procedimientos judiciales que se estén llevando a cabo respecto de los tipos penales que se reforman, deberán continuarse conforme a la legislación vigente al momento de la comisión del hecho punible, en los términos del Artículo 9° del Código Penal para el Estado de Aguascalientes.
+ARTÍCULO SEGUNDO.- Aquellos procedimientos judiciales que se estén llevando a cabo respecto de los tipos penales que se reforman, deberán continuarse conforme a la legislación vigente al momento de la comisión del hecho punible, en los términos del Artículo 9° del Código Penal para el Estado de Aguascalientes.
 
 P.O. 22 DE ENERO DE 2024.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 561.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 1 DE ABRIL DE 2024.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 612.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO. El presente Decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Con la entrada en vigor del presente Decreto, quedan sin efectos todas las disposiciones legales que se opongan al mismo.
+ARTICULO SEGUNDO.- Con la entrada en vigor del presente Decreto, quedan sin efectos todas las disposiciones legales que se opongan al mismo.
 
 P.O. 20 DE MAYO DE 2024.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 662.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTICULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 20 DE MAYO DE 2024.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 663.- SE DEROGAN DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 27 DE MAYO DE 2024.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 670.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 3 DE JUNIO DE 2024.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 687.- SE REFORMA EL CÓDIGO PENAL DEL (SIC) ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 15 DE JULIO DE 2024.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 739.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO.- El presente Decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Aquellos procedimientos judiciales que se estén llevando a cabo respecto de los tipos penales que se reforman, deberán continuarse conforme a la legislación vigente al momento de la comisión el hecho punible, en los términos del Artículo 9° del Código Penal para el Estado de Aguascalientes.
+ARTICULO SEGUNDO.- Aquellos procedimientos judiciales que se estén llevando a cabo respecto de los tipos penales que se reforman, deberán continuarse conforme a la legislación vigente al momento de la comisión el hecho punible, en los términos del Artículo 9° del Código Penal para el Estado de Aguascalientes.
 
 P.O. 5 DE AGOSTO DE 2024.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 755.- SE ADICIONAN DISPOSICIONES AL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 13 DE AGOSTO DE 2024.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 782.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.– El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Aquellos procedimientos judiciales que se estén llevando a cabo respecto de los tipos penales que se reforman, deberán continuarse conforme a la legislación vigente al momento de la comisión del hecho punible, en los términos del artículo 9° del Código Penal para el Estado de Aguascalientes.
+ARTÍCULO SEGUNDO.- Aquellos procedimientos judiciales que se estén llevando a cabo respecto de los tipos penales que se reforman, deberán continuarse conforme a la legislación vigente al momento de la comisión del hecho punible, en los términos del artículo 9° del Código Penal para el Estado de Aguascalientes.
 
 P.O. 23 DE SEPTIEMBRE DE 2024.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 786.·SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Aquellos procedimientos judiciales que se estén llevando a cabo respecto del tipo penal que se reforma, deberán continuarse conforme a la legislación vigente al momento de la comisión del hecho punible, en los términos del Artículo 9o del Código Penal para el Estado de Aguascalientes.
+ARTÍCULO SEGUNDO.- Aquellos procedimientos judiciales que se estén llevando a cabo respecto del tipo penal que se reforma, deberán continuarse conforme a la legislación vigente al momento de la comisión del hecho punible, en los términos del Artículo 9o del Código Penal para el Estado de Aguascalientes.
 
 P.O. 23 DE SEPTIEMBRE DE 2024.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 787.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Aquellos procedimientos judiciales que se estén llevando a cabo respecto de los tipos penales que se forman, deberán continuarse conforme a la legislación vigente al momento de la comisión del hecho punible, en los términos del Artículo 9° del Código Penal para el Estado de Aguascalientes.
+ARTÍCULO SEGUNDO.- Aquellos procedimientos judiciales que se estén llevando a cabo respecto de los tipos penales que se forman, deberán continuarse conforme a la legislación vigente al momento de la comisión del hecho punible, en los términos del Artículo 9° del Código Penal para el Estado de Aguascalientes.
 
 P.O. 23 DE SEPTIEMBRE DE 2024.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 788.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Aquellos procedimientos judiciales que se estén llevando a cabo respecto de los tipos penales que se reforman, deberán continuarse conforme a la legislación vigente al momento de la comisión del hecho punible, en los términos del Artículo 9° del Código Penal para el Estado de Aguascalientes.
+ARTÍCULO SEGUNDO.- Aquellos procedimientos judiciales que se estén llevando a cabo respecto de los tipos penales que se reforman, deberán continuarse conforme a la legislación vigente al momento de la comisión del hecho punible, en los términos del Artículo 9° del Código Penal para el Estado de Aguascalientes.
 
 P.O. 23 DE SEPTIEMBRE DE 2024.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 792.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Aquellos procedimientos judiciales que se estén llevando a cabo respecto del tipo penal que se reforma, deberán continuarse conforme a la legislación vigente al momento de la comisión del hecho punible, en los términos del Artículo 9o del Código Penal para el Estado de Aguascalientes.
+ARTÍCULO SEGUNDO.- Aquellos procedimientos judiciales que se estén llevando a cabo respecto del tipo penal que se reforma, deberán continuarse conforme a la legislación vigente al momento de la comisión del hecho punible, en los términos del Artículo 9o del Código Penal para el Estado de Aguascalientes.
 
 P.O. 23 DE SEPTIEMBRE DE 2024.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 800.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Aquellos procedimientos judiciales que se estén llevando a cabo respecto de los tipos penales que se reforman, deberán continuarse conforme a la legislación vigente al momento de la comisión del hecho punible, en los términos del artículo 9° del Código Penal para el Estado de Aguascalientes.
+ARTÍCULO SEGUNDO.- Aquellos procedimientos judiciales que se estén llevando a cabo respecto de los tipos penales que se reforman, deberán continuarse conforme a la legislación vigente al momento de la comisión del hecho punible, en los términos del artículo 9° del Código Penal para el Estado de Aguascalientes.
 
 P.O. 23 DE SEPTIEMBRE DE 2024.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 804.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo Único.**
-
-El presente Decreto iniciará su vigencia al siguiente día de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+Artículo Único.- El presente Decreto iniciará su vigencia al siguiente día de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 25 DE NOVIEMBRE DE 2024.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 12.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico oficial del estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico oficial del estado de Aguascalientes.
 
 P.O. 27 DE ENERO DE 2025.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 75.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes
+ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes
 
 P.O. 16 DE ABRIL DE 2025.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 175.- SE ADICIONA EL ARTÍCULO 178 E AL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 19 DE MAYO DE 2025.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 167.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES."]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 26 DE MAYO DE 2025.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 180.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas aquellas disposiciones que se opongan a lo dispuesto en el presente Decreto.
+ARTÍCULO SEGUNDO.- Se derogan todas aquellas disposiciones que se opongan a lo dispuesto en el presente Decreto.
 
 P.O. 16 DE JUNIO DE 2025.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 198.- SE REFORMA CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del estado de Aguascalientes.
 
 P.O. 28 DE JULIO DE 2025.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 234.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 28 DE JULIO DE 2025.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 239.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 20 DE OCTUBRE DE 2025.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 260.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 20 DE OCTUBRE DE 2025.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 264.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas las disposiciones que se opongan a lo preceptuado por el presente Decreto.
+ARTÍCULO SEGUNDO.- Se derogan todas las disposiciones que se opongan a lo preceptuado por el presente Decreto.
 
 P.O. 24 DE NOVIEMBRE DE 2025.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 299.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-El presente decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 8 DE DICIEMBRE DE 2025.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 312.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.– El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 15 DE DICIEMBRE DE 2025.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 318.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO SEGUNDO. Los procedimientos penales iniciados con antelación a la entrada en vigor de este Decreto se regirán por las disposiciones vigentes al momento de su inicio.
 
-**Artículo SEGUNDO.**
-
-Los procedimientos penales iniciados con antelación a la entrada en vigor de este Decreto se regirán por las disposiciones vigentes al momento de su inicio.
-
-**Artículo TERCERO.**
-
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+ARTÍCULO TERCERO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 P.O. 12 DE ENERO DE 2026.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 355.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 12 DE ENERO DE 2026.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 356.- SE ADICIONA EL ARTÍCULO 192-B AL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 12 DE ENERO DE 2026.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 357.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 12 DE ENERO DE 2026.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 358.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Aquellos procedimientos judiciales que se estén llevando a cabo respecto del tipo penal que se reforma, deberán continuarse conforme a la legislación vigente al momento de la comisión del hecho punible, en los términos del Artículo 9º del Código Penal para el Estado de Aguascalientes.
+ARTÍCULO SEGUNDO.- Aquellos procedimientos judiciales que se estén llevando a cabo respecto del tipo penal que se reforma, deberán continuarse conforme a la legislación vigente al momento de la comisión del hecho punible, en los términos del Artículo 9º del Código Penal para el Estado de Aguascalientes.
 
 P.O. 12 DE ENERO DE 2026.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 364.- SE ADICIONA UN ÚLTIMO PÁRRAFO AL ARTÍCULO 114 DEL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 12 DE ENERO DE 2026.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 370.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 12 DE ENERO DE 2026.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 371.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 24 DE FEBRERO DE 2026.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 405.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO SEGUNDO. Los procedimientos penales en materia de extorsión, iniciados antes de la entrada en vigor del presente Decreto, seguirán tramitándose hasta su conclusión conforme a las disposiciones aplicables antes de la vigencia del mismo.
 
-**Artículo SEGUNDO.**
-
-Los procedimientos penales en materia de extorsión, iniciados antes de la entrada en vigor del presente Decreto, seguirán tramitándose hasta su conclusión conforme a las disposiciones aplicables antes de la vigencia del mismo.
-
-**Artículo TERCERO.**
-
-El delito de extorsión previsto en el Código Penal para el Estado de Aguascalientes vigente a la entrada en vigor del presente Decreto, seguirá aplicándose por los hechos realizados durante su vigencia. Asimismo, dicho precepto seguirá aplicándose a las personas procesadas o sentenciadas por el delito de extorsión, sus modalidades, agravantes y sanciones.
+ARTÍCULO TERCERO. El delito de extorsión previsto en el Código Penal para el Estado de Aguascalientes vigente a la entrada en vigor del presente Decreto, seguirá aplicándose por los hechos realizados durante su vigencia. Asimismo, dicho precepto seguirá aplicándose a las personas procesadas o sentenciadas por el delito de extorsión, sus modalidades, agravantes y sanciones.
 
 Los procedimientos penales en materia de extorsión, iniciados antes de la entrada en vigor del presente Decreto, seguirán tramitándose hasta su conclusión conforme a las disposiciones aplicables antes de la vigencia del mismo.
 
-**Artículo CUARTO.**
-
-La Fiscalía General del Estado de Aguascalientes deberá crear una unidad especializada de atención a los delitos de extorsión, y contar con ministerios públicos, policías y analistas capacitados, evaluados, certificados y especializados en materia de extorsión, de conformidad con los criterios que establezca el Sistema Nacional de Seguridad Pública.
+ARTÍCULO CUARTO. La Fiscalía General del Estado de Aguascalientes deberá crear una unidad especializada de atención a los delitos de extorsión, y contar con ministerios públicos, policías y analistas capacitados, evaluados, certificados y especializados en materia de extorsión, de conformidad con los criterios que establezca el Sistema Nacional de Seguridad Pública.
 
 La Secretaría de Seguridad Pública del Estado de Aguascalientes deberá contar con una unidad especializada en materia de extorsión y con el personal capacitado y especializados en materia de extorsión, en un término no mayor a 90 días posteriores a la entrada en vigencia del presente Decreto.
 
-**Artículo QUINTO.**
-
-Quedan sin efectos todas aquellas disposiciones que se oponga al presente Decreto.
+ARTÍCULO QUINTO. Quedan sin efectos todas aquellas disposiciones que se oponga al presente Decreto.
 
 P.O. 24 DE FEBRERO DE 2026.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 406.- SE ADICIONA UN ARTÍCULO AL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO. El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 24 DE FEBRERO DE 2026.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 407.- SE ADICIONAN ARTÍCULOS AL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo PRIMERO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO PRIMERO. El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 6 DE ABRIL DE 2026.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 426.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 6 DE ABRIL DE 2026.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 427.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 6 DE ABRIL DE 2026.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 428.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 20 DE ABRIL DE 2026.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 443.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 20 DE ABRIL DE 2026.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 483.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO SEGUNDO.- Las autoridades competentes adoptarán las medidas necesarias para la debida aplicación del presente Decreto.
 
-**Artículo SEGUNDO.**
-
-Las autoridades competentes adoptarán las medidas necesarias para la debida aplicación del presente Decreto.
-
-**Artículo TERCERO.**
-
-Las autoridades competentes implementarán, en el ámbito de sus atribuciones, campañas de prevención dirigidas a evitar la participación de niñas, niños y adolescentes en juegos de azar, así como acciones de sensibilización sobre los riesgos asociados a dichas actividades.
+ARTÍCULO TERCERO.- Las autoridades competentes implementarán, en el ámbito de sus atribuciones, campañas de prevención dirigidas a evitar la participación de niñas, niños y adolescentes en juegos de azar, así como acciones de sensibilización sobre los riesgos asociados a dichas actividades.
 
 P.O. 11 DE MAYO DE 2026.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 482.- SE DEROGA UN CAPÍTULO VI DEL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 25 DE MAYO DE 2026.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 495.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
-
-**Artículo SEGUNDO.**
-
-Aquellos procedimientos judiciales, que se estén llevando a cabo respecto del tipo penal que se reforman, deberán continuarse conforme a la legislación vigente al momento de la comisión del hecho punible, en los términos del Artículo 9° del Código Penal para el Estado de Aguascalientes.
+ARTICULO SEGUNDO.- Aquellos procedimientos judiciales, que se estén llevando a cabo respecto del tipo penal que se reforman, deberán continuarse conforme a la legislación vigente al momento de la comisión del hecho punible, en los términos del Artículo 9° del Código Penal para el Estado de Aguascalientes.
 
 P.O. 25 DE MAYO DE 2026.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 496.- SE ADICIONA UN PÁRRAFO CUARTO AL ARTÍCULO 183 DEL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 23 DE JUNIO DE 2026.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 514.- SE REFORMA EL CÓDIGO PENAL DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 23 DE JUNIO DE 2026.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 521.- SE ADICIONA EL ARTÍCULO 113 A AL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 23 DE JUNIO DE 2026.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 529.- SE ADICIONA EL ARTÍCULO 178 H AL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 29 DE JUNIO DE 2026.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 535.- SE REFORMA LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA PARA EL ESTADO DE AGUASCALIENTES; Y, SE ADICIONA UNA FRACCIÓN X B AL ARTÍCULO 83 Y UN ARTÍCULO 139 TER AL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas las disposiciones legales que se opongan al presente Decreto.
+ARTÍCULO SEGUNDO.- Se derogan todas las disposiciones legales que se opongan al presente Decreto.
 
 P.O. 6 DE JULIO DE 2026.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 538.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 6 DE JULIO DE 2026.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 543.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 13 DE JULIO DE 2026.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 548.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 13 DE JULIO DE 2026.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 551.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES; Y, LA LEY DE EDUCACIÓN DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO SEGUNDO. La Autoridad Educativa del Estado dispondrá de un plazo no mayor a noventa días naturales contados a partir de la entrada en vigor de (sic) presente Decreto, para actualizar o, en su caso, expedir los protocolos de actuación o demás normatividad para su cumplimiento.
 
-**Artículo SEGUNDO.**
-
-La Autoridad Educativa del Estado dispondrá de un plazo no mayor a noventa días naturales contados a partir de la entrada en vigor de (sic) presente Decreto, para actualizar o, en su caso, expedir los protocolos de actuación o demás normatividad para su cumplimiento.
-
-**Artículo TERCERO.**
-
-Se derogan todas las disposiciones legales que se opongan al presente Decreto.
+ARTÍCULO TERCERO. Se derogan todas las disposiciones legales que se opongan al presente Decreto.
 
 P.O. 13 DE JULIO DE 2026.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 552.- SE ADICIONA EL ARTÍCULO 122 BIS AL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 13 DE JULIO DE 2026.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 553.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Los procedimientos penales iniciados con anterioridad a la entrada en vigor del presente Decreto, por las conductas tipificadas en las fracciones III y IV del artículo 114 que por virtud de este instrumento se derogan, seguirán tramitándose hasta su conclusión conforme a las disposiciones normativas vigentes al momento de la comisión de los hechos, salvaguardando en todo momento el principio de aplicación de la ley más favorable al inculpado.
+ARTÍCULO SEGUNDO.- Los procedimientos penales iniciados con anterioridad a la entrada en vigor del presente Decreto, por las conductas tipificadas en las fracciones III y IV del artículo 114 que por virtud de este instrumento se derogan, seguirán tramitándose hasta su conclusión conforme a las disposiciones normativas vigentes al momento de la comisión de los hechos, salvaguardando en todo momento el principio de aplicación de la ley más favorable al inculpado.
 
 P.O. 21 DE SEPTIEMBRE DE 2026.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 574.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-P.O. 12 DE OCTUBRE DE 2026.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 598.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES”.]*
-
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-P.O. 12 DE OCTUBRE DE 2026.
-
-*[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 599.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
-
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
-
-P.O. 12 DE OCTUBRE DE 2026.
-
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 603.- SE REFORMA EL CÓDIGO PENAL PARA EL ESTADO DE AGUASCALIENTES".]*
-
-**Artículo PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
-
-**Artículo SEGUNDO.**
-
-Los procedimientos en trámite se regirán por la normativa vigente al momento de su inicio, salvo que la aplicación de la presente reforma beneficie a las partes.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.

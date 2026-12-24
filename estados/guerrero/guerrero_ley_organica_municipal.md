@@ -5,30 +5,26 @@ slug: guerrero_ley_organica_municipal
 kind: ley
 jurisdiction: Guerrero
 published: '1990-01-05'
-last_reform: '2026-02-13'
-articles: 333
+last_reform: '2026-11-06'
+articles: 334
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=5165&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-10'
-audit: atrasado
-audit_date: '2026-12-22'
-pending_reforms:
-- published: '2026-11-06'
-  gazette: Periódico Oficial del Estado de Guerrero
-  decree: '584'
-  in_force: '2026-11-07'
-  exceptions: true
-  articles:
-  - '29'
-  - '32'
-  - '36'
-  - '41'
-  - '46'
-  - '60'
-  - '66'
-  - '77'
-  - 109 Bis 4
-  - '201'
+publisher: Suprema Corte de Justicia de la Nación y actualizado con el que publica el congreso del estado
+captured: '2026-12-23'
+audit: coincide
+audit_date: '2026-12-23'
+congress_source: https://congresogro.gob.mx/legislacion/organicas/ARCHI/LEY-ORGANICA-DEL-MUNICIPIO-LIBRE-DEL-ESTADO-DE-GUERRERO.pdf
+updated_articles:
+- Artículo 29
+- Artículo 32
+- Artículo 36
+- Artículo 41
+- Artículo 46
+- Artículo 60
+- Artículo 66
+- Artículo 77
+- Artículo 109 Bis 4
+- Artículo 201
+audit_note: 'El texto ya incluye el decreto 584 (06-11-2026), que se aplica por etapas: la integración de los Ayuntamientos, desde el proceso electoral de 2027; la prohibición de reelección inmediata y las restricciones por parentesco, desde el de 2030. Lee sus transitorios Tercero a Quinto.'
 ---
 
 # Ley Orgánica del Municipio Libre del Estado de Guerrero
@@ -455,55 +451,37 @@ El Ayuntamiento radicará en la Cabecera del Municipio respectivo. Sólo con la 
 
 ###### Artículo 29.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MAYO DE 2025*
+*REFORMADO, P.O. EDICIÓN No. 41 ALCANCE I, VIERNES 23 DE MAYO DE 2025.*
 
 Los Ayuntamientos a propuesta de la Presidencia Municipal y en cumplimiento al principio de paridad, nombrarán a las personas servidoras públicas, sin perjuicio de la denominación o rango jerárquico que los propios Ayuntamientos establezcan, en la titularidad de las siguientes áreas:
 
-*REFORMADA, P.O. 23 DE ABRIL DE 2024*
-
 I. Secretaría General;
-
-*REFORMADA, P.O. 23 DE ABRIL DE 2024*
 
 II. Oficialía Mayor o Administración;
 
-*REFORMADA, P.O. 23 DE ABRIL DE 2024*
-
 III. Tesorería;
-
-*REFORMADA, P.O. 23 DE ABRIL DE 2024*
 
 IV. Seguridad Pública; quien deberá reunir los requisitos previstos en la Ley de Seguridad Pública del Estado de Guerrero, además de ser previamente evaluada/o, capacitada/o y certificada/o por las instancias estatales competentes.
 
-*REFORMADA, P.O. 23 DE ABRIL DE 2024*
-
 V. Obras Públicas;
-
-*REFORMADA, P.O. 23 DE ABRIL DE 2024*
 
 VI. Unidad de Atención a la Juventud;
 
-*REFORMADA, P.O. 23 DE ABRIL DE 2024*
-
 VII. Dirección de Fomento al Empleo;
-
-*REFORMADA, P.O. 23 DE ABRIL DE 2024*
 
 VIII. Dirección de la Mujer;
 
-*REFORMADA, P.O. 23 DE ABRIL DE 2024*
-
 IX. Unidad de Protección Civil, quien deberá contar con la certificación de competencia expedida por alguna de las instituciones registradas en la Escuela Nacional, de conformidad con la Ley General de Protección Civil; y,
 
-*REFORMADA, P.O. 23 DE ABRIL DE 2024*
+*REFORMADA, P.O. EDICIÓN No. 89 ALCANCE IV, DE 06 DE NOVIEMBRE DE 2026*
 
-X. Demás áreas de nivel equivalente.
+X. Unidad de Seguimiento y Actualización Normativa; y
 
-*REFORMADO, P.O. 23 DE ABRIL DE 2024*
+*ADICIONADA, P.O. EDICIÓN No. 89 ALCANCE IV, DE 06 DE NOVIEMBRE DE 2026*
+
+XI. Demás áreas de nivel equivalente.
 
 Las personas servidoras públicas a que se refiere este artículo no podrán ser parientes de ningún Edil hasta el cuarto grado por afinidad o consanguinidad.
-
-*REFORMADO, P.O. 23 DE MAYO DE 2025*
 
 En las propuestas de personas que se presenten para ocupar cualquier cargo en la administración municipal, se deberá cumplir con el principio de paridad en su designación.
 
@@ -525,9 +503,9 @@ En todo caso, el Congreso podrá determinar los lineamientos de la compatibilida
 
 ###### Artículo 32.
 
-*REFORMADO, P.O. 30 DE JUNIO DE 2014*
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 89 ALCANCE IV, DE 06 DE NOVIEMBRE DE 2026*
 
-Los presidentes municipales, síndicos y regidores de elección popular directa durarán en su cargo tres años y podrán ser electos por un periodo inmediato adicional. Lo mismo aplicará para quienes siendo suplentes hayan sustituido a los propietarios, siempre y cuando se ajusten a los plazos y condiciones que al respecto señala la ley.
+La Presidencia Municipal, la Sindicatura y las Regidurías electas de forma directa y popular durarán en su encargo un período de tres años, sin posibilidad de reelección consecutiva para el período inmediato, prohibición que alcanzará a las personas suplentes que hayan entrado en funciones; asimismo, en ningún caso podrá postularse o participar en dicha elección la persona que mantenga o haya tenido, dentro de los tres años anteriores al día de la jornada electoral, un vínculo de matrimonio, concubinato, unión de hecho, o de parentesco por consanguinidad o civil en línea recta sin limitación de grado, en línea colateral hasta el cuarto grado, o por afinidad hasta el segundo grado, con quien se encuentre ejerciendo la titularidad del cargo respectivo.
 
 La postulación sólo podrá ser realizada por el mismo partido o por cualquiera de los partidos integrantes de la coalición que lo hubieren postulado, salvo que hayan renunciado o perdido su militancia antes de la mitad de su mandato.
 
@@ -577,9 +555,9 @@ Las elecciones de Comisarías Municipales, Comisarías Municipales Suplentes y l
 
 ###### Artículo 36.
 
-*REFORMADO, P.O. 23 DE AGOSTO DE 2024*
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 89 ALCANCE IV, DE 06 DE NOVIEMBRE DE 2026*
 
-Los Ayuntamientos declararán su instalación, en sesión de Cabildo, el día 01 de enero del año siguiente al de su elección, previa protesta constitucional que rindan la Persona Titular de la Presidencia Municipal, de la o las Sindicaturas Procuradoras y de las Regidurías ante el Ayuntamiento saliente, en Sesión Solemne que se celebrará el día anterior al de la instalación.
+Los Ayuntamientos declararán su instalación, en sesión de Cabildo, el día 01 de enero del año siguiente al de su elección, previa protesta constitucional que rindan la Persona Titular de la Presidencia Municipal, de la Sindicatura y de las Regidurías ante el Ayuntamiento saliente, en Sesión Solemne que se celebrará el día anterior al de la instalación.
 
 La instalación es un acto meramente formal y la responsabilidad del Ayuntamiento saliente cesa el 31 de diciembre del año de la elección a las 24:00 horas, e inicia inmediatamente la responsabilidad del Ayuntamiento entrante.
 
@@ -623,25 +601,21 @@ Los Presidentes Municipales y los miembros de los Ayuntamientos salientes y entr
 
 ###### Artículo 41.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE AGOSTO DE 2024*
+*REFORMADO PÁRRAFO PRIMERO, P. O. EDICIÓN No. 68 ALCANCE I, VIERNES 23 DE AGOSTO DE 2024*
 
-En cada Ayuntamiento durante los primeros doce días del mes de diciembre, se creará un Comité de Entrega recepción integrado por miembros del Ayuntamiento electo y el Ayuntamiento saliente; así como una persona representante de la Auditoría Superior del Estado y de las Secretarías de la Contraloría y Transparencia Gubernamental; de Finanzas y Administración y de Planeación y Desarrollo Regional, mismas que previa auditoría sancionarán dicho acto.
-
-*REFORMADO [N. DE E. CON SUS FRACCIONES], P.O. 24 DE JUNIO DE 2022*
+En cada Ayuntamiento durante los primeros doce días del mes de diciembre, se creará un Comité de Entrega recepción integrado por miembros del Ayuntamiento electo y el Ayuntamiento saliente; así como una persona representante de la Auditoría Superior del Estado y de las Secretarías de la Contraloría y Transparencia Gubernamental; de Finanzas y Administración y de Planeación y Desarrollo Regional, mismas que previa auditoría sancionarán dicho acto .
 
 Las administraciones municipales salientes, además de lo establecido en la Ley de Entrega Recepción del Estado de Guerrero, deberán entregar a las administraciones entrantes la documentación que acredite estar al corriente, respecto de lo que corresponda al periodo de su administración, con:
 
 I. El pago de los servicios de energía eléctrica; de agua potable y de adquisiciones que hayan llevado a cabo con proveedores de bienes y servicios;
 
-II. El pago a la Federación de las cantidades retenidas por concepto del Impuesto sobre la Renta, así como de las cuotas del ISSSTE y/o del IMSS, según corresponda, por los servicios que reciban los trabajadores municipales; y,
+*REFORMADA, P.O. EDICIÓN No. 89 ALCANCE IV, DE 06 DE NOVIEMBRE DE 2026*
+
+II. El pago a la Federación de las cantidades retenidas por concepto del Impuesto sobre la Renta, así como de las cuotas del ISSSTE y/o del IMSS, así como de las cuotas obligatorias que en su caso tenga el Ayuntamiento con el ISSSPEG, por los servicios que reciban los trabajadores municipales; y
 
 III. El pago de indemnizaciones por concepto de terminación de relación laboral al personal contratado por la administración municipal saliente.
 
-*REFORMADO, P.O. 24 DE JUNIO DE 2022*
-
 La omisión en el cumplimiento de las obligaciones citadas será considerado como responsabilidad grave, por lo que el servidor público saliente no quedará relevado de las mismas, debiéndosele aplicar, los procedimientos correspondientes a los regímenes anticorrupción y de responsabilidades administrativas, teniendo que responder a las sanciones que de ellas deriven, conforme lo dispuesto en las Leyes en materia de: Anticorrupción, Fiscalización, Presupuesto, Disciplina Financiera y Responsabilidades Administrativas.
-
-*REFORMADO, P.O. 24 DE JUNIO DE 2022*
 
 De lo anterior, queda exceptuada la deuda contratada en términos de lo establecido en el artículo 62 fracción VII de la presente Ley.
 
@@ -725,31 +699,19 @@ Los Comisarios Municipales, los suplentes y los Auxiliares que señala esta Ley 
 
 ###### Artículo 46.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE ABRIL DE 2024*
+*REFORMADO, P.O. EDICIÓN No. 89 ALCANCE IV, DE 06 DE NOVIEMBRE DE 2026*
 
-Los Municipios serán Gobernados y administrados por sus respectivos ayuntamientos electos popularmente, integrados por una Presidencia Municipal, una o dos Sindicaturas Procuradoras y por Regidurías de Representación Proporcional, en cuya integración deberá observarse el principio de paridad de género, a partir de las siguientes bases:
+Los Municipios serán Gobernados y administrados por sus respectivos ayuntamientos electos popularmente, integrados por una Presidencia Municipal, una Sindicatura Procuradora y por Regidurías de Representación Proporcional, en cuya integración deberá observarse el principio de paridad de género, a partir de las siguientes bases:
 
-*REFORMADA, P.O. 30 DE JUNIO DE 2014*
+I. En los Municipios con más de 300 mil habitantes, los ayuntamientos se integrarán por una Presidenta o Presidente Municipal, una Síndica o Síndico, y hasta 15 Regidurías de Representación Proporcional;
 
-I. En los Municipios con más de 300 mil habitantes, los Ayuntamientos se integrarán por un Presidente Municipal, dos Síndicos Procuradores y 20 Regidores de Representación Proporcional.
+II.- En los Municipios con población de 115 mil a 299,999 habitantes, los Ayuntamientos se integrarán por una Presidenta o Presidente Municipal, una Síndica o Síndico, y 12 Regidurías de Representación Proporcional;
 
-*REFORMADA, P.O. 30 DE JUNIO DE 2014*
+III.- En los Municipios con población de 75 mil a 114,999 habitantes, los Ayuntamientos se integrarán por una Presidenta o Presidente Municipal, una Síndica o Síndico, y 10 Regidurías de Representación Proporcional;
 
-II. En los Municipios con población de 115 mil a 299,999 habitantes, los Ayuntamientos se integrarán por un Presidente Municipal, dos Síndicos Procuradores y 12 Regidores de Representación Proporcional.
+IV.- En los municipios con una población de 25 mil a 74,999 habitantes, los Ayuntamientos se integrarán por una Presidenta o Presidente Municipal, una Síndica o Síndico y ocho Regidurías de Representación Proporcional.
 
-*REFORMADA, P.O. 30 DE JUNIO DE 2014*
-
-III. En los Municipios con población de 75 mil a 114,999 habitantes, los Ayuntamientos se integrarán por un Presidente Municipal, un Síndico Procurador y 10 Regidores de Representación Proporcional.
-
-*REFORMADA, P.O. 30 DE JUNIO DE 2014*
-
-IV. En los Municipios con habitantes de entre 25 mil y 74,999, los Ayuntamientos se integrarán por un Presidente Municipal, un Síndico Procurador y 8 Regidores de Representación Proporcional.
-
-*REFORMADA, P.O. 30 DE JUNIO DE 2014*
-
-V. En los Municipios con una población menor de 25 mil habitantes, los ayuntamientos se integrarán por un Presidente Municipal, un Síndico Procurador y 6 Regidores de Representación Proporcional.
-
-*REFORMADO, P.O. 30 DE JUNIO DE 2014*
+V.- En los Municipios con una población menor de 25 mil habitantes, los Ayuntamientos se integrarán por una Presidenta o Presidente Municipal, una Síndica o Síndico, y 6 Regidurías de Representación Proporcional;
 
 Ningún partido político o coalición podrá tener más del 50% de regidurías.
 
@@ -889,7 +851,9 @@ XIV. De la Diversidad Sexual.
 
 ###### Artículo 60.
 
-En los Municipios que posean dos sindicaturas, el Primer Síndico conocerá de los asuntos de orden administrativo, financiero, contable y patrimonial, en tanto que el Segundo será competente en materia de gobernación, justicia, seguridad pública y policía y buen gobierno. En aquellos de sólo una, el Síndico conocerá todos los ramos.
+*REFORMADO, P.O. EDICIÓN No. 89 ALCANCE IV, DE 06 DE NOVIEMBRE DE 2026*
+
+Corresponde a la persona titular de la Sindicatura Municipal el conocimiento, atención y despacho de los asuntos del ayuntamiento en materias administrativa, financiera, contable y patrimonial, así como las relativas a gobernación, justicia, seguridad pública, policía y buen gobierno.
 
 #### Capítulo V · DE LAS ATRIBUCIONES DE LOS AYUNTAMIENTOS
 
@@ -1193,7 +1157,7 @@ VII. Todas aquellas que faciliten y aseguren el mejor desempeño de sus tareas.
 
 Son facultades y obligaciones del Ayuntamiento en materia de Comercio y Abasto Popular, las siguientes:
 
-I. Atender la construcción, conservación y funcionamiento de rastros, mercados, tianguis populares y centrales de abasto, determinando su ubicación y reglas de operación;
+l. Atender la construcción, conservación y funcionamiento de rastros, mercados, tianguis populares y centrales de abasto, determinando su ubicación y reglas de operación;
 
 II. Atender las necesidades de abasto popular dictando las medidas de almacenamiento, conservación, distribución y venta de productos básicos;
 
@@ -1205,7 +1169,9 @@ V. Cooperar con las autoridades federales y estatales para evitar la especulaci�
 
 VI. Hacer cumplir los reglamentos relativos a establecimientos comerciales;
 
-VII. Fomentar el desarrollo del comercio, industria y artesanías;
+*REFORMADA, P.O. EDICIÓN No. 89 ALCANCE IV, DE 06 DE NOVIEMBRE DE 2026*
+
+VII. Fomentar el comercio, la industria y esquemas de comercialización justa de artesanías, así como impulsar el desarrollo económico integral del Municipio;
 
 VIII. Contribuir al fomento y promoción de la actividad turística, brindando protección a los visitantes, y
 
@@ -1651,11 +1617,11 @@ Las faltas temporales del Presidente Municipal que no excedan de treinta días j
 
 ###### Artículo 77.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE AGOSTO DE 2024*
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 89 ALCANCE IV, DE 06 DE NOVIEMBRE DE 2026*
 
-Son facultades y obligaciones de las Sindicaturas Procuradoras:
+Son facultades y obligaciones de la persona Síndica o Síndico Procurador:
 
-I. Procurar defender y promover los intereses patrimoniales y económicos del Municipio;
+l. Procurar defender y promover los intereses patrimoniales y económicos del Municipio;
 
 II. Representar jurídicamente al Ayuntamiento y gestionar los negocios de la Hacienda Municipal, así como efectuar los cobros de los créditos a favor del Ayuntamiento;
 
@@ -1665,7 +1631,7 @@ IV. Autorizar los gastos que deba realizar la administración Municipal;
 
 V. Otorgar, si fuera el caso, el visto bueno a los cortes de caja que debe presentar mensualmente el Tesorero Municipal;
 
-*REFORMADA, P.O. 23 DE ABRIL DE 2024*
+*REFORMADA, P.O. EDICIÓN No. 33 ALCANCE II, MARTES 23 DE ABRIL DE 2024) D-675*
 
 VI. Autorizar las cuentas públicas y verificar que estas se remitan oportunamente a la Auditoría Superior del Estado;
 
@@ -1673,19 +1639,21 @@ VII. Autorizar la suscripción de créditos públicos y privados;
 
 VIII. Autorizar las adquisiciones de bienes muebles cualquiera que sea el título y su monto;
 
-*REFORMADA, P.O. 23 DE AGOSTO DE 2024*
+*REFORMADA, P. O. EDICIÓN No. 68 ALCANCE I, VIERNES 23 DE AGOSTO DE 2024*
 
 IX. Supervisar la aplicación del Bando de Policía y Gobierno y de toda disposición orientada a proteger el orden público, así como la organización y desempeño de la policía municipal;
 
-*REFORMADA, P.O. 23 DE AGOSTO DE 2024*
+*REFORMADA, P. O. EDICIÓN No. 68 ALCANCE I, VIERNES 23 DE AGOSTO DE 2024*
 
 X. Revisar y autorizar los cortes de caja de la Secretaría de Finanzas o Tesorería Municipal o similar, según se denomine;
 
-*REFORMADA, P.O. 23 DE AGOSTO DE 2024*
+*REFORMADA, P. O. EDICIÓN No. 68 ALCANCE I, VIERNES 23 DE AGOSTO DE 2024*
 
-XI. Asistir a las visitas de inspección o auditoría que se practique a la Secretaría de Finanzas o Tesorería Municipal o similar, según se denomine o a sus oficinas recaudadoras;
+XI. Asistir a las visitas de inspección o auditoría que se practique a la Secretaría de
 
-*REFORMADA, P.O. 16 DE JUNIO DE 2009*
+Finanzas o Tesorería Municipal o similar, según se denomine o a sus oficinas recaudadoras;
+
+*REFORMADO P. O. No. 48 ALCANCE I, DE FECHA MARTES 16 DE JUNIO DE 2009*
 
 XII. Vigilar la organización y funcionamiento de los centros de reclusión o arresto que dependan directamente del municipio;
 
@@ -1711,27 +1679,27 @@ XXII. Regularizar los bienes muebles e inmuebles propiedad del Municipio;
 
 XXIII. Verificar que los servidores públicos municipales cumplan con las obligaciones derivadas de la Ley de Responsabilidades de los Servidores Públicos;
 
-*REFORMADA, P.O. 23 DE AGOSTO DE 2024*
+*REFORMADA, P. O. EDICIÓN No. 68 ALCANCE I, VIERNES 23 DE AGOSTO DE 2024*
 
 XXIV. No ausentarse más de tres días de su Municipio cada mes sin autorización del Ayuntamiento; y no más de cinco días al mes sin la del Congreso, comunicándose previamente lo anterior al Ejecutivo del Estado;
 
-*REFORMADA, P.O. 13 DE SEPTIEMBRE DE 1991*
+*ADICIONADA, P.O. No. 78, DE FECHA VIERNES 13 DE SEPTIEMBRE DE 1991*
 
-XXV. Concurrir a las reuniones de Síndicos Procuradores a las que convoque el Gobierno del Estado para la definición de normas y procedimientos, así como su aplicación, entratándose de recursos federales y estatales transferidos a los Ayuntamientos o provenientes de créditos;
+XXV.- Concurrir a las reuniones de Síndicos Procuradores a las que convoque el Gobierno del Estado para la definición de normas y procedimientos, así como su aplicación, entratándose de recursos federales y estatales transferidos a los Ayuntamientos o provenientes de créditos;
 
-*ADICIONADA, P.O. 13 DE SEPTIEMBRE DE 1991*
+*REFORMADA, P. O. EDICIÓN No. 68 ALCANCE I, VIERNES 23 DE AGOSTO DE 2024*
 
-XXVI. Vigilar que los ediles y servidores públicos municipales presenten sus declaraciones de situación patrimonial en los términos de la Ley relativa, proveer a ello y, en su caso, formular las denuncias correspondientes al Congreso del Estado y a las demás autoridades competentes;
+XXVI.- Vigilar que los ediles y servidores públicos municipales presenten sus declaraciones de situación patrimonial en los términos de la Ley relativa, proveer a ello y, en su caso, formular las denuncias correspondientes al Congreso del Estado y a las demás autoridades competentes;
 
-*ADICIONADA, P.O. 13 DE SEPTIEMBRE DE 1991*
+*ADICIONADA, P.O. No. 78, DE FECHA VIERNES 13 DE SEPTIEMBRE DE 1991*
 
-XXVII. Dar cuenta a las autoridades de toda violación a las leyes estatales y federales en que incurran los ediles y los servidores públicos municipales, y formular las denuncias legales correspondientes;
+XXVII.- Dar cuenta a las autoridades de toda violación a las leyes estatales y federales en que incurran los ediles y los servidores públicos municipales, y formular las denuncias legales correspondientes;
 
-*REFORMADA, P.O. 23 DE AGOSTO DE 2024*
+*REFORMADA, P. O. EDICIÓN No. 68 ALCANCE I, VIERNES 23 DE AGOSTO DE 2024*
 
-XXVIII. Auxiliar al Tribunal de Justicia Administrativa, con sujeción a la normatividad aplicable; y.
+XXVIII.- Auxiliar al Tribunal de Justicia Administrativa, con sujeción a la normatividad aplicable; y.
 
-*REFORMADA, P.O. 23 DE AGOSTO DE 2024*
+*REFORMADA, P. O. EDICIÓN No. 68 ALCANCE I, VIERNES 23 DE AGOSTO DE 2024*
 
 XXIX. Las demás que les otorguen las Leyes y los Reglamentos.
 
@@ -2314,6 +2282,28 @@ VIII. Proponer la entrega de premios y estímulos a ciudadanos y ciudadanas u or
 IX. Fomentar la participación de los medios de comunicación, a fin de llevar a cabo campañas permanentes de difusión;
 
 X. Las demás que no estén reservadas por la Ley, al Estado o a la Federación.
+
+#### CAPÍTULO III BIS 4 · UNIDAD DE SEGUIMIENTO Y ACTUALIZACIÓN NORMATIVA.
+
+###### Artículo 109 Bis 4.
+
+La Unidad de Seguimiento y Actualización Normativa es el área técnica dependiente de la Presidencia Municipal encargada de actuar como enlace institucional con el Congreso del Estado de Guerrero.
+
+Tendrá a su cargo garantizar que las reformas a la Constitución Política del Estado Libre y Soberano de Guerrero, así como los decretos, puntos de acuerdo y demás asuntos legislativos turnados al Ayuntamiento, sean atendidos de manera oportuna y dentro de los plazos legales aplicables.
+
+Para el desempeño de sus funciones, la Unidad de Seguimiento y Actualización Normativa tendrá las siguientes atribuciones:
+
+I. Coordinarse con la Secretaría General del Ayuntamiento para la atención, trámite y seguimiento de cada decreto de reforma a la Constitución Política del Estado Libre y Soberano de Guerrero, así como de los demás asuntos que le sean turnados por el Congreso;
+
+II. Dar seguimiento, y en su caso contestación puntual a las iniciativas de ley, decretos, puntos de acuerdo y reformas constitucionales de observancia para el Municipio, tanto en el ámbito local como federal.
+
+III. Informar a las y los integrantes del Cabildo, cuando así lo soliciten, sobre el contenido, alcances y estado que guardan los decretos de reforma a la Constitución, exhortos, decretos y demás acuerdos emitidos por el Congreso del Estado, remitidos al Ayuntamiento para su conocimiento y atención.
+
+IV. Recopilar, clasificar y sistematizar la información normativa relevante para el Ayuntamiento;
+
+V. Elaborar informes, reportes técnicos y documentos de seguimiento legislativo para las autoridades municipales competentes; y
+
+VI. Las demás que le sean encomendadas por las disposiciones legales, reglamentarias que expida el cabildo.
 
 #### Capítulo IV · DE LAS COMISIONES
 
@@ -3107,9 +3097,11 @@ Los comisarios municipales tendrán las siguientes atribuciones:
 
 I. Aplicar los bandos, reglamentos y ordenanzas municipales bajo el control del Presidente Municipal;
 
-II. Cuidar el orden público imponiendo las sanciones administrativas y tomando las medidas de seguridad que las leyes, y el bando de policía y buen gobierno previenen;
+II Cuidar el orden público imponiendo las sanciones administrativas y tomando las medidas de seguridad que las leyes, y el bando de policía y buen gobierno previenen;
 
-III. Actuar como auxiliar del Ministerio Público del Fuero Común y de los Síndicos Procuradores cuando sea requerido;
+*REFORMADA, P.O. EDICIÓN No. 89 ALCANCE IV, DE 06 DE NOVIEMBRE DE 2026*
+
+III Actuar como auxiliar del Ministerio Público del Fuero Común y de la Sindica o Síndico Procurador cuando sea requerido;
 
 IV. Formular y remitir anualmente al Ayuntamiento el padrón de habitantes de la Comisaría;
 
@@ -3133,7 +3125,7 @@ XIII. Aprehender a los delincuentes en caso de flagrante delito y remitirlos a l
 
 XIV. Presentar a los habitantes de la Comisaría un informe anual de actividades y estado de cuentas de los recursos que hubieren tenido a su cargo y sobre las obras que se le hubieren encomendado, y
 
-XV. Las demás que señalen las leyes y reglamentos.
+XV. las demás que señalen las leyes y reglamentos.
 
 ###### Artículo 202.
 
@@ -5040,3 +5032,19 @@ Remítase el presente Decreto a la Titular del Poder Ejecutivo del Estado para l
 **Transitorio TERCERO.**
 
 Publíquese el presente Decreto para su conocimiento general y difusión, en el Periódico Oficial del Gobierno del Estado de Guerrero, en el Portal Web del Congreso del Estado y en sus redes sociales de internet.
+
+P.O. EDICIÓN No. 89 ALCANCE IV, DE FECHA VIERNES 06 DE NOVIEMBRE DE 2026. PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guerrero.
+
+SEGUNDO. Los Ayuntamientos deberá realizar las adecuaciones a sus bandos reglamentos y circulares que resulten necesarias para dar cumplimiento al presente Decreto.
+
+TERCERO. Las reformas relativas a la prohibición de reelección inmediata de presidencias, sindicaturas y regidurías de Ayuntamientos serán aplicables a partir del proceso electoral local ordinario correspondiente al año dos mil treinta.
+
+CUARTO. Las reformas relativas a la integración de los Ayuntamientos, consistentes en el límite máximo de regidurías y Sindicaturas el fortalecimiento de los principios de paridad de género vertical y horizontal, perspectiva de género e igualdad sustantiva, serán aplicables a partir del proceso electoral local ordinario correspondiente al año dos mil veintisiete.
+
+QUINTO. Las disposiciones relativas a las restricciones por vínculo de matrimonio, concubinato, unión de hecho o parentesco para contender por elecciones a presidencias municipales, sindicaturas y regidurías, serán aplicables a partir del proceso electoral local ordinario correspondiente al año dos mil treinta.
+
+SEXTO. Para la creación de la Unidad de Seguimiento y Actualización Normativa, los Ayuntamientos del Estado de Guerrero, deberán contemplar en su presupuesto de Egresos 2027, los recursos presupuestarios necesarios para garantizar su implementación y buen funcionamiento.
+
+SÉPTIMO. Remítase a la Titular del Poder Ejecutivo para su conocimiento, y publicación en el Periódico Oficial del Gobierno del Estado.
+
+OCTAVO. Publíquese en la Gaceta Parlamentaria y en la página de internet del Poder Legislativo para conocimiento general.

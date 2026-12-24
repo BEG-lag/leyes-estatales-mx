@@ -7,21 +7,18 @@ jurisdiction: Tamaulipas
 published: '2023-04-27'
 last_reform: '2026-12-07'
 articles: 115
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=165827&tPub=1
-publisher: Suprema Corte de Justicia de la Nación y actualizado con el que publica el congreso del estado
-captured: '2026-12-19'
+source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20de%20Movilidad%20del%20Estado%20de%20Tamaulipas%2007-12-2026.docx
+publisher: H. Congreso del Estado de Tamaulipas
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
-congress_source: http://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley de Movilidad del Estado de Tamaulipas 07-12-2026.docx
-updated_articles:
-- Artículo 17
+audit_date: '2026-12-23'
 ---
 
 # Ley de Movilidad del Estado de Tamaulipas
 
-### Título PRIMERO · DE LA MOVILIDAD Y SEGURIDAD VIAL
+### TÍTULO PRIMERO · DE LA MOVILIDAD Y SEGURIDAD VIAL
 
-#### Capítulo I · DISPOSICIONES GENERALES
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 1.
 
@@ -37,7 +34,7 @@ La movilidad es el derecho de toda persona a trasladarse y a disponer de un sist
 
 El derecho a la movilidad tendrá las siguientes finalidades:
 
-I. La integridad física y la prevención de lesiones de todas las personas usuarias de las calles y de los sistemas de transporte, en especial de las más vulnerables;
+l. La integridad física y la prevención de lesiones de todas las personas usuarias de las calles y de los sistemas de transporte, en especial de las más vulnerables;
 
 II. La accesibilidad de todas las personas, en igualdad de condiciones, con dignidad y autonomía a las calles y a los sistemas de transporte, priorizando a los grupos en situación de vulnerabilidad;
 
@@ -49,7 +46,7 @@ V. La calidad de los servicios de transporte y de la infraestructura vial;
 
 VI. Eliminar factores de exclusión o discriminación al usar los sistemas de movilidad, para que todas las personas gocen y ejerzan sus derechos en igualdad de condiciones;
 
-VII. La igualdad de oportunidades en el uso de los sistemas de movilidad;
+VIl. La igualdad de oportunidades en el uso de los sistemas de movilidad;
 
 VIII. Dotar a todas las localidades del Estado con acceso a camino pavimentado a una distancia no mayor de dos kilómetros;
 
@@ -79,11 +76,11 @@ VI. Seguimiento, gestión y coordinación: Las autoridades competentes establece
 
 Además de lo señalado en otras leyes, para los efectos de esta Ley se entiende por:
 
-I. Accesibilidad: Las medidas pertinentes para asegurar el acceso de las personas con discapacidad, en igualdad de condiciones con los demás, a los sistemas y las tecnologías de la información, y otros servicios e instalaciones abiertos al público o de uso público, tanto en zonas urbanas como rurales;
+l. Accesibilidad: Las medidas pertinentes para asegurar el acceso de las personas con discapacidad, en igualdad de condiciones con los demás, a los sistemas y las tecnologías de la información, y otros servicios e instalaciones abiertos al público o de uso público, tanto en zonas urbanas como rurales;
 
 II. Acciones afirmativas: Políticas, medidas o acciones dirigidas a favorecer a personas o grupos en situación de vulnerabilidad, con el fin de eliminar o reducir las desigualdades y barreras de tipo actitudinal, social, cultural o económico que los afectan;
 
-III. Atención médica prehospitalaria: Es la otorgada a las personas cuya condición clínica considera que pone en peligro la vida, un órgano o su función, con el fin de lograr la limitación del daño y su estabilización orgánico-funcional, desde los primeros auxilios hasta la llegada y entrega a un establecimiento para la atención médica con servicio de urgencia, así como durante el traslado entre diferentes establecimientos a bordo de una ambulancia;
+III. Atención médica prehospitalaria: Es la otorgada a las personas cuya condición clínica considera que pone en peligro la vida, un órgano o su función, con el fin de lograr la limitación del daño y su estabilización orgánico- funcional, desde los primeros auxilios hasta la llegada y entrega a un establecimiento para la atención médica con servicio de urgencia, así como durante el traslado entre diferentes establecimientos a bordo de una ambulancia;
 
 IV. Auditorías de Seguridad Vial: Metodología aplicable a cualquier infraestructura vial para identificar, reconocer y corregir las deficiencias antes de que ocurran siniestros viales o cuando éstos ya están sucediendo. Las auditorías de seguridad vial buscan identificar riesgos de la vía con el fin de emitir recomendaciones que, al materializarse, contribuyan a la reducción de los riesgos;
 
@@ -143,7 +140,7 @@ XXXI. Grupos en situación de vulnerabilidad: Población que enfrenta barreras p
 
 XXXII. Impacto de movilidad: Resultado de la evaluación de las posibles influencias o alteraciones sobre los desplazamientos de personas, bienes y mercancías que pudieran afectarse por la realización de obras y actividades privadas y públicas;
 
-XXXIII. Interseccionalidad: Conjunto de desigualdades múltiples que coinciden o interceptan en una persona o grupo, aumentando su situación desfavorecida, riesgo, exposición o vulnerabilidad al hacer uso de la vía;
+XXXIII. lnterseccionalidad: Conjunto de desigualdades múltiples que coinciden o interceptan en una persona o grupo, aumentando su situación desfavorecida, riesgo, exposición o vulnerabilidad al hacer uso de la vía;
 
 XXXIV. Lengua de Señas Mexicana: Lengua de una comunidad de sordos, que consiste en una serie de signos gestuales articulados con las manos y acompañados de expresiones faciales, mirada intencional y movimiento corporal, dotados de función lingüística, forma parte del patrimonio lingüístico de dicha comunidad y es tan rica y compleja en gramática y vocabulario como cualquier lengua oral;
 
@@ -217,7 +214,7 @@ LXVIII. Sistema de Información Territorial y Urbano: Sistema al que hace refere
 
 LXIX. Sistema Nacional: El Sistema Nacional de Movilidad y Seguridad Vial;
 
-LXX. Sistemas de Transporte Masivo: A todo aquel que sea brindado en unidades de gran capacidad como esquemas de autobuses de transito rápido (BRT), metro y/o sistemas integrados de transporte público o similar preferentemente en el modelo empresarial. En complemento al artículo 4, fracción XXXIV de la Ley de Transporte del Estado de Tamaulipas;
+LXX. Sistemas de Transporte Masivo: A todo aquel que sea brindado en unidades de gran capacidad como esquemas de autobuses de tránsito rápido (BRT), metro y/o sistemas integrados de transporte público o similar preferentemente en el modelo empresarial. En complemento al artículo 4, fracción XXXIV de la Ley de Transporte del Estado de Tamaulipas;
 
 LXXI. Sistemas seguros: Prácticas efectivas, eficientes y prioritarias, que redistribuyen responsabilidades entre los diversos actores relacionados con la movilidad y no sólo con las personas usuarias, cobran especial relevancia las vías libres de riesgos, los sistemas de seguridad en el transporte, en los vehículos y las velocidades seguras;
 
@@ -247,7 +244,7 @@ LXXXII. Violencias contra las mujeres: Cualquier acción u omisión, basada en s
 
 La presente Ley está dirigida a:
 
-I. Las autoridades en materia de movilidad, por cuanto se refiere a las bases y directrices a las que deberán sujetarse, a fin de fomentar el derecho a la movilidad en el Estado;
+l. Las autoridades en materia de movilidad, por cuanto se refiere a las bases y directrices a las que deberán sujetarse, a fin de fomentar el derecho a la movilidad en el Estado;
 
 II. Toda persona, sea o no residente del Estado, a la que se dirige el Sistema, por lo que se refiere al cumplimiento de las disposiciones de esta Ley, sus reglamentos y demás ordenamientos jurídicos aplicables;
 
@@ -259,7 +256,7 @@ IV. Los órganos y organismos de Gobernanza de la Movilidad en el Estado, así c
 
 En el Estado se considera de utilidad pública:
 
-I. La prestación del servicio público y privado de transporte de personas, de transporte de carga y distribución de bienes;
+l. La prestación del servicio público y privado de transporte de personas, de transporte de carga y distribución de bienes;
 
 II. La infraestructura de movilidad y equipamiento auxiliar de los servicios públicos de transporte de pasajeros y de carga, que garantice la eficiencia en la prestación del servido;
 
@@ -295,13 +292,13 @@ IV. Ley de Caminos del Estado de Tamaulipas, en lo relativo a la regulación de 
 
 V. Ley de Fomento y Uso de la Bicicleta en el Estado de Tamaulipas, en lo atinente a la promoción y regulación del uso de la bicicleta como medio de transporte sostenible y saludable.
 
-#### Capítulo II · DE LOS PRINCIPIOS DE LA MOVILIDAD
+#### CAPÍTULO II · DE LOS PRINCIPIOS DE LA MOVILIDAD
 
 ###### Artículo 11.
 
 Las autoridades, organismos y órganos de Gobernanza en materia de movilidad, en el ámbito de su competencia, deberán observar los siguientes principios rectores de la movilidad y seguridad vial:
 
-I. Accesibilidad universal: Condición esencial de los servicios en materia de movilidad, que permite en cualquier espacio o ambiente exterior o interior, el fácil desplazamiento por parte de la población sin importar su condición física;
+l. Accesibilidad universal: Condición esencial de los servicios en materia de movilidad, que permite en cualquier espacio o ambiente exterior o interior, el fácil desplazamiento por parte de la población sin importar su condición física;
 
 II. Congruencia: Orientar el marco regulatorio, el diseño institucional, la política pública y los mecanismos y fuentes de financiamiento, a fin de establecer las estrategias para fomentar el derecho humano a la movilidad en el Estado;
 
@@ -313,7 +310,7 @@ V. Exigibilidad: Proporcionar a la ciudadanía los medios eficientes que le perm
 
 VI. Habitabilidad: Generar condiciones para que las vías cumplan con las funciones de movilidad y creación de espacio público de calidad, a través de la interacción social, la diversidad de actividades y la articulación de servicios, equipamientos e infraestructura;
 
-VII. Inclusión e Igualdad: Fomentar que la movilidad se encuentre al alcance de todas las personas, de forma incluyente, igualitaria y sin discriminación, atendiendo las necesidades de todas las personas en sus desplazamientos en el espacio público, que con especial énfasis a grupos en condición de vulnerabilidad;
+VIl. Inclusión e Igualdad: Fomentar que la movilidad se encuentre al alcance de todas las personas, de forma incluyente, igualitaria y sin discriminación, atendiendo las necesidades de todas las personas en sus desplazamientos en el espacio público, que con especial énfasis a grupos en condición de vulnerabilidad;
 
 VIII. Legalidad: Regular la planeación, diseño, operación, construcción y explotación de los servicios en materia de movilidad y provisión de infraestructura, en un marco de legalidad que garantice el debido ejercicio del derecho a la movilidad;
 
@@ -335,7 +332,7 @@ XV. Sustentabilidad: Encaminar las acciones al respeto y atención prioritaria d
 
 Las medidas que deriven de la presente Ley tendrán como objetivo prioritario la protección de la vida y la integridad física de las personas en sus desplazamientos, el uso o disfrute en las vías públicas del territorio estatal, por medio de un enfoque de prevención que disminuya los factores de riesgo y la incidencia de lesiones graves, a través de la generación de sistemas de movilidad seguros, los cuales deben seguir los siguientes criterios:
 
-I. Las muertes o lesiones graves ocasionadas por un siniestro de tránsito son prevenibles;
+l. Las muertes o lesiones graves ocasionadas por un siniestro de tránsito son prevenibles;
 
 II. Los sistemas de movilidad y de transporte y la infraestructura vial deberán ser diseñados para tolerar el error humano, para que no se produzcan lesiones graves o muerte, así como reducir los factores de riesgo que atenten contra la integridad y dignidad de los grupos en situación de vulnerabilidad;
 
@@ -347,7 +344,7 @@ V. Las soluciones cuando se produzca un siniestro de tránsito, deben buscarse e
 
 VI. Los derechos de las víctimas se deberán reconocer y garantizar de conformidad con lo establecido en la Constitución Política del Estado de Tamaulipas, en la Ley de Víctimas del Estado y en los tratados internacionales en los que el Estado Mexicano sea parte.
 
-VII. Las decisiones deben ser tomadas conforme las bases de datos e indicadores del Sistema de Información Territorial y Urbano y del Sistema Estatal de Planeación e Información Geográfica para el Desarrollo Urbano, para lo cual se deben establecer sistemas de seguimiento, información, documentación y control de lo relativo a la seguridad de los sistemas de movilidad. En caso de que no exista evidencia local, se deberá incorporar el conocimiento generado a nivel internacional;
+VIl. Las decisiones deben ser tomadas conforme las bases de datos e indicadores del Sistema de Información Territorial y Urbano y del Sistema Estatal de Planeación e Información Geográfica para el Desarrollo Urbano, para lo cual se deben establecer sistemas de seguimiento, información, documentación y control de lo relativo a la seguridad de los sistemas de movilidad. En caso de que no exista evidencia local, se deberá incorporar el conocimiento generado a nivel internacional;
 
 VIII. Las acciones de concertación son necesarias entre los sectores público, privado y social con enfoque multisectorial, a través de mecanismos eficientes y transparentes de participación; y
 
@@ -385,7 +382,7 @@ IV. Implementar acciones, mecanismos y estrategias dentro de los sistemas de mov
 
 Se promoverán criterios y condiciones cuyo objetivo es evitar los siniestros de tránsito, a través de la creación e implementación de programas y políticas públicas que resguarden la vida e integridad de las personas, en su libre tránsito y desplazamiento por el territorio nacional; teniendo en consideración la jerarquía de movilidad y orden de planificación de la infraestructura establecidos en la presente Ley.
 
-#### Capítulo III · DE LOS USUARIOS DE LA MOVILIDAD
+#### CAPÍTULO III · DE LOS USUARIOS DE LA MOVILIDAD
 
 ###### Artículo 16.
 
@@ -471,15 +468,15 @@ b) Respetar los espacios designados para los demás usuarios del Sistema Integra
 
 c) Dar preferencia a las personas con discapacidad, peatones y ciclistas cuando las condiciones del Sistema lo establezcan.
 
-### Título SEGUNDO · DE LA GOBERNANZA DE LA MOVILIDAD Y SEGURIDAD VIAL
+### TÍTULO SEGUNDO · DE LA GOBERNANZA DE LA MOVILIDAD Y SEGURIDAD VIAL
 
-#### Capítulo I · DE LAS AUTORIDADES
+#### CAPÍTULO I · DE LAS AUTORIDADES
 
 ###### Artículo 19.
 
 Las autoridades responsables deberán adoptar políticas recomendadas y aceptadas de movilidad y seguridad vial, diseñadas con un enfoque sistémico y ejecutarlas con base en los principios establecidos en esta Ley, así como los que para tal efecto emita el Sistema Nacional, así como a través de los mecanismos de coordinación, información y participación correspondientes, con el objetivo de garantizar el derecho a la movilidad con las condiciones establecidas por el marco legal vigente, implementando las políticas siguientes encaminadas a la movilidad:
 
-I. Garantizar la accesibilidad universal de las personas y asegurar la máxima interconexión entre vialidades, medios de transporte, rutas y destinos, priorizando la movilidad peatonal y no motorizada;
+l. Garantizar la accesibilidad universal de las personas y asegurar la máxima interconexión entre vialidades, medios de transporte, rutas y destinos, priorizando la movilidad peatonal y no motorizada;
 
 II. Fomentar la adecuada distribución del espacio público de vialidades, considerando un diseño universal que permita la máxima armonía entre los diferentes tipos de usuarios;
 
@@ -491,7 +488,7 @@ V. Incrementar la oferta de opciones de servicios con sistemas integrados de tra
 
 VI. Establecer planes y programas para el mejoramiento de la infraestructura vial y de movilidad;
 
-VII. Promover el acceso de mujeres y niñas a espacios públicos y transporte de calidad, seguro y eficiente, incluyendo acciones para eliminar la violencia basada en el género y el acoso sexual;
+VIl. Promover el acceso de mujeres y niñas a espacios públicos y transporte de calidad, seguro y eficiente, incluyendo acciones para eliminar la violencia basada en el género y el acoso sexual;
 
 VIII. Aumentar el número de opciones de servicios y modos de transporte, por medio del fomento de mecanismos para el financiamiento de la operación del transporte público;
 
@@ -505,7 +502,7 @@ XI. Incrementar la infraestructura peatonal y ciclista de calidad para promover 
 
 Son autoridades en materia de movilidad, las siguientes:
 
-I. El Poder Ejecutivo Estatal;
+l. El Poder Ejecutivo Estatal;
 
 II. La Secretaría General de Gobierno a través de la Subsecretaría de Transporte;
 
@@ -513,15 +510,21 @@ III. La Secretaría de Desarrollo Urbano y Medio Ambiente;
 
 IV. La Secretaría de Obras Públicas;
 
-*ADICIONADA, P.O. 3 DE JUNIO DE 2025*
-
 V. La Secretaría de Seguridad Pública;
+
+*Fracción adicionada, P.O. No. 66, del 3 de junio de 2025.*
 
 VI. Los Ayuntamientos;
 
+*Fracción recorrida en su orden natural (antes V), P.O. No. 66, del 3 de junio de 2025.*
+
 VII. Las dependencias u organismos municipales encargados de la movilidad; y
 
+*Fracción recorrida en su orden natural (antes VI), P.O. No. 66, del 3 de junio de 2025.*
+
 VIII. Las demás autoridades que se señalen en esta Ley y en otras disposiciones aplicables.
+
+*Fracción recorrida en su orden natural (antes VII), P.O. No. 66, del 3 de junio de 2025.*
 
 ###### Artículo 21.
 
@@ -539,7 +542,7 @@ Los municipios y la Secretaría de Seguridad Pública del Estado coadyuvarán co
 
 Son atribuciones del Poder Ejecutivo Estatal, que ejercerá de manera directa o a través de la Secretaría, dependencias y demás entidades de la Administración Pública del Estado en materia de movilidad, las siguientes:
 
-I. Regular, coordinar, conducir y vigilar la política de movilidad en el Estado;
+l. Regular, coordinar, conducir y vigilar la política de movilidad en el Estado;
 
 II. Dictar y aplicar, las medidas necesarias para el cumplimiento de la presente Ley y sus reglamentos, cuando así lo requiera el interés público;
 
@@ -551,7 +554,7 @@ V. Implementar, en conjunto con las autoridades facultadas en la materia, polít
 
 VI. Emitir el Programa;
 
-VII. Incluir en el Plan Estatal de Desarrollo, los objetivos, metas, estrategias y acciones en materia de movilidad en el Estado;
+VIl. Incluir en el Plan Estatal de Desarrollo, los objetivos, metas, estrategias y acciones en materia de movilidad en el Estado;
 
 VIII. Proponer las partidas necesarias en el Presupuesto de Egresos del Estado, para el cumplimiento del objeto establecido en la presente Ley;
 
@@ -577,7 +580,7 @@ XVII. Las demás que le confiera esta Ley, sus reglamentos, y demás ordenamient
 
 La Secretaría General de Gobierno, a través de la Subsecretaría de Transporte, tendrá las siguientes atribuciones:
 
-I. Acordar en coordinación con la Secretaría, acciones específicas para la resolución de conflictos con terceros;
+l. Acordar en coordinación con la Secretaría, acciones específicas para la resolución de conflictos con terceros;
 
 II. Promover en coordinación con la Secretaría, el desarrollo y la aplicación de las políticas públicas en materia de movilidad en el Estado;
 
@@ -597,11 +600,11 @@ VIII. Las demás que le confiera esta Ley, sus reglamentos, y demás ordenamient
 
 La Secretaría de Desarrollo Urbano y Medio Ambiente, tendrá las siguientes atribuciones:
 
-I. Incluir en la planeación del desarrollo urbano del Estado y de los municipios, una visión integral que considere, en el desarrollo urbano, a la movilidad como componente fundamental en la planeación de las ciudades;
+l. Incluir en la planeación del desarrollo urbano del Estado y de los municipios, una visión integral que considere, en el desarrollo urbano, a la movilidad como componente fundamental en la planeación de las ciudades;
 
 II. Proponer e impulsar, en coordinación con los municipios del Estado, la elaboración, actualización, implementación y evaluación de planes integrales de movilidad urbana sustentable o de planes especiales de movilidad urbana para los asentamientos humanos de la entidad, bajo el estricto respeto al ámbito de competencia y normatividad municipales;
 
-III. Promover, planear, coordinar y evaluar los programas estatales en materia de movilidad y seguridad vial, conforme a las disposiciones legales vigentes y los acuerdos que emita el Poder Ejecutivo Estatal;
+lII. Promover, planear, coordinar y evaluar los programas estatales en materia de movilidad y seguridad vial, conforme a las disposiciones legales vigentes y los acuerdos que emita el Poder Ejecutivo Estatal;
 
 IV. Elaborar y proponer al Poder Ejecutivo Estatal el Programa, conforme a lo previsto en el presente ordenamiento;
 
@@ -619,7 +622,7 @@ X. Opinar sobre los criterios y lineamientos que permitan dar unidad y congruenc
 
 XI. Promover e impulsar, en coordinación con los municipios del Estado, la elaboración, implementación y evaluación de planes integrales de movilidad urbana sustentable de carácter metropolitano, bajo el estricto respeto al ámbito de competencia y normatividad municipales;
 
-XII. Participar y brindar asesoría técnica a las dependencias y entidades estatales y municipales, relacionadas con la planeación de la movilidad;
+XIl. Participar y brindar asesoría técnica a las dependencias y entidades estatales y municipales, relacionadas con la planeación de la movilidad;
 
 XIII. Desarrollar, en conjunto con las autoridades facultadas en la materia, políticas para el control y operación en los centros de transferencia modal;
 
@@ -683,7 +686,7 @@ XXXVIII. Las demás que le confiera esta Ley, sus reglamentos, y demás ordenami
 
 La Secretaría de Obras Públicas, tendrá las siguientes atribuciones y obligaciones:
 
-I. Aplicar los instrumentos de política de movilidad, de conformidad con las leyes y disposiciones legales aplicables, en el ámbito de su competencia;
+l. Aplicar los instrumentos de política de movilidad, de conformidad con las leyes y disposiciones legales aplicables, en el ámbito de su competencia;
 
 II. Realizar los proyectos, en coordinación con la Secretaría de Desarrollo Urbano y Medio Ambiente para la creación, redistribución, modificación, adecuación y modernización de las vialidades, de acuerdo con las necesidades y las condiciones impuestas por la planeación del Estado y los estudios realizados en la materia, en los que se brindará prioridad a las personas peatonas, personas usuarias de la bicicleta y personas que usan el servicio de transporte público;
 
@@ -697,13 +700,15 @@ VI. Las demás que le confiera esta Ley, sus reglamentos, y demás ordenamientos
 
 ###### Artículo 27 Bis.
 
-*ADICIONADO, P.O. 3 DE JUNIO DE 2025*
-
 La Secretaría de Seguridad Pública, tendrá las siguientes atribuciones:
 
-I. Coordinar con las autoridades de los tres órdenes de gobierno, el desarrollo y la aplicación de las políticas públicas en materia de movilidad del Estado;
+I. Coordinar con las autoridades de los tres órdenes de gobierno, el desarrollo y la aplicación de las políticas
 
-II. A través de la Dirección de Tránsito Estatal, atender lo establecido en el artículo 3 de la presente Ley, en materia de seguridad vial;
+públicas en materia de movilidad del Estado;
+
+II. A través de la Dirección de Tránsito Estatal, atender lo establecido en el artículo 3 de la presente Ley, en
+
+materia de seguridad vial;
 
 III. En coordinación con las autoridades en materia de movilidad, establecer estrategias necesarias para el fortalecimiento de la seguridad vial, dándole seguimiento y evaluación;
 
@@ -725,6 +730,8 @@ XI. Compartir con la Secretaría de Finanzas, la información generada de los mo
 
 XII. Las demás que le confiera esta Ley, sus reglamentos y demás ordenamientos jurídicos aplicables.
 
+*Artículo adicionado, P.O. No. 66, del 3 de junio de 2025.*
+
 ###### Artículo 28.
 
 Los Ayuntamientos, a través de las dependencias u organismos que para el efecto designen, implementarán políticas, programas y acciones para el cumplimiento de la presente Ley y su vinculación con sus planes de desarrollo municipal, planes de desarrollo urbano y todo lo demás que sea competencia concurrente en materia de movilidad con competencia en su territorio municipal, ejerciendo las atribuciones que le confieren la presente Ley, sus reglamentos, acuerdos y demás disposiciones legales aplicables, con respecto a movilidad de personas y bienes.
@@ -733,7 +740,7 @@ Los Ayuntamientos, a través de las dependencias u organismos que para el efecto
 
 Los Ayuntamientos en materia de movilidad, tendrán las siguientes atribuciones:
 
-I. Realizar aquellas relacionadas con el Sistema, que deriven de las funciones y servicios públicos en materia de movilidad, en el ámbito de su competencia;
+l. Realizar aquellas relacionadas con el Sistema, que deriven de las funciones y servicios públicos en materia de movilidad, en el ámbito de su competencia;
 
 II. Opinar respecto a las acciones implementadas por las autoridades en materia de movilidad conforme a esta Ley, que afecten o tengan incidencia en su ámbito territorial;
 
@@ -745,17 +752,17 @@ V. Realizar las tareas relativas a la ingeniería de tránsito y al señalamient
 
 VI. Apoyar y participar en los programas de fomento a la cultura y educación de movilidad que elabore el Estado;
 
-VII. Coordinarse con la Secretaría y con otros municipios del Estado, para dar cumplimiento a las disposiciones de esta Ley;
+VIl. Coordinarse con la Secretaría y con otros municipios del Estado, para dar cumplimiento a las disposiciones de esta Ley;
 
 VIII. Diseñar y ejecutar las vías de comunicación de su competencia con inclusión y accesibilidad de todos los usuarios, sobre todo de aquéllas pertenecientes a los grupos de atención prioritaria;
 
 IX. Considerar la infraestructura y el equipamiento vial de los centros de población, a través de los planes y programas de desarrollo urbano que les corresponda sancionar y aplicar;
 
-*REFORMADA, P.O. 9 DE MARZO DE 2026*
-
 X. Promover en coordinación con la Secretaría, en su competencia territorial, la instalación de los espacios destinados para la ubicación de estacionamiento, ascenso y descenso exclusivo de personas con discapacidad, en lugares preferentes y de fácil acceso a los edificios o espacios públicos, particulares o de gobierno, cuyo uso esté destinado o implique la concurrencia del público en general.
 
 Se procurará que, progresivamente, todas las entradas a lugares y espacios públicos que cuenten con estacionamiento dispongan de cajones ubicados lo más cerca posible a las entradas principales con un acceso fácil y rápido para las personas con discapacidad o con movilidad limitada, los cuales serán identificados con el pictograma que corresponda. Las nuevas construcciones deberán garantizar estas características;
+
+*Fracción reformada P.O. Extraordinario No. 12, del 09 de marzo del 2026*
 
 XI. Solicitar en su caso a la Secretaría asesoría y apoyo para realizar los estudios técnicos y acciones en materia de movilidad, en el ámbito de su competencia;
 
@@ -785,7 +792,7 @@ XXII. Las demás que les confieran la presente Ley, sus reglamentos y cualquier 
 
 Las autoridades de tránsito municipal tendrán las siguientes atribuciones:
 
-I. Orientar, participar y colaborar con la población en general, en materia de prevención tanto de accidentes viales, como de infracciones a las normas de tránsito, bajo el principio de la jerarquía de la movilidad;
+l. Orientar, participar y colaborar con la población en general, en materia de prevención tanto de accidentes viales, como de infracciones a las normas de tránsito, bajo el principio de la jerarquía de la movilidad;
 
 II. Cuidar de la seguridad y respeto a peatones y ciclistas en las vías públicas, dando siempre preferencia a éstos sobre los vehículos motorizados;
 
@@ -813,25 +820,25 @@ III. La promoción de acciones para hacer más eficiente la distribución de bie
 
 Con excepción de lo establecido en la Ley de Transporte del Estado de Tamaulipas, el Estado y sus municipios establecerán en su normativa aplicable, que todas las personas que realicen el trámite para obtener o renovar una licencia o permiso de conducir, deberán acreditar el examen de valoración integral que demuestre su aptitud para ello, así como el examen teórico y práctico de conocimientos y habilidades necesarias, antes de la fecha de expedición o renovación de la licencia o permiso.
 
-Como excepción a lo previsto en el párrafo anterior, las autoridades estatales y municipales deben reconocer y respetar la licencia federal en su formato físico o digital emitida por la Secretaria de Infraestructura Comunicaciones y Transportes a favor del operador del servicio público federal de carga y pasaje.
+Como excepción a lo previsto en el párrafo anterior, las autoridades estatales y municipales deben reconocer y respetar la licencia federal en su formato físico o digital emitida por la Secretaría de Infraestructura Comunicaciones y Transportes a favor del operador del servicio público federal de carga y pasaje.
 
 Para personas con discapacidad, el examen de valoración deberá realizarse en formatos accesibles, para lo cual las autoridades competentes deberán emitir los lineamientos respectivos.
 
 Las autoridades competentes establecerán en sus respectivos reglamentos de tránsito que a las personas que sean sorprendidas manejando bajo el influjo del alcohol o cualquier droga, psicotrópico o estupefaciente, se les retire la licencia o permiso para conducir por un periodo no mayor a un año y por un periodo no menor a seis meses en caso de conductores de transporte público o transporte de carga.
 
-#### Capítulo II · DE LOS ÓRGANOS AUXILIARES
+#### CAPÍTULO II · DE LOS ÓRGANOS AUXILIARES
 
 ###### Artículo 33.
 
 Para la ejecución y vigilancia de la política de movilidad, la Secretaría se auxiliará de los siguientes órganos:
 
-I. Sistema Estatal;
+l. Sistema Estatal;
 
 II. Observatorio; y
 
 III. Las instituciones de educación superior y demás asociaciones u organizaciones especializadas en las materias contenidas en la presente Ley, podrán ser órganos auxiliares de consulta en todo lo relativo a la aplicación de la misma.
 
-##### Sección PRIMERA · DEL SISTEMA ESTATAL DE MOVILIDAD
+##### SECCION PRIMERA · DEL SISTEMA ESTATAL DE MOVILIDAD
 
 ###### Artículo 34.
 
@@ -843,23 +850,31 @@ El Sistema Estatal tendrá un carácter consultivo y honorífico, mediante el cu
 
 El Sistema Estatal estará integrado por las personas titulares de los poderes, entes o representantes de las organizaciones o asociaciones de los sectores social y privado siguientes:
 
-I. Poder Ejecutivo Estatal, que fungirá como Presidente;
+l. Poder Ejecutivo Estatal, que fungirá como Presidente;
 
 II. Secretaría de Desarrollo Urbano y Medio Ambiente, quien fungirá como Secretario Técnico;
 
 III. Secretaría General de Gobierno a través de la Subsecretaría de Transporte;
 
-*ADICIONADA, P.O. 3 DE JUNIO DE 2025*
-
 IV. La Secretaría de Seguridad Pública;
+
+*Fracción adicionada, P.O. No. 66, del 3 de junio de 2025.*
 
 V. Sistema para el Desarrollo Integral de la Familia de Tamaulipas;
 
+*Fracción recorrida en su orden natural (antes IV), P.O. No. 66, del 3 de junio de 2025.*
+
 VI. Instituto de las Mujeres en Tamaulipas;
+
+*Fracción recorrida en su orden natural (antes V), P.O. No. 66, del 3 de junio de 2025.*
 
 VII. Los Municipios a través de sus Ayuntamientos; y
 
+*Fracción recorrida en su orden natural (antes VI), P.O. No. 66, del 3 de junio de 2025.*
+
 VIII. Observatorio Ciudadano de Movilidad.
+
+*Fracción recorrida en su orden natural (antes VII), P.O. No. 66, del 3 de junio de 2025.*
 
 Las personas integrantes del Sistema Estatal, no percibirán retribución, emolumento o compensación alguna por su desempeño.
 
@@ -873,7 +888,7 @@ La organización, funcionamiento, desarrollo de las sesiones del Sistema Estatal
 
 El Sistema Estatal tendrá las siguientes atribuciones:
 
-I. Proponer políticas públicas, acciones y programas prioritarios que, en su caso, ejecute la Secretaría para cumplir con el objeto de esta Ley;
+l. Proponer políticas públicas, acciones y programas prioritarios que, en su caso, ejecute la Secretaría para cumplir con el objeto de esta Ley;
 
 II. Emitir opinión acerca de proyectos prioritarios de movilidad, vialidad y transporte, así como el establecimiento de nuevos sistemas, para la prestación del servicio de transporte público de pasajeros y de carga;
 
@@ -885,7 +900,7 @@ V. Proponer criterios de coordinación para solucionar problemas del transporte 
 
 VI. Sugerir y proponer proyectos, obras y acciones a las dependencias competentes, respecto de las políticas, planes y programas en materia de movilidad y de promoción de la movilidad no motorizada;
 
-VII. Proponer e impulsar la realización de estudios, análisis e investigaciones que sustenten el diagnóstico, la implementación y la evaluación de políticas, planes y programas en materia de movilidad;
+VIl. Proponer e impulsar la realización de estudios, análisis e investigaciones que sustenten el diagnóstico, la implementación y la evaluación de políticas, planes y programas en materia de movilidad;
 
 VIII. Promover mecanismos de consulta con los distintos sectores sociales sobre propuestas y programas de movilidad y, en su caso, recomendar la inclusión a las políticas, los planes y los programas estatales, de las propuestas pertinentes;
 
@@ -897,7 +912,7 @@ XI. Emitir los lineamientos de auditorías e inspecciones de infraestructura y s
 
 XII. Las demás que le asignen el Poder Ejecutivo Estatal, las leyes, reglamentos y demás disposiciones jurídicas aplicables.
 
-##### Sección SEGUNDA · DEL OBSERVATORIO CIUDADANO DE MOVILIDAD
+##### SECCIÓN SEGUNDA · DEL OBSERVATORIO CIUDADANO DE MOVILIDAD
 
 ###### Artículo 38.
 
@@ -939,7 +954,7 @@ El Observatorio será dirigido por una o un Presidente, electo por el Sistema Es
 
 El Observatorio tendrá las siguientes atribuciones:
 
-I. Fungir como órgano de asesoría y consulta de la Secretaría y Sistema, en lo relativo al Programa;
+l. Fungir como órgano de asesoría y consulta de la Secretaría y Sistema, en lo relativo al Programa;
 
 II. Impulsar la participación de todos los sectores interesados en las acciones relacionadas con el objeto de esta Ley;
 
@@ -951,7 +966,7 @@ V. Analizar y opinar sobre los proyectos que someta a su consideración la Secre
 
 VI. Hacer propuestas y formular opiniones a la Secretaría para el mejor ejercicio de las atribuciones en la materia;
 
-VII. Integrar comisiones o comités para la atención de asuntos específicos de su competencia; y
+VIl. Integrar comisiones o comités para la atención de asuntos específicos de su competencia; y
 
 VIII. Las demás que establezca esta Ley, y otros ordenamientos legales.
 
@@ -959,9 +974,9 @@ VIII. Las demás que establezca esta Ley, y otros ordenamientos legales.
 
 Las recomendaciones que emita el Observatorio deberán ir encaminadas a construir una movilidad sustentable y con calidad en el Estado y toda propuesta deberá ser entregada por la Presidencia del Observatorio al Sistema Estatal para su análisis.
 
-### Título TERCERO · DEL SISTEMA INTEGRAL DE MOVILIDAD
+### TÍTULO TERCERO · DEL SISTEMA INTEGRAL DE MOVILIDAD
 
-#### Capítulo I · DISPOSICIONES GENERALES
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 46.
 
@@ -983,7 +998,7 @@ V. El servicio de transporte público, ejecutivo y privado de pasajeros.
 
 Los elementos del Sistema Integral deberán estar sujetos a las siguientes disposiciones:
 
-I. Integrarse a la planeación y ordenamiento del territorio, a través del perfeccionamiento y optimización de la infraestructura para la movilidad y la prestación de los servicios públicos y sociales;
+l. Integrarse a la planeación y ordenamiento del territorio, a través del perfeccionamiento y optimización de la infraestructura para la movilidad y la prestación de los servicios públicos y sociales;
 
 II. Alinear las políticas y las estrategias del uso de suelo y de movilidad, y fomentar la coordinación entre las dependencias y entidades que las lleven a cabo, dado que la movilidad y el desarrollo urbano están relacionados con diversos procesos sociales, económicos, territoriales y ambientales;
 
@@ -995,11 +1010,11 @@ V. Asegurar la planificación, operación, coordinación y gestión del Sistema,
 
 VI. Mejorar las capacidades de gobernanza para la mayor cooperación y coordinación entre las instituciones competentes en movilidad, para la formulación conjunta de políticas públicas en esta materia;
 
-VII. Procurar que contengan y promuevan un enfoque sustentable, inclusivo y participativo, éste último caracterizado porque el proceso de elaboración, implementación y seguimiento de estos instrumentos de planeación incluya el necesario involucramiento activo de la sociedad;
+VIl. Procurar que contengan y promuevan un enfoque sustentable, inclusivo y participativo, éste último caracterizado porque el proceso de elaboración, implementación y seguimiento de estos instrumentos de planeación incluya el necesario involucramiento activo de la sociedad;
 
 VIII. Considerar la relación directa con el desarrollo social, económico, urbano y turístico;
 
-IX. Crear Infraestructura segura y accesible, que respondan (sic) a los usos de suelo, las necesidades de movilización, conectividad y su relación con el espacio público;
+IX. Crear Infraestructura segura y accesible, que respondan a los usos de suelo, las necesidades de movilización, conectividad y su relación con el espacio público;
 
 X. Facilitar el diseño y operación de servicios de transporte público con enfoque de intermodalidad;
 
@@ -1015,7 +1030,7 @@ XV. Institucionalizar el seguimiento y medición de los resultados con una parti
 
 XVI. Establecer objetivos cuantificables y derivados de los objetivos a largo plazo, los cuales deben estar alineados al Plan Estatal de Desarrollo, con una visión de la ciudad y del transporte, lo que incluye una estrategia de desarrollo sustentable general.
 
-#### Capítulo II · DE LOS ELEMENTOS DEL SISTEMA INTEGRAL DE MOVILIDAD
+#### CAPÍTULO II · DE LOS ELEMENTOS DEL SISTEMA INTEGRAL DE MOVILIDAD
 
 ###### Artículo 48.
 
@@ -1069,7 +1084,7 @@ V. Servicio de transporte público de pasajeros: Es la prestación del servicio 
 
 El Sistema Integral será competencia de la Secretaría y en lo concurrente con las demás áreas de la Administración Pública Estatal y municipal, con especial énfasis serán los sistemas integrados de transporte y los corredores de transporte masivo.
 
-#### Capítulo III · DE LA INFRAESTRUCTURA VIAL
+#### CAPITULO III · DE LA INFRAESTRUCTURA VIAL
 
 ###### Artículo 50.
 
@@ -1091,7 +1106,7 @@ f) Ninguna intersección, independientemente de la naturaleza de la vía, podrá
 
 Para el uso de la infraestructura vial, deberá observarse que:
 
-I. Las disposiciones de circulación se someterán a la jerarquía establecida en el artículo 13 de esta Ley;
+l. Las disposiciones de circulación se someterán a la jerarquía establecida en el artículo 13 de esta Ley;
 
 II. Las limitaciones y restricciones, se establecerán para el tránsito de los usuarios de las vías públicas, con objeto de mejorar la vialidad, preservar el ambiente y salvaguardar la seguridad de las personas y el orden público;
 
@@ -1107,7 +1122,7 @@ VI. Uso obligatorio de casco para personas conductoras y pasajeros de motociclet
 
 Corresponde al Estado regular y administrar la infraestructura vial, en términos de su competencia. Se requerirá de concesión o permiso para que los particulares adquieran derechos, a fin de:
 
-I. Construir y administrar vías públicas de comunicación local; y
+l. Construir y administrar vías públicas de comunicación local; y
 
 II. Establecer y explotar servicios auxiliares a las vías públicas.
 
@@ -1115,7 +1130,7 @@ II. Establecer y explotar servicios auxiliares a las vías públicas.
 
 El Estado tendrá siempre la facultad de establecer o explotar por sí mismo, o mediante convenios con la Federación y los Municipios, la infraestructura vial objeto de esta Ley. Los convenios que se celebren con esta finalidad, deberán especificar la competencia, derechos y obligaciones que el Estado o la Federación se reserven o asuman, en cuanto a:
 
-I. La construcción, conservación y explotación de las vías;
+l. La construcción, conservación y explotación de las vías;
 
 II. La inspección y vigilancia;
 
@@ -1135,7 +1150,7 @@ Para establecer y explotar servicios auxiliares a la infraestructura vial se obs
 
 Las autoridades competentes del diseño de la red vial, urbana y carretera deberán considerar la vocación de la vía como un espacio público que responde a una doble función de movilidad y de habitabilidad:
 
-I. Movilidad se enfoca en el tránsito de personas y vehículos; y
+l. Movilidad se enfoca en el tránsito de personas y vehículos; y
 
 II. Habitabilidad se enfoca en la recreación, consumo, socialización, disfrute, confort y acceso a los medios que permiten el ejercicio de los derechos sociales.
 
@@ -1145,7 +1160,7 @@ La conducción de las autoridades competentes sobre las vías debe fortalecer am
 
 Además de los principios establecidos en la presente Ley, se deberán de incorporar los siguientes criterios en el diseño y operación de la infraestructura vial, urbana y carretera, para garantizar una movilidad segura, eficiente y de calidad:
 
-I. Diseño universal. La construcción de infraestructura vial deberá considerar espacios de calidad, accesibles y seguros que permitan la inclusión de todas las personas sin discriminación alguna, con especial énfasis en la jerarquía de la movilidad estipulada en esta Ley y el uso equitativo del espacio público. En las vías urbanas se considerará el criterio de calle completa y las adicionales medidas que se estimen necesarias. Se procurará evitar la construcción de pasos elevados o subterráneos cuando haya la posibilidad de adecuar el diseño para hacer el cruce peatonal a nivel de banqueta, así como el destinado a movilidad no motorizada y de tracción humana, y las demás necesarias para garantizar una movilidad incluyente;
+l. Diseño universal. La construcción de infraestructura vial deberá considerar espacios de calidad, accesibles y seguros que permitan la inclusión de todas las personas sin discriminación alguna, con especial énfasis en la jerarquía de la movilidad estipulada en esta Ley y el uso equitativo del espacio público. En las vías urbanas se considerará el criterio de calle completa y las adicionales medidas que se estimen necesarias. Se procurará evitar la construcción de pasos elevados o subterráneos cuando haya la posibilidad de adecuar el diseño para hacer el cruce peatonal a nivel de banqueta, así como el destinado a movilidad no motorizada y de tracción humana, y las demás necesarias para garantizar una movilidad incluyente;
 
 Las condiciones mínimas de infraestructura se ordenan de la siguiente manera:
 
@@ -1167,7 +1182,7 @@ V. Intersecciones seguras. Las intersecciones deberán estar diseñadas para gar
 
 VI. Pacificación del tránsito. Los diseños en infraestructura vial, sentidos y operación vial, deberán priorizar la reducción de flujos y velocidades vehiculares, para dar lugar al transporte público y a la movilidad activa y no motorizada y de tracción humana, a fin de lograr una sana convivencia en las vías. El diseño geométrico, de secciones de carriles, pavimentos y señales deberá considerar una velocidad de diseño de 30 km/h máxima para calles secundarias y terciarias, para lo cual se podrán ampliar las banquetas, reducir secciones de carriles, utilizar mobiliario, pavimentos especiales, desviar el eje de la trayectoria e instalar dispositivos de reducción de velocidad;
 
-VII. Velocidades seguras. Las vías deben contar, por diseño, con las características, señales y elementos necesarios para que sus velocidades de operación sean compatibles con el diseño y las personas usuarias de la vía que en ella convivan;
+VIl. Velocidades seguras. Las vías deben contar, por diseño, con las características, señales y elementos necesarios para que sus velocidades de operación sean compatibles con el diseño y las personas usuarias de la vía que en ella convivan;
 
 VIII. Legibilidad y autoexplicabilidad. Es la cualidad de un entorno vial que provoca un comportamiento seguro de las personas usuarias simplemente por su diseño y su facilidad de entendimiento y uso. El diseño y la configuración de una calle o carretera autoexplicable cumple las expectativas de las personas usuarias, anticipa adecuadamente las situaciones y genera conductas seguras; Las vías autoexplicables integran sus elementos de manera coherente y entendible como señales, marcas, dispositivos, geometría, superficies, iluminación y gestión de la velocidad, para evitar siniestros de tránsito y generar accesibilidad para las personas con discapacidad;
 
@@ -1187,7 +1202,7 @@ XIV. Tratamiento de condiciones climáticas. El proyecto debe incorporar un dise
 
 La infraestructura vial urbana, rural y carretera se compone de los siguientes elementos:
 
-I. Elementos inherentes: banquetas y espacios de circulación peatonal, así como los carriles de circulación vehicular y estacionamiento; y
+l. Elementos inherentes: banquetas y espacios de circulación peatonal, así como los carriles de circulación vehicular y estacionamiento; y
 
 II. Elementos incorporados: Infraestructura tecnológica eléctrica, mobiliario, áreas verdes y señalización.
 
@@ -1225,7 +1240,7 @@ El Sistema deberá emitir los lineamientos.
 
 A fin de garantizar la vocación de las vías, todos los proyectos de infraestructura vial urbana deberán considerar lo siguiente:
 
-I. El establecimiento de espacios para personas peatonas y vehículos no motorizados, de calidad, cómodos, accesibles y seguros; y
+l. El establecimiento de espacios para personas peatonas y vehículos no motorizados, de calidad, cómodos, accesibles y seguros; y
 
 II. Criterios que garanticen dimensiones, conexiones y espacios suficientes para el disfrute de la vía.
 
@@ -1237,13 +1252,13 @@ Los estándares de diseño vial y dispositivos de control del tránsito se estab
 
 La Secretaría establecerá las estrategias, planes y programas de infraestructura vial que, reconociendo la posibilidad del error humano y la interseccionalidad de las personas usuarias de la vía, se encaminen a evitar muertes, lesiones, incluidas en las que se adquiere alguna discapacidad, a través del mejoramiento de la infraestructura vial.
 
-#### Capítulo IV · DE LA INFRAESTRUCTURA PARA LA MOVILIDAD
+#### CAPÍTULO IV · DE LA INFRAESTRUCTURA PARA LA MOVILIDAD
 
 ###### Artículo 63.
 
 Para el uso de la infraestructura para la movilidad deberá observarse que:
 
-I. Las disposiciones de circulación y prioridad se someterán a la jerarquía establecida en el artículo 13 de esta Ley; y
+l. Las disposiciones de circulación y prioridad se someterán a la jerarquía establecida en el artículo 13 de esta Ley; y
 
 II. La forma de acceso a los componentes de la infraestructura de movilidad será definida en el acto jurídico administrativo que definirá los términos y condiciones de los mismos.
 
@@ -1251,7 +1266,7 @@ II. La forma de acceso a los componentes de la infraestructura de movilidad ser�
 
 El Estado tendrá siempre la facultad de establecer o explotar por sí mismo, o mediante convenios con la Federación y los Municipios, la infraestructura para la movilidad objeto de esta Ley; los convenios que se celebren con esta finalidad, deberán especificar la competencia, derechos y obligaciones que el Estado o la Federación se reserven o asuman, en cuanto a:
 
-I. La construcción de infraestructura para la movilidad;
+l. La construcción de infraestructura para la movilidad;
 
 II. El otorgamiento, revocación, modificación o caducidad de concesiones y permisos; y
 
@@ -1265,7 +1280,7 @@ Las concesiones para construir y administrar infraestructura para la movilidad, 
 
 Las autoridades de los tres órdenes de gobierno deberán considerar la implementación de auditorías e inspecciones conforme a la normatividad aplicable, como parte de instrumentos preventivos, correctivos y evaluativos que analicen la operación de la infraestructura de movilidad e identifiquen las medidas necesarias que se deben emprender para que se cumplan los principios y criterios establecidos en la presente Ley.
 
-#### Capítulo V · DE LOS INSTRUMENTOS DE PLANEACIÓN DE LA MOVILIDAD
+#### CAPÍTULO V · DE LOS INSTRUMENTOS DE PLANEACIÓN DE LA MOVILIDAD
 
 ###### Artículo 67.
 
@@ -1277,7 +1292,7 @@ La planeación deberá fijar objetivos, metas, estrategias y prioridades, así c
 
 La planeación de la movilidad en el Estado, observará los siguientes criterios:
 
-I. Procurar la integración física, de imagen, operativa, tarifaría, informativa, de modo de pago para garantizar que los horarios, transferencias modales, frecuencias de paso y condiciones en las que se proporciona el servicio de transporte público colectivo, sean de calidad para los usuarios que buscan la conexión de rutas urbanas y metropolitanas;
+l. Procurar la integración física, de imagen, operativa, tarifaría, informativa, de modo de pago para garantizar que los horarios, transferencias modales, frecuencias de paso y condiciones en las que se proporciona el servicio de transporte público colectivo, sean de calidad para los usuarios que buscan la conexión de rutas urbanas y metropolitanas;
 
 II. Adoptar medidas para garantizar la protección de la vida y de la integridad física especialmente de las personas con discapacidad y/o movilidad limitada;
 
@@ -1289,7 +1304,7 @@ V. Promover la participación ciudadana en la toma de decisiones que incidan en 
 
 VI. Garantizar que la movilidad fomente el desarrollo urbano sustentable y la funcionalidad de la vía pública, en observancia a las disposiciones relativas al uso del suelo y a la imagen urbana con relación a la oferta de transporte público, a través de medidas coordinadas con la Secretaria de Desarrollo Urbano y Medio Ambiente, la Secretaría General de Gobierno a través de la Subsecretaría de Transporte y los municipios, que desincentiven el desarrollo de proyectos inmobiliarios en lugares que no estén dotados de transporte público de calidad;
 
-VII. Impulsar programas y proyectos que coadyuven a garantizar la movilidad en el Estado;
+VIl. Impulsar programas y proyectos que coadyuven a garantizar la movilidad en el Estado;
 
 VIII. Priorizar la planeación de los sistemas de transporte público y de la movilidad no motorizada;
 
@@ -1317,7 +1332,7 @@ Todos los instrumentos de planeación deberán considerar estrategias bajas en c
 
 La planeación de la movilidad se ejecutará a través de los siguientes instrumentos:
 
-I. Programa;
+l. Programa;
 
 II. Planes Integrales de Movilidad Urbana Sustentable; y
 
@@ -1331,7 +1346,7 @@ El Programa es el instrumento de planeación por medio del cual, el Poder Ejecut
 
 Para la elaboración del Programa, de manera enunciativa más no limitativa, la Secretaría con la participación de la Secretaría General de Gobierno a través de la Subsecretaría de Transporte Público deberá tomar en consideración los elementos siguientes:
 
-I. El reconocimiento del derecho a la movilidad conforme a los principios establecidos en esta Ley;
+l. El reconocimiento del derecho a la movilidad conforme a los principios establecidos en esta Ley;
 
 II. La compatibilización del desarrollo socioeconómico con el reordenamiento urbano, es decir, debe ser un Programa cuyo eje sea la movilidad sustentable y bajo la premisa de preservación y mejoramiento del ambiente y los recursos naturales;
 
@@ -1343,7 +1358,7 @@ V. El equilibrio sustentable entre el desarrollo económico, la equidad social y
 
 VI. Los objetivos cuantificables y derivados, mismos que deberán incluir las obras, proyectos, acciones y políticas públicas estatales que habrán de implementarse, así como la calendarización y las asignaciones presupuestales para su cumplimiento;
 
-VII. La integración del Programa al Plan Estatal de Desarrollo y, en general, de cualquier programa o política en materia de movilidad, desarrollo urbano, seguridad, desarrollo económico, obras e infraestructura;
+VIl. La integración del Programa al Plan Estatal de Desarrollo y, en general, de cualquier programa o política en materia de movilidad, desarrollo urbano, seguridad, desarrollo económico, obras e infraestructura;
 
 VIII. El establecimiento de las bases de coordinación entre las autoridades en materia de movilidad y los municipios y, en general de las dependencias y entidades de la Administración Pública Estatal, para procurar el ejercicio del derecho a la movilidad en el Estado;
 
@@ -1361,7 +1376,7 @@ XIII. La evaluación del desempeño de las autoridades en materia de movilidad, 
 
 El contenido mínimo del Programa es el siguiente:
 
-I. El diagnóstico;
+l. El diagnóstico;
 
 II. Las líneas estratégicas, objetivos y metas específicas e indicadores de desempeño en función de las prioridades establecidas en el Plan Estatal de Desarrollo;
 
@@ -1385,7 +1400,7 @@ V. Las responsabilidades que rigen el desempeño de su ejecución;
 
 VI. Las acciones de coordinación con dependencias federales, entidades federativas y municipios;
 
-VII. La cartera de proyectos estratégicos; y
+VIl. La cartera de proyectos estratégicos; y
 
 VIII. Los mecanismos específicos para la evaluación, actualización y, en su caso, corrección del Programa.
 
@@ -1405,7 +1420,7 @@ Los programas regionales, metropolitanos, sectoriales o especiales tendrán como
 
 De manera anual, en la fecha y conforme al procedimiento establecido, las autoridades en materia de movilidad deberán presentar un informe que contenga los elementos siguientes:
 
-I. El cumplimiento de los objetivos y metas establecidos en el Programa, conforme a las atribuciones que a cada una corresponde;
+l. El cumplimiento de los objetivos y metas establecidos en el Programa, conforme a las atribuciones que a cada una corresponde;
 
 II. La revisión, sugerencias u observaciones al Programa derivado de su actividad durante el periodo en el cual estuvo vigente, para su inclusión en las actualizaciones o nuevas emisiones del mismo, en coordinación con la Secretaría;
 
@@ -1423,7 +1438,7 @@ Los Planes Integrales de Movilidad Urbana Sustentable podrán ser presentados y 
 
 Los Planes Integrales de Movilidad Urbana Sustentable, de acuerdo al tipo y tamaño de población que habitan en el asentamiento humano podrán ser de tres tipos:
 
-I. Plan Integral de Movilidad Urbana Sustentable para centros de población mayor a 100,000 habitantes;
+l. Plan Integral de Movilidad Urbana Sustentable para centros de población mayor a 100,000 habitantes;
 
 II. Plan Integral de Movilidad Urbana Sustentable para centros de población menores a 100,000 habitantes; y
 
@@ -1433,7 +1448,7 @@ III. Plan Integral de Movilidad Urbana Sustentable Metropolitano para zonas metr
 
 Los Programas Especiales de Movilidad Urbana Sustentable son aquellos que por las características particulares del contexto territorial ameriten un tratamiento específico. De manera enunciativa más no limitativa, estos pueden ser:
 
-I. Movilidad no motorizada y accesibilidad universal;
+l. Movilidad no motorizada y accesibilidad universal;
 
 II. Transporte de carga;
 
@@ -1461,7 +1476,7 @@ En el caso de que la zona metropolitana, delimitada formalmente, sea de carácte
 
 Los convenios de coordinación metropolitanos celebrados por los tres órdenes de gobierno, podrán establecer las autoridades que serán las encargadas de la planeación, diseño, ejecución, operación, monitoreo y evaluación de la política de movilidad y seguridad vial a nivel metropolitano prevista en esta Ley y demás disposiciones jurídicas aplicables.
 
-#### Capítulo VI · DE LOS INSTRUMENTOS EN MATERIA DE MOVILIDAD Y SEGURIDAD VIAL EN LA GESTIÓN DE LA DEMANDA
+#### CAPÍTULO VI · DE LOS INSTRUMENTOS EN MATERIA DE MOVILIDAD Y SEGURIDAD VIAL EN LA GESTIÓN DE LA DEMANDA
 
 ###### Artículo 85.
 
@@ -1477,15 +1492,15 @@ Se podrán implementar sistemas de control vial y regulación del tránsito, usa
 
 Lo establecido en la presente disposición se realizará sin perjuicio de la productividad, competitividad y el mantenimiento de la regularidad de la vida cotidiana de los centros de población de conformidad con lo dispuesto en esta Ley.
 
-#### Capítulo VII · DEL SERVICIO DE TRANSPORTE DE PASAJEROS
+#### CAPÍTULO VII · DEL SERVICIO DE TRANSPORTE DE PASAJEROS
 
 ###### Artículo 87.
 
 Además de lo estipulado en esta Ley respecto al servicio de transporte de pasajeros, se deberá observar lo establecido como servicio público, ejecutivo y privado de transporte en la Ley de Transporte del Estado de Tamaulipas.
 
-### Título CUARTO · DE LA CONGRUENCIA CON EL DESARROLLO URBANO, LA EVALUACIÓN DEL IMPACTO EN LA MOVILIDAD, PRESUPUESTO Y FINANCIAMIENTO DE LA MOVILIDAD
+### TÍTULO CUARTO · DE LA CONGRUENCIA CON EL DESARROLLO URBANO, LA EVALUACIÓN DEL IMPACTO EN LA MOVILIDAD, PRESUPUESTO Y FINANCIAMIENTO DE LA MOVILIDAD
 
-#### Capítulo I · DE LA CONGRUENCIA CON EL DESARROLLO URBANO
+#### CAPÍTULO I · DE LA CONGRUENCIA CON EL DESARROLLO URBANO
 
 ###### Artículo 88.
 
@@ -1503,7 +1518,7 @@ Para asegurar la transición hacia una movilidad urbana sustentable y el desarro
 
 Así mismo, se deberá de incluir estacionamientos para bicicletas en todo tipo de edificaciones para promover su uso y consolidación, para ello se establecerán las cantidades máximas de unidades por tipo de edificación.
 
-#### Capítulo II · DE LA EVALUACIÓN DEL IMPACTO DE LA MOVILIDAD
+#### CAPÍTULO II · DE LA EVALUACIÓN DEL IMPACTO DE LA MOVILIDAD
 
 ###### Artículo 91.
 
@@ -1511,7 +1526,7 @@ La Secretaría deberá llevar a cabo la evaluación técnica del estudio de impa
 
 La evaluación técnica del estudio de impacto de movilidad se regulará de conformidad con lo dispuesto en la presente Ley, sus reglamentos y demás legislación correspondiente, el cual deberá establecer como mínimo, lo siguiente:
 
-I. La influencia o alteración en los desplazamientos de personas dentro del Estado, derivados de cualquier proyecto, obra o actividad que realicen en relación al Sistema Integral;
+l. La influencia o alteración en los desplazamientos de personas dentro del Estado, derivados de cualquier proyecto, obra o actividad que realicen en relación al Sistema Integral;
 
 II. La influencia o alteración en los desplazamientos de bienes dentro del Estado, derivados de cualquier proyecto, obra o actividad que realicen en relación al Sistema Integral; y
 
@@ -1533,7 +1548,7 @@ V. Fraccionamientos habitacionales horizontales y verticales;
 
 VI. Edificaciones de usos mixtos de cualquier densidad;
 
-VII. Edificaciones comerciales o de oficinas cuya superficie de construcción sea superior o igual a 500 m2;
+VIl. Edificaciones comerciales o de oficinas cuya superficie de construcción sea superior o igual a 500 m2;
 
 VIII. Equipamientos de carácter regional o metropolitano;
 
@@ -1545,7 +1560,7 @@ X. Estacionamientos públicos, horizontales o verticales.
 
 La Secretaría podrá certificar e integrar un padrón de profesionistas especialistas en la elaboración de estudios de impacto de movilidad, quienes deberán demostrar conocimiento en movilidad y desarrollo urbano, así como cumplir con las formalidades y contribuciones que se establezcan para tal efecto.
 
-#### Capítulo III · DEL PRESUPUESTO Y FINANCIAMIENTO DE LA MOVILIDAD
+#### CAPÍTULO III · DEL PRESUPUESTO Y FINANCIAMIENTO DE LA MOVILIDAD
 
 ###### Artículo 94.
 
@@ -1553,23 +1568,23 @@ El Fondo de Consolidación de la Movilidad Urbana tendrá como objetivo gestiona
 
 Los recursos del Fondo de Consolidación de la Movilidad Urbana estarán integrados por:
 
-I. Recursos otorgados por instituciones internacionales, organizaciones no gubernamentales y demás asociaciones cuyo objetivo puedan ser la promoción de la movilidad, la reducción de emisiones de contaminantes y cualquier otro ligado a la movilidad;
+l. Recursos otorgados por instituciones internacionales, organizaciones no gubernamentales y demás asociaciones cuyo objetivo puedan ser la promoción de la movilidad, la reducción de emisiones de contaminantes y cualquier otro ligado a la movilidad;
 
 II. Recursos que no sean de la Administración Pública Estatal o Municipal; y
 
 III. Los demás que adquiera con motivo del cumplimiento de su objeto.
 
-### Título QUINTO · DE LAS BASES DE DATOS SOBRE MOVILIDAD Y SEGURIDAD VIAL
+### TÍTULO QUINTO · DE LAS BASES DE DATOS SOBRE MOVILIDAD Y SEGURIDAD VIAL
 
-#### Capítulo ÚNICO · Capítulo ÚNICO
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 95.
 
 Las distintas dependencias y entidades de la administración pública estatal, con fines estadísticos, deberán compartir a la Secretaría la información pertinente para que por medio de esta se atienda lo dispuesto en el artículo 29 de la Ley General de Movilidad y Seguridad Vial.
 
-### Título SEXTO · DE LA CULTURA, EDUCACIÓN DE LA MOVILIDAD Y PARTICIPACIÓN CIUDADANA
+### TÍTULO SEXTO · DE LA CULTURA, EDUCACIÓN DE LA MOVILIDAD Y PARTICIPACIÓN CIUDADANA
 
-#### Capítulo ÚNICO · DISPOSICIONES GENERALES
+#### CAPÍTULO ÚNICO · DISPOSICIONES GENERALES
 
 ###### Artículo 96.
 
@@ -1583,9 +1598,9 @@ La Secretaría podrá en coordinación con otras instituciones, dependencias y e
 
 ###### Artículo 98.
 
-*REFORMADO, P.O. 30 DE MARZO DE 2026*
-
 La Secretaría promoverá, programará e implementará las políticas públicas que fomenten el uso de la movilidad no motorizada y transporte público entre el personal de la Administración Pública Estatal, las dependencias municipales y la ciudadanía, así como programas de movilidad empresarial, que a través de acciones tengan como fin el uso de manera cotidiana de transportes eficientes y sustentables; que ayuden a disminuir las emisiones contaminantes, los riesgos a la salud y al medio ambiente a causa de la contaminación auditiva generada por el uso de vehículos automotores, especialmente aquellos a los que les realizan modificaciones a su sistema de escape, la congestión vial y mejorar la calidad de los viajes, privilegiando los modos no motorizados de transporte.
+
+*Artículo reformado, P.O. Extraordinario No.15, del 30 de marzo del 2026.*
 
 ###### Artículo 99.
 
@@ -1601,7 +1616,7 @@ Todos los programas de educación para la movilidad que se impartan en el Estado
 
 La Secretaría será la encargada de diseñar:
 
-I. Programas de educación vial especializada para cada modo de transporte usado en la vialidad, privilegiando y promoviendo el uso de medios no motorizados;
+l. Programas de educación vial especializada para cada modo de transporte usado en la vialidad, privilegiando y promoviendo el uso de medios no motorizados;
 
 II. Programas de educación vial para las personas que conduzcan vehículos motorizados, considerando las particularidades de operación, seguridad y reglamentos que aplican para cada vehículo; y
 
@@ -1633,7 +1648,7 @@ V. Las organizaciones civiles;
 
 VI. Las personas de Sectores Vulnerables;
 
-VII. Las personas que han sido víctimas de algún percance vial; y
+VIl. Las personas que han sido víctimas de algún percance vial; y
 
 VIII. Los organismos públicos y descentralizados, como corporaciones de policía incluyendo a los oficiales de Tránsito.
 
@@ -1647,7 +1662,7 @@ La Secretaría podrá en todo momento establecer programas de sensibilización e
 
 Las políticas, programas, campañas y acciones de sensibilización sobre movilidad y seguridad vial que se apliquen por parte de la Secretaría y del Poder Ejecutivo deberán observar los siguientes criterios:
 
-I. Mensajes sustentados en evidencia científica y territorial;
+l. Mensajes sustentados en evidencia científica y territorial;
 
 II. Explicación de las causas y consecuencias en materia de movilidad y seguridad vial;
 
@@ -1657,7 +1672,7 @@ IV. Respeto entre las personas usuarias de la vía y hacia las autoridades compe
 
 V. Importancia de la incorporación de la perspectiva de género, así como del trato digno y no discriminación hacia grupos en situación de vulnerabilidad.
 
-### Título SÉPTIMO · DE LA ATENCIÓN MÉDICA PREHOSPITALARIA
+### TÍTULO SÉPTIMO · DE LA ATENCIÓN MÉDICA PREHOSPITALARIA
 
 ###### Artículo 107.
 
@@ -1665,9 +1680,9 @@ Las autoridades responsables de la atención médica prehospitalaria deberán re
 
 La información y registros generados en relación con la atención médica prehospitalaria estarán disponibles en el Sistema de Información Territorial y Urbano garantizando la protección de la información que corresponda, en términos de lo establecido en las Leyes Federal y General de Transparencia y Acceso a la Información Pública y General de Protección de Datos Personales en Posesión de Sujetos Obligados, así como demás normatividad aplicable.
 
-### Título OCTAVO · DE LA INSPECCIÓN, VIGILANCIA, INFRACCIONES, SANCIONES, RECURSO DE REVISIÓN Y DENUNCIA CIUDADANA
+### TÍTULO OCTAVO · DE LA INSPECCIÓN, VIGILANCIA, INFRACCIONES, SANCIONES, RECURSO DE REVISIÓN Y DENUNCIA CIUDADANA
 
-#### Capítulo I · DE LA INSPECCIÓN Y VIGILANCIA
+#### CAPÍTULO I · DE LA INSPECCIÓN Y VIGILANCIA
 
 ###### Artículo 108.
 
@@ -1689,7 +1704,7 @@ Las infracciones y sanciones en materia de movilidad relacionadas con el tránsi
 
 Al centro de capacitación de la movilidad que no cumpla con lo establecido en esta ley, la Secretaría apercibirá para que se realice el cumplimiento, conforme al contrato o convenio celebrado con el mismo conforme al Reglamento aplicable.
 
-#### Capítulo II · DEL RECURSO DE REVISIÓN
+#### CAPÍTULO II · DEL RECURSO DE REVISIÓN
 
 ###### Artículo 113.
 
@@ -1697,7 +1712,7 @@ Las personas interesadas afectadas por los actos y resoluciones de las autoridad
 
 En todo lo relacionado con la tramitación y sustanciación del Recurso de Revisión que se menciona en el párrafo anterior, se estará a lo previsto en el Título IV de la Ley de Procedimiento Administrativo para el Estado de Tamaulipas.
 
-#### Capítulo III · DE LA DENUNCIA CIUDADANA
+#### CAPÍTULO III · DE LA DENUNCIA CIUDADANA
 
 ###### Artículo 114.
 
@@ -1705,31 +1720,19 @@ Se implementará un área de información y quejas en la que se establecerán pr
 
 ## TRANSITORIOS
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto será publicado Periódico Oficial del Estado y entrará en vigor el día primero de enero del año dos mil veinticuatro.
 
-El presente Decreto será publicado (sic) Periódico Oficial del Estado y entrará en vigor el día primero de enero del año dos mil veinticuatro.
-
-**Artículo SEGUNDO.**
-
-Para la adecuada implementación de la Ley de Movilidad del Estado de Tamaulipas que se expide mediante el presente Decreto, las Secretarías: General de Gobierno, de Finanzas, de Administración, de Desarrollo Urbano y Medio Ambiente, Contraloría, así como los Ayuntamientos deberán considerar las previsiones de recursos humanos, materiales y financieros a que haya lugar.
+ARTÍCULO SEGUNDO. Para la adecuada implementación de la Ley de Movilidad del Estado de Tamaulipas que se expide mediante el presente Decreto, las Secretarías: General de Gobierno, de Finanzas, de Administración, de Desarrollo Urbano y Medio Ambiente, Contraloría, así como los Ayuntamientos deberán considerar las previsiones de recursos humanos, materiales y financieros a que haya lugar.
 
 La implementación de la Ley de Movilidad del Estado de Tamaulipas que se expide mediante el presente Decreto, se realizará conforme al presupuesto asignado en cada ejercicio fiscal.
 
-**Artículo TERCERO.**
+ARTÍCULO TERCERO. El Gobierno del Estado y los Ayuntamientos deberán efectuar, en el ámbito de sus respectivas competencias, los ajustes correspondientes en sus reglamentos, bandos y demás normas administrativas, en un plazo que no exceda 90 días a partir de la entrada en vigor de la presente Ley.
 
-El Gobierno del Estado y los Ayuntamientos deberán efectuar, en el ámbito de sus respectivas competencias, los ajustes correspondientes en sus reglamentos, bandos y demás normas administrativas, en un plazo que no exceda 90 días a partir de la entrada en vigor de la presente Ley.
+ARTÍCULO CUARTO. La Secretaría, en un plazo no mayor a 180 días contados a partir de la entrada en vigor de la Presente Ley, deberá publicar el Programa.
 
-**Artículo CUARTO.**
+ARTÍCULO QUINTO. En un plazo no mayor a 60 días contados a partir de la entrada en vigor de la Presente Ley deberá de instalarse el Sistema Estatal.
 
-La Secretaría, en un plazo no mayor a 180 días contados a partir de la entrada en vigor de la Presente Ley, deberá publicar el Programa.
-
-**Artículo QUINTO.**
-
-En un plazo no mayor a 60 días contados a partir de la entrada en vigor de la Presente Ley deberá de instalarse el Sistema Estatal.
-
-**Artículo SEXTO.**
-
-Se derogan aquellas disposiciones que se opongan al presente Decreto.
+ARTÍCULO SEXTO. Se derogan aquellas disposiciones que se opongan al presente Decreto.
 
 SALÓN DE SESIONES DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE TAMAULIPAS.- Cd. Victoria, Tam., a 28 de marzo del año 2023.- DIPUTADO PRESIDENTE.- ISIDRO JESÚS VARGAS FERNÁNDEZ.- Rúbrica.- DIPUTADA SECRETARIA.- LETICIA VARGAS ÁLVAREZ.- Rúbrica.- DIPUTADO SECRETARIO.- GUSTAVO ADOLFO CÁRDENAS GUTIÉRREZ.- Rúbrica.”
 
@@ -1739,39 +1742,53 @@ Dado en la residencia del Poder Ejecutivo, en Victoria, Capital del Estado de Ta
 
 ATENTAMENTE.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE TAMAULIPAS.- AMÉRICO VILLARREAL ANAYA.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.- HÉCTOR JOEL VILLEGAS GONZÁLEZ.- Rúbrica.
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
-P.O. 3 DE JUNIO DE 2025.
+1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. 66-329, DEL 20 DE MAYO DE 2025 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 66, DEL 20 DE JUNIO DE 2025.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 66-329 MEDIANTE EL CUAL SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE MOVILIDAD DEL ESTADO DE TAMAULIPAS”.]*
+ARTÍCULO ÚNICO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-**Artículo PRIMERO.**
+ARTÍCULO SEGUNDO. La Secretaría de Seguridad Pública del Estado de Tamaulipas, contará con 180 días naturales contados a partir de la publicación del presente decreto en el Periódico Oficial del Estado para emitir normas, manuales y lineamientos técnicos para el mejoramiento de la seguridad vial.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO TERCERO. La Secretaría de Seguridad Pública del Estado de Tamaulipas, contará con 120 días naturales contados a partir de la publicación del presente decreto en el Periódico Oficial del Estado, para diseñar y desarrollar los planes y programas en materia de seguridad vial.
 
-**Artículo SEGUNDO.**
+2\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. 66-995, DEL 25 DE FEBRERO DE 2026 Y PUBLICADO EN EL PERIÓDICO OFICIAL EXTRAORDINARIO No. 12, DEL 09 DE MARZO DE 2026.
 
-La Secretaría de Seguridad Pública del Estado de Tamaulipas, contará con 180 días naturales contados a partir de la publicación del presente decreto en el Periódico Oficial del Estado para emitir normas, manuales y lineamientos técnicos para el mejoramiento de la seguridad vial.
+ARTÍCULO ÚNICO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-**Artículo TERCERO.**
+3\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. 66-1017, DEL 18 DE MARZO DE 2026 Y PUBLICADO EN EL PERIÓDICO OFICIAL EXTRAORDINARIO No. 15, DEL 30 DE MARZO DE 2026.
 
-La Secretaría de Seguridad Pública del Estado de Tamaulipas, contará con 120 días naturales contados a partir de la publicación del presente decreto en el Periódico Oficial del Estado, para diseñar y desarrollar los planes y programas en materia de seguridad vial.
+ARTÍCULO ÚNICO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-P.O. 9 DE MARZO DE 2026.
+4\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. 66-1554, DEL 30 DE NOVIEMBRE DEL 2026 Y PUBLICADO EN EL PERIÓDICO OFICIAL EXTRAORDINARIO No. 49, DEL 07 DE DICIEMBRE DEL 2026.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO No. 66-995 MEDIANTE EL CUAL SE REFORMA LA FRACCIÓN X DEL ARTÍCULO 29 DE LA LEY DE MOVILIDAD DEL ESTADO DE TAMAULIPAS”.]*
+ARTÍCULO ÚNICO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-**Artículo ÚNICO.**
+LEY DE MOVILIDAD DEL ESTADO DE TAMAULIPAS.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+Decreto No. 65-561, del 28 de marzo de 2023.
 
-P.O. 30 DE MARZO DE 2026.
+Anexo al P.O. No. 51, del 27 de abril de 2023.
 
-*[N. DE E. TRANSITORIO DEL "DECRETO NO. 66-1017 MEDIANTE EL CUAL SE REFORMA EL ARTÍCULO 98 DE LA LEY DE MOVILIDAD DEL ESTADO DE TAMAULIPAS".]*
+REFORMAS:
 
-**Artículo ÚNICO.**
+1\. Decreto No. 66-329, del 20 de mayo de 2025.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+P.O. No. 66, del 3 de junio de 2025.
+
+ARTÍCULO ÚNICO. Se adicionan la fracción V, recorriéndose las subsecuentes en su orden natural al artículo 20; el artículo 27 Bis; y la fracción IV al párrafo primero, recorriéndose las subsecuentes en su orden natural al artículo 35.
+
+2\. Decreto No. 66-995, del 25 de febrero de 2026.
+
+P.O. Extraordinario No. 12, del 09 de marzo de 2026.
+
+ARTÍCULO ÚNICO. Se reforma la fracción X del artículo 29.
+
+3\. Decreto No. 66-1017, del 18 de marzo de 2026.
+
+P.O. Extraordinario No. 15, del 30 de marzo de 2026.
+
+ARTÍCULO ÚNICO. Se reforma el artículo 98.
 
 4\. Decreto No. 66-1554, del 30 de noviembre del 2026.
 

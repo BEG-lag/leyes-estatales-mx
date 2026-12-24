@@ -7,16 +7,16 @@ jurisdiction: Zacatecas
 published: '2016-12-03'
 last_reform: '2026-10-31'
 articles: 270
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=117705&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://www.congresozac.gob.mx/65/ley&cual=67&tipo=doc
+publisher: H. Congreso del Estado de Zacatecas
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley Orgánica del Municipio del Estado de Zacatecas
 
-### Título PRIMERO · MUNICIPIO LIBRE
+### TÍTULO PRIMERO · MUNICIPIO LIBRE
 
 #### Capítulo I · Disposiciones Generales
 
@@ -44,9 +44,9 @@ V. Constitución Federal: Constitución Política de los Estados Unidos Mexicano
 
 VI. Constitución Política del Estado: la Constitución Política del Estado Libre y Soberano de Zacatecas;
 
-*ADICIONADA, P.O. 24 DE AGOSTO DE 2019*
-
 VII. Cuenta pública: documento a que se refiere la Ley General de Contabilidad Gubernamental, la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, la Ley de Disciplina Financiera y Responsabilidad Hacendaria del Estado de Zacatecas y sus Municipios, la Ley de Fiscalización y Rendición de Cuentas del Estado y otras disposiciones aplicables;
+
+*Fracción adicionada POG 24-08-2019*
 
 VIII. Gaceta Municipal: Órgano Oficial de publicación y difusión del Municipio, de carácter permanente, cuya función consiste en dar publicidad a las disposiciones normativas, reglamentos, planes, programas, acuerdos, circulares, avisos y demás disposiciones de observancia general, para su validez y consecuente cumplimiento. Se editará tanto en forma impresa como electrónica y distribuirá en el territorio del Municipio;
 
@@ -54,13 +54,13 @@ IX. Ley: Ley Orgánica del Municipio del Estado de Zacatecas;
 
 X. Ley de Disciplina Financiera: Ley de Disciplina Financiera de las Entidades Federativas y los Municipios;
 
-*ADICIONADA, P.O. 4 DE AGOSTO DE 2021*
-
 XI. Ley General: Ley General de Responsabilidades Administrativas;
 
-*ADICIONADA, P.O. 4 DE AGOSTO DE 2021*
+*Fracción adicionada POG 04-08-2021*
 
-XII. Órgano Interno de Control: unidad administrativa con autonomía técnica a cargo de promover, evaluar, vigilar, y fortalecer el funcionamiento eficaz del control interno de los entes públicos municipales y sus organismos descentralizados e intermunicipales de conformidad a la Ley de (sic) General (sic) Responsabilidades Administrativas y la normatividad en la materia;
+XII. Órgano Interno de Control: unidad administrativa con autonomía técnica a cargo de promover, evaluar, vigilar, y fortalecer el funcionamiento eficaz del control interno de los entes públicos municipales y sus organismos descentralizados e intermunicipales de conformidad a la Ley de General Responsabilidades Administrativas y la normatividad en la materia;
+
+*Fracción adicionada POG 04-08-2021*
 
 XIII. Presidente Municipal: a la presidenta o presidente integrante del Ayuntamiento, responsable de la ejecución de las determinaciones, disposiciones y acuerdos del Ayuntamiento y quien tiene la representación administrativa y en algunos casos la jurídica;
 
@@ -400,9 +400,9 @@ La residencia en un Municipio no se perderá cuando la persona se traslade a res
 
 Las constancias de residencia, en sentido afirmativo o negativo, y la pérdida de la misma, las expedirá el titular de la Secretaría de Gobierno Municipal. El interesado deberá acreditar su situación de residencia, mediante documento público.
 
-*ADICIONADO, P.O. 21 DE FEBRERO DE 2018*
-
 De la misma forma, la Secretaría de Gobierno Municipal podrá emitir, a solicitud del interesado, constancias de vecindad, última residencia o de origen, en un plazo que no deberá exceder de 48 horas.
+
+*Adicionado POG 21-02-2018*
 
 #### Capítulo V · Colaboración entre el Estado y el Municipio
 
@@ -462,7 +462,7 @@ VI. Informar, al menos una vez cada tres meses a sus representados, sobre sus pr
 
 VII. Por acuerdo de Cabildo, los Comités de Participación Social podrán ser considerados como parte del Comité de Planeación para el Desarrollo Municipal, para efectos de aplicación de fondos federales.
 
-### Título SEGUNDO · GOBIERNO MUNICIPAL
+### TÍTULO SEGUNDO · GOBIERNO MUNICIPAL
 
 #### Capítulo I · Ayuntamiento
 
@@ -624,17 +624,15 @@ II. Para celebrar actos o convenios que comprometan al Municipio o a sus finanza
 
 III. Para que el gobierno estatal asuma una función o servicio municipal, sin el convenio correspondiente, debe mediar solicitud del Ayuntamiento;
 
-*REFORMADA, P.O. 4 DE AGOSTO DE 2021*
-
-IV. Para la aprobación de los acuerdos de coordinación o asociación municipal;
-
-*REFORMADA, P.O. 4 DE AGOSTO DE 2021*
+IV. Para la aprobación de los acuerdos de coordinación o asociación municipal; y
 
 V. Para crear, modificar o extinguir entidades paramunicipales, y
 
-*REFORMADA, P.O. 4 DE OCTUBRE DE 2025*
-
 VI. Remover al titular del Órgano Interno de Control.
+
+*Fracción adicionada POG 04-08-2021*
+
+*Fracción reformada POG 04-10-2025 LXIV*
 
 ###### Artículo 55.
 
@@ -686,13 +684,15 @@ a) Rendir a la población, por conducto del Presidente Municipal, el informe anu
 
 b) Rendir a los Poderes del Estado los informes que les soliciten sobre cualquier asunto de su competencia;
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 4 DE AGOSTO DE 2021*
-
 c) Nombrar a los titulares de la Secretaría de Gobierno Municipal, Tesorería y direcciones de todas las dependencias de la administración pública centralizada y descentralizada del Municipio, los cuales podrán permanecer en su encargo hasta por el periodo de duración de la administración pública que los nombró o bien, podrán ser nombrados por un plazo menor, de la terna propuesta por el Presidente Municipal, y removerlos por causa justificada, así como designar y remover al titular de la Unidad de Transparencia en los términos de la presente ley. En la integración de las ternas se procurará observar el principio de paridad de género.
 
-*ADICIONADO, P.O. 4 DE AGOSTO DE 2021*
+*Inciso reformado POG 13-09-2017*
+
+*Párrafo reformado POG 04-08-2021*
 
 En el caso del titular de la Unidad de Transparencia su remoción solo procederá por faltas graves, de conformidad con la Constitución Política de los Estados Unidos Mexicanos, la Ley General de Responsabilidades Administrativas, la Constitución Política del Estado, el Código Penal para el estado, y las demás leyes aplicables;
+
+*Párrafo adicionado POG 04-08-2021*
 
 d) Nombrar representantes y apoderados generales o especiales sin perjuicio de las facultades que esta ley confiere a la Síndica o Síndico Municipal;
 
@@ -704,9 +704,9 @@ g) Aprobar, en su caso, como parte del Constituyente Permanente, las minutas de 
 
 h) Expedir y publicar en la Gaceta Municipal o en el Periódico Oficial, Órgano del Gobierno del Estado, el Bando de Policía y Gobierno, reglamentos, circulares, y demás disposiciones administrativas de observancia general dentro de sus respectivas jurisdicciones, de acuerdo con lo dispuesto por ésta y demás leyes aplicables;
 
-*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2023*
-
 i) Reconocer como documentos de identificación oficial los que sean probatorios de la nacionalidad mexicana establecidos en la Ley de Nacionalidad.
+
+*Inciso adicionado POG 30-09-2023*
 
 j) Implementar la política municipal en materia de igualdad entre mujeres y hombres, en concordancia con las políticas nacionales y locales correspondientes; y
 
@@ -748,13 +748,13 @@ c) Aprobar sus presupuestos de egresos, a más tardar el treinta y uno de diciem
 
 d) Realizar la planeación, programación, presupuestación, control y evaluación del gasto público municipal, así como su operación;
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2019*
-
 e) Vigilar que se envíe a la Auditoría Superior del Estado, por conducto de los servidores públicos obligados de acuerdo con la presente Ley, los informes a que se refiere la Ley General de Contabilidad Gubernamental, la Ley de Fiscalización y Rendición de Cuentas del Estado y otras disposiciones aplicables;
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2019*
+*Reformado POG 24-08-2019*
 
 f) Aprobar la cuenta pública correspondiente y vigilar que se presente a la Legislatura, por conducto de los servidores públicos obligados de acuerdo con la presente Ley, a más tardar el treinta de abril siguiente a la conclusión del año fiscal para su revisión y fiscalización;
+
+*Reformado POG 24-08-2019*
 
 g) Remitir oportunamente la documentación e informes que les sean requeridos por la Auditoría Superior del Estado;
 
@@ -830,17 +830,15 @@ d) Representar y mantener la coordinación del Ayuntamiento con la Comisión de 
 
 e) Promover el respeto a los derechos humanos por parte de los servidores públicos del Ayuntamiento.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 24 DE AGOSTO DE 2019*
-
 IX. En materia de contabilidad gubernamental, disciplina financiera y responsabilidad hacendaria:
+
+*Reformado POG 24-08-2019*
 
 a) Participar, en coordinación con el órgano estatal en materia de armonización contable, con el fin de mejorar la implementación de las prácticas en materia de contabilidad gubernamental; y
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2019*
-
 b) Establecer las medidas necesarias para dar estricto cumplimiento a lo establecido en la Ley General de Contabilidad Gubernamental, la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, la Ley de Disciplina Financiera y Responsabilidad Hacendaria del Estado de Zacatecas y sus Municipios y en las normas emitidas por el órgano nacional y estatal en materia de armonización contable, en materia de registros contables, emisión de información financiera, de valoración, valuación y registro del patrimonio.
 
-*ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 30 DE SEPTIEMBRE DE 2023*
+*Reformado POG 24-08-2019*
 
 X. En materia de prevención social de la violencia y la delincuencia:
 
@@ -861,6 +859,8 @@ g) Expedir el marco normativo municipal en materia de prevención de la violenci
 h) Recibir y evaluar informes, por conducto de la Comisión Edilicia correspondiente, sobre los resultados de las actividades implementadas por el área municipal de prevención de la violencia y la delincuencia, y
 
 i) Las demás que se establezcan en la presente Ley y en otros ordenamientos aplicables.
+
+*Fracción adicionada POG 30-09-2023*
 
 ###### Artículo 61.
 
@@ -946,9 +946,9 @@ X. Ejercer y aplicar los recursos públicos en fines distintos a los señalados 
 
 XI. Retener o aplicar para fines distintos las aportaciones que en numerario o en especie hayan enterado a la Hacienda Pública Municipal los sectores social y privado, para la realización de obras de utilidad pública.
 
-*ADICIONADA, P.O. 4 DE OCTUBRE DE 2025*
-
 XII. Dilatar sin causa justificada, la designación del titular del Órgano Interno de Control.
+
+*Fracción adicionada POG 04-10-2025 LXIV*
 
 #### Capítulo V · Suplencia de Integrantes del Ayuntamiento
 
@@ -1130,7 +1130,7 @@ Decreto de revocación del mandato
 
 Emitido el decreto de revocación del mandato, la Legislatura del Estado llamará a los suplentes, para que asuman el cargo. Si faltaren éstos, se procederá según lo dispuesto por la presente ley.
 
-### Título TERCERO · INTEGRANTES DEL AYUNTAMIENTO, COMISIONES Y AUTORIDADES AUXILIARES
+### TÍTULO TERCERO · INTEGRANTES DEL AYUNTAMIENTO, COMISIONES Y AUTORIDADES AUXILIARES
 
 #### Capítulo I · Presidenta o Presidente Municipal
 
@@ -1154,9 +1154,9 @@ VI. Vigilar que se integren y funcionen los Comités de Participación Social, c
 
 VII. Vigilar que la recaudación en todos los ramos de la Hacienda Pública Municipal, se realice con apego a las leyes respectivas;
 
-*REFORMADA, P.O. 24 DE AGOSTO DE 2019*
-
 VIII. Vigilar que el ejercicio de los recursos públicos municipales se efectúe con estricto apego al Presupuesto de Egresos, así como a sus modificaciones aprobadas por el Cabildo y presentar la cuenta pública aprobada por el Ayuntamiento ante la Legislatura del Estado, en los términos y formalidades que establezcan las leyes en la materia;
+
+*Fracción Reformada POG 24-08-2019*
 
 IX. Celebrar, a nombre del Ayuntamiento y por acuerdo de éste, y en los casos que ameriten, con la autorización de la Legislatura del Estado, todos los actos y contratos necesarios para el desempeño de los negocios administrativos y la eficaz prestación de los servicios públicos municipales;
 
@@ -1240,9 +1240,9 @@ X. Suspender el pago de la remuneración correspondiente, a los integrantes del 
 
 XI. Residir, durante su gestión, fuera del territorio municipal, salvo en los casos de los municipios conurbados.
 
-*ADICIONADA, P.O. 4 DE OCTUBRE DE 2025*
-
 XII. Designar Encargado Provisional del Despacho o figura análoga, del Órgano Interno de Control.
+
+*Fracción adicionada POG 04-10-2025 LXIV*
 
 ###### Artículo 83.
 
@@ -1282,17 +1282,17 @@ V. Autorizar los cortes de caja de la Tesorería Municipal;
 
 VI. Tener a su cargo el patrimonio mueble e inmueble municipal, en términos de esta ley, la Ley General de Contabilidad Gubernamental, la Ley del Patrimonio del Estado y Municipios, y demás disposiciones aplicables;
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 24 DE AGOSTO DE 2019*
-
 VII. Vigilar que la cuenta pública municipal se integre en la forma y términos previstos en la Ley General de Contabilidad Gubernamental, la Ley de Fiscalización y Rendición de Cuentas del Estado y en las demás disposiciones legales aplicables. Asimismo, se entregue en término legal a la Legislatura.
 
-*ADICIONADO, P.O. 24 DE AGOSTO DE 2019*
+*Fracción Reformada POG 24-08-2019*
 
 Para estos efectos, la Comisión de Hacienda y Vigilancia que presidirá, deberá conjuntamente con el titular de la Tesorería, presentar ante el Ayuntamiento el dictamen de cuenta pública correspondiente al ejercicio fiscal anterior, para su aprobación, en su caso.
 
-*ADICIONADO, P.O. 24 DE AGOSTO DE 2019*
+*Adicionado POG 24-08-2019*
 
 Asimismo, deberá vigilar que los informes a que se refiere el inciso e), de la fracción III del artículo 60 de la presente Ley, una vez que sean aprobados por el Ayuntamiento, sean presentados en los términos y formalidades que establezcan las leyes en la materia;
+
+*Adicionado POG 24-08-2019*
 
 VIII. Vigilar que los servidores públicos del Municipio presenten sus declaraciones de situación patrimonial en términos de ley;
 
@@ -1338,9 +1338,9 @@ X. Proponer ante la Tesorería, la Síndica o Síndico Municipal y el Cabildo, p
 
 XI. Vigilar y evaluar la aplicación y cumplimiento del Plan Municipal de Desarrollo y de los programas operativos anuales;
 
-*REFORMADA, P.O. 4 DE AGOSTO DE 2021*
-
 XII. Solicitar, en coordinación con el Órgano Interno de Control, la supervisión de los avances y entrega de obras que el municipio contrata con las empresas y proveedores del ayuntamiento, así como los informes a empresas, instituciones o asociaciones públicas y privadas que reciban y manejen recursos económicos del Municipio para constatar que su destino sea conforme al programa que lo autorizó;
+
+*Fracción reformada POG 04-08-2021*
 
 XIII. Concurrir a las ceremonias cívicas y a los demás actos para los que fueren citados por el Presidente Municipal o por el Cabildo;
 
@@ -1392,15 +1392,17 @@ IX. Derechos Humanos;
 
 X. Igualdad de Género;
 
-XI. Transparencia y Acceso a la Información Pública; y
-
-*REFORMADA, P.O. 30 DE SEPTIEMBRE DE 2023*
+XI. Transparencia y Acceso a la Información Pública;
 
 XII. Combate a la Corrupción;
 
-*ADICIONADA, P.O. 30 DE SEPTIEMBRE DE 2023*
+*Fracción adicionada POG 04-08-2021*
+
+*Fracción reformada POG 30-09-2023*
 
 XIII. Prevención Social de la Violencia y la Delincuencia, y
+
+*Fracción adicionada POG 30-09-2023*
 
 XIV. Otras ramas de la administración, por determinación del Ayuntamiento y de acuerdo con las necesidades del Municipio.
 
@@ -1472,7 +1474,7 @@ Los ayuntamientos podrán remover, por causa justificada, a los Delegados Munici
 
 La remoción podrá concederse una vez que se haya otorgado la garantía del debido proceso establecida en la Constitución Federal.
 
-### Título CUARTO · ADMINISTRACIÓN MUNICIPAL
+### TÍTULO CUARTO · ADMINISTRACIÓN MUNICIPAL
 
 #### Capítulo I · Dependencias Municipales
 
@@ -1482,17 +1484,17 @@ Integración de la administración municipal
 
 El Ayuntamiento, para el ejercicio de sus atribuciones, se auxiliará de las dependencias y organismos que integran la administración pública municipal centralizada y paramunicipal.
 
-*REFORMADO, P.O. 4 DE AGOSTO DE 2021*
+Cada Ayuntamiento contará con una Secretaría de Gobierno Municipal, una Tesorería y un Órgano Interno de Control y, en su caso, las direcciones que esta ley señala, y los servidores públicos que la administración municipal requiera y señale el Reglamento Interior conforme al presupuesto respectivo.
 
-Cada Ayuntamiento contará con una Secretaría de Gobierno Municipal, una Tesorería y un Órgano Interno de Control y. en su caso, las direcciones que esta ley señala, y los servidores públicos que la administración municipal requiera y señale el Reglamento Interior conforme al presupuesto respectivo.
+*Párrafo reformado POG 04-08-2021*
 
 ###### Artículo 96.
-
-*REFORMADO, P.O. 4 DE AGOSTO DE 2021*
 
 Nombramiento de titulares
 
 Los nombramientos de los titulares de la administración municipal, excepto el Órgano Interno de Control, los expedirá el Ayuntamiento a propuesta de ternas que formule el Presidente Municipal, las cuales se integrarán con base en el principio de paridad de género.
+
+*Artículo reformado POG 04-08-2021*
 
 ###### Artículo 97.
 
@@ -1512,9 +1514,9 @@ I. Secretaría de Gobierno Municipal;
 
 II. Tesorería Municipal;
 
-*REFORMADA, P.O. 4 DE AGOSTO DE 2021*
-
 III. Órgano Interno de Control;
+
+*Fracción reformada POG 04-08-2021*
 
 IV. Dirección de Desarrollo Económico y Social;
 
@@ -1534,31 +1536,29 @@ XI. Unidad o Instituto Municipal de las Mujeres;
 
 XII. Cronista Municipal;
 
-*REFORMADA, P.O. 31 DE OCTUBRE DE 2026*
-
-XIII. Unidad de Transparencia Municipal;
-
-*REFORMADA, P.O. 31 DE OCTUBRE DE 2026*
+XIII. Unidad de Transparencia Municipal; y
 
 XIV. Unidad o Instituto de Planeación Municipal, y
 
-*ADICIONADA, P.O. 31 DE OCTUBRE DE 2026*
+*Fracción reformada POG 31-10-2026*
 
 XV. Unidad de Búsqueda de Personas.
+
+*Fracción adicionada POG 31-10-2026*
 
 ###### Artículo 99.
 
 Requisitos de los titulares
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2026*
-
 Son requisitos para ser persona titular o encargada de una dependencia municipal:
+
+Proemio reformado POG 30-09-2026
 
 I. Tener ciudadanía mexicana, en pleno uso de sus derechos políticos;
 
 II. Residir en el Municipio, cuando menos un año antes de su designación;
 
-III. Acreditar educación med Requisitos de los titulares ia superior y experiencia en la materia.
+III. Acreditar educación media superior y experiencia en la materia.
 
 En municipios mayores de veinticinco mil habitantes, además de la experiencia en la materia, deberá acreditar mediante cédula profesional nivel de licenciatura en las áreas afines al cargo;
 
@@ -1566,9 +1566,9 @@ IV. No haber sido condenado en sentencia firme o ejecutoria por delito intencion
 
 V. Tener reconocida capacidad y honestidad.
 
-*ADICIONADA, P.O. 30 DE SEPTIEMBRE DE 2026*
-
 VI. No estar en el supuesto establecido en la fracción VII del artículo 38 de la Constitución Política de los Estados Unidos Mexicanos.
+
+*Fracción adicionada POG 30-09-2026*
 
 #### Capítulo II · Secretaría de Gobierno Municipal
 
@@ -1612,13 +1612,13 @@ XVI. Formular el inventario de bienes muebles e inmuebles que conformen el patri
 
 XVII. La edición, distribución y difusión de la Gaceta Municipal, así como gestionar las publicaciones en el Periódico Oficial, Órgano de Gobierno del Estado;
 
-*REFORMADA, P.O. 30 DE SEPTIEMBRE DE 2023*
-
 XVIII. Observar y hacer cumplir debidamente el Reglamento Interior del Ayuntamiento, procurando el pronto y eficaz despacho de los asuntos;
 
-*ADICIONADA, P.O. 30 DE SEPTIEMBRE DE 2023*
+*Fracción reformada POG 30-09-2023*
 
 XIX. Ejercer las atribuciones en materia de prevención social de la violencia y la delincuencia que esta y otras leyes confieren a los ayuntamientos, y
+
+*Fracción adicionada POG 30-09-2023*
 
 XX. Las demás que le asigne el Ayuntamiento.
 
@@ -1676,9 +1676,9 @@ XVI. Proponer al Ayuntamiento las medidas o disposiciones que tiendan a mejorar 
 
 XVII. Dar cumplimiento a los acuerdos, órdenes o disposiciones que por escrito le dé el Ayuntamiento;
 
-*REFORMADA, P.O. 24 DE AGOSTO DE 2019*
-
 XVIII. Presentar ante la Legislatura del Estado, acompañada del acta de autorización del Cabildo, la cuenta pública en los términos y formalidades que establezcan las leyes en la materia, así como remitir a la Auditoría Superior del Estado los informes contables y financieros, dentro de los plazos y términos previstos;
+
+*Fracción reformada POG 24-08-2019*
 
 XIX. Notificar al Cabildo lo relativo a las faltas oficiales y deficiencias en que incurran los trabajadores de su dependencia;
 
@@ -1692,53 +1692,69 @@ XXIII. Informar al Ayuntamiento, con la periodicidad que éste determine, sobre 
 
 XXIV. Incoar el procedimiento económico coactivo;
 
-*REFORMADA, P.O. 24 DE AGOSTO DE 2019*
-
 XXV. Formular la Cuenta Pública correspondiente al ejercicio fiscal anterior, conjuntamente con el Síndico y la Comisión de Hacienda y Vigilancia y presentarla al Ayuntamiento, para su aprobación, en su caso; y
 
-*ADICIONADA, P.O. 3 DE FEBRERO DE 2024*
+*Fracción reformada POG 24-08-2019*
 
 XXVI. Requerir a los propietarios o poseedores de algún lote baldío, construcciones inconclusas y casas abandonadas ubicados en centros de población del Municipio, para que lleven a cabo la limpieza, desmonte o deshierbe de dichas propiedades e informarles en su caso de las sanciones a las que pueden ser acreedores, y
+
+*Fracción adicionada POG 03-02-2024*
 
 XXVII. Las demás que le asigne el Ayuntamiento.
 
 #### Capítulo IV · Órgano Interno de Control
 
+*Denominación reformada POG 04-08-2021*
+
 ###### Artículo 104.
 
-*REFORMADO, P.O. 4 DE AGOSTO DE 2021*
-
-Designación del Órgano Interno de Control
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE OCTUBRE DE 2025*
+Designación de la Contraloría municipal
 
 El titular del Órgano Interno de Control será designado por mayoría simple de votos de los integrantes del Ayuntamiento presentes en sesión, conforme a la terna que proponga la primera minoría de regidores integrantes del Cabildo, procurando el acceso a la función pública con base en el mérito, bajo un proceso transparente, objetivo y equitativo.
 
+*Párrafo reformado POG 04-08-2021*
+
+*Párrafo reformado POG 04-10-2025 LXIV*
+
 La primera minoría es la conformada por los regidores del partido político que, por sí mismo, hubiere ocupado el segundo lugar de la votación válida emitida en la respectiva elección municipal.
+
+*Párrafo reformado POG 04-08-2021*
 
 En el caso de los ayuntamientos donde la primera minoría haya obtenido como resultado de la elección derecho a uno o dos regidores, la terna deberá presentarse por la totalidad de los mismos; cuando hayan obtenido tres regidores deberá presentarse, al menos, por dos regidores; en el supuesto de haber obtenido cuatro regidores, deberá formularse, al menos, por tres regidores; para el caso de que haya obtenido cinco regidores, la terna deberá presentarse, al menos por cuatro regidores y, finalmente, cuando se hayan obtenido seis regidores, deberá presentarse por cinco regidores.
 
+*Párrafo adicionado POG 04-08-2021*
+
 La propuesta deberá presentarse dentro de un plazo de diez días hábiles, contados a partir de la instalación del Ayuntamiento. La terna se presentará mediante oficio dirigido al presidente municipal con la firma autógrafa del número de regidores que corresponda, de acuerdo con lo precisado en el párrafo anterior.
+
+*Párrafo reformado POG 04-08-2021*
 
 El Presidente Municipal deberá convocar a sesión de Cabildo, dentro del plazo señalado en el párrafo anterior, para designar al titular del Órgano Interno de Control. La sesión se llevará a cabo aunque no se haya recibido la propuesta.
 
+*Párrafo reformado POG 04-08-2021*
+
 Sólo en caso de que la primera minoría no presente la propuesta dentro del plazo de diez días referido, el Presidente Municipal podrá proponer la terna para elegir el titular del Órgano Interno de Control. En tal caso, el Cabildo hará la designación por mayoría calificada.
+
+*Párrafo reformado POG 04-08-2021*
 
 Cuando por cualquier causa se presente la ausencia o remoción del titular del Órgano Interno de Control, la primera minoría conserva el derecho de presentar nueva terna para cubrir el cargo.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2025*
+*Párrafo reformado POG 04-08-2021*
 
 En el caso de que alguno o algunos de los integrantes de la terna resulten inelegibles, o bien, cuando no alcancen la votación requerida, la primera minoría conservará el derecho de presentar nueva terna para cubrir el cargo, en los plazos establecidos en el presente Capítulo. Una vez verificada la elegibilidad de los integrantes de la terna, el Ayuntamiento estará obligado a someterla a votación sin dilación alguna.
 
+*Párrafo adicionado POG 04-08-2021*
+
+*Párrafo reformado POG 04-10-2025 LXIV*
+
 El titular del Órgano Interno de Control no podrá ser designado para otro período.
 
-*ADICIONADO, P.O. 4 DE OCTUBRE DE 2025*
+*Párrafo reformado POG 04-08-2021*
 
 El Ayuntamiento deberá garantizar en todo momento la suficiencia presupuestal para el funcionamiento óptimo y el cumplimiento de las atribuciones que tiene encomendadas en la normatividad aplicable, el Órgano Interno de Control, lo que incluye, las percepciones salariales y demás prestaciones de los titulares del propio órgano y de las áreas de Investigación y Substanciación.
 
-###### Artículo 104 BIS.
+*Párrafo adicionado POG 04-10-2025 LXIV*
 
-*REFORMADO, P.O. 4 DE AGOSTO DE 2021*
+###### Artículo 104 BIS.
 
 El Órgano Interno de Control, para efecto de cumplir con sus atribuciones, contará por lo menos con las siguientes áreas:
 
@@ -1748,33 +1764,49 @@ II. Substanciación, y
 
 III. Resolución.
 
+*Artículo Adicionado POG 13-09-2017*
+
+*Artículo reformado POG 04-08-2021*
+
 El titular del Órgano Interno de Control designará y removerá a los titulares de las áreas que lo integran.
+
+*Párrafo adicionado POG 04-08-2021*
 
 Los nombramientos de las áreas de investigación y substanciación no podrán recaer en una sola persona.
 
-El titular del Órgano Interno de Control será el titular el (sic) área resolutora.
+*Párrafo adicionado POG 04-08-2021*
+
+El titular del Órgano Interno de Control será el titular el área resolutora.
+
+*Párrafo adicionado POG 04-08-2021*
 
 ###### Artículo 104 TER.
 
-*REFORMADO, P.O. 4 DE AGOSTO DE 2021*
-
 Además de los previstos en el artículo 99 de esta Ley, para ser titular del Órgano Interno de Control, así como titular de las áreas de investigación y substanciación, se requiere:
+
+Proemio reformado POG 04-08-2021
 
 I. No haber sido ministro de algún culto religioso en los cinco años anteriores a su designación;
 
+*Fracción reformada POG 04-08-2021*
+
 II. Contar al día de su designación con cédula profesional, con nivel mínimo de licenciatura en las áreas de derecho, contaduría u otras áreas a fines;
 
-*REFORMADA, P.O. 4 DE OCTUBRE DE 2025*
+*Artículo Adicionado POG 13-09-2017*
+
+*Fracción reformada POG 04-08-2021*
 
 III. Solo en los casos de los titulares de las áreas de investigación y substanciación deberán contar con experiencia profesional de cuando menos tres años en el control, manejo, fiscalización de recursos y responsabilidades administrativas, y
 
+*Fracción adicionada POG 04-08-2021*
+
+*Fracción reformada POG 04-10-2025 LXIV*
+
 IV. No haber sido candidato a presidente, síndico o regidor en la elección inmediata anterior.
 
+*Fracción adicionada POG 04-08-2021*
+
 ###### Artículo 105.
-
-*REFORMADO, P.O. 4 DE AGOSTO DE 2021) (F. DE E., P.O. 4 DE SEPTIEMBRE DE 2021*
-
-Facultades del Órgano Interno de Control
 
 Son facultades y obligaciones del titular:
 
@@ -1790,7 +1822,7 @@ b) Contratación, basificación y pago de personal;
 
 c) Contratación de servicios y obra pública; y
 
-d) Adquisición, arrendamientos, conservación, uso, afectación. enajenación y baja de bienes muebles e inmuebles, registro, valuación y valoración del patrimonio, almacenes y demás activos y recursos materiales de la administración municipal;
+d) Adquisición, arrendamientos, conservación, uso, afectación, enajenación y baja de bienes muebles e inmuebles, registro, valuación y valoración del patrimonio, almacenes y demás activos y recursos materiales de la administración municipal;
 
 IV. Auditar y vigilar el cumplimiento de las disposiciones en materia de planeación, presupuesto, ingresos, contabilidad gubernamental, financiamiento, inversión, deuda, patrimonio, fondos, valores y exenciones o deducciones de impuestos o derechos municipales, por parte de la administración municipal;
 
@@ -1828,21 +1860,19 @@ XX. Informar trimestralmente al Ayuntamiento y a la Auditoría Superior del Esta
 
 XXI. Las demás que le señalen la Ley General y otras disposiciones jurídicas sobre la materia, reglamentos y acuerdos del Ayuntamiento.
 
+*Artículo reformado POG 04-08-2021*
+
 ###### Artículo 105 BIS.
 
-*ADICIONADO, P.O. 4 DE AGOSTO DE 2021*
+El titular del Órgano Interno de Control durante su encargo no podrá: I. Desempeñar otro empleo, cargo o comisión, excepto los relacionados con la docencia, asociaciones científicas, artísticas o de beneficencia, y II. Participar en actos políticos y realizar cualquier tipo de propaganda política en lugares de trabajo y durante los horarios establecidos para el desempeño de su función.
 
-El titular del Órgano Interno de Control durante su encargo no podrá:
-
-I. Desempeñar otro empleo, cargo o comisión, excepto los relacionados con la docencia, asociaciones científicas, artísticas o de beneficencia, y
-
-II. Participar en actos políticos y realizar cualquier tipo de propaganda política en lugares de trabajo y durante los horarios establecidos para el desempeño de su función.
+*Artículo adicionado POG 04-08-2021*
 
 ###### Artículo 105 TER.
 
-*ADICIONADO, P.O. 4 DE AGOSTO DE 2021*
+El procedimiento de Responsabilidades Administrativas por faltas no graves, incluida la investigación, se sujetará a las disposiciones de la Ley General y solo procederán los incidentes y recursos que dicha ley establece.
 
-El procedimiento de Responsabilidades Administrativas por faltas no graves, incluida la investigación, se sujetará a las disposiciones de la Ley General y solo procederán los Incidentes y recursos que dicha ley establece.
+*Artículo adicionado POG 04-08-2021*
 
 #### Capítulo V · Dirección de Desarrollo Económico y Social
 
@@ -1916,9 +1946,9 @@ VIII. Ordenar la suspensión de obras que se realicen en contravención a la ley
 
 IX. Recabar planos y proyectos de obra pública o privada, y otorgar o negar su autorización.
 
-*ADICIONADA, P.O. 3 DE FEBRERO DE 2024*
-
 X. Elaborar un padrón de los lotes baldíos, construcciones inconclusas y casas abandonadas ubicados en centros de población que representen un riesgo latente ya sea de inseguridad o insalubridad para los habitantes del Municipio, mismo que tendrá en su resguardo.
+
+*Fracción adicionada POG 03-02-2024*
 
 #### Capítulo VII · Dirección de Agua, Medio Ambiente y Sustentabilidad
 
@@ -1941,8 +1971,6 @@ II. Aplicar los instrumentos de política ambiental previstos en las disposicion
 III. Intervenir, en el ámbito de su competencia, en materia de prevención y control de la contaminación atmosférica generada por fuentes fijas que funcionen como establecimientos mercantiles o de servicios, así como de emisiones de contaminantes a la atmósfera provenientes de fuentes móviles, con la participación que de acuerdo a la legislación corresponda al Estado;
 
 IV. Participar, en el ámbito de su competencia, en materia de prevención y control de los efectos sobre medio ambiente ocasionados por la generación, transporte, almacenamiento y disposición final de los residuos sólidos e industriales que no estén considerados como peligrosos, de acuerdo con la legislación en la materia;
-
-*ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2017*
 
 Coordinarse con la Secretaría del Agua y Medio Ambiente del Gobierno del Estado, a fin de impulsar los programas y políticas públicas respecto a la prestación del servicio de limpia, recolección, traslado, tratamiento y disposición final de residuos sólidos; además, deberá rendir al Ayuntamiento, cada seis meses, un informe respecto de los resultados en materia de recolección de residuos sólidos, el cual podrá remitirse a la Secretaría del Agua y Medio Ambiente si así lo determina el Ayuntamiento.
 
@@ -1973,6 +2001,8 @@ XVI. Formular la política forestal y participar en la restauración de los ecos
 XVII. Participar, en el ámbito de su competencia, en la política nacional en materia de vida silvestre, de conformidad con la Ley General de Vida Silvestre y la legislación aplicable, y
 
 XVIII. Las demás señaladas en las leyes y reglamentos correspondientes.
+
+*Reformado POG 13-09-2017*
 
 #### Capítulo VIII · Dirección de Desarrollo Rural Integral Sustentable
 
@@ -2236,17 +2266,17 @@ III. Fungir como investigador, asesor, promotor y expositor de la cultura de la 
 
 IV. Emitir su opinión para la edición de libros, revistas, videos, películas y otras formas de comunicación, que tiendan a difundir y preservar la vida y memoria municipales; y
 
-*ADICIONADA, P.O. 4 DE JULIO DE 2018*
-
 V. Coordinarse con las direcciones y unidades administrativas competentes, para proteger y promover el patrimonio histórico y cultural, así como los usos y costumbres del Municipio;
 
-*ADICIONADA, P.O. 4 DE JULIO DE 2018*
+*Adicionado POG 04-07-2018*
 
 VI. Elaborar y someter al conocimiento y aprobación del Ayuntamiento, la Memoria Anual y la Monografía Histórica del Municipio;
 
-*ADICIONADA, P.O. 4 DE JULIO DE 2018*
+*Adicionado POG 04-07-2018*
 
 VII. Emitir opinión sobre el otorgamiento de reconocimientos a ciudadanos distinguidos del Municipio, previa solicitud del Ayuntamiento, y
+
+*Adicionado POG 04-07-2018*
 
 VIII. Las demás que el Ayuntamiento le asigne.
 
@@ -2260,9 +2290,9 @@ El Cronista Municipal podrá ser sustituido en los siguientes casos:
 
 I. Por fallecimiento, enfermedad grave, o incapacidad física o mental debidamente comprobada que le impida el ejercicio del cargo;
 
-*REFORMADA, P.O. 4 DE JULIO DE 2018*
-
 II. Por la autenticación recurrente de hechos históricos falsos;
+
+*Reformado POG 04-07-2018*
 
 III. Renuncia;
 
@@ -2284,15 +2314,11 @@ El Ayuntamiento podrá designar cronistas en los poblados distintos a la cabecer
 
 ###### Artículo 127 Bis.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2018*
-
 La Semana del Cronista Municipal se llevará a cabo en el mes y día que determine el ayuntamiento a propuesta del cronista.
 
+*Adicionado POG 04-07-2018*
+
 ###### Artículo 127 Ter.
-
-*ADICIONADO, P.O. 31 DE OCTUBRE DE 2026*
-
-Atribuciones Unidad Búsqueda
 
 Son atribuciones de la Unidad de Búsqueda de Personas, las siguientes:
 
@@ -2309,6 +2335,8 @@ a) Realizar acciones de búsqueda inmediata dentro del territorio municipal;
 b) Implementar recorridos, entrevistas, verificaciones domiciliarias y recabar toda la información posible, y
 
 c) Asegurar que toda la intervención se realice con enfoque diferenciado, especialmente en relación con la niñez, mujeres, personas adultas mayores, personas migrantes, LGBTIQ+ y personas con discapacidad.
+
+*Artículo adicionado POG 31-10-2026*
 
 #### Capítulo XIV · Transparencia, Acceso a la Información Pública y Protección de Datos Personales
 
@@ -2340,11 +2368,11 @@ Asimismo, podrán solicitarle que, de manera subsidiaria, divulgue vía Internet
 
 ###### Artículo 131.
 
-*REFORMADO, P.O. 15 DE OCTUBRE DE 2025*
-
 Medios de impugnación
 
 Todo ciudadano tiene derecho a interponer denuncias ante el incumplimiento a las obligaciones de transparencia, así como recurso de revisión derivado de la inconformidad por la respuesta que se otorgue a la solicitud de acceso a la información, o bien, por la ausencia de esta, conforme a lo establecido por la Ley de Transparencia y Acceso a la Información Pública del Estado de Zacatecas.
+
+*Artículo reformado POG 15-10-2025*
 
 ###### Artículo 132.
 
@@ -2364,15 +2392,15 @@ Protección de datos personales
 
 Los municipios, serán responsables de los datos personales en su posesión y, en relación con éstos, deberán:
 
-*REFORMADA, P.O. 15 DE OCTUBRE DE 2025*
-
 I. Adoptar los procedimientos adecuados para recibir y responder las solicitudes de acceso, rectificación, cancelación y oposición al tratamiento de datos, en los casos que sea procedente, así como capacitar a los servidores públicos y dar a conocer información sobre sus políticas en relación con la protección de tales datos, de conformidad con la normatividad aplicable;
+
+*Fracción reformada POG 15-10-2025*
 
 II. Tratar datos personales sólo cuando éstos sean adecuados, pertinentes y no excesivos en relación con los propósitos para los cuales se hayan obtenido o dicho tratamiento se haga en ejercicio de las atribuciones conferidas por ley;
 
-*REFORMADA, P.O. 15 DE OCTUBRE DE 2025*
-
 III. Poner a disposición de los individuos, de manera previa al momento en que se recaben datos personales, el aviso de privacidad en el que se establezcan los propósitos para su tratamiento, en términos de la normatividad aplicable, excepto en casos en que el tratamiento de los datos se haga en ejercicio de las atribuciones conferidas por ley;
+
+*Fracción reformada POG 15-10-2025*
 
 IV. Procurar que los datos personales sean exactos y actualizados;
 
@@ -2380,39 +2408,39 @@ V. Sustituir, rectificar o completar, de oficio, los datos personales que fueren
 
 VI. Adoptar las medidas necesarias que garanticen la seguridad de los datos personales y eviten su alteración, pérdida, transmisión y acceso no autorizado.
 
-*ADICIONADA, P.O. 15 DE OCTUBRE DE 2025*
-
 VII. Tratar los datos personales sujetándose únicamente a las facultades o atribuciones que le confiera la normatividad aplicable;
 
-*ADICIONADA, P.O. 15 DE OCTUBRE DE 2025*
+*Fracción adicionada POG 15-10-2025*
 
 VIII. Procurar que el tratamiento de los datos personales esté justificado por finalidades concretas;
 
-*ADICIONADA, P.O. 15 DE OCTUBRE DE 2025*
+*Fracción adicionada POG 15-10-2025*
 
 IX. Evitar la obtención de datos personales a través de medios engañosos o fraudulentos, privilegiando los intereses de las personas titulares;
 
-*ADICIONADA, P.O. 15 DE OCTUBRE DE 2025*
+*Fracción adicionada POG 15-10-2025*
 
 X. Recabar el consentimiento de las personas titulares, según sea el caso, previo al tratamiento de los datos personales;
 
-*ADICIONADA, P.O. 15 DE OCTUBRE DE 2025*
+*Fracción adicionada POG 15-10-2025*
 
 XI. Limitar el tratamiento de los datos personales que resulten adecuados, relevantes y estrictamente necesarios para cada finalidad;
 
-*ADICIONADA, P.O. 15 DE OCTUBRE DE 2025*
+*Fracción adicionada POG 15-10-2025*
 
 XII. Establecer controles o mecanismos que tengan por objeto guardar la confidencialidad de los datos personales, y
 
-*ADICIONADA, P.O. 15 DE OCTUBRE DE 2025*
+*Fracción adicionada POG 15-10-2025*
 
 XIII. Implementar mecanismos para acreditar el cumplimiento de los principios, deberes y obligaciones en materia de protección de datos personales.
 
+*Fracción adicionada POG 15-10-2025*
+
 Los Municipios no podrán difundir, distribuir o comercializar los datos personales contenidos en los sistemas de información, desarrollados en el ejercicio de sus funciones, salvo que haya mediado el consentimiento expreso, por escrito o por un medio de autentificación similar, de los individuos a que haga referencia la información de acuerdo con la normatividad aplicable.
 
-*ADICIONADO, P.O. 15 DE OCTUBRE DE 2025*
-
 El incumplimiento a lo establecido por el presente artículo, así como a la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Zacatecas, será motivo de sanción de acuerdo con lo establecido por dicho ordenamiento.
+
+*Párrafo adicionado POG 15-10-2025*
 
 #### Capítulo XV · Relaciones Laborales
 
@@ -2524,7 +2552,7 @@ Ley del Servicio Civil
 
 En la aplicación del presente capítulo, se estará en lo conducente, a lo dispuesto por la Ley del Servicio Civil del Estado de Zacatecas.
 
-### Título QUINTO · SERVICIOS PÚBLICOS MUNICIPALES
+### TÍTULO QUINTO · SERVICIOS PÚBLICOS MUNICIPALES
 
 #### Capítulo I · Prestación de los Servicios Públicos
 
@@ -2600,9 +2628,9 @@ d) El titular de la Tesorería Municipal;
 
 II. Un titular de la Dirección, designado por el Ayuntamiento como resultado de la terna que al efecto le proponga la Junta de Gobierno; y
 
-*REFORMADA, P.O. 4 DE AGOSTO DE 2021*
-
 III. Un Comisario, que será nombrado por el Ayuntamiento de una terna presentada por el Órgano Interno de Control conformada por personal de su adscripción.
+
+*Fracción reformada POG 04-08-2021*
 
 La persona que presida la Junta de Gobierno tendrá el carácter de honorífico, quien no podrá recibir remuneración o compensación alguna.
 
@@ -2930,7 +2958,7 @@ Cláusula de reversión
 
 En los casos en que se decrete la revocación o caducidad de la concesión, los bienes con que se prestó el servicio, se revertirán a favor del Municipio, con excepción de aquellos propiedad del concesionario que por su naturaleza no estén incorporados de manera directa al propio servicio, en cuyo caso, si se estima que son necesarios para este fin, se expropiarán en los términos de ley.
 
-### Título SEXTO · ADMINISTRACIÓN PÚBLICA PARAMUNICIPAL
+### TÍTULO SEXTO · ADMINISTRACIÓN PÚBLICA PARAMUNICIPAL
 
 #### Capítulo I · Disposiciones Generales
 
@@ -3006,9 +3034,9 @@ Informes
 
 Los organismos descentralizados deberán rendir informes trimestrales al Ayuntamiento, sobre el ejercicio de sus funciones. Sin perjuicio de lo anterior, el Ayuntamiento podrá solicitar información en cualquier tiempo.
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2019*
-
 En materia de información financiera y cuenta pública se estará a lo dispuesto en la Ley General de Contabilidad Gubernamental, Ley de Fiscalización y Rendición de Cuentas del Estado de Zacatecas, y demás normatividad aplicable.
+
+*Párrafo reformado POG 24-08-2019*
 
 ###### Artículo 174.
 
@@ -3076,29 +3104,29 @@ II. Un representante de las dependencias o entidades de la administración públ
 
 III. Un representante de la Tesorería Municipal;
 
-*REFORMADA, P.O. 4 DE AGOSTO DE 2021*
-
 IV. Un representante del Órgano Interno de Control; y
+
+*Fracción reformada POG 04-08-2021*
 
 V. Un representante del fiduciario.
 
 Por cada miembro propietario del Comité Técnico habrá un suplente que lo cubrirá en sus ausencias.
 
-*REFORMADO, P.O. 4 DE AGOSTO DE 2021*
-
 El representante del Órgano Interno de Control participará con voz, pero sin voto.
+
+*Párrafo reformado POG 04-08-2021*
 
 Los miembros del Comité Técnico serán nombrados y removidos por el Ayuntamiento, a excepción del representante fiduciario, cuyo nombramiento y remoción corresponderá a la institución fiduciaria.
 
 ###### Artículo 180.
 
-*REFORMADO, P.O. 4 DE AGOSTO DE 2021*
-
 Control y evaluación
 
 Tratándose de fideicomisos públicos, para llevar a cabo su control y evaluación, se establecerá en su contrato constitutivo la facultad del Órgano Interno de Control para vigilar y verificar el uso correcto de los recursos públicos, sin perjuicio de las facultades de fiscalización de la Legislatura del Estado.
 
-### Título SÉPTIMO · PATRIMONIO MUNICIPAL
+*Artículo reformado POG 04-08-2021*
+
+### TÍTULO SÉPTIMO · PATRIMONIO MUNICIPAL
 
 #### Capítulo I · Hacienda Municipal
 
@@ -3147,6 +3175,8 @@ Enajenación de bienes
 Para la enajenación, de bienes muebles e inmuebles de dominio privado propiedad del Municipio, deberá aprobarse por las dos terceras partes de los integrantes del Cabildo y sujetarse en lo conducente a lo dispuesto por la Ley del Patrimonio del Estado y Municipios.
 
 #### Capítulo IV · (SIC)
+
+Actos Administrativos Municipales
 
 ###### Artículo 185.
 
@@ -3212,7 +3242,7 @@ Nulidad por falta de competencia
 
 Los acuerdos, concesiones, permisos o autorizaciones que se otorguen por autoridades, servidores públicos municipales que carezcan de la competencia necesaria para ello, o los que se dicten por error, dolo o violencia, que perjudiquen o restrinjan los derechos del Municipio sobre sus bienes o cualquiera otra materia administrativa, serán anulados administrativamente por los ayuntamientos, con la previa audiencia de los interesados.
 
-### Título OCTAVO · PRESUPUESTO Y GASTO PÚBLICO MUNICIPAL
+### TÍTULO OCTAVO · PRESUPUESTO Y GASTO PÚBLICO MUNICIPAL
 
 #### Capítulo I · Disposiciones Generales
 
@@ -3244,21 +3274,23 @@ La Auditoría Superior del Estado podrá practicar visitas a las unidades admini
 
 ###### Artículo 196.
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2019*
-
 Revisión de informes
 
 Sin perjuicio de la revisión de los informes de avance de gestión financiera que los ayuntamientos de la Entidad deberán remitir a la Legislatura del Estado, por conducto de la Auditoría Superior, dentro de los plazos que establece la Ley de Fiscalización y Rendición de Cuentas del Estado de Zacatecas, presentarán además, la cuenta pública y la glosa mensual, los informes contable financieros, de obras y servicios públicos, así como aquéllos derivados de la administración, manejo y aplicación de recursos federales a su cargo.
 
+*Párrafo reformado POG 24-08-2019*
+
 La revisión por la Legislatura del Estado, de las cuentas públicas y demás informes de los ayuntamientos, debe relacionarse con la ejecución del Plan Municipal de Desarrollo y sus programas operativos anuales a fin de vincular el destino de los recursos con los objetivos y prioridades del Plan. A los informes anteriores se les incorporará el desempeño cumplido del Plan Municipal de Desarrollo y de los Programas Operativos Anuales en los términos que señala la Ley de Fiscalización y Rendición de Cuentas del Estado de Zacatecas.
+
+*Párrafo reformado POG 24-08-2019*
 
 ###### Artículo 197.
 
 Remisión de información
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE AGOSTO DE 2019*
-
 Con el propósito de que la Auditoría Superior del Estado esté en posibilidad de efectuar sus funciones, los ayuntamientos deberán remitirle los planes municipales de desarrollo, los programas operativos anuales, los programas de obras y servicios públicos, presupuestos de ingresos y egresos. Asimismo, Ley de Ingresos, Presupuesto de Egresos y copia certificada de la totalidad de las actas de Cabildo, en los términos y plazos que señala la Ley de Fiscalización y Rendición de Cuentas del Estado de Zacatecas.
+
+*Párrafo reformado POG 24-08-2019*
 
 La falta de presentación oportuna de la documentación e informes a que se refieren los artículos anteriores, así como de aquellos que solicite la Legislatura del Estado o la propia Auditoría Superior del Estado dará lugar a la imposición de las sanciones correspondientes.
 
@@ -3316,9 +3348,9 @@ Los municipios deben elaborar el Presupuesto de Egresos con perspectiva de géne
 
 Asimismo, deben tomar las medidas presupuestarias para garantizar el derecho de las mujeres a una vida libre de violencia, de conformidad con la normativa en la materia.
 
-*ADICIONADO, P.O. 4 DE OCTUBRE DE 2025*
-
 En todo caso, el Ayuntamiento respectivo deberá considerar en su Presupuesto de Egresos los recursos suficientes para que el Órgano Interno de Control cumpla con sus funciones de inspección, vigilancia y fiscalización del ejercicio de los recursos públicos, así como con las obligaciones y atribuciones que le confiere la Ley General de Responsabilidades Administrativas y demás normatividad aplicable.
+
+*Párrafo adicionado POG 04-10-2025 LXIV*
 
 El Presidente Municipal debe presentar al Ayuntamiento el proyecto de Presupuesto de Egresos a más tardar el 1 de diciembre del año anterior al de su ejercicio.
 
@@ -3480,27 +3512,27 @@ Presentación de cuentas públicas
 
 Para efectos de la revisión de las cuentas públicas municipales, los ayuntamientos informarán a la Legislatura del Estado, durante la primera quincena del mes de enero o durante el mes siguiente a su implantación o modificación, sobre las normas, procedimientos y sistemas de control interno que en materia contable determinen y apliquen.
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2019*
-
 Asimismo, deberán rendir a la Legislatura del Estado, por conducto de los servidores públicos obligados de acuerdo con la presente Ley, a más tardar el treinta de abril siguiente a la conclusión del año fiscal, la cuenta pública para su revisión y fiscalización.
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2019*
+*Párrafo reformado POG 24-08-2019*
 
 La cuenta pública de los Municipios deberá cumplir los requisitos establecidos en la Ley General de Contabilidad Gubernamental, estar acorde con los acuerdos y lineamientos que emita el órgano nacional en materia de armonización contable y bajo los términos establecidos en la Ley de Fiscalización y Rendición de Cuentas del Estado de Zacatecas.
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2019*
+*Párrafo reformado POG 24-08-2019*
 
 Por la no presentación de la cuenta pública se estará a lo dispuesto en la Ley General de Contabilidad Gubernamental, la Ley de Fiscalización y Rendición de Cuentas y demás disposiciones aplicables.
 
-###### Artículo 221.
+*Párrafo reformado POG 24-08-2019*
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2019*
+###### Artículo 221.
 
 Informes de avance de la gestión financiera
 
 Los ayuntamientos, de conformidad con lo establecido en la Ley de Fiscalización y Rendición de Cuentas del Estado de Zacatecas, deberán remitir a la Legislatura del Estado, como parte de la cuenta pública del ejercicio, durante los primeros veinte días de cada trimestre vencido, los informes de avance de la gestión financiera que contengan la información relativa al manejo administrativo y presupuestal del Municipio para que los revise en términos de ley.
 
-### Título NOVENO · PLANEACIÓN PARA EL DESARROLLO MUNICIPAL
+*Reformado POG 24-08-2019*
+
+### TÍTULO NOVENO · PLANEACIÓN PARA EL DESARROLLO MUNICIPAL
 
 #### Capítulo I · Desarrollo Municipal
 
@@ -3510,31 +3542,45 @@ Planeación democrática
 
 El Municipio debe promover su propio desarrollo mediante el método de planeación democrática y contribuir así al desarrollo integral del Estado de Zacatecas.
 
-*REFORMADO, P.O. 9 DE AGOSTO DE 2017*
-
 El Ayuntamiento es el responsable de la planeación del desarrollo municipal a través de un Comité de Planeación para el Desarrollo Municipal, el cual deberá constituirse dentro de los sesenta días naturales siguientes a la fecha de la instalación del mismo.
 
-###### Artículo 223.
+*Reformado POG 09-08-2017*
 
-*REFORMADO, P.O. 9 DE AGOSTO DE 2017*
+###### Artículo 223.
 
 Comité de Planeación Municipal
 
 El Comité de Planeación para el Desarrollo Municipal es la instancia responsable de la planeación en el ámbito municipal y estará integrado por:
 
+*Reformado POG 09-08-2017*
+
 I. El Presidente Municipal quien presidirá;
+
+*Reformado POG 09-08-2017*
 
 II. El número de regidores que designe el Cabildo;
 
+*Reformado POG 09-08-2017*
+
 III. Un Coordinador General, quien será el titular de la Unidad o Instituto Municipal de Planeación del municipio que corresponda;
+
+*Reformado POG 09-08-2017*
 
 IV. Un representante de la Coordinación;
 
+*Adicionado POG 09-08-2017*
+
 V. Los representantes de las dependencias o entidades de la administración pública federal y estatal que realicen programas en el Municipio;
+
+*Adicionado POG 09-08-2017*
 
 VI. Representantes de los Comités de Participación Social, de acuerdo al Reglamento que para tal efecto se expida, y
 
+*Adicionado POG 09-08-2017*
+
 VII. Los representantes de las organizaciones sociales y privadas en el municipio, de acuerdo al Reglamento que para tal efecto se expida.
+
+*Adicionado POG 09-08-2017*
 
 #### Capítulo II · Plan Municipal de Desarrollo
 
@@ -3544,9 +3590,9 @@ Objetivos del Plan
 
 El Plan Municipal de Desarrollo tendrá los objetivos siguientes:
 
-*REFORMADA, P.O. 30 DE SEPTIEMBRE DE 2023*
-
 I. Atender las demandas prioritarias de la población en obras y servicios públicos, poniendo especial atención en la función de seguridad pública, en su vertiente de prevención de la violencia y la delincuencia mediante la reducción de factores de riesgo en la generación de violencia y delincuencia, combatiendo las causas de éstas y estimulando la participación ciudadana;
+
+*Fracción adicionada POG 30-09-2023*
 
 II. Propiciar el desarrollo económico y social del Municipio;
 
@@ -3576,19 +3622,21 @@ Contenido del Plan Municipal de Desarrollo
 
 Los planes municipales de desarrollo deben contener un diagnóstico preciso sobre las condiciones socio-económicas y socio-culturales del Municipio; las metas a alcanzar, las estrategias a seguir, los plazos de ejecución, las dependencias y organismos responsables de su cumplimiento y las bases de coordinación y concertación que se requieren para su óptima aplicación.
 
-*REFORMADO, P.O. 9 DE AGOSTO DE 2017*
-
 El Plan Municipal de Desarrollo deberá elaborarse bajo criterios que permitan una relación estrecha y congruente en sus contenidos con el Plan Estatal de Desarrollo, el Plan Nacional de Desarrollo, así como con los programas sectoriales, especiales, regionales y territoriales que se deriven de éstos últimos, manteniendo una continuidad programática de mediano y largo plazos. Dicho Plan también deberá vincularse con los programas federales y estatales en materia de conectividad.
 
-###### Artículo 228.
+*Reformado POG 09-08-2017*
 
-*REFORMADO, P.O. 9 DE AGOSTO DE 2017*
+###### Artículo 228.
 
 Informes del avance programático
 
 En cumplimiento de los objetivos y metas establecidos en el Plan Municipal de Desarrollo, los titulares de las dependencias, organismos y demás servidores públicos serán responsables de que los programas se ejecuten con oportunidad, eficiencia y eficacia, atendiendo el mejoramiento de los indicadores para el desarrollo social y humano, y obligatoriamente enviarán al Comité de Planeación para el Desarrollo Municipal cada tres meses y cuando éste así lo solicite, los informes del avance programático para su revisión, seguimiento y evaluación.
 
+*Reformado POG 09-08-2017*
+
 Lo anterior con objeto de que dicho Comité pueda verificar periódicamente la relación que guardan las actividades con los objetivos, metas y prioridades del Plan y sus programas presupuestarios, así como evaluar los resultados de su ejecución y en su caso emitir los dictámenes de reconducción y optimización que correspondan.
+
+*Reformado POG 09-08-2017*
 
 ###### Artículo 229.
 
@@ -3678,13 +3726,13 @@ Cuando lo demande el interés social o lo requieran las circunstancias de tipo t
 
 ###### Artículo 237.
 
-*REFORMADO, P.O. 9 DE AGOSTO DE 2017*
-
 Coordinación y ejecución
 
 La coordinación en la ejecución del Plan y sus programas, debe proponerse por el Ayuntamiento al Ejecutivo del Estado a través del Comité de Planeación para el Desarrollo Municipal, en el marco del Convenio Único de Desarrollo Estado-Municipio.
 
-### Título DÉCIMO · DISPOSICIONES DE SUPLETORIEDAD
+*Reformado POG 09-08-2017*
+
+### TÍTULO DÉCIMO · DISPOSICIONES DE SUPLETORIEDAD
 
 #### Capítulo I · Bando de Policía y Gobierno
 
@@ -3934,15 +3982,13 @@ XII. Infracciones y sanciones.
 
 ###### Artículo 242 Bis.
 
-*ADICIONADO, P.O. 31 DE OCTUBRE DE 2026*
-
-Regulación panteones
-
 En los términos de la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas y la Ley en Materia de Desaparición y Búsqueda de Personas para el Estado, los Municipios expedirán reglamentos en materia de panteones, cementerios, servicios funerarios, crematorios, fosas comunes y cualquier espacio destinado a la disposición final de cuerpos humanos, ya sean instituciones públicas o privadas, en los que, al menos, se regulará:
 
 I. Elaborar registros precisos, digitalizados y actualizados de los cuerpos inhumados, cremados o trasladados, indicando características físicas, ubicación exacta, fecha y medio de disposición, y
 
 II. Vincular dichos registros al Sistema Nacional de Búsqueda, conforme a los lineamientos técnicos emitidos por la Comisión Nacional de Búsqueda.
+
+*Artículo adicionado POG 31-10-2026*
 
 ###### Artículo 243.
 
@@ -3960,7 +4006,7 @@ IV. Señalar con precisión las faltas e infracciones a los mismos y sus respect
 
 V. Precisar la autoridad encargada de la imposición de infracciones y sanciones, de acuerdo al Bando de Policía y Gobierno.
 
-### Título DÉCIMO PRIMERO · JUSTICIA, SANCIONES Y RECURSOS
+### TÍTULO DÉCIMO PRIMERO · JUSTICIA, SANCIONES Y RECURSOS
 
 #### Capítulo I · Impartición de Justicia
 
@@ -4018,11 +4064,11 @@ Si las circunstancias así lo ameritan, podrán imponerse al infractor simultán
 
 ###### Artículo 249.
 
-*REFORMADO, P.O. 24 DE AGOSTO DE 2019*
-
 No presentación de cuenta pública
 
 El Municipio, sus organismos paramunicipales y los servidores públicos que incumplan con la presentación de la cuenta pública dentro de los plazos que establece la ley, estarán a lo dispuesto en la Ley General de Contabilidad Gubernamental, la Ley de Fiscalización y Rendición de Cuentas y demás disposiciones aplicables.
+
+*Reformado POG 24-08-2019*
 
 ###### Artículo 250.
 
@@ -4034,73 +4080,55 @@ Los integrantes del Ayuntamiento, servidores públicos de la administración mun
 
 ###### Artículo 251.
 
-*REFORMADO EN SU PROEMIO, P.O. 13 DE SEPTIEMBRE DE 2017*
-
-Recurso de Revisión
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE SEPTIEMBRE DE 2017*
+Recurso de revisión
 
 En contra de los actos y resoluciones administrativos que emitan las autoridades municipales con motivo de la aplicación de la presente ley y de las disposiciones jurídicas que de ella emanen, procede el recurso administrativo de revisión.
 
 La interposición del recurso de revisión será optativa para el interesado, antes de acudir ante el Tribunal de lo Contencioso Administrativo del Estado y Municipios de Zacatecas.
 
+*Reformado POG 13-09-2017*
+
 ###### Artículo 252.
 
 Objeto del recurso
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE SEPTIEMBRE DE 2017*
-
 El recurso administrativo de revisión tiene por objeto la revocación, modificación o confirmación del acto o resolución impugnados, por la inexacta aplicación de la presente ley, o por haberse llevado a cabo un acto que conforme a la legislación esté afectado de nulidad.
-
-*ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2017*
 
 En caso de resultar procedente el recurso administrativo de revisión, se dispondrá la reposición del procedimiento a partir del último acto válido.
 
-###### Artículo 253.
+*Reformado POG 13-09-2017*
 
-*REFORMADO, P.O. 13 DE SEPTIEMBRE DE 2017*
+###### Artículo 253.
 
 Remisión del recurso
 
 La autoridad que emitió el acto o la resolución impugnada recibirá el recurso de revisión y lo remitirá al Secretario de Gobierno Municipal dentro de los tres días siguientes al de su presentación, para su trámite correspondiente.
 
-###### Artículo 254.
+*Reformado POG 13-09-2017*
 
-*[N. DE E. DEL ANÁLISIS DEL DECRETO DE REFORMAS 179, PUBLICADO EN EL P.O. DE 13 DE SEPTIEMBRE DE 2017, SE ADVIERTE QUE EL CONTENIDO DE LA PARTE FINAL DE ESTE PÁRRAFO, ES SIMILAR AL SEGUNDO PÁRRAFO DEL PRESENTE ARTÍCULO.]*
+###### Artículo 254.
 
 Término de impugnación
 
 El interesado dispondrá de quince días para impugnar el acto o la resolución que le causa agravio. Promoverá el recurso ante la autoridad emisora de ésta, mediante escrito en el que expresará:
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. ADICIONADO], P.O. 13 DE SEPTIEMBRE DE 2017*
-
 El recurso de revisión se presentará ante la autoridad emisora del acto o resolución, mediante escrito en el que se expresará:
 
-*REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2017*
-
 I. El nombre del recurrente así como el lugar que se señale para oír y recibir notificaciones y, en su caso, el nombre del tercero perjudicado;
-
-*REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2017*
 
 II. El acto o resolución que se recurre y fecha en que se le notificó o tuvo conocimiento del mismo;
 
 III. Los agravios que la resolución le causa;
 
-*ADICIONADA, P.O. 13 DE SEPTIEMBRE DE 2017*
-
 IV. La pretensión que se deduzca;
-
-*REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2017*
 
 V. En su caso, copia de la resolución o acto impugnado y de la notificación correspondiente. Tratándose de actos que por no haberse resuelto en tiempo se entiendan negados, deberá acompañarse el escrito de inicio del procedimiento, o documento sobre el cual no hubiere recaído resolución; y
 
-*REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2017*
-
 VI. Las pruebas que ofrezca, mismas que deberán tener relación directa con la resolución o acto impugnado, debiendo acompañar las documentales con que cuente, incluidas las que acrediten su personalidad jurídica cuando actúen en nombre y representación de otro o de personas morales.
 
-###### Artículo 255.
+*Reformado POG 13-09-2017*
 
-*REFORMADO, P.O. 13 DE SEPTIEMBRE DE 2017*
+###### Artículo 255.
 
 Audiencia de pruebas y alegatos
 
@@ -4112,13 +4140,13 @@ Concluida la audiencia, las partes tendrán un plazo de tres días para presenta
 
 La resolución se notificará personalmente al promovente, por oficio al titular de la autoridad que la dictó y por lista publicada en estrados a las demás autoridades que deban conocerla conforme a sus atribuciones, y a los terceros interesados.
 
-###### Artículo 256.
+*Reformado POG 13-09-2017*
 
-*REFORMADO EN SU PROEMIO, P.O. 13 DE SEPTIEMBRE DE 2017*
+###### Artículo 256.
 
 Suspensión y ejecución del acto impugnado
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE SEPTIEMBRE DE 2017*
+*Reformado POG 13-09-2017*
 
 La interposición del recurso administrativo de revisión suspenderá la ejecución del acto o resolución impugnados, siempre y cuando:
 
@@ -4130,43 +4158,31 @@ III. No se ocasionen daños o perjuicios a terceros, a menos que se garanticen �
 
 IV. Tratándose de multas, el recurrente garantice el crédito fiscal en cualquiera de las formas previstas en el Código Fiscal Municipal.
 
-*REFORMADO, P.O. 13 DE SEPTIEMBRE DE 2017*
-
 La autoridad deberá acordar, en su caso, la suspensión o denegación del acto o resolución impugnado dentro de los cinco días siguientes a la interposición del recurso, en cuyo defecto se entenderá por otorgada la suspensión.
+
+*Reformado POG 13-09-2017*
 
 ###### Artículo 257.
 
 Desechamiento del recurso
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE SEPTIEMBRE DE 2017*
-
 El recurso de revisión será desechado cuando:
-
-*REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2017*
 
 I. Sea notoriamente extemporáneo;
 
-*REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2017*
-
 II. Se tenga por no acreditada la personalidad e interés jurídico del recurrente; y
 
-*REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2017*
-
 III. Carezca de firma autógrafa del promovente, a menos que se firme antes del vencimiento del plazo para interponerlo.
+
+*Reformado POG 13-09-2017*
 
 ###### Artículo 258.
 
 Improcedencia
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE SEPTIEMBRE DE 2017*
-
 Es improcedente el recurso de revisión:
 
-*REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2017*
-
 I. Contra actos o resoluciones que sean materia de otro recurso que se encuentren pendientes de resolución, que hayan sido promovidos por el mismo recurrente y versen sobre el mismo acto impugnado;
-
-*REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2017*
 
 II. Contra actos o resoluciones que no afecten el interés jurídico del promovente;
 
@@ -4174,23 +4190,17 @@ III. Contra actos consumados de un modo irreparable;
 
 IV. Contra actos consentidos expresamente; y
 
-*REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2017*
-
 V. Cuando se esté tramitando ante los tribunales algún medio de defensa legal interpuesto por el promovente, que pueda tener por efecto modificar, revocar o declarar la nulidad el (sic) acto o resolución.
+
+*Reformado POG 13-09-2017*
 
 ###### Artículo 259.
 
 Sobreseimiento
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE SEPTIEMBRE DE 2017*
-
 Procede el Sobreseimiento del recurso de revisión cuando:
 
-*REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2017*
-
 I. El promovente se desista expresamente;
-
-*REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2017*
 
 II. Por fallecimiento del promovente durante el procedimiento, si el acto respectivo sólo afecta su persona;
 
@@ -4202,33 +4212,27 @@ V. Por falta de objeto o materia del acto respectivo; y
 
 VI. No se probare la existencia del acto.
 
+*Reformado POG 13-09-2017*
+
 ###### Artículo 260.
 
 Sentido de la resolución
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE SEPTIEMBRE DE 2017*
 
 La autoridad encargada emitirá su resolución en el sentido de:
 
 I. Desecharlo por improcedente o sobreseerlo;
 
-*REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2017*
-
 II. Confirmar el acto o resolución impugnado;
-
-*REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2017*
 
 III. Declarar la nulidad del acto o resolución impugnado revocándolos total o parcialmente; y
 
-*REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2017*
-
 IV. Modificar u ordenar el acto o resolución impugnado dictando uno nuevo cuando el recurso sea total o parcialmente resuelto a favor del recurrente.
+
+*Reformado POG 13-09-2017*
 
 ###### Artículo 261.
 
 Contenido de la resolución
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE SEPTIEMBRE DE 2017*
 
 La resolución del recurso se fundará en derecho y examinará todos y cada uno de los agravios hechos valer por el recurrente, respetando los derechos humanos del debido proceso, teniendo la autoridad la facultad de invocar hechos notorios; pero, cuando uno de los agravios sea suficiente para desvirtuar la validez del acto o resolución que hayan sido impugnados bastará con el examen de dicho punto.
 
@@ -4238,75 +4242,61 @@ Si la resolución ordena realizar un determinado acto o iniciar la reposición d
 
 La tramitación de la aclaración no constituirá recurso, ni suspenderá el plazo para la interposición de éste, y tampoco suspenderá la ejecución del acto.
 
-###### Artículo 262.
+*Reformado POG 13-09-2017*
 
-*REFORMADO, P.O. 13 DE SEPTIEMBRE DE 2017*
+###### Artículo 262.
 
 Juicio de Nulidad
 
 Contra las resoluciones de los ayuntamientos recaídas al recurso de revisión, procederá el juicio de nulidad ante el Tribunal de Justicia Administrativa del Estado de Zacatecas.
 
-###### Artículo 263.
+*Reformado POG 13-09-2017*
 
-*REFORMADO, P.O. 13 DE SEPTIEMBRE DE 2017*
+###### Artículo 263.
 
 Improcedencia del recurso
 
 El recurso de revisión se desechará por improcedente cuando se haga valer contra actos o resoluciones que hayan sido impugnados previamente ante dicho Tribunal.
 
+*Reformado POG 13-09-2017*
+
 ## TRANSITORIOS
 
-**Artículo Primero.**
+Vigencia y difusión
 
-La presente ley entrará en vigor al día siguiente al de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
+Artículo Primero. La presente ley entrará en vigor al día siguiente al de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
 Abrogación
 
-**Artículo Segundo.**
-
-Se abroga la Ley Orgánica del Municipio publicada mediante Decreto #351 en el Periódico Oficial, Órgano del Gobierno del Estado, en fecha 14 de septiembre de 2001.
+Artículo Segundo. Se abroga la Ley Orgánica del Municipio publicada mediante Decreto #351 en el Periódico Oficial, Órgano del Gobierno del Estado, en fecha 14 de septiembre de 2001.
 
 Derogación
 
-**Artículo Tercero.**
-
-Se derogan todas las disposiciones legales que se opongan a esta ley.
+Artículo Tercero. Se derogan todas las disposiciones legales que se opongan a esta ley.
 
 Vigencia específica
 
-**Artículo Cuarto.**
-
-La obligación a que se refieren los artículos 60 fracción III inciso c, y 202 quinto párrafo, relativa a la aprobación del Presupuesto de Egresos entrará en vigor para el ejercicio fiscal 2018. En lo correspondiente al ejercicio fiscal 2017, podrá aprobarse a más tardar el treinta de enero de 2017.
+Artículo Cuarto. La obligación a que se refieren los artículos 60 fracción III inciso c, y 202 quinto párrafo, relativa a la aprobación del Presupuesto de Egresos entrará en vigor para el ejercicio fiscal 2018. En lo correspondiente al ejercicio fiscal 2017, podrá aprobarse a más tardar el treinta de enero de 2017.
 
 Vigencia escalonada
 
-**Artículo Quinto.**
-
-Las disposiciones de esta ley relativas a la materia de disciplina financiera, entrarán en vigor en los plazos señalados en los artículos transitorios de la Ley de Disciplina Financiera.
+Artículo Quinto. Las disposiciones de esta ley relativas a la materia de disciplina financiera, entrarán en vigor en los plazos señalados en los artículos transitorios de la Ley de Disciplina Financiera.
 
 Plazo para reglamentación
 
-**Artículo Sexto.**
-
-Los Ayuntamientos, en un plazo de ciento ochenta días naturales, contados a partir de la entrada en vigor de la presente ley, expedirán o, en su caso, adecuarán, el Bando de Policía y Gobierno, los reglamentos y disposiciones administrativas necesarias, conforme lo establecido en esta ley.
+Artículo Sexto. Los Ayuntamientos, en un plazo de ciento ochenta días naturales, contados a partir de la entrada en vigor de la presente ley, expedirán o, en su caso, adecuarán, el Bando de Policía y Gobierno, los reglamentos y disposiciones administrativas necesarias, conforme lo establecido en esta ley.
 
 Seguimiento de la Auditoría
 
-**Artículo Séptimo.**
-
-La Auditoría Superior del Estado dará seguimiento a las contrataciones y basificaciones del personal de la administración pública municipal. En específico las llevadas a cabo en los últimos seis meses de su ejercicio, a que se refiere el artículo 62 fracción VII de esta ley.
+Artículo Séptimo. La Auditoría Superior del Estado dará seguimiento a las contrataciones y basificaciones del personal de la administración pública municipal. En específico las llevadas a cabo en los últimos seis meses de su ejercicio, a que se refiere el artículo 62 fracción VII de esta ley.
 
 Plazo para expedir Gaceta Municipal
 
-**Artículo Octavo.**
-
-Los Ayuntamientos expedirán, en un plazo de ciento veinte días naturales, su Gaceta del Municipio Libre.
+Artículo Octavo. Los Ayuntamientos expedirán, en un plazo de ciento veinte días naturales, su Gaceta del Municipio Libre.
 
 Irretroactividad
 
-**Artículo Noveno.**
-
-Los actos jurídicos, asuntos, trámites y los recursos administrativos instaurados antes de la entrada en vigor de la presente ley, se substanciarán y resolverán conforme a las disposiciones de la ley que se abroga.
+Artículo Noveno. Los actos jurídicos, asuntos, trámites y los recursos administrativos instaurados antes de la entrada en vigor de la presente ley, se substanciarán y resolverán conforme a las disposiciones de la ley que se abroga.
 
 COMUNÍQUESE AL EJECUTIVO DEL ESTADO PARA SU PROMULGACIÓN Y PUBLICACIÓN.
 
@@ -4316,159 +4306,111 @@ Y para que llegue al conocimiento de todos y se le dé el debido cumplimiento, m
 
 DADO en el Despacho del Poder Ejecutivo del Estado, a los veinticuatro días del mes de noviembre del año dos mil dieciséis. EL GOBERNADOR DEL ESTADO DE ZACATECAS.- ALEJANDRO TELLO CRISTERNA. LA SECRETARIA GENERAL DE GOBIERNO.- FABIOLA GILDA TORRES RODRÍGUEZ. Rúbricas.
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+**ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO**
 
-P.O. 9 DE AGOSTO DE 2017.
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE ZACATECAS (03 DE DICIEMBRE DE 2016). PUBLICACIÓN ORIGINAL.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NO. 189.- QUE CONTIENE LA LEY DE PLANEACIÓN DEL ESTADO DE ZACATECAS Y SUS MUNICIPIOS, REFORMAS A LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL ESTADO DE ZACATECAS Y REFORMAS A LA LEY ORGÁNICA DEL MUNICIPIO DEL ESTADO DE ZACATECAS".]*
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE ZACATECAS (9 DE AGOSTO DE 2017).
 
-**Transitorio PRIMERO.**
+DECRETO NO. 189.- QUE CONTIENE LA LEY DE PLANEACIÓN DEL ESTADO DE ZACATECAS Y SUS MUNICIPIOS, REFORMAS A LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL ESTADO DE ZACATECAS Y REFORMAS A LA LEY ORGÁNICA DEL MUNICIPIO DEL ESTADO DE ZACATECAS.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-**Transitorio SEGUNDO.**
+SEGUNDO. Se abroga la Ley de Planeación para el Desarrollo del Estado de Zacatecas, contenida en el Decreto No. 229, publicado en el Suplemento al número 37 del Periódico Oficial, Órgano del Gobierno del Estado, de fecha 7 de mayo de 2003, y se derogan las disposiciones que contravengan al presente Decreto en materia de planeación del Estado.
 
-Se abroga la Ley de Planeación para el Desarrollo del Estado de Zacatecas, contenida en el Decreto No. 229, publicado en el Suplemento al número 37 del Periódico Oficial, Órgano del Gobierno del Estado, de fecha 7 de mayo de 2003, y se derogan las disposiciones que contravengan al presente Decreto en materia de planeación del Estado.
+TERCERO. El Ejecutivo del Estado y los Ayuntamientos, en el ámbito de sus respectivas competencias, deberán emitir en un término no mayor a ciento veinte días naturales siguientes a la entrada en vigor de este ordenamiento, los reglamentos y disposiciones referidas en el presente Decreto.
 
-**Transitorio TERCERO.**
+CUARTO. Para efectos de este Decreto, el Ejecutivo del Estado enviará el 8 de septiembre de 2018 el Programa General Prospectivo a la Legislatura del Estado para su aprobación.
 
-El Ejecutivo del Estado y los Ayuntamientos, en el ámbito de sus respectivas competencias, deberán emitir en un término no mayor a ciento veinte días naturales siguientes a la entrada en vigor de este ordenamiento, los reglamentos y disposiciones referidas en el presente Decreto.
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE ZACATECAS (13 DE SEPTIEMBRE DE 2017).
 
-**Transitorio CUARTO.**
+DECRETO 141.- SE REFORMA LA LEY ORGÁNICA DEL MUNICIPIO DEL ESTADO DE ZACATECAS.
 
-Para efectos de este Decreto, el Ejecutivo del Estado enviará el 8 de septiembre de 2018 el Programa General Prospectivo a la Legislatura del Estado para su aprobación.
+Artículo primero. El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-P.O. 13 DE SEPTIEMBRE DE 2017.
+Artículo segundo. Se derogan todas las disposiciones que se opongan a este Decreto.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 141.- SE REFORMA LA LEY ORGÁNICA DEL MUNICIPIO DEL ESTADO DE ZACATECAS”.]*
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE ZACATECAS (13 DE SEPTIEMBRE DE 2017).
 
-**Artículo primero.**
+DECRETO 178.- POR EL QUE SE ADICIONA LA LEY ORGÁNICA DEL MUNICIPIO DEL ESTADO DE ZACATECAS.
 
-El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
+Artículo primero. El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-**Artículo segundo.**
+Artículo segundo. En el Presupuesto de Egresos Municipal que se apruebe por el Ayuntamiento para el ejercicio fiscal que corresponda, deberán preverse los recursos materiales y humanos, con los que contará la Contraloría Municipal para el ejercicio de sus atribuciones, mismos que deberán proponerse directamente en el anteproyecto que para tal efecto formule el Contralor Municipal.
 
-Se derogan todas las disposiciones que se opongan a este Decreto.
+Artículo tercero. Se derogan todas las disposiciones que se opongan a este Decreto.
 
-P.O. 13 DE SEPTIEMBRE DE 2017.
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE ZACATECAS (13 DE SEPTIEMBRE DE 2017).
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 178.- POR EL QUE SE ADICIONA LA LEY ORGÁNICA DEL MUNICIPIO DEL ESTADO DE ZACATECAS”.]*
+DECRETO 179.- SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DEL MUNICIPIO DEL ESTADO DE ZACATECAS
 
-**Artículo primero.**
+Artículo primero. El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
+Artículo Segundo. Se derogan todas las disposiciones que se opongan a este Decreto.
 
-**Artículo segundo.**
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE ZACATECAS (13 DE SEPTIEMBRE DE 2017).
 
-En el Presupuesto de Egresos Municipal que se apruebe por el Ayuntamiento para el ejercicio fiscal que corresponda, deberán preverse los recursos materiales y humanos, con los que contará la Contraloría Municipal para el ejercicio de sus atribuciones, mismos que deberán proponerse directamente en el anteproyecto que para tal efecto formule el Contralor Municipal.
+DECRETO 180.- SE ADICIONA LA LEY ORGÁNICA DEL MUNICIPIO DEL ESTADO DE ZACATECAS.
 
-**Artículo tercero.**
+Artículo primero. El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-Se derogan todas las disposiciones que se opongan a este Decreto.
+Artículo segundo. Se derogan todas las disposiciones que se opongan a este Decreto.
 
-P.O. 13 DE SEPTIEMBRE DE 2017.
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE ZACATECAS (21 DE FEBRERO DE 2018).
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 179.- SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DEL MUNICIPIO DEL ESTADO DE ZACATECAS”.]*
+DECRETO 214.- POR EL QUE SE ADICIONA UN TERCER PÁRRAFO AL INCISO B, DEL ARTÍCULO 31 DE LA LEY ORGÁNICA DEL MUNICIPIO DEL ESTADO DE ZACATECAS, EN MATERIA DE EMISIÓN DE CARTAS DE RESIDENCIA, DE ÚLTIMA RESIDENCIA Y DE CARTAS DE ORIGEN.
 
-**Artículo primero.**
+Artículo único. El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (4 DE JULIO DE 2018).
 
-**Artículo Segundo.**
+DECRETO 400.- SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DEL MUNICIPIO DEL ESTADO DE ZACATECAS.
 
-Se derogan todas las disposiciones que se opongan a este Decreto.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Zacatecas.
 
-P.O. 13 DE SEPTIEMBRE DE 2017.
+SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO 180.- SE ADICIONA LA LEY ORGÁNICA DEL MUNICIPIO DEL ESTADO DE ZACATECAS".]*
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (24 DE AGOSTO DE 2019).
 
-**Artículo primero.**
+DECRETO 151.- SE REFORMA Y ADICIONA LA LEY ORGÁNICA DEL MUNICIPIO DEL ESTADO DE ZACATECAS.
 
-El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano de Gobierno del Estado.
 
-**Artículo segundo.**
+ARTÍCULO SEGUNDO. Se derogan las disposiciones que se opongan al presente Decreto.
 
-Se derogan todas las disposiciones que se opongan a este Decreto.
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (04 DE AGOSTO DE 2021)
 
-P.O. 21 DE FEBRERO DE 2018.
+DECRETO 698.- SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DEL MUNICIPIO DEL ESTADO DE ZACATECAS.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO NO. 214.- POR EL QUE SE ADICIONA UN TERCER PÁRRAFO AL INCISO B, DEL ARTÍCULO 31 DE LA LEY ORGÁNICA DEL MUNICIPIO DEL ESTADO DE ZACATECAS, EN MATERIA DE EMISIÓN DE CARTAS DE RESIDENCIA, DE ÚLTIMA RESIDENCIA Y DE CARTAS DE ORIGEN”.]*
+Artículo Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano de Gobierno del Estado.
 
-**Artículo único.**
+Artículo Segundo. Se derogan todas las disposiciones que contravengan el presente Decreto.
 
-El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
+Artículo Tercero. Las menciones que se hagan en otras leyes a la contraloría municipal, se entenderán hechas al Órgano Interno de Control.
 
-P.O. 4 DE JULIO DE 2018.
+Artículo Cuarto. Los municipios deberán adecuar su normatividad interna a las disposiciones del presente Decreto en el plazo de noventa días, contado a partir de su entrada en vigor.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 400.- SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DEL MUNICIPIO DEL ESTADO DE ZACATECAS”.]*
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (04 DE SEPTIEMBRE DE 2021).
 
-**Transitorio PRIMERO.**
+*Fe de Erratas correspondiente al Decreto # 698 que REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DEL MUNICIPIO DEL ESTADO DE ZACATECAS, contenido en el Suplemento 3 al número 62 del Periódico Oficial, Órgano de Gobierno del Estado, de fecha 4 de agosto de 2021.*
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Zacatecas.
+PERIÓDICIO OFICIAL DEL GOBIERNO DEL ESTADO (30 DE SEPTIEMBRE DE 2023)
 
-**Transitorio SEGUNDO.**
+DECRETO No. 309.- Mediante el cual se reforman y adicionan diversas disposiciones de las siguientes Leyes: Ley Orgánica de la Administración Pública, Ley Orgánica del Municipio, Ley para la atención de los Zacatecanos Migrantes y sus familias, Ley Orgánica del Poder Legislativo y Ley Orgánica del Poder Judicial.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Zacatecas.
 
-P.O. 24 DE AGOSTO DE 2019.
+Segundo. Se derogan todas aquellas disposiciones que se opongan al presente Decreto.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 151.- POR EL CUAL SE REFORMA Y ADICIONA LA LEY ORGÁNICA DEL MUNICIPIO DEL ESTADO DE ZACATECAS”.]*
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (30 DE SEPTIEMBRE DE 2023).
 
-**Artículo primero.**
+DECRETO No. 311.- Se reforman la Ley del Sistema Estatal de Seguridad Pública de Zacatecas, la Ley para la Prevención Social de la Violencia y la Delincuencia con Participación Ciudadana para el Estado de Zacatecas y la Ley Orgánica del Municipio del Estado de Zacatecas.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano de Gobierno del Estado.
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Zacatecas.
 
-**Artículo segundo.**
+Segundo. Se derogan aquellas disposiciones que se opongan al presente Decreto.
 
-Se derogan las disposiciones que se opongan al presente Decreto.
-
-P.O. 4 DE AGOSTO DE 2021.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO No. 698.- SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DEL MUNICIPIO DEL ESTADO DE ZACATECAS”.]*
-
-**Artículo Primero.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano de Gobierno del Estado.
-
-**Artículo Segundo.**
-
-Se derogan todas las disposiciones que contravengan el presente Decreto.
-
-**Artículo Tercero.**
-
-Las menciones que se hagan en otras leyes a la contraloría municipal, se entenderán hechas al Órgano Interno de Control.
-
-**Artículo Cuarto.**
-
-Los municipios deberán adecuar su normatividad interna a las disposiciones del presente Decreto en el plazo de noventa días, contado a partir de su entrada en vigor.
-
-P.O. 30 DE SEPTIEMBRE DE 2023.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 309.- MEDIANTE EL CUAL SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LAS SIGUIENTES LEYES: CUARTO.- SE ADICIONA EL INCISO I) A LA FRACCIÓN I DEL ARTÍCULO 60 DE LA LEY ORGÁNICA DEL MUNICIPIO DEL ESTADO DE ZACATECAS, RECORRIÉNDOSE EN EL ORDEN LAS SUBSECUENTES”.]*
-
-**Transitorio Primero.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Zacatecas.
-
-**Transitorio Segundo.**
-
-Se derogan todas aquellas disposiciones que se opongan al presente Decreto.
-
-P.O. 30 DE SEPTIEMBRE DE 2023.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO No. 311.- SE REFORMAN LA LEY DEL SISTEMA ESTATAL DE SEGURIDAD PÚBLICA DE ZACATECAS, LA LEY PARA LA PREVENCIÓN SOCIAL DE LA VIOLENCIA Y LA DELINCUENCIA CON PARTICIPACIÓN CIUDADANA PARA EL ESTADO DE ZACATECAS Y LA LEY ORGÁNICA DEL MUNICIPIO DEL ESTADO DE ZACATECAS”.]*
-
-**Transitorio Primero.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Zacatecas.
-
-**Transitorio Segundo.**
-
-Se derogan aquellas disposiciones que se opongan al presente Decreto.
-
-**Transitorio Tercero.**
-
-Dentro de los 30 días naturales siguientes a la publicación de este decreto, los Municipios que correspondan, instalarán las comisiones edilicias de prevención social de la violencia y la delincuencia.
+Tercero. Dentro de los 30 días naturales siguientes a la publicación de este decreto, los Municipios que correspondan, instalarán las comisiones edilicias de prevención social de la violencia y la delincuencia.
 
 Dentro de los 60 días naturales siguientes a la publicación de este Decreto, se conformarán las Áreas Municipales de Prevención y se designará a sus titulares.
 
@@ -4476,144 +4418,84 @@ Con el objeto de dar cumplimiento a lo previsto en el párrafo segundo del artí
 
 Dentro de los cuatro meses siguientes a la publicación de este decreto, los ayuntamientos del estado informarán a esta Legislatura sobre el cumplimiento de las disposiciones de este mismo instrumento legislativo.
 
-**Transitorio Cuarto.**
+Cuarto. De conformidad con la Ley de Austeridad, Disciplina y Responsabilidad Financiera del Estado de Zacatecas y sus Municipios, los ayuntamientos destinarán las partidas presupuestales correspondientes, para cumplir con lo establecido en este decreto.
 
-De conformidad con la Ley de Austeridad, Disciplina y Responsabilidad Financiera del Estado de Zacatecas y sus Municipios, los ayuntamientos destinarán las partidas presupuestales correspondientes, para cumplir con lo establecido en este decreto.
+Quinto. Para efectos del contenido de los artículos 6 fracción VIII, 15 fracción I, 16 fracción I, 23 al 27, 30 y 31 de la Ley para la Prevención Social de la Violencia y la Delincuencia con Participación Ciudadana para el Estado de Zacatecas, el Programa Estatal de Prevención Social de la Violencia y la Delincuencia de la actual administración gubernamental, deberá estar aprobado y publicado dentro de los treinta días naturales siguientes a la entrada en vigor del presente Decreto.
 
-**Transitorio Quinto.**
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (03 DE FEBRERO DE 2024).
 
-Para efectos del contenido de los artículos 6 fracción VIII, 15 fracción I, 16 fracción I, 23 al 27, 30 y 31 de la Ley para la Prevención Social de la Violencia y la Delincuencia con Participación Ciudadana para el Estado de Zacatecas, el Programa Estatal de Prevención Social de la Violencia y la Delincuencia de la actual administración gubernamental, deberá estar aprobado y publicado dentro de los treinta días naturales siguientes a la entrada en vigor del presente Decreto.
+DECRETO No. 445.- Se reforman y adicionan diversos artículos del Código Territorial y Urbano para el Estado de Zacatecas y sus Municipios y la Ley Orgánica del Municipio del Estado de Zacatecas.
 
-P.O. 3 DE FEBRERO DE 2024.
+Artículo Primero. El presente Decreto entrará en vigor al siguiente día de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NO. 445 POR EL QUE "SE ADICIONA LA FRACCIÓN XXVI AL ARTÍCULO 103 RECORRIÉNDOSE LA SIGUIENTE EN ORDEN SUBSECUENTE Y SE ADICIONA LA FRACCIÓN X AL ARTÍCULO 109 DE LA LEY ORGÁNICA DEL MUNICIPIO DEL ESTADO DE ZACATECAS”.]*
+Artículo Segundo. Se establece un plazo no mayor a noventa días para que se los Ayuntamientos modifiquen en lo conducente las disposiciones reglamentarias y establecer el procedimiento para el saneamiento y limpia de lotes baldíos, construcciones inconclusas y casas abandonadas, en los términos del presente Decreto.
 
-**Artículo Primero.**
+Artículo Tercero. Se derogan las disposiciones que contravengan el presente Decreto.
 
-El presente Decreto entrará en vigor al siguiente día de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (04 DE OCTUBRE DE 2025). (DECRETO # 562 LXIV LEGISLATURA).
 
-**Artículo Segundo.**
+DECRETO No. 562.- Se Reforman y Adicionan diversas disposiciones de la Ley Orgánica del Municipio del Estado de Zacatecas.
 
-Se establece un plazo no mayor a noventa días para que se (sic) los Ayuntamientos modifiquen en lo conducente las disposiciones reglamentarias y establecer el procedimiento para el saneamiento y limpia de lotes baldíos, construcciones inconclusas y casas abandonadas, en los términos del presente Decreto.
+Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Artículo Tercero.**
+Segundo. Se derogan todas aquellas disposiciones legales y reglamentarias que se opongan al contenido del presente decreto.
 
-Se derogan las disposiciones que contravengan el presente Decreto.
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (15 DE OCTUBRE DE 2025). DECRETO # 131.
 
-P.O. 4 DE OCTUBRE DE 2025.
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial Órgano del Gobierno del Estado de Zacatecas.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO No. 562.- SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DEL MUNICIPIO DEL ESTADO DE ZACATECAS".]*
+Segundo. Se abroga la Ley de Transparencia y Acceso a la Información Pública del Estado de Zacatecas, aprobada mediante Decreto 603 y publicada en el Periódico Oficial, Órgano del Gobierno del Estado de Zacatecas, el 2 de junio del 2016.
 
-**Transitorio Primero.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Transitorio Segundo.**
-
-Se derogan todas aquellas disposiciones legales y reglamentarias que se opongan al contenido del presente decreto.
-
-P.O. 15 DE OCTUBRE DE 2025.
-
-*[N. DE E. TRANSITORIOS DEL “LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL ESTADO DE ZACATECAS”.]*
-
-**Transitorio Primero.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial Órgano del Gobierno del Estado de Zacatecas.
-
-**Transitorio Segundo.**
-
-Se abroga la Ley de Transparencia y Acceso a la Información Pública del Estado de Zacatecas, aprobada mediante Decreto 603 y publicada en el Periódico Oficial, Órgano del Gobierno del Estado de Zacatecas, el 2 de junio del 2016.
-
-**Transitorio Tercero.**
-
-Las personas servidoras públicas del Instituto Zacatecano de Transparencia, Acceso a la Información y Protección de Datos Personales que dejen de prestar sus servicios en el mencionado Instituto y que estén obligadas a presentar declaración patrimonial y de intereses, de conformidad con las disposiciones jurídicas aplicables, lo realizarán en los sistemas de la Secretaría de la Función Pública habilitados para tales efectos o en los medios que esta determine y conforme a la normativa aplicable. Lo anterior también es aplicable a las personas que se hayan desempeñado como servidoras públicas en el mencionado Instituto y que a la fecha de entrada en vigor del presente Decreto aún tengan pendiente cumplir con la presentación de la declaración patrimonial y de intereses final.
+Tercero. Las personas servidoras públicas del Instituto Zacatecano de Transparencia, Acceso a la Información y Protección de Datos Personales que dejen de prestar sus servicios en el mencionado Instituto y que estén obligadas a presentar declaración patrimonial y de intereses, de conformidad con las disposiciones jurídicas aplicables, lo realizarán en los sistemas de la Secretaría de la Función Pública habilitados para tales efectos o en los medios que esta determine y conforme a la normativa aplicable. Lo anterior también es aplicable a las personas que se hayan desempeñado como servidoras públicas en el mencionado Instituto y que a la fecha de entrada en vigor del presente Decreto aún tengan pendiente cumplir con la presentación de la declaración patrimonial y de intereses final.
 
 Las personas que dentro de los diez días previos a la entrada en vigor del presente Decreto se hayan desempeñado como personas servidoras públicas del Instituto Zacatecano de Transparencia, Acceso a la Información y Protección de Datos Personales, con función de nivel de Director, análogo o superior, incluyendo a las personas Comisionadas, deben presentar acta administrativa de transferencia, conforme a los formatos y directrices que establezca la Comisión de Transición. Dicha entrega no implica liberación alguna de responsabilidades que pudiera llegarse a determinar por la autoridad competente con posterioridad.
 
 La Secretaría de la Función Pública del Poder Ejecutivo tendrá las facultades del Órgano Interno de Control del Instituto Zacatecano de Transparencia, Acceso a la Información y Protección de Datos Personales conforme a la Ley General de Responsabilidades Administrativas, a partir de la extinción del organismo.
 
-**Transitorio Cuarto.**
+Cuarto. El titular de Transparencia para el Pueblo de Zacatecas será nombrado por el Gobernador del Estado en un plazo que no podrá exceder de 15 días hábiles posteriores a la entrada en vigor del presente Decreto.
 
-El titular de Transparencia para el Pueblo de Zacatecas será nombrado por el Gobernador del Estado en un plazo que no podrá exceder de 15 días hábiles posteriores a la entrada en vigor del presente Decreto.
+Quinto. La Secretaría de la Función Pública realizará la transferencia del personal y de los recursos materiales necesarios para el funcionamiento de Transparencia para el Pueblo de Zacatecas, en un plazo máximo que no podrá exceder de 30 días hábiles a la entrada en vigor del presente Decreto.
 
-**Transitorio Quinto.**
+Sexto. La Secretaría de la Función Pública podrá transferir en comodato bienes materiales para el funcionamiento de las diferentes Autoridades Garantes conforme a la disponibilidad y a la necesidad, para que dichas autoridades puedan instalarse y comenzar a funcionar.
 
-La Secretaría de la Función Pública realizará la transferencia del personal y de los recursos materiales necesarios para el funcionamiento de Transparencia para el Pueblo de Zacatecas, en un plazo máximo que no podrá exceder de 30 días hábiles a la entrada en vigor del presente Decreto.
-
-**Transitorio Sexto.**
-
-La Secretaría de la Función Pública podrá transferir en comodato bienes materiales para el funcionamiento de las diferentes Autoridades Garantes conforme a la disponibilidad y a la necesidad, para que dichas autoridades puedan instalarse y comenzar a funcionar.
-
-**Transitorio Séptimo.**
-
-Los plazos y términos de recepción de documentos, juicios contenciosos, recursos y demás medios de impugnación presentados ante el Instituto Zacatecano de Transparencia Acceso a la Información y Protección de Datos Personales y la Secretaría de la Función Pública y demás Autoridades Garantes estarán suspendidos hasta 120 días naturales improrrogables, posteriores a la entrada en vigor del presente Decreto; con excepción de las solicitudes de acceso a la información que se tramitan mediante la PNT o a través de cualquier medio reconocido para realizarlas.
+Séptimo. Los plazos y términos de recepción de documentos, juicios contenciosos, recursos y demás medios de impugnación presentados ante el Instituto Zacatecano de Transparencia Acceso a la Información y Protección de Datos Personales y la Secretaría de la Función Pública y demás Autoridades Garantes estarán suspendidos hasta 120 días naturales improrrogables, posteriores a la entrada en vigor del presente Decreto; con excepción de las solicitudes de acceso a la información que se tramitan mediante la PNT o a través de cualquier medio reconocido para realizarlas.
 
 Dicho plazo podrá acotarse mediante declaratoria pública que emitan las Autoridades Garantes en el ámbito de su competencia, informando a los ciudadanos que han concluido con sus procesos de instalación y se encuentran en condiciones de reiniciar la atención de trámites, en dicho supuesto la suspensión concluirá al día siguiente de que se realice la publicación de dicha declaratoria.
 
-**Transitorio Octavo.**
+Octavo. Cumplido el plazo de extinción del Instituto Zacatecano de Transparencia, Acceso a la Información y Protección de Datos Personales, establecido en el artículo segundo transitorio del Decreto número 124, del 7 de junio de 2025, por el cual se emitieron reformas y adiciones a la Constitución Política del Estado Libre y Soberano de Zacatecas, en materia de simplificación orgánica, la persona servidora pública que, previo a la extinción, ocupaba la presidencia de dicho Organismo, asumirá las facultades y obligaciones de liquidadora en los términos de la normatividad aplicable.
 
-Cumplido el plazo de extinción del Instituto Zacatecano de Transparencia, Acceso a la Información y Protección de Datos Personales, establecido en el artículo segundo transitorio del Decreto número 124, del 7 de junio de 2025, por el cual se emitieron reformas y adiciones a la Constitución Política del Estado Libre y Soberano de Zacatecas, en materia de simplificación orgánica, la persona servidora pública que, previo a la extinción, ocupaba la presidencia de dicho Organismo, asumirá las facultades y obligaciones de liquidadora en los términos de la normatividad aplicable.
+Noveno. La Legislatura del Estado tendrá un plazo improrrogable de 90 días naturales, posteriores a la entrada en vigor del presente Decreto para actualizar y reformar las leyes que determinan atribuciones u obligaciones en materia de transparencia y protección de datos personales.
 
-**Transitorio Noveno.**
+PERIÓDICO OFICIAL DE GOBIERNO DEL ESTADO (30 DE SEPTIEMBRE DE 2026).
 
-La Legislatura del Estado tendrá un plazo improrrogable de 90 días naturales, posteriores a la entrada en vigor del presente Decreto para actualizar y reformar las leyes que determinan atribuciones u obligaciones en materia de transparencia y protección de datos personales.
+DECRETO No. 109.- Se reforman diversos artículos de la Ley Orgánica de la Administración Pública del Estado de Zacatecas y la Ley Orgánica del Municipio del Estado de Zacatecas.
 
-P.O. 30 DE SEPTIEMBRE DE 2026.
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Zacateas.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NO. 109 “SE REFORMAN DIVERSOS ARTÍCULOS DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL ESTADO DE ZACATECAS Y LA LEY ORGÁNICA DEL MUNICIPIO DEL ESTADO DE ZACATECAS”.]*
+ARTÍCULO SEGUNDO. Se derogan todas aquellas disposiciones que contravengan el presente instrumento.
 
-**Artículo PRIMERO.**
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (31 DE OCTUBRE DE 2026).
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Zacateas.
+DECRETO No. 375.- Se expide la Ley en Materia de Desaparición y Búsqueda de Personas para el Estado de Zacatecas y se reforman y adicionan diversas disposiciones de la Ley Orgánica de la Fiscalía General de Justicia del Estado de Zacatecas; de la Ley Orgánica del Municipio del Estado de Zacatecas; de la Ley que establece el procedimiento de Declaración Especial de Ausencia para Personas Desaparecidas en el Estado de Zacatecas; de la Ley de Salud del Estado de Zacatecas; de la Ley de Educación del Estado de Zacatecas; del Código Territorial y Urbano para el Estado de Zacatecas y sus Municipios; y de la Ley Orgánica del Poder Legislativo del Estado de Zacatecas.
 
-**Artículo SEGUNDO.**
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, órgano del Gobierno del Estado.
 
-Se derogan todas aquellas disposiciones que contravengan el presente instrumento.
+Segundo. Se abroga la Ley en Materia de Desaparición Forzada de Personas y Desaparición cometida por Particulares para el Estado de Zacatecas, contenida en el Decreto número 356, publicado en el Suplemento 1 al 10 del Periódico Oficial, Órgano del Gobierno del Estado, correspondiente al 1° de febrero de 2020.
 
-P.O. 31 DE OCTUBRE DE 2026.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 375.- SE EXPIDE LA LEY EN MATERIA DE DESAPARICIÓN Y BÚSQUEDA DE PERSONAS PARA EL ESTADO DE ZACATECAS Y SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA FISCALÍA GENERAL DE JUSTICIA DEL ESTADO DE ZACATECAS; DE LA LEY ORGÁNICA DEL MUNICIPIO DEL ESTADO DE ZACATECAS; DE LA LEY QUE ESTABLECE EL PROCEDIMIENTO DE DECLARACIÓN ESPECIAL DE AUSENCIA PARA PERSONAS DESAPARECIDAS EN EL ESTADO DE ZACATECAS; DE LA LEY DE SALUD DEL ESTADO DE ZACATECAS; DE LA LEY DE EDUCACIÓN DEL ESTADO DE ZACATECAS; DEL CÓDIGO TERRITORIAL Y URBANO PARA EL ESTADO DE ZACATECAS Y SUS MUNICIPIOS; Y DE LA LEY ORGÁNICA DEL PODER LEGISLATIVO DEL ESTADO DE ZACATECAS”.]*
-
-**Transitorio Primero.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, órgano del Gobierno del Estado.
-
-**Transitorio Segundo.**
-
-Se abroga la Ley en Materia de Desaparición Forzada de Personas y Desaparición cometida por Particulares para el Estado de Zacatecas, contenida en el Decreto número 356, publicado en el Suplemento 1 al 10 del Periódico Oficial, Órgano del Gobierno del Estado, correspondiente al 1° de febrero de 2020.
-
-**Transitorio Tercero.**
-
-En el Presupuesto de Egresos del Estado de Zacatecas, para el Ejercicio Fiscal 2027, se establecerán las partidas presupuestales para la implementación de lo previsto en este Decreto.
+Tercero. En el Presupuesto de Egresos del Estado de Zacatecas, para el Ejercicio Fiscal 2027, se establecerán las partidas presupuestales para la implementación de lo previsto en este Decreto.
 
 Respecto de las modificaciones establecidas en los artículos 43 Quáter y 43 Quinquies, se deberán destinar recursos suficientes para el debido funcionamiento de los resguardos forenses y el mantenimiento de la acreditación de los servicios periciales.
 
-**Transitorio Cuarto.**
+Cuarto. Dentro de los sesenta días siguientes a la entrada en vigor de este Decreto, el Titular del Poder Ejecutivo publicará en el Periódico Oficial, Órgano del Gobierno del Estado, el reglamento de esta Ley. En ese mismo plazo, el Ejecutivo publicará en dicha gaceta gubernamental, las reformas al Reglamento Interior de la Secretaría General de Gobierno.
 
-Dentro de los sesenta días siguientes a la entrada en vigor de este Decreto, el Titular del Poder Ejecutivo publicará en el Periódico Oficial, Órgano del Gobierno del Estado, el reglamento de esta Ley.
+Quinto. Los Municipios podrán establecer en sus presupuestos de egresos las partidas presupuestales correspondientes para la implementación de este Decreto.
 
-En ese mismo plazo, el Ejecutivo publicará en dicha gaceta gubernamental, las reformas al Reglamento Interior de la Secretaría General de Gobierno.
+Sexto. Dentro de los noventa días siguientes a la entrada en vigor de este instrumento legislativo, los Municipios armonizarán su normatividad para adecuarla al presente Decreto.
 
-**Transitorio Quinto.**
+Séptimo. En las leyes de ingresos municipales para el ejercicio fiscal 2027, se podrá establecer la exención sobre el pago de derechos por concepto de inhumación y expedición de actas de defunción, de aquellas personas que tengan la calidad de víctima por los delitos de desaparición en cualquiera de sus modalidades.
 
-Los Municipios podrán establecer en sus presupuestos de egresos las partidas presupuestales correspondientes para la implementación de este Decreto.
+Octavo. Dentro de los noventa días siguientes a la entrada en vigor de este Decreto, se publicará en el Periódico Oficial, Órgano del Gobierno del Estado, el Programa Estatal de Búsqueda de Personas o, en su caso, armonizarlo a lo establecido en este Decreto.
 
-**Transitorio Sexto.**
+Noveno. Dentro de los treinta días siguientes a la entrada en vigor de este Decreto, el titular del Poder Ejecutivo del Estado emitirá la convocatoria a que se refiere el artículo 23 de la Ley en Materia de Desaparición y Búsqueda de Personas para el Estado de Zacatecas.
 
-Dentro de los noventa días siguientes a la entrada en vigor de este instrumento legislativo, los Municipios armonizarán su normatividad para adecuarla al presente Decreto.
-
-**Transitorio Séptimo.**
-
-En las leyes de ingresos municipales para el ejercicio fiscal 2027, se podrá establecer la exención sobre el pago de derechos por concepto de inhumación y expedición de actas de defunción, de aquellas personas que tengan la calidad de víctima por los delitos de desaparición en cualquiera de sus modalidades.
-
-**Transitorio Octavo.**
-
-Dentro de los noventa días siguientes a la entrada en vigor de este Decreto, se publicará en el Periódico Oficial, Órgano del Gobierno del Estado, el Programa Estatal de Búsqueda de Personas o, en su caso, armonizarlo a lo establecido en este Decreto.
-
-**Transitorio Noveno.**
-
-Dentro de los treinta días siguientes a la entrada en vigor de este Decreto, el titular del Poder Ejecutivo del Estado emitirá la convocatoria a que se refiere el artículo 23 de la Ley en Materia de Desaparición y Búsqueda de Personas para el Estado de Zacatecas.
-
-**Transitorio Décimo.**
-
-Dentro de los noventa días siguientes a la entrada en vigor de este Decreto, los municipios publicarán en el Periódico Oficial, Órgano del Gobierno del Estado, los reglamentos a que se refiere el artículo 242 Bis de la Ley Orgánica del Municipio del Estado.
+Décimo. Dentro de los noventa días siguientes a la entrada en vigor de este Decreto, los municipios publicarán en el Periódico Oficial, Órgano del Gobierno del Estado, los reglamentos a que se refiere el artículo 242 Bis de la Ley Orgánica del Municipio del Estado.

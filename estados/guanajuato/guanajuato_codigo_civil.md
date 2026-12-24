@@ -7,17 +7,11 @@ jurisdiction: Guanajuato
 published: '1967-05-14'
 last_reform: '2026-11-25'
 articles: 3106
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=9891&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-07'
+source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3755/CCG_REF_25Nov2026.doc
+publisher: H. Congreso del Estado de Guanajuato
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
-congress_source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3755/CCG_REF_25Nov2026.doc
-corrected_articles:
-- '473'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+audit_date: '2026-12-23'
 ---
 
 # Código Civil para el Estado de Guanajuato
@@ -98,7 +92,7 @@ Cuando haya conflicto de derechos, a falta de ley expresa que sea aplicable, la 
 
 La ignorancia de las leyes no excusa su cumplimiento; pero los encargados de su aplicación, teniendo en cuenta el notorio atraso intelectual de algunos individuos, su apartamiento de las vías de comunicación o su miserable situación económica, oyendo al Ministerio Público, podrán eximirlos de las sanciones en que hubieren incurrido por la falta de cumplimiento de la ley que ignoraban o de ser posible concederles un plazo para que la cumplan siempre que no se trate de leyes que afecten directamente el interés público.
 
-## Libro PRIMERO · De las personas
+## LIBRO PRIMERO · De las personas
 
 ### Título Primero · De las personas físicas
 
@@ -226,7 +220,7 @@ El funcionamiento del Registro Civil está a cargo de la Dirección General del 
 
 Los Oficiales del Registro Civil tienen a su cargo autorizar los actos del estado civil y extender las actas relativas a nacimientos, matrimonios y defunciones; así como realizar las anotaciones en las actas respectivas en los casos de reconocimiento de hijos, reconocimiento de la identidad de género, adopción, divorcio, e inscripción de las ejecutorias que declaren la ausencia, la presunción de muerte, la tutela y la pérdida o limitación de la capacidad legal para administrar bienes.
 
-*ADICIONADO, P.O. 25 DE NOVIEMBRE DE 2026*
+*ADICIONADO, P.O. 25 DE NOVIEMBRE DEL 2026*
 
 Las actas relativas a los actos del estado civil, cuando la persona interesada lo solicite, deberán expedirse en formatos Braille o letra ampliada, garantizando con ello el acceso al conocimiento de los asientos registrales en sistema de lectura apto para personas con discapacidad visual.
 
@@ -466,9 +460,9 @@ Las declaraciones de nacimiento se harán presentando a la persona a registrar a
 
 Todos los registros de nacimiento llevados a cabo en la Oficialía del Registro Civil, serán gratuitos. El Oficial del Registro Civil expedirá sin costo la primera copia certificada del acta de registro de nacimiento.
 
-###### Artículo 63.
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.
+###### Artículo 63.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 11 DE SEPTIEMBRE DE 2015*
 
@@ -524,7 +518,7 @@ IX. El nombre, domicilio y nacionalidad de los abuelos, según proceda; y
 
 X. El nombre, edad, domicilio y, en su caso, parentesco con el registrado, si la presentación la realiza una persona distinta a los padres.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *REFORMADO, P.O. 11 DE SEPTIEMBRE DE 2015*
 
@@ -554,15 +548,13 @@ c) No se emplearán diminutivos, salvo aquellos determinados por los usos y cost
 
 Para el caso del registro extemporáneo de personas adultas, llevarán los mismos nombres propios con los que se acrediten; y
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 3 DE NOVIEMBRE DE 2025*
+*REFORMADA, P.O. 03 DE NOVIEMBRE DE 2025*
 
 II. Para la asignación de los apellidos se observará lo siguiente:
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 3 DE NOVIEMBRE DE 2025*
+*REFORMADA, P.O. 03 DE NOVIEMBRE DE 2025*
 
 a) Cuando el registrado se presente como hijo nacido dentro de matrimonio o comparezcan ambos padres a reconocerlo, éstos decidirán libremente y de común acuerdo el orden de los apellidos.
-
-*ADICIONADO, P.O. 3 DE NOVIEMBRE DE 2025*
 
 En caso de que los padres no se pongan de acuerdo en el orden de los apellidos, el oficial del Registro Civil lo determinará atendiendo al interés superior de la niñez y estabilidad familiar;
 
@@ -622,13 +614,13 @@ IV. Promover y tramitar la adopción pronta de la niña, niño o adolescente cua
 
 V. De ser procedente, conforme a este Código y el resto del marco jurídico aplicable, promover y tramitar el juicio de pérdida de la patria potestad; así como su adopción a falta de sucesores idóneos para el ejercicio de la patria potestad; o según el caso, asegurarse de la reincorporación o incorporación de la niña, niño o adolescente con el o los familiares que correspondan legalmente.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2023*
+*REFORMADA, P.O. 31 DE MAYO DE 2023*
 
 Para los efectos de la fracción III, la Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato o las Procuradurías Auxiliares, en su caso, tendrán la tutela de la niña, niño o adolescente.
 
 ###### Artículo 74.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2023*
+*ARTÍCULO REFORMADO, P.O. 31 DE MAYO DE 2023*
 
 La misma obligación de recurrir a la Procuraduría de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato o a las Procuradurías Auxiliares, la tienen los jefes, directores o administradores de los centros de reclusión y de cualquier casa de comunidad, hospitales, casas de maternidad e inclusas, respecto de las niñas, niños y adolescentes nacidos, abandonados o expuestos en ellas.
 
@@ -636,13 +628,13 @@ Cuando se encuentren niñas, niños o adolescentes internos en asilos o establec
 
 ###### Artículo 75.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2023*
+*ARTÍCULO REFORMADO, P.O. 31 DE MAYO DE 2023*
 
 En las actas que se levanten en estos casos, se expresará la edad aparente de la niña, niño o adolescente, su sexo y el nombre y apellidos que se le pongan, de acuerdo a las actuaciones realizadas por la Procuraduría de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato, o las Procuradurías Auxiliares en cumplimiento de lo señalado por el artículo 73 de este Código.
 
 ###### Artículo 76.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2023*
+*ARTÍCULO REFORMADO, P.O. 31 DE MAYO DE 2023*
 
 Si con el expósito o abandonado referido en el artículo 73 de este Código, se hubieren encontrado papeles, alhajas u otros objetos que puedan conducir a la identificación de aquél, la Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes o las Procuradurías Auxiliares las depositarán ante el Ministerio Público respectivo, mencionándolo en sus actuaciones y dando formal recibo de ellos al que recoja a la niña, niño o adolescente.
 
@@ -662,7 +654,7 @@ El Oficial del Registro Civil que reciba alguna de las constancias a que se refi
 
 ###### Artículo 79.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2023*
+*ARTÍCULO REFORMADO, P.O. 31 DE MAYO DE 2023*
 
 Si al dar aviso del fallecimiento de una niña o niño, no ha sido registrado su nacimiento en el plazo que marca el artículo 63 de este Código, se levantarán dos actas, una de defunción y otra de nacimiento, haciendo la anotación del fallecimiento en esta última.
 
@@ -672,7 +664,11 @@ Si al dar aviso del fallecimiento de una niña o niño, no ha sido registrado su
 
 Cuando se trate de parto múltiple, se levantará un acta por cada uno de los nacidos, en las que además de los requisitos que señala el artículo 66 de este Código, se harán constar las particularidades que los distingan y el orden de su nacimiento, según las noticias que proporcione el médico, el cirujano, la partera o las personas que hayan asistido el parto.
 
-#### Capítulo III · De las anotaciones de reconocimiento de hijos y de la expedición de la nueva acta de nacimiento
+#### Capítulo III · De las anotaciones de reconocimiento de hijos y de la expedición
+
+*REFORMADA SU DENOMINACIÓN, P.O. 24 DE OCTUBRE DE 2023*
+
+de la nueva acta de nacimiento
 
 ###### Artículo 81.
 
@@ -740,13 +736,13 @@ A partir de la anotación de reconocimiento, el Oficial del Registro Civil corre
 
 La anotación correspondiente al reconocimiento quedará reservada y no se publicará ni expedirá constancia alguna que haga mención al reconocimiento, salvo a solicitud de la persona titular del acta, de quien ejerza la patria potestad, de quien haya efectuado el reconocimiento u otorgado su consentimiento para la realización del acto, o autoridad ministerial o judicial.
 
+*CAPITULO ADICIONADO CON SU ARTÍCULO 87-B, P.O. 27 DE DICIEMBRE DE 2024*
+
 #### Capítulo III Bis · De las anotaciones de reconocimiento de la identidad de género
 
 ###### Artículo 87-B.
 
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2024*
-
-A partir de la anotación de reconocimiento de la identidad de género en el acta de nacimiento original y en las actas del estado civil, el Oficial del Registro Civil correspondiente deberá expedir una nueva acta con los datos que deriven reconocimiento.
+A partir de la anotación de reconocimiento de la identidad de género en el acta de nacimiento original y en las actas del estado civil, el Oficial del Registro Civil correspondiente deberá expedir una nueva acta con los datos que deriven del reconocimiento.
 
 La anotación correspondiente al reconocimiento de la identidad de género quedará reservada y no se publicará ni expedirá constancia alguna que haga mención al reconocimiento, salvo a solicitud de la persona interesada, de autoridad ministerial o de autoridad judicial.
 
@@ -762,17 +758,19 @@ La persona interesada podrá solicitar la rectificación de actas tantas veces l
 
 #### Capítulo IV · De las anotaciones derivadas de la adopción simple
 
+*REFORMADA SU DENOMINACIÓN, P.O. 27 DE DICIEMBRE DE 2011*
+
 ###### Artículo 88.
 
-(DEROGADO, P.O. 18 DE DICIEMBRE DE 2025)
+DEROGADO, P.O. 18 DE DICIEMBRE DE 2025.
 
 ###### Artículo 89.
 
-(DEROGADO, P.O. 18 DE DICIEMBRE DE 2025)
+DEROGADO, P.O. 18 DE DICIEMBRE DE 2025.
 
 ###### Artículo 90.
 
-(DEROGADO, P.O. 18 DE DICIEMBRE DE 2025)
+DEROGADO, P.O. 18 DE DICIEMBRE DE 2025.
 
 ###### Artículo 91.
 
@@ -780,7 +778,7 @@ La persona interesada podrá solicitar la rectificación de actas tantas veces l
 
 ###### Artículo 92.
 
-(DEROGADO, P.O. 18 DE DICIEMBRE DE 2025)
+DEROGADO, P.O. 18 DE DICIEMBRE DE 2025.
 
 #### Capítulo V · De las actas de tutela
 
@@ -846,9 +844,9 @@ La solicitud deberá ser firmada por los solicitantes, si alguno no pudiere o no
 
 A la solicitud a que se refiere el artículo anterior, se acompañarán los requisitos que establezca el Reglamento del Registro Civil.
 
-###### Artículo 103.
+*PÁRRAFO REFORMADO, P.O. 08 DICIEMBRER 2022*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE DICIEMBRE DE 2022*
+###### Artículo 103.
 
 Recibida la solicitud y cumplidos los requisitos, el Registro Civil, previamente a la celebración del matrimonio, deberá informar de manera gratuita a los pretendientes, en la que se les hará saber los derechos y obligaciones que nacen del matrimonio, y los efectos que produce éste respecto a los bienes y con relación a los hijos, además se les dará información sobre salud reproductiva y planificación familiar, así como de prevención, detección, atención, sanción y erradicación de violencia familiar y de violencia de género. De la información proporcionada deberá levantarse constancia que firmarán los pretendientes.
 
@@ -947,6 +945,8 @@ El Oficial del Registro Civil que sin motivo justificado retarde la celebración
 (DEROGADO, P.O. 27 DE DICIEMBRE DE 2011)
 
 #### Capítulo VIII · De las anotaciones de divorcio
+
+*REFORMADA SU DENOMINACIÓN, P.O. 27 DE DICIEMBRE DE 2011*
 
 ###### Artículo 117.
 
@@ -1102,6 +1102,8 @@ Los Oficiales del Registro Civil al momento de levantar un acta de defunción, d
 
 #### Capítulo X · De las anotaciones de las ejecutorias que declaren la incapacidad legal para administrar bienes, la ausencia o la presunción de muerte
 
+*REFORMADA SU DENOMINACIÓN, P.O. 27 DE DICIEMBRE DE 2011*
+
 ###### Artículo 134.
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2011*
@@ -1128,6 +1130,8 @@ Cuando se recobre la capacidad legal para administrar, se presente la persona de
 
 #### Capítulo XI · De las modificaciones de las actas del estado civil
 
+*REFORMADA SU DENOMINACIÓN, P.O. 27 DE DICIEMBRE DE 2011*
+
 ###### Artículo 136-A.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
@@ -1136,7 +1140,7 @@ Las modificaciones a las actas del estado civil, solamente se podrán realizar a
 
 La rectificación podrá ser administrativa o judicial.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2015*
 
@@ -1167,6 +1171,8 @@ IV. Los que según los artículos 404, 405 y 406 de este Código pueden continua
 V. Aquéllos cuyo carácter de herederos de las personas a que se refieren las fracciones I y II, depende de la rectificación del acta.
 
 ##### Sección Primera · De las rectificaciones administrativas de las actas del estado civil
+
+*ADICIONADA, P.O. 27 DE DICIEMBRE DE 2011*
 
 ###### Artículo 138.
 
@@ -1200,9 +1206,9 @@ b) Firma autógrafa o huella digital del solicitante hecha en presencia del Ofic
 
 c) Autorización de las personas para imponerse del contenido del expediente y recibir documentos, en su nombre y representación; y
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2024*
+*REFORMADA, P.O. 27 DE DICIEMBRE DE 2024*
 
-d) Precisión de los errores que contenga el acta que se pretende rectificar o las adecuaciones que amerite, expresando los argumentos en los cuales se sustenta la petición. En el caso de la rectificación de actas de nacimiento y del estado civil por reconocimiento de la identidad de género, bastará la voluntad de la persona para llevar a cabo la rectificación de sus datos en la que exprese el nombre elegido y la identidad de género autopercibida.
+d) Precisión de los errores que contenga el acta que se pretende rectificar o las adecuaciones que amerite, expresando los argumentos en los cuales se sustenta la petición. En el caso de la rectificación de actas de nacimiento y del estado civil por reconocimiento de la identidad de género, bastará la voluntad de la persona para llevar a cabo la rectificación de sus datos en la que exprese el nombre elegido y la identidad de género autopercibida; y
 
 II. A la solicitud se acompañarán los siguientes documentos:
 
@@ -1210,7 +1216,7 @@ a) Acta que se pretenda corregir, certificada por el Oficial del Registro Civil 
 
 b) Identificación oficial con fotografía del solicitante, conforme al Reglamento; y
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2024*
+*REFORMADA, P.O. 27 DE DICIEMBRE DE 2024*
 
 c) Los documentos suficientes que acrediten la petición de la persona interesada, con excepción de la rectificación de actas de nacimiento y del estado civil por reconocimiento de la identidad de género, sin que el Registro Civil pueda requerir o exigir pruebas que la sustenten.
 
@@ -1236,6 +1242,8 @@ La tramitación del asentamiento de actas del Registro Civil, así como su recti
 
 ##### Sección Segunda · De las rectificaciones judiciales de las actas del estado civil
 
+*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 27 DE DICIEMBRE DE 2011*
+
 ###### Artículo 140-A.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011) (F. DE E., P.O. 10 DE FEBRERO DE 2012*
@@ -1245,6 +1253,8 @@ La rectificación judicial es procedente en los casos no previstos por los artí
 Cuando la sentencia que conceda la rectificación de acta cause ejecutoria, se comunicará al Oficial del Registro Civil y éste asentará la anotación correspondiente en el acta rectificada.
 
 ##### Sección Tercera · De las aclaraciones de las actas del estado civil
+
+*ADICIONADA, P.O. 27 DE DICIEMBRE DE 2011*
 
 ###### Artículo 141.
 
@@ -1337,6 +1347,10 @@ La tramitación, rectificación o aclaración de actas del estado civil inexiste
 Con la resolución que conceda la aclaración se procederá a hacer la anotación en el acta aclarada.
 
 Una vez resuelta y asentada la aclaración, el dato que corresponda no podrá ser objeto de aclaración posterior.
+
+(ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN,
+
+P.O. 27 DE DICIEMBRE DE 2011)
 
 #### Capítulo XII · De la nulidad de las actas del registro civil
 
@@ -1460,7 +1474,7 @@ VII. La fuerza o miedo graves. En caso de rapto subsiste el impedimento entre el
 
 VIII. La embriaguez habitual, la morfinomanía, eteromanía y el uso indebido y persistente de las demás drogas enervantes. Las enfermedades o conformaciones especiales que sean contrarias a los fines del matrimonio, bien porque impidan las funciones relativas, bien porque sean contagiosas e incurables o bien porque científicamente hagan prever algún perjuicio grave o degeneración para los descendientes en ese matrimonio. La impotencia no será impedimento cuando exista por la edad o por otra causa cualquiera, en alguno o en ambos contrayentes y sea conocida de ellos;
 
-IX. (DEROGADA, P.O. 28 DE OCTUBRE DE 2022)
+IX. (DEROGADA, P.O. 28 OCTUBRE 2022).
 
 X. El matrimonio subsistente con persona distinta de aquella con quien se pretenda contraer.
 
@@ -1474,7 +1488,7 @@ El adoptante no puede contraer matrimonio con el adoptado o sus descendientes, e
 
 ###### Artículo 155.
 
-(DEROGADO, P.O. 27 DE MAYO DE 2022)
+(DEROGADO, P.O. 27 MAYO 2022)
 
 ###### Artículo 156.
 
@@ -1510,23 +1524,23 @@ El sostenimiento, administración, dirección y atención del hogar se distribui
 
 En el supuesto de que alguno de los cónyuges estuviere imposibilitado para trabajar y careciere de bienes propios, los gastos serán por cuenta del otro cónyuge y se cubrirán con bienes de él.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2025*
+*REFORMADO, P.O. 18 DE DICIEMBRE DEL 2025*
 
 En caso de que las personas cónyuges no estuvieren conformes sobre alguno de los puntos indicados, el Juez de lo Civil competente procurará avenirlos, si no lo lograre, resolverá sin necesidad de juicio lo que fuere más conveniente atendiendo a las circunstancias y características personales de cada uno de ellos.
 
 ###### Artículo 162.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2025*
+*REFORMADO, P.O. 18 DE DICIEMBRE DEL 2025*
 
 El cónyuge tendrá siempre derecho preferente sobre los productos de los bienes del otro cónyuge y sobre sus sueldos, salarios o emolumentos por las cantidades que correspondan para su alimentación y la de sus hijos menores. También tendrá derecho preferente sobre los bienes propios del otro cónyuge para la satisfacción del mismo objeto. El cónyuge puede pedir el aseguramiento de los bienes para hacer efectivos estos derechos.
 
 ###### Artículo 163.
 
-(DEROGADO, P.O. 18 DE DICIEMBRE DE 2025)
+DEROGADO, P.O. 18 DE DICIEMBRE DEL 2025.
 
 ###### Artículo 164.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2025*
+*REFORMADO, P.O. 18 DE DICIEMBRE DEL 2025*
 
 Las personas cónyuges tendrán en el hogar autoridad y consideraciones iguales; por lo tanto, en caso de que hubiera hijos, de común acuerdo, arreglarán todo lo relativo a la educación, establecimiento y la administración de los bienes que a estos pertenezcan.
 
@@ -1552,7 +1566,7 @@ Cada cónyuge podrá oponerse a que el otro desempeñe acciones que lesionen el 
 
 ###### Artículo 169.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2025*
+*REFORMADO, P.O. 18 DE DICIEMBRE DEL 2025*
 
 Las personas cónyuges tienen capacidad para administrar, contratar o disponer de sus bienes propios y ejercitar las acciones u oponer las excepciones que a ellos corresponden sin que para tal objeto necesiten consentimiento o autorización de su cónyuge, salvo lo que se estipule en las capitulaciones matrimoniales, sobre administración de los bienes.
 
@@ -1574,7 +1588,7 @@ El contrato de compraventa sólo puede celebrarse entre los cónyuges cuando el 
 
 ###### Artículo 174.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2025*
+*REFORMADO, P.O. 18 DE DICIEMBRE DEL 2025*
 
 Las personas cónyuges podrán ejercitar los derechos y acciones que tengan el uno en contra del otro; pero la prescripción entre ellos no corre mientras dure el matrimonio.
 
@@ -1582,7 +1596,9 @@ Las personas cónyuges podrán ejercitar los derechos y acciones que tengan el u
 
 Son nulos los pactos que los esposos hicieren contra las leyes o los naturales fines del matrimonio.
 
-#### Capítulo III · Del contrato de matrimonio con relación a los bienes Disposiciones generales
+#### Capítulo III · Del contrato de matrimonio con relación a los bienes
+
+Disposiciones generales
 
 ###### Artículo 176.
 
@@ -1758,6 +1774,8 @@ El marido responde a la mujer y ésta a aquél, de los daños y perjuicios que l
 
 #### Capítulo VI · De la sociedad legal
 
+*DEROGADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 29 DE ENERO DE 1982*
+
 ###### Artículo 209.
 
 (DEROGADO, P.O. 29 DE ENERO DE 1982)
@@ -1848,6 +1866,8 @@ El marido responde a la mujer y ésta a aquél, de los daños y perjuicios que l
 
 #### Capítulo VII · De la administración de la sociedad legal
 
+*DEROGADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 29 DE ENERO DE 1982*
+
 ###### Artículo 231.
 
 (DEROGADO, P.O. 29 DE ENERO DE 1982)
@@ -1937,6 +1957,8 @@ El marido responde a la mujer y ésta a aquél, de los daños y perjuicios que l
 (DEROGADO, P.O. 29 DE ENERO DE 1982)
 
 #### Capítulo VIII · De la liquidación de la sociedad legal
+
+*DEROGADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 29 DE ENERO DE 1982*
 
 ###### Artículo 253.
 
@@ -2254,7 +2276,7 @@ Es ilícito pero no nulo el matrimonio:
 
 I. Cuando se ha contraído estando pendiente la decisión de un impedimento que sea susceptible de dispensa;
 
-*REFORMADA, P.O. 27 DE MAYO DE 2022*
+*REFORMADA, P.O. 27 DE MAYO 2022*
 
 II. Cuando no se haya otorgado la previa dispensa que requiere el artículo 156.
 
@@ -2636,29 +2658,29 @@ Los alimentos para el concebido comprenden, además, los gastos de atención mé
 
 El obligado a dar alimentos cumple la obligación asignando una pensión adecuada al acreedor alimentario o incorporándolo a la familia. Si el acreedor se opone justificadamente a ser incorporado, compete al Juez, según las circunstancias, fijar la manera de ministrar los alimentos.
 
-*ADICIONADO, P.O. 19 DE JULIO DE 2021*
+*PARRAFO ADICIONADO, P.O. 19 DE JULIO DE 2021*
 
 El obligado, por virtud de medidas provisionales, sentencias o convenios judiciales, que incumpla con la pensión o la ministración de alimentos sin causa justificada por un período de noventa días, se constituirá en deudor alimentario. Para tal efecto, el Juez ordenará a la Dirección General de Registros Públicos de la Propiedad y Notarías la inscripción en el Registro de Deudores Alimentarios.
 
-*ADICIONADO, P.O. 19 DE JULIO DE 2021*
+*PARRAFO ADICIONADO, P.O. 19 DE JULIO DE 2021*
 
 El Juez ordenará al Registro Público de la Propiedad a efecto de que se anote, en el sistema de folios reales sobre aquellos bienes de los cuales sea titular el deudor moroso, a efecto de que no se generen actos posteriores mediante los cuales se pretenda transmitir, modificar, gravar o extinguir el dominio del bien o de cualquier derecho real sobre el mismo y garantizar el derecho del acreedor alimentario.
 
-*ADICIONADO, P.O. 19 DE JULIO DE 2021*
+*PARRAFO ADICIONADO, P.O. 19 DE JULIO DE 2021*
 
 El Registro Público de la Propiedad deberá verificar el sistema de folios reales a efecto de constatar en los casos en que el deudor alimentario pretenda transmitir, modificar, gravar, limitar o extinguir la propiedad de bienes raíces o cualquier derecho real, a efecto de informar al Juez para que éste resuelva lo que a su derecho corresponda y, en tanto no se resuelva, no podrá realizarse la inscripción.
 
-*ADICIONADO, P.O. 19 DE JULIO DE 2021*
+*PARRAFO ADICIONADO, P.O. 19 DE JULIO DE 2021*
 
 El deudor alimentario declarado judicialmente como moroso, que acredite con posterioridad ante la misma autoridad que realizó la citada declaratoria, que han sido pagados en su totalidad los adeudos, podrá solicitar a dicha autoridad la cancelación de la inscripción.
 
-*ADICIONADO, P.O. 19 DE JULIO DE 2021*
+*PARRAFO ADICIONADO, P.O. 19 DE JULIO DE 2021*
 
 El Juez, en los casos que proceda, cancelará las inscripciones a que se refiere este artículo.
 
 ###### Artículo 363-A.
 
-*ADICIONADO, P.O. 19 DE JULIO DE 2021*
+*ARTÍCULO ADICIONADO, P.O. 19 DE JULIO DE 2021*
 
 La Dirección General de Registros Públicos de la Propiedad y Notarías para efectos del artículo anterior, deberá inscribir la declaratoria de deudor alimentario en los inmuebles, en que este, sea propietario.
 
@@ -2852,21 +2874,17 @@ Los herederos del marido, excepto en el caso del artículo anterior, no podrán 
 
 ###### Artículo 391.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2022*
-
 Si la viuda, la divorciada, o la mujer cuyo matrimonio fuere declarado nulo, contrajeran nuevas nupcias dentro del plazo de trescientos días contados a partir de la disolución del mismo, la filiación del hijo que naciere después de celebrado el nuevo matrimonio, se establecerá conforme a las reglas siguientes:
 
 I. Se presume que el hijo es del primer matrimonio si nace dentro de los trescientos días siguientes a la disolución del mismo y antes de ciento ochenta días de la celebración del segundo;
 
 II. Se presume que el hijo es del segundo marido si nace después de ciento ochenta días, de la celebración del segundo matrimonio, aunque el nacimiento tenga lugar dentro de los trescientos días posteriores a la disolución del primer matrimonio.
 
-*DEROGADO SEGUNDO PÁRRAFO, P.O. 27 DE MAYO DE 2022*
+*DEROGADO, P.O. 27 DE MAYO DE 2022*
 
 III. El hijo se presume nacido fuera de matrimonio si nace antes de ciento ochenta días de la celebración del segundo matrimonio y después de trescientos días de la disolución del primero;
 
 IV. El desconocimiento de un hijo, de parte del marido o de sus herederos, se hará por demanda en forma ante el juez competente. Todo desconocimiento practicado de otra manera es nulo.
-
-*ADICIONADO, P.O. 27 DE MAYO DE 2022*
 
 Contra las presunciones establecidas en las fracciones I, II y III se admitirán los métodos científicos que permitan probar con certeza que la paternidad no le corresponde a quien se atribuye.
 
@@ -3108,19 +3126,19 @@ El término para contradecir el reconocimiento será el de sesenta días, contad
 
 La madre que hubiere reconocido a su hijo podrá contradecir el reconocimiento hecho sin su consentimiento por un tercero; en tal caso quedará éste sin efecto, y la cuestión relativa a la paternidad se resolverá en el juicio contradictorio por ella iniciado.
 
-###### Artículo 436.
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.
+###### Artículo 436.
 
 *REFORMADO, P.O. 11 DE SEPTIEMBRE DE 2015*
 
 Cuando el padre y la madre que no vivan juntos reconozcan al hijo en el mismo acto o el reconocimiento se efectúe sucesivamente, ejercerán la patria potestad y darán cumplimiento a las obligaciones a su cargo de manera coordinada y respetuosa; en caso de que no lo hicieren, el Juez de Primera Instancia de lo Civil, oyendo a los padres, resolverá lo que creyere más conveniente a los intereses del menor.
 
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE DEROGACIÓN, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
+
 ###### Artículo 437.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2015)
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE DEROGACIÓN, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.
 
 ###### Artículo 438.
 
@@ -3226,7 +3244,7 @@ La edad máxima para poder adoptar señalada en la fracción I de este artículo
 
 ###### Artículo 449.
 
-REFORMADO, P.O. 30 DE JULIO DE 1996)
+*REFORMADO, P.O. 30 DE JULIO DE 1996*
 
 El tutor no puede adoptar al pupilo, sino hasta después que hayan sido definitivamente aprobadas las cuentas de la tutela.
 
@@ -3310,11 +3328,13 @@ Si las personas señaladas en el artículo 452 no consienten en la adopción, de
 
 ###### Artículo 455.
 
-*REFORMADO, P.O. 7 DE ABRIL DE 2022*
+*REFORMADO, P.O. 07 DE ABRIL DE 2022*
 
 El trámite de la adopción se hará conforme a lo establecido en los artículos 874, 875 y 876 del Código de Procedimientos Civiles.
 
-#### Capítulo VI · De la adopción
+#### Capítulo VI · De la adopción plena
+
+*ADICIONADO, P.O. 30 DE JULIO DE 1996*
 
 ###### Artículo 456.
 
@@ -3330,11 +3350,9 @@ El adoptado llevará los apellidos del o de los adoptantes.
 
 ###### Artículo 458.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE DICIEMBRE DE 2025*
+*PÁRRAFO REFORMADO, P.O. 18 DE DICIEMBRE DE 2025*
 
 La resolución judicial que apruebe la adopción contendrá la orden al Oficial del Registro Civil, para que cancele en su caso el acta de nacimiento de la persona adoptada así como para que levante el acta de nacimiento en la que figuren como padre o madre, él, la o los adoptantes; como hijo, la persona adoptada y como abuelos, los padres de aquél o aquellos, y demás datos que se requieran conforme a la ley, sin hacer mención sobre la adopción.
-
-*REFORMADO, P.O. 30 DE JULIO DE 1996*
 
 El duplicado del expediente y a resolución judicial se guardarán en el apéndice del acta quedando absolutamente prohibido dar información sobre ellos, salvo orden de Juez competente.
 
@@ -3346,67 +3364,71 @@ La adopción es plena e irrevocable cuando cause ejecutoria la sentencia que la 
 
 #### Capítulo VII · De la adopción simple
 
+*ADICIONADO, P.O. 30 DE JULIO DE 1996*
+
 ###### Artículo 460.
 
-(DEROGADO, P.O. 18 DE DICIEMBRE DE 2025)
+DEROGADO, P.O. 18 DE DICIEMBRE DE 2025.
 
 ###### Artículo 461.
 
-(DEROGADO, P.O. 18 DE DICIEMBRE DE 2025)
+DEROGADO, P.O. 18 DE DICIEMBRE DE 2025.
 
 ###### Artículo 462.
 
-(DEROGADO, P.O. 18 DE DICIEMBRE DE 2025)
+DEROGADO, P.O. 18 DE DICIEMBRE DE 2025.
 
 ###### Artículo 463.
 
-(DEROGADO, P.O. 18 DE DICIEMBRE DE 2025)
+DEROGADO, P.O. 18 DE DICIEMBRE DE 2025.
 
 ###### Artículo 464.
 
-(DEROGADO, P.O. 18 DE DICIEMBRE DE 2025)
+DEROGADO, P.O. 18 DE DICIEMBRE DE 2025.
 
 ###### Artículo 464-A.
 
-(DEROGADO, P.O. 18 DE DICIEMBRE DE 2025)
+DEROGADO, P.O. 18 DE DICIEMBRE DE 2025
 
 ###### Artículo 464-B.
 
-(DEROGADO, P.O. 18 DE DICIEMBRE DE 2025)
+DEROGADO, P.O. 18 DE DICIEMBRE DE 2025
 
 ###### Artículo 464-C.
 
-(DEROGADO, P.O. 18 DE DICIEMBRE DE 2025)
+DEROGADO, P.O. 18 DE DICIEMBRE DE 2025.
 
 ###### Artículo 464-D.
 
-(DEROGADO, P.O. 18 DE DICIEMBRE DE 2025)
+DEROGADO, P.O. 18 DE DICIEMBRE DE 2025.
 
 ###### Artículo 464-E.
 
-(DEROGADO, P.O. 18 DE DICIEMBRE DE 2025)
+DEROGADO, P.O. 18 DE DICIEMBRE DE 2025.
 
 ###### Artículo 464-F.
 
-(DEROGADO, P.O. 18 DE DICIEMBRE DE 2025)
+DEROGADO, P.O. 18 DE DICIEMBRE DE 2025.
 
 ###### Artículo 464-G.
 
-(DEROGADO, P.O. 18 DE DICIEMBRE DE 2025)
+DEROGADO, P.O. 18 DE DICIEMBRE DE 2025.
 
 ###### Artículo 464-H.
 
-(DEROGADO, P.O. 18 DE DICIEMBRE DE 2025)
+DEROGADO, P.O. 18 DE DICIEMBRE DE 2025.
 
 ###### Artículo 464-I.
 
-(DEROGADO, P.O. 18 DE DICIEMBRE DE 2025)
+DEROGADO, P.O. 18 DE DICIEMBRE DE 2025.
 
 ###### Artículo 464-J.
 
-(DEROGADO, P.O. 18 DE DICIEMBRE DE 2025)
+DEROGADO, P.O. 18 DE DICIEMBRE DE 2025.
 
 #### Capítulo VIII · De la Adopción Internacional
+
+*ADICIONADO CON EL ARTICULO QUE LO INTEGRA, P.O. 13 DE JUNIO DE 2008*
 
 ###### Artículo 464-K.
 
@@ -3444,13 +3466,13 @@ VII. Constatar por todos los medios legales e idóneos, que los futuros padres s
 
 En la relación entre ascendientes y descendientes debe imperar el respeto y la consideración mutuos, cualquiera que sea su estado, edad y condición.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2015*
 
 Quienes ejerzan la patria potestad de niñas, niños y adolescentes, deberán cuidarlos y atenderlos; protegerlos contra toda forma de abuso; tratarlos con respeto a su dignidad y orientarlos, a fin de que conozcan sus derechos, aprendan a defenderlos y a respetar los de otras personas.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2015*
 
@@ -3462,9 +3484,9 @@ Quienes ejerzan la patria potestad deberán orientar, supervisar y, en su caso, 
 
 Los hijos menores de edad están bajo la patria potestad mientras exista alguno de los ascendientes que deban ejercerla conforme a la ley.
 
-###### Artículo 467.
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.
+###### Artículo 467.
 
 *REFORMADO, P.O. 11 DE SEPTIEMBRE DE 2015*
 
@@ -3498,23 +3520,23 @@ IV. Si de la valoración que haga el juez de los abuelos del o los menores, resu
 
 Cuando los dos progenitores han reconocido al hijo nacido fuera de matrimonio y viven juntos, ejercerán ambos la patria potestad.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *REFORMADO, P.O. 11 DE SEPTIEMBRE DE 2015*
 
 Si viven separados se observará en su caso lo dispuesto en el artículo 436.
 
-###### Artículo 470.
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.
+###### Artículo 470.
 
 *REFORMADO, P.O. 11 DE SEPTIEMBRE DE 2015*
 
 En los casos previstos en el artículo 436, cuando por cualquiera circunstancia deja de ejercer la patria potestad alguno de los padres, entrará a ejercerla el otro.
 
-###### Artículo 471.
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.
+###### Artículo 471.
 
 *REFORMADO, P.O. 11 DE SEPTIEMBRE DE 2015*
 
@@ -3526,7 +3548,7 @@ Quienes ejerzan la patria potestad, independientemente de que habiten en domicil
 
 A falta de padres, ejercerán la patria potestad sobre el hijo reconocido los ascendientes a los que se refiere el artículo 468, siguiendo las disposiciones establecidas en ese mismo artículo.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2015*
 
@@ -3539,8 +3561,6 @@ PRIMER PÁRRAFO DEROGADO, P.O. 18 DE DICIEMBRE DE 2025.
 En la adopción plena, la patria potestad se ejerce en los términos señalados en este Código para los hijos consanguíneos.
 
 La menor o incapacitada que procree un hijo, ejercerá la patria potestad a través de sus padres o tutor que la represente.
-
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2001*
 
 ###### Artículo 474.
 
@@ -3560,7 +3580,7 @@ No podrán impedirse, sin justa causa, las relaciones personales entre el menor 
 
 También será considerada como oposición la alienación parental.
 
-*REFORMADO, P.O. 8 DE DICIEMBRE DE 2022*
+*PARRAFO REFORMADO, P.O. 08 DICIEMBRE 2022*
 
 El juez aplicará las medidas previstas en el Código de Procedimientos Civiles e incluso podrá decretar el cambio de custodia de los menores previo el procedimiento respectivo, cuando quien tenga decretada judicialmente la custodia provisional o definitiva sobre ellos, impida injustificadamente de manera reiterada la convivencia de los menores con la persona o personas que tengan reconocido judicialmente su derecho a la misma o ejerza violencia vicaria.
 
@@ -3568,17 +3588,15 @@ El juez aplicará las medidas previstas en el Código de Procedimientos Civiles 
 
 Mientras estuviere el hijo en la patria potestad, no podrá dejar la casa de los que la ejercen sin permiso de ellos o decreto de la autoridad competente.
 
-###### Artículo 476.
+(PÁRRAFPO PRIMERO REFORMADO, P.O. 31 DE MAYO DE 2023)
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE MAYO DE 2023*
+###### Artículo 476.
 
 A las personas que tienen bajo su patria potestad a niñas, niños y adolescentes, incumbe la obligación de educarlos convenientemente. Cuando llegue a conocimiento del Agente del Ministerio Público o, en su caso, de la Procuraduría de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato o las Procuradurías Auxiliares, que las personas de que se trata no cumplen con esta obligación, promoverán las medidas de protección especial necesarias.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2023*
+(PÁRRAFPO PRIMERO REFORMADO, P.O. 31 DE MAYO DE 2023)
 
 Las niñas, niños y adolescentes que hayan sido separados de su familia de origen, deberán ser sujetos de medida especial de protección subsidiaria y priorizando las opciones de cuidado en un entorno familiar, se les podrá ubicar con su familia extensa o ampliada para su cuidado, siempre que ello sea posible y no sea contrario a su interés superior; o que sean recibidos por una familia de acogida, en los casos en los cuales ni los progenitores, ni la familia extensa pudiera hacerse cargo; o bien, ubicarlos, dadas las características específicas de cada caso, en acogimiento residencial brindado por centros de asistencia social el menor tiempo posible.
-
-*REFORMADO, P.O. 11 DE SEPTIEMBRE DE 2015*
 
 Para ello la Procuraduría de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato podrá otorgar certificación como familia de acogida a aquellas que reúnan los requisitos de acuerdo a la reglamentación de esa institución, para que brinde cuidado, protección, crianza positiva y la promoción del bienestar social, de niñas niños y adolescentes por un tiempo limitado, hasta que se pueda asegurar una opción permanente con la familia de origen, extensa o adoptiva.
 
@@ -3728,7 +3746,7 @@ II. En los casos de divorcio, teniendo en cuenta lo que dispone el artículo 337
 
 III. Por las costumbres depravadas, malos tratamientos o abandono de deberes, de quien ejerce la patria potestad, aun cuando esos hechos no cayeren bajo la sanción de la ley penal.
 
-*DEROGADO SEGUNDO PÁRRAFO, P.O. 31 DE MARZO DE 2022*
+*SEGUNDO PÁRRAFO, DEROGADO, P.O. 31 DE MARZO DE 2022*
 
 *REFORMADA, P.O. 31 DE MARZO DE 2022*
 
@@ -3748,7 +3766,7 @@ Quien haya perdido la patria potestad por el incumplimiento de la obligación al
 
 No serán considerados supuestos de abandono para los efectos de éste artículo, cuando por extrema pobreza o por necesidad de ganarse el sustento lejos del lugar de residencia de los menores, las personas que ejerzan la patria potestad tengan dificultades para atenderlos de manera permanente, siempre que los mantengan al cuidado de otras personas, libres de violencia y provean su subsistencia.
 
-*ADICIONADO, P.O. 31 DE MARZO DE 2022*
+*PARRAFO ADICIONADO, P.O. 31 DE MARZO DE 2022*
 
 La pérdida de la patria potestad sólo se dará cuando la medida resulte necesaria, idónea y razonable para la protección de los derechos de los menores de edad conforme a su interés superior, para lo cual, el juez habrá de ponderar las circunstancias del caso.
 
@@ -3784,7 +3802,7 @@ V. Por no permitir que se lleven a cabo las convivencias decretadas por autorida
 
 VI. Por la sentencia condenatoria que imponga esta suspensión, en caso de alienación parental.
 
-*ADICIONADA, P.O. 8 DE DICIEMBRE DE 2022*
+*ADICIONADA, P.O. 08 DE DICIEMBRE DE 2022*
 
 VII. Por la sentencia condenatoria que imponga esta suspensión, en caso de violencia vicaria.
 
@@ -3806,7 +3824,7 @@ El objeto de la tutela es la guarda de la persona y bienes de los que no estando
 
 En la tutela se cuidará preferentemente de la persona de los incapacitados. Su ejercicio queda sujeto en cuanto a la guarda y educación de los menores a las modalidades que le impongan las leyes.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2015*
 
@@ -3818,7 +3836,7 @@ Tienen incapacidad natural y legal:
 
 I. Los menores de edad;
 
-II. (DEROGADA, P.O. 28 DE OCTUBRE DE 2022)
+II. (DEROGADA, P.O. 28 OCTUBRE 2022).
 
 III. Los sordomudos que no sepan leer ni escribir;
 
@@ -4004,6 +4022,8 @@ La falta temporal del tutor legítimo se suplirá en los términos establecidos 
 
 #### Capítulo IV · De la Tutela Legítima de las Personas con Discapacidad Intelectual, Sordomudos, Ebrios y de los que Habitualmente Abusan de las Drogas Enervantes
 
+*REFORMADA SU DENOMINACIÓN, P.O. 24 DE SEPTIEMBRE DE 2018*
+
 ###### Artículo 540.
 
 El marido es tutor legítimo y forzoso de su mujer y ésta lo es de su marido.
@@ -4032,19 +4052,25 @@ A falta de tutor testamentario y de persona que con arreglo a los artículos ant
 
 El tutor del incapacitado que tenga hijos menores bajo su patria potestad, será también tutor de ellos, si no hay otro ascendiente a quien la ley llame al ejercicio de aquel derecho.
 
-#### Capítulo V · De la tutela legítima de las niñas, niños y adolescentes expósitos o abandonados
+#### Capítulo V · De la tutela legítima de las niñas, niños y adolescentes
+
+*REFORMADA SU DENOMINACIÓN, P.O. 31 DE MAYO DE 2023*
+
+expósitos o abandonados
 
 ###### Artículo 546.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2023*
+*PRIMER PÁRRAFO REFORMADO, P.O. 31 DE MAYO DE 2023*
 
 Las niñas, niños y adolescentes expósitos o abandonados, se encuentran legalmente bajo la tutela de la Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato o las Procuradurías Auxiliares quienes tendrán las obligaciones, facultades y restricciones establecidas para los demás tutores previstas en este Código y la legislación aplicable.
 
+*SEGUNDO PÁRRAFO REFORMADO, P.O. 31 DE MAYO DE 2023*
+
 La consideración de expósitos o abandonados se hará de conformidad con lo dispuesto en la Ley General de los Derechos de Niñas, Niños y Adolescentes y la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Guanajuato.
 
-###### Artículo 546 Bis.
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.*
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.
+###### Artículo 546 Bis.
 
 *ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2015*
 
@@ -4110,7 +4136,9 @@ Los Jueces de Primera Instancia de lo Civil nombrarán entre las personas mencio
 
 Si el menor que se encuentre en el caso previsto por el artículo 554 adquiere bienes, se le nombrará tutor dativo de acuerdo con lo que disponen las reglas generales para hacer esos nombramientos.
 
-#### Capítulo VII · De las personas inhábiles para el desempeño de la tutela y de las que deben ser separadas de ella
+#### Capítulo VII · De las personas inhábiles para el desempeño de la tutela y de las
+
+que deben ser separadas de ella
 
 ###### Artículo 557.
 
@@ -5190,7 +5218,7 @@ El Ministerio Público velará por los intereses del ausente, será oído en tod
 
 ### Título Duodécimo · Del patrimonio familiar
 
-#### Capítulo Unico · Capítulo Unico
+#### Capítulo Único
 
 ###### Artículo 771.
 
@@ -5406,7 +5434,7 @@ Extinguido el patrimonio familiar, los bienes que lo formaban vuelven al pleno d
 
 Las anotaciones e inscripciones que hagan las oficinas del Registro Público con motivo del patrimonio familiar serán hechas sin costo alguno para los interesados.
 
-## Libro SEGUNDO · De los bienes
+## LIBRO SEGUNDO · De los bienes
 
 ### Título Primero · Disposiciones preliminares
 
@@ -6260,95 +6288,69 @@ El derecho de copropiedad sobre los elementos comunes del edificio sólo será e
 
 Los derechos y obligaciones de los copropietarios a que se refiere este precepto se regirán por las escrituras en que se hubiese establecido el régimen de copropiedad, por las de compraventa correspondientes, por el reglamento interno de condominio y por las disposiciones de la siguiente sección.
 
-##### Sección Segunda · Condominio y Conjunto Condominal Disposiciones generales
+##### Sección Segunda · Condominio y Conjunto Condominal
+
+*REFORMADA SU DENOMINACIÓN, P.O. 16 DE JUNIO DE 2006*
+
+## Parte Primera · Disposiciones generales
 
 ###### Artículo 972.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 ###### Artículo 972 A.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 ###### Artículo 973.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 ###### Artículo 974.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 ###### Artículo 975.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 ###### Artículo 976.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 ###### Artículo 977.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 ###### Artículo 978.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 ###### Artículo 979.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
-Parte Segunda
-
-De los bienes propios
+## Parte Segunda · De los bienes propios
 
 ###### Artículo 980.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 ###### Artículo 981.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 ###### Artículo 982.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 ###### Artículo 983.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 ###### Artículo 984.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 ###### Artículo 985.
 
@@ -6358,333 +6360,221 @@ N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRA
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 ###### Artículo 987.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 ###### Artículo 988.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 ###### Artículo 989.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 ###### Artículo 990.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 ###### Artículo 991.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 ###### Artículo 992.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 ###### Artículo 993.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
-Parte Tercera
-
-De los bienes comunes
+## Parte Tercera · De los bienes comunes
 
 ###### Artículo 994.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 ###### Artículo 995.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 ###### Artículo 996.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 ###### Artículo 997.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 ###### Artículo 998.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 ###### Artículo 999.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 ###### Artículo 1000.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 ###### Artículo 1001.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 ###### Artículo 1002.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 ###### Artículo 1003.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 ###### Artículo 1004.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 ###### Artículo 1005.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 ###### Artículo 1006.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *REFORMADA SU DENOMINACIÓN, P.O. 16 DE JUNIO DE 2006*
 
-Parte Cuarta
-
-Del Reglamento de Funcionamiento y Administración del Condominio o del Conjunto Condominal
+## Parte Cuarta · Del Reglamento de Funcionamiento y Administración del Condominio o del Conjunto Condominal
 
 ###### Artículo 1007.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 ###### Artículo 1008.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 ###### Artículo 1009.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
-Parte Quinta
-
-De la asamblea y del administrador
+## Parte Quinta · De la asamblea y del administrador
 
 ###### Artículo 1010.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 ###### Artículo 1011.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 ###### Artículo 1012.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 ###### Artículo 1013.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 ###### Artículo 10014.
 
-(DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+(sic). (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
 ###### Artículo 1015.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 ###### Artículo 1016.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 ###### Artículo 1017.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 ###### Artículo 1018.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 ###### Artículo 1019.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 ###### Artículo 1020.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 ###### Artículo 1021.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 ###### Artículo 1022.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 ###### Artículo 1023.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 ###### Artículo 1024.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 ###### Artículo 1025.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 ###### Artículo 1026.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 ###### Artículo 1027.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 ###### Artículo 1028.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 ###### Artículo 1029.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 ###### Artículo 1030.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
-Parte Sexta
-
-De las controversias
+## Parte Sexta · De las controversias
 
 ###### Artículo 1031.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 ###### Artículo 1032.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 ###### Artículo 1033.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
-Parte Séptima
-
-Del seguro, destrucción, ruina y reconstrucción del edificio
+## Parte Séptima · Del seguro, destrucción, ruina y reconstrucción del edificio
 
 ###### Artículo 1034.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 ###### Artículo 1035.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO
 
 ###### Artículo 1036.
 
 (DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2012)
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 ### Título Quinto · De la posesión
 
-#### Capítulo Unico · Capítulo Unico
+#### Capítulo Único
 
 ###### Artículo 1037.
 
@@ -7502,7 +7392,7 @@ La existencia de un signo aparente de servidumbre entre dos fincas, establecida 
 
 Al constituirse una servidumbre se entienden concedidos todos los medios necesarios para su uso; y extinguida aquélla, cesan también estos derechos accesorios.
 
-#### Capítulo VIII · Derechos y obligaciones de los propietarios de los predios entre los que está constituida alguna servidumbre voluntaria
+#### Capitulo VIII · Derechos y obligaciones de los propietarios de los predios entre los que está constituida alguna servidumbre voluntaria
 
 ###### Artículo 1214.
 
@@ -7858,7 +7748,9 @@ El día en que comienza la prescripción se cuenta siempre entero, aunque no lo 
 
 Cuando el último sea feriado, no se tendrá por completa la prescripción sino cumplido el primero que siga, si fuere útil.
 
-## Libro TERCERO · De las obligaciones De las obligaciones en general
+## LIBRO TERCERO · De las obligaciones
+
+## Primera Parte · De las obligaciones en general
 
 ### Título Primero · Fuentes de las obligaciones
 
@@ -7904,7 +7796,7 @@ La validez y el cumplimiento de los contratos no pueden dejarse al arbitrio de u
 
 Los contratos sólo obligan a las personas que los otorgan. Los terceros que se beneficien con sus estipulaciones pueden exigir su cumplimiento en aquello que les afecte.
 
-De la capacidad
+De la Capacidad
 
 ###### Artículo 1286.
 
@@ -7916,7 +7808,7 @@ Son hábiles para contratar todas las personas no exceptuadas por la ley.
 
 Sólo puede ser invocada la incapacidad de una de las partes por la otra en provecho propio, cuando sea indivisible el objeto del derecho o de la obligación común; o cuando, no habiéndose cumplido o ratificado válidamente la obligación del incapaz, la orta (sic) parte demostrare no haber tenido conocimiento de la incapacidad o haber sido engañado a ese respecto al tiempo de celebrarse el contrato.
 
-De la representación
+De la Representación
 
 ###### Artículo 1288.
 
@@ -7930,7 +7822,7 @@ Ninguno puede contratar a nombre de otro sin estar autorizado por él o por la l
 
 Los contratos celebrados a nombre de otro por quien no sea su legítimo representante, serán nulos, salvo los casos en que la ley disponga otra cosa.
 
-Del consentimiento
+Del Consentimiento
 
 ###### Artículo 1291.
 
@@ -9366,6 +9258,10 @@ Las formalidades de la cesión de un contrato son las mismas que se exigen por l
 
 ### Título Cuarto · Efectos de las obligaciones
 
+I. Efectos de las Obligaciones entre las Partes
+
+Cumplimiento de las obligaciones
+
 #### Capítulo I · Del pago
 
 ###### Artículo 1553.
@@ -9634,7 +9530,7 @@ Si la prestación consistiere en el pago de cierta cantidad de dinero, los daño
 
 ###### Artículo 1610.
 
-El pago de los gastos judiciales será a cargo del que faltare al cumplimiento de la obligación y se hará en los términos que establezca el Código de Procedimientos Civiles
+El pago de los gastos judiciales será a cargo del que faltare al cumplimiento de la obligación y se hará en los términos que establezca el Código de Procedimientos Civiles.
 
 #### Capítulo II · De la evicción y saneamiento
 
@@ -10202,7 +10098,9 @@ Cuando alguno, explotando la suma ignorancia, notoria inexperiencia o extrema mi
 
 La lesión puede renunciarse salvo el caso de que la desproporción entre la prestación de una de las partes y la de la otra dependiere del estado de necesidad, inexperiencia o suma ignorancia de una de ellas, de la que se haya aprovechado la otra parte para obtener ventaja. La acción para invocar la existencia de la lesión en los casos citados en este precepto se extingue por el transcurso de dos años.
 
-## Libro TERCERO · Segunda Parte De las diversas especies de contrato
+## LIBRO TERCERO
+
+## Segunda Parte · De las diversas especies de contrato
 
 ### Título Primero · De los contratos preparatorios
 
@@ -11412,7 +11310,9 @@ Si en el arrendamiento de un predio rústico se incluyere el ganado de labranza 
 
 Lo dispuesto en los artículos 1967 y 1968 es aplicable a los aperos de la finca arrendada.
 
-#### Capítulo VII · Disposiciones especiales respecto de los arrendamientos por tiempo indeterminado
+#### Capítulo VII · Disposiciones especiales respecto de los arrendamientos
+
+por tiempo indeterminado
 
 ###### Artículo 1982.
 
@@ -11948,7 +11848,9 @@ El mandatario podrá retener en prenda las cosas que son objeto del mandato hast
 
 Si muchas personas hubieren nombrado a un solo mandatario para algún negocio común, le quedan obligadas solidariamente para todos los efectos del mandato.
 
-#### Capítulo IV · De las obligaciones y derechos del mandante y del mandatario con relación a tercero
+#### Capítulo IV · De las obligaciones y derechos del mandante y
+
+del mandatario con relación a tercero
 
 ###### Artículo 2094.
 
@@ -12436,6 +12338,8 @@ Los equipajes de los pasajeros responden preferentemente del importe del hospeda
 
 ### Título Decimoprimero · De las asociaciones y de las sociedades
 
+I. DE LAS ASOCIACIONES CIVILES
+
 ###### Artículo 2189.
 
 Cuando varios individuos convinieren en reunirse, de manera que no sea enteramente transitoria, para realizar un fin común que no esté prohibido por la ley y que no tenga carácter preponderantemente económico, constituyen una asociación.
@@ -12492,7 +12396,7 @@ Los medios electrónicos y plataformas digitales en los que se lleven a cabo las
 
 Las asambleas que se lleven a cabo por videoconferencia o mixtas y que hayan sido convocadas de conformidad con lo establecido en el presente Código y en los estatutos, salvo disposición contraria, se entenderán que fueron celebradas en el domicilio social de la asociación.
 
-###### Artículo 2195-E.
+###### Artículo 2195–E.
 
 *ADICIONADO, P.O. 11 DE JULIO DE 2023*
 
@@ -12830,9 +12734,9 @@ Concedida la autorización por la Secretaría de Relaciones Exteriores, se inscr
 
 La aparcería agrícola y de ganado se regirá por sus leyes especiales.
 
-### Título D · écimosegundo
+### Título Décimo segundo · De los contratos aleatorios
 
-#### Capítulo I · Del juego y de la apertura
+#### Capítulo I · Del juego y de la apuesta
 
 ###### Artículo 2256.
 
@@ -13716,6 +13620,8 @@ Si el responsable de la hipoteca designada en las fracciones II, III y IV del ar
 
 #### Capítulo IV · De la hipoteca pensionaria
 
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 3 DE MAYO DE 2016*
+
 ###### Artículo 2433-A.
 
 *ADICIONADO, P.O. 3 DE MAYO DE 2016*
@@ -13728,7 +13634,7 @@ Se denomina hipoteca pensionaria aquella de naturaleza voluntaria que se constit
 
 La hipoteca pensionariase (sic) instituirá mediante contrato en el cual el pensionario se obliga a pagar en forma vitalicia, predeterminada cantidad de dinero preferentemente en forma mensual al pensionista o su beneficiario que deberá ser cónyuge, concubina o concubinario, en base al valor del inmueble que se otorgará como garantía a través de la hipoteca pensionaria, conforme a lo siguiente:
 
-l. El pensionista deberá ser persona física y tener él, o los beneficiarios que designe, al menos sesenta años de edad a la fecha de celebración del contrato de hipoteca pensionaria;
+I. l. El pensionista deberá ser persona física y tener él, o los beneficiarios que designe, al menos sesenta años de edad a la fecha de celebración del contrato de hipoteca pensionaria;
 
 II. Están autorizadas para otorgar la hipoteca pensionaria, las personas físicas y jurídicas, además de las instituciones tanto públicas como privadas, siempre que cuenten con facultades para ello;
 
@@ -13792,7 +13698,7 @@ Transcurridos seis meses después del fallecimiento del pensionista sin efectuar
 
 La amortización del capital se sujetará, a las siguientes normas:
 
-l. Cuando fallezca el pensionista y su beneficiario, en caso de haberlo, sus herederos podrán abonar al pensionario la totalidad del adeudo existente y vencido, sin compensación por la cancelación del gravamen y pago del adeudo;
+I. Cuando fallezca el pensionista y su beneficiario, en caso de haberlo, sus herederos podrán abonar al pensionario la totalidad del adeudo existente y vencido, sin compensación por la cancelación del gravamen y pago del adeudo;
 
 II. En el supuesto de la fracción anterior, los herederos del pensionista podrán optar expresamente por no pagar el adeudo existente y vencido.
 
@@ -13809,6 +13715,8 @@ Cuando se extinga el capital pactado y los herederos del pensionista decidan no 
 *ADICIONADO, P.O. 3 DE MAYO DE 2016*
 
 Si por cualquier causa superviniente el inmueble hipotecado resulta insuficiente para la seguridad de la deuda, el acreedor no podrá exigir que se mejore la hipoteca hasta que garantice la obligación principal.
+
+*REUBICADO [N. DE E. ANTES CAPÍTULO IV], P.O. 3 DE MAYO DE 2016*
 
 #### Capítulo V · Extinción de la hipoteca
 
@@ -13924,7 +13832,7 @@ Cuando la cosa dada tiene vicio o gravámenes ignorados del que la recibió, ha 
 
 No podrá intentarse demanda contra el valor o subsistencia de una transacción, sin que previamente se haya asegurado la devolución de todo lo recibido, a virtud del convenio que se refiere impugnar.
 
-TERCERA PARTE
+## TERCERA PARTE
 
 ### Título Primero · De la concurrencia y prelación de los créditos
 
@@ -14160,7 +14068,7 @@ En cada cabecera de Partido Judicial habrá una Oficina del Registro Público.
 
 Los títulos a que se refiere el artículo 2495 se inscribirán:
 
-*REFORMADO, P.O. 19 DE JULIO DE 2021*
+*FRACCIÓN REFORMADA, P.O. 19 DE JULIO DE 2021*
 
 a) En la oficina del Partido Judicial de ubicación del inmueble aquellos a que se refieren las fracciones I, II, III, IX, X, XI, XIII y XVI;
 
@@ -14248,6 +14156,8 @@ XV. Los mandatos otorgados en escritura pública; y
 
 XVI. Las anotaciones a que se refiere el artículo 363 de este Código; y
 
+*REUBICADA EN SU ORDEN, ANTES FRACCIÓN XVI, P.O. 19 DE JULIO DE 2021*
+
 XVII. Los demás títulos que la ley ordena expresamente que sean registrados.
 
 ###### Artículo 2496.
@@ -14308,7 +14218,9 @@ En caso de resultar incristo (sic) o anotado ese derecho a favor de persona dist
 
 Cuando se trate de fincas no inscritas, la inscripción primaria sólo podrá hacerse por resolución judicial especialmente razonada; excepto cuando se trate de parcelas sobre las que se adoptó dominio pleno o solares urbanos en los ejidos y comunidades.
 
-#### Capítulo III · Del modo de hacer el registro y de las personas que tienen derecho de pedir la inscripción
+#### Capítulo III · Del modo de hacer el registro y de las personas que
+
+tienen derecho de pedir la inscripción
 
 ###### Artículo 2506.
 
@@ -14560,7 +14472,7 @@ A petición de parte en documento formal otorgado ante notario público, o por m
 
 La caducidad de la inscripción registral operará por el simple transcurso del tiempo y el registrador podrá hacer la cancelación de oficio, a petición de parte o de terceros.
 
-## Libro CUARTO · De las sucesiones
+## LIBRO CUARTO · De las sucesiones
 
 ### Título Primero · Disposiciones preliminares
 
@@ -14962,7 +14874,9 @@ Cuando el legado deba concluir en un día que es seguro que ha de llegar, se ent
 
 Si el legado consistiere en prestación periódica, el legatario hará suyas todas las cantidades vencidas hasta el día señalado
 
-#### Capítulo V · De los bienes de que se puede disponer por testamento y de los testamentos inoficiosos
+#### Capítulo V · De los bienes de que se puede disponer por testamento
+
+y de los testamentos inoficiosos
 
 ###### Artículo 2624.
 
@@ -15812,6 +15726,8 @@ Toda persona que tuviere en su poder un testamento cerrado y no lo presente, com
 
 #### Capítulo IV · Del testamento público simplificado
 
+*ADICIONADO CON EL ARTICULO QUE LO INTEGRA, P.O. 10 DE JUNIO DE 2005*
+
 ###### Artículo 2804-A.
 
 *ADICIONADO, P.O. 10 DE JUNIO DE 2005*
@@ -15827,6 +15743,8 @@ III. Los legatarios recibirán el legado con la obligación de dar alimentos a l
 IV. Los legatarios podrán reclamar directamente la entrega del inmueble y no les serán aplicables las disposiciones de los artículos 2951, 3009 y demás relativos de este Código;
 
 V. Fallecido el autor de la sucesión, la titulación notarial de la adquisición por los legatarios, se hará en los términos del Código de Procedimientos Civiles para el Estado de Guanajuato.
+
+*REFORMADA SU NUMERACIÓN, P.O. 10 DE JUNIO DE 2005*
 
 #### Capítulo V · Del testamento ológrafo
 
@@ -15895,6 +15813,8 @@ El testamento ológrafo quedará sin efecto cuando el original o el duplicado, e
 El encargado del Registro Público no proporcionará informes acerca del testamento ológrafo depositado en su oficina, sino al mismo testador o a los Jueces competentes que oficialmente se los pidan.
 
 #### Capítulo VI · Del testamento privado
+
+*REFORMADA SU NUMERACIÓN, P.O. 10 DE JUNIO DE 2005*
 
 ###### Artículo 2820.
 
@@ -15973,6 +15893,8 @@ Lo dispuesto en el artículo anterior se observará también en el caso de ausen
 Sabiéndose el lugar donde se encuentren los testigos, serán examinados por exhorto.
 
 #### Capítulo VII · Del testamento militar
+
+*REFORMADA SU NUMERACIÓN, P.O. 10 DE JUNIO DE 2005*
 
 ###### Artículo 2834.
 
@@ -16184,7 +16106,9 @@ En las sucesiones en que la Universidad de Guanajuato sea heredera se le adjudic
 
 ### Título Quinto · Disposiciones comunes a las sucesiones testamentaria y legítima
 
-#### Capítulo I · De las precauciones que deben adoptarse cuando la viuda quede encinta
+#### Capítulo I · De las precauciones que deben adoptarse
+
+cuando la viuda quede encinta
 
 ###### Artículo 2876.
 
@@ -16950,63 +16874,43 @@ Si hecha la partición aparecieren algunos bienes omitidos en ella, se hará una
 
 ## TRANSITORIOS
 
-**Artículo 1.**
+Artículo 1. Este Código entrará en vigor el día quince de julio de mil novecientos sesenta y siete. Centenario de la restauración de las instituciones republicanas, con la entrada del Presidente don Benito Juárez a la capital de la República.
 
-Este Código entrará en vigor el día quince de julio de mil novecientos sesenta y siete. Centenario de la restauración de las instituciones republicanas, con la entrada del Presidente don Benito Juárez a la capital de la República.
+Artículo 2. Sus disposiciones regirán los efectos jurídicos de los actos anteriores a su vigencia, si con su aplicación no se violan derechos adquiridos.
 
-**Artículo 2.**
+Artículo 3. La capacidad jurídica de las personas se rige por lo dispuesto en este Código, aun cuando modifique o quite la que antes gozaban; pero los actos consumados por personas que se consideraban capaces quedan firmes aun cuando se vuelvan incapaces conforme a la presente ley.
 
-Sus disposiciones regirán los efectos jurídicos de los actos anteriores a su vigencia, si con su aplicación no se violan derechos adquiridos.
-
-**Artículo 3.**
-
-La capacidad jurídica de las personas se rige por lo dispuesto en este Código, aun cuando modifique o quite la que antes gozaban; pero los actos consumados por personas que se consideraban capaces quedan firmes aun cuando se vuelvan incapaces conforme a la presente ley.
-
-**Artículo 4.**
-
-Los bienes adquiridos antes de la vigencia de la Ley de Relaciones Familiares, constituyen una comunidad entre los cónyuges, si la sociedad no se liquidó conforme a lo dispuesto en el artículo transitorio de la citada ley, cesando la sociedad de producir sus efectos desde que esa ley entró en vigor.
+Artículo 4. Los bienes adquiridos antes de la vigencia de la Ley de Relaciones Familiares, constituyen una comunidad entre los cónyuges, si la sociedad no se liquidó conforme a lo dispuesto en el artículo transitorio de la citada ley, cesando la sociedad de producir sus efectos desde que esa ley entró en vigor.
 
 A partir de la fecha en que comience a regir este Código, esa comunidad de bienes volverá a constituirse como sociedad legal y quedará sujeta a las disposiciones de este Ordenamiento, a no ser que se liquide o disuelva por los cónyuges, mediante las respectivas capitulaciones.
 
-**Artículo 5.**
+Artículo 5. Los matrimonios celebrados de acuerdo con la Ley de Relaciones Familiares continuarán bajo el régimen de separación de bienes, a menos que los cónyuges, mediante la celebración de las capitulaciones matrimoniales respectivas, opten por el de sociedad conyugal o manifiesten su deseo de someterse al régimen de sociedad legal. En ambos casos deberán inscribir dicho acuerdo al margen del acta de su matrimonio.
 
-Los matrimonios celebrados de acuerdo con la Ley de Relaciones Familiares continuarán bajo el régimen de separación de bienes, a menos que los cónyuges, mediante la celebración de las capitulaciones matrimoniales respectivas, opten por el de sociedad conyugal o manifiesten su deseo de someterse al régimen de sociedad legal. En ambos casos deberán inscribir dicho acuerdo al margen del acta de su matrimonio.
+Artículo 6. Los tutores y los albaceas ya nombrados garantizarán su manejo de acuerdo con las disposiciones de este Código dentro del plazo de seis meses contados desde que entre en vigor, so pena de que sean removidos de su cargo si no lo hacen.
 
-**Artículo 6.**
+Artículo 7. Las disposiciones de este Código se aplicarán a los plazos que estén corriendo para prescribir, hacer declaraciones de ausencia, presunciones de muerte o para cualquier otro acto jurídico, pero el tiempo transcurrido se computará aumentándolo o disminuyéndolo en la misma proporción en que se haya aumentado o disminuido el nuevo término fijado por la presente ley.
 
-Los tutores y los albaceas ya nombrados garantizarán su manejo de acuerdo con las disposiciones de este Código dentro del plazo de seis meses contados desde que entre en vigor, so pena de que sean removidos de su cargo si no lo hacen.
-
-**Artículo 7.**
-
-Las disposiciones de este Código se aplicarán a los plazos que estén corriendo para prescribir, hacer declaraciones de ausencia, presunciones de muerte o para cualquier otro acto jurídico, pero el tiempo transcurrido se computará aumentándolo o disminuyéndolo en la misma proporción en que se haya aumentado o disminuido el nuevo término fijado por la presente ley.
-
-**Artículo 8.**
-
-Los contratos de censo y de anticresis celebrados bajo el imperio de la legislación anterior, continuarán regidos por las disposiciones de esa legislación.
+Artículo 8. Los contratos de censo y de anticresis celebrados bajo el imperio de la legislación anterior, continuarán regidos por las disposiciones de esa legislación.
 
 La dote ya constituida será regida por las disposiciones de la ley bajo la que se constituyó y por las estipulaciones del contrato relativo.
 
-**Artículo 9.**
+Artículo 9. Las disposiciones del Reglamento del Registro Público seguirán aplicándose en todo lo que no sean contrarias a las prevenciones de este Código, mientras se expide el nuevo Reglamento de la materia.
 
-Las disposiciones del Reglamento del Registro Público seguirán aplicándose en todo lo que no sean contrarias a las prevenciones de este Código, mientras se expide el nuevo Reglamento de la materia.
-
-**Artículo 10.**
-
-Queda derogada la legislación civil anterior.
+Artículo 10. Queda derogada la legislación civil anterior.
 
 Lo tendrá entendido el Ciudadano Gobernador Constitucional del Estado y dispondrá que se imprima, publique, circule y se le dé el debido cumplimiento. Guanajuato, Gto., cinco de septiembre de mil novecientos sesenta y seis.
 
 Lic. Vicente Martínez Santibáñez.
 
-D. P.
+D.P.
 
 Lic. Miguel Montes García.
 
-D. S.
+D.S.
 
 Lic. Sacramento Silva García.
 
-D. S.
+D.S.
 
 Dip. Lic. Arturo Valdés Sánchez.
 
@@ -17030,347 +16934,229 @@ El Secretario de Gobierno,
 
 Lic. Marcos Aguayo Durán.
 
-N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.
+*N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.*
 
 P.O. 18 DE JULIO DE 1968.
 
-**Transitorio UNICO.**
-
-Este decreto surtirá efectos el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+UNICO.- Este decreto surtirá efectos el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 8 DE JUNIO DE 1969.
 
-**Transitorio UNICO.**
-
-Este decreto surtirá efectos a los tres días siguientes al de su publicación en el Periódico Oficial del Gobierno del Estado.
+UNICO.- Este decreto surtirá efectos a los tres días siguientes al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 16 DE JULIO DE 1970.
 
-**Transitorio UNICO.**
-
-Este decreto surtirá efectos tres días después del siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+UNICO.- Este decreto surtirá efectos tres días después del siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 6 DE JUNIO DE 1971.
 
-**Artículo UNICO.**
-
-Este decreto surtirá efectos el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- Este decreto surtirá efectos el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 28 DE NOVIEMBRE DE 1971.
 
-**Artículo UNICO.**
-
-Este decreto surtirá efectos el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- Este decreto surtirá efectos el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 31 DE DICIEMBRE DE 1972.
 
-**Artículo UNICO.**
-
-Este decreto surtirá efectos el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- Este decreto surtirá efectos el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 18 DE MARZO DE 1973.
 
-**Artículo UNICO.**
-
-Este decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- Este decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 12 DE MAYO DE 1974.
 
-**Artículo UNICO.**
-
-Este decreto surtirá efectos tres días después del siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- Este decreto surtirá efectos tres días después del siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 20 DE OCTUBRE DE 1974.
 
-**Artículo UNICO.**
-
-Este decreto estará en vigor hasta el día 31 de diciembre de 1974 y surtirá efectos a partir del día de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- Este decreto estará en vigor hasta el día 31 de diciembre de 1974 y surtirá efectos a partir del día de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 17 DE ENERO DE 1980.
 
-**Artículo UNICO.**
-
-Este decreto surtirá efectos tres días después de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- Este decreto surtirá efectos tres días después de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 29 DE ENERO DE 1982.
 
-**Artículo UNICO.**
-
-Este decreto entrará en vigor cuatro días después al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- Este decreto entrará en vigor cuatro días después al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 19 DE AGOSTO DE 1983.
 
-**Artículo UNICO.**
-
-Este decreto entrará en vigor al tercer día de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+ARTICULO UNICO.- Este decreto entrará en vigor al tercer día de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 14 DE OCTUBRE DE 1983.
 
-**Artículo UNICO.**
-
-Este Decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- Este Decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 4 DE NOVIEMBRE DE 1983.
 
 DECRETO NÚMERO 73, QUE REFORMA LOS ARTÍCULOS 2764 Y 2765 DEL CÓDIGO.
 
-**Artículo UNICO.**
-
-Este decreto entrará en vigor a los treinta días siguientes al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+ARTICULO UNICO.- Este decreto entrará en vigor a los treinta días siguientes al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 4 DE NOVIEMBRE DE 1983.
 
 DECRETO NÚMERO 74 QUE REFORMA EL ARTÍCULO 2512 DEL CÓDIGO.
 
-**Artículo UNICO.**
-
-Este decreto entrará en vigor al tercer día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+ARTICULO UNICO.- Este decreto entrará en vigor al tercer día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 22 DE NOVIEMBRE DE 1983.
 
-**Artículo UNICO.**
-
-Este decreto entrará en vigor el día primero de diciembre del año de 1983.
+ARTICULO UNICO.- Este decreto entrará en vigor el día primero de diciembre del año de 1983.
 
 P.O. 19 DE JULIO DE 1985.
 
-**Artículo UNICO.**
-
-El presente decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- El presente decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 22 DE NOVIEMBRE DE 1988.
 
-**Artículo UNICO.**
-
-El presente Decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- El presente Decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 28 DE JULIO DE 1989.
 
 DECRETO NÚMERO 37, QUE ADICIONA EL ARTÍCULO 323 DEL CÓDIGO.
 
-**Artículo UNICO.**
-
-El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 28 DE JULIO DE 1989.
 
 DECRETO NÚMERO 38, QUE REFORMA LOS ARTÍCULOS 337 Y 316 DEL CÓDIGO.
 
-**Artículo UNICO.**
-
-El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 28 DE JULIO DE 1989.
 
 DECRETO NÚMERO 39, QUE REFORMA EL ARTÍCULO 160 DEL CÓDIGO.
 
-**Artículo UNICO.**
-
-El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 6 DE OCTUBRE DE 1989.
 
-**Artículo UNICO.**
-
-El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación el Periódico Oficial del Gobierno del Estado.
 
 P.O. 23 DE JULIO DE 1991.
 
-**Artículo UNICO.**
-
-El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación el Periódico Oficial del Gobierno del Estado.
 
 P.O. 3 DE JULIO DE 1992.
 
-**Artículo UNICO.**
-
-El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 7 DE AGOSTO DE 1992.
 
-**Artículo UNICO.**
-
-El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 15 DE AGOSTO DE 1995.
 
-**Artículo UNICO.**
-
-El presente decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- El presente decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 19 DE ENERO DE 1996.
 
-**Artículo UNICO.**
-
-El presente decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- El presente decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 30 DE JULIO DE 1996.
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO.- El presente decreto entrará en vigor a los sesenta días siguientes al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente decreto entrará en vigor a los sesenta días siguientes al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo SEGUNDO.**
-
-Las personas que hayan realizado el procedimiento de adopción, podrán optar por la adopción plena en los términos del presente decreto, siempre y cuando le soliciten al Juez competente el cambio de situación jurídica para que éste, sin más trámite, haga la declaratoria correspondiente.
+ARTICULO SEGUNDO.- Las personas que hayan realizado el procedimiento de adopción, podrán optar por la adopción plena en los términos del presente decreto, siempre y cuando le soliciten al Juez competente el cambio de situación jurídica para que éste, sin más trámite, haga la declaratoria correspondiente.
 
 Para los efectos del artículo 458, en la declaratoria el Juez ordenará al Oficial del Registro Civil, la cancelación de las actas de nacimiento y adopción, así como para que levante el acta de nacimiento correspondiente.
 
-**Artículo TERCERO.**
+ARTICULO TERCERO.- En los procedimientos de adopción en trámite, a la entrada en vigor del presente decreto, los adoptantes podrán optar por la adopción plena, bastando para ello, la promoción correspondiente ante el Juez de la causa.
 
-En los procedimientos de adopción en trámite, a la entrada en vigor del presente decreto, los adoptantes podrán optar por la adopción plena, bastando para ello, la promoción correspondiente ante el Juez de la causa.
-
-**Artículo CUARTO.**
-
-El Sistema Estatal para el Desarrollo Integral de la Familia, se coordinará con los Ayuntamientos de la Entidad, a efecto de que la Procuraduría en materia de Asistencia Social, tengan la intervención que le señala este decreto en los procedimientos de adopción.
+ARTICULO CUARTO.- El Sistema Estatal para el Desarrollo Integral de la Familia, se coordinará con los Ayuntamientos de la Entidad, a efecto de que la Procuraduría en materia de Asistencia Social, tengan la intervención que le señala este decreto en los procedimientos de adopción.
 
 P.O. 4 DE JULIO DE 1997.
 
-**Artículo UNICO.**
-
-El presente decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- El presente decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 24 DE DICIEMBRE DE 1999.
 
-**Artículo UNICO.**
-
-El presente Decreto entrará en vigor el Primero de Marzo el año 2000, previa su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- El presente Decreto entrará en vigor el Primero de Marzo el año 2000, previa su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 7 DE JULIO DE 2000.
 
-**Artículo Unico.**
-
-El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único.- El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 29 DE SEPTIEMBRE DEL 2000.
 
-**Artículo UNICO.**
-
-El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 21 DE DICIEMBRE DE 2001.
 
-**Artículo Unico.**
-
-El presente decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único.- El presente decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 19 DE NOVIEMBRE DE 2002.
 
-**Artículo Primero.**
+Artículo Primero.- El presente Decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo Segundo.**
-
-Las reformas y adiciones del presente Decreto, solo serán aplicables respecto de los créditos que se contraten posteriormente a la entrada en vigor del mismo.
+Artículo Segundo.- Las reformas y adiciones del presente Decreto, solo serán aplicables respecto de los créditos que se contraten posteriormente a la entrada en vigor del mismo.
 
 P.O. 7 DE ENERO DE 2005.
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- La presente Ley entrará en vigor a los noventa días siguientes al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-La presente Ley entrará en vigor a los noventa días siguientes al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTÍCULO SEGUNDO.- En los procedimientos de responsabilidad patrimonial iniciados durante el ejercicio fiscal del 2004, en los que se determine una indemnización a cargo de los sujetos obligados, deberá atenderse en lo conducente, lo dispuesto en los artículos 7 y 20 del presente ordenamiento.
 
-**Artículo SEGUNDO.**
+ARTÍCULO TERCERO.- Los sujetos obligados referidos en la presente Ley, a partir del ejercicio fiscal del 2005 incluirán en sus respectivos presupuestos una partida que haga frente a su responsabilidad patrimonial.
 
-En los procedimientos de responsabilidad patrimonial iniciados durante el ejercicio fiscal del 2004, en los que se determine una indemnización a cargo de los sujetos obligados, deberá atenderse en lo conducente, lo dispuesto en los artículos 7 y 20 del presente ordenamiento.
+ARTÍCULO CUARTO.- Se deroga el artículo 1418 del Código Civil para el Estado de Guanajuato.
 
-**Artículo TERCERO.**
-
-Los sujetos obligados referidos en la presente Ley, a partir del ejercicio fiscal del 2005 incluirán en sus respectivos presupuestos una partida que haga frente a su responsabilidad patrimonial.
-
-**Artículo CUARTO.**
-
-Se deroga el artículo 1418 del Código Civil para el Estado de Guanajuato.
-
-**Artículo QUINTO.**
-
-Se deroga el segundo párrafo del artículo 7 de la Ley Orgánica Municipal para el Estado de Guanajuato.
+ARTÍCULO QUINTO.- Se deroga el segundo párrafo del artículo 7 de la Ley Orgánica Municipal para el Estado de Guanajuato.
 
 P.O. 10 DE JUNIO DE 2005.
 
-**Artículo Primero.**
+Artículo Primero. Este decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-Este decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo Segundo.**
-
-Para los efectos del artículo 2536-A y en el caso de las inscripciones que se hayan presentado ante el Registro Público de la Propiedad con anterioridad a la entrada en vigor de esta reforma, la caducidad de la inscripción operará a los quince días siguientes contados a partir del término que conceda la ley para la prescripción de la acción de la obligación tutelada.
+Artículo Segundo. Para los efectos del artículo 2536-A y en el caso de las inscripciones que se hayan presentado ante el Registro Público de la Propiedad con anterioridad a la entrada en vigor de esta reforma, la caducidad de la inscripción operará a los quince días siguientes contados a partir del término que conceda la ley para la prescripción de la acción de la obligación tutelada.
 
 P.O. 16 DE JUNIO DE 2006.
 
-**Artículo Primero.**
+Artículo Primero.- El presente Decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo Segundo.**
-
-Se deroga cualquier disposición que se oponga al presente Decreto.
+Artículo Segundo.- Se deroga cualquier disposición que se oponga al presente Decreto.
 
 P.O. 13 DE JUNIO DE 2008.
 
-DECRETO NÚMERO 153, QUE ADICIONA Y REFORMA LOS ARTÍCULOS 356-A Y 2624 DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO.
+DECRETO NÚMERO 153, QUE ADICIONA Y REFORMA LOS ARTÍCULOS 356-A Y 2624
 
-**Artículo Único.**
+DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO.
 
-El presente Decreto entrará en vigencia el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente Decreto entrará en vigencia el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 13 DE JUNIO DE 2008.
 
 DECRETO NÚMERO 154 QUE REFORMA, ADICIONA Y DEROGA DIVERSOS ARTÍCULOS DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO.
 
-**Artículo Primero.**
+Artículo Primero. El presente decreto entrará en vigor al cuarto día siguiente a la fecha de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-El presente decreto entrará en vigor al cuarto día siguiente a la fecha de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Segundo. Los juicios de rectificación de actas respecto de la fecha de nacimiento, que correspondan al supuesto establecido por el presente decreto, continuarán sustanciándose hasta su conclusión conforme al procedimiento bajo el que se promovieron.
 
-**Artículo Segundo.**
+Artículo Tercero. Los asuntos a que se refiere el Título Duodécimo denominado "Del patrimonio familiar", Capítulo Único, del Libro Primero que se encuentren en trámite al momento de entrar en vigor el presente decreto continuarán substanciándose de conformidad con la ley bajo la que se inició.
 
-Los juicios de rectificación de actas respecto de la fecha de nacimiento, que correspondan al supuesto establecido por el presente decreto, continuarán sustanciándose hasta su conclusión conforme al procedimiento bajo el que se promovieron.
+Artículo Cuarto. El patrimonio familiar constituido antes de la entrada en vigor del presente decreto, continuará rigiéndose por la ley bajo la que se constituyó, ello sin perjuicio de la posibilidad de actualizar la constitución de su patrimonio familiar conforme a lo establecido por el presente decreto.
 
-**Artículo Tercero.**
-
-Los asuntos a que se refiere el Título Duodécimo denominado "Del patrimonio familiar", Capítulo Único, del Libro Primero que se encuentren en trámite al momento de entrar en vigor el presente decreto continuarán substanciándose de conformidad con la ley bajo la que se inició.
-
-**Artículo Cuarto.**
-
-El patrimonio familiar constituido antes de la entrada en vigor del presente decreto, continuará rigiéndose por la ley bajo la que se constituyó, ello sin perjuicio de la posibilidad de actualizar la constitución de su patrimonio familiar conforme a lo establecido por el presente decreto.
-
-**Artículo Quinto.**
-
-Se deroga cualquier disposición que se oponga al presente decreto.
+Artículo Quinto. Se deroga cualquier disposición que se oponga al presente decreto.
 
 P.O. 20 DE MARZO DE 2009.
 
-**Artículo Primero.**
+Artículo Primero. El presente decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Segundo. Las reformas y adiciones relativas al Código de Procedimientos Civiles para el Estado de Guanajuato, sobre el juicio sumario de pago o aseguramiento de alimentos, sólo serán aplicables a los nuevos procedimientos que se inicien a partir de la entrada en vigor del presente decreto.
 
-**Artículo Segundo.**
-
-Las reformas y adiciones relativas al Código de Procedimientos Civiles para el Estado de Guanajuato, sobre el juicio sumario de pago o aseguramiento de alimentos, sólo serán aplicables a los nuevos procedimientos que se inicien a partir de la entrada en vigor del presente decreto.
-
-**Artículo Tercero.**
-
-Los juicios actualmente en trámite que tengan por objeto el pago o aseguramiento de alimentos continuarán tramitándose en la vía en que hayan sido admitidos.
+Artículo Tercero. Los juicios actualmente en trámite que tengan por objeto el pago o aseguramiento de alimentos continuarán tramitándose en la vía en que hayan sido admitidos.
 
 P.O. 27 DE MARZO DE 2009.
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigencia el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTÍCULO ÚNICO. El presente Decreto entrará en vigencia el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 27 DE DICIEMBRE DE 2011.
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigencia el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto entrará en vigencia el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Segundo. Hasta en tanto se modifica la Ley sobre el Sistema Estatal de Asistencia Social, el órgano colegiado en materia de adopción a que se refiere el artículo 451 de este Código, deberá integrarse por personal designado por el Sistema para el Desarrollo Integral de la Familia, así como otras dependencias afines al tema, y podrá contar con participación ciudadana; en las votaciones que en el mismo se adopten solo el personal de los primeros contará con voz y voto.
 
-**Artículo Segundo.**
-
-Hasta en tanto se modifica la Ley sobre el Sistema Estatal de Asistencia Social, el órgano colegiado en materia de adopción a que se refiere el artículo 451 de este Código, deberá integrarse por personal designado por el Sistema para el Desarrollo Integral de la Familia, así como otras dependencias afines al tema, y podrá contar con participación ciudadana; en las votaciones que en el mismo se adopten solo el personal de los primeros contará con voz y voto.
-
-**Artículo Tercero.**
-
-El Poder Ejecutivo del Estado adecuará el Reglamento del Registro Civil en un plazo que no excederá de ciento ochenta días contados a partir de la entrada en vigencia de este Decreto.
+Artículo Tercero. El Poder Ejecutivo del Estado adecuará el Reglamento del Registro Civil en un plazo que no excederá de ciento ochenta días contados a partir de la entrada en vigencia de este Decreto.
 
 P.O. 11 DE SEPTIEMBRE DE 2012.
 
@@ -17378,145 +17164,101 @@ DECRETO No. 271 POR EL QUE SE DEROGAN LOS ARTÍCULOS DEL 972 AL 984 Y DEL 986 AL
 
 Inicio de vigencia del artículo segundo del decreto
 
-**Artículo Único.**
+Artículo Único. El artículo segundo del Decreto que contiene las derogaciones de los artículos del 972 al 984 y del 986 al 1036 contenidos en la Sección Segunda, Capítulo Segundo, Título Cuarto del Libro Segundo del Código Civil para el Estado de Guanajuato, entrará en vigor a los noventa días siguientes a su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El artículo segundo del Decreto que contiene las derogaciones de los artículos del 972 al 984 y del 986 al 1036 contenidos en la Sección Segunda, Capítulo Segundo, Título Cuarto del Libro Segundo del Código Civil para el Estado de Guanajuato, entrará en vigor a los noventa días siguientes a su publicación en el Periódico Oficial del Gobierno del Estado.
-
-TRANSITORIO DEL DECRETO
+**TRANSITORIO DEL DECRETO**
 
 Inicio de vigencia del decreto
 
-**Artículo ÚNICO.**
-
-El presente decreto entrará en vigor a los noventa días siguientes a su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTÍCULO ÚNICO. El presente decreto entrará en vigor a los noventa días siguientes a su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 11 DE SEPTIEMBRE DE 2012.
 
 DECRETO No. 280 POR EL QUE SE REFORMAN LOS ARTÍCULOS 103 EN SU PRIMER PÁRRAFO Y 477, DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO.
 
-**Artículo Primero.**
+Artículo Primero. La reforma al artículo 103 contenida en el presente Decreto entrará en vigencia el uno de enero de 2013, previa su publicación en el Periódico Oficial del Gobierno del Estado.
 
-La reforma al artículo 103 contenida en el presente Decreto entrará en vigencia el uno de enero de 2013, previa su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo Segundo.**
-
-La reforma al artículo 477 contenida en el presente Decreto entrará en vigencia al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Segundo. La reforma al artículo 477 contenida en el presente Decreto entrará en vigencia al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 5 DE MARZO DE 2013.
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigencia al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente Decreto entrará en vigencia al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 17 DE MAYO DE 2013.
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigencia al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único. El presente Decreto entrará en vigencia al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 21 DE MAYO DE 2013.
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigencia al cuarto día siguiente al de su publicación en el Periódico Oficial de (sic) Gobierno del Estado.
 
-El presente Decreto entrará en vigencia al cuarto día siguiente al de su publicación en el Periódico Oficial de (sic) Gobierno del Estado.
+Artículo Segundo. El Poder Ejecutivo, por conducto de la Secretaría de Gobierno, dará amplia difusión a la dirección electrónica del Periódico Oficial del Gobierno del Estado.
 
-**Artículo Segundo.**
-
-El Poder Ejecutivo, por conducto de la Secretaría de Gobierno, dará amplia difusión a la dirección electrónica del Periódico Oficial del Gobierno del Estado.
-
-**Artículo Tercero.**
-
-La Secretaría de Desarrollo Agroalimentario y Rural, sustituye en todos los derechos, obligaciones y compromisos adquiridos por la Secretaría de Desarrollo Agropecuario.
+Artículo Tercero. La Secretaría de Desarrollo Agroalimentario y Rural, sustituye en todos los derechos, obligaciones y compromisos adquiridos por la Secretaría de Desarrollo Agropecuario.
 
 Para todos los efectos legales correspondientes, la Secretaría de Desarrollo Agroalimentario y Rural a que alude el presente Decreto, se entenderá referida a la Secretaría de Desarrollo Agropecuario, que se menciona en otros decretos, reglamentos, convenios u otros instrumentos jurídicos emitidos con anterioridad al presente Decreto.
 
 En tanto se realizan los ajustes en el Reglamento Interior y demás normatividad, las unidades administrativas que por consecuencia del presente Decreto modifiquen su denominación o adquieren atribuciones que tenían otras unidades administrativas, se sustituirán en todos los derechos, obligaciones y compromisos adquiridos por la unidad administrativa que se modifique o extinga, en la materia que se le asigne.
 
-**Artículo Cuarto.**
-
-La Secretaría de Turismo sustituye en todos los derechos, obligaciones y compromisos adquiridos por la Secretaría de Desarrollo Turístico.
+Artículo Cuarto. La Secretaría de Turismo sustituye en todos los derechos, obligaciones y compromisos adquiridos por la Secretaría de Desarrollo Turístico.
 
 Para todos los efectos legales correspondientes, la Secretaría de Turismo a que alude el presente Decreto, se entenderá referida a la Secretaría de Desarrollo Turístico, que se menciona en otros decretos, reglamentos, convenios u otros instrumentos jurídicos emitidos con anterioridad al presente Decreto.
 
 P.O. 9 DE MAYO DE 2014.
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único. El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 17 DE OCTUBRE DE 2014.
 
 DECRETO NÚMERO 182 POR EL QUE SE ADICIONA UN TERCER PÁRRAFO AL ARTÍCULO 474-A, RECORRIÉNDOSE EL ACTUAL PÁRRAFO TERCERO COMO PÁRRAFO CUARTO; Y UNA FRACCIÓN VI AL ARTÍCULO 500, DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO.
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único. El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 17 DE OCTUBRE DE 2014.
 
 DECRETO NÚMERO 186 POR EL QUE SE REFORMAN EL PRIMER, SEGUNDO Y TERCER PÁRRAFOS DEL ARTÍCULO 2516 DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO.
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único. El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 16 DE DICIEMBRE DE 2014.
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigencia al siguiente día de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único. El presente Decreto entrará en vigencia al siguiente día de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 21 DE ABRIL DE 2015.
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigencia al siguiente día de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único. El presente Decreto entrará en vigencia al siguiente día de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 11 DE SEPTIEMBRE DE 2015.
 
 Inicio de vigencia
 
-**Artículo Primero.**
-
-El presente Decreto entrará en vigencia el 1 de enero de 2016.
+Artículo Primero. El presente Decreto entrará en vigencia el 1 de enero de 2016.
 
 Abrogación
 
 (F. DE E., P.O. 2 DE OCTUBRE DE 2015)
 
-**Artículo Segundo.**
-
-Se abroga la Ley para la Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato, contenida en el Decreto Legislativo número 91, publicado en el Periódico Oficial del Gobierno del Estado número 185, segunda parte, de fecha 19 de noviembre de 2010.
+Artículo Segundo. Se abroga la Ley para la Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato, contenida en el Decreto Legislativo número 91, publicado en el Periódico Oficial del Gobierno del Estado número 185, segunda parte, de fecha 19 de noviembre de 2010.
 
 Plazos para ajustar reglamentos y decretos
 
-**Artículo Tercero.**
-
-El Ejecutivo del Estado deberá realizar los ajustes a los reglamentos y decretos que se opongan a la presente Ley y armonizará las disposiciones normativas para el cumplimiento de su objeto y finalidades en un plazo de ciento ochenta días contados a partir de que ésta inicie su vigencia.
+Artículo Tercero. El Ejecutivo del Estado deberá realizar los ajustes a los reglamentos y decretos que se opongan a la presente Ley y armonizará las disposiciones normativas para el cumplimiento de su objeto y finalidades en un plazo de ciento ochenta días contados a partir de que ésta inicie su vigencia.
 
 Plazo para establecer un área especializada
 
-**Artículo Cuarto.**
-
-La Procuraduría de los Derechos Humanos del Estado de Guanajuato deberá realizar los ajustes presupuestales, a fin de establecer un área especializada para la protección efectiva, observancia, promoción, estudio y divulgación de los derechos de niñas, niños y adolescentes, en los términos del presente Decreto en un plazo de ciento ochenta días contados a partir de que ésta inicie su vigencia.
+Artículo Cuarto. La Procuraduría de los Derechos Humanos del Estado de Guanajuato deberá realizar los ajustes presupuestales, a fin de establecer un área especializada para la protección efectiva, observancia, promoción, estudio y divulgación de los derechos de niñas, niños y adolescentes, en los términos del presente Decreto en un plazo de ciento ochenta días contados a partir de que ésta inicie su vigencia.
 
 Término para adecuar la normatividad estatal
 
-**Artículo Quinto.**
-
-El Ejecutivo del Estado expedirá el reglamento de la presente Ley en un término de ciento ochenta días, contados a partir del inicio de la vigencia del presente decreto.
+Artículo Quinto. El Ejecutivo del Estado expedirá el reglamento de la presente Ley en un término de ciento ochenta días, contados a partir del inicio de la vigencia del presente decreto.
 
 Término para adecuar la normatividad municipal
 
-**Artículo Sexto.**
-
-Los ayuntamientos deberán adecuar sus reglamentos a las disposiciones de la presente Ley, a más tardar ciento ochenta días después de su entrada en vigencia.
+Artículo Sexto. Los ayuntamientos deberán adecuar sus reglamentos a las disposiciones de la presente Ley, a más tardar ciento ochenta días después de su entrada en vigencia.
 
 Constitución de la Procuraduría Estatal de Protección
 
-**Artículo Séptimo.**
-
-El Ejecutivo del Estado en un plazo no mayor a sesenta días a partir de la entrada en vigencia de ésta Ley, deberá adecuar la estructura orgánica para el funcionamiento de la Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato, a partir de la estructura de la Procuraduría en Materia de Asistencia Social.
+Artículo Séptimo. El Ejecutivo del Estado en un plazo no mayor a sesenta días a partir de la entrada en vigencia de ésta Ley, deberá adecuar la estructura orgánica para el funcionamiento de la Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato, a partir de la estructura de la Procuraduría en Materia de Asistencia Social.
 
 Cualquier referencia a la Procuraduría en Materia de Asistencia Social, contenida en otra disposición jurídica, se entenderá realizada a la Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato.
 
@@ -17526,121 +17268,87 @@ Los derechos y obligaciones derivados de las relaciones laborales del personal a
 
 Adecuaciones de los Centros de Asistencia Social
 
-**Artículo Octavo.**
-
-Las organizaciones de asistencia social que realicen cualquiera actividades propias de los Centros de Asistencia Social a los que hace referencia ésta Ley, y que se encuentren operando con antelación a la entrada en vigor del presente Decreto contarán con un plazo de ciento ochenta días contados a partir del inicio de la vigencia del presente Decreto para realizar las adecuaciones conducentes en términos de la normatividad aplicable.
+Artículo Octavo. Las organizaciones de asistencia social que realicen cualquiera actividades propias de los Centros de Asistencia Social a los que hace referencia ésta Ley, y que se encuentren operando con antelación a la entrada en vigor del presente Decreto contarán con un plazo de ciento ochenta días contados a partir del inicio de la vigencia del presente Decreto para realizar las adecuaciones conducentes en términos de la normatividad aplicable.
 
 (F. DE E., P.O. 25 DE SEPTIEMBRE DE 2015)
 
 Designación de representantes de la sociedad civil ante el Sistema
 
-**Artículo Noveno.**
-
-Por única ocasión el Gobernador del Estado designará en forma directa a los representantes de la sociedad civil ante el Sistema Estatal de Protección de los Derechos de Niñas, Niños y Adolescentes previstos en la fracción XIII del artículo 91.
+Artículo Noveno. Por única ocasión el Gobernador del Estado designará en forma directa a los representantes de la sociedad civil ante el Sistema Estatal de Protección de los Derechos de Niñas, Niños y Adolescentes previstos en la fracción XIII del artículo 91.
 
 P.O. 22 DE ABRIL DE 2016.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 84, EXPEDIDO POR LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMA Y ADICIONA CON EL PÁRRAFO SEGUNDO EL ARTÍCULO 1550 DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO".]*
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente Decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 3 DE MAYO DE 2016.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 86, EXPEDIDO POR LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE ADICIONAN LOS ARTÍCULOS DEL 2433-A AL 2433-I PARA INTEGRAR EL CAPÍTULO IV, DENOMINADO "DE LA HIPOTECA PENSIONARIA" AL TÍTULO DÉCIMO QUINTO RECORRIÉNDOSE EL ACTUAL CAPÍTULO IV COMO CAPÍTULO V, DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO".]*
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo Segundo.**
-
-En un término de cinco años, contados a partir del inicio de vigencia del presente Decreto, el Congreso del Estado deberá determinar, mediante un procedimiento de evaluación, si el presente decreto ha logrado los objetivos esperados, si ha sido suficientemente efectiva y eficiente en su implementación y si ha tenido los impactos esperados; a efecto de implementar las reformas que resulten necesarias para la mejor implementación de las disposiciones normativas contenidas en este ordenamiento normativo, lo anterior independientemente de las iniciativas de reforma, adición o derogación que se presenten.
+Artículo Segundo. En un término de cinco años, contados a partir del inicio de vigencia del presente Decreto, el Congreso del Estado deberá determinar, mediante un procedimiento de evaluación, si el presente decreto ha logrado los objetivos esperados, si ha sido suficientemente efectiva y eficiente en su implementación y si ha tenido los impactos esperados; a efecto de implementar las reformas que resulten necesarias para la mejor implementación de las disposiciones normativas contenidas en este ordenamiento normativo, lo anterior independientemente de las iniciativas de reforma, adición o derogación que se presenten.
 
 P.O. 3 DE MAYO DE 2016.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 87, EXPEDIDO POR LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMAN LOS ARTÍCULOS 2191, 2195, 2201 Y 2205 DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO".]*
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único. El presente Decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 1 DE JULIO DE 2016.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 104, EXPEDIDO POR LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMAN DIVERSOS ORDENAMIENTOS, PARA ARMONIZAR LAS REFERENCIAS QUE SE CONTIENEN EN LOS MISMOS AL SALARIO MÍNIMO, Y QUEDAR COMO UNIDAD DE MEDIDA Y ACTUALIZACIÓN”.]*
 
-**Artículo Único.**
-
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único. El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 26 DE MAYO DE 2017.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 190, EMITIDO POR LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL, SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO".]*
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigor a partir del día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto entrará en vigor a partir del día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo Segundo.**
-
-El Ejecutivo del Estado contará con un plazo de noventa días para reformar el Reglamento del Registro Público de la Propiedad para el Estado de Guanajuato, y de ciento ochenta días para asegurar el funcionamiento del Registro Público en términos del presente Decreto, respectivamente; contados a partir de la entrada en vigor del presente Decreto.
+Artículo Segundo. El Ejecutivo del Estado contará con un plazo de noventa días para reformar el Reglamento del Registro Público de la Propiedad para el Estado de Guanajuato, y de ciento ochenta días para asegurar el funcionamiento del Registro Público en términos del presente Decreto, respectivamente; contados a partir de la entrada en vigor del presente Decreto.
 
 P.O. 20 DE ABRIL DE 2018.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 299, QUE EXPIDE LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE DEROGAN DIVERSOS ARTÍCULOS DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO Y SE REFORMAN Y ADICIONAN DIVERSOS ARTÍCULOS DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO".]*
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial de Gobierno del Estado de Guanajuato.
+Artículo Único. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial de Gobierno del Estado de Guanajuato.
 
 P.O. 7 DE JUNIO DE 2018.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 312, QUE EXPIDE LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMA EL ARTÍCULO 497, EN SU FRACCIÓN III, A LA QUE TAMBIÉN SE LE ADICIONA UN SEGUNDO PÁRRAFO, DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial de (sic) Gobierno del Estado de Guanajuato.
+Artículo Único. El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial de (sic) Gobierno del Estado de Guanajuato.
 
 P.O. 5 DE JULIO DE 2018.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 317, EXPEDIDO POR LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMAN Y DEROGAN DIVERSOS ARTÍCULOS DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO; Y DEL CÓDIGO DE PROCEDIMIENTOS CIVILES PARA EL ESTADO DE GUANAJUATO".]*
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Segundo. Los cónyuges menores de edad, que posterior a la entrada en vigor del presente Decreto, pretendan el divorcio por mutuo consentimiento se les aplicará el artículo 859 vigente en la época en la que contrajeron matrimonio.
 
-**Artículo Segundo.**
-
-Los cónyuges menores de edad, que posterior a la entrada en vigor del presente Decreto, pretendan el divorcio por mutuo consentimiento se les aplicará el artículo 859 vigente en la época en la que contrajeron matrimonio.
-
-**Artículo Tercero.**
-
-A los menores de edad actualmente emancipados por razón del matrimonio, les seguirán aplicando las normas vigentes antes de la entrada en vigor del presente Decreto.
+Artículo Tercero. A los menores de edad actualmente emancipados por razón del matrimonio, les seguirán aplicando las normas vigentes antes de la entrada en vigor del presente Decreto.
 
 P.O. 5 DE JULIO DE 2018.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 319, QUE EXPIDE LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMA EL ARTÍCULO 205 DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO; SE REFORMA EL ARTÍCULO 1895 Y SE DEROGAN LOS ARTÍCULOS 1896 Y 1897 DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico oficial de (sic) Gobierno del Estado.
+Artículo Único. El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico oficial de (sic) Gobierno del Estado.
 
 P.O. 24 DE SEPTIEMBRE DE 2018.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 324, EXPEDIDO POR LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMAN LOS ARTÍCULOS 103, PRIMER PÁRRAFO; 153, FRACCIÓN IX; 342; 342-A, PRIMER PÁRRAFO Y SU FRACCIÓN II Y EL SEGUNDO PÁRRAFO; 343, PRIMER PÁRRAFO; 362, PRIMER PÁRRAFO; 365, SEGUNDO PÁRRAFO; 365-A; 377; 378; 388; 503, FRACCIÓN II; 518, PRIMER PÁRRAFO; 520; LA DENOMINACIÓN DEL CAPÍTULO IV, DEL TÍTULO NOVENO, DEL LIBRO PRIMERO; 560; Y 2624. SE ADICIONAN LOS ARTÍCULOS 362, CON UN SEGUNDO PÁRRAFO Y SE RECORRE EL ACTUAL SEGUNDO PÁRRAFO COMO TERCERO; 365-B; 377, CON UN SEGUNDO PÁRRAFO; 540, CON UN SEGUNDO PÁRRAFO. SE DEROGAN LOS ARTÍCULOS 153, FRACCIÓN V; 299; 343, SEGUNDO Y TERCER PÁRRAFOS; DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO”.]*
+[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 324, EXPEDIDO POR LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMAN LOS ARTÍCULOS 103, PRIMER PÁRRAFO; 153, FRACCIÓN IX; 342; 342-A, PRIMER PÁRRAFO Y SU FRACCIÓN II Y EL SEGUNDO PÁRRAFO; 343, PRIMER PÁRRAFO; 362, PRIMER PÁRRAFO; 365, SEGUNDO PÁRRAFO; 365-A; 377; 378; 388; 503, FRACCIÓN II; 518, PRIMER PÁRRAFO; 520; LA DENOMINACIÓN DEL CAPÍTULO IV, DEL TÍTULO NOVENO, DEL LIBRO PRIMERO; 560; Y 2624. SE ADICIONAN LOS ARTÍCULOS 362, CON UN SEGUNDO PÁRRAFO Y SE RECORRE EL ACTUAL SEGUNDO PÁRRAFO COMO TERCERO; 365-B; 377, CON UN SEGUNDO PÁRRAFO; 540, CON UN SEGUNDO PÁRRAFO. SE DEROGAN LOS ARTÍCULOS 153, FRACCIÓN V; 299; 343, SEGUNDO Y TERCER PÁRRAFOS; DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO”.]
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial de (sic) Gobierno del Estado de Guanajuato.
+Artículo Único. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial de (sic) Gobierno del Estado de Guanajuato.
 
 P.O. 1 DE JULIO DE 2019.
 
-*[N. DE E. TRANSITORIO DEL "DECRETO LEGISLATIVO NÚMERO 85, EMITIDO POR LA SEXAGÉSIMA CUARTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMAN LOS ARTÍCULOS 331 Y 365-A; SE ADICIONAN UN TERCER PÁRRAFO A LA FRACCIÓN IV DEL ARTÍCULO 66 Y UN SEGUNDO PÁRRAFO A LA FRACCIÓN VI DEL ARTÍCULO 497; Y SE DEROGA EL ARTÍCULO 329, DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO".]*
+[N. DE E. TRANSITORIO DEL "DECRETO LEGISLATIVO NÚMERO 85, EMITIDO POR LA SEXAGÉSIMA CUARTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMAN LOS ARTÍCULOS 331 Y 365-A; SE ADICIONAN UN TERCER PÁRRAFO A LA FRACCIÓN IV DEL ARTÍCULO 66 Y UN SEGUNDO PÁRRAFO A LA FRACCIÓN VI DEL ARTÍCULO 497; Y SE DEROGA EL ARTÍCULO 329, DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO".]
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial de (sic) Gobierno del Estado de Guanajuato.
+Artículo Único. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial de (sic) Gobierno del Estado de Guanajuato.
 
 P.O. 1 DE AGOSTO DE 2019.
 
@@ -17648,284 +17356,170 @@ P.O. 1 DE AGOSTO DE 2019.
 
 Inicio de vigencia
 
-**Artículo Primero.**
-
-El presente Decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Primero. El presente Decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 Adecuación orgánica de estructuras para la conformación de la Procuraduría
 
-**Artículo Segundo.**
-
-El Ejecutivo del Estado en un plazo no mayor a ciento ochenta días a partir de la entrada en vigencia del presente Decreto, deberá adecuar la estructura orgánica para el funcionamiento de la Procuraduría de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato, como organismo público descentralizado, conforme a la estructura de la Procuraduría de Protección adscrita a la estructura orgánica del Sistema para el Desarrollo Integral de la Familia del Estado de Guanajuato.
+Artículo Segundo. El Ejecutivo del Estado en un plazo no mayor a ciento ochenta días a partir de la entrada en vigencia del presente Decreto, deberá adecuar la estructura orgánica para el funcionamiento de la Procuraduría de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato, como organismo público descentralizado, conforme a la estructura de la Procuraduría de Protección adscrita a la estructura orgánica del Sistema para el Desarrollo Integral de la Familia del Estado de Guanajuato.
 
 Los derechos y obligaciones derivados de las relaciones laborales del personal actualmente adscrito a la unidad administrativa del Sistema para el Desarrollo Integral de la Familia del Estado de Guanajuato, identificada como Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato, estarán a cargo del organismo público descentralizado de la administración pública estatal denominado como Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato.
 
 Adecuaciones a reglamentos y decretos
 
-**Artículo Tercero.**
-
-El Ejecutivo del Estado en un plazo no mayor a ciento ochenta días contados a partir de la entrada en vigencia de este decreto deberá realizar las modificaciones a los reglamentos y decretos que se opongan a la presente Ley y armonizará las disposiciones normativas para el cumplimiento de su objeto y finalidades en un plazo de ciento ochenta días contados a partir de su vigencia.
+Artículo Tercero. El Ejecutivo del Estado en un plazo no mayor a ciento ochenta días contados a partir de la entrada en vigencia de este decreto deberá realizar las modificaciones a los reglamentos y decretos que se opongan a la presente Ley y armonizará las disposiciones normativas para el cumplimiento de su objeto y finalidades en un plazo de ciento ochenta días contados a partir de su vigencia.
 
 Instalación del Consejo Directivo de la Procuraduría Estatal de Protección
 
-**Artículo Cuarto.**
-
-El Consejo Directivo del organismo público descentralizado de la Administración Pública Estatal denominado Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato que se constituye mediante el presente Decreto, deberá instalarse dentro de los noventa días siguientes a que esté constituida ésta.
+Artículo Cuarto. El Consejo Directivo del organismo público descentralizado de la Administración Pública Estatal denominado Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato que se constituye mediante el presente Decreto, deberá instalarse dentro de los noventa días siguientes a que esté constituida ésta.
 
 Designación del titular de la Procuraduría Estatal de Protección
 
-**Artículo Quinto.**
-
-El Gobernador del Estado designará al titular de la Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato, dentro de los treinta días siguientes a la conformación de ésta, en los términos del Artículo Segundo Transitorio.
+Artículo Quinto. El Gobernador del Estado designará al titular de la Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato, dentro de los treinta días siguientes a la conformación de ésta, en los términos del Artículo Segundo Transitorio.
 
 Instalación del Consejo Consultivo del Sistema para la Atención de las Familias Guanajuatenses
 
-**Artículo Sexto.**
-
-La integración e instalación del Consejo Consultivo del organismo público descentralizado denominado Sistema para el Desarrollo Integral de la Familia del Estado de Guanajuato, deberá efectuarse dentro de los noventa días siguientes a la entrada en vigor del presente Decreto, en los términos de lo dispuesto en el artículo 23 de la Ley sobre el Sistema Estatal de Asistencia Social que se reforma mediante el presente Decreto.
+Artículo Sexto. La integración e instalación del Consejo Consultivo del organismo público descentralizado denominado Sistema para el Desarrollo Integral de la Familia del Estado de Guanajuato, deberá efectuarse dentro de los noventa días siguientes a la entrada en vigor del presente Decreto, en los términos de lo dispuesto en el artículo 23 de la Ley sobre el Sistema Estatal de Asistencia Social que se reforma mediante el presente Decreto.
 
 Asignación de recursos a la Procuraduría Estatal de Protección
 
-**Artículo Séptimo.**
-
-La Secretaría de Finanzas y Administración definirá y aplicará los procedimientos y mecanismos necesarios para la adecuada asignación de recursos a (sic) Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato.
+Artículo Séptimo. La Secretaría de Finanzas y Administración definirá y aplicará los procedimientos y mecanismos necesarios para la adecuada asignación de recursos a (sic) Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato.
 
 Los recursos presupuestales de la unidad administrativa del Sistema para el Desarrollo Integral de la Familia del Estado de Guanajuato, denominada Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato se reasignarán al organismo público descentralizado de la administración pública estatal denominada como Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato.
 
 Asuntos en trámite
 
-**Artículo Octavo.**
-
-Los asuntos y la documentación vigente o en trámite ante los Centros Multidisciplinarios para la Atención Integral de la Violencia previstos en la Ley para Prevenir, Atender y Erradicar la Violencia en el Estado de Guanajuato, se turnarán según corresponda a su competencia, a los institutos municipales para las mujeres, a la Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato, por conducto de las procuradurías auxiliares, o al Sistema para el Desarrollo Integral de la Familia del Estado de Guanajuato, según corresponda a la naturaleza y estado en que se encuentren los asuntos relativos, para su seguimiento y conclusión.
+Artículo Octavo. Los asuntos y la documentación vigente o en trámite ante los Centros Multidisciplinarios para la Atención Integral de la Violencia previstos en la Ley para Prevenir, Atender y Erradicar la Violencia en el Estado de Guanajuato, se turnarán según corresponda a su competencia, a los institutos municipales para las mujeres, a la Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato, por conducto de las procuradurías auxiliares, o al Sistema para el Desarrollo Integral de la Familia del Estado de Guanajuato, según corresponda a la naturaleza y estado en que se encuentren los asuntos relativos, para su seguimiento y conclusión.
 
 Procesos de entrega recepción
 
-**Artículo Noveno.**
-
-El Sistema para el Desarrollo Integral de la Familia del Estado de Guanajuato transferirá al organismo público descentralizado de la administración pública estatal denominado Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato y a la Secretaría de Gobierno, respectivamente y desde el ámbito de las competencias que les correspondan conforme al presente Decreto, los asuntos jurídicos, administrativos, mobiliario, vehículos, instrumentos, aparatos, maquinaria, archivos y en general, el equipo de las unidades administrativas que el Sistema para el Desarrollo Integral de la Familia del Estado de Guanajuato haya venido destinando para la atención de las funciones que desempeñaba la unidad administrativa de dicho organismo denominada Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato y de la unidad administrativa de dicho organismo denominada Secretaría Ejecutiva del Sistema de Protección de los Derechos de Niñas, Niños y Adolescentes del Estado de Guanajuato hasta antes de la entrada en vigencia del presente Decreto, a través de la entrega-recepción respectiva.
+Artículo Noveno. El Sistema para el Desarrollo Integral de la Familia del Estado de Guanajuato transferirá al organismo público descentralizado de la administración pública estatal denominado Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato y a la Secretaría de Gobierno, respectivamente y desde el ámbito de las competencias que les correspondan conforme al presente Decreto, los asuntos jurídicos, administrativos, mobiliario, vehículos, instrumentos, aparatos, maquinaria, archivos y en general, el equipo de las unidades administrativas que el Sistema para el Desarrollo Integral de la Familia del Estado de Guanajuato haya venido destinando para la atención de las funciones que desempeñaba la unidad administrativa de dicho organismo denominada Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato y de la unidad administrativa de dicho organismo denominada Secretaría Ejecutiva del Sistema de Protección de los Derechos de Niñas, Niños y Adolescentes del Estado de Guanajuato hasta antes de la entrada en vigencia del presente Decreto, a través de la entrega-recepción respectiva.
 
 El Comité Interno de entrega-recepción, para cada unidad administrativa, deberá quedar conformado dentro de los cuarenta y cinco días siguientes a la entrada en vigencia del presente Decreto, en el que participarán las unidades administrativas competentes del Sistema para el Desarrollo Integral de la Familia del Estado de Guanajuato, el órgano interno de control de éste, la unidad administrativa Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato, la Secretaría de Gobierno y su órgano interno de control, la Secretaría de Finanzas, Inversión y Administración y de la Secretaría de la Transparencia y Rendición de Cuentas.
 
-P.O. 1 DE NOVIEMBRE DE 2019.
+P.O. 1 DE NOVIEMBRE DE 2019
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 98, EXPEDIDO POR LA SEXAGÉSIMA CUARTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMA EL ÚLTIMO PÁRRAFO DE LA FRACCIÓN II DEL ARTÍCULO 451; Y SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 446 DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO".]*
 
-**Artículo Único.**
+Artículo Único. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial de (sic) Gobierno del Estado de Guanajuato.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial de (sic) Gobierno del Estado de Guanajuato.
-
-P.O. 1 DE NOVIEMBRE DE 2019.
+P.O. 1 DE NOVIEMBRE DE 2019
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 99, EXPEDIDO POR LA SEXAGÉSIMA CUARTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE ADICIONAN LOS PÁRRAFOS SEGUNDO Y TERCERO AL ARTÍCULO 357 DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Único.**
+Artículo Único. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial de (sic) Gobierno del Estado de Guanajuato.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial de (sic) Gobierno del Estado de Guanajuato.
+P.O. 19 DE JULIO DE 2021
 
-P.O. 19 DE JULIO DE 2021.
+Artículo Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 324 QUE EMITE LA SEXAGÉSIMA CUARTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMA EL INCISO A DEL ARTÍCULO 2491 Y SE ADICIONAN LOS ARTÍCULOS 363 CON LOS PÁRRAFOS SEGUNDO, TERCERO, CUARTO, QUINTO Y SEXTO; 363-A Y 2495 CON UNA FRACCIÓN XVI, RECORRIÉNDOSE EN SU ORDEN LA ACTUAL FRACCIÓN XVI PARA QUEDAR COMO FRACCIÓN XVII DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO”.]*
+Artículo Segundo. El Ejecutivo del Estado contará con un plazo de ciento veinte días a partir de la entrada en vigor del presente Decreto, para realizar las adecuaciones necesarias al Reglamento del Registro Público de la Propiedad para el Estado de Guanajuato, a efecto de regular la implementación del Registro de Deudores Alimentarios.
 
-**Artículo Primero.**
+Artículo Tercero. En un plazo de sesenta días a partir de las adecuaciones al Reglamento, la Dirección General de Registros Públicos de la Propiedad y Notarías deberá crear el Registro de Deudores Alimentarios.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+P.O. 23 DE NOVIEMBRE DE 2021
 
-**Artículo Segundo.**
+Artículo Único. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-El Ejecutivo del Estado contará con un plazo de ciento veinte días a partir de la entrada en vigor del presente Decreto, para realizar las adecuaciones necesarias al Reglamento del Registro Público de la Propiedad para el Estado de Guanajuato, a efecto de regular la implementación del Registro de Deudores Alimentarios.
+P.O. 31 DE MARZO DE 2022
 
-**Artículo Tercero.**
+Artículo Único. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-En un plazo de sesenta días a partir de las adecuaciones al Reglamento, la Dirección General de Registros Públicos de la Propiedad y Notarías deberá crear el Registro de Deudores Alimentarios.
+P.O. 07 DE ABRIL DE 2022
 
-P.O. 23 DE NOVIEMBRE DE 2021.
+Artículo Único. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-*[N. DE E. TRANSITORIO DEL DECRETO NÚMERO 2 QUE EMITE LA SEXAGÉSIMA QUINTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO POR EL QUE SE REFORMA EL PRIMER PÁRRAFO DEL ARTÍCULO 778 DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO".]*
+P.O. 27 DE MAYO DE 2022
 
-**Artículo Único.**
+Artículo Único. El presente Decreto entrará en vigor al día siguiente a su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+P.O. 28 DE OCTUBRE DE 2022
 
-P.O. 31 DE MARZO DE 2022.
+Artículo Único. El presente Decreto entrará en vigor al día siguiente a su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO LEGISLATIVO NÚMERO 68 MEDIANTE EL CUAL SE REFORMA LA FRACCIÓN IV; SE DEROGA EL SEGUNDO PÁRRAFO DE LA FRACCIÓN III; Y SE ADICIONA UN ÚLTIMO PÁRRAFO, TODOS DEL ARTÍCULO 497 DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO”.]*
+P.O. 30 DE NOVIEMBRE DE 2022
 
-**Artículo Único.**
+Artículo Único. El presente Decreto entrará en vigor al día siguiente a su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-El presente Decreto entrará en vigor al día siguiente a su publicación en el Periódico Oficial de Gobierno del Estado de Guanajuato.
+P.O. 08 DE DICIEMBRE DE 2022
 
-P.O. 7 DE ABRIL DE 2022.
+Artículo Único. El presente Decreto entrará en vigor al día siguiente a su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO LEGISLATIVO 70, MEDIANTE EL CUAL SE REFORMA EL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO”.]*
-
-**Artículo Único.**
-
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
-
-P.O. 27 DE MAYO DE 2022.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO LEGISLATIVO NÚMERO 72 MEDIANTE EL CUAL SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES NORMATIVAS DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO”.]*
-
-**Artículo Único.**
-
-El presente Decreto entrará en vigor al día siguiente a su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
-
-P.O. 28 DE OCTUBRE DE 2022.
-
-*[N. DE E. TRANSITORIO DEL "DECRETO LEGISLATIVO NÚMERO 99 MEDIANTE EL CUAL SE DEROGAN LA FRACCIÓN IX DEL ARTÍCULO 153 Y LA FRACCIÓN II DEL ARTÍCULO 503 DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO".]*
-
-**Artículo Único.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
-
-P.O. 30 DE NOVIEMBRE DE 2022.
-
-*[N. DE E. TRANSITORIO DEL "DECRETO LEGISLATIVO NÚMERO 109, MEDIANTE EL CUAL SE REFORMA EL ARTÍCULO 341 DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO".]*
-
-**Artículo Único.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
-
-P.O. 8 DE DICIEMBRE DE 2022.
-
-*[N. DE E. TRANSITORIO DEL "DECRETO LEGISLATIVO NÚMERO 118, SE REFORMAN EL PRIMER PÁRRAFO DEL ARTÍCULO 103; Y EL ÚLTIMO PÁRRAFO DEL ARTÍCULO 474-A; Y SE ADICIONA UNA FRACCIÓN VII AL ARTÍCULO 500 DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO".]*
-
-**Artículo Único.**
-
-El presente Decreto entrará en vigor al día siguiente a su publicación en el Periódico Oficial de (sic) Gobierno del Estado de Guanajuato.
-
-P.O. 31 DE MAYO DE 2023.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO LEGISLATIVO NÚMERO 202, MEDIANTE EL CUAL SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DEL ESTADO DE GUANAJUATO; Y SE REFORMAN Y ADICIONAN VARIOS DISPOSITIVOS DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO”.]*
+P.O. 31 DE MAYO DE 2023
 
 Inicio de vigencia
 
-**Artículo Primero.**
-
-El presente Decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Primero. El presente Decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 Plazos para ajustar reglamentos y decretos
 
-**Artículo Segundo.**
-
-El Ejecutivo del Estado deberá realizar los ajustes a los reglamentos y decretos que se opongan a la presente Ley y armonizará las disposiciones normativas para el cumplimiento de su objeto y finalidades en un plazo de ciento ochenta días contados a partir de que ésta inicie su vigencia.
+Artículo Segundo. El Ejecutivo del Estado deberá realizar los ajustes a los reglamentos y decretos que se opongan a la presente Ley y armonizará las disposiciones normativas para el cumplimiento de su objeto y finalidades en un plazo de ciento ochenta días contados a partir de que ésta inicie su vigencia.
 
 Plazo para expedir lineamientos
 
-**Artículo Tercero.**
-
-La Procuraduría de Protección deberá expedir los lineamientos previstos en el presente Decreto en un plazo de noventa días contados a partir de que ésta inicie su vigencia.
+Artículo Tercero. La Procuraduría de Protección deberá expedir los lineamientos previstos en el presente Decreto en un plazo de noventa días contados a partir de que ésta inicie su vigencia.
 
 Registros y sistemas de información
 
-**Artículo Cuarto.**
-
-La Procuraduría de Protección deberá integrar el sistema de información y registro en los términos del presente Decreto en un plazo de noventa días contados a partir de que este inicie su vigencia.
+Artículo Cuarto. La Procuraduría de Protección deberá integrar el sistema de información y registro en los términos del presente Decreto en un plazo de noventa días contados a partir de que este inicie su vigencia.
 
 Designación del titular de la Procuraduría de Protección
 
-**Artículo Quinto.**
-
-El Gobernador del Estado deberá designar al titular de la Procuraduría de Protección en un plazo de ciento ochenta días, pudiendo en su caso, ratificar a quien se encuentre ocupando el cargo a la entrada en vigor del presente Decreto.
+Artículo Quinto. El Gobernador del Estado deberá designar al titular de la Procuraduría de Protección en un plazo de ciento ochenta días, pudiendo en su caso, ratificar a quien se encuentre ocupando el cargo a la entrada en vigor del presente Decreto.
 
 Procuradurías Auxiliares
 
-**Artículo Sexto.**
+Artículo Sexto. Los municipios deberán realizar los ajustes necesarios, incluyendo la adecuación de sus estructuras orgánicas, a fin de garantizar el funcionamiento de una Procuraduría Auxiliar que tenga como único objeto la protección y restitución de los derechos de niñas, niños y adolescentes, en los términos del presente Decreto en un plazo de ciento ochenta días contados a partir de que ésta inicie su vigencia.
 
-Los municipios deberán realizar los ajustes necesarios, incluyendo la adecuación de sus estructuras orgánicas, a fin de garantizar el funcionamiento de una Procuraduría Auxiliar que tenga como único objeto la protección y restitución de los derechos de niñas, niños y adolescentes, en los términos del presente Decreto en un plazo de ciento ochenta días contados a partir de que ésta inicie su vigencia.
+Nombramiento de las personas
 
-Nombramiento de las personas titulares de las Procuradurías Auxiliares
+titulares de las Procuradurías Auxiliares
 
-**Artículo Séptimo.**
-
-El nombramiento de las personas titulares de las Procuradurías Auxiliares deberá realizarse en el plazo de ciento ochenta días contados a partir de la entrada en vigor del presente Decreto. Por única ocasión, las personas designadas conforme a este artículo transitorio durarán en su cargo tres años, pudiendo ser ratificadas por tres años más, en términos del artículo 98-1 de la Ley de los Derechos de las Niñas, Niños y Adolescentes del Estado de Guanajuato.
+Artículo Séptimo. El nombramiento de las personas titulares de las Procuradurías Auxiliares deberá realizarse en el plazo de ciento ochenta días contados a partir de la entrada en vigor del presente Decreto. Por única ocasión, las personas designadas conforme a este artículo transitorio durarán en su cargo tres años, pudiendo ser ratificadas por tres años más, en términos del artículo 98-1 de la Ley de los Derechos de las Niñas, Niños y Adolescentes del Estado de Guanajuato.
 
 Procesos de entrega recepción
 
-**Artículo Octavo.**
+Artículo Octavo. Con la finalidad de dar cumplimiento a las obligaciones generadas con motivo de la entrada en vigor del presente Decreto, las autoridades estatal y municipales, deberán integrar, de manera progresiva en su presupuesto los recursos necesarios.
 
-Con la finalidad de dar cumplimiento a las obligaciones generadas con motivo de la entrada en vigor del presente Decreto, las autoridades estatal y municipales, deberán integrar, de manera progresiva en su presupuesto los recursos necesarios.
-
-P.O. 11 DE JULIO DE 2023.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO LEGISLATIVO NÚMERO 208, MEDIANTE EL CUAL SE REFORMA EL ARTÍCULO 2197; Y SE ADICIONAN LOS ARTÍCULOS 2195-A, 2195-B, 2195-C, 2195-D, 2195-E Y 2212-A, DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO”.]*
+P.O. 11 DE JULIO DE 2023
 
 Inicio de vigencia
 
-**Artículo Único.**
+Artículo Único. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+P.O. 24 DE OCTUBRE DE 2023
 
-P.O. 24 DE OCTUBRE DE 2023.
+Artículo Primero. El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO LEGISLATIVO 227. SE REFORMAN LA DENOMINACIÓN DEL CAPÍTULO III DEL TÍTULO CUARTO; EL ARTÍCULO 87-A; Y LA FRACCIÓN V DEL ARTÍCULO 425 Y SE ADICIONA LA FRACCIÓN VI AL ARTÍCULO 425 DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO”.]*
+Artículo Segundo. El Poder Ejecutivo del Estado contará con un término de treinta días a partir de la publicación del presente decreto en el Periódico Oficial del Gobierno del Estado para la adecuación reglamentaria correspondiente.
 
-**Artículo Primero.**
+P.O. 21 DE DICIMBRE DE 2023
 
-El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-**Artículo Segundo.**
+P.O. 27 DE DICIMBRE DE 2024
 
-El Poder Ejecutivo del Estado contará con un término de treinta días a partir de la publicación del presente decreto en el Periódico Oficial del Gobierno del Estado para la adecuación reglamentaria correspondiente.
+Artículo Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-P.O. 21 DE DICIEMBRE DE 2023.
+Artículo Segundo. El Ejecutivo del Estado en un plazo no mayor a treinta días contados a partir de la entrada en vigor del presente Decreto deberá realizar las adecuaciones necesarias en el Reglamento del Registro Civil del Estado de Guanajuato.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO LEGISLATIVO NÚMERO 240 POR EL QUE SE REFORMA EL PRIMER PÁRRAFO DEL ARTÍCULO 362 DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO”.]*
-
-**Artículo Único.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
-
-P.O. 27 DE DICIEMBRE DE 2024.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO LEGISLATIVO 51, POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO”.]*
-
-**Artículo Primero.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo Segundo.**
-
-El Ejecutivo del Estado en un plazo no mayor a treinta días contados a partir de la entrada en vigor del presente Decreto deberá realizar las adecuaciones necesarias en el Reglamento del Registro Civil del Estado de Guanajuato.
-
-P.O. 3 DE NOVIEMBRE DE 2025.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO LEGISLATIVO NÚMERO 89 DE LA SEXAGÉSIMA SEXTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, POR EL QUE SE REFORMA EL ARTÍCULO 68, FRACCIÓN II Y SU INCISO A). SE ADICIONA UN SEGUNDO PÁRRAFO AL INCISO A) DE LA FRACCIÓN II DEL ARTÍCULO 68, DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO”.]*
+P.O. 03 DE NOVIEMBRE DE 2025
 
 Inicio de la vigencia
 
-**Artículo Único.**
+Artículo Único. El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+P.O. 18 DE DICIEMBRE DE 2025, DECRETO LEGISLATIVO 111
 
-P.O. 18 DE DICIEMBRE DE 2025.
+Artículo Único. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO LEGISLATIVO NÚMERO 111 DE LA SEXAGÉSIMA SEXTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMAN LOS ARTÍCULOS 143; 144; 161, TERCER PÁRRAFO; 162; 164; 169 Y 174. SE DEROGA EL ARTÍCULO 163, DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO”.]*
+P.O. 18 DE DICIEMBRE DE 2025, DECRETO LEGISLATIVO 113
 
-**Artículo Único.**
+Artículo Primero. El presente Decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Segundo. Los procedimientos iniciados y las sentencias emitidas con fundamento en la legislación civil vigente deberán concluirse y ejecutarse, respectivamente, conforme a la misma.
 
-P.O. 18 DE DICIEMBRE DE 2025.
+P.O. 25 DE NOVIEMBRE DE 2026
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO LEGISLATIVO NÚMERO 113 DE LA SEXAGÉSIMA SEXTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMAN DIVERSAS DISPOSICIONES Y LA DENOMINACIÓN DE UN CAPÍTULO DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO, Y SE DEROGAN MÚLTIPLES PRECEPTOS DEL MISMO ORDENAMIENTO".]*
+Artículo primero. El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-**Artículo Primero.**
-
-El presente Decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
-
-**Artículo Segundo.**
-
-Los procedimientos iniciados y las sentencias emitidas con fundamento en la legislación civil vigente deberán concluirse y ejecutarse, respectivamente, conforme a la misma.
-
-P.O. 25 DE NOVIEMBRE DE 2026.
-
-*[N. DE E. TRANSITORIOS DEL "DECRETO LEGISLATIVO NÚMERO 227, MEDIATE (SIC) EL CUAL SE ADICIONA UN PÁRRAFO SEGUNDO AL ARTÍCULO 37 DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO".]*
-
-**Artículo primero.**
-
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
-
-**Artículo segundo.**
-
-El Poder Ejecutivo del Estado de manera progresiva atenderá a la suficiencia presupuestal para los efectos del presente decreto.
+Artículo segundo. El Poder Ejecutivo del Estado de manera progresiva atenderá a la suficiencia presupuestal para los efectos del presente decreto.

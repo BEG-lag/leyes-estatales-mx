@@ -7,150 +7,89 @@ jurisdiction: Jalisco
 published: '1917-07-21'
 last_reform: '2026-12-04'
 articles: 125
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=5809&tPub=1
-publisher: Suprema Corte de Justicia de la Nación y actualizado con el que publica el congreso del estado
-captured: '2026-12-19'
+source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Constituci%C3%B3n/Constituci%C3%B3n%20Pol%C3%ADtica%20del%20Estado%20de%20Jalisco-041226.doc
+publisher: H. Congreso del Estado de Jalisco
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
-congress_source: http://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Constitución/Constitución Política del Estado de Jalisco-041226.doc
-updated_articles:
-- Artículo 9º
-- Artículo 10
-- Artículo 12
-- Artículo 28
-- Artículo 116-Bis
+audit_date: '2026-12-23'
 audit_note: El congreso no publica en ese documento los transitorios de la última reforma.
 ---
 
 # Constitución Política del Estado de Jalisco
 
-### Título PRIMERO · Título PRIMERO
+### TÍTULO PRIMERO
 
-#### Capítulo I · De la Soberanía Interior del Estado y de la forma de Gobierno
+#### CAPÍTULO I · DE LA SOBERANÍA INTERIOR DEL ESTADO Y DE LA FORMA DE GOBIERNO
 
 ###### Artículo 1º.
-
-*REFORMADO, P.O. 13 DE JULIO DE 1994*
 
 El Estado de Jalisco es libre y soberano en su régimen interior, pero unido a las demás partes integrantes de los Estados Unidos Mexicanos, en la Federación establecida por la Ley Fundamental.
 
 ###### Artículo 2º.
 
-*REFORMADO, P.O. 13 DE JULIO DE 1994*
-
 Todo poder público dimana del pueblo y se instituye para su beneficio.
 
 La soberanía del Estado reside esencial y originariamente en el pueblo, quien la ejerce por medio de los poderes estatales, del modo y en los términos que establecen la Constitución Política de los Estados Unidos Mexicanos, esta Constitución y las leyes.
 
-*REFORMADO, P.O. 16 DE JUNIO DE 2016*
-
 El Estado de Jalisco adopta para su régimen interno, la forma de gobierno republicano, democrático, representativo, laico, popular y participativo; tiene como base de su división territorial y de su organización política y administrativa, el municipio libre.
 
-#### Capítulo II · Del Territorio del Estado
+#### CAPÍTULO II · DEL TERRITORIO DEL ESTADO
 
 ###### Artículo 3º.
 
-*REFORMADO, P.O. 13 DE JULIO DE 1994*
-
 El territorio del Estado es el que por derecho le corresponde.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE JULIO DE 2008*
+Los municipios del estado son aquellos señalados en la Ley que establece las bases generales de la administración pública municipal.
 
-Los municipios del estado son aquellos señalados en la ley que establece las bases generales de la administración pública municipal.
-
-#### Capítulo III · De los Derechos Humanos y sus Garantías
+#### CAPÍTULO III · DE LOS DERECHOS HUMANOS Y SUS GARANTÍAS
 
 ###### Artículo 4º.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE JULIO DE 2009*
-
-Toda persona, por el sólo hecho de encontrarse en el territorio del estado de Jalisco, gozará de los derechos que establece esta Constitución, siendo obligación fundamental de las autoridades salvaguardar su cumplimiento. Asimismo, el Estado de Jalisco reconoce, protege y garantiza el derecho a la vida de todo ser humano, al sustentar expresamente que desde el momento de la fecundación entra bajo la protección de la ley y se le reputa como nacido para todos los efectos legales correspondientes, hasta su muerte natural.
-
-*REFORMADO, P.O. 16 DE JUNIO DE 2016*
+Toda persona, por el sólo hecho de encontrarse en el territorio del Estado de Jalisco, gozará de los derechos que establece esta Constitución, siendo obligación fundamental de las autoridades salvaguardar su cumplimiento. Asimismo, el Estado de Jalisco reconoce, protege y garantiza el derecho a la vida de todo ser humano, al sustentar expresamente que desde el momento de la fecundación entra bajo la protección de la ley y se le reputa como nacido para todos los efectos legales correspondientes, hasta su muerte natural.
 
 Se reconocen como derechos humanos de las personas que se encuentren en el territorio del Estado de Jalisco, los que se enuncian en la Constitución Política de los Estados Unidos Mexicanos, así como los contenidos en la Declaración Universal de los Derechos Humanos, proclamada por la Asamblea General de las Naciones Unidas, en la Convención Americana sobre Derechos Humanos, y en los tratados, convenciones o acuerdos internacionales que el Gobierno Federal haya firmado o los que celebre o de que forme parte; atendiendo al principio del mínimo vital consistente en el eje de planeación democrático por el cual el Estado deberá de crear las condiciones para que toda persona pueda llevar a cabo su proyecto de vida.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 28 DE AGOSTO DE 2012*
-
 Las normas relativas a los derechos humanos se interpretarán de conformidad con esta Constitución, la Constitución Política de los Estados Unidos Mexicanos y los tratados internacionales de la materia, favoreciendo en todo tiempo a las personas la protección más amplia.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 28 DE AGOSTO DE 2012*
 
 Todas las autoridades, en el ámbito de sus competencias, tienen la obligación de promover, respetar, proteger y garantizar los derechos humanos de conformidad con los principios de universalidad, interdependencia, indivisibilidad y progresividad. En consecuencia, el Estado deberá prevenir, investigar, sancionar y reparar las violaciones a los derechos humanos, en los términos que establezca la ley.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 28 DE AGOSTO DE 2012*
-
 Queda prohibida toda discriminación motivada por origen étnico o nacional, el género, la edad, las discapacidades, la condición social, las condiciones de salud, la religión, las opiniones, las preferencias de todo tipo, incluyendo las sexuales, el estado civil o cualquiera otra que atente contra la dignidad humana y tenga por objeto anular o menoscabar los derechos y libertades de las personas.
-
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2015*
 
 El derecho a la información pública y la protección de datos personales será garantizado por el Estado en los términos de lo que establecen la Constitución Política de los Estados Unidos Mexicanos, los tratados internacionales de los que el Estado Mexicano sea parte, esta Constitución y las leyes en la materia.
 
-*ADICIONADO, P.O. 16 DE JUNIO DE 2016*
-
 Esta Constitución reconoce el derecho humano a la participación ciudadana.
-
-*ADICIONADO, P.O. 16 DE JUNIO DE 2016*
 
 El Estado garantizará y promoverá el acceso a la sociedad de la información y economía del conocimiento, mediante el uso y aprovechamiento de las tecnologías de comunicación y de la información en los términos de la legislación correspondiente; asimismo, reconoce el derecho de acceso a la ciencia, tecnología e innovación, para lo cual promoverá su desarrollo, con el objetivo de elevar el nivel de vida de los habitantes del Estado.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 19 DE SEPTIEMBRE DE 2026*
-
 Toda persona tiene derecho a la protección de la salud física y mental, de manera oportuna, profesional, idónea y responsable en los términos de ley.
-
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 19 DE SEPTIEMBRE DE 2026*
 
 Toda persona tiene derecho a la cultura; a participar libremente en la vida cultural de la comunidad; a preservar y desarrollar su identidad; a acceder y participar en cualquier manifestación artística y cultural; a elegir pertenecer a una comunidad cultural; al disfrute de los bienes y servicios que presta el Estado en la materia; a conocer, preservar, fomentar y desarrollar su patrimonio cultural, así como al ejercicio de sus derechos culturales en condiciones de igualdad.
 
-*REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2026*
-
 Toda persona tiene derecho a la movilidad en condiciones de seguridad vial, accesibilidad, eficiencia, sostenibilidad, calidad, inclusión e igualdad
-
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 19 DE SEPTIEMBRE DE 2026*
 
 Toda persona tiene el derecho a una vivienda digna y adecuada, que permita el libre desarrollo de una vida personal, familiar y comunitaria. El Estado establecerá las medidas normativas y políticas públicas necesarias para asegurar los elementos mínimos como la habitabilidad, el espacio y equipamiento suficientes, doméstico y comunitario para la producción y reproducción de la vida, la disponibilidad de servicios, la accesibilidad, la ubicación apropiada, la seguridad de la tenencia y la pertinencia cultural de las viviendas. El Estado podrá participar en el diseño, la construcción, la rehabilitación, la conservación y la innovación de la vivienda. Considerará en el diseño de las políticas de vivienda a personas con bajos ingresos económicos o pertenecientes a grupos vulnerables. El Estado establecerá mecanismos para impedir la especulación en materia de suelo (sic) vivienda que vaya en detrimento del interés público.
 
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 19 DE SEPTIEMBRE DE 2026*
-
 Toda persona tiene derecho a una alimentación nutritiva, suficiente y de calidad. La Ley establecerá la forma y términos en los que se garantizará este derecho.
-
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 19 DE SEPTIEMBRE DE 2026*
 
 Las personas en situación de dependencia tienen el derecho a ser cuidadas de manera digna y a recibir los elementos materiales y simbólicos que sustenten su vida para vivir en sociedad.
 
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 19 DE SEPTIEMBRE DE 2026*
-
 Las personas que realizan trabajo doméstico no remunerado o de cuidados a personas en situación de dependencia realizado en el propio hogar, serán atendidas y reconocidas como generadores de riqueza y bienestar social.
-
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 19 DE SEPTIEMBRE DE 2026*
 
 Toda persona tiene el derecho a la ciudad, que consiste en el uso y el goce pleno y equitativo de los espacios y bienes públicos, fundado en principios de democracia, de respeto a la diversidad cultural, a la naturaleza y al medio ambiente, igualdad sustantiva, inclusión social, justicia social, participación y paz. El derecho a la ciudad es un derecho colectivo e intergeneracional. El estado establecerá mecanismos para asegurar la justicia territorial con la participación ciudadana.
 
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 19 DE SEPTIEMBRE DE 2026*
-
 El Estado de Jalisco tiene una composición pluricultural sustentada originalmente en sus pueblos indígenas que son aquellos que descienden de poblaciones que habitaban en el territorio actual del país al iniciarse la colonización y que conservan sus propias instituciones sociales, económicas, culturales y políticas, o parte de ellas.
-
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 19 DE SEPTIEMBRE DE 2026*
 
 La conciencia de su identidad indígena deberá ser criterio fundamental para determinar a quiénes se aplican las disposiciones sobre pueblos indígenas.
 
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 19 DE SEPTIEMBRE DE 2026*
-
 Son comunidades integrantes de un pueblo indígena, aquellas que formen una unidad social, económica y cultural, asentadas en un territorio y que reconocen autoridades propias de acuerdo con sus usos y costumbres.
 
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 19 DE SEPTIEMBRE DE 2026*
-
 El derecho de los pueblos indígenas a la libre determinación se ejercerá en un marco constitucional de autonomía que asegure la unidad nacional. El reconocimiento de los pueblos y comunidades indígenas se hará en las leyes reglamentarias, las que deberán tomar en cuenta, además de los principios generales establecidos en los párrafos anteriores de este artículo, criterios etnolingüísticos y de asentamiento físico.
-
-*REFORMADO, P.O. 29 DE ABRIL DE 2004*
 
 A.- Esta Constitución reconoce y garantiza el derecho de los pueblos y las comunidades indígenas a la libre determinación y, en consecuencia, a la autonomía para:
 
 I. Decidir sus formas internas de convivencia y organización social, económica, política y cultural;
 
 II. Aplicar sus propios sistemas normativos en la regulación y solución de sus conflictos internos, sujetándose a los principios generales de esta Constitución, respetando las garantías individuales, los derechos humanos y, de manera relevante, la dignidad e integridad de las mujeres. La ley establecerá los casos y procedimientos de validación por los jueces o tribunales correspondientes;
-
-*REFORMADA, P.O. 20 DE AGOSTO DE 2016*
 
 III. Elegir de acuerdo con sus normas, procedimientos y prácticas tradicionales, a las autoridades o representantes para el ejercicio de sus formas propias de gobierno interno, garantizando que las mujeres y los hombres indígenas disfrutarán y ejercerán su derecho de votar y ser votados en condiciones de igualdad; así como a acceder y desempeñar los cargos públicos y de elección popular para los que hayan sido electos o designados, en un marco que respete el pacto federal y la soberanía de los estados. En ningún caso las prácticas comunitarias podrán limitar los derechos político electorales de los y las ciudadanas en la elección de sus autoridades municipales.
 
@@ -160,15 +99,13 @@ V. Conservar y mejorar el hábitat y preservar la integridad de sus tierras en l
 
 VI. Acceder, con respeto a las formas y modalidades de propiedad y tenencia de la tierra establecidas en esta Constitución y a las leyes de la materia, así como a los derechos adquiridos por terceros o por integrantes de la comunidad, al uso y disfrute preferente de los recursos naturales de los lugares que habitan y ocupan las comunidades, salvo aquellos que corresponden a las áreas estratégicas, en términos de la Constitución Política de los Estados Unidos Mexicanos. Para estos efectos las comunidades podrán asociarse en términos de ley;
 
-VII. Elegir, en los municipios con población indígena, representantes ante los ayuntamientos;
+VII. Elegir, en los municipios con población indígena, representantes ante los ayuntamientos.
 
-Las leyes reglamentarias reconocerán y regularán estos derechos en los municipios del Estado, con el propósito de fortalecer la participación y representación política de conformidad con sus tradiciones y normas internas;
+Las leyes reglamentarias reconocerán y regularán estos derechos en los municipios del Estado, con el propósito de fortalecer la participación y representación política de conformidad con sus tradiciones y normas internas; y
 
 VIII. Acceder plenamente a la jurisdicción del Estado. Para garantizar ese derecho, en todos los juicios y procedimientos en que sean parte, individual o colectivamente, se deberán tomar en cuenta sus costumbres y especificidades culturales respetando los preceptos de esta Constitución. Los indígenas tienen en todo tiempo el derecho a ser asistidos por intérpretes y defensores que tengan conocimiento de su lengua y cultura.
 
 Las leyes reglamentarias establecerán las características de libre determinación y autonomía que mejor expresen las situaciones y aspiraciones de los pueblos indígenas en cada entidad, así como las normas para el reconocimiento de las comunidades indígenas como entidades de interés público.
-
-*REFORMADO, P.O. 29 DE ABRIL DE 2004*
 
 B.- El Estado y los Municipios, para promover la igualdad de oportunidades de los indígenas y eliminar cualquier práctica discriminatoria, establecerán las instituciones y determinarán las políticas necesarias para garantizar la vigencia de los derechos de los indígenas y el desarrollo integral de sus pueblos y comunidades, las cuales deberán ser diseñadas y operadas conjuntamente con ellos.
 
@@ -176,7 +113,7 @@ Para abatir las carencias y rezagos que afectan a los pueblos y comunidades ind�
 
 I. Impulsar el desarrollo regional de las zonas indígenas con el propósito de fortalecer las economías locales y mejorar las condiciones de vida de sus pueblos, mediante acciones coordinadas entre los tres órdenes de gobierno, con la participación de las comunidades. Las autoridades municipales determinarán equitativamente las asignaciones presupuestales que las comunidades administrarán directamente para fines específicos;
 
-II. Garantizar e incrementar los niveles de escolaridad, favoreciendo la educación bilingüe e intercultural, la alfabetización, la conclusión de la educación básica, la capacitación productiva y la educación media superior y superior. Establecer un sistema de becas para los estudiantes indígenas en todos los niveles. Definir y desarrollar programas educativos de contenido regional que reconozcan la herencia cultural de sus pueblos, de acuerdo con las leyes de la materia y en consulta con las comunidades indígenas;
+II. Garantizar e incrementar los niveles de escolaridad, favoreciendo la educación bilingüe e intercultural, la alfabetización, la conclusión de la educación básica, la capacitación productiva y la educación media superior y superior. Establecer un sistema de becas para los estudiantes indígenas en todos los niveles. Definir y desarrollar programas educativos de contenido regional que reconozcan la herencia cultural de sus pueblos, de acuerdo con las leyes de la materia y en consulta con las comunidades indígenas.
 
 Impulsar el respeto y conocimiento de las diversas culturas existentes en la nación;
 
@@ -194,91 +131,51 @@ VIII. Establecer políticas sociales para proteger a los migrantes de los pueblo
 
 IX. Consultar a los pueblos indígenas en la elaboración de los planes Estatal y Municipales de Desarrollo y, en su caso, incorporar las recomendaciones y propuestas que realicen.
 
-*REFORMADO, P.O. 29 DE ABRIL DE 2004*
-
 Para garantizar el cumplimiento de las obligaciones señaladas en este apartado, el Congreso del Estado y los ayuntamientos, en el ámbito de sus respectivas competencias, establecerán las partidas específicas destinadas al cumplimiento de estas obligaciones en los presupuestos de egresos que aprueben, así como las formas y procedimientos para que las comunidades participen en el ejercicio y vigilancia de las mismas.
-
-*REFORMADO, P.O. 29 DE ABRIL DE 2004*
 
 Sin perjuicio de los derechos aquí establecidos a favor de los indígenas, sus comunidades y pueblos, toda comunidad equiparable a aquéllos tendrá en lo conducente los mismos derechos tal y como lo establezca la ley.
 
 ###### Artículo 5º.
 
-*REFORMADO, P.O. 13 DE JULIO DE 1994*
-
 Las personas físicas o jurídicas, en los términos que señalen las leyes, tendrán la obligación de:
 
 I. Contribuir para los gastos públicos de la manera proporcional y equitativa que dispongan las leyes;
 
-*REFORMADA, P.O. 28 DE JULIO DE 2015*
-
 II. Obedecer y respetar las instituciones, leyes y autoridades del Estado;
-
-*REFORMADA, P.O. 28 DE JULIO DE 2015*
 
 III. Sujetarse a los fallos y sentencias de los tribunales; y
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 28 DE JULIO DE 2015*
-
 IV. Respetar y preservar el patrimonio cultural y natural del Estado.
 
-###### Artículo 6°.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JULIO DE 2020*
+###### Artículo 6º.
 
 Corresponde exclusivamente a la ciudadanía mexicana, participar en la vida política del Estado, en la forma y términos que señalen las leyes.
 
-*REFORMADA, P.O. 10 DE ABRIL DE 2014*
-
 I. Son jaliscienses:
-
-*REFORMADO, P.O. 1 DE JULIO DE 2020*
 
 a) Los hombres y mujeres nacidos en el territorio del Estado; y
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 1 DE JULIO DE 2020*
-
 b) Las personas mexicanas por nacimiento o naturalización avecindados en el Estado y que no manifiesten su deseo de conservar su residencia anterior, en la forma que establezca la ley.
-
-*REFORMADO, P.O. 10 DE ABRIL DE 2014*
 
 La vecindad no se pierde por ausencia debida al desempeño de cargos públicos, de elección popular, o en defensa de la patria y de sus instituciones.
 
-*REFORMADA [N. DE E. ESTE PÁRRAFO], P.O. 1 DE JULIO DE 2020*
-
 II. Son prerrogativas de la ciudadanía jalisciense:
-
-*REFORMADO, P.O. 16 DE JUNIO DE 2016*
 
 a) Votar en las elecciones populares;
 
-*REFORMADO, P.O. 1 DE JULIO DE 2020*
-
 b) Poder ser votada en condiciones de paridad de género para todos los cargos de elección popular, siempre que reúna los requisitos que determinen la Constitución Política de los Estados Unidos Mexicanos, esta Constitución y sus respectivas leyes reglamentarias y no estar comprendido en alguna de las causas de inelegibilidad establecidas por las mismas, así como solicitar su registro como candidata o candidato independiente para lo cual se requiere el apoyo de cuando menos el 1 por ciento de las y los ciudadanos inscritos en la lista nominal de electores de la demarcación territorial correspondiente, en las condiciones y términos que determine la ley;
-
-*REFORMADO, P.O. 8 DE JULIO DE 2014*
 
 c) Desempeñar preferentemente cualquier empleo del Estado, cuando el individuo tenga las condiciones que la ley exija para cada caso;
 
-*REFORMADO, P.O. 8 DE JULIO DE 2014*
-
 d) Afiliarse individual y libremente al partido político de su preferencia;
-
-*REFORMADO, P.O. 2 DE JUNIO DE 2017*
 
 e) Cuando residan en el extranjero, votar para elegir Gobernador del Estado y Diputados locales por el principio de representación proporcional, en los términos que establezcan las leyes; y
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 8 DE JULIO DE 2014*
-
 f) Hacer uso de los instrumentos de participación ciudadana que establece esta Constitución y la ley de la materia;
-
-*REFORMADA, P.O. 1 DE JULIO DE 2020*
 
 III. Son obligaciones de la ciudadanía jalisciense, las contenidas en los artículos 31 y 36 de la Constitución Política de los Estados Unidos Mexicanos.
 
-###### Artículo 7º.
-
-*REFORMADO, P.O. 10 DE ABRIL DE 2014*
+###### Artículo 7°.
 
 Nadie puede ser molestado en su persona, familia, domicilio, papeles o posesiones, sino en virtud de mandamiento escrito de la autoridad competente, que funde y motive la causa legal del procedimiento.
 
@@ -430,8 +327,6 @@ g) Impugnar ante autoridad judicial las omisiones del Ministerio Público en la 
 
 ###### Artículo 8°.
 
-*REFORMADO, P.O. 10 DE ABRIL DE 2014*
-
 La investigación de los delitos corresponde al Ministerio Público y a las policías, las cuales actuarán bajo la conducción y mando de aquél en el ejercicio de esta función.
 
 El ejercicio de la acción penal ante los tribunales corresponde al Ministerio Público. La ley determinará los casos en que los particulares podrán ejercer la acción penal ante la autoridad judicial.
@@ -466,8 +361,6 @@ No se considerará confiscación la aplicación de bienes de una persona cuando 
 
 I. Será jurisdiccional y autónomo del de materia penal;
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE NOVIEMBRE DE 2016*
-
 II. Procederá en los casos de delitos contra la salud, secuestro, robo de vehículos, trata de personas y enriquecimiento ilícito, respecto de los bienes siguientes:
 
 a) Aquellos que sean instrumento, objeto o producto del delito, aún cuando no se haya dictado la sentencia que determine la responsabilidad penal, pero existan elementos suficientes para determinar que el hecho ilícito sucedió;
@@ -480,63 +373,37 @@ d) Aquellos que estén intitulados a nombre de terceros, pero existan suficiente
 
 III. Toda persona que se considere afectada podrá interponer los recursos respectivos para demostrar la procedencia lícita de los bienes y su actuación de buena fe, así como que estaba impedida para conocer la utilización ilícita de sus bienes.
 
-###### Artículo 9°.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE OCTUBRE DE 2025*
+###### Artículo 9º.
 
 El ejercicio del derecho de acceso a la información pública y protección de datos personales en posesión de sujetos obligados, se regirá por los siguientes fundamentos y principios:
 
-*REFORMADA, P.O. 26 DE MARZO DE 2005*
-
 I. La consolidación del estado democrático y de derecho en Jalisco;
-
-*REFORMADA, P.O. 16 DE OCTUBRE DE 2025*
 
 II. La transparencia y la rendición de cuentas de las autoridades estatales y municipales, mediante la implementación de mecanismos de gobierno abierto, transparencia con sentido social y modernización, con un enfoque de apertura institucional a través de las Autoridades Garantes y en colaboración con representantes de la sociedad civil, para la apertura de los órganos públicos y el registro de los documentos en que constan las decisiones públicas y el proceso para la toma de éstas;
 
-*REFORMADA, P.O. 16 DE JUNIO DE 2016*
-
 III. La participación de las personas en la toma de decisiones públicas, mediante el ejercicio del derecho a la información;
-
-*REFORMADA, P.O. 26 DE MARZO DE 2005*
 
 IV. La información pública veraz y oportuna;
 
-*REFORMADA, P.O. 19 DE DICIEMBRE DE 2015*
-
 V. La protección de datos personales en posesión de sujetos obligados; y
 
-*REFORMADA, P.O. 16 DE OCTUBRE DE 2025*
-
 VI. Los sujetos obligados deberán promover, respetar, proteger y garantizar los derechos de acceso a la información pública y la protección de datos personales, de acuerdo con las bases y principios de las leyes de la materia.
-
-*REFORMADO, P.O. 16 DE OCTUBRE DE 2025*
 
 La integración y facultades del Comité del Subsistema de Transparencia del Estado de Jalisco, son las establecidas en las leyes de la materia.
 
 El Instituto es un organismo público autónomo, con personalidad jurídica y patrimonio propio, el cual en su funcionamiento se regirá por los principios de certeza, legalidad, independencia, imparcialidad, eficacia, objetividad, profesionalismo, transparencia y máxima publicidad. En el ámbito de sus atribuciones coadyuvará en la implementación de políticas y mecanismos de apertura gubernamental, así como la participación social.
 
-*REFORMADO, P.O. 16 DE OCTUBRE DE 2025*
-
 La Autoridad Garante Local, será la Contraloría del Estado y tendrá las facultades y competencias que establecen las leyes de la materia, quien conocerá de los asuntos en materia de transparencia y protección de datos personales del Poder Ejecutivo y los municipios.
-
-*REFORMADO, P.O. 27 DE AGOSTO DE 2026*
 
 Las autoridades garantes del Poder Legislativo y Judicial de los órganos constitucionales autónomos y demás sujetos obligados, serán sus órganos internos de control y tienen las facultades y competencias que las leyes de la materia les otorguen. Respecto de los partidos políticos y los sindicatos, la determinación de su autoridad garante se rige por lo dispuesto en los artículos 41, fracción I, y 123, apartados A, fracción XX, y B, fracción XII, de la Constitución Política de los Estados Unidos Mexicanos.
 
-*ADICIONADO, P.O. 27 DE AGOSTO DE 2026*
-
 En términos de la fracción VII del artículo 3 de la Constitución Política de los Estados Unidos Mexicanos, las universidades y las instituciones de educación superior con autonomía se regirán de conformidad con su normativa.
-
-*REFORMADO, P.O. 27 DE AGOSTO DE 2026*
 
 Las resoluciones de las autoridades garantes serán vinculantes, definitivas e inatacables para los sujetos obligados y deberán ser cumplidas por los Poderes, entidades y dependencias públicas del Gobierno del Estado, Ayuntamientos, por los organismos constitucionales autónomos, así como de cualquier persona física, jurídica o cualquier otro que reciba y ejerza recursos públicos o realice actos de autoridad, en términos de la Constitución Política de los Estados Unidos Mexicanos, la Ley General de Transparencia y Acceso a la Información Pública, la Ley General en materia de Protección de Datos Personales en Posesión de Sujetos Obligados, esta Constitución y demás leyes de la materia.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 16 DE OCTUBRE DE 2025*
-
 En contra de las resoluciones emitidas por las autoridades garantes, se podrán interponer los recursos o juicios que establecen las leyes de la materia.
 
-#### Capítulo IV · De la Comisión Estatal de Derechos Humanos
+#### CAPÍTULO IV · DE LA COMISIÓN ESTATAL DE DERECHOS HUMANOS
 
 ###### Artículo 10.
 
@@ -544,43 +411,31 @@ Para la preservación de los derechos a que alude el artículo 4º de esta Const
 
 I. En la realización y cumplimiento de sus funciones, tendrá la integración, atribuciones, organización y competencia que le confiera su Ley, sin más restricciones que las señaladas en el artículo 102, apartado B, de la Constitución Política de los Estados Unidos Mexicanos y las leyes respectivas;
 
-*REFORMADA, P.O. 28 DE AGOSTO DE 2012*
-
 II. En cumplimiento de sus funciones, formulará recomendaciones públicas, autónomas, no vinculatorias, así como denuncias y quejas ante las autoridades respectivas.
 
 Todo servidor público está obligado a responder las recomendaciones que les presente la Comisión Estatal de Derechos Humanos. Cuando las recomendaciones emitidas no sean aceptadas o cumplidas por las autoridades o servidores públicos, éstos deberán fundar, motivar y hacer pública su negativa. El Congreso del Estado podrá, a solicitud de la Comisión Estatal de Derechos Humanos, citar a comparecer ante la Asamblea a las autoridades o servidores públicos responsables para que expliquen el motivo de su negativa;
-
-*REFORMADA, P.O. 28 DE AGOSTO DE 2012*
 
 III. Sólo podrá admitir o conocer de quejas contra actos u omisiones de autoridades locales judiciales y electorales, cuando éstos tengan carácter de trámite administrativo. La Comisión Estatal de Derechos Humanos por ningún motivo podrá examinar cuestiones jurisdiccionales de fondo de dichas materias, ni podrá dar consultas a autoridades y particulares sobre interpretación de leyes;
 
 IV. Iniciará de oficio o a petición de parte, el procedimiento para la investigación de las violaciones de los derechos humanos de que tenga conocimiento. Igualmente, podrá promover ante las autoridades competentes, cambios y modificaciones al sistema jurídico estatal o municipal o de práctica administrativa, que redunden en una mejor protección y defensa de los derechos humanos;
 
-*REFORMADA, P.O. 28 DE AGOSTO DE 2012*
-
 V. Estará integrado por un Presidente, un consejo compuesto por titulares y suplentes respectivamente y los demás órganos que determine su ley reglamentaria;
 
 VI. Para la designación de su Presidente y de los consejeros ciudadanos, deberán satisfacerse los requisitos y observarse el procedimiento que determine la ley, basándose en un proceso de consulta pública, que deberá ser transparente; y
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 28 DE AGOSTO DE 2012*
-
 VII. La Comisión Estatal de los Derechos Humanos tendrá facultad para ejercitar acción de inconstitucionalidad en contra de leyes expedidas por el Congreso del Estado, en los términos de la legislación federal correspondiente.
-
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 28 DE AGOSTO DE 2012*
 
 Toda autoridad estatal o municipal que, en el ámbito de su competencia, tenga conocimiento de actos violatorios de derechos humanos, inmediatamente y bajo su estricta responsabilidad, procederá a dar cuenta del hecho a la Comisión Estatal de Derechos Humanos.
 
-### Título SEGUNDO · Título SEGUNDO
+### TÍTULO SEGUNDO
 
-#### Capítulo I · Del Sufragio y la Participación Ciudadana, la Popular y de Gobernanza
+#### CAPÍTULO I · DEL SUFRAGIO Y LA PARTICIPACIÓN CIUDADANA, LA POPULAR
+
+Y DE GOBERNANZA
 
 ###### Artículo 11.
 
-*REFORMADO, P.O. 9 DE ABRIL DE 2019*
-
 El sufragio es la expresión de la voluntad popular para la elección de los integrantes de los poderes Legislativo y Ejecutivo, de los gobiernos municipales y para los procesos relativos a los mecanismos de participación ciudadana y popular. La renovación de los poderes Legislativo y Ejecutivo y de los ayuntamientos del Estado, se realizará en elecciones, mediante la emisión del sufragio universal, libre, secreto, directo e intransferible.
-
-*REFORMADO, P.O. 17 DE JULIO DE 2026*
 
 Votar en las elecciones constituye un derecho y una obligación de la ciudadanía que se ejerce para elegir cargos de elección popular. También es derecho de la ciudadanía, y obligación para todos los partidos políticos, la igualdad de oportunidades, garantizar la perspectiva de género, la igualdad sustantiva y la paridad vertical y horizontal entre hombres y mujeres, en candidaturas a diputaciones locales tanto propietarios como suplentes, en candidaturas a presidencias municipales, integración de planillas a munícipes, así como para las autoridades electorales en la integración de los consejos distritales y municipales.
 
@@ -706,15 +561,11 @@ II. Congreso Abierto: es una política gubernamental legislativa que pone a disp
 
 III. Justicia Abierta: es la política gubernamental orientada a adoptar los principios del gobierno abierto para el ámbito jurisdiccional, traducidos en herramientas como lenguaje ciudadano en la redacción de documentos jurídicos, publicación y difusión de expedientes y de criterios legales aplicados, así como transparencia en los procesos de nombramiento, designación y evaluación de jueces y magistrados y en general todo aquello que haga más accesible el funcionamiento del Sistema de Administración de Justicia del Estado de Jalisco.
 
-#### Capítulo II · De la función electoral
+#### CAPÍTULO II · DE LA FUNCIÓN ELECTORAL
 
 ###### Artículo 12.
 
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
-
 La renovación de los titulares de los poderes Legislativo y Ejecutivo, así como de los ayuntamientos, se realizará mediante elecciones libres, auténticas y periódicas conforme a las siguientes bases:
-
-*REFORMADA, P.O. 8 DE JULIO DE 2014*
 
 I. En el ejercicio de la función electoral, serán principios rectores la certeza, legalidad, independencia, imparcialidad, máxima publicidad y objetividad;
 
@@ -722,33 +573,23 @@ II. En los términos de la ley, toda elección popular será directa, exceptuand
 
 a) Suplir al Gobernador del Estado en sus faltas temporales o absolutas;
 
-b) Para elegir a los magistrados del Poder Judicial del Estado y a los integrantes de órganos jurisdiccionales o administrativos previstos en esta Constitución, y
+b) Para elegir a los magistrados del Poder Judicial del Estado y a los integrantes de órganos jurisdiccionales o administrativos previstos en esta Constitución; y
 
-c) Para elegir a los integrantes de los concejos municipales en los casos que esta Constitución dispone;
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 17 DE JULIO DE 2026*
+c) Para elegir a los integrantes de los Concejos Municipales en los casos que esta Constitución dispone;
 
 En los procesos electorales del Estado regirá el principio de máxima transparencia del perfil de las candidaturas. La ley establecerá los mecanismos para que las personas que soliciten su registro a cargos de elección popular presenten información patrimonial, fiscal, de intereses, jurídica, administrativa, médica y de confianza pública, en versiones públicas, accesibles y verificables, con la finalidad de garantizar el derecho ciudadano al voto libre e informado. La presentación y publicación de dicha información tendrá fines de transparencia democrática y no constituirá, por sí misma, causa automática de negativa, cancelación o pérdida del registro, salvo los supuestos de inelegibilidad previstos expresamente en la Constitución Política de los Estados Unidos Mexicanos, esta Constitución y las leyes aplicables.
 
 III. La organización de los procesos electorales es una función estatal que se realiza a través del Instituto Nacional Electoral y del organismo público autónomo, con personalidad jurídica y patrimonio propios, denominado Instituto Electoral y de Participación Ciudadana del Estado de Jalisco, en los términos que establece la Constitución Política de los Estados Unidos Mexicanos, esta constitución y las leyes que se derivan de ambas;
 
-*REFORMADA, P.O. 8 DE JULIO DE 2014*
-
-IV. El Instituto Electoral y de Participación Ciudadana del Estado de Jalisco será autoridad en la materia profesional en su desempeño, dotado de autonomía en su funcionamiento e independencia en sus decisiones; contará en su estructura con órganos de dirección, ejecutivos, técnicos y de vigilancia. El Consejo General será su órgano superior de dirección y estará conformado: por un Consejero Presidente y seis consejeros electorales con derecho a voz y voto; por un representante de cada partido político y el Secretario Ejecutivo, los cuales sólo tendrán derecho a voz.
+IV. El Instituto Electoral y de Participación Ciudadana del Estado de Jalisco será autoridad en la materia, profesional en su desempeño, dotado de autonomía en su funcionamiento e independencia en sus decisiones; contará en su estructura con órganos de dirección, ejecutivos, técnicos y de vigilancia. El Consejo General será su órgano superior de dirección y estará conformado: por un Consejero Presidente y seis consejeros electorales con derecho a voz y voto; por un representante de cada partido político y el Secretario Ejecutivo, los cuales sólo tendrán derecho a voz.
 
 La ley determinará las reglas para la organización, funcionamiento y jerarquía de los órganos de dicho Instituto. Las instancias ejecutivas y técnicas dispondrán del personal calificado necesario para prestar el servicio profesional electoral, que se regirá por las disposiciones que al efecto expida la autoridad competente, conforme a lo dispuesto en el apartado D del artículo 41 de la Constitución federal y la ley general en la materia.
-
-*REFORMADA, P.O. 1 DE JULIO DE 2020*
 
 V. La Consejera o el Consejero Presidente y los consejeros electorales durarán en su cargo siete años y no podrán ser reelectos; se renovarán de manera escalonada. Uno y otros serán designados por el Instituto Nacional Electoral conforme a lo dispuesto en la fracción IV, inciso c), ordinal 2°, del artículo 116 de la Constitución federal, cumpliendo los requisitos establecidos en el citado precepto y en la ley general en la materia.
 
 De darse la falta absoluta de la Consejera o el Consejero Presidente o de cualquiera de los consejeros electorales, se estará a lo dispuesto en la norma citada en el primer párrafo de esta fracción y la ley general en la materia.
 
-*REFORMADO, P.O. 17 DE JULIO DE 2026*
-
 La Consejera o el Consejero Presidente y los consejeros electorales percibirán una remuneración acorde con sus funciones que será establecida previamente en el Presupuesto de Egresos del Estado, conforme a los principios, bases y lineamientos que prevén la Constitución Política de los Estados Unidos Mexicanos, esta Constitución, las leyes y demás disposiciones reglamentarias que de ellas emanen; la cual en ningún supuesto excederá el límite establecido en el artículo 127 de la Constitución Federal. No podrán tener otro empleo, cargo o comisión, con excepción de aquellos no remunerados en que actúen en representación del Instituto o que desempeñen en actividades docentes, científicas, culturales, de investigación o beneficencia.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 17 DE JULIO DE 2026*
 
 No podrán adquirir o contratar con recursos públicos seguros de gastos médicos, de vida o de pensiones privadas, seguros de separación individualizados, cajas de ahorro especiales, regímenes especiales de retiro u otras prestaciones que no estén previstas por la ley, decreto, disposición general, contrato colectivo o condiciones generales de trabajo.
 
@@ -756,15 +597,9 @@ No podrán ser designados como Consejera o Consejero Presidente ni como consejer
 
 La Consejera o el Consejero Presidente, los consejeros electorales y el Secretario Ejecutivo del Consejo General, no podrán asumir un cargo público en los órganos emanados de las elecciones en cuya organización y desarrollo hubieren participado, ni ser postulados para un cargo de elección popular o asumir un cargo de dirigencia partidista, durante los dos años siguientes a la fecha de conclusión de su encargo.
 
-*REFORMADA, P.O. 8 DE JULIO DE 2014*
-
 VI. La remoción del Consejero Presidente y de los consejeros electorales, será facultad del Instituto Nacional Electoral, en los términos y bajo las condiciones que establece la Constitución Federal y la Ley General de Instituciones y Procedimientos Electorales;
 
-*REFORMADA, P.O. 1 DE JULIO DE 2020*
-
-VII. El (sic) Secretaria Ejecutivo o Secretario Ejecutivo, será nombrado por mayoría de votos de las consejeras y los consejeros electorales del instituto Electoral y de Participación Ciudadana del Estado de Jalisco, a propuesta de su Presidenta o Presidente; deberá reunir los requisitos que señale la ley;
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE JUNIO DE 2016*
+Vll. El Secretaria Ejecutivo o Secretario Ejecutivo, será nombrado por mayoría de votos de las consejeras y los consejeros electorales del instituto Electoral y de Participación Ciudadana del Estado de Jalisco, a propuesta de su Presidenta o Presidente; deberá reunir los requisitos que señale la ley;
 
 VIII. El Instituto Electoral y de Participación Ciudadana del Estado de Jalisco, en los términos de la Constitución Política de los Estados Unidos Mexicanos y la ley aplicable, ejercerá funciones en las siguientes materias:
 
@@ -788,29 +623,15 @@ i) Organización, desarrollo, cómputo y declaración de resultados en los mecan
 
 j) Las delegadas por el Consejo General del Instituto Nacional Electoral;
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 1 DE JULIO DE 2020*
-
 k) Coadyuvará en la generación de información y estadística para prevenir, atender, sancionar y erradicar la violencia política contra las mujeres en razón de género;
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 1 DE JULIO DE 2020*
 
 l) Capacitación al personal del instituto, organismos públicos locales para prevenir, atender y erradicar la violencia política contra las mujeres en razón de género, así como en igualdad sustantiva;
 
-*REFORMADO [N. DE E. REUBICADO], P.O. 1 DE JULIO DE 2020*
-
 m) Las demás que determinen las leyes aplicables; y
-
-*REFORMADO [N. DE E. REUBICADO], P.O. 1 DE JULIO DE 2020*
 
 n) Todas las no reservadas al Instituto Nacional Electoral por la Constitución Federal.
 
-*[N. DE E. EN RELACIÓN CON EL ANTERIOR PÁRRAFO SEGUNDO DE LA FRACCIÓN VIII, VÉASE LITERALIDAD DEL DECRETO PUBLICADO EN EL P.O. DE 16 DE JUNIO DE 2016, PÁGINA 10.]*
-
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 16 DE JUNIO DE 2016*
-
 Las sesiones de todos los órganos colegiados de dirección serán públicas, en los términos que señale la ley;
-
-*REFORMADA, P.O. 5 DE JULIO DE 2008*
 
 IX. A la iniciativa de Presupuesto de Egresos del estado de Jalisco, se deberá adjuntar el proyecto de presupuesto elaborado por el Instituto Electoral y de Participación Ciudadana del estado de Jalisco;
 
@@ -818,25 +639,15 @@ X. Para garantizar el principio de legalidad de los actos y resoluciones elector
 
 En materia electoral la interposición de los medios de impugnación, no producirá efectos suspensivos sobre la resolución o el acto impugnado;
 
-*REFORMADA, P.O. 8 DE JULIO DE 2014*
-
 XI. El Instituto Electoral y de Participación Ciudadana del Estado de Jalisco podrá, con la aprobación de la mayoría de votos de su consejo general, solicitar al Instituto Nacional Electoral la asunción parcial de alguna actividad propia de la función electoral que les corresponde.
 
 La solicitud a que se refiere el párrafo anterior podrá presentarse en cualquier momento del proceso electoral de que se trate y, en su caso, sólo tendrá efectos durante el mismo;
 
-*REFORMADA, P.O. 1 DE JULIO DE 2020*
+Xll. El instituto Electoral y de Participación Ciudadana del Estado de Jalisco deberá, en su caso, solicitar la colaboración del instituto Nacional Electoral a fin de superar el secreto bancario, fiduciario y fiscal en los actos de fiscalización que realice a las finanzas de los partidos políticos, agrupaciones políticas locales, aspirantes, precandidatos y candidatos, en términos de lo dispuesto en el artículo 41 de la Constitución federal y lo que determinen las leyes;
 
-XII. El instituto Electoral y de Participación Ciudadana del Estado de Jalisco deberá, en su caso, solicitar la colaboración del instituto Nacional Electoral a fin de superar el secreto bancario, fiduciario y fiscal en los actos de fiscalización que realice a las finanzas de los partidos políticos, agrupaciones políticas locales, aspirantes, precandidatos y candidatos, en términos de lo dispuesto en el artículo 41 de la Constitución federal y lo que determinen las leyes;
-
-*REFORMADA, P.O. 1 DE JULIO DE 2020*
-
-XIII. El Instituto Electoral y de Participación Ciudadana del Estado de Jalisco accederá, para sus propios fines, a los tiempos en radio y televisión en términos de lo dispuesto por la Constitución federal y la ley general en la materia;
-
-*REFORMADA [N. DE E. ADICIONADA], P.O. 5 DE JULIO DE 2008*
+Xlll. El Instituto Electoral y de Participación Ciudadana del Estado de Jalisco accederá, para sus propios fines, a los tiempos en radio y televisión en términos de lo dispuesto por la Constitución federal y la ley general en la materia;
 
 XIV. La ley señalará los supuestos y las reglas para la realización, en los ámbitos administrativo y jurisdiccional, de recuentos totales o parciales de votación;
-
-*REFORMADA, P.O. 8 DE JULIO DE 2014*
 
 XV. Para garantizar los principios de constitucionalidad y legalidad de los actos y resoluciones electorales, se establecerá un sistema de medios de impugnación en los términos que señalen la Constitución Política de los Estados Unidos Mexicanos, esta Constitución y las leyes aplicables. Dicho sistema dará definitividad a las distintas etapas de los procesos electorales y garantizará la protección de los derechos políticos de los ciudadanos de votar, ser votados y de asociación.
 
@@ -846,8 +657,6 @@ a) Se exceda el gasto de campaña en un cinco por ciento del monto total autoriz
 
 b) Se compre cobertura informativa o tiempos en radio y televisión, fuera de los supuestos previstos en la ley;
 
-*REFORMADO, P.O. 2 DE JUNIO DE 2017*
-
 c) Se reciban o utilicen recursos de procedencia ilícita o recursos públicos ya sean económicos o materiales en las campañas; o
 
 d) Se acredite el uso sistemático de publicidad negativa en contra de uno o varios candidatos durante las campañas.
@@ -856,385 +665,217 @@ Dichas violaciones deberán acreditarse de manera objetiva y material. Se presum
 
 En caso de nulidad de la elección, se convocará a una elección extraordinaria, en la que no podrá participar la persona sancionada.
 
-*REFORMADA, P.O. 8 DE JULIO DE 2014*
-
 XVI. La jornada electoral ordinaria deberá realizarse el primer domingo de junio del año que corresponda.
 
-#### Capítulo III · De los partidos y agrupaciones políticas
+#### CAPÍTULO III · DE LOS PARTIDOS Y AGRUPACIONES POLÍTICAS
 
 ###### Artículo 13.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE JULIO DE 2026*
-
 Los partidos políticos son entidades de interés público, con personalidad jurídica y patrimonio propios. Los partidos políticos tienen como fin promover la participación del pueblo en la vida democrática, contribuir a la integración de los órganos de representación política y como organizaciones de ciudadanos, hacer posible el acceso de éstos al ejercicio del poder público. Buscarán la participación efectiva de ambos géneros en la integración de sus órganos, de acuerdo con los programas, principios e ideas que postulan, garantizarán a las mujeres el ejercicio de sus derechos políticos y electorales libres de violencia política, determinarán, y harán públicos los criterios para garantizar la perspectiva de género, la igualdad sustantiva y la paridad entre los géneros, en candidaturas a legisladores y munícipes.
-
-*REFORMADO, P.O. 8 DE JULIO DE 2014*
 
 Sólo los ciudadanos jaliscienses podrán formar partidos políticos locales y afiliarse libre e individualmente a ellos; por tanto, quedan prohibidas la intervención de organizaciones gremiales o con objeto social diferente en la creación de partidos y cualquier forma de afiliación corporativa.
 
-*REFORMADO, P.O. 8 DE JULIO DE 2014*
-
 Los partidos políticos tienen el derecho para solicitar el registro para candidatos a cargos de elección popular, con excepción de lo dispuesto en el artículo 2°, apartado A, fracciones III y VII de la Constitución federal, y sin perjuicio de lo dispuesto en el artículo 6, fracción II, inciso b) de esta Constitución.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE JULIO DE 2014*
 
 Conforme a lo que determinen la Constitución federal, la ley general en la materia y esta Constitución, la legislación estatal determinará lo relativo a la creación, registro y pérdida del mismo, de los partidos políticos locales, así como los derechos, financiamiento, prerrogativas y obligaciones que en el ámbito estatal tendrán los partidos políticos nacionales y locales, atendiendo a las siguientes bases:
 
-*ADICIONADA, P.O. 28 DE ABRIL DE 1997*
-
 I. Los partidos políticos con registro gozarán de personalidad jurídica para todos los efectos legales. Deberán respetar la Constitución Política de los Estados Unidos Mexicanos, esta Constitución y las leyes que de ellas emanen;
-
-*REFORMADA, P.O. 8 DE JULIO DE 2014*
 
 II. Para que un partido político estatal mantenga su registro deberá obtener la votación que señala la Ley General de Partidos Políticos; y para que un partido político nacional mantenga su financiamiento y prerrogativas estatales, deberá obtener, cuando menos, el tres por ciento de la votación válida en la elección de diputados por el principio de mayoría relativa;
 
-III. (DEROGADA, P.O. 5 DE JULIO DE 2008)
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE JUNIO DE 2017*
+III. Se deroga;
 
 IV. La ley establecerá las condiciones y mecanismos para que los partidos políticos estatales y nacionales tengan acceso al financiamiento público local destinado al cumplimiento de sus fines. El financiamiento público estatal para los partidos políticos nacionales o estatales que mantengan su registro después de cada elección, se compondrán de las ministraciones destinadas al sostenimiento de sus actividades ordinarias permanentes, las tendientes a la obtención del voto en año de elecciones, así como para actividades específicas de conformidad a las siguientes bases:
 
-*REFORMADO, P.O. 27 DE OCTUBRE DE 2022*
+a) EI financiamiento público para partidos políticos locales y nacionales que hayan obtenido el tres por ciento de la votación válida emitida en el proceso electoral local anterior, se otorgará conforme a lo establecido en el artículo 51 de la Ley General de Partidos Políticos. El 30% de la cantidad que resulte de acuerdo con lo señalado anteriormente, se distribuirá entre los partidos políticos en forma igualitaria, y el 70% restante de acuerdo con el porcentaje de votos que hubieren obtenido en la elección de diputados inmediata anterior.
 
-a) El financiamiento público para partidos políticos locales y nacionales que hayan obtenido el tres por ciento de la votación válida emitida en el proceso electoral local anterior, se otorgará conforme a lo establecido en el artículo 51 de la Ley General de Partidos Políticos. El 30% de la cantidad que resulte de acuerdo con lo señalado anteriormente, se distribuirá entre los partidos políticos en forma igualitaria, y el 70% restante de acuerdo con el porcentaje de votos que hubieren obtenido en la elección de diputados inmediata anterior.
-
-*REFORMADO, P.O. 2 DE JUNIO DE 2017*
-
-b) El financiamiento público para las actividades tendientes a la obtención del voto durante el año en que se elijan gobernador, diputados locales y ayuntamientos, equivaldrá al cincuenta por ciento del financiamiento público que corresponda a cada partido político por actividades ordinarias en ese mismo año; cuando solo se elijan diputados locales y ayuntamientos, equivaldrá al treinta por ciento del financiamiento por actividades ordinarias. Este financiamiento se otorgará independientemente del que corresponda conforme al inciso anterior, y
-
-*REFORMADO, P.O. 5 DE JULIO DE 2008*
+b) El financiamiento público para las actividades tendientes a la obtención del voto durante el año en que se elijan gobernador, diputados locales y ayuntamientos, equivaldrá al cincuenta por ciento del financiamiento público que corresponda a cada partido político por actividades ordinarias en ese mismo año; cuando sólo se elijan diputados locales y ayuntamientos, equivaldrá al treinta por ciento del financiamiento por actividades ordinarias. Este financiamiento se otorgará independientemente del que corresponda conforme al inciso anterior, y
 
 c) El financiamiento público por actividades específicas, relativas a la educación, capacitación, investigación socioeconómica y política, así como a las tareas editoriales equivaldrá al tres por ciento del monto total del financiamiento público que corresponda en cada año por actividades ordinarias. El treinta por ciento de la cantidad que resulte de acuerdo a lo señalado anteriormente, se distribuirá entre los partidos políticos en forma igualitaria, y el setenta por ciento restante de acuerdo con el porcentaje de votos que hubieren obtenido en la elección de diputados locales inmediata anterior. Este financiamiento se otorgará independientemente del que corresponda conforme a los dos incisos anteriores;
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 1 DE JULIO DE 2020*
-
 d) Los partidos políticos que hubieren obtenido su registro o acreditación con fecha posterior a la última elección, o aquellos que habiendo conservado su registro o acreditación legal no cuenten con representación en el Congreso del Estado, tendrán derecho a financiamiento otorgándole a cada partido político el 2% del monto, que por financiamiento total les corresponda a los partidos políticos para el sostenimiento de sus actividades ordinarias permanentes a que se refiere este artículo, así como, en el año de la elección de que se trate, el financiamiento para el gasto de campaña un monto equivalente al 50% del financiamiento público que para el sostenimiento de sus actividades ordinarias permanentes le hayan correspondido; dichas cantidades, serán entregadas en la parte proporcional que corresponda a la anualidad a partir de la fecha en que surte efectos el registro o acreditación y tomando en cuenta el calendario presupuestal aprobado para el año. Así mismo participaran del financiamiento público para actividades específicas como entidades de interés público, solo en la parte que se distribuya en forma igualitaria.
-
-*REFORMADA, P.O. 8 DE JULIO DE 2014*
 
 V. La ley fijará los límites a las erogaciones en los procesos internos de selección de candidatos y las campañas electorales de los partidos políticos. Para el caso de las aportaciones de militantes, no podrá ser mayor al dos por ciento del financiamiento público otorgado a la totalidad de los partidos políticos para el sostenimiento de sus actividades ordinarias y campañas en el año de que se trate; para el caso de las aportaciones de candidatos, así como de simpatizantes durante los procesos electorales, no podrá exceder del diez por ciento del tope de gasto para la elección de Gobernador inmediata anterior; asimismo ordenará los procedimientos para el control y vigilancia del origen y uso de todos los recursos con que cuenten y dispondrá las sanciones que deban imponerse por el incumplimiento de estas disposiciones; y las aportaciones de simpatizantes tendrán como límite individual anual el cero punto cinco por ciento del tope de gasto para la elección de Gobernador inmediata anterior.
 
-*REFORMADA, P.O. 5 DE JULIO DE 2008*
-
 VI. Las autoridades electorales solamente podrán intervenir en los asuntos internos de los partidos políticos, en los términos que señalen esta Constitución y la ley;
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE JULIO DE 2014*
 
 VII. Los partidos políticos y candidatos independientes accederán a la radio y la televisión conforme a las normas establecidas en la Constitución federal y las leyes generales en la materia electoral.
 
-*REFORMADO, P.O. 5 DE JULIO DE 2008*
-
 El tiempo establecido como derecho de los partidos políticos se distribuirá entre los mismos conforme a lo siguiente: el treinta por ciento en forma igualitaria y el setenta por ciento restante de acuerdo a los resultados de la elección para diputados locales inmediata anterior.
-
-*REFORMADO, P.O. 5 DE JULIO DE 2008*
 
 A cada partido político sin representación en el Congreso se le asignará para radio y televisión solamente la parte correspondiente al porcentaje igualitario establecido en el inciso anterior.
 
-*REFORMADO, P.O. 8 DE JULIO DE 2014*
-
 Los partidos políticos y candidatos independientes en ningún momento podrán contratar o adquirir, por sí o por terceras personas, tiempos en cualquier modalidad de radio y televisión.
-
-*REFORMADO, P.O. 5 DE JULIO DE 2008*
 
 Ninguna otra persona física o moral, sea a título propio o a cuenta de terceros, podrá contratar propaganda en radio y televisión dirigida a influir en las preferencias electorales de los ciudadanos, ni a favor ni en contra de partidos políticos ni de candidatos a cargos de elección popular.
 
-*REFORMADO, P.O. 8 DE JULIO DE 2014*
-
 En la propaganda política o electoral que difundan los partidos políticos y candidatos deberán abstenerse de expresiones que calumnien a las personas, instituciones y partidos políticos.
-
-*REFORMADO, P.O. 5 DE JULIO DE 2008*
 
 Durante el tiempo que comprendan las campañas electorales locales y hasta la conclusión de la respectiva jornada comicial, deberá suspenderse la difusión en los medios de comunicación social de toda propaganda gubernamental, tanto de los poderes del Estado, como de los municipios, sus organismos públicos descentralizados, y cualquier otro ente público. Las únicas excepciones a lo anterior serán las campañas de información de las autoridades electorales, las relativas a servicios educativos y de salud, o las necesarias para la protección civil en casos de emergencia.
 
-*REFORMADO, P.O. 8 DE JULIO DE 2014*
-
 La infracción a lo dispuesto en este artículo, cuando corresponda, será comunicada al Instituto Nacional Electoral para los efectos de las sanciones que procedan.
-
-*REFORMADO, P.O. 1 DE JULIO DE 2020*
 
 Tratándose de propaganda política o electoral que difundan los partidos políticos o candidatos independientes en medios distintos a radio y televisión, que calumnie a las personas, partidos e instituciones, será sancionada por el Instituto Electoral y de Participación Ciudadana del Estado de Jalisco en los términos que establezca la ley;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 5 DE JULIO DE 2008*
-
 VIII. La ley fijará las reglas para las precampañas y campañas electorales de los partidos políticos, así como las sanciones para quienes las infrinjan.
-
-*REFORMADO, P.O. 8 DE JULIO DE 2014*
 
 La duración de las campañas electorales cuando se elija gobernador será de noventa días, y cuando sólo se elijan diputados locales y ayuntamientos será de sesenta días.
 
-*NOTA: EL 29 DE SEPTIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS OCTAVO, NOVENO, TEMA 3.1, DÉCIMO PRIMERO Y DÉCIMO CUARTO, ASÍ COMO EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 165/2020 Y SUS ACUMULADAS 166/2020 Y 234/2020, DECLARÓ LA INVALIDEZ DEL PÁRRAFO TERCERO DE LA FRACCIÓN VIII DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 30 DE SEPTIEMBRE DE 2020, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 1 DE JULIO DE 2020*
-
-LOS PLAZOS SEÑALADOS EN EL PÁRRAFO ANTERIOR PODRÁN REDUCIRSE HASTA EN 30 DÍAS, EN LOS CASOS DE RIESGO A LA SALUD PÚBLICA O LA SEGURIDAD DE LA POBLACIÓN CON MOTIVO DE DESASTRES NATURALES, MEDIANTE LA APROBACIÓN DE LAS DOS TERCERAS PARTES DE LOS DIPUTADOS INTEGRANTES DEL CONGRESO DEL ESTADO, EN TÉRMINOS DE LO ESTABLECIDO EN EL PENÚLTIMO PÁRRAFO DEL ARTÍCULO 105 FRACCIÓN II DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS.
-
-*REFORMADO, P.O. 8 DE JULIO DE 2014*
+Los plazos señalados en el párrafo anterior podrán reducirse hasta en 30 días, en los casos de riesgo a la salud pública o la seguridad de la población con motivo de desastres naturales, mediante la aprobación de las dos terceras partes de los diputados integrantes del Congreso del Estado, en términos de lo establecido en el penúltimo párrafo del artículo 105 fracción ll de la Constitución Política de los Estados Unidos Mexicanos (el párrafo resaltado se reformó mediante Decreto 27917/20 publicado en el periódico Oficial Estado de Jalisco el primero de Julio del 2020, y declarado inválido en tercer resolutivo de la sentencia derivada de la Acción de Inconstitucionalidad 165/2020 y sus acumuladas 166/2020 y 234/2020 pronunciada por el Pleno de la Suprema Corte de Justicia de la Nación, surtiendo efectos a partir del día 30 de Septiembre del 2020).
 
 Las precampañas no podrán durar más de las dos terceras partes de las respectivas campañas electorales; y
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 8 DE JULIO DE 2014*
-
 IX. Los servidores públicos y los ciudadanos deberán apegarse estrictamente a los periodos de precampaña y de campaña que establezca la ley en materia electoral, por lo que queda prohibido que de manera anticipada se realicen actos de propaganda electoral.
 
-### Título TERCERO · Título TERCERO
+*NOTA: EL 29 DE SEPTIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS OCTAVO, NOVENO, TEMA 3.1, DÉCIMO PRIMERO Y DÉCIMO CUARTO, ASÍ COMO EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 165/2020 Y SUS ACUMULADAS 166/2020 Y 234/2020, DECLARÓ LA INVALIDEZ DEL PÁRRAFO TERCERO DE LA FRACCIÓN VIII DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 30 DE SEPTIEMBRE DE 2020, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
 
-#### Capítulo UNICO · Del poder público
+### TÍTULO TERCERO
+
+#### CAPÍTULO ÚNICO · DEL PODER PÚBLICO
 
 ###### Artículo 14.
-
-*REFORMADO, P.O. 13 DE JULIO DE 1994*
 
 El poder público del Estado se divide para su ejercicio en Legislativo, Ejecutivo y Judicial; nunca podrán reunirse dos o más de estos poderes en una persona o corporación, ni depositarse el Legislativo en un solo individuo.
 
 Los poderes del Estado deben residir en la capital del mismo.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE JULIO DE 2008*
-
 Todos los órganos, dependencias, entidades u organismos estatales de carácter público que establezcan las leyes, formarán parte de los poderes del Estado a que se refiere el presente artículo, con excepción de los organismos públicos autónomos que crea esta Constitución.
 
 ###### Artículo 15.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE JUNIO DE 2014*
-
 Los órganos del poder público del Estado proveerán las condiciones para el ejercicio pleno de la libertad de las personas y grupos que integran la sociedad y propiciarán su participación en la vida social, económica, política y cultural de la entidad. Para ello:
-
-*REFORMADA, P.O. 13 DE JULIO DE 1994*
 
 I. Las autoridades estatales y municipales colaborarán con la familia para su fortalecimiento, adoptarán y promoverán medidas que propicien el desarrollo integral de la población infantil; fomentarán la participación de la juventud en actividades sociales, políticas y culturales; y auspiciarán la difusión del deporte, la recreación y la cultura entre la población;
 
-*REFORMADA, P.O. 17 DE DICIEMBRE DE 2013*
-
 II. Se establecerá un sistema que coordine las acciones de apoyo e integración social de los adultos mayores para facilitarles una vida digna, decorosa y creativa, y se promoverá el tratamiento, rehabilitación e integración a la vida productiva de las personas con discapacidad;
-
-*REFORMADA [N. DE E. ADICIONADA], P.O. 26 DE NOVIEMBRE DE 2016*
 
 III. Los órganos del Poder Público, así como los organismos autónomos garantizarán en todo momento el combate y sanción a cualquier tipo de actos de corrupción en los términos de la legislación correspondiente.
 
 El Sistema Anticorrupción del Estado será el encargado de dar seguimiento y cumplimiento a lo anterior.
 
-*REFORMADA, P.O. 26 DE NOVIEMBRE DE 2016*
-
 IV. El sistema educativo estatal se ajustará a los principios que se establecen en el artículo 3o de la Constitución Política de los Estados Unidos Mexicanos; estará orientado a promover la convivencia armónica y respetuosa entre la sociedad y la naturaleza; los valores cívicos y la cultura de la legalidad; y a fomentar el trabajo productivo para una convivencia social armónica; desarrollará además, la investigación y el conocimiento de la geografía y la cultura de Jalisco, de sus valores científicos, arqueológicos, históricos y artísticos, así como de su papel en la integración y desarrollo de la nación mexicana;
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 14 DE MARZO DE 2024*
 
 La Universidad de Guadalajara es un organismo público descentralizado del Gobierno del Estado de Jalisco, con plena autonomía para garantizar el principio de enseñanza mediante la libertad de cátedra, de investigación, y de examen y discusión de las ideas, así como para gobernarse a sí misma y administrar su patrimonio, cuyo fin es impartir educación media superior y superior, así como coadyuvar al desarrollo de la cultura en el Estado.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 14 DE MARZO DE 2024*
-
 La Universidad de Guadalajara contará con una aportación estatal para conformar su presupuesto anual equivalente, al menos, al cinco por ciento del Presupuesto de Egresos del Estado para el ejercicio fiscal de que se trate. Esta aportación representa la parte proporcional del subsidio que corresponde al Estado conforme al esquema de financiamiento establecido con la Federación para la Universidad de Guadalajara.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 14 DE MARZO DE 2024*
 
 Adicionalmente, podrá acceder al equivalente, al menos, al punto tres por ciento del Presupuesto de Egresos del Estado para la realización de proyectos específicos de mejoramiento de infraestructura educativa y su equipamiento, mismos que deberán estar alineados con el Plan Nacional de Desarrollo, el Programa Sectorial de Educación y los Programas Nacional y Estatales de Educación Superior, anexando a su proyecto de presupuesto la documentación que lo justifique.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 14 DE MARZO DE 2024*
-
 Para la planeación, programación, presupuestación, ejercicio, contabilidad, control, vigilancia, transparencia y evaluación del desempeño del gasto público por parte de la Universidad de Guadalajara, deberán observarse las disposiciones de la legislación aplicable en materia hacendaria y de gasto público.
 
-*REFORMADA, P.O. 28 DE JULIO DE 2015*
-
-V. La legislación local protegerá y fomentará el patrimonio cultural y natural del Estado de Jalisco. Las autoridades, con la participación corresponsable de la sociedad, promoverán el respeto, la restauración, la conservación y la difusión de la cultura del pueblo de Jalisco y del entorno ambiental; y la protección y cuidado de los animales, en los términos y con las salvedades que establezca la legislación en la material (sic).
+V. La legislación local protegerá y fomentará el patrimonio cultural y natural del Estado de Jalisco. Las autoridades, con la participación corresponsable de la sociedad, promoverán el respeto, la restauración, la conservación y la difusión de la cultura del pueblo de Jalisco y del entorno ambiental; y la protección y cuidado de los animales, en los términos y con las salvedades que establezca la legislación en la material.
 
 El Estado promoverá los medios para el fomento, difusión y desarrollo sustentable de la cultura, atendiendo a la diversidad cultural en todas sus manifestaciones y expresiones con pleno respeto a la libertad creativa. La ley establecerá los mecanismos para el acceso y participación en cualquier manifestación cultural;
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 20 DE MAYO DE 2017*
-
 Las autoridades estatales y municipales reconocerán, promoverán, protegerán y garantizarán el derecho de toda persona a disfrutar y acceder desde la vía pública de los bienes inmuebles del dominio público afectos al uso común.
-
-*REFORMADA, P.O. 3 DE JULIO DE 2008*
 
 VI. Las autoridades estatales y municipales organizarán el sistema estatal de planeación para que, mediante el fomento del desarrollo sustentable y una justa distribución del ingreso y la riqueza, se permita a las personas y grupos sociales el ejercicio de sus derechos, cuya seguridad y bienestar protege esta Constitución.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 10 DE NOVIEMBRE DE 2016*
-
 Las autoridades a que se refiere el párrafo anterior, en el marco del sistema estatal de planeación, observarán los principios de sostenibilidad y estabilidad de las finanzas públicas a fin de coadyuvar a generar condiciones favorables para el desarrollo económico y el empleo.
-
-(REPUBLICADO, P.O. 10 DE NOVIEMBRE DE 2016)
 
 La ley establecerá los criterios para la instrumentación, control y evaluación del plan y los programas de manera objetiva, con base en indicadores que la doten de confiabilidad;
 
-*REFORMADA, P.O. 19 DE JUNIO DE 2014*
-
-VII. Las autoridades estatales y municipales para garantizar el respeto de los derechos a que alude el artículo 4° de la Constitución Política de los Estados Unidos Mexicanos, velarán por la utilización sustentable y por la preservación de todos los recursos naturales, con el fin de conservar y restaurar el medio ambiente. El daño y el deterioro ambiental generarán responsabilidad para quien lo provoque en términos de lo dispuesto por la ley.
+VII. Las autoridades estatales y municipales para garantizar el respeto de los derechos a que alude el artículo 4º de la Constitución Política de los Estados Unidos Mexicanos, velarán por la utilización sustentable y por la preservación de todos los recursos naturales, con el fin de conservar y restaurar el medio ambiente. El daño y el deterioro ambiental generarán responsabilidad para quien lo provoque en términos de lo dispuesto por la ley.
 
 Toda persona tiene derecho al acceso y uso equitativo y sustentable, disposición y saneamiento de agua para consumo personal y doméstico en forma suficiente, salubre, aceptable y asequible. El Estado garantizará la defensa de este derecho en los términos de la ley, con la participación de la Federación, de los municipios y de la ciudadanía para la consecución de dichos fines;
 
-*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2016*
-
 VIII. Los poderes Ejecutivo, Legislativo y Judicial, los organismos autónomos en términos de lo señalado en esta Constitución; los Municipios; los organismos descentralizados, empresas de participación estatal o municipal mayoritaria, así como cualquier otro ente sobre el que el Estado o Municipios tengan control sobre sus decisiones o que ejerzan presupuesto público estatal o municipal; deberán llevar registros de ingresos y egresos, mantener su contabilidad y publicar su cuenta pública y la información financiera que generen conforme a la legislación aplicable;
 
-*REFORMADA, P.O. 17 DE DICIEMBRE DE 2013*
-
-IX. Las autoridades estatales y municipales promoverán y garantizarán la transparencia y el derecho a la información pública, en el ámbito de su competencia, y
-
-*REFORMADO, P.O. 21 DE FEBRERO DE 2017*
+IX. Las autoridades estatales y municipales promoverán y garantizarán la transparencia y el derecho a la información pública, en el ámbito de su competencia; y
 
 X. El Estado y los municipios planearán, regularán y fomentarán la actividad económica mediante la competitividad, mejora regulatoria y el gobierno digital, con la concurrencia de los sectores social, público y privado, en el marco de libertades que otorga la Constitución General de la República; procurarán el desarrollo económico, la generación de empleos y una más justa distribución del ingreso y la riqueza, y bajo criterios de equidad social, productividad y sustentabilidad presupuestaria apoyarán e impulsarán a las empresas de los sectores social y privado de la economía. Los presupuestos de ingresos y egresos del Estado y sus municipios deberán sujetarse a los principios de equilibrio, sostenibilidad, estabilidad financiera y responsabilidad hacendaria.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 16 DE JUNIO DE 2022*
-
 El Estado podrá adherirse al Sistema Nacional de Coordinación Fiscal y ceder sus facultades originarias de establecimiento y cobro de contribuciones en los términos de los convenios de coordinación y sus anexos.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 16 DE JUNIO DE 2022*
 
 La participación en la recaudación federal y la transferencia de recursos adicionales por la Federación deberá ser equitativa y ponderar el componente federal de la aportación del Estado al sistema en su conjunto con sus necesidades solidarias. No obstante, el Estado contará con un Sistema Tributario Estatal que se regirá bajo los principios de eficiencia, disciplina financiera, transparencia y contabilidad gubernamental y será el encargado de que las personas físicas y jurídicas contribuyan proporcional y equitativamente al gasto público, así como de fiscalizar el cumplimiento de las disposiciones tributarias del Estado e incentivar su cumplimiento voluntario.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 16 DE JUNIO DE 2022*
-
 El Gobierno del Estado participará los recursos federales que se le transfieran con los municipios, en los términos de la ley de coordinación fiscal y bajo el principio de solidaridad, estableciendo indicadores que permitan el desarrollo de la comunidad, la prestación de servicios eficiente, la generación de empleos y la atención de las necesidades básicas de sus habitantes. El Estado establecerá el Sistema Estatal de Coordinación Fiscal con los municipios teniendo como base para la distribución de los recursos su índice de marginación y el combate a la pobreza.
-
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 16 DE JUNIO DE 2022*
 
 La política pública de mejora regulatoria del estado es obligatoria para todas las autoridades públicas estatales y municipales, en sus respectivos ámbitos de competencia y acorde a los principios constitucionales que los rigen.
 
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 16 DE JUNIO DE 2022*
-
 La ley regulará el ejercicio del derecho a la información pública y el procedimiento para hacerlo efectivo; las obligaciones por parte de los sujetos de aplicación de la ley respecto a la transparencia y el derecho a la información pública, así como las sanciones por su incumplimiento, de conformidad con lo establecido por la Constitución Política de los Estados Unidos Mexicanos, la Ley General de Transparencia y Acceso a la Información Pública, esta Constitución y demás normatividad aplicable en la materia.
-
-*REFORMADO, P.O. 16 DE JUNIO DE 2022*
 
 Será obligación de las autoridades estatales y municipales, de cualquier otro organismo público, así como de cualquier persona física, jurídica o sindicato que reciba y ejerza recursos públicos o realice actos de autoridad, proporcionar la información pública en su posesión, rendir cuentas de sus funciones y permitir el ejercicio del derecho a la información en los términos de la ley.
 
-### Título CUARTO · Título CUARTO
+### TÍTULO CUARTO
 
-#### Capítulo I · Del Poder Legislativo
+#### CAPÍTULO I · DEL PODER LEGISLATIVO
 
 ###### Artículo 16.
-
-*REFORMADO, P.O. 13 DE JULIO DE 1994*
 
 El Poder Legislativo se deposita en una asamblea que se denomina Congreso del Estado.
 
 ###### Artículo 17.
 
-*REFORMADO, P.O. 13 DE JULIO DE 1994*
-
 El Congreso del Estado se integrará con representantes populares electos y se renovará cada tres años, conforme al procedimiento que establezca la Ley Electoral.
 
 ###### Artículo 18.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JULIO DE 2020*
-
 El Congreso se compondrá de veinte diputadas y diputados electos por el principio de mayoría relativa y dieciocho electos según el principio de representación proporcional.
-
-*REFORMADO, P.O. 1 DE JULIO DE 2020*
 
 Todas las diputadas y diputados tendrán los mismos derechos y obligaciones y podrán organizarse en grupos parlamentarios.
 
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
-
 La ley establecerá los procedimientos para la conformación de grupos parlamentarios y promoverá la coordinación de las actividades parlamentarias.
-
-*REFORMADO, P.O. 17 DE JULIO DE 2026*
 
 Cada fórmula de candidatos a diputados de mayoría relativa se integrará por un propietario y un suplente del mismo género. Los partidos políticos deberán garantizar los principios de paridad, igualdad sustantiva y perspectiva de género, en el registro de candidatos a diputados al Congreso del Estado, por ambos principios, conforme determine la ley.
 
 ###### Artículo 19.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JULIO DE 2020*
-
 La demarcación territorial de los veinte distritos electorales uninominales, para elegir a diputadas y diputados por el principio de votación mayoritaria relativa, será la que resulte de dividir la población total del Estado entre el número de los distritos mencionados y para su distribución se tomará en cuenta el último censo general de población.
 
-*REFORMADO, P.O. 1 DE JULIO DE 2020*
-
 Para la elección de las diputadas y diputados por el principio de representación proporcional, se constituirá el territorio del Estado en una sola circunscripción o en varias circunscripciones plurinominales.
-
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
 
 La ley establecerá la fórmula electoral, las bases y el procedimiento que se aplicará en la asignación de diputaciones por este principio.
 
 ###### Artículo 20.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JULIO DE 2020*
-
 La ley que establezca el procedimiento aplicable para la elección de las diputadas y diputados según el principio de representación proporcional y el sistema de asignación, deberá contener por lo menos las siguientes bases:
 
-*REFORMADA, P.O. 1 DE JULIO DE 2020*
+l. Un partido político, para obtener el registro de sus listas de candidatos a diputaciones de representación proporcional, deberá acreditar que participa con candidaturas a diputaciones por mayoría relativa, por lo menos en dos terceras partes del total de distritos estatales uninominales;
 
-I. Un partido político, para obtener el registro de sus listas de candidatos a diputaciones de representación proporcional, deberá acreditar que participa con candidaturas a diputaciones por mayoría relativa, por lo menos en dos terceras partes del total de distritos estatales uninominales;
-
-*REFORMADA, P.O. 8 DE JULIO DE 2014*
-
-II. Al partido político que obtenga en las respectivas elecciones el tres por ciento de la votación válida, se le asignará una curul por el principio de representación proporcional, independientemente de los triunfos de mayoría que hubiese obtenido, de conformidad a las disposiciones federales.
+II. . Al partido político que obtenga en las respectivas elecciones el tres por ciento de la votación válida, se le asignará una curul por el principio de representación proporcional, independientemente de los triunfos de mayoría que hubiese obtenido, de conformidad a las disposiciones federales.
 
 Adicionalmente, todo partido político que alcance cuando menos el tres punto cinco por ciento de la votación total emitida, tendrá derecho a participar en el procedimiento de asignación de diputados según el principio de representación proporcional;
 
-*REFORMADA, P.O. 1 DE JULIO DE 2020*
-
-III. A los partidos políticos que cumplan con lo señalado en la fracción I y el segundo párrafo de la fracción II anteriores, independiente y adicionalmente a las constancias de mayoría que hubieren obtenido sus candidatas y candidatos, les podrán ser asignados (sic) diputaciones por el principio de representación proporcional, de acuerdo con su votación obtenida. Para tal efecto, de la votación válida emitida se restarán los votos de candidatas y candidatos independientes y los de aquellos partidos que no hubieren alcanzado el tres punto cinco por ciento de la votación total emitida; en la asignación se seguirá el orden que tuviesen las candidaturas en la lista correspondiente. Siempre respetando el principio de paridad. La ley desarrollará los procedimientos y fórmulas para estos efectos;
-
-*REFORMADA, P.O. 1 DE JULIO DE 2020*
+lll. A los partidos políticos que cumplan con lo señalado en la fracción I y el segundo párrafo de la fracción ll anteriores, independiente y adicionalmente a las constancias de mayoría que hubieren obtenido sus candidatas y candidatos, les podrán ser asignados diputaciones por el principio de representación proporcional, de acuerdo con su votación obtenida. Para tal efecto, de la votación válida emitida se restarán los votos de candidatas y candidatos independientes y los de aquellos partidos que no hubieren alcanzado el tres punto cinco por ciento de la votación total emitida; en la asignación se seguirá el orden que tuviesen las candidaturas en la lista correspondiente. Siempre respetando el principio de paridad. La ley desarrollará los procedimientos y fórmulas para estos efectos;
 
 IV. En ningún caso un partido político podrá contar con un número de diputaciones por ambos principios que representen un porcentaje del total de la Legislatura que exceda en ocho puntos su porcentaje de votación emitida. Esta base no se aplicará al partido político que por sus triunfos en distritos uninominales obtenga un porcentaje de curules del total de la Legislatura, superior a la suma del porcentaje de su votación emitida más el ocho por ciento. De igual forma, en la integración de la Legislatura, el porcentaje de representación de un partido político no podrá ser menor al porcentaje de votación que hubiere recibido menos ocho puntos porcentuales;
 
-*REFORMADA, P.O. 1 DE JULIO DE 2020*
-
 V. Ningún partido político podrá acceder a más de veintitrés diputaciones por ambos principios;
 
-*REFORMADA, P.O. 1 DE JULIO DE 2020*
+Vl. Los partidos políticos podrán postular simultáneamente a candidaturas a diputaciones por ambos principios, siempre y cuando el partido político que los postule no exceda el límite de veinticinco por ciento de candidaturas simultáneas, con relación al total de diputaciones de mayoría que deben integrar el Congreso del Estado, y
 
-VI. Los partidos políticos podrán postular simultáneamente a candidaturas a diputaciones por ambos principios, siempre y cuando el partido político que los postule no exceda el límite de veinticinco por ciento de candidaturas simultáneas, con relación al total de diputaciones de mayoría que deben integrar el Congreso del Estado, y
-
-*REFORMADA, P.O. 1 DE JULIO DE 2020*
-
-VII. Las candidatas y candidatos independientes no tendrán derecho a participar en la asignación de diputaciones por el principio de representación proporcional.
+Vll. Las candidatas y candidatos independientes no tendrán derecho a participar en la asignación de diputaciones por el principio de representación proporcional.
 
 ###### Artículo 21.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 29 DE OCTUBRE DE 2026) (F. DE E., P.O. 29 DE OCTUBRE DE 2026*
-
 Para ser diputada o diputado se requiere:
 
-*REFORMADA, P.O. 27 DE OCTUBRE DE 2022*
-
-I. Tener ciudadanía mexicana por nacimiento, en ejercicio de sus derechos; así como estar inscrito en el Registro Federal de Electores y contar con credencial para votar;
-
-*REFORMADO, P.O. 13 DE JULIO DE 1994*
+l. Tener ciudadanía mexicana por nacimiento, en ejercicio de sus derechos; así como estar inscrito en el Registro Federal de Electores y contar con credencial para votar;
 
 II. Tener cuando menos veintiún años de edad el día de la elección;
 
-*REFORMADA, P.O. 27 DE OCTUBRE DE 2022*
-
 III. Ser persona nativa de Jalisco o avecindada legalmente en él, cuando menos los dos años inmediatos anteriores al día de la elección;
-
-*REFORMADA, P.O. 27 DE OCTUBRE DE 2022*
 
 IV. No ser Consejera o Consejero Electoral, o Secretariado Ejecutivo del Consejo General del Instituto Electoral; Magistrada o Magistrado del Tribunal Electoral, ni pertenecer al Servicio Profesional Electoral Nacional, a menos que se separe de sus funciones dos años antes del día de la elección;
 
-*REFORMADA, P.O. 27 DE OCTUBRE DE 2022*
-
 V. No poseer cargo de Dirección, Presidencia, Secretaría o Consejería de los Consejos Distritales o Municipales Electorales del Instituto Electoral, a menos que se separe de sus funciones ciento ochenta días antes del día de la elección;
-
-*REFORMADA, P.O. 27 DE OCTUBRE DE 2022*
 
 VI. No poseer cargo de Presidencia o Consejería ciudadana de la Comisión Estatal de Derechos Humanos, a menos que se separe de sus funciones noventa días antes del día de la elección;
 
-VII. (DEROGADA, P.O. 16 DE OCTUBRE DE 2025)
-
-*REFORMADA [N. DE E. ADICIONADA], P.O. 27 DE OCTUBRE DE 2022*
+VII. Se deroga;
 
 VIII. No estar en servicio activo en el Ejército Nacional, ni tener mando en la policía o en cuerpos de seguridad pública en el distrito en que se pretenda su elección, cuando menos sesenta días antes de ella;
 
-*REFORMADA, P.O. 29 DE OCTUBRE DE 2026*
-
 IX. No ser titular de la Secretaría General de Gobierno o quien haga sus veces, de Secretaría del Despacho del Poder Ejecutivo, de la Fiscalía General del Estado, titular de alguna Fiscalía Especializada, ni de la Procuraduría Social; Magistrada o Magistrado del Supremo Tribunal de Justicia, del Tribunal de Justicia Administrativa, Consejera o Consejero del Consejo de la Judicatura del Estado, Magistrada o Magistrado del Tribunal de Arbitraje y Escalafón; a no ser que se separe del cargo noventa días antes del día de la elección;
-
-*REFORMADA [N. DE E. ADICIONADA], P.O. 27 DE OCTUBRE DE 2022*
 
 X. No ser Juez o Jueza, Secretario o Secretaria de Juzgado, Secretario o Secretaria del Consejo de la Judicatura del Estado, Presidente o Presidenta Municipal, Regidor o Regidora, Síndico o Síndica, Secretario o Secretaria de Ayuntamiento o titular de alguna dependencia de recaudación fiscal de la Federación o del Estado en el distrito por el cual se postule, a menos que se separe de su cargo noventa días antes del día de la elección; y
 
-*REFORMADA, P.O. 27 DE JULIO DE 2023*
-
 XI. No tener sentencia condenatoria que haya causado estado, por el delito de violencia política contra las mujeres por razón de género, abuso sexual infantil, violación, feminicidio o violencia familiar, así como, no ser deudor alimentario declarado judicialmente moroso o, en caso de serlo, demostrar que ha pagado en su totalidad los adeudos alimenticios.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 27 DE OCTUBRE DE 2022*
 
 Las y los servidores públicos que hubiesen solicitado licencia para contender por una Diputación, podrán regresar a su cargo un día después del día de la elección.
 
 ###### Artículo 22.
-
-*REFORMADO, P.O. 1 DE JULIO DE 2020*
 
 Las diputadas y diputados podrán ser electos hasta por cuatro periodos consecutivos. La postulación para ser reelecto solo podrá ser realizada por el mismo partido o por cualquiera de los partidos integrantes de la coalición que los hubiere postulado originariamente, salvo que hayan renunciado o perdido su militancia antes de la mitad de su mandato.
 
@@ -1242,35 +883,23 @@ En el caso de una diputada o diputado que sea electo como independiente podrá p
 
 ###### Artículo 23.
 
-*REFORMADO, P.O. 1 DE JULIO DE 2020*
-
 Las diputadas y diputados son inviolables por la manifestación de sus ideas en el ejercicio de sus funciones y nunca podrán ser reconvenidos por ellas.
 
 ###### Artículo 24.
-
-*REFORMADO, P.O. 5 DE JULIO DE 2008*
 
 El Congreso del Estado se instalará cada tres años, el día primero de noviembre del año de la elección, conforme al procedimiento que se determine en su Ley Orgánica.
 
 ###### Artículo 25.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE JULIO DE 2008*
-
-El Congreso sesionará por lo menos cuatro veces al mes durante los periodos comprendidos del 1.º de febrero al 31 de marzo y del 1.º de octubre al 31 de diciembre de cada año, fuera de los cuales sesionará al menos una vez al mes.
-
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
+El Congreso sesionará por lo menos cuatro veces al mes durante los períodos comprendidos del primero de febrero al treinta y uno de marzo y del primero de octubre al treinta y uno de diciembre de cada año, fuera de los cuales sesionará al menos una vez al mes.
 
 Para el conocimiento de los dictámenes relativos a la materia de responsabilidad de los servidores públicos, deberá convocarse a la celebración de sesiones extraordinarias.
 
 ###### Artículo 26.
 
-*REFORMADO, P.O. 17 DE JULIO DE 2026*
-
 Salvo lo dispuesto por la legislación en materia de disciplina financiera de las entidades federativas y municipios, el presupuesto del Poder Legislativo no excederá del cero punto setenta por ciento del presupuesto total de egresos del Estado y podrá actualizarse conforme a la inflación anual, señalada en los criterios generales de política económica para el ejercicio que se está presupuestando.
 
 ###### Artículo 27.
-
-*REFORMADO, P.O. 13 DE JULIO DE 1994*
 
 El Congreso no podrá ejercer sus funciones sin la concurrencia de más de la mitad del número total de sus miembros.
 
@@ -1278,19 +907,15 @@ Para obtener esta concurrencia, los diputados presentes deberán reunirse el dí
 
 No se necesita esta declaración para los diputados que no hayan rendido la protesta de ley.
 
-#### Capítulo II · De la iniciativa y formación de las leyes
+#### CAPÍTULO II · DE LA INICIATIVA Y FORMACIÓN DE LAS LEYES
 
 ###### Artículo 28.
 
-*REFORMADO, P.O. 24 DE JULIO DE 2008*
-
-La facultad de presentar iniciativas de leyes y decreto (sic), corresponde a:
+La facultad de presentar iniciativas de leyes y decreto, corresponde a:
 
 I. Los diputados;
 
 II. El Gobernador del Estado;
-
-*REFORMADA, P.O. 16 DE JUNIO DE 2016*
 
 III. El Supremo Tribunal, en asuntos del ramo de justicia;
 
@@ -1300,13 +925,9 @@ V. Los organismos constitucionales autónomos estatales establecidos en esta Con
 
 VI. Los ciudadanos inscritos en la lista nominal de electores en el Estado, en los términos que exija esta Constitución y la ley de la materia.
 
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 16 DE JUNIO DE 2016*
-
 Dichas iniciativas deberán ser dictaminadas en los términos que establezca la ley en la materia.
 
 ###### Artículo 29.
-
-*REFORMADO, P.O. 13 DE JULIO DE 1994*
 
 Se anunciará al Gobernador del Estado cuando haya de discutirse un proyecto de ley que se relacione con asuntos de la competencia del Poder Ejecutivo, con anticipación no menor a veinticuatro horas, a fin de que pueda enviar al Congreso, si lo juzga conveniente, un orador que tome parte en los debates.
 
@@ -1316,19 +937,13 @@ Los ayuntamientos, al mandar su iniciativa, designarán con el mismo propósito 
 
 ###### Artículo 30.
 
-*REFORMADO, P.O. 15 DE MARZO DE 2001*
-
 Toda iniciativa que haya sido desechada por el Pleno mediante el dictamen respectivo, solo podrá volver a presentarse con ese carácter, una vez transcurridos seis meses a partir de la fecha de la sesión en que se le desechó, salvo que haya un replanteamiento del asunto con elementos que comprendan inobjetablemente propuesta distinta a la inicial.
 
 ###### Artículo 31.
 
-*REFORMADO, P.O. 13 DE JULIO DE 1994*
-
 Los proyectos de ley aprobados se remitirán al Ejecutivo, firmados por el presidente y los secretarios del Congreso, o por los diputados que los suplan en sus funciones de conformidad a su Ley Orgánica.
 
 ###### Artículo 32.
-
-*REFORMADO, P.O. 13 DE JULIO DE 1994*
 
 Las iniciativas adquirirán el carácter de ley cuando sean aprobadas por el Congreso y promulgadas por el Ejecutivo.
 
@@ -1336,27 +951,17 @@ Si la ley no fija el día en que deba comenzar a observarse, será obligatoria d
 
 ###### Artículo 33.
 
-*REFORMADO, P.O. 13 DE JULIO DE 1994*
-
 Si el Ejecutivo juzga conveniente hacer observaciones a un proyecto de ley aprobado por el Congreso, podrá negarle su sanción y remitirlas dentro de los ocho días siguientes a aquél en que se le haga saber, para que tomadas en consideración, se examine de nuevo el negocio.
 
 En casos urgentes, a juicio del Congreso, el término de que se trata será de tres días, y así se anunciará al Ejecutivo.
-
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
 
 Se considerará aprobado por el Ejecutivo todo proyecto que no se devuelva con observaciones al Poder Legislativo dentro de los mencionados términos.
 
 El proyecto de ley al que se hubieren hecho observaciones, será sancionado y publicado si el Congreso vuelve a aprobarlo por los dos tercios del número total de sus miembros presentes.
 
-*REFORMADO, P.O. 24 DE JULIO DE 2008*
-
 Todo proyecto de ley o decreto al que no hubiese hecho observaciones el Ejecutivo dentro del término que establece este artículo, debe ser publicado en un plazo de veinte días, como máximo, contados a partir de la fecha en que lo haya recibido.
 
-*REFORMADO, P.O. 24 DE JULIO DE 2008*
-
 Los proyectos de ley o decreto objetados por el Gobernador del Estado y que ratifique el Congreso del Estado, deberán ser publicados en un término que no exceda de ocho días, contados a partir de la fecha en que los haya recibido nuevamente.
-
-*REFORMADO, P.O. 24 DE JULIO DE 2008*
 
 La facultad de objetar proyectos de ley o decreto no comprenderá lo siguiente:
 
@@ -1368,127 +973,71 @@ III. Las resoluciones que dicte el Congreso como Jurado;
 
 IV. Los decretos que con motivo de un proceso de referéndum declaren derogada una ley o disposición;
 
-V. Los nombramientos que en ejercicio de sus facultades realice el Congreso del Estado, y
+V. Los nombramientos que en ejercicio de sus facultades realice el Congreso del Estado; y
 
 VI. El voto que tenga que emitir en su calidad de constituyente permanente federal, en los términos que determina para tal efecto la Constitución Política de los Estados Unidos Mexicanos.
 
-*REFORMADO, P.O. 24 DE JULIO DE 2008*
-
-Las leyes y decretos a que se refieren las fracciones anteriores, para efectos de la publicación por parte del Poder Ejecutivo, deberán ser enviadas al Periódico Oficial del Estado, debiendo publicarse dentro del plazo que establece el quinto párrafo del presente artículo.
+Las Leyes y decretos a que se refieren las fracciones anteriores, para efectos de la publicación por parte del Poder Ejecutivo, deberán ser enviadas al Periódico Oficial del Estado, debiendo publicarse dentro del plazo que establece el quinto párrafo del presente artículo.
 
 ###### Artículo 34.
 
-*REFORMADO, P.O. 16 DE JUNIO DE 2016*
+Las leyes que expida el Congreso, con excepción de la de carácter contributivo y de las leyes orgánicas de los poderes del Estado, podrán ser sometidas a referéndum, en los términos que establezca esta Constitución y la ley de la materia.
 
-Las leyes que expida el Congreso, con excepción de las de carácter contributivo y de las leyes orgánicas de los poderes del Estado, podrán ser sometidas a referéndum, en los términos que establezca esta Constitución y la ley de la materia.
-
-#### Capítulo III · De las facultades del Congreso del Estado
+#### CAPÍTULO III · DE LAS FACULTADES DEL CONGRESO DEL ESTADO
 
 ###### Artículo 35.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 29 DE OCTUBRE DE 2026*
-
 Son Facultades soberanas del Congreso:
-
-*REFORMADA, P.O. 13 DE JULIO DE 1994*
 
 I. Legislar en todas las ramas del orden interior del Estado, expedir leyes y ejecutar actos sobre materias que le son propias, salvo aquellas concedidas al Congreso de la Unión conforme al Pacto Federal en la Constitución Política de los Estados Unidos Mexicanos;
 
-*REFORMADA, P.O. 13 DE JULIO DE 1994*
-
 II. Facultar al Ejecutivo con las limitaciones que crea necesarias, para que por sí o por apoderado especial, represente la Entidad, en aquellos casos en que la ley lo requiera. Autorizar los convenios que celebre el Ejecutivo, cuando su vigencia trascienda al término del ejercicio para el que fue electo el Gobernador del Estado;
-
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
 
 III. Fijar la división territorial, política y administrativa del Estado, así como la denominación de los municipios y localidades que lo compongan;
 
-*REFORMADA, P.O. 18 DE JULIO DE 2017*
-
 IV. Determinar los gastos del Estado para cada ejercicio fiscal conforme a los lineamientos y principios que en materia de disciplina financiera, equilibrio, sostenibilidad financiera y responsabilidad hacendaria que establezca la legislación en materia de disciplina financiera de las entidades federativas y los municipios así como la normatividad aplicable; establecer las contribuciones del Estado y municipios para cubrirlos. El presupuesto anual deberá incluir las erogaciones plurianuales destinadas al cumplimiento de las obligaciones asumidas por el Estado o sus entes públicos, aprobadas por el Congreso del Estado y para el caso de omisión, el Ejecutivo del Estado realizará las adecuaciones presupuestarias necesarias para su cumplimiento, en los términos y condiciones previstos en el decreto que autorizó la contratación de las obligaciones;
-
-*REFORMADA, P.O. 19 DE DICIEMBRE DE 2000*
 
 V. Crear y suprimir empleos públicos, salvo el caso de los empleos públicos municipales y los casos en que expresamente esta Constitución lo permita a otra autoridad;
 
-*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2016*
-
 VI. Dar las bases mediante ley en materia de empréstitos, obligaciones y garantías de pago estatal y municipales, con las limitaciones que establece la fracción VIII del artículo 117 de la Constitución Federal y la ley federal reglamentaria en la materia. Así como autorizar con el voto de la mayoría de las dos terceras partes de los miembros de la legislatura presentes, la contratación de dichos empréstitos u obligaciones y los montos máximos para que el Estado, los municipios y sus respectivos entes públicos puedan contratarlos en las mejores condiciones del mercado, previo análisis de su destino, plazos y capacidad de pago y, en su caso, el otorgamiento de garantías o el establecimiento de la fuente de pago;
-
-*REFORMADA, P.O. 10 DE MAYO DE 2005*
 
 VII. Solicitar al Instituto Electoral del Estado someta a plebiscito, en los términos que disponga la ley, propuestas de decisiones o actos del Gobernador, considerados como trascendentales para el orden público o el interés social del Estado;
 
-*REFORMADA, P.O. 10 DE MAYO DE 2005*
-
 VIII. Solicitar al Instituto Electoral del Estado, someta a referéndum derogatorio, en los términos que disponga la ley, los reglamentos y decretos emanados del Gobernador que sean considerados como trascendentes para la vida pública o el interés social del Estado;
-
-*REFORMADA, P.O. 18 DE JULIO DE 2017*
 
 IX. Elegir en libertad soberana a los Magistrados del Supremo Tribunal de Justicia y a los titulares del Consejo de la Judicatura, así como a los Magistrados del Tribunal de Justicia Administrativa, en la forma y términos que dispongan esta Constitución y las leyes de la materia;
 
-*REFORMADA, P.O. 26 DE NOVIEMBRE DE 2016*
-
 X. Elegir a los titulares de los órganos internos de control de los organismos públicos cuya autonomía es reconocida por esta Constitución y que ejerzan recursos del Presupuesto del Estado, mediante el voto de las dos terceras partes de los diputados presentes del Congreso, de conformidad con las bases establecidas por esta Constitución y las leyes;
-
-*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2016*
 
 XI. Autorizar al titular del Poder Ejecutivo, así como a sus entes públicos, para que celebren actos jurídicos que trasciendan el ejercicio de la administración estatal, representen enajenaciones o una afectación de su respectivo patrimonio o de su presupuesto de egresos en más de un ejercicio fiscal, y a los Ayuntamientos, así como a sus respectivos entes públicos, para que celebren actos jurídicos relativos a financiamientos y obligaciones que trasciendan el ejercicio de la administración municipal, en los términos que disponga la ley;
 
-*REFORMADA, P.O. 28 DE ABRIL DE 2001*
+XII. Elegir al Presidente y a los consejeros ciudadanos de la Comisión Estatal de Derechos Humanos con la aprobación de las dos terceras partes de los diputados presentes, en los términos que establezca la ley de la materia.
 
-XII. Elegir al Presidente y a los consejeros ciudadanos de la Comisión Estatal de Derechos Humanos con la aprobación de las dos terceras partes de los diputados presentes, en los términos que establezca la ley de la materia;
-
-El Presidente de la Comisión Estatal de Derechos Humanos durará en su encargo cinco años y solo podrá ser removido de sus funciones en los términos del Título Octavo de esta Constitución.
-
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
+El Presidente de la Comisión Estatal de Derechos Humanos durará en su encargo cinco años y sólo podrá ser removido de sus funciones en los términos del Título Octavo de esta Constitución;
 
 XIII. Designar, en los términos que previene esta Constitución, al ciudadano que deba substituir al Gobernador del Estado en sus faltas temporales o absolutas, en escrutinio secreto, por mayoría absoluta de votos, erigido en Colegio Electoral;
 
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
-
 XIV. Convocar a elecciones extraordinarias cuando fuere necesario y decidir conforme a sus atribuciones;
-
-*REFORMADA, P.O. 16 DE OCTUBRE DE 2025*
 
 XV. Conocer y resolver sobre las renuncias de los diputados, del Gobernador del Estado, de los magistrados del Poder Judicial; de los consejeros integrantes del Consejo de la Judicatura; del Presidente y los consejeros ciudadanos de la Comisión Estatal de Derechos Humanos;
 
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
-
 XVI. Conceder o negar licencias a los diputados y al Gobernador del Estado para separarse de sus cargos y, además a este último, para permanecer fuera del territorio del Estado;
-
-*REFORMADA, P.O. 16 DE OCTUBRE DE 2025*
 
 XVII. Conceder o negar las licencias para ausentarse de sus cargos que, por más de dos meses, soliciten los magistrados del Poder Judicial, así como el Presidente y los consejeros ciudadanos de la Comisión Estatal de Derechos Humanos, en los términos que establezca la ley;
 
-*REFORMADA, P.O. 18 DE JULIO DE 2017*
-
 XVIII. Elegir al Fiscal General en los términos de esta Constitución. Ratificar al Contralor del Estado por el voto de cuando menos cincuenta por ciento más uno de los diputados integrantes de la Legislatura;
-
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
 
 XIX. Erigirse en Jurado de Acusación y de Sentencia o de Procedencia en los casos señalados en esta Constitución y en las leyes respectivas, en materia de responsabilidad de los servidores públicos;
 
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
-
 XX. Aprobar o rechazar los convenios que el Gobernador del Estado celebre con las entidades federativas vecinas respecto a las cuestiones de límites y someter tales convenios a la ratificación del Congreso de la Unión;
-
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
 
 XXI. Cambiar en forma provisional o definitiva la residencia de los poderes del Estado, requiriéndose en el segundo caso, el acuerdo de las dos terceras partes del número total de diputados que integren la Legislatura;
 
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
-
 XXII. Resolver las competencias y dirimir las controversias que se susciten entre el Ejecutivo y los tribunales integrantes del Poder Judicial del Estado, salvo los casos reservados para la Federación por la Constitución Política de los Estados Unidos Mexicanos;
-
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
 
 XXIII. Conceder amnistía;
 
-*REFORMADA, P.O. 3 DE JULIO DE 2008*
-
 XXIV. Elaborar el proyecto de presupuesto del Poder Legislativo, aprobarlo y ejercerlo con autonomía y de conformidad con la ley; nombrar y remover libremente a los servidores públicos de la Secretaría del Congreso;
-
-*REFORMADA, P.O. 18 DE JULIO DE 2017*
 
 XXV. Revisar, examinar y fiscalizar las cuentas públicas del Estado y los Municipios a través de la Auditoría Superior del Estado de Jalisco, con el objeto de evaluar los resultados de la gestión financiera, comprobar si se ha ajustado a los criterios señalados por los presupuestos respectivos y verificar el cumplimiento de los objetivos contenidos en los programas.
 
@@ -1500,103 +1049,55 @@ b) Expedir la ley que regule la organización de la Auditoría Superior del Esta
 
 c) Elegir, de conformidad con la ley, al Auditor Superior y auditores especiales mediante el voto de cuando menos las dos terceras partes de los diputados integrantes de la Legislatura, así como removerlos con la misma mayoría calificada, previa garantía de audiencia de conformidad con la ley de la materia;
 
-*REFORMADA, P.O. 13 DE JULIO DE 1994*
-
 XXVI. Conceder dispensas de ley por causas justificadas, por motivos de conveniencia o utilidad pública, sin perjuicio de tercero;
-
-*REFORMADA, P.O. 13 DE JULIO DE 1994*
 
 XXVII. Otorgar recompensas a los que hayan prestado servicios de importancia a la humanidad o al Estado, siempre que, al concederlas, no ocupen altos puestos gubernativos; conceder pensiones a los deudos de los que hayan fallecido siendo merecedores de aquellas recompensas;
 
-*REFORMADA, P.O. 13 DE JULIO DE 1994*
-
 XXVIII. Declarar beneméritos del Estado de Jalisco a sus benefactores y a los que se hayan distinguido por servicios eminentes prestados a la República y a la Entidad, cuando menos diez años después de su fallecimiento;
-
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
 
 XXIX. Pedir informes al Gobernador o a los presidentes de los tribunales integrantes del Poder Judicial, sobre cualquier ramo de la administración de los asuntos de su competencia;
 
-*REFORMADA, P.O. 12 DE OCTUBRE DE 2024*
-
 XXX. Citar a los titulares de las dependencias de la administración pública centralizada y paraestatal del Poder Ejecutivo del Estado y de los municipios, para que rindan cuentas e informen de manera pública, a través de los instrumentos de control político del gobierno, como las comparecencias, las interpelaciones y las preguntas parlamentarias, para cuestionarles sobre las acciones en el ejercicio de sus funciones y los resultados de las mismas, así como cuando se discuta una ley o se estudie un asunto concerniente a sus respectivos ramos o actividades, y para que informen sobre los avances en relación con sus planes de desarrollo;
-
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
 
 XXXI. Expedir su Ley Orgánica, formar sus reglamentos y dictar las disposiciones necesarias para el buen funcionamiento de sus oficinas, así como ejercer las demás atribuciones que le confiera la ley;
 
-*REFORMADA, P.O. 10 DE MAYO DE 2005*
+XXXII. Expedir el bando solemne para dar a conocer la declaración de Gobernador electo hecha por el Consejo Electoral, en la forma y términos que establezca la ley de la materia;
 
-XXXII. Expedir el bando solemne para dar a conocer la declaración de Gobernador electo hecha por el Instituto Electoral, en la forma y términos que establezca la ley de la materia; y
-
-XXXIII. (DEROGADA, P.O. 16 DE OCTUBRE DE 2025)
-
-*REFORMADA, P.O. 8 DE JULIO DE 2014*
+XXXIII. Se deroga
 
 XXXIV. Presidir la junta preparatoria para instalar la nueva legislatura;
 
-*REFORMADA, P.O. 12 DE MARZO DE 2019*
-
 XXXV. Solicitar a la Comisión Nacional de los Derechos Humanos que investigue hechos que constituyan violaciones graves de derechos humanos;
 
-*REFORMADA, P.O. 29 DE OCTUBRE DE 2026*
-
-XXXVI. Elegir por el voto de cuando menos las dos terceras partes de los diputados integrantes de la Legislatura, al Fiscal Especializado en materia de Delitos Electorales y al Fiscal Especializado en Combate a la Corrupción y al Fiscal Especializado en la Investigación del Delito de Tortura, de entre la terna que envíe el titular del Poder Ejecutivo, en los términos que establece esta Constitución y la Ley;
-
-*REFORMADA, P.O. 27 DE AGOSTO DE 2026*
+XXXVI. Elegir por el voto de cuando menos las dos terceras partes de los diputados integrantes de la Legislatura, al Fiscal Especializado en materia de Delitos Electorales, al Fiscal Especializado en Combate a la Corrupción y al Fiscal Especializado en la Investigación del Delito de Tortura, de entre la terna que envíe el titular del Poder Ejecutivo, en los términos que establece esta Constitución y la Ley;
 
 XXXVII. Elegir al Procurador de Desarrollo Urbano del Estado, mediante el voto de cuando menos las dos terceras partes de los diputados integrantes del Congreso, previa convocatoria pública y en los términos que establezca la ley de la materia;
 
-*REFORMADA, P.O. 27 DE AGOSTO DE 2026*
-
 XXXVIII. Autorizar al Ejecutivo, por el voto de cuando menos las dos terceras partes de los diputados integrantes del Congreso, la celebración de convenios de coordinación fiscal, siempre y cuando se justifique su conveniencia para el Estado, debiendo tomar en cuenta tanto el componente federal de aportación del Estado como las necesidades solidarias del Sistema Nacional de Coordinación Fiscal. Asimismo, en una sola ocasión, durante el ejercicio del encargo del Ejecutivo en turno, podrá autorizar, por el voto de cuando menos las dos terceras partes de los diputados integrantes del Congreso, darlos por terminados cuando, de manera motivada y previa revisión, se demuestre que ya no se cumplen las condiciones que justificaron su adhesión y que el Estado puede hacerse cargo de la conducción de la política fiscal; y
-
-*ADICIONADA, P.O. 27 DE AGOSTO DE 2026*
 
 XXXIX. Ratificar, por el voto de cuando menos las dos terceras partes de los diputados integrantes de la Legislatura, a las personas que conforman el órgano desconcentrado de la Contraloría del Estado en materia de transparencia, acceso a la información pública y protección de datos personales del Estado.
 
 ###### Artículo 35 Bis.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 29 DE OCTUBRE DE 2026*
-
 La revisión, examen y fiscalización de la cuenta pública del Estado y los municipios es una facultad soberana, inalienable e imprescriptible del Congreso del Estado, lo cual realiza a través de la Auditoría Superior del Estado de Jalisco, cuya titularidad será ocupada por el Auditor Superior.
-
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
 
 La Auditoría Superior del Estado, es un organismo del Poder Legislativo con carácter técnico, profesional y especializado, de revisión y examen, dotado con autonomía técnica y de gestión, con personalidad jurídica, patrimonio propio y capacidad de decisión, integrado por personal profesional, seleccionado por oposición, bajo el régimen de servicio profesional de carrera, y que en el ejercicio de sus atribuciones, puede decidir sobre su organización interna, funcionamiento y resoluciones, en los términos que disponga la ley.
 
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
-
 Corresponde a la Auditoría Superior del Estado la fiscalización de las cuentas públicas, estados financieros y del destino y ejercicio de los recursos obtenidos mediante empréstitos u obligaciones de los órganos del poder público, los ayuntamientos, los organismos públicos autónomos, los organismos públicos descentralizados, la Universidad de Guadalajara, los fideicomisos y las empresas de participación pública estatal o municipal mayoritaria.
-
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
 
 La Auditoría Superior del Estado fiscalizará los recursos públicos estatales que se destinen y se ejerzan por cualquier entidad, persona física o jurídica, pública o privada, y los transferidos a fideicomisos, fondos o mandatos, públicos y privados, o a cualquier otra figura jurídica.
 
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
-
 Si del examen que ésta realice aparecieran discrepancias entre las cantidades correspondientes a los ingresos o a los egresos, con relación a los conceptos y las partidas respectivas o no existiera exactitud o justificación en los ingresos obtenidos o en los gastos realizados, se determinarán las responsabilidades de acuerdo con la Ley. En el caso de la revisión sobre el cumplimiento de los objetivos de los programas, la Auditoría Superior del Estado sólo podrá emitir las recomendaciones para la mejora en el desempeño de los mismos, en los términos de la ley.
-
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
 
 Serán principios rectores de la fiscalización la legalidad, definitividad, imparcialidad, certeza, racionalidad, confiabilidad, independencia, transparencia, objetividad y profesionalismo.
 
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
-
 La Auditoría Superior del Estado podrá iniciar el proceso de fiscalización a partir del primer día hábil del ejercicio fiscal siguiente, sin perjuicio de que las observaciones o recomendaciones que, en su caso realice, deberán referirse a la información definitiva presentada en la cuenta pública.
-
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
 
 La cuenta pública del año anterior deberá ser enviada a la Legislatura del Estado, a más tardar el 30 de abril. Sólo se podrá ampliar el plazo de presentación cuando medie solicitud del Gobernador tratándose de la cuenta pública estatal o de los presidentes municipales para el caso de la respectiva cuenta pública municipal, suficientemente justificada a juicio del Congreso.
 
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
-
 La Auditoría Superior del Estado podrá auditar el ejercicio del año en curso por lo que corresponde a los trabajos de planeación de las auditorías.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 18 DE JULIO DE 2017*
-
 La Auditoría Superior del Estado tendrá a su cargo:
-
-*REFORMADA, P.O. 18 DE JULIO DE 2017*
 
 I. Auditar los ingresos, los egresos, el manejo, la custodia y la aplicación de fondos, recursos y deuda pública de los poderes Ejecutivo, Legislativo y Judicial, de los organismos públicos autónomos y de los municipios de la entidad, así como de los entes públicos de índole estatal y municipal e instituciones que administren fondos o valores públicos, incluyendo la aplicación de recursos de origen federal, cuando éstos formen parte de la respectiva cuenta pública, estatal, municipal y de los particulares. Lo anterior, en coordinación con la Auditoría Superior de la Federación tratándose de recursos de origen federal y cuando así proceda conforme a la ley, a través de los informes que se rendirán en los términos que establezcan las disposiciones legales estatales y federales según corresponda.
 
@@ -1608,8 +1109,6 @@ De igual manera, previa dictaminación de procedencia por el titular de la Audit
 
 La Auditoría Superior del Estado y los órganos internos de control propios de los poderes del Estado, de los municipios, de los organismos públicos estatales autónomos, organismos públicos descentralizados y fideicomisos estatales o municipales, establecerán los procedimientos necesarios que les permitan el mejor cumplimiento de sus respectivas atribuciones;
 
-*REFORMADA, P.O. 18 DE JULIO DE 2017*
-
 II. La Auditoría Superior del Estado deberá entregar al Congreso del Estado, en el plazo que fije la ley, los informes generales del resultado de la fiscalización superior de la cuenta pública, los cuales serán sometidos a la consideración de la Asamblea para su revisión; de igual forma deberá entregar al Congreso del Estado los informes individuales de auditoría correspondiente a cada entidad fiscalizada, en los plazos previstos por la ley. Los informes generales y los informes individuales serán de carácter público y tendrán el contenido que determine la ley. Los informes individuales incluirán como mínimo el dictamen de su revisión, un apartado específico con las observaciones de la Auditoría Superior del Estado, así como las justificaciones y aclaraciones que, en su caso, las entidades fiscalizadas hayan presentado sobre las mismas.
 
 La ley establecerá las bases y procedimientos para que las entidades fiscalizadas conozcan con oportunidad los resultados de revisión y puedan presentar justificaciones o aclaraciones a efectos de ser consideradas y valoradas en los respectivos informes generales e individuales de auditoría.
@@ -1618,11 +1117,7 @@ El objeto de revisión de los informes generales, individuales y específicos po
 
 La Auditoría Superior del Estado deberá guardar reserva de sus actuaciones y observaciones hasta que rinda los informes a que se refiere este artículo y los ordenamientos en la materia; la ley establecerá las sanciones aplicables a quienes infrinjan esta disposición;
 
-*REFORMADA, P.O. 18 DE JULIO DE 2017*
-
 III. Investigar los actos y omisiones que impliquen alguna irregularidad o conducta ilícita en el ingreso, egreso, manejo, custodia y aplicación de fondos y recursos de cualquier tipo, y efectuar visitas domiciliarias para exigir la exhibición de los libros y documentos indispensables para la realización de sus investigaciones, sujetándose a las leyes respectivas y a las formalidades para cateos. Verificar y realizar la fiscalización superior del desempeño y el cumplimiento de los objetivos contenidos en los planes y programas de los órganos, dependencias y entidades públicas, sin perjuicio de los sistemas de supervisión del desempeño que implementen los entes públicos; solo para efectos de recomendar mejoras en el desempeño;
-
-*REFORMADA, P.O. 18 DE JULIO DE 2017*
 
 IV. La revisión del gasto y de la cuenta pública que realice la Auditoría Superior del Estado se sujetará a las siguientes bases:
 
@@ -1634,75 +1129,41 @@ La fiscalización superior realizada por la Auditoría Superior del Estado, tien
 
 La revisión de la cuenta pública de la Auditoría Superior del Estado se llevará a cabo de conformidad con lo que establecen las leyes en la materia, las disposiciones generales que expida el Congreso de la Unión y de acuerdo con las bases que establece esta Constitución;
 
-*REFORMADA, P.O. 18 DE JULIO DE 2017*
-
 V. Promover las responsabilidades que sean procedentes ante el Tribunal de Justicia Administrativa, la Fiscalía Especializada en Combate a la Corrupción o los órganos internos de control, según corresponda, para la imposición de sanciones a los servidores públicos y a los particulares. Así como proponer las medidas resarcitorias para cada caso concreto, cuando se afecte a la hacienda pública o al patrimonio estatal o municipal, o al de los entes públicos estatales autónomos, organismos descentralizados y fideicomisos estatales o municipales.
 
 Las resoluciones de naturaleza jurisdiccional en las que se imponga el resarcimiento de los daños o perjuicios a la hacienda o patrimonio públicos, tendrán el carácter de créditos fiscales;
-
-*REFORMADA, P.O. 18 DE JULIO DE 2017*
 
 VI. Al frente de la Auditoría Superior del Estado habrá un Auditor Superior que será elegido conforme al procedimiento que determine la ley, por el Congreso del Estado, con voto de cuando menos dos terceras partes de los diputados integrantes de la Legislatura.
 
 El Auditor Superior durará en su cargo ocho años y podrá ser elegido para un nuevo periodo por una sola ocasión, de acuerdo con el procedimiento que establece la ley. Sólo podrá ser removido por las causas graves que señale la ley, con la misma votación requerida para su nombramiento, así como por las causas y conforme a los procedimientos previstos en esta Constitución;
 
-*REFORMADO ESTE PÁRRAFO [N. DE E. REPUBLICADO], P.O. 29 DE OCTUBRE DE 2026*
-
 VII. Para ser titular de la Auditoría Superior del Estado o auditor especial se requiere cumplir con los siguientes requisitos:
-
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
 
 a) Ser ciudadano mexicano por nacimiento, en pleno ejercicio de sus derechos políticos y civiles, y ser nativo del estado o, en su defecto, haber residido en la entidad durante los últimos cinco años, salvo en el caso de ausencia motivada por el desempeño de algún cargo en el servicio público, siempre y cuando no haya sido fuera del país;
 
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
-
 b) Tener cuando menos treinta años cumplidos al día de su designación;
-
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
 
 c) Poseer el día de su designación, con antigüedad mínima de cinco años, título profesional de licenciado en Contaduría Pública, licenciado en Derecho o abogado, licenciado en Administración Pública o licenciado en Economía, expedido por la autoridad o institución legalmente facultada para ello;
 
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
-
 d) Tener título profesional registrado en la Dirección de Profesiones del Estado;
-
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
 
 e) Tener, al momento de su designación, experiencia de cinco años en materia de control, auditoría financiera y de responsabilidades;
 
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
-
 f) No haber sido condenado por delito doloso que amerite pena corporal de más de un año de prisión, pero si se tratare de robo, fraude, falsificación, abuso de confianza u otro considerado como grave por la legislación penal, lo inhabilitará para el cargo, cualquiera que haya sido la pena;
-
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
 
 g) No ser ministro de alguna asociación religiosa, a menos de que se separe formal, material y definitivamente de su ministerio en la forma y con la anticipación que establezcan las leyes;
 
-*REFORMADO, P.O. 29 DE OCTUBRE DE 2026*
-
 h) No haber sido titular de alguna de las secretarías de despacho del Ejecutivo, Fiscal General del Estado, Fiscal Central, titular de alguna Fiscalía Especializada, Procurador Social del Estado, magistrado de algún tribunal estatal, integrante del Consejo de la Judicatura del Estado, encargado de alguna hacienda municipal o diputado, durante los dos años previos a su designación;
-
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
 
 i) No haber sido Secretario de Estado, Procurador General de la República, Senador o Diputado federal, a menos que se separe de su cargo dos años antes al día en que tenga verificativo su designación;
 
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
-
 j) No tener parentesco de consanguinidad en línea recta y colateral hasta el cuarto grado ni de afinidad, al día de su designación, con los titulares de las entidades sujetas por esta Constitución y la ley a ser auditadas;
-
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
 
 k) No haber desempeñado cargo de elección popular en el estado en los tres años anteriores a su designación;
 
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
-
 l) No haber sido, durante los últimos seis años, miembro de la dirigencia nacional, estatal o municipal de un partido político, ni haber formado parte de los órganos electorales con derecho a voto durante dicho lapso; y
 
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
-
 m) Durante el ejercicio de su encargo, el Auditor Superior no podrá militar o formar parte activa de partido político alguno, ni asumir otro empleo, cargo o comisión, salvo los desempeñados en asociaciones científicas, docentes, artísticas o de beneficencia y los no remunerados. El nombramiento deberá recaer preferentemente entre aquellas personas que tengan prestigio profesional, capacidad y experiencia técnica en la materia; y
-
-*REFORMADA, P.O. 18 DE JULIO DE 2017*
 
 VIII. Las entidades auditadas y los sujetos a ser auditados por la Constitución y que señale la ley deberán:
 
@@ -1710,63 +1171,39 @@ a) Facilitar los auxilios que requiera la Auditoría Superior del Estado para el
 
 b) Facilitar los apoyos necesarios para que los funcionarios y ex funcionarios rindan sus cuentas públicas, así como para dar contestación a los pliegos de observaciones que notifique la Auditoría Superior del Estado.
 
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
-
 El Poder Ejecutivo del Estado y los ayuntamientos aplicarán el procedimiento administrativo de ejecución para el cobro de los créditos fiscales a que se refiere el presente artículo, en su respectivo ámbito de competencia y en términos de las disposiciones fiscales y administrativas que en cada caso resulten aplicables.
-
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
 
 A la iniciativa de Presupuesto de Egresos del Estado de Jalisco se deberá adjuntar invariablemente, para su valoración por el Congreso del Estado, el proyecto de presupuesto de la Auditoría Superior del Estado que elabore este organismo público, sin menoscabo de la facultad del Congreso del Estado de determinar los gastos del estado.
 
-### Título QUINTO · Título QUINTO
+### TÍTULO QUINTO
 
-#### Capítulo I · Del Poder Ejecutivo
+#### CAPÍTULO I · DEL PODER EJECUTIVO
 
 ###### Artículo 36.
-
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
 
 El ejercicio del Poder Ejecutivo se deposita en un ciudadano que se denomina Gobernador del Estado.
 
 ###### Artículo 37.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JULIO DE 2020*
-
 Para ser Gobernadora o Gobernador del Estado se requiere:
-
-*REFORMADA, P.O. 27 DE JULIO DE 2023*
 
 I. Tener ciudadanía mexicana por nacimiento, en pleno ejercicio de sus derechos;
 
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
-
 II. Tener cuando menos treinta años de edad el día de la elección;
-
-*REFORMADA, P.O. 27 DE JULIO DE 2023*
 
 III. Ser persona nacida en el Estado o avecindada cuando menos los dos años anteriores al día de la elección;
 
-*REFORMADA, P.O. 27 DE JULIO DE 2023*
-
 IV. No tener sentencia condenatoria que haya causado estado, por el delito de violencia política contra las mujeres por razón de género, abuso sexual infantil, violación, feminicidio o violencia familiar, así como, no ser deudor alimentario declarado judicialmente moroso o, en caso de serlo, demostrar que ha pagado en su totalidad los adeudos alimenticios;
 
-*REFORMADA, P.O. 27 DE JULIO DE 2023*
-
 V. No ser Magistrada o Magistrado del Tribunal Electoral del Estado, ni consejera o consejero del Instituto Electoral y de Participación Ciudadana del Estado, salvo que se separe definitivamente de sus funciones, cuando menos dos años antes del día de la elección; y
-
-*REFORMADA, P.O. 1 DE JULIO DE 2020*
 
 VI. No ser servidora o servidor público federal, estatal o municipal, salvo que se separe temporal o definitivamente de sus funciones, cuando menos noventa días antes del día de la elección.
 
 ###### Artículo 38.
 
-*REFORMADO, P.O. 5 DE JULIO DE 2008*
-
 El Gobernador del Estado entrará a ejercer su encargo el día seis de diciembre del año de la elección; durará seis años y nunca podrá ser reelecto, ni volver a ocupar ese cargo, aun con el carácter de interino, substituto o encargado del despacho.
 
 ###### Artículo 39.
-
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
 
 En caso de falta absoluta del Gobernador del Estado, ocurrida durante los dos primeros años de su ejercicio, el Congreso procederá al nombramiento de un Gobernador interino, quien ejercerá sus funciones hasta que tome posesión el Gobernador substituto que se elija en comicios extraordinarios.
 
@@ -1774,13 +1211,9 @@ La convocatoria a elección extraordinaria de Gobernador substituto se expedirá
 
 ###### Artículo 40.
 
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
-
 Cuando la falta absoluta del Gobernador del Estado ocurra en los cuatro últimos años del período respectivo, el Congreso elegirá un Gobernador substituto, quien ejercerá sus funciones hasta la terminación del mismo.
 
 ###### Artículo 41.
-
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
 
 Son hechos que implican la falta absoluta del Gobernador del Estado:
 
@@ -1788,23 +1221,19 @@ I. La muerte;
 
 II. La incapacidad total y permanente para ejercer el cargo declarada por la autoridad judicial;
 
-III. (DEROGADA, P.O. 20 DE AGOSTO DE 2016)
+III. Derogado
 
 IV. La renuncia expresa por causa grave que será calificada por el Congreso del Estado;
 
-V. Si convocado por el Congreso, el Gobernador ausente o separado de sus funciones no se presenta, sin causa justificada, a asumir el ejercicio de su cargo, y
+V. Si convocado por el Congreso, el Gobernador ausente o separado de sus funciones no se presenta, sin causa justificada, a asumir el ejercicio de su cargo; y
 
 VI. No presentarse, sin causa justificada, en la fecha en que deba tomar posesión del cargo.
 
 ###### Artículo 42.
 
-*REFORMADO, P.O. 5 DE JULIO DE 2008*
-
 Si al comenzar un periodo constitucional la elección no se hubiere verificado, calificado, declarado electo al Gobernador del Estado, o éste no se presentare el seis de diciembre, cesará en funciones el Gobernador cuyo periodo concluye y desde luego se encargará del Poder Ejecutivo, en calidad de Gobernador interino, el ciudadano que designe el Congreso, mientras se hace la elección correspondiente, en los términos previstos para la ausencia absoluta del Gobernador dentro de los dos primeros años de ejercicio constitucional que establece esta Constitución.
 
 ###### Artículo 43.
-
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
 
 El Gobernador del Estado podrá ausentarse del territorio de la entidad sin autorización del Congreso hasta por quince días. En las ausencias mayores de diez días deberá dar aviso al Congreso del Estado.
 
@@ -1818,8 +1247,6 @@ Si transcurridos treinta días de ausencia o separación de sus funciones, o con
 
 ###### Artículo 44.
 
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
-
 Cuando ocurra la falta temporal o absoluta del Gobernador del Estado, en tanto el Congreso hace la designación de Gobernador interino o substituto, el despacho quedará a cargo del Secretario General de Gobierno, con las atribuciones que determine la Ley Orgánica del Poder Ejecutivo, sin que ello implique suplir al titular y ejercer las facultades propias de dicho Poder.
 
 El ciudadano que sea electo para suplir al titular del Poder Ejecutivo como Gobernador interino o substituto, deberá reunir los requisitos establecidos en esta Constitución para ser Gobernador del Estado, con excepción de no haber sido Secretario General de Gobierno o Secretario de Despacho del Poder Ejecutivo.
@@ -1828,19 +1255,15 @@ En caso de falta temporal o absoluta del Gobernador interino o substituto, se pr
 
 ###### Artículo 45.
 
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
-
 El Gobernador del Estado cuyo origen sea la elección popular extraordinaria, estará sujeto a las mismas prohibiciones señaladas en esta Constitución para el que lo fuera en elecciones ordinarias.
 
 El ciudadano que haya desempeñado el Poder Ejecutivo como Gobernador substituto, designado por el Congreso para concluir el período, aun cuando tenga distinta denominación, el interino o el que bajo cualquiera denominación supla las faltas temporales del Gobernador del Estado, nunca podrá ser electo para el período inmediato, siempre que desempeñe el cargo dentro de los dos últimos años del período.
 
-El ciudadano que hubiere sido nombrado Gobernador interino, en los casos de falta absoluta del titular, ocurrida en los dos primeros años del período respectivo o Gobernador provisional en los casos a que se refiere el capítulo de Prevenciones Generales de esta Constitución, no podrá ser electo en los comicios extraordinarios que se celebren con ese motivo.
+El ciudadano que hubiere sido nombrado Gobernador interino, en los casos de falta absoluta del titular, ocurrida en los dos primeros años del período respectivo o Gobernador provisional en los casos a que se refiere el Capítulo de Prevenciones Generales de esta Constitución, no podrá ser electo en los comicios extraordinarios que se celebren con ese motivo.
 
 El Gobernador del Estado electo como interino, podrá ser designado por el Congreso del Estado para continuar ejerciendo el Poder Ejecutivo como interino o substituto.
 
 ###### Artículo 46.
-
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
 
 Para el despacho de los negocios del Poder Ejecutivo habrá un servidor público que se denominará Secretario General de Gobierno y varios que se denominarán secretarios del despacho del ramo que se les encomiende.
 
@@ -1848,47 +1271,31 @@ Todas las disposiciones que el Gobernador del Estado emita en uso de sus faculta
 
 ###### Artículo 47.
 
-*REFORMADO, P.O. 16 DE JUNIO DE 2016*
-
 Los reglamentos y decretos que expida el titular del Poder Ejecutivo, con excepción de las de carácter contributivo, podrán ser sometidos a referéndum, en los términos que establezca esta Constitución y la ley de la materia.
 
 ###### Artículo 48.
-
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
 
 La función de consejero jurídico del Gobernador estará a cargo de la dependencia del Poder Ejecutivo que para tal efecto establezca la Ley.
 
 ###### Artículo 49.
 
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
-
 La ley determinará la estructura y las facultades de las dependencias y organismos descentralizados del Poder Ejecutivo.
 
-#### Capítulo II · De las facultades y obligaciones del Gobernador del Estado
+#### CAPÍTULO II · DE LAS FACULTADES Y OBLIGACIONES DEL GOBERNADOR DEL ESTADO
 
 ###### Artículo 50.
-
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
 
 Son facultades y obligaciones del Gobernador del Estado:
 
 I. Promulgar, ejecutar, hacer que se ejecuten las leyes y ejercer en su caso, la facultad de hacer observaciones a las mismas en los términos y plazos que establece esta Constitución;
 
-*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2016*
-
 II. Presentar cada año al Congreso, a más tardar el día 1º. de noviembre, los proyectos de presupuestos de ingresos y egresos del Estado, para el ejercicio fiscal siguiente, en términos de lo que establezcan las disposiciones legales;
-
-*REFORMADA, P.O. 1 DE MARZO DE 2018*
 
 III. Rendir por escrito al Congreso, el día seis del mes de noviembre de cada año, un informe anual del estado que guarda la administración pública, mismo que podrá enviar o presentarlo personalmente;
 
 IV. Pedir y dar informes al Congreso sobre cualquier ramo de la administración, y a los tribunales del Poder Judicial, sobre el de justicia;
 
-*REFORMADA, P.O. 10 DE MAYO DE 2005*
-
 V. Solicitar al Instituto Electoral del Estado someta a plebiscito, en los términos que disponga la ley, propuestas de actos o decisiones de su gobierno, considerados como trascendentales para el orden público o el interés social del Estado;
-
-*REFORMADA, P.O. 10 DE MAYO DE 2005*
 
 VI. Solicitar ante el Instituto Electoral, que se sometan a proceso de referéndum, las leyes que expida el Congreso consideradas particularmente trascendentes para el orden público o el interés social del Estado, en los términos que establezca la ley de la materia;
 
@@ -1898,15 +1305,11 @@ VIII. Expedir los reglamentos que resulten necesarios, a fin de proveer en la es
 
 IX. Nombrar y remover a los servidores públicos cuyos nombramientos o remoción no corresponda, conforme a la ley, a otra autoridad;
 
-*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2016*
-
 X. Organizar y conducir la planeación del desarrollo del Estado, velando por la sostenibilidad de las finanzas públicas y establecer los medios para la consulta ciudadana y la participación social;
 
 XI. Cuidar de la recaudación, aplicación e inversión de los caudales del Estado, con arreglo a las leyes;
 
 XII. Vigilar la conservación del orden público, disponiendo al efecto de las fuerzas armadas del Estado, pudiendo, con autorización del Congreso, celebrar convenios para descentralizar la organización y supervisión de las funciones de seguridad pública, con participación de los municipios y colaboración de los particulares, en su caso;
-
-*REFORMADA, P.O. 19 DE DICIEMBRE DE 2000*
 
 XIII. Dar órdenes a la policía preventiva municipal en aquellos casos que bajo su responsabilidad juzgue como de fuerza mayor o alteración grave del orden público;
 
@@ -1916,7 +1319,7 @@ XV. Facilitar al Poder Judicial el auxilio que necesite para el ejercicio de sus
 
 XVI. Conceder, conforme a las leyes, indulto, reducción o conmutación de pena;
 
-XVII. Celebrar convenios con los gobiernos federal y de los estados, para que los reos sentenciados por delitos del orden común, puedan cumplir las sanciones privativas de libertad en establecimientos ubicados fuera de la entidad;
+XVII. Celebrar convenios con los gobiernos federal y de los estados para que los reos sentenciados por delitos del orden común, puedan cumplir las sanciones privativas de libertad en establecimientos ubicados fuera de la entidad;
 
 XVIII. Celebrar convenios con la Federación, con los municipios y con particulares, respecto de la prestación de servicios públicos, cuando el desarrollo económico y social lo haga necesario, conforme a las disposiciones de esta Constitución y las leyes;
 
@@ -1926,27 +1329,15 @@ XX. Expedir decretos y acuerdos de carácter administrativo para la eficaz prest
 
 XXI. Ejercer en forma concurrente con la Federación y los municipios, las atribuciones en materia de preservación y restauración del equilibrio ecológico y protección del ambiente, protección civil, ordenamiento territorial de los asentamientos humanos y desarrollo urbano, conforme a la distribución de competencias y disposiciones de las leyes federales y estatales;
 
-*REFORMADA, P.O. 19 DE DICIEMBRE DE 2000*
-
 XXII. Delegar facultades específicas en el ámbito administrativo, cuando no exista disposición en contrario para ello, a las secretarías, dependencias, organismos y entidades que se constituyan para auxiliarlo en el desempeño de sus atribuciones;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 19 DE DICIEMBRE DE 2000*
-
-XXIII. Divulgar la legislación local en el Estado; y
-
-*REFORMADA, P.O. 28 DE AGOSTO DE 2012*
+XXIII. Divulgar la legislación local en el Estado;
 
 XXIV. Hacer la propuesta de delimitación de las regiones metropolitanas que se encuentren ubicadas dentro del territorio del estado, a partir de la declaratoria de áreas metropolitanas que haga el Congreso del Estado de Jalisco;
 
-*REFORMADA [N. DE E. REPUBLICADA], P.O. 26 DE NOVIEMBRE DE 2016*
-
 XXV. Solicitar a la Comisión Nacional de los Derechos Humanos que investigue hechos que constituyan violaciones graves de derechos humanos;
 
-*REFORMADA, P.O. 16 DE JUNIO DE 2022*
-
 XXVI. Celebrar convenios de coordinación con la Federación, Estados y Municipios, en materia de combate a la corrupción;
-
-*REFORMADA [N. DE E. ADICIONADA], P.O. 16 DE JUNIO DE 2022*
 
 XXVII. Celebrar convenios de coordinación fiscal con la Federación, así como darlos por terminados cuando ya no resulten convenientes para el Estado, previa autorización del Congreso.
 
@@ -1954,149 +1345,87 @@ El Gobernador en turno, dentro de los tres primeros años de su encargo y por un
 
 Para dar por terminados los convenios de coordinación fiscal con la Federación, se deberá demostrar que ya no se cumplen las condiciones que justificaron la adhesión al Sistema Nacional de Coordinación Fiscal y motivar que el Estado puede hacerse cargo de la conducción de la política fiscal a través del Sistema Tributario Estatal. Este Sistema no implica la creación de nuevos impuestos, sin que con ello se limiten las atribuciones del Congreso del Estado en materia hacendaria; y
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 16 DE JUNIO DE 2022*
-
 XXVIII. Las demás que le otorgan la Constitución Política de los Estados Unidos Mexicanos, esta Constitución y las leyes que de éstas se deriven.
 
-### Título SEXTO · Título SEXTO
+### TÍTULO SEXTO
 
-#### Capítulo I · De los principios generales de la justicia
+#### CAPÍTULO I · DE LOS PRINCIPIOS GENERALES DE LA JUSTICIA
 
 ###### Artículo 51.
-
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
 
 Ninguna persona podrá hacerse justicia por sí misma ni ejercer violencia para reclamar su derecho.
 
 ###### Artículo 52.
 
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
-
 Toda persona tiene derecho a que se le administre justicia por tribunales que estarán expeditos para impartirla en los plazos y términos que fijen las leyes, los cuales deberán emitir sus resoluciones de manera pronta, completa e imparcial. Su servicio será gratuito, quedando en consecuencia prohibidas las costas judiciales.
+
+(N de E: El 14 de junio de 2016, el pleno de la Suprema Corte de Justicia de la nación, en el considerando quinto, así como en el resolutivo segundo de la sentencia dictada al resolver la acción de inconstitucionalidad 75/2015, declaró la invalidez del segundo párrafo del artículo 52, la cual surtió efectos el 15 de junio de 2016. Dicha sentencia puede ser consultada en el periódico oficial El Estado de Jalisco de fecha 24 de septiembre de 2016 sec. III)
+
+Los tribunales garantizarán el control de convencionalidad de los derechos humanos en todas sus actuaciones, favoreciendo siempre éste sobre las leyes federales o estatales salvo en caso de que existan restricciones constitucionales o jurisprudencia que manifieste lo contrario.
 
 *NOTA: EL 14 DE JUNIO DE 2016, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO QUINTO, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 75/2015, DECLARÓ LA INVALIDEZ DEL SEGUNDO PÁRRAFO DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 15 DE JUNIO DE 2016 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-*ADICIONADO, P.O. 28 DE JULIO DE 2015*
-
-LOS TRIBUNALES GARANTIZARÁN EL CONTROL DE CONVENCIONALIDAD DE LOS DERECHOS HUMANOS EN TODAS SUS ACTUACIONES, FAVORECIENDO SIEMPRE ÉSTE SOBRE LAS LEYES FEDERALES O ESTATALES SALVO EN CASO DE QUE EXISTAN RESTRICCIONES CONSTITUCIONALES O JURISPRUDENCIA QUE MANIFIESTE LO CONTRARIO.
-
 ###### Artículo 53.
-
-*REFORMADO, P.O. 27 DE FEBRERO DE 2013*
 
 La imposición de las penas, su modificación y duración son propias y exclusivas de la autoridad judicial.
 
-*REFORMADO, P.O. 29 DE OCTUBRE DE 2026*
-
 La investigación de los delitos del fuero común y concurrentes, así como el ejercicio de la acción penal que compete al Ministerio Público ante los tribunales se realizará a través de la Fiscalía General del Estado, de la Fiscalía Especializada en Delitos Electorales, de la Fiscalía Especializada en Combate a la Corrupción, de la Fiscalía Especializada en la Investigación del Delito de Tortura, en los términos del artículo 21 de la Constitución Política de los Estados Unidos Mexicanos, esta Constitución y la ley.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 18 DE JULIO DE 2017*
 
 La Fiscalía General del Estado es un Organismo Público Autónomo, con personalidad jurídica y patrimonio propios.
 
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 18 DE JULIO DE 2017*
-
 Las resoluciones del Ministerio Público sobre el no ejercicio y desistimiento de la acción penal podrán ser impugnados por vía jurisdiccional, en los términos que establezca la ley.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 18 DE JULIO DE 2017*
 
 Para elegir al Fiscal General del Estado, el Gobernador someterá a consideración del Congreso una terna, en los términos que fije la ley. Para tal efecto, el Congreso, previa comparecencia de las personas propuestas, elegirá a quien ocupará la titularidad de la Fiscalía General del Estado con el voto de cuando menos las dos terceras partes de los diputados integrantes de la Legislatura dentro de los treinta días posteriores a la presentación de la terna.
 
-*REFORMADO, P.O. 29 DE OCTUBRE DE 2026*
-
 Para elegir al Fiscal Especializado en Combate a la Corrupción, así como al Fiscal Especializado en la Investigación del Delito de Tortura, el Congreso del Estado emitirá una convocatoria pública abierta a la sociedad; una vez recibidas las solicitudes y los expedientes de los aspirantes, éstos serán remitidos en copia al Comité de Participación Social del Sistema Estatal Anticorrupción para que analice los perfiles y emita sus opiniones técnicas, mismas que serán enviadas al Gobernador, quien tomando en cuenta las opiniones del Comité, someterá a consideración del Congreso una terna, en los términos que fije la ley. Para tal efecto, el Congreso, previa comparecencia de las personas propuestas, elegirá a quien ocupará la titularidad de la Fiscalía Especializada en Combate a la Corrupción, así como al Fiscal Especializado en la Investigación del Delito de Tortura, con el voto de las dos terceras partes de los diputados integrantes de la Legislatura dentro de los treinta días posteriores a la presentación de la terna.
-
-*REFORMADO, P.O. 29 DE OCTUBRE DE 2026*
 
 En caso de que el Congreso del Estado no resuelva en ese plazo o bien, ninguno de los propuestos para el cargo de Fiscal General, de Fiscal Especializado en Combate a la Corrupción o de Fiscal Especializado en la Investigación del Delito de Tortura, según sea el caso, alcance la mayoría requerida, conforme a los párrafos que anteceden, el Gobernador enviará una nueva terna con personas distintas, en los términos de los párrafos anteriores respectivamente. Si no se lleva a cabo la elección, dentro de los treinta días posteriores a la presentación de la segunda terna o ninguno de los propuestos en la segunda terna alcanza la mayoría requerida, ocupará el cargo la persona que dentro de ambas ternas resulte de un proceso de insaculación ante el Pleno del Congreso.
 
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
-
 Para ser Fiscal General se requiere cumplir, conforme a la ley, con los mismos requisitos que esta Constitución exige en su artículo 59 para magistrados del Supremo Tribunal de Justicia, con excepción de lo dispuesto en su fracción V en lo referente a haber sido secretario del despacho o jefe de departamento administrativo, además de cumplir y aprobar los exámenes de control de confianza en los términos de la ley, previo a su elección.
-
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
 
 El personal de la Fiscalía General del Estado será nombrado por el Fiscal General, con excepción de los Fiscales Especializados y del titular del órgano interno de control, así como al personal que dependa de éstos, previo cumplimiento de los requisitos establecidos en las leyes aplicables.
 
-*REFORMADO, P.O. 29 DE OCTUBRE DE 2026*
-
 La Fiscalía General del Estado contará con una Fiscalía Especializada en materia de Delitos Electorales, con una Fiscalía Especializada en Combate a la Corrupción y con una Fiscalía Especializada en la Investigación del Delito de Tortura que serán las responsables de atender en forma institucional, especializada y profesional, la primera en lo relativo a los delitos electorales establecidos en la Ley General en materia de Delitos Electorales y la segunda en delitos en materia de corrupción y la tercera lo relativo a delitos de tortura. Las Fiscalías Especializadas estarán dotadas de autonomía de gestión, técnica, administrativa y presupuestal.
-
-*REFORMADO, P.O. 29 DE OCTUBRE DE 2026*
 
 Para ser Fiscal Especializado en materia de Delitos Electorales o en Combate a la Corrupción o en la investigación del Delito de Tortura, se requiere cumplir con los mismos requisitos que establece esta Constitución para los Magistrados del Supremo Tribunal de Justicia del Estado, y cumplir con lo dispuesto en la Ley General del Sistema Nacional de Seguridad Pública.
 
-*REFORMADO, P.O. 29 DE OCTUBRE DE 2026*
-
 El Fiscal General del Estado, el Fiscal Especializado en Combate a la Corrupción y el Fiscal Especializado en la investigación del Delito de Tortura, durarán en su cargo siete años, respectivamente, y no podrán ser reelectos, y sólo podrán ser removidos del cargo por el Congreso del Estado, a petición del Poder Ejecutivo, por causa grave que la Ley establezca.
-
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
 
 El Fiscal Especializado en materia de Delitos Electorales dura en su cargo cuatro años, pudiendo ser reelecto por una sola vez.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 18 DE JULIO DE 2017*
-
 La Fiscalía General del Estado y las Fiscalías Especializadas establecerán los mecanismos de coordinación necesarios para el mejor cumplimiento de sus funciones, sin perjuicio de su autonomía técnica, de gestión, administrativa y presupuestal en sus respectivas materias de competencia.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 18 DE JULIO DE 2017*
-
 La Fiscalía Especializada en combate a la Corrupción, será la responsable de investigar y perseguir ante los tribunales, los delitos cometidos por los servidores públicos o particulares en materia de hechos de corrupción. Funcionará con autonomía técnica y de operación, sujeta a la estricta observancia de los principios de legalidad, objetividad, eficiencia, profesionalismo, honradez y respeto a los derechos humanos.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 29 DE OCTUBRE DE 2026*
 
 La Fiscalía Especializada en la investigación del Delito de Tortura será responsable de investigar y perseguir los delitos que las leyes consideran como tortura, ejercer la acción penal correspondiente y aplicar las estrategias de prevención del delito.
 
 ###### Artículo 54.
 
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
-
 La defensa de los intereses sociales y familiares, así como la institución de la defensoría de oficio en los ramos penal y familiar, estará a cargo de un organismo denominado Procuraduría Social, el cual dependerá del Poder Ejecutivo del Estado y cuyo titular será designado por éste, conforme a la ley de la materia.
 
 ###### Artículo 55.
 
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
-
 En los casos de infracciones administrativas, los responsables podrán ser sancionados con multa o arresto, que no deberá exceder de treinta y seis horas; pero si el infractor no pagare la multa que se le hubiese impuesto, se permutará ésta por arresto hasta por treinta y seis horas. La ley y los reglamentos regularán todo lo relativo a la sanción de las faltas a que alude este artículo.
-
-*REFORMADO, P.O. 20 DE AGOSTO DE 2016*
 
 En tratándose de personas de escasos recursos, dependientes económicos, jornaleros u obreros, en ningún caso podrán ser castigados con multa mayor del importe de su jornal o salario de un día. Tratándose de trabajadores no asalariados, la multa no excederá de un día de su ingreso.
 
-#### Capítulo II · De Poder Judicial
+#### CAPÍTULO II · DEL PODER JUDICIAL
 
 ###### Artículo 56.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 10 DE SEPTIEMBRE DE 2019*
-
 El ejercicio del Poder Judicial se deposita en el Supremo Tribunal de Justicia, en los juzgados de primera instancia, menores y de paz y jurados. Se compondrá además por dos órganos: el Consejo de la Judicatura del Estado y el Instituto de Justicia Alternativa del Estado.
-
-*REFORMADO, P.O. 22 DE ENERO DE 2008*
 
 La representación del Poder Judicial recae en el Presidente del Supremo Tribunal de Justicia, el cual será electo, de entre sus miembros, por el pleno. El Presidente desempeñará su función por un período de dos años y podrá ser reelecto para el período inmediato.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 2 DE DICIEMBRE DE 2010*
-
-El Instituto de Justicia Alternativa del Estado es un órgano con autonomía técnica y administrativa encargado de proporcionar el servicio de justicia alternativa, a través de los métodos alternos de resolución de conflictos. El titular será designado por el Congreso del Estado, previa convocatoria a la sociedad en general con exclusión de los partidos políticos, mediante el voto de las dos terceras partes de los diputados presentes y de conformidad con la ley de la materia y deberá cumplir los mismos requisitos para ser magistrado del Supremo Tribunal de Justicia, durará en su encargo cuatro años, pudiendo ser reelecto para un periodo igual y sólo por una ocasión, en igualdad de circunstancias con los demás aspirantes.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 2 DE DICIEMBRE DE 2010*
+El Instituto de Justicia Alternativa del Estado es un órgano con autonomía técnica y administrativa encargado de proporcionar el servicio de justicia alternativa, a través de los métodos alternos de resolución de conflictos. El titular será designado por el Congreso del Estado, previa convocatoria a la sociedad en general con exclusión de los partidos políticos, mediante el voto de las dos terceras partes de los diputados presentes y de conformidad con la ley de la materia y deberá cumplir los mismos requisitos para ser magistrado del Supremo Tribunal de Justicia, dará en su encargo cuatro años, pudiendo ser reelecto para un periodo igual y sólo por una ocasión, en igualdad de circunstancias con los demás aspirantes.
 
 El Instituto y las sedes regionales, a través de sus titulares, tendrán facultad para elevar a sentencia ejecutoriada los convenios que resuelvan los asuntos que se le presenten. La ley establecerá la competencia, atribuciones y estructura orgánica del Instituto.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 10 DE SEPTIEMBRE DE 2019*
-
 El Poder Judicial contará con un sistema de evaluación de control de confianza para garantizar la probidad y honorabilidad de sus funcionarios, el cual se regirá con los lineamientos que establezca la ley.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 10 DE SEPTIEMBRE DE 2019*
 
 El sistema contará con un órgano de evaluación de control de confianza, cuyo titular durará en su encargo cinco años sin derecho a reelección, y será nombrado por el Congreso del Estado, mediante el voto de las dos terceras partes de los diputados integrantes del Congreso, en los términos que establezca la ley, a propuesta de la terna remitida por el pleno del Supremo Tribunal de Justicia del Estado de Jalisco. Para ser titular del órgano se deberá cumplir con los mismos requisitos que se requieren para ser Magistrado.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 10 DE SEPTIEMBRE DE 2019*
-
 Dicho órgano contará además con una comisión de vigilancia integrada por el Presidente del Supremo Tribunal, dos Magistrados, un Consejero del Consejo de la Judicatura y un integrante del Comité de Participación Social del Sistema Estatal Anticorrupción, quienes serán designados en los términos que establezca la ley.
-
-*REFORMADO [N. DE E. ADICIONADO CON SUS FRACCIONES], P.O. 10 DE SEPTIEMBRE DE 2019*
-
-2019\)
 
 Las evaluaciones de control de confianza incluirán cuando menos los siguientes exámenes:
 
@@ -2112,33 +1441,19 @@ V. Toxicológico; y
 
 VI. Los demás que establezca la Ley.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 10 DE SEPTIEMBRE DE 2019*
-
 Los resultados de las evaluaciones de evolución patrimonial, desempeño y probidad que realice el órgano de manera permanente, deberán ser publicados mensualmente, con excepción de los datos de carácter reservado conforme a la Constitución y la ley de la materia.
 
 ###### Artículo 57.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE SEPTIEMBRE DE 2019*
-
 La ley garantizará la independencia de los propios tribunales, la de los magistrados, consejeros y jueces en el ejercicio de sus funciones, así como la plena ejecución de sus resoluciones, así como los principios que habrán de regir la función judicial y los mecanismos de evaluación permanente de los mismos.
-
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
 
 Los tribunales del Poder Judicial resolverán con plenitud de jurisdicción todas las controversias que en el ámbito de su competencia se presenten.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2016*
-
 Todos los magistrados, consejeros y jueces que integran el Poder Judicial del Estado recibirán una remuneración irrenunciable e idéntica, respectivamente; con excepción del Presidente del Supremo Tribunal de Justicia, que no recibirá remuneración adicional a la del cargo de magistrado.
-
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
 
 El pleno del Supremo Tribunal elaborará su propio proyecto de presupuesto. El Consejo de la Judicatura lo hará para el resto del Poder Judicial. Con ellos se integrará el del Poder Judicial, que será remitido por el Presidente del Supremo Tribunal al titular del Poder Ejecutivo, para su inclusión en el Proyecto de Presupuesto de Egresos del Estado. Una vez aprobado, será ejercido con plena autonomía y de conformidad con la ley.
 
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
-
 A la iniciativa de Presupuesto de Egresos del Estado que presente el titular del Poder Ejecutivo ante el Congreso, se deberá adjuntar, para su valoración, invariablemente, el proyecto de presupuesto elaborado por el Poder Judicial.
-
-*REFORMADO [N. DE E. CON SUS FRACCIONES], P.O. 25 DE JULIO DE 2023*
 
 Salvo lo dispuesto por la legislación en materia de disciplina financiera de las entidades federativas y municipios, el presupuesto del Poder Judicial no podrá ser inferior al dos por ciento del presupuesto de egresos del Estado para el ejercicio fiscal de que se trate, el cual será distribuido de la siguiente forma:
 
@@ -2152,99 +1467,55 @@ c) Cinco por ciento al Instituto de Justicia Alternativa.
 
 II. El presupuesto para proyectos específicos de infraestructura del Poder Judicial será el equivalente al punto cinco por ciento del presupuesto de egresos del Estado, para lo cual deberá anexar a su proyecto de presupuesto la documentación que lo justifique.
 
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 25 DE JULIO DE 2023*
-
 La competencia del Supremo Tribunal de Justicia, su funcionamiento en pleno o salas; la competencia y funcionamiento de los juzgados de primera instancia, menores y de paz, así como de los jurados, se regirá por lo que dispongan las leyes, de conformidad con las bases que esta Constitución establece.
 
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 25 DE JULIO DE 2023*
-
 La ley fijará los términos en que sea obligatoria la jurisprudencia que establezcan los tribunales del Poder Judicial, funcionando en pleno o en salas, sobre interpretación de leyes de su competencia, así como los requisitos para su interpretación o modificación, sin que se contravenga la jurisprudencia que establezcan los tribunales del Poder Judicial de la Federación.
-
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 25 DE JULIO DE 2023*
 
 El personal de los tribunales, juzgados y demás órganos del Poder Judicial, regirá sus relaciones de trabajo conforme a las disposiciones generales y a las reglas especiales que para cada caso señalen esta Constitución y las leyes aplicables.
 
 ###### Artículo 58.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2008*
-
 El Supremo Tribunal de Justicia del Estado se integra por treinta y cuatro magistrados propietarios y funciona en pleno y en salas, de conformidad con lo que establezca la ley reglamentaria.
 
-*REFORMADO, P.O. 19 DE ENERO DE 2008*
-
 Las sesiones del pleno serán públicas y, por excepción, reservadas, en los casos que así lo determine la ley o lo exijan la moral o el interés público.
-
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
 
 El pleno del Supremo Tribunal de Justicia determinará los magistrados que integrarán cada sala, las cuales serán colegiadas, así como la competencia de las mismas.
 
 ###### Artículo 59.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 29 DE OCTUBRE DE 2026*
-
 Para ser electo Magistrado del Supremo Tribunal de Justicia del Estado se requiere:
-
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
 
 I. Ser ciudadano mexicano por nacimiento, en pleno ejercicio de sus derechos políticos y civiles; ser nativo del Estado o, en su defecto, haber residido en la entidad durante los últimos cinco años, salvo en el caso de ausencia motivada por el desempeño de algún cargo en el servicio público, siempre y cuando no haya sido fuera del país;
 
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
-
 II. Tener cuando menos treinta y cinco años cumplidos al día de la elección;
-
-*REFORMADA, P.O. 10 DE SEPTIEMBRE DE 2019*
 
 III. Poseer el día de la elección, con antigüedad mínima de diez años, título profesional de licenciado en derecho, abogado o su equivalente, expedido por autoridad o institución legalmente facultada para ello;
 
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
-
 IV. Gozar de buena reputación y no haber sido condenado por delito que amerite pena corporal de más de un año de prisión; pero si se tratare de robo, fraude, falsificación, abuso de confianza u otro que lastime seriamente la buena fama en el concepto público, inhabilitará para el cargo, cualquiera que haya sido la pena;
-
-*REFORMADA, P.O. 29 DE OCTUBRE DE 2026*
 
 V. No haber sido Gobernador, titular de alguna de las secretarías de despacho del Ejecutivo, jefe de departamento administrativo, Fiscal General del Estado, Fiscal Ejecutivo de Investigación Criminal, titular de alguna Fiscalía Especializada, Procurador Social del Estado, Magistrado del Supremo Tribunal de Justicia o integrante del Consejo de la Judicatura, Magistrado del Tribunal de Justicia Administrativa o Magistrado del Tribunal de Arbitraje y Escalafón, Diputado local, Presidente, Síndico o Regidor de Ayuntamiento durante el año previo al día de la elección;
 
-*REFORMADA, P.O. 10 DE SEPTIEMBRE DE 2019*
-
 VI. No haber sido Secretario de Estado, Fiscal General de la República, Senador o Diputado Federal, a menos que se separe de su encargo un año antes al día en que tenga verificativo la elección; y
-
-*REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE SEPTIEMBRE DE 2019*
 
 VII. Realizar y aprobar las evaluaciones correspondientes, en los términos de esta Constitución y la ley.
 
 ###### Artículo 60.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE DICIEMBRE DE 2021*
-
 Para la elección de las y los magistrados del Supremo Tribunal de Justicia se estará a lo siguiente:
-
-*REFORMADA, P.O. 10 DE SEPTIEMBRE DE 2019*
 
 I. El Congreso del Estado emitirá convocatoria pública abierta a la sociedad en general;
 
-*REFORMADA, P.O. 14 DE DICIEMBRE DE 2021*
-
-II. El Congreso del Estado recibirá las solicitudes y los expedientes de las y los aspirantes, cubriendo los requisitos que establece la Constitución y acompañado (sic) la acreditación de la evaluación de control de confianza, realizada por la institución precisada en la convocatoria;
-
-*REFORMADA, P.O. 14 DE DICIEMBRE DE 2021*
+II. El Congreso del Estado recibirá las solicitudes y los expedientes de las y los aspirantes, cubriendo los requisitos que establece la Constitución y acompañado la acreditación de la evaluación de control de confianza, realizada por la institución precisada en la convocatoria;
 
 III. Cerrado el registro de las y los aspirantes, el Congreso del Estado remitirá al Comité de Participación Social del Sistema Anticorrupción del Estado, copia de los expedientes de las y los aspirantes, para que practique las evaluaciones curriculares y de aptitudes y elabore un informe con sus opiniones técnicas de idoneidad de cada aspirante, el cual deberá ser remitido al Congreso del Estado;
 
-*REFORMADA, P.O. 10 DE SEPTIEMBRE DE 2019*
-
 IV. El Congreso del Estado, a través de la comisión legislativa competente, realizará una entrevista pública a cada aspirante, a la cual se invitará al Comité de Participación Social para que participe en la misma;
-
-*REFORMADA, P.O. 14 DE DICIEMBRE DE 2021*
 
 V. Las y los aspirantes deberán acreditar un examen teórico práctico de conocimientos jurídicos, para lo cual el Congreso del Estado a través de la comisión legislativa competente deberá solicitar a instituciones de educación superior públicas y privadas, y/o a organismos especializados en evaluación, con el seguimiento y vigilancia de representantes de organismos privados y de la sociedad civil;
 
-*REFORMADA, P.O. 14 DE DICIEMBRE DE 2021*
-
 VI. La comisión legislativa competente debe emitir el dictamen con la lista de las y los candidatos que hayan cumplido con los requisitos y aprobado las evaluaciones a que se refieren la fracciones II y V de este artículo, acompañando la opinión técnica del Comité de Participación Social;
 
-*REFORMADA, P.O. 14 DE DICIEMBRE DE 2021*
-
-VII. El Congreso del Estado, en votación por cédula, y con el voto de cuando menos las dos terceras partes de las y los diputados integrantes; elegirá dentro de un término improrrogable de treinta días una vez que sea entregado el dictamen por parte de la comisión legislativa competente, al Magistrado que debe cubrir la vacante, en caso de declararse desierta la convocatoria, se procederá a emitir una nueva convocatoria, pudiendo participar aquellas y aquellos aspirantes registrados dentro de la convocatoria previa.
+VII. El Congreso del Estado, en votación por cédula, y con el voto de cuando menos las dos terceras partes de las y los diputados integrantes, elegirá dentro de un término improrrogable de treinta días una vez que sea entregado el dictamen por parte de la comisión legislativa competente, al Magistrado que debe cubrir la vacante, en caso de declararse desierta la convocatoria, se procederá a emitir una nueva convocatoria, pudiendo participar aquellas y aquellos aspirantes registrados dentro de la convocatoria previa.
 
 Se declarará desierta la convocatoria cuando:
 
@@ -2252,33 +1523,19 @@ a) No se elija a la Magistrada o Magistrado dentro del plazo señalado en la fra
 
 b) Después de tres votaciones ninguna candidata o candidato alcancen la mayoría requerida, debiendo mediar al menos cinco días naturales entre cada votación, pero siempre dentro del plazo anterior.
 
-*REFORMADA, P.O. 14 DE DICIEMBRE DE 2021*
-
-VIII. El Congreso del Estado elige con libertad soberana a las magistradas y magistrados, en igualdad de circunstancias, preferentemente entre aquellas personas que hayan prestado sus servicios con eficiencia y probidad en la administración de justicia o que lo merezca (sic) por su honorabilidad, competencia y antecedentes en otras ramas de la profesión jurídica;
-
-*REFORMADA, P.O. 14 DE DICIEMBRE DE 2021*
+VIII. El Congreso del Estado elige con libertad soberana a las magistradas y magistrados, en igualdad de circunstancias, preferentemente entre aquellas personas que hayan prestado sus servicios con eficiencia y probidad en la administración de justicia o que lo merezca por su honorabilidad, competencia y antecedentes en otras ramas de la profesión jurídica;
 
 IX. Las y los diputados emitirán su voto libre y secreto, en cualquier sentido de los que prevea la ley, sin que su voto esté condicionado por lo señalado en el párrafo anterior; y
-
-*REFORMADA, P.O. 14 DE DICIEMBRE DE 2021*
 
 X. En la designación de magistradas y magistrados será obligatorio observar el principio de alternancia para la paridad de género.
 
 ###### Artículo 61.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE DICIEMBRE DE 2021*
-
 Las y los magistrados del Supremo Tribunal de Justicia durarán en el ejercicio de su encargo doce años improrrogables, contados a partir de la fecha en que rindan protesta de ley.
-
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2021*
 
 Las y los magistrados solo podrán ser removidos de sus cargos en los términos que establezcan esta Constitución y las leyes en materia de responsabilidad de los servidores públicos.
 
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2021*
-
 Las y los magistrados del Supremo Tribunal de Justicia se retirarán de sus cargos en forma forzosa o voluntaria.
-
-*REFORMADO [N. DE E. CON SUS FRACCIONES], P.O. 10 DE SEPTIEMBRE DE 2019*
 
 Son causas de retiro forzoso:
 
@@ -2290,15 +1547,11 @@ III. La incapacidad total permanente declarada por autoridad judicial o administ
 
 IV. No aprobar las evaluaciones de control de confianza.
 
-Las evaluaciones de control de confianza, serán aplicables cada cuatro años a magistrados, mismas que se integrarán a su expediente laboral el cual será de carácter reservado.
+Las evaluaciones de control de confianza serán aplicables cada cuatro años a magistrados, mismas que se integrarán a su expediente laboral el cual será de carácter reservado.
 
 ###### Artículo 62.
 
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
-
 Al Supremo Tribunal de Justicia le corresponden las siguientes atribuciones:
-
-*REFORMADA, P.O. 19 DE FEBRERO DE 2022*
 
 I. Conocer de todas las controversias jurisdiccionales del orden penal, civil, laboral, de lo familiar y mercantil, de conformidad con lo que establezcan las leyes estatales y federales;
 
@@ -2314,23 +1567,17 @@ VI. Manejar libremente la administración de su presupuesto;
 
 VII. Expedir acuerdos generales a fin de lograr una adecuada distribución entre las salas de los asuntos que competa conocer al propio Tribunal;
 
-VIII. Determinar, en pleno, la competencia de las salas que lo integran;
+VIII Determinar, en pleno, la competencia de las Salas que lo integran;
 
 IX. Resolver los conflictos administrativos y los que se susciten con motivo de las relaciones de trabajo en el ámbito de su competencia;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 6 DE JULIO DE 2021*
-
 X. En Pleno, acordar lo necesario para la implementación de juicios en línea;
-
-*REFORMADA, P.O. 6 DE JULIO DE 2021*
 
 XI. Elegir, de entre sus miembros, al presidente del Supremo Tribunal de Justicia; y
 
 XII. Las demás que determinen esta Constitución y las leyes.
 
 ###### Artículo 63.
-
-*REFORMADO, P.O. 10 DE SEPTIEMBRE DE 2019*
 
 Los jueces de primera instancia, menores y de paz, serán elegidos por el Consejo de la Judicatura, con base en los criterios, requisitos y procedimientos que establezca esta Constitución y la Ley Orgánica del Poder Judicial; el periodo de ejercicio judicial de un juez será de cuatro años, al vencimiento del cual podrá ser reelecto. Los jueces de primera instancia a fin de ser reelectos, deberán acreditar previamente la aprobación de las evaluaciones de control de confianza.
 
@@ -2342,55 +1589,31 @@ En la designación de jueces de primera instancia, será obligatorio observar el
 
 ###### Artículo 64.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 6 DE JULIO DE 2021*
-
 La administración, vigilancia y disciplina del Poder Judicial, con excepción del Supremo Tribunal de Justicia, estarán a cargo del Consejo de la Judicatura en los términos que establezcan las leyes, con base en esta Constitución.
-
-*REFORMADO, P.O. 10 DE SEPTIEMBRE DE 2019*
 
 El Consejo de la Judicatura estará integrado con cinco miembros, de los cuales uno será el Presidente del Supremo Tribunal de Justicia, quien lo presidirá, uno se elegirá de jueces de primera instancia que tengan más de tres años en el cargo y los otros tres serán de origen ciudadano que no hubieren desempeñado un cargo dentro de la carrera judicial durante los cuatro años anteriores. La elección será por cuando menos las dos terceras partes de los diputados presentes del Congreso del Estado, a propuesta de los grupos parlamentarios, previa convocatoria a la sociedad.
 
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
-
 Los consejeros deberán distinguirse por su capacidad, honestidad, honorabilidad en el ejercicio de las actividades jurídicas y reunir los requisitos exigidos para poder ser Magistrado del Supremo Tribunal de Justicia de la entidad.
-
-*REFORMADO, P.O. 13 DE ENERO DE 2007*
 
 Salvo el Presidente del Consejo, los demás consejeros durarán en su encargo cuatro años, serán substituidos de manera escalonada y no podrán ser nombrados para un nuevo período.
 
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
-
 Los consejeros ejercerán sus funciones con independencia e imparcialidad, y sólo podrán ser removidos de su cargo en los términos establecidos por esta Constitución y las leyes secundarias, en materia de responsabilidad de los servidores públicos.
 
-*REFORMADO, P.O. 13 DE ENERO DE 2007*
-
-El Consejo de la Judicatura deberá funcionar en pleno o en comisiones, sus resoluciones serán definitivas; las de las comisiones se someterán al Pleno, si éste tuviere observaciones las regresará a la comisión para que elabore una nueva resolución que deberá aprobarse por unanimidad para ser presentada al Pleno, en caso de no haber observaciones o resueltas éstas, se procederá a su ejecución. La comisión respectiva elaborará y presentará la integración de las listas de candidatos que para la elección de magistrados prevé esta Constitución. Así mismo, resolverá sobre la designación y remoción de los jueces de primera instancia, menores y de paz; y desarrollará el sistema de insaculación que prevea la Ley Orgánica del Poder Judicial para la elección de los jurados populares, que se enviarán al Pleno, que podrá hacer observaciones en los términos anteriores.
-
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
+El Consejo de la Judicatura deberá funcionar en pleno o en comisiones, sus resoluciones serán definitivas; las de las comisiones se someterán al pleno, si este tuviere observaciones las regresará a la comisión para que elabore una nueva resolución que deberá aprobarse por unanimidad para ser presentada al pleno, en caso de no haber observaciones o resueltas éstas, se procederá a su ejecución. La comisión respectiva elaborará y presentará la integración de las listas de candidatos que para la elección de magistrados prevé esta Constitución. Así mismo, resolverá sobre la designación y remoción de los jueces de primera instancia, menores y de paz; y desarrollará el sistema de insaculación que prevea la Ley Orgánica del Poder Judicial para la elección de los jurados populares, que se enviarán al pleno, que podrá hacer observaciones en los términos anteriores.
 
 En la designación de los jueces se preferirá, en igualdad de circunstancias, a aquellas personas que hayan prestado sus servicios en el Poder Judicial del Estado.
 
-*REFORMADO, P.O. 10 DE SEPTIEMBRE DE 2019*
-
 La ley establecerá las bases para la formación y actualización de los servidores públicos del Poder Judicial, así como la carrera judicial, la cual se regirá por los principios de independencia judicial, honestidad, diligencia, imparcialidad, honradez, veracidad, excelencia profesional, eficiencia, eficacia, honorabilidad, objetividad, legalidad, rectitud, lealtad, celeridad, probidad y competencia.
-
-*REFORMADO, P.O. 13 DE ENERO DE 2007*
 
 El Consejo de la Judicatura estará facultado para determinar el número y competencia de los juzgados de primera instancia, menores y de paz, así como para expedir los acuerdos necesarios para el ejercicio adecuado de sus funciones, de conformidad con lo que establezca la ley.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 6 DE JULIO DE 2021*
-
 En Pleno, acordar lo necesario para la implementación de juicios en línea.
-
-*REFORMADO [N. DE E. REUBICADO], P.O. 6 DE JULIO DE 2021*
 
 Las decisiones del Consejo de la Judicatura serán definitivas e inatacables.
 
-#### Capítulo III · Del Tribunal de Justicia Administrativa
+#### CAPÍTULO III · DEL TRIBUNAL DE JUSTICIA ADMINISTRATIVA
 
 ###### Artículo 65.
-
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
 
 El Tribunal de Justicia Administrativa, es un organismo público autónomo, tendrá a su cargo dirimir las controversias de carácter administrativo que se susciten entre la administración pública local, municipal y de los organismos descentralizados de aquéllas con los particulares. Igualmente las que surjan entre dos o más entidades públicas de las citadas en el presente artículo.
 
@@ -2402,17 +1625,11 @@ Los procedimientos para la aplicación de las sanciones mencionadas anteriorment
 
 En el cumplimiento de sus atribuciones, a los órganos responsables de la investigación y sanción de responsabilidades administrativas y hechos de corrupción no les serán oponibles las disposiciones dirigidas a proteger la secrecía de la información en materia fiscal, bursátil, fiduciaria o la relacionada con operaciones de depósito, administración, ahorro e inversión de recursos monetarios. La ley establecerá los procedimientos para que les sea entregada dicha información.
 
-*REFORMADO [N. DE E. ADICIONADO, P.O. 10 DE SEPTIEMBRE DE 2019*
-
 El Tribunal de Justicia Administrativa contará con un sistema de evaluación de control de confianza el cual se regirá conforme a los lineamientos que establezca la ley.
-
-*REFORMADO [N. DE E. ADICIONADO, P.O. 10 DE SEPTIEMBRE DE 2019*
 
 Las evaluaciones de control de confianza serán aplicables cada cuatro años a los magistrados y serán realizadas por el órgano de evaluación de conformidad en lo establecido en su ley orgánica.
 
 ###### Artículo 66.
-
-*REFORMADO, P.O. 10 DE SEPTIEMBRE DE 2019*
 
 Los magistrados del Tribunal de Justicia Administrativa durarán en su encargo doce años improrrogables, contados a partir de la fecha en que rindan protesta de ley.
 
@@ -2440,223 +1657,133 @@ En la designación de magistrados es obligatorio observar el principio de altern
 
 ###### Artículo 67.
 
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
-
 El Tribunal de Justicia Administrativa del Estado de Jalisco se integrará por una Sala Superior conformada por tres magistrados; así como de salas unitarias, que tendrán la competencia que establezca la Ley.
 
 Para la elección del Magistrado que presidirá la Sala Superior del Tribunal de Justicia Administrativa, los integrantes de la misma realizarán una votación por cédula, secreta y en escrutinio público, en la primera sesión de cada año. El Magistrado que haya obtenido mayoría de votos, durará un año en su encargo y podrá ser reelecto por no más de dos periodos consecutivos.
 
 La Sala Superior del Tribunal de Justicia Administrativa elaborará el proyecto de presupuesto del Tribunal a propuesta de la Junta de Administración, en los términos establecidos en la Ley, que será remitido al titular del Poder Ejecutivo para su inclusión en la iniciativa de Presupuesto de Egresos del Estado. Una vez aprobado, será ejercido con plena autonomía de conformidad con la ley.
 
-#### Capítulo IV · Del Tribunal Electoral del Estado
+#### CAPÍTULO IV · Del Tribunal Electoral del Estado
 
 ###### Artículo 68.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE JULIO DE 2014*
-
 El Tribunal Electoral es un organismo público autónomo, con personalidad jurídica y patrimonio propios, con autonomía técnica y de gestión en su funcionamiento e independiente en sus decisiones, y que se rige bajo los principios de certeza, imparcialidad, objetividad, legalidad y probidad. Tendrá a su cargo la función jurisdiccional local en materia electoral y de participación ciudadana.
-
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
 
 En materia electoral la interposición de los recursos no producirá en ningún caso efectos suspensivos del acto o resolución impugnado.
 
 ###### Artículo 69.
 
-*REFORMADO, P.O. 8 DE JULIO DE 2014*
-
 Los magistrados electorales serán electos por la Cámara de Senadores en los términos dispuestos en el ordinal 5° del inciso c) de la fracción IV del artículo 116 de la Constitución federal, y por lo establecido en la ley general en la materia.
-
-*REFORMADO, P.O. 17 DE JULIO DE 2026*
 
 Los magistrados electorales durarán en el cargo siete años; se renovarán de forma escalonada y no podrán ser reelectos. Percibirán una remuneración igual a la prevista para los magistrados del Poder Judicial del Estado, misma que no podrá exceder el límite establecido en el artículo 127 de la Constitución Política de los Estados Unidos Mexicanos.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 17 DE JULIO DE 2026*
-
 No podrán adquirir o contratar con recursos públicos seguros de gastos médicos, de vida o de pensiones privadas, seguros de separación individualizados, cajas de ahorro especiales, regímenes especiales de retiro u otras prestaciones que no estén previstas por la ley, decreto, disposición general, contrato colectivo o condiciones generales de trabajo.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 17 DE JULIO DE 2026*
 
 Las normas relativas a los requisitos que deberán cumplir los designados, la forma para cubrir las vacantes, remoción, el régimen de responsabilidades, impedimentos y excusas serán los establecidos en la ley general en la materia.
 
-Sin perjuicio de lo dispuesto en el párrafo anterior, la legislación local establecerá las demás normas aplicables.
+S in perjuicio de lo dispuesto en el párrafo anterior, la legislación local establecerá las demás normas aplicables.
 
 A la iniciativa de Presupuesto de Egresos del Estado de Jalisco, se deberá adjuntar el proyecto de presupuesto elaborado por el Tribunal Electoral del Estado.
 
 ###### Artículo 70.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE JUNIO DE 2016*
-
 El Tribunal Electoral resolverá en forma definitiva, en los términos de esta Constitución y según lo disponga la ley:
-
-*REFORMADA, P.O. 19 DE DICIEMBRE DE 2000*
 
 I. Las impugnaciones de las elecciones locales de presidentes, regidores y síndicos de los ayuntamientos, diputados por ambos principios, y Gobernador del Estado;
 
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
-
 II. Las impugnaciones que se presenten durante el proceso electoral en contra de los actos o resoluciones de la autoridad electoral, distintas a las señaladas en la fracción anterior;
-
-*REFORMADA, P.O. 16 DE JUNIO DE 2016*
 
 III. Las impugnaciones que se presenten durante el desarrollo de los procesos relativos a los mecanismos de participación social contemplados en esta Constitución y en la ley de la materia.
 
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
-
 IV. Las impugnaciones de actos y resoluciones que violen los derechos político-electorales de los ciudadanos a votar, a ser votado y a la afiliación libre y pacífica para tomar parte en los asuntos políticos del Estado;
-
-*REFORMADA, P.O. 16 DE JUNIO DE 2016*
 
 V. Los recursos que se presenten contra actos o resoluciones de la autoridad electoral, relativos a los mecanismos de participación social contemplados en esta Constitución y en la ley de la materia.
 
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
-
 VI. La determinación e imposición de sanciones en la materia;
-
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
 
 VII. Los conflictos o diferencias laborales entre el Tribunal y sus trabajadores;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 2 DE JUNIO DE 2017*
-
 VIII. Los conflictos o diferencias laborales entre el Instituto Electoral y sus trabajadores;
 
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
-
 IX. Las demás que señale la ley.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 5 DE JULIO DE 2008*
 
 El Tribunal Electoral del Estado hará uso de los medios de apremio necesarios para hacer cumplir de manera expedita sus sentencias y resoluciones, en los términos que fije la ley.
 
 ###### Artículo 71.
 
-*REFORMADO, P.O. 3 DE SEPTIEMBRE DE 2019*
-
 El Tribunal Electoral se integrará por tres magistrados, de entre los cuales será electo, por ellos mismos, su Presidente.
 
 Las sesiones de resolución serán públicas.
 
-#### Capítulo V · Del Tribunal de Arbitraje y Escalafón
+#### CAPÍTULO V · DEL TRIBUNAL DE ARBITRAJE Y ESCALAFÓN
 
 ###### Artículo 72.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE JULIO DE 2017*
-
 Corresponde al Tribunal de Arbitraje y Escalafón conocer de las controversias que se susciten entre el Estado, los municipios, los organismos descentralizados y empresas de participación mayoritaria de ambos, con sus servidores, con motivo de las relaciones de trabajo y se regirán por la Ley para los Servidores Públicos del Estado de Jalisco y sus Municipios, por todas las demás leyes y reglamentos de la materia, con excepción de las controversias relativas a las relaciones de trabajo de los servidores públicos integrantes del Poder Judicial del Estado, del Tribunal Electoral, del Tribunal de Justicia Administrativa y del Instituto Electoral del Estado.
-
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
 
 La Ley para los Servidores Públicos del Estado de Jalisco y sus Municipios, establecerá las normas para su organización y funcionamiento, así como los requisitos que deban tener los servidores públicos que presten sus servicios en dicho Tribunal.
 
-### Título SEPTIMO · Título SEPTIMO
+### TÍTULO SÉPTIMO
 
-#### Capítulo I · Del gobierno municipal
+#### CAPÍTULO I · DEL GOBIERNO MUNICIPAL
 
 ###### Artículo 73.
 
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
-
 El municipio libre es base de la división territorial y de la organización política y administrativa del Estado de Jalisco, investido de personalidad jurídica y patrimonio propios, con las facultades y limitaciones establecidas en la Constitución Política de los Estados Unidos Mexicanos y los siguientes fundamentos:
-
-*REFORMADA, P.O. 19 DE DICIEMBRE DE 2000*
 
 I. Cada municipio será gobernado por un Ayuntamiento de elección popular directa, que residirá en la cabecera municipal. La competencia que esta Constitución otorga al gobierno municipal se ejercerá por el Ayuntamiento de manera exclusiva y no habrá autoridad intermedia entre éste y el gobierno del Estado.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 17 DE JULIO DE 2026*
+ll. Los ayuntamientos se integrarán por un Presidente o Presidenta Municipal, una sindicatura y hasta quince regidurías, electos popularmente, según los principios de mayoría relativa y representación proporcional, en el número, las bases y los términos que señale la ley de la materia. Las regidurías electas por cualquiera de dichos principios, tendrán los mismos derechos y obligaciones;
 
-II. Los ayuntamientos se integrarán por un Presidente o Presidenta Municipal, una sindicatura y hasta quince regidurías, electos popularmente, según los principios de mayoría relativa y representación proporcional, en el número, las bases y los términos que señale la ley de la materia. Las regidurías electas por cualquiera de dichos principios, tendrán los mismos derechos y obligaciones;
-
-*REFORMADO, P.O. 17 DE JULIO DE 2026*
-
-Es obligación de los partidos políticos candidatas y candidatos independientes, que en las listas de candidaturas a la presidencia, regidurías y sindicatura municipales sea (sic) respetado los principios de paridad de género vertical y horizontal, perspectiva de género e igualdad sustantiva, en el que las fórmulas de candidatos se alternarán por género y cada candidato propietario a presidenta o presidente, regidora o regidor, o síndica o sindico tenga un suplente del mismo género. Es obligación que por lo menos una candidata o candidato de los registrados en las planillas para munícipes tenga entre dieciocho y treinta y cinco años de edad.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 17 DE JULIO DE 2026*
+Es obligación de los partidos políticos candidatas y candidatos independientes, que en las listas de candidaturas a la presidencia, regidurías y sindicatura municipales sea respetado los principios de paridad de género vertical y horizontal, perspectiva de género e igualdad sustantiva, en el que las fórmulas de candidatos se alternarán por género y cada candidato propietario a presidenta o presidente, regidora o regidor, o síndica o sindico tenga un suplente del mismo género. Es obligación que por lo menos una candidata o candidato de los registrados en las planillas para munícipes tenga entre dieciocho y treinta y cinco años de edad.
 
 En la legislación secundaria se impulsará la representación político-electoral de las personas pertenecientes a grupos en situación de vulnerabilidad, bajo principios de equidad y no discriminación.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 2 DE JUNIO DE 2017*
-
 Es obligación que el cincuenta por ciento de las candidaturas a presidentes municipales que postulen los partidos políticos y coaliciones en el estado deberá ser de un mismo género.
-
-*REFORMADO, P.O. 1 DE JULIO DE 2020*
 
 Para garantizar el derecho de los pueblos y comunidades indígenas, la ley determinará lo conducente a efecto de que en las planillas de candidaturas a munícipes participe la ciudadanía integrante de esas poblaciones;
 
-*REFORMADA, P.O. 1 DE JULIO DE 2020*
+lll. Las personas electas para ocupar presidencia, regidurías y sindicatura durarán en su encargo tres años. Iniciarán el ejercicio de sus funciones a partir del 1o de octubre del año de la elección y se renovarán en su totalidad al final de cada periodo. Los ayuntamientos conocerán de las solicitudes de licencias que soliciten sus integrantes y decidirán lo procedente;
 
-III. Las personas electas para ocupar presidencia, regidurías y sindicatura durarán en su encargo tres años. Iniciarán el ejercicio de sus funciones a partir del 1o de octubre del año de la elección y se renovarán en su totalidad al final de cada periodo. Los ayuntamientos conocerán de las solicitudes de licencias que soliciten sus integrantes y decidirán lo procedente;
-
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 1 DE JULIO DE 2020*
-
-IV. Las personas electas para ocupar la presidencia, regidurías y sindicatura de los ayuntamientos, electos popularmente por elección directa en los términos de las leyes respectivas, podrán ser postulados, por única vez, al mismo cargo para el período Inmediato siguiente. La postulación para ser reelecto solo podrá ser realizada por el mismo partido o por cualquiera de los partidos integrantes de la coalición que los hubiere postulado originariamente, salvo que hayan renunciado o perdido su militancia antes de la mitad de su mandato; la ley electoral establecerá las normas aplicables. En el caso de los munícipes que sean electos como independientes, podrán postularse para la reelección solamente con su misma calidad y no podrán ser postulados por un partido político, a menos que demuestren su militancia a ese partido político antes de la mitad de su mandato.
+lV. Las personas electas para ocupar la presidencia, regidurías y sindicatura de los ayuntamientos, electos popularmente por elección directa en los términos de las leyes respectivas, podrán ser postulados, por única vez, al mismo cargo para el período Inmediato siguiente. La postulación para ser reelecto solo podrá ser realizada por el mismo partido o por cualquiera de los partidos integrantes de la coalición que los hubiere postulado originariamente, salvo que hayan renunciado o perdido su militancia antes de la mitad de su mandato; la ley electoral establecerá las normas aplicables. En el caso de los munícipes que sean electos como independientes, podrán postularse para la reelección solamente con su misma calidad y no podrán ser postulados por un partido político, a menos que demuestren su militancia a ese partido político antes de la mitad de su mandato.
 
 Las personas que por elección indirecta o por nombramiento o designación de alguna autoridad desempeñen las funciones propias de esos cargos, cualquiera que sea la designación que se les dé, podrán ser electos para el período inmediato.
 
-*REFORMADO, P.O. 1 DE JULIO DE 2020*
-
 Tratándose de la Presidenta o del Presidente Municipal, Síndica o Sindico que pretendan ser postulados para un segundo periodo deberán separarse del cargo al menos con noventa días de anticipación al día de la jornada electoral.
 
-V. (DEROGADA, P.O. 8 DE JULIO DE 2014)
+V. Derogada
 
 ###### Artículo 74.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 29 DE OCTUBRE DE 2026*
-
 Para ser Presidenta o Presidente Municipal, regidora o regidor, sindica o sindico se requiere:
-
-*REFORMADA, P.O. 1 DE JULIO DE 2020*
 
 I. Tener ciudadanía mexicana, en pleno ejercicio de sus derechos;
 
-*REFORMADA, P.O. 1 DE JULIO DE 2020*
-
-II. Ser persona nacida en el municipio o área metropolitana correspondiente o avecindada de los mismos cuando menos los dos años anteriores al día de la elección;
-
-*REFORMADA, P.O. 27 DE JULIO DE 2023*
+ll. Ser persona nacida en el municipio o área metropolitana correspondiente o avecindada de los mismos cuando menos los dos años anteriores al día de la elección;
 
 III. No tener sentencia condenatoria que haya causado estado, por el delito de violencia política contra las mujeres por razón de género, abuso sexual infantil, violación, feminicidio o violencia familiar, así como, no ser deudor alimentario declarado judicialmente moroso o, en caso de serlo, demostrar que ha pagado en su totalidad los adeudos alimenticios;
 
-*REFORMADA, P.O. 29 DE OCTUBRE DE 2026*
-
 IV. No ser Magistrada o Magistrado del Tribunal Electoral del Estado, consejera o consejero electoral del Instituto Electoral y de Participación Ciudadana del Estado, titular de la Procuraduría Social, Presidente o Presidenta de la Comisión Estatal de Derechos Humanos, Fiscal General, titular de alguna Fiscalía Especializada, a menos que se separe de sus funciones dos años antes de la elección;
-
-*REFORMADA, P.O. 27 DE OCTUBRE DE 2022*
 
 V. No tener Consejería Ciudadana de la Comisión Estatal de Derechos Humanos, a menos que se separe de sus funciones noventa días antes de la elección;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 27 DE OCTUBRE DE 2022*
-
 VI. No estar en servicio activo en el Ejército Nacional ni tener mando en la policía o en cuerpo de seguridad pública en el municipio en que se pretenda su elección, cuando menos noventa días antes de ella;
-
-*REFORMADA, P.O. 16 DE OCTUBRE DE 2025*
 
 VII. No ser titular de la Secretaría General de Gobierno o quien haga sus veces, Secretaria o Secretario del Despacho del Poder Ejecutivo, Magistrada o Magistrado del Supremo Tribunal de Justicia, del Tribunal de Justicia Administrativa, del Tribunal de Arbitraje y Escalafón o miembro del Consejo de la Judicatura, a menos que se separe de sus funciones noventa días antes de la elección;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 27 DE OCTUBRE DE 2022*
-
 VIII. No ser Juez o Jueza, Secretario o Secretaria de Juzgado o titular de alguna dependencia de recaudación fiscal de la Federación o del Estado en el municipio en que pretenda su elección, a menos que se separe de su cargo en los términos que previene la fracción anterior; y
-
-*REFORMADA [N. DE E. ADICIONADA], P.O. 27 DE OCTUBRE DE 2022*
 
 IX. No ser servidor público del municipio de que se trate, a no ser que se separe temporal o definitivamente del cargo noventa días antes de la elección. Si se trata de la funcionaria o funcionario encargado de las finanzas municipales, es preciso que haya rendido sus cuentas al Congreso del Estado por conducto de la Auditoría Superior del Estado de Jalisco.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 27 DE OCTUBRE DE 2022*
-
-Las y los servidores públicos que hubiesen solicitado licencia para contender para (sic) munícipe, podrán regresar a su cargo un día después del día de la elección.
+Las y los servidores públicos que hubiesen solicitado licencia para contender para munícipe, podrán regresar a su cargo un día después del día de la elección.
 
 ###### Artículo 75.
-
-*REFORMADO, P.O. 1 DE JULIO DE 2020*
 
 Sólo tendrán derecho a participar en el procedimiento de asignación de regidoras o regidores de representación proporcional los partidos políticos, coaliciones o planillas de candidatos independientes que no hubieren obtenido la mayoría, y obtengan cuando menos el tres punto cinco por ciento de la votación total emitida. La ley establecerá los procedimientos y requisitos para realizar la asignación a que se refiere este artículo.
 
 ###### Artículo 76.
 
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
-
 El Congreso del Estado, por acuerdo de las dos terceras partes de sus integrantes, podrá declarar que los ayuntamientos se han desintegrado y suspender o revocar el mandato a alguno de sus miembros por cualesquiera de las causas graves que las leyes prevengan, previo el derecho de audiencia y defensa correspondiente.
-
-*REFORMADO, P.O. 1 DE JULIO DE 2020*
 
 Cuando la desintegración de un ayuntamiento ocurra durante el primer año de ejercicio, el Instituto Electoral y de Participación Ciudadana del Estado de Jalisco, en un término que no excederá de dos meses, convocará a elecciones extraordinarias para elegir presidencia, regidurías y sindicaturas que habrán de concluir el período y el congreso del Estado elegirá un concejo Municipal que estará en funciones en tanto ocupen el cargo quienes sean electos popularmente. De igual forma se procederá en caso de nulidad de elecciones.
 
@@ -2664,11 +1791,9 @@ Si no procediere que se celebren nuevas elecciones, el Congreso designará entre
 
 Los concejos municipales y sus integrantes tendrán las mismas facultades y obligaciones que esta Constitución y las leyes establecen para los ayuntamientos.
 
-#### Capítulo II · De las facultades y obligaciones de los ayuntamientos
+#### CAPÍTULO II · DE LAS FACULTADES Y OBLIGACIONES DE LOS AYUNTAMIENTOS
 
 ###### Artículo 77.
-
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2000*
 
 Los ayuntamientos tendrán facultades para aprobar, de acuerdo con las leyes en materia municipal que expida el Congreso del Estado:
 
@@ -2682,7 +1807,7 @@ b) Regular las materias, procedimientos, funciones y servicios públicos de su c
 
 c) Asegurar la participación ciudadana y vecinal;
 
-III. Los reglamentos y disposiciones administrativas que fueren necesarios para cumplir los fines señalados en el párrafo tercero del artículo 27 de la Constitución Política de los Estados Unidos Mexicanos;
+III. Los reglamentos y disposiciones administrativas que fueren necesarios para cumplir los fines señalados en el párrafo tercero del artículo 27 de la Constitución Política de los Estados Unidos Mexicanos; y
 
 IV. Los reglamentos que normen la creación y supresión de los empleos públicos municipales y las condiciones y relaciones de trabajo entre el municipio y sus servidores públicos.
 
@@ -2694,65 +1819,39 @@ II. Los casos en que se requiera el acuerdo de las dos terceras partes de los mi
 
 III. Las normas de aplicación general para celebrar los convenios a que se refieren tanto las fracciones III y IV del artículo 115, como el segundo párrafo de la fracción VII del artículo 116, de la Constitución Política de los Estados Unidos Mexicanos;
 
-IV. El procedimiento y condiciones para que el gobierno estatal asuma una función o servicio municipal cuando, al no existir el convenio correspondiente, la legislatura estatal considere que el municipio de que se trate esté imposibilitado para ejercerlos o prestarlos; en este caso, será necesaria solicitud previa del ayuntamiento respectivo, aprobada por cuando menos las dos terceras partes de sus integrantes; y
+IV. El procedimiento y condiciones para que el gobierno estatal asuma una función o servicio municipal, cuando al no existir el convenio correspondiente, la legislatura estatal considere que el municipio de que se trate esté imposibilitado para ejercerlos o prestarlos; en este caso, será necesaria solicitud previa del ayuntamiento respectivo, aprobada por cuando menos las dos terceras partes de sus integrantes; y
 
-V. Las normas que establezcan los procedimientos mediante los cuales se resolverán los conflictos que se presenten entre los municipios y el gobierno del estado, o entre aquéllos, con motivo de los actos derivados de los incisos III y IV anteriores.
+V. Las normas que establezcan los procedimientos mediante las cuales se resolverán los conflictos que se presenten entre los municipios y el gobierno del estado, o entre aquellos, con motivo de los actos derivados de los incisos II y IV anteriores.
 
 ###### Artículo 78.
 
-*REFORMADO, P.O. 16 DE JUNIO DE 2016*
-
-Los reglamentos y demás disposiciones de carácter general que expida el Ayuntamiento, con excepción de los que tengan carácter contributivo, podrán ser sometidos a referéndum, en los términos que establezca la ley de la materia.
+Los reglamentos y demás disposiciones de carácter general que expida el Ayuntamiento, con excepción de los que tengan carácter contributivo, podrán ser sometidos a referéndum, en los términos que establezca la ley de la material.
 
 ###### Artículo 79.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE DICIEMBRE DE 2000*
-
 Los municipios, a través de sus ayuntamientos, tendrán a su cargo las siguientes funciones y servicios públicos:
-
-*REFORMADA, P.O. 19 DE DICIEMBRE DE 2000*
 
 I. Agua potable, drenaje, alcantarillado, tratamiento y disposición de sus aguas residuales;
 
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
-
 II. Alumbrado público;
-
-*REFORMADA, P.O. 19 DE DICIEMBRE DE 2000*
 
 III. Aseo público, recolección, traslado, tratamiento y disposición final de los residuos de su competencia;
 
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
-
 IV. Mercados y centrales de abastos;
-
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
 
 V. Estacionamientos;
 
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
-
 VI. Cementerios;
-
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
 
 VII. Rastro;
 
-*REFORMADA, P.O. 19 DE DICIEMBRE DE 2000*
-
 VIII. Calles, parques y jardines, y su equipamiento;
 
-*REFORMADA, P.O. 19 DE DICIEMBRE DE 2000*
-
 IX. Seguridad pública, policía preventiva municipal y tránsito; y
-
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
 
 X. Los demás que deban prestarse, según las condiciones territoriales y socioeconómicas de los municipios y lo permita su capacidad administrativa y financiera.
 
 ###### Artículo 80.
-
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
 
 Los municipios a través de sus ayuntamientos, en los términos de las leyes federales y estatales relativas, estarán facultados para:
 
@@ -2760,51 +1859,35 @@ I. Formular, aprobar y administrar la zonificación y planes de desarrollo urban
 
 II. Participar en la creación y administración de sus reservas territoriales;
 
-*REFORMADA, P.O. 19 DE DICIEMBRE DE 2000*
-
 III. Autorizar, controlar y vigilar la utilización del suelo en sus jurisdicciones territoriales;
 
 IV. Otorgar licencias o permisos para urbanizaciones, construcciones y condominios;
 
 V. Intervenir en la regularización de la tenencia de la tierra urbana;
 
-VI. Participar en la creación y administración de zonas de reserva ecológica, y
+VI. Participar en la creación y administración de zonas de reserva ecológica;
 
 VII. Organizar y conducir la planeación del desarrollo del municipio y establecer los medios para la consulta ciudadana y la participación social;
 
-*ADICIONADA, P.O. 19 DE DICIEMBRE DE 2000*
-
-VIII. Intervenir en la formulación y aplicación de programas de transporte público de pasajeros cuando afecten su ámbito territorial; y
-
-*REFORMADA, P.O. 26 DE NOVIEMBRE DE 2016*
+VIII. Intervenir en la formulación y aplicación de programas de transporte público de pasajeros cuando afecten su ámbito territorial;
 
 IX. Celebrar convenios para la administración y custodia de zonas federales;
 
-*REFORMADA, P.O. 26 DE NOVIEMBRE DE 2016*
-
 X. Celebrar convenios de coordinación, establecer mecanismos de colaboración y crear figuras de asociación con otros ayuntamientos cuando estos pertenezcan a una misma área metropolitana; y
-
-*ADICIONADA, P.O. 26 DE NOVIEMBRE DE 2016*
 
 XI. Celebrar convenios de coordinación con la Federación, Estados y Municipios, en materia de combate a la corrupción.
 
 ###### Artículo 81.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2000*
-
-Cuando a juicio del ayuntamiento respectivo sea necesario, podrá solicitar la celebración (sic) convenios con el Estado para que éste, de manera directa o a través del organismo correspondiente, se haga cargo en forma temporal de la ejecución y operación de obras y prestación de servicios públicos, o para que se presten o ejerzan coordinadamente por el Estado y el propio municipio.
+Cuando a juicio del ayuntamiento respectivo sea necesario, podrá solicitar la celebración de convenios con el Estado para que éste de manera directa o a través del organismo correspondiente, se haga cargo en forma temporal de la ejecución y operación de obras y prestación de servicios públicos, o para que se presten o ejerzan coordinadamente por el Estado y el propio municipio.
 
 Los Municipios, previo acuerdo entre los ayuntamientos, podrán coordinarse y asociarse para la más eficaz prestación de los servicios públicos o el mejor ejercicio de las funciones que les correspondan. Si se trata de la asociación de municipios de dos o más Estados, deberán contar con la aprobación de las legislaturas de los Estados respectivas.
 
 El Congreso del Estado emitirá las normas de aplicación general para la celebración de estos convenios y los procedimientos mediante los cuales se resolverán los conflictos que se presenten entre el municipio y el gobierno del Estado o entre aquellos, con motivo de los convenios de coordinación.
 
-*ADICIONADO, P.O. 29 DE ABRIL DE 2004*
-
 Las comunidades indígenas dentro del ámbito municipal, podrán coordinarse y asociarse en los términos y para los efectos que prevenga la legislación en la materia.
 
 ###### Artículo 81 Bis.
-
-*REFORMADO, P.O. 12 DE MARZO DE 2019*
 
 Los municipios que integren un área metropolitana se coordinarán a través de las instancias y conforme las bases que establezca la legislación estatal en materia de coordinación metropolitana y se establezcan en los respectivos estatutos orgánicos.
 
@@ -2816,29 +1899,21 @@ II. Una instancia de carácter técnico, constituido como organismo público des
 
 III. Una instancia consultiva y de participación ciudadana, de carácter honorífico, por cada una de las áreas metropolitanas, que podrá participar en tareas de evaluación y seguimiento; y
 
-IV. Las demás instancias que establezcan la legislación aplicable, o se establezcan en los respectivos estatutos orgánicos de las instancias de coordinación metropolitana de conformidad con la normativa respectiva.
+IV. Las demás instancias que establezcan la legislación aplicable, o se establezcan en los respectivos estatutos orgánicos de las instancias de coordinación metropolitana de conformidad con la normativa respectiva
 
 ###### Artículo 82.
-
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
 
 Para la prestación de los servicios de seguridad social en beneficio de los servidores públicos municipales, los ayuntamientos podrán convenir con el Ejecutivo del Estado, a fin de que éste asuma la prestación de dichos servicios en las instituciones de seguridad social.
 
 ###### Artículo 83.
 
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
-
 Los ayuntamientos podrán otorgar concesiones a los particulares, para que participen en la ejecución de obras y prestación de servicios públicos que les correspondan, cuando así lo requieran su conservación, mejoramiento y eficaz administración.
 
 ###### Artículo 84.
 
-*REFORMADO, P.O. 16 DE JUNIO DE 2016*
-
 Los actos o disposiciones de carácter administrativo que impliquen la realización de obra pública o enajenación del patrimonio municipal, podrán ser sometidos previamente a la aprobación de la población municipal por medio del proceso de plebiscito.
 
 ###### Artículo 85.
-
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
 
 Son obligaciones de los ayuntamientos:
 
@@ -2846,33 +1921,21 @@ I. Difundir, cumplir y hacer cumplir, en su ámbito de competencia, las leyes qu
 
 II. Publicar los bandos previstos por la ley;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 26 DE NOVIEMBRE DE 2016*
-
 III. Garantizar en todo momento el combate y sanción a cualquier tipo de actos de corrupción en los términos de la legislación correspondiente; y
 
 IV. Las demás que determinen las leyes, para la mejor administración de su patrimonio y prestación de los servicios públicos que les correspondan.
 
 ###### Artículo 86.
 
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
-
 Corresponde al Presidente Municipal o a quien haga sus veces, la aplicación de las leyes, reglamentos, decretos, acuerdos y demás disposiciones normativas en el ámbito municipal, así como el ejercicio de la administración del municipio y la prestación de los servicios públicos que estén a cargo del mismo, en la forma y términos que determinen las leyes.
-
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2000*
 
 Corresponde al Ayuntamiento o al Concejo Municipal, elaborar y aprobar los reglamentos y demás disposiciones normativas de carácter general que sean competencia del municipio, así como, en los casos, forma y términos que determinen las leyes, autorizar las decisiones del Presidente y establecer las directrices de la política municipal.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2000*
-
 Corresponde la calificación de las infracciones administrativas derivadas de los bandos de policía y buen gobierno, a los servidores públicos denominados jueces municipales.
-
-*ADICIONADO, P.O. 19 DE DICIEMBRE DE 2000*
 
 Corresponde al síndico la representación jurídica del municipio, acatando en todos los casos las decisiones del Ayuntamiento.
 
 ###### Artículo 87.
-
-*REFORMADO, P.O. 1 DE MAYO DE 2008*
 
 Cuando dos o más municipios del estado formen un mismo centro de población que por su crecimiento urbano, continuidad física y relaciones socioeconómicas sea declarado por el Congreso del Estado como área metropolitana, el Ejecutivo del Estado y los ayuntamientos respectivos, en el ámbito de sus competencias, convendrán para planear y regular de manera conjunta y coordinada su desarrollo, así como para la más eficaz prestación de los servicios públicos, con apego a las leyes en la materia.
 
@@ -2880,11 +1943,9 @@ Así mismo, cuando dos o más centros urbanos ubicados en el territorio de dos o
 
 Cuando los casos citados en el presente artículo involucren a una o más entidades federativas, se estará a lo señalado en la fracción VI del artículo 115 de la Constitución General de la República.
 
-#### Capítulo III · De la hacienda y del patrimonio municipal
+#### CAPÍTULO III · DE LA HACIENDA Y DEL PATRIMONIO MUNICIPAL
 
 ###### Artículo 88.
-
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
 
 Los municipios administrarán libremente su hacienda, la cual se formará de los rendimientos de los bienes que les pertenezcan, así como de las contribuciones y otros ingresos que el Congreso establezca a su favor y, en todo caso, con:
 
@@ -2892,25 +1953,15 @@ I. Las contribuciones sobre la propiedad inmobiliaria, incluyendo tasas adiciona
 
 Los municipios podrán celebrar convenios con el Estado, para que éste se haga cargo de algunas de las funciones relacionadas con la administración de estas contribuciones;
 
-*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2016*
-
 II. Las participaciones federales y estatales, así como las aportaciones federales que correspondan a los municipios, con arreglo a las bases, montos y plazos que anualmente se determinen por el Congreso del Estado;
-
-*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2016*
 
 III. Los ingresos derivados de la prestación de servicios públicos a su cargo; y
 
-*ADICIONADA, P.O. 10 DE NOVIEMBRE DE 2016*
-
 IV. Los derivados de empréstitos u operaciones financieras y otros ingresos extraordinarios expresamente autorizadas por el Congreso del Estado, así como los ingresos de operaciones de crédito de corto plazo.
-
-(REPUBLICADO, P.O. 10 DE NOVIEMBRE DE 2016)
 
 El patrimonio municipal se compondrá con los bienes de dominio público y los bienes de dominio privado, de conformidad con lo que establezca la ley de la materia.
 
 ###### Artículo 89.
-
-*REFORMADO, P.O. 10 DE NOVIEMBRE DE 2016*
 
 El Congreso del Estado conforme a los lineamientos y principios que en materia de disciplina financiera, equilibrio, sostenibilidad financiera y responsabilidad hacendaria establezca la legislación en materia de disciplina financiera; aprobará las leyes de ingresos de los municipios, así como las obligaciones que en materia de empréstitos, obligaciones financieras y otras formas de financiamiento que pretendan ejercer con cargo a su capacidad crediticia, incluida la celebración de obligaciones con vigencia multianual, en los términos de lo dispuesto por esta Constitución y las leyes que de ella emanen. Los presupuestos de egresos serán aprobados por los ayuntamientos en términos de lo dispuesto por la legislación en materia de disciplina financiera y con base en sus ingresos disponibles, los principios de sostenibilidad financiera, responsabilidad hacendaria y en las reglas establecidas en las leyes municipales respectivas.
 
@@ -2922,187 +1973,121 @@ Los ayuntamientos, en el ámbito de su competencia, propondrán al Congreso del 
 
 Los recursos que integran la hacienda municipal serán ejercidos en forma directa por los ayuntamientos, o bien, por quien ellos autoricen conforme a la ley.
 
-### Título OCTAVO · Título OCTAVO
+### TITULO OCTAVO
 
-#### Capítulo I · De las responsabilidades de los servidores públicos
+#### CAPÍTULO I · DE LAS RESPONSABILIDADES DE LOS SERVIDORES PÚBLICOS
 
 ###### Artículo 90.
-
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
 
 Los servidores públicos del Estado y de los municipios serán responsables por los actos u omisiones en que incurran en el desempeño de sus respectivas funciones, así como por incumplimiento de las leyes o normas en materia de manejo de recursos públicos, contratación y ejercicio de la deuda pública; de igual manera, se sancionará en términos de la ley a los particulares por actos vinculados con faltas administrativas graves.
 
 ###### Artículo 91.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE NOVIEMBRE DE 2016*
-
 Los servidores públicos pueden incurrir en responsabilidad política, penal, administrativa, civil y las establecidas en la legislación en materia de disciplina financiera, que será determinada a través de:
-
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
 
 I. El juicio político;
 
-*NOTA: EL 24 DE SEPTIEMBRE DE 2019, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS SUBAPARTADOS VIII.2., VIII.3. Y VIII.4. Y EL APARTADO IX, ASÍ COMO EN LOS RESOLUTIVOS CUARTO Y QUINTO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 99/2016, DECLARÓ LA INVALIDEZ DE LA REFORMA DE LA FRACCIÓN II DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, Y DETERMINÓ LA REVIVISCENCIA DE SU TEXTO ANTERIOR, LA CUAL SURTIÓ EFECTOS EL 25 DE SEPTIEMBRE DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. [EL TEXTO CUYA REVIVISCENCIA SE DETERMINÓ ES: “… II. El procedimiento previsto en la legislación penal, previa declaración de procedencia para los servidores públicos en los casos previstos por esta Constitución;"] DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+II. El procedimiento previsto en la legislación penal;
 
-*REFORMADA, P.O. 20 DE AGOSTO DE 2016*
-
-II. EL PROCEDIMIENTO PREVISTO EN LA LEGISLACIÓN PENAL;
-
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
-
-III. El procedimiento administrativo, y
-
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
+III. El procedimiento administrativo; y
 
 IV. El procedimiento ordinario.
 
+*NOTA: EL 24 DE SEPTIEMBRE DE 2019, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS SUBAPARTADOS VIII.2., VIII.3. Y VIII.4. Y EL APARTADO IX, ASÍ COMO EN LOS RESOLUTIVOS CUARTO Y QUINTO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 99/2016, DECLARÓ LA INVALIDEZ DE LA REFORMA DE LA FRACCIÓN II DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, Y DETERMINÓ LA REVIVISCENCIA DE SU TEXTO ANTERIOR, LA CUAL SURTIÓ EFECTOS EL 25 DE SEPTIEMBRE DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. [EL TEXTO CUYA REVIVISCENCIA SE DETERMINÓ ES: “… II. El procedimiento previsto en la legislación penal, previa declaración de procedencia para los servidores públicos en los casos previstos por esta Constitución;"] DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+
 ###### Artículo 92.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE JULIO DE 2017*
-
 Para los efectos de las responsabilidades a que alude este título, se consideran servidores públicos a los representantes de elección popular; a los miembros del Poder Judicial del Estado; del Tribunal de Justicia Administrativa; del Tribunal de Arbitraje y Escalafón previstos en esta Constitución; de la Junta Local de Conciliación y Arbitraje; del Instituto Electoral del Estado; del Tribunal Electoral del Estado; de la Comisión Estatal de Derechos Humanos, a los titulares de los órganos internos de control, así como a los servidores públicos de los organismos a los que esta Constitución otorgue autonomía, y en general, a toda persona que desempeñe un cargo o comisión de cualquier naturaleza en el Congreso Local, en la administración pública del Estado o de los municipios, así como a quienes presten servicios en los organismos descentralizados, fideicomisos públicos y empresas de participación estatal o municipal mayoritaria, quienes serán responsables por los actos u omisiones en que incurran en el desempeño de sus respectivas funciones.
-
-*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2016*
 
 Los servidores públicos a que se refiere el presente artículo estarán obligados a presentar, bajo protesta de decir verdad, su declaración patrimonial y de intereses y en su caso, la constancia de presentación de su declaración fiscal, ante las autoridades competentes y en los términos que establezca la ley.
 
 ###### Artículo 93.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2000*
-
 La ley que establezca las bases generales de la administración municipal, precisará el carácter de servidores públicos de quienes desempeñen empleo, cargo o comisión en los municipios.
 
 ###### Artículo 94.
-
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
 
 A cualquier ciudadano, bajo su más estricta responsabilidad y aportando elementos de prueba, se garantizará el derecho de denunciar, ante la autoridad competente, las conductas ilícitas a que se refiere el presente título.
 
 ###### Artículo 95.
 
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
-
 Los procedimientos para la aplicación de las sanciones mencionadas se desarrollarán autónomamente. No podrán imponerse dos veces por una sola conducta sanciones de la misma naturaleza.
 
 ###### Artículo 96.
 
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
-
 En los juicios del orden civil no hay fuero ni inmunidad.
 
-#### Capítulo II · Del juicio político
+#### CAPÍTULO II · DEL JUICIO POLÍTICO
 
 ###### Artículo 97.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 16 DE OCTUBRE DE 2025*
-
 El procedimiento del juicio político se regirá conforme a las siguientes prevenciones:
-
-*REFORMADA, P.O. 16 DE OCTUBRE DE 2025*
 
 I. Serán sujetos de juicio político los diputados del Congreso del Estado; los magistrados del Poder Judicial y jueces de primera instancia; los titulares de las secretarías dependientes del Poder Ejecutivo del Estado; el Contralor del Estado, el Fiscal General y el Procurador Social; los integrantes del Consejo de la Judicatura; los consejeros electorales del Instituto Electoral del Estado; los magistrados del Tribunal Electoral del Estado; el Presidente y los consejeros de la Comisión Estatal de Derechos Humanos; el Auditor Superior del Estado; el Presidente de la Junta Local de Conciliación y Arbitraje; los presidentes, regidores, síndicos o concejales; los funcionarios encargados de la Secretaría General de los ayuntamientos; los funcionarios encargados de las haciendas municipales; así como los titulares de organismos públicos descentralizados y empresas de participación estatal y municipal mayoritaria;
 
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
-
 II. Se determinará la responsabilidad de los servidores públicos mediante juicio político, cuando en el ejercicio de sus funciones incurran en actos u omisiones que redunden en perjuicio de los intereses públicos fundamentales o de su buen despacho;
-
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
 
 III. La Ley de Responsabilidades de los Servidores Públicos establecerá las conductas que impliquen perjuicio a los intereses públicos fundamentales o a su buen despacho;
 
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
-
 IV. No procede el juicio político por la mera expresión de ideas;
-
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
 
 V. El juicio político sólo podrá iniciarse durante el período en que el servidor público desempeñe su cargo y hasta un año después;
 
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
-
 VI. Las sanciones consistirán en la destitución del servidor público y en su inhabilitación para desempeñar funciones, empleos, cargos o comisiones, de cualquiera naturaleza en el servicio público;
-
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
 
 VII. Para la aplicación de las sanciones a que se refiere este precepto, la Comisión de Responsabilidades del Congreso presentará su dictamen sobre la procedencia de la acusación y el Congreso, erigido en Jurado de Acusación, procederá a discutir y a votar las conclusiones propuestas;
 
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
-
-VIII. Las sanciones correspondientes se aplicarán en un período no mayor de un año, a partir de iniciado el procedimiento, y
-
-*REFORMADA, P.O. 28 DE ABRIL DE 1997*
+VIII. Las sanciones correspondientes se aplicarán en un período no mayor de un año, a partir de iniciado el procedimiento; y
 
 IX. El Congreso, erigido en Jurado de Sentencia, con audiencia del inculpado, después de haber substanciado el procedimiento respectivo, y mediante el voto de por lo menos el sesenta por ciento de sus integrantes, previa exclusión de los miembros de la Comisión de Responsabilidades, aplicará la sanción correspondiente.
 
 ###### Artículo 98.
 
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
-
 Contra las resoluciones de juicio político no procede juicio o recurso alguno.
 
-#### Capítulo III · De la responsabilidad penal por hechos de corrupción
+#### CAPÍTULO III · DE LA RESPONSABILIDAD PENAL POR HECHOS DE CORRUPCIÓN
 
 ###### Artículo 99.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE JULIO DE 2017*
-
 La comisión de delitos del orden común por parte de cualquier servidor público o particulares que incurran en hechos de corrupción, será sancionada en los términos de la legislación penal aplicable.
-
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
 
 Las leyes determinarán los casos y las circunstancias en los que se deba sancionar penalmente por causa de enriquecimiento ilícito, a los servidores públicos que, durante el tiempo de su encargo o por motivos del mismo, por sí o por interpósita persona, aumenten substancialmente su patrimonio, adquieran bienes o se conduzcan como dueños sobre ellos, sin que puedan demostrar su procedencia lícita. La ley sancionará con el decomiso y con la privación de la propiedad de dichos bienes, sin que se pueda considerar confiscatoria, además de las otras penas que correspondan.
 
 ###### Artículo 100.
 
-(DEROGADO, P.O. 20 DE AGOSTO DE 2016)
-
-(NOTA: EL 24 DE SEPTIEMBRE DE 2019, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS SUBAPARTADOS VIII.2., VIII.3. Y VIII.4. Y EL APARTADO IX, ASÍ COMO EN LOS RESOLUTIVOS CUARTO Y QUINTO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 99/2016, DECLARÓ LA INVALIDEZ DE LA DEROGACIÓN DE ESTE ARTÍCULO, Y DETERMINÓ LA REVIVISCENCIA DE SU TEXTO ANTERIOR -ÚNICAMENTE EN EL ÁMBITO REGULATIVO DE LOS MAGISTRADOS DEL SUPREMO TRIBUNAL DE JUSTICIA DEL ESTADO DE JALISCO-, LA CUAL SURTIÓ EFECTOS EL 25 DE SEPTIEMBRE DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. [EL TEXTO CUYA REVIVISCENCIA SE DETERMINÓ ES: “Art. 100.- Para actuar penalmente contra los diputados al Congreso del Estado; los titulares de las secretarias del Poder Ejecutivo; el Fiscal General y el Procurador Social; los magistrados del Poder Judicial del Estado; el Presidente y los consejeros ciudadanos de la Comisión Estatal de Derechos Humanos; el Presidente y consejeros electorales del Instituto Electoral y de Participación Ciudadana del Estado; los magistrados del Tribunal Electoral del Estado; el Presidente y comisionados del Instituto de Transparencia, Información Pública y Protección de Datos Personales del Estado de Jalisco; el Auditor Superior del Estado; los presidentes municipales, regidores, síndicos y concejales de los ayuntamientos o concejos municipales, se requerirá establecer la procedencia de acuerdo con las siguientes normas:
-
-I. El Congreso, excepción hecha de los miembros de la Comisión de Responsabilidades, declarará por mayoría absoluta de los diputados integrantes de la Legislatura, si ha o no lugar a proceder contra el inculpado;
-
-II. Si la resolución del Congreso fuere negativa, se suspenderá todo procedimiento ulterior, pero ello no será obstáculo para que la imputación por la comisión del delito continúe su curso cuando el inculpado haya concluido el ejercicio de su encargo, pues la misma no prejuzga los fundamentos de la imputación;
-
-III. Si el Congreso declara que ha lugar a proceder, el inculpado quedará a disposición de las autoridades competentes para que actúen con arreglo a la ley. En tanto no se determine esta declaración, no procederá el ejercicio de la acción penal ni librar la orden de aprehensión;
-
-IV. El efecto de la declaración de que ha lugar a proceder contra el inculpado será separarlo de su encargo en tanto esté sujeto a proceso penal; si éste culmina con sentencia absolutoria, el servidor público podrá reasumir su función. Si la sentencia fuese condenatoria y se trata de un delito cometido durante el ejercicio de su cargo, no se concederá la gracia del indulto;
-
-V. Las sanciones penales se aplicarán de acuerdo con lo dispuesto en la legislación penal y, tratándose de delitos por cuya comisión el autor obtenga un beneficio económico o cause daños o perjuicios patrimoniales, deberán graduarse de acuerdo con el lucro obtenido o el daño causado, y
-
-VI. Las sanciones económicas no podrán exceder de tres tantos de los beneficios obtenidos o de los daños o perjuicios causados."] DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).
+Derogado.
 
 ###### Artículo 101.
 
-(DEROGADO, P.O. 20 DE AGOSTO DE 2016)
+Derogado.
 
 ###### Artículo 102.
 
-(DEROGADO, P.O. 20 DE AGOSTO DE 2016)
+Derogado.
 
 *NOTA: EL 24 DE SEPTIEMBRE DE 2019, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS SUBAPARTADOS VIII.2., VIII.3. Y VIII.4. Y EL APARTADO IX, ASÍ COMO EN LOS RESOLUTIVOS CUARTO Y QUINTO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 99/2016, DECLARÓ LA INVALIDEZ DE LA DEROGACIÓN DE ESTE ARTÍCULO, Y DETERMINÓ LA REVIVISCENCIA DE SU TEXTO ANTERIOR, LA CUAL SURTIÓ EFECTOS EL 25 DE SEPTIEMBRE DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. [EL TEXTO CUYA REVIVISCENCIA SE DETERMINÓ ES: “Art. 102.- Contra los jueces de primera instancia, menores y de paz, sólo podrá procederse penalmente, previa declaración del Consejo de la Judicatura. Una vez dictada la declaración, quedarán separados del ejercicio y serán sometidos a los tribunales competentes."] DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
 ###### Artículo 103.
 
-(DEROGADO, P.O. 20 DE AGOSTO DE 2016)
+Derogado.
 
 *NOTA: EL 24 DE SEPTIEMBRE DE 2019, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS SUBAPARTADOS VIII.2., VIII.3. Y VIII.4. Y EL APARTADO IX, ASÍ COMO EN LOS RESOLUTIVOS CUARTO Y QUINTO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 99/2016, DECLARÓ LA INVALIDEZ DE LA DEROGACIÓN DE ESTE ARTÍCULO, Y DETERMINÓ LA REVIVISCENCIA DE SU TEXTO ANTERIOR, LA CUAL SURTIÓ EFECTOS EL 25 DE SEPTIEMBRE DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. [EL TEXTO CUYA REVIVISCENCIA SE DETERMINÓ ES: “Art. 103. El desempeño de alguno de los cargos por cuyo ejercicio se goce de inmunidad penal, de conformidad con lo establecido en la presente Constitución, suspenderá el término para la prescripción."] DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
 ###### Artículo 104.
 
-(DEROGADO, P.O. 20 DE AGOSTO DE 2016)
+Derogado.
 
 *NOTA: EL 24 DE SEPTIEMBRE DE 2019, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS SUBAPARTADOS VIII.2., VIII.3. Y VIII.4. Y EL APARTADO IX, ASÍ COMO EN LOS RESOLUTIVOS CUARTO Y QUINTO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 99/2016, DECLARÓ LA INVALIDEZ DE LA DEROGACIÓN DE ESTE ARTÍCULO, Y DETERMINÓ LA REVIVISCENCIA DE SU TEXTO ANTERIOR, LA CUAL SURTIÓ EFECTOS EL 25 DE SEPTIEMBRE DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. [EL TEXTO CUYA REVIVISCENCIA SE DETERMINÓ ES: “Art. 104. No se requerirá declaración de procedencia del Congreso, cuando alguno de los servidores públicos que gozan de inmunidad penal, cometa un delito durante el tiempo en que se encuentre separado de su cargo o no haya asumido el ejercicio del mismo. Tampoco se requerirá declaración de procedencia, en el caso de servidores públicos que tengan el carácter de suplentes, salvo que se encuentren en ejercicio del cargo."] DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
 ###### Artículo 105.
 
-(DEROGADO, P.O. 20 DE AGOSTO DE 2016)
+Derogado.
 
 *NOTA: EL 24 DE SEPTIEMBRE DE 2019, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS SUBAPARTADOS VIII.2., VIII.3. Y VIII.4. Y EL APARTADO IX, ASÍ COMO EN LOS RESOLUTIVOS CUARTO Y QUINTO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 99/2016, DECLARÓ LA INVALIDEZ DE LA DEROGACIÓN DE ESTE ARTÍCULO, Y DETERMINÓ LA REVIVISCENCIA DE SU TEXTO ANTERIOR, LA CUAL SURTIÓ EFECTOS EL 25 DE SEPTIEMBRE DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. [EL TEXTO CUYA REVIVISCENCIA SE DETERMINÓ ES: “Art. 105. Contra las declaraciones de procedencia penal no procede juicio o recurso alguno."] DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-#### Capítulo IV · De las sanciones administrativas
+#### CAPÍTULO IV · DE LAS SANCIONES ADMINISTRATIVAS
 
 ###### Artículo 106.
-
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
 
 Los servidores públicos y particulares que incurran en responsabilidad frente al Estado, serán sancionados conforme a lo siguiente:
 
@@ -3124,15 +2109,11 @@ Asimismo, podrá ordenarse la suspensión de actividades, disolución o interven
 
 La Auditoría Superior del Estado y los Órganos Internos de Control, podrán recurrir las determinaciones de la Fiscalía Especializada en Combate a la Corrupción y del Tribunal de Justicia Administrativa, en los términos que establezca la legislación aplicable.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 16 DE OCTUBRE DE 2025*
-
 III. La Contraloría del Estado es el Órgano Interno de Control del Poder Ejecutivo del Estado, contará con autonomía técnica y de gestión, estará facultada por sí o a través de los órganos internos de control de la Administración Pública Centralizada y Paraestatal, para prevenir, corregir, investigar y substanciar las faltas administrativas en que incurran los servidores públicos del Poder Ejecutivo; resolver las faltas administrativas no graves y remitir los procedimientos sobre faltas administrativas graves al Tribunal de Justicia Administrativa para su resolución.
 
 La Contraloría del Estado podrá ejercer de oficio la facultad de atracción respecto de las investigaciones y procedimientos de responsabilidad administrativa que lleven los órganos internos de control de la Administración Pública Centralizada y Paraestatal, cuando el interés y trascendencia del asunto lo ameriten.
 
 La Contraloría del Estado podrá designar y remover a los titulares de los órganos internos de control de las dependencias y entidades de la Administración Pública Centralizada y Paraestatal; así como auditores externos en los casos en que la Ley así lo prevea.
-
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 14 DE DICIEMBRE DE 2021*
 
 IV. Los entes públicos municipales así como los organismos a los que esta Constitución les otorga autonomía, tendrán órganos internos de control, los cuales gozarán de autonomía técnica y de gestión; encargados de prevenir, corregir, investigar y substanciar las faltas administrativas en que incurran los servidores públicos del respectivo ente; para resolver las faltas administrativas no graves y para remitir los procedimientos sobre faltas administrativas graves al Tribunal de Justicia Administrativa para su resolución, de conformidad con los procedimientos que establezcan las leyes generales y locales de la materia, así como para revisar el ingreso, egreso, manejo, custodia y aplicación de recursos públicos. Los órganos internos de control señalados estarán facultados para presentar ante la autoridad correspondiente, Fiscalía Especializada en Combate a la Corrupción las denuncias por hechos u omisiones que pudieran ser constitutivos de delito.
 
@@ -3142,59 +2123,41 @@ El Congreso del Estado elegirá, con el voto de cuando menos las dos terceras pa
 
 ###### Artículo 107.
 
-*[N. DE E. DE CONFORMIDAD CON EL DECRETO NÚMERO 26408/LXI/17, PUBLICADO EN EL P.O. DE 18 DE JULIO DE 2017, EL PRESENTE ARTÍCULO CONSTA DE TRES PÁRRAFOS. VÉASE LITERALIDAD DEL DECRETO, PÁGINA 22.]*
-
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
-
 La Ley de Responsabilidades de los Servidores Públicos determinará las obligaciones de éstos; las sanciones aplicables por los actos u omisiones indebidos que señala el artículo anterior; los procedimientos y las autoridades encargadas de su aplicación.
 
 Las sanciones consistirán en destitución e inhabilitación, además de las de carácter pecuniario, que se impondrán de acuerdo con los beneficios económicos obtenidos por el responsable y con los daños y perjuicios causados por los actos u omisiones en que incurra, que no podrán exceder de tres tantos de la cuantificación de éstos.
 
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
-
 La ley señalará los términos de prescripción para exigir la responsabilidad administrativa, tomando en cuenta la naturaleza y consecuencia de los actos u omisiones a que hace referencia el artículo anterior. Cuando dichos actos u omisiones fuesen graves, los términos de prescripción serán los que establezca la ley general.
 
-#### Capítulo V · De la Responsabilidad Patrimonial del Estado y los Municipios
+#### CAPÍTULO V · DE LA RESPONSABILIDAD PATRIMONIAL
+
+DEL ESTADO Y LOS MUNICIPIOS
 
 ###### Artículo 107 bis.
 
-*ADICIONADO, P.O. 24 DE JUNIO DE 2003*
-
 La responsabilidad del Estado y de los municipios por los daños que, con motivo de su actividad administrativa irregular, causen en los bienes o derechos de los particulares, será objetiva y directa. Los particulares tendrán derecho a una indemnización conforme a las bases, límites y procedimientos que establezcan las leyes.
 
-#### Capítulo VI · DEL SISTEMA ANTICORRUPCIÓN DEL ESTADO
+#### CAPÍTULO VI · DEL SISTEMA ANTICORRUPCIÓN DEL ESTADO
 
 ###### Artículo 107 Ter.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE JULIO DE 2017*
-
 El Sistema Anticorrupción del Estado de Jalisco es la instancia de coordinación entre las autoridades estatales y municipales competentes en la prevención, detección y sanción de responsabilidades administrativas y hechos de corrupción, así como la fiscalización y control de recursos públicos, aplicando para tal efecto los tratados internacionales en materia anticorrupción de los que México sea parte y las leyes respectivas.
-
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
 
 El Sistema Anticorrupción del Estado de Jalisco tiene por objeto prevenir la corrupción, con la finalidad de fortalecer el estado de derecho, la rendición de cuentas y la gobernanza para el desarrollo; así como establecer principios, bases generales, políticas públicas y procedimientos para la coordinación entre las autoridades estatales y municipales en la prevención, detección y sanción de faltas administrativas y hechos de corrupción, así como en la fiscalización y control de recursos públicos. Es una instancia cuya finalidad es establecer, articular y evaluar la política en la materia, para lo cual se regirá bajo los principios de imparcialidad, certeza, legalidad, objetividad, eficiencia, profesionalismo, honradez, independencia, transparencia y publicidad.
 
-*ADICIONADO, P.O. 26 DE NOVIEMBRE DE 2016*
-
 Para el cumplimiento de su objeto se sujetará a las siguientes bases mínimas:
-
-*REFORMADO ESTE PÁRRAFO [N. DE E. REPUBLICADO], P.O. 16 DE OCTUBRE DE 2025*
 
 I. El Sistema Anticorrupción del Estado de Jalisco contará con un Comité Coordinador que estará integrado de la siguiente manera:
 
 a) Titular de la Auditoría Superior;
 
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
-
 b) Titular de la Fiscalía Especializada en Combate a la Corrupción;
 
 c) Titular de la Contraloría del Estado;
 
-*REFORMADO, P.O. 18 DE JULIO DE 2017*
-
 d) Titular de la Presidencia del Tribunal de Justicia Administrativa;
 
-e) (DEROGADO, P.O. 16 DE OCTUBRE DE 2025)
+e) Se deroga
 
 f) Un representante del Consejo de la Judicatura; y
 
@@ -3202,7 +2165,7 @@ g) Un representante del Comité de Participación Social.
 
 II. El Comité de Participación Social del Sistema Anticorrupción del Estado de Jalisco deberá integrarse por cinco ciudadanos que se hayan destacado por su contribución a la transparencia, rendición de cuentas o el combate a la corrupción y serán designados en los términos que establezca la Ley.
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 18 DE JULIO DE 2017*
+La ley determinará las bases de organización y funcionamiento del Sistema Anticorrupción del Estado de Jalisco.
 
 III. Corresponderá al Comité Coordinador del Sistema Estatal Anticorrupción, en los términos que determine la Ley:
 
@@ -3216,43 +2179,29 @@ d) El establecimiento de bases y principios para la efectiva coordinación de la
 
 e) La elaboración de un informe anual que contenga los avances y resultados del ejercicio de sus funciones y de la aplicación de políticas y programas en la materia. Derivado de este informe público, podrá emitir recomendaciones no vinculantes a las autoridades, con el objeto de que adopten medidas dirigidas al fortalecimiento institucional para la prevención de faltas administrativas y hechos de corrupción, así como al mejoramiento de su desempeño y del control interno. Las autoridades destinatarias de las recomendaciones informarán al Comité sobre la atención que brinden a las mismas.
 
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 18 DE JULIO DE 2017*
-
 La ley determinará las bases de organización y funcionamiento del Sistema Anticorrupción del Estado de Jalisco.
 
-### Título NOVENO · Título NOVENO
+### TÍTULO NOVENO
 
-#### Capítulo I · Prevenciones generales
+#### CAPÍTULO I · PREVENCIONES GENERALES
 
 ###### Artículo 108.
 
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
-
 Todos los servidores públicos del Estado y de los municipios, antes de asumir el desempeño de sus cargos, rendirán protesta formal de cumplir y vigilar el cumplimiento de la Constitución Política de los Estados Unidos Mexicanos, esta Constitución y todas las leyes que de ellas emanen.
 
-*ADICIONADO, P.O. 30 DE MAYO DE 2000*
-
 Corresponde al Congreso del Estado tomar protesta a los servidores públicos que con arreglo a esta Constitución deban ser nombrados o ratificados por éste, en el recinto oficial del Poder Legislativo.
-
-*ADICIONADO, P.O. 30 DE MAYO DE 2000*
 
 El Gobernador al tomar posesión de su cargo rendirá protesta ante el Congreso del Estado en el Recinto oficial del Poder Legislativo.
 
 ###### Artículo 109.
 
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
-
 Nadie puede ejercer a la vez, dos o más cargos de elección popular.
 
 Los ciudadanos no podrán ser candidatos, simultáneamente, a diferentes cargos de elección popular estatal o municipal en el mismo proceso electoral.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 8 DE JULIO DE 2014*
-
 Los candidatos a cargos de elección popular estatal o municipal no podrán serlo de manera simultánea a cargos de elección federal.
 
 ###### Artículo 110.
-
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
 
 Los cargos de elección popular directa son preferentes a los de nombramiento, salvo razón justificada y sólo son renunciables por causa grave. La autoridad a quien corresponda conocer de las renuncias o licencias, calificará las razones o causas que las motiven.
 
@@ -3260,9 +2209,7 @@ Los demás cargos serán aceptables voluntariamente.
 
 ###### Artículo 111.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2016*
-
-Los servidores públicos de los órganos del Poder Público del Estado, de los municipios, de los organismos con autonomía constitucional dependencias y entidades, así como cualquier otro ente, órgano u organismo público estatal o municipal, percibirán una remuneración adecuada e irrenunciable por el desempeño de su función, empleo, cargo o comisión, misma que se integrará conforme a las leyes aplicables que será proporcional a sus responsabilidades y se determinarán anual y equitativamente en los respectivos presupuestos de egresos, bajo los principios de austeridad, disciplina presupuestal, racionalidad, certeza, motivación y demás requisitos establecidos en la Constitución Política de los Estados Unidos Mexicanos, esta Constitución, y las leyes reglamentarias que de las mismas emanen.
+Los servidores públicos de los órganos del Poder Público del Estado, de los municipios, de los organismos con autonomía constitucional dependencias y entidades, así como cualquier otro ente, órgano y organismo público estatal o municipal, percibirán una remuneración adecuada e irrenunciable por el desempeño de su función, empleo, cargo o comisión, misma que se integrará conforme a las leyes aplicables que será proporcional a sus responsabilidades y se determinarán anual y equitativamente en los respectivos presupuestos de egresos, bajo los principios de austeridad, disciplina presupuestal, racionalidad, certeza, motivación y demás requisitos establecidos en la Constitución Política de los Estados Unidos Mexicanos, esta Constitución, y las leyes reglamentarias que de las mismas emanen.
 
 Las remuneraciones serán determinadas conforme a las siguientes bases:
 
@@ -3274,7 +2221,7 @@ Lo anterior, excepto en los casos en que el excedente sea consecuencia del desem
 
 III. Ningún servidor público podrá percibir remuneración adicional alguna por el desempeño de los cargos, comisiones, representaciones o alguna otra función similar, que ocupe de manera inherente, derivada o complementaria al cargo principal;
 
-IV. Queda prohibido para las autoridades competentes, establecer en los presupuestos de egresos, bonos anuales, gratificaciones por el fin del encargo u otras percepciones de similar naturaleza, adicionales a la remuneración, con excepción de lo dispuesto por el artículo 61 de esta Constitución;
+IV. Queda prohibido para las autoridades competentes, establecer en los presupuestos de egresos, bonos anuales, gratificaciones por el fin del encargo u otras percepciones de similar naturaleza, adicionales a la remuneración, con excepción de lo dispuesto por el artículo 61 de la esta Constitución;
 
 V. Las remuneraciones brutas de los servidores públicos serán determinadas en los respectivos presupuestos de egresos, estatal y municipales; los cuales contendrán los tabuladores desglosados de dichas remuneraciones; y
 
@@ -3282,31 +2229,19 @@ VI. Las conductas que impliquen el incumplimiento o la elusión de lo previsto p
 
 ###### Artículo 112.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE JULIO DE 2008*
-
 Todo cargo público de elección popular es incompatible con algún otro de la Federación, del Estado o del Municipio, cuando por ambos se perciba sueldo, salvo de los ramos de docencia, investigación científica y beneficencia.
 
-*REFORMADO, P.O. 24 DE JULIO DE 2008*
-
-Los diputados, el Gobernador y los magistrados, durante el periodo de su encargo, no podrán desempeñar ninguna otra comisión o empleo de la Federación, del Estado o del Municipio, por los cuales se disfrute sueldo o gratificación, sino con licencia previa del Congreso; pero, entonces, cesarán en sus funciones respectivas mientras dure la nueva ocupación. Se exceptúan los empleos y comisiones de docencia, culturales, científicos y de beneficencia, los cuales se podrán desempeñar sin incurrir en incompatibilidad.
-
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
+Los diputados, el Gobernador y los magistrados, durante el período de su encargo, no podrán desempeñar ninguna otra comisión o empleo de la Federación, del Estado o del Municipio, por los cuales se disfrute sueldo o gratificación, sino con licencia previa del Congreso; pero, entonces, cesarán en sus funciones respectivas mientras dure la nueva ocupación. Se exceptúan los empleos y comisiones de docencia, culturales, científicos y de beneficencia, los cuales se podrán desempeñar sin incurrir en incompatibilidad.
 
 La infracción de estas disposiciones será castigada conforme a lo establecido en la Ley de Responsabilidades de los Servidores Públicos.
-
-*REFORMADO, P.O. 28 DE ABRIL DE 1997*
 
 Los magistrados, aun cuando gocen de licencia, además del impedimento a que se refiere el párrafo segundo de este artículo, no podrán ejercer su profesión de abogado ni patrocinar negocios judiciales ante los tribunales.
 
 ###### Artículo 113.
 
-*ADICIONADO, P.O. 28 DE ABRIL DE 1997*
-
-Si por cualquier circunstancia no pudiere reunirse el Congreso y desaparecieren los poderes Legislativo y Ejecutivo, el ciudadano que designe el Supremo Tribunal de Justicia se hará cargo del Ejecutivo del Estado con el carácter de Gobernador provisional y procederá en el término de quince días, a expedir la convocatoria para elegir diputados e integrar el Congreso del Estado. Una vez hecha la elección e instalada la Legislatura se procederá conforme a las disposiciones aplicables de esta Constitución.
+Si por cualquier circunstancia no pudiere reunirse el Congreso y desaparecieren los poderes Legislativo y Ejecutivo, el ciudadano que designe el Supremo Tribunal de Justicia se hará cargo del Ejecutivo del Estado con el carácter de Gobernador provisional y procederá en el término de quince días, a expedir la convocatoria para elegir diputados e integrar el Congreso del Estado. Una vez hecha la elección e instalada la Legislatura se procederá conforme las disposiciones aplicables de esta Constitución.
 
 ###### Artículo 114.
-
-*ADICIONADO, P.O. 28 DE ABRIL DE 1997*
 
 Los servidores públicos que entren a ejercer su encargo después del día señalado por esta Constitución o por las leyes, como principio del período que les corresponde, sólo durarán en sus funciones el tiempo que les faltare para cumplir dicho período.
 
@@ -3314,19 +2249,13 @@ Los períodos, plazos y términos que establece esta Constitución, corresponden
 
 ###### Artículo 115.
 
-*ADICIONADO, P.O. 28 DE ABRIL DE 1997*
-
 Ninguna autoridad impondrá préstamos forzosos, ni las dependencias harán gasto alguno que no conste en los presupuestos o que no sea aprobado por el Congreso. La infracción de este artículo hace responsables tanto a las autoridades que la manden, como a los servidores públicos que la obedezcan.
 
 ###### Artículo 116.
 
-*REFORMADO, P.O. 14 DE DICIEMBRE DE 2021*
-
 Las relaciones laborales del Estado, de los municipios, de los organismos descentralizados, los entes públicos de los tres poderes y organismos constitucionalmente autónomos con sus servidores públicos, se regirán por la Ley para los Servidores Públicos del Estado de Jalisco y sus Municipios, la que deberá establecer el servicio profesional de carrera, así como un sistema de profesionalización del servicio público, respetando las disposiciones del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos y sus leyes reglamentarias, lo que garantizará la eficiencia, eficacia y rendimiento de aquellos servidores públicos profesionales, de conformidad con lo establecido por la Ley de Designaciones Públicas y del Servicio Profesional de Carrera del Estado de Jalisco.
 
-###### Artículo 116 bis.
-
-*ADICIONADO, P.O. 5 DE JULIO DE 2008*
+###### Artículo 116-Bis.
 
 Los servidores públicos del Estado y los municipios, tienen en todo tiempo la obligación de aplicar con imparcialidad los recursos públicos que están bajo su responsabilidad, sin influir en la equidad de la competencia entre los partidos políticos.
 
@@ -3334,11 +2263,9 @@ La propaganda, bajo cualquier modalidad de comunicación social, que difundan co
 
 Las leyes, en sus respectivos ámbitos de aplicación, garantizarán el estricto cumplimiento de lo previsto en los dos párrafos anteriores, incluyendo el régimen de sanciones a que haya lugar.
 
-#### Capítulo II · De las reformas a la Constitución
+#### CAPÍTULO II · DE LAS REFORMAS A LA CONSTITUCIÓN
 
 ###### Artículo 117.
-
-*ADICIONADO, P.O. 28 DE ABRIL DE 1997*
 
 Esta Constitución sólo podrá reformarse con los requisitos siguientes: iniciada la reforma y aprobada por acuerdo de las dos terceras partes del número total de diputados que integren la Legislatura, se enviará a los ayuntamientos del Estado con los debates que hubiere provocado; si del cómputo efectuado por el Congreso resultare que la mayoría de los ayuntamientos aprueban la reforma, se declarará que forma parte de la Constitución.
 
@@ -3347,8 +2274,6 @@ Si transcurriere un mes después de que se compruebe que ha sido recibido el pro
 Las reformas y adiciones a esta Constitución podrán ser sometidas a referéndum derogatorio, parcial o total, en los términos que esta Constitución y las leyes establezcan para las reformas, adiciones y creación de leyes que expida el Congreso, siempre y cuando, además de los requisitos ya establecidos por esta Constitución, los ciudadanos solicitantes radiquen en cuando menos la mitad más uno de los municipios del Estado.
 
 ###### Artículo 117 Bis.
-
-*ADICIONADO, P.O. 2 DE OCTUBRE DE 2019*
 
 Para crear una nueva Constitución, será necesaria la conformación de un Congreso Constituyente que se sujetará a las siguientes bases:
 
@@ -3370,7 +2295,7 @@ IV. El Congreso Constituyente se integrará por:
 
 a) Diez representantes designados por el Congreso del Estado de Jalisco, de la legislatura en turno;
 
-b) Diez representantes designados por el Poder Ejecutivo;
+b) Diez representantes designados por el Poder Ejecutivo.
 
 c) Diez representantes designados por el Poder Judicial;
 
@@ -3404,15 +2329,11 @@ VIII. El Congreso Constituyente contará con un Consejo Técnico-Académico, que
 
 ###### Artículo 118.
 
-*ADICIONADO, P.O. 28 DE ABRIL DE 1997*
-
 Las reformas hechas en la Constitución Federal que afecten a esta Constitución, serán inmediatamente adoptadas por el Congreso y promulgadas sin más trámite.
 
-#### Capítulo III · De la inviolabilidad de esta Constitución
+#### CAPÍTULO III · DE LA INVIOLABILIDAD DE ESTA CONSTITUCIÓN
 
 ###### Artículo 119.
-
-*ADICIONADO, P.O. 28 DE ABRIL DE 1997*
 
 Esta Constitución conservará su vigor aunque un trastorno público interrumpa su observancia.
 
@@ -3420,913 +2341,227 @@ Si se estableciere un gobierno contrario a los principios que ella sanciona, lue
 
 ## TRANSITORIOS
 
-**Artículo 1º.**
+Artículo Primero. Esta Constitución comenzará a regir el día siguiente de su publicación en cada lugar; excepto en lo relativo al número de Diputados que integran la Legislatura, y comenzarán a regir desde la próxima elección de este Cuerpo; en lo relativo al nombramiento de Magistrados, que comenzará a regir hasta que los actuales concluyan su período; y en cuanto a los Alcaldes y Comisarios Judiciales, que continuarán ejerciendo sus funciones conforme a las leyes hasta que termine el período para el que fueron electos.
 
-Esta Constitución comenzará a regir el día siguiente de su publicación en cada lugar; excepto en lo relativo al número de Diputados que integran la Legislatura, y comenzarán a regir desde la próxima elección de este Cuerpo; en lo relativo al nombramiento de Magistrados, que comenzará a regir hasta que los actuales concluyan su período; y en cuanto a los Alcaldes y Comisarios Judiciales, que continuarán ejerciendo sus funciones conforme a las leyes hasta que termine el período para que fueron electos.
+Artículo Segundo. El actual Poder Legislativo, durará hasta el 31 de enero de 1919; el Ejecutivo hasta el 28 de febrero del mismo año; y el Judicial hasta el 31 de diciembre de 1918.
 
-**Artículo 2º.**
-
-El actual Poder Legislativo, durará hasta el 31 de enero de 1919; el Ejecutivo, hasta el 28 de febrero del mismo año; y el Judicial hasta el 31 de diciembre de 1918.
-
-**Artículo 3º.**
-
-El actual período de sesiones continuará con el carácter de ordinario hasta que el Congreso tenga a bien clausurarlo.
-
-**Artículo 4º.**
-
-(DEROGADO, P.O. 13 DE JULIO DE 1994)
-
-**Artículo 5º.**
-
-(DEROGADO, P.O. 13 DE JULIO DE 1994)
-
-**Artículo 6º.**
-
-(DEROGADO, P.O. 13 DE JULIO DE 1994)
-
-**Artículo 7º.**
-
-(DEROGADO, P.O. 13 DE JULIO DE 1994)
+Artículo Tercero. El actual período de sesiones continuará con el carácter de ordinario hasta que el Congreso tenga a bien clausurarlo.
 
 Dado en el Salón de sesiones del Congreso del Estado, a ocho de julio de mil novecientos diecisiete.
 
-Firmados: Presidente, M. Bouquet Jr., Diputado por el Primer Distrito.- Vice-Presidente, Carlos Galindo, Diputado por el 5o. Distrito.- V.L. Velarde, Diputado por el 4o. Distrito.- Ramón Delgado, Diputado por el 6o. Distrito.- J.W. Torres, Diputado por el 7o. Distrito.- Tomás Morán, Diputado por el 9o.- Distrito. Jesús Camarena, Diputado por el 10o. Distrito.- Ambrosio Ulloa, Diputado por el 11o. Distrito.- Marcos Guzmán, Diputado por el 12o. Distrito.- Fausto Ulloa, Diputado por el 13o. Distrito.- Pedro Alarcón, Diputado por el 15o. Distrito.- Sebastián Allende, Diputado por el 16o. Distrito.- Secretario, J. Guadalupe Rubalcava, Diputado por el 3er. Distrito.- Secretario, Julián Villaseñor Mejía, Diputado por el 14o. Distrito.
+Firmados: Presidente, M. Bouquet Jr., Diputado por el Primer Distrito.- Vice-Presidente, Carlos Galindo, Diputado por el 5o. Distrito.- V. L. Velarde, Diputado por el 4o. Distrito.- Ramón Delgado, Diputado por el 6o. Distrito.- J. W. Torres, Diputado por el 7o. Distrito.- Tomás Morán, Diputado por el 9o.- Distrito. Jesús Camarena, Diputado por el 10o. Distrito.- Ambrosio Ulloa, Diputado por el 11o. Distrito.- Marcos Guzmán, Diputado por el 12o. Distrito.- Fausto Ulloa, Diputado por el 13o. Distrito.- Pedro Alarcón, Diputado por el 15o. Distrito.- Sebastián Allende, Diputado por el 16o. Distrito.- Secretario, J. Guadalupe Rubalcava, Diputado por el 3er. Distrito.- Secretario, Julián Villaseñor Mejía, Diputado por el 14o. Distrito.
 
-N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS A LA PRESENTE CONSTITUCIÓN.
+*Nota: En el texto original de la Constitución de 1917, aparece también la firma del Diputado Jorge Villaseñor, por el 2º. Distrito.*
 
-P.O. 16 DE SEPTIEMBRE DE 1922.
+Por lo tanto, mando se imprima, publique por bando solemne y circule.
 
-EL DECRETO QUE DA ORIGEN A LA PRESENTE REFORMA NO SEÑALA DISPOSICIONES TRANSITORIAS EN RELACIÓN CON LA PUESTA EN VIGENCIA DE LA MISMA; EN CONSECUENCIA, SERÁN APLICABLES SUPLETORIAMENTE LAS REGLAS GENERALES DE INTERPRETACIÓN DE LAS NORMAS PREVISTAS EN EL ARTICULO 19 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO.
+Dado en el Palacio de Gobierno del Estado, Guadalajara, a los once días del mes de julio de mil novecientos diecisiete.
 
-P.O. 26 DE SEPTIEMBRE DE 1924.
+M. M. Diéguez
 
-**Artículo UNICO.**
+T. López Linares
 
-Esta ley empezará a regir en la elección de la próxima XXIX Legislatura y los períodos que se señala se contarán a partir del día 1o. de febrero de mil novecientos veinticinco.
+Secretario de Gobierno
 
-P.O. 19 DE FEBRERO DE 1927.
+**ARTICULOS TRANSITORIOS DEL DECRETO NÚMERO 15424**
 
-EL DECRETO QUE DA ORIGEN A LA PRESENTE REFORMA NO SEÑALA DISPOSICIONES TRANSITORIAS EN RELACIÓN CON LA PUESTA EN VIGENCIA DE LA MISMA; EN CONSECUENCIA, SERÁN APLICABLES SUPLETORIAMENTE LAS REGLAS GENERALES DE INTERPRETACIÓN DE LAS NORMAS PREVISTAS EN EL ARTICULO 19 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO.
+Primero.- Este decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial El Estado de Jalisco, una vez aprobadas las reformas y adiciones a la Constitución Política del Estado de Jalisco por la mayoría de los ayuntamientos.
 
-P.O. 27 DE SEPTIEMBRE DE 1928.
+Segundo.- Se derogan los artículos del cuarto al séptimo transitorios y todas las disposiciones que se opongan al presente decreto.
 
-EL DECRETO QUE DA ORIGEN A LA PRESENTE REFORMA NO SEÑALA DISPOSICIONES TRANSITORIAS EN RELACIÓN CON LA PUESTA EN VIGENCIA DE LA MISMA; EN CONSECUENCIA, SERÁN APLICABLES SUPLETORIAMENTE LAS REGLAS GENERALES DE INTERPRETACIÓN DE LAS NORMAS PREVISTAS EN EL ARTICULO 19 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO.
+Tercero.- La LIV Legislatura del Congreso del Estado, se instalará el catorce de marzo de mil novecientos noventa y cinco y los diputados que la integren durarán en sus funciones, del día quince del mismo mes al treinta y uno de enero de mil novecientos noventa y ocho.
 
-P.O. 27 DE JUNIO DE 1931.
+El primer período ordinario de sesiones de la LIV Legislatura se iniciará el quince de marzo de mil novecientos noventa y cinco, y concluirá a más tardar el treinta de abril del mismo año.
 
-EL DECRETO QUE DA ORIGEN A LA PRESENTE REFORMA NO SEÑALA DISPOSICIONES TRANSITORIAS EN RELACIÓN CON LA PUESTA EN VIGENCIA DE LA MISMA; EN CONSECUENCIA, SERÁN APLICABLES SUPLETORIAMENTE LAS REGLAS GENERALES DE INTERPRETACIÓN DE LAS NORMAS PREVISTAS EN EL ARTICULO 19 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO.
+Cuarto.- El Gobernador del Estado que se elija para el próximo período constitucional, tomará posesión de su cargo el primero de marzo de mil novecientos noventa y cinco y durará en él hasta el día último de febrero del año dos mil uno.
 
-P.O. 27 DE OCTUBRE DE 1932.
+Corresponderá a la LIII Legislatura del Congreso del Estado calificar la elección de Gobernador en el proceso electoral ordinario de mil novecientos noventa y cinco y tomar la protesta de ley al nuevo titular del Poder Ejecutivo, en el período extraordinario que para tal efecto se convoque.
 
-EL DECRETO QUE DA ORIGEN A LA PRESENTE REFORMA NO SEÑALA DISPOSICIONES TRANSITORIAS EN RELACIÓN CON LA PUESTA EN VIGENCIA DE LA MISMA; EN CONSECUENCIA, SERÁN APLICABLES SUPLETORIAMENTE LAS REGLAS GENERALES DE INTERPRETACIÓN DE LAS NORMAS PREVISTAS EN EL ARTICULO 19 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO.
+Quinto.- Los munícipes que se elijan para integrar la siguiente administración de los ayuntamientos de la entidad, iniciarán sus funciones el treinta y uno de marzo de mil novecientos noventa y cinco y durarán en su encargo hasta el día treinta y uno de diciembre de mil novecientos noventa y siete.
 
-P.O. 21 DE MARZO DE 1935.
+Sexto.- Por esta única vez y ante el Congreso en sesión extraordinaria, a la cual deberá convocar la Diputación Permanente para ese propósito el día veintiocho de enero de mil novecientos noventa y cinco, el titular del Poder Ejecutivo del Estado, rendirá su Sexto Informe de la Administración Pública, en los términos de la fracción III del artículo 50 de esta Constitución.
 
-**Transitorio PRIMERO.**
+Séptimo.- La Diputación Permanente se integrará conforme a lo dispuesto en el artículo 36 de esta Constitución, a partir del receso del Congreso del Estado que se declare al clausurar el último período ordinario de la LIII Legislatura.
 
-Los Magistrados del Supremo Tribunal de Justicia en funciones, así como los Jueces de Primera Instancia, cesarán en su cargo el treinta y uno de marzo del corriente año, entrando a funcionar los electos al día siguiente.
+Octavo.- Las disposiciones relativas a la permanencia de los magistrados del Tribunal de lo Contencioso Administrativo establecidas en el artículo 62 de esta Constitución, serán aplicables a partir de los siguientes nombramientos que se expidan.
 
-**Transitorio SEGUNDO.**
+**ARTICULOS TRANSITORIOS DEL DECRETO 16541**
 
-Esta Ley entrará en vigor el día siguiente de su publicación en el Periódico Oficial.
+Primero.- El Congreso deberá adecuar la Ley Electoral del Estado, así como las demás disposiciones legislativas relativas a los procesos electorales que deriven del presente decreto, las cuales deberán ser promulgadas y publicadas a más tardar el 30 de abril de 1997.
 
-P.O. 25 DE MARZO DE 1939.
-
-**Artículo PRIMERO.**
-
-El presente Decreto surtirá efectos a partir del siguiente día a aquel en que se publique en el Periódico Oficial.
-
-**Artículo SEGUNDO.**
-
-Las primeras elecciones para Munícipes a que se convoque en cada uno de los Municipios con posterioridad a la fecha en que entre en vigor este Decreto, se efectuarán con la advertencia de que los Munícipes que resultaren electos, sólo durarán en su cargo un año, a fin de que concluya su periodo al mismo tiempo que el de los demás Munícipes y pueda en lo sucesivo renovarse el Ayuntamiento en su totalidad cada dos años.
-
-P.O. 18 DE FEBRERO DE 1947.
-
-**Transitorio UNICO.**
-
-Esta Ley entrará en vigor el mismo día en que se declare que es parte de la Constitución Política del Estado.
-
-P.O. 6 DE ABRIL DE 1948.
-
-**Transitorio PRIMERO.**
-
-Las reformas a que se refiere el presente Decreto surtirán sus efectos en los períodos que se iniciarán el 1º de enero, el primero de febrero y el primero de abril de 1953, respectivamente, para Munícipes, Diputados y Magistrados.
-
-**Transitorio SEGUNDO.**
-
-Por esta sola vez los próximos períodos para Diputados y Munícipes serán de cuatro años, y de dos para los Magistrados. Las elecciones y designación correspondientes, se ajustarán a la forma y términos que establecen la Constitución Política y la Ley Electoral del Estado.
-
-P.O. 25 DE SEPTIEMBRE DE 1948.
-
-DECRETO NÚMERO 5373.
-
-**Transitorio UNICO.**
-
-Esta reforma empezará a surtir sus efectos el día en que se declare que es parte de la Constitución Política del Estado.
-
-P.O. 25 DE SEPTIEMBRE DE 1948.
-
-N. DE E. POR LA IMPORTANCIA DEL CONTENIDO DEL ARTÍCULO ÚNICO DEL DECRETO, SE TRANSCRIBE ÍNTEGRAMENTE EL MISMO.
-
-DECRETO NÚMERO 5375.
-
-**Artículo UNICO.**
-
-Se declara que las reformas a los Artículos 4o. fracción III, 8o. y 37o., aprobadas por este H. Congreso en sesión del día 30 de agosto del corriente año, forman parte de la Constitución Política del Estado y por lo tanto entrarán en vigor, de acuerdo con lo estipulado en el Decreto respectivo, al publicarse en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 2 DE MARZO DE 1950.
-
-**Transitorio UNICO.**
-
-Esta reforma entrará en vigor a partir del día en que se declare que es parte integrante de la Constitución de acuerdo con lo que establece el Artículo 66 de la Constitución Política del Estado.
-
-P.O. 6 DE NOVIEMBRE DE 1954.
-
-EL DECRETO QUE DA ORIGEN A LA PRESENTE REFORMA NO SEÑALA DISPOSICIONES TRANSITORIAS EN RELACIÓN CON LA PUESTA EN VIGENCIA DE LA MISMA; EN CONSECUENCIA, SERÁN APLICABLES SUPLETORIAMENTE LAS REGLAS GENERALES DE INTERPRETACIÓN DE LAS NORMAS PREVISTAS EN EL ARTÍCULO 19 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO.
-
-P.O. 18 DE ABRIL DE 1961.
-
-**Transitorio UNICO.**
-
-Este Decreto entrará en vigor el día de su publicación en el Periódico Oficial "El Estado de Jalisco", previa declaración de que forma parte de la Constitución Política del Estado en los términos del Artículo 66 de la propia Constitución.
-
-P.O. 15 DE FEBRERO DE 1966.
-
-**Transitorio UNICO.**
-
-Esta reforma entrará en vigor tres días después de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 2 DE ABRIL DE 1968.
-
-**Transitorio UNICO.**
-
-Esta Ley que forma parte del texto de la Constitución Política del Estado de Jalisco, entrará en vigor tres días después de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 28 DE AGOSTO DE 1971.
-
-**Transitorio UNICO.**
-
-Esta Ley entrará en vigor al día siguientes (sic) de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 18 DE ENERO DE 1972.
-
-**Transitorio UNICO.**
-
-Esta Ley entrará en vigor, al día siguiente de su publicación en el Periódico Oficial del Estado de Jalisco.
-
-P.O. 5 DE AGOSTO DE 1972.
-
-**Transitorio UNICO.**
-
-Las presentes reformas y adiciones, entrarán en vigor al día siguiente de que se publique en el Periódico Oficial del Estado, la Declaratoria de que forman parte de la Constitución Política del Estado.
-
-P.O. 7 DE NOVIEMBRE DE 1972.
-
-N. DE E. POR LA IMPORTANCIA DEL CONTENIDO DEL ARTÍCULO ÚNICO DEL DECRETO, SE TRANSCRIBE ÍNTEGRAMENTE EL MISMO.
-
-DECRETO NUMERO 8890.
-
-**Artículo Unico.**
-
-Se declara que forman parte de la Constitución Política del Estado de Jalisco, las Reformas a sus Artículos 9, 10, 23 y 25, publicados en el Periódico Oficial "El Estado de Jalisco", el día 5 de Agosto de 1972, en virtud de haber sido aprobadas por unanimidad de votos, por los Ayuntamiento de la Entidad.
-
-P.O. 24 DE OCTUBRE DE 1978.
-
-**Transitorio PRIMERO.**
-
-Se derogan todas las disposiciones que se opongan al presente Decreto.
-
-**Transitorio SEGUNDO.**
-
-Envíese el presente Decreto a los Ayuntamientos del Estado, en los términos y para los efectos del Artículo 66 de la Constitución Política del Estado.
-
-**Transitorio TERCERO.**
-
-Este Decreto entrará en vigor el día de su publicación en el Periódico Oficial "El Estado de Jalisco", incluyendo la Declaratoria a que se refiere el Artículo 66 de la Constitución Política del Estado.
-
-P.O. 2 DE ENERO DE 1979.
-
-**Transitorio PRIMERO.**
-
-Envíese el presente Decreto a los Ayuntamientos del Estado en los términos y para los efectos del Artículo 66 de la Constitución Política del Estado.
-
-**Transitorio SEGUNDO.**
-
-Este Decreto entrará en vigor el día de su publicación en el Periódico Oficial "El Estado de Jalisco" incluyendo la Declaratoria a que se refiere el Artículo 66 de la Constitución Política del Estado.
-
-P.O. 31 DE MAYO DE 1979.
-
-**Transitorio PRIMERO.**
-
-Envíese el presente Decreto a los Ayuntamientos del Estado, en los términos y para los efectos del Artículo 66 de la Constitución Política del Estado.
-
-**Transitorio SEGUNDO.**
-
-Este Decreto entrará en vigor el día de su publicación en el Periódico Oficial "El Estado de Jalisco", incluyendo la Declaratoria a que se refiere el Artículo 66 de la Constitución Política del Estado.
-
-P.O. 29 DE JULIO DE 1982.
-
-**Transitorio Primero.**
-
-Envíese el presente Decreto a los Ayuntamientos del Estado, en los términos y para los efectos del Art. 66 de la Constitución Política del Estado.
-
-**Transitorio Segundo.**
-
-Este Decreto entrará en vigor, el día de su publicación en el Periódico Oficial El Estado de Jalisco, incluyendo la declaratoria a que se refiere el art. 66 de la Constitución Política del Estado.
-
-**Transitorio Tercero.**
-
-En tanto se expida la Ley Reglamentaria de la Frac. V del Art. 4º de la Constitución Política del estado de Jalisco, se estará a lo que dispongan los actuales Reglamentos Gubernativos y de Policía.
-
-P.O. 5 DE JULIO DE 1983.
-
-**Transitorio Primero.**
-
-Envíese el presente Decreto a los Ayuntamientos de la Entidad, en los términos y para los efectos del Art. 66 de la Constitución Política del Estado.
-
-**Transitorio Segundo.**
-
-Este Decreto entrará en vigor el día de su publicación en el Periódico Oficial El Estado de Jalisco, incluyendo la Declaratoria a que se refiere el Art. 66 de la Constitución Política del Estado.
-
-**Transitorio Tercero.**
-
-Se derogan todas las disposiciones que se opongan al presente Decreto.
-
-P.O. 7 DE JULIO DE 1983.
-
-**Transitorio Primero.**
-
-Envíese el presente Decreto a los Ayuntamientos de la Entidad, en los términos y para los efectos del Art. 66 de la Constitución Política del Estado.
-
-**Transitorio Segundo.**
-
-Este Decreto entrará en vigor el día de su publicación en el Periódico oficial El Estado de Jalisco, incluyendo la Declaratoria a que se refiere el Art. 66 de la Constitución Política del Estado.
-
-**Transitorio Tercero.**
-
-Se derogan las disposiciones que se opongan al presente Decreto.
-
-P.O. 9 DE JULIO DE 1983.
-
-**Transitorio Primero.**
-
-Envíese el presente Decreto a los Ayuntamientos del Estado, en los términos y para los efectos de lo dispuesto en el Art. 66 de la Constitución Política del Estado.
-
-**Transitorio Segundo.**
-
-Este Decreto entrará en vigor el día de su publicación en el Periódico Oficial El Estado de Jalisco, incluyendo la declaratoria a que se refiere el Art. 66 de la Constitución Política del Estado.
-
-**Transitorio Tercero.**
-
-Se derogan las disposiciones que se opongan al presente Decreto.
-
-P.O. 15 DE NOVIEMBRE DE 1984.
-
-**Transitorio Unico.**
-
-Este Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial el Estado de Jalisco, incluyendo la declaratoria a que se refiere el Art. 66 de la Constitución Política del estado de Jalisco.
-
-P.O. 17 DE OCTUBRE DE 1987.
-
-**Transitorio Unico.**
-
-Este Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial El Estado de Jalisco.
-
-P.O. 12 DE DICIEMBRE DE 1987.
-
-**Artículo Primero.**
-
-El presente Decreto entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial El Estado de Jalisco.
-
-**Artículo Segundo.**
-
-Los nombramientos de los Magistrados y Jueces del Poder Judicial, expedidos durante el presente periodo Constitucional subsistirán por todo el tiempo que fueren otorgados, salvo renuncia o destitución.
-
-**Artículo Tercero.**
-
-Los nombramientos de los Magistrados y Jueces que se expidan por el Titular del Poder Ejecutivo y por el Pleno del Supremo Tribunal de Justicia, respectivamente, con posterioridad a la vigencia de las presentes reformas, deberán satisfacer los requisitos que establece esta Constitución y la Ley Orgánica del Poder Judicial del Estado.
-
-**Artículo Cuarto.**
-
-Los conflictos de competencia existentes entre los Tribunales a que se refiere el primer párrafo del Art. 39, de esta Constitución, materia del presente Decreto, que actualmente se encuentren ventilándose en las Salas del Supremo Tribunal de Justicia del Estado, deberán remitirse al Pleno del propio Tribunal para su resolución.
-
-**Artículo Quinto.**
-
-Los conflictos laborales que actualmente se tramitan ante el Tribunal de Arbitraje y Escalafón, en los que intervengan servidores públicos que pertenezcan al Poder Judicial del Estado, se concluirán en los términos de lo establecido en la Ley para los Servidores Públicos del estado de Jalisco y sus Municipios.
-
-P.O. 19 DE ENERO DE 1989.
-
-**Transitorio Unico.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial El Estado de Jalisco, una vez que haya sido aprobado por la mayoría de los Ayuntamientos del Estado de Jalisco, en los términos que disponen (sic) el Art. 66, de la Constitución Política Local.
-
-P.O. 10 DE OCTUBRE DE 1989.
-
-SE TRANSCRIBEN ÚNICAMENTE LOS TRANSITORIOS DEL DECRETO DE REFORMAS QUE SE RELACIONAN CON LA CONSTITUCIÓN.
-
-**Transitorio Primero.**
-
-Este Decreto deroga las disposiciones que se opongan al mismo.
-
-**Transitorio Segundo.**
-
-La reforma al Art. 24 de la Constitución Política del Estado de Jalisco entrará en vigor tres días después de su publicación en el Periódico oficial El Estado de Jalisco.
-
-P.O. 2 DE ENERO DE 1990.
-
-**Transitorio Unico.**
-
-Este Decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco, una vez que haya sido aprobado por la mayoría de los Ayuntamientos del Estado de Jalisco, en los términos que dispone el Art. 66 de la Constitución Política Local.
-
-P.O. 20 DE AGOSTO DE 1991.
-
-**Artículo Primero.**
-
-En tanto se expidan las nuevas normas reglamentarias en materia electoral, seguirá en vigor la Ley Electoral del Estado de Jalisco, contenida en el Decreto 12817, del veinticinco de octubre de mil novecientos ochenta y siete.
-
-**Artículo Segundo.**
-
-Este Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial El Estado de Jalisco.
-
-P.O. 2 DE ENERO DE 1992.
-
-DECRETO NUMERO 14373.
-
-**Artículo Primero.**
-
-Remítase la documentación necesaria a los Honorables Ayuntamientos de la Entidad; para los efectos del Artículo 66 de la Constitución Política del Estado.
-
-**Artículo Segundo.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial El Estado de Jalisco, de la declaratoria de Ley correspondiente.
-
-P.O. 2 DE ENERO DE 1992.
-
-DECRETO NUMERO 14374.
-
-**Artículo Primero.**
-
-Remítase la documentación necesaria a los Honorables Ayuntamientos de la Entidad, para los efectos del Artículo 66 de la Constitución Política del Estado.
-
-**Artículo Segundo.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial El Estado de Jalisco, de la declaratoria de Ley correspondiente.
-
-P.O. 28 DE ENERO DE 1993.
-
-**Transitorio Unico.**
-
-Este Decreto entrará el (sic) vigor al día de su publicación en el Periódico Oficial el Estado de Jalisco, una vez cumplimentados los requisitos del Artículo 66 de la Constitución Política del Estado.
-
-P.O. 5 DE JUNIO DE 1993.
-
-**Transitorio Primero.**
-
-Los nombramientos de los Magistrados tanto propietarios como Suplentes, otorgados a la fecha, surtirá sus efectos en los mismos términos que se expidieron, con la salvedad de que se considerarán conferidos como nombramientos de Magistrados Numerarios y Supernumerarios, respectivamente.
-
-**Transitorio Segundo.**
-
-Dese cumplimiento a lo establecido en el artículo 66 de la Constitución Política del Estado de Jalisco.
-
-**Transitorio Tercero.**
-
-Este Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco" y una vez cumplidos los extremos del artículo 66 de la Constitución Política del Estado.
-
-P.O. 13 DE JULIO DE 1994.
-
-**Artículo Primero.**
-
-Este decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial "El Estado de Jalisco", una vez aprobadas las reformas y adiciones a la Constitución Política del Estado de Jalisco por la mayoría de los ayuntamientos.
-
-**Artículo Segundo.**
-
-Se derogan los artículos del cuarto al séptimo transitorios y todas las disposiciones que se opongan al presente decreto.
-
-**Artículo Tercero.**
-
-La LIV Legislatura del Congreso del Estado, se instalará el catorce de marzo de mil novecientos noventa y cinco y los diputados que la integren durarán en sus funciones, del día quince del mismo mes al treinta y uno de enero de mil novecientos noventa y ocho.
-
-El Primer Periodo Ordinario de Sesiones de la LIV Legislatura se iniciará el quince de marzo de mil novecientos noventa y cinco, y concluirá a más tardar el treinta de abril del mismo año.
-
-**Artículo Cuarto.**
-
-El Gobernador del Estado que se elija para el próximo período constitucional, tomará posesión de su cargo el primero de marzo de mil novecientos noventa y cinco y durará en él hasta el día último de febrero del año dos mil uno.
-
-Corresponderá a la LIII Legislatura del Congreso del Estado calificar la elección de gobernador en el proceso electoral ordinario de mil novecientos noventa y cinco y tomar la protesta de ley al nuevo Titular del Poder Ejecutivo, en el período extraordinario que para tal efecto se convoque.
-
-**Artículo Quinto.**
-
-Los munícipes que se elijan para integrar la siguiente administración de los ayuntamientos de la Entidad, iniciarán sus funciones el treinta y uno de marzo de mil novecientos noventa y cinco y durarán en su encargo hasta el día treinta y uno de diciembre de mil novecientos noventa y siete.
-
-**Artículo Sexto.**
-
-Por esta única vez y ante el Congreso en sesión extraordinaria, a la cual deberá convocar la Diputación Permanente para ese propósito el día veintiocho de enero de mil novecientos noventa y cinco, el Titular del Poder Ejecutivo del Estado, rendirá su Sexto Informe de la Administración Pública, en los términos de la fracción III del artículo 51 de esta Constitución.
-
-**Artículo Séptimo.**
-
-La Diputación Permanente se integrará conforme a lo dispuesto en el art. 36 de esta Constitución, a partir del receso del Congreso del Estado que se declare al clausurar el último período ordinario de la LIII Legislatura.
-
-**Artículo Octavo.**
-
-Las disposiciones relativas a la permanencia de los magistrados del Tribunal de lo Contencioso Administrativo establecidas en el artículo 62 de esta Constitución, serán aplicables a partir de los siguientes nombramientos que se expidan.
-
-P.O. 28 DE ABRIL DE 1997.
-
-**Transitorio Primero.**
-
-El Congreso deberá adecuar la Ley Electoral del Estado, así como las demás disposiciones legislativas relativas a los procesos electorales que deriven del presente decreto, las cuales deberán ser promulgadas y publicadas a más tardar el 30 de abril de 1997.
-
-**Transitorio Segundo.**
-
-El actual Consejo Electoral del Estado continuará en sus funciones hasta el 30 de junio de 1997, fecha en la cual deberá estar integrado el que deba sustituirlo, que entrará en funciones el primero de julio del presente año.
+Segundo.- El actual Consejo Electoral del Estado continuará en sus funciones hasta el 30 de junio de 1997, fecha en la cual deberá estar integrado el que deba sustituirlo, que entrará en funciones el primero de julio del presente año.
 
 Para los efectos de la distritación que habrá de hacerse para las elecciones de 1997 y del 2000, el Consejo Electoral del Estado tomará en cuenta los resultados arrojados por el conteo de población y vivienda del año de 1995, realizado por el Instituto Nacional de Estadística, Geografía e Informática.
 
-**Transitorio Tercero.**
+Tercero.- En cuanto quede debidamente conformado e instalado el Consejo General del Poder Judicial, en ejercicio de sus facultades, deberá abocarse de inmediato a elaborar la integración de listas de candidatos para la elección de magistrados y determinar la designación de los jueces de primera instancia, menores y de paz. Una vez que se encuentre elaborada la lista de magistrados a elegirse, deberá de presentarla al Congreso del Estado, para que éste lleve a cabo la elección en los términos de este decreto.
 
-En cuanto quede debidamente conformado e instalado el Consejo General del Poder Judicial, en ejercicio de sus facultades, deberá abocarse de inmediato a elaborar la integración de listas de candidatos para la elección de magistrados y determinar la designación de los jueces de primera instancia, menores y de paz. Una vez que se encuentre elaborada la lista de magistrados a elegirse, deberá de presentarla al Congreso del Estado, para que éste lleve a cabo la elección en los términos de este decreto.
+Antes de que el Consejo General se aboque a lo señalado en el primer párrafo en este artículo, los magistrados y jueces podrán solicitar su retiro voluntario de la función jurisdiccional y, a quienes opten por este procedimiento, la Secretaría de Finanzas del Estado deberá de entregarles de inmediato los haberes de retiro correspondientes en efectivo. Asimismo, quienes tengan derecho conforme a la ley para efectuar su jubilación podrán ejercerlo.
 
-Antes de que el Consejo General se aboque a lo señalado en el primer párrafo en este artículo, los magistrados y jueces podrán solicitar su retiro voluntario de la función jurisdiccional y, a quienes opten por este procedimiento, la Secretaría de Finanzas del Estado deberá de entregarles de inmediato los haberes de retiro correspondientes en efectivo. Así mismo, quienes tengan derecho conforme a la ley para efectuar su jubilación podrán ejercerlo.
+Los magistrados que a la fecha de aprobación del presente decreto gocen de inamovilidad conforme a los artículos de la Constitución que este decreto reforma y que no opten por el procedimiento de retiro voluntario de la función jurisdiccional en los términos del párrafo segundo de este artículo, se entenderán nombrados para un término de siete años al fin del cual podrán ser o no ratificados.
 
-Los magistrados que a la fecha de aprobación del presente decreto gocen de inamovilidad conforme a los artículos de la Constitución que este decreto reforma y que no opten por el procedimiento de retiro voluntario de la función jurisdiccional en los términos del párrafo segundo de este artículo, se entenderán nombrados para un término de siete años, al fin del cual podrán ser o no ratificados.
-
-Aquellos magistrados que, conforme al texto constitucional que se reforma, no gocen de inamovilidad, al término del período por el cual fueron nombrados, podrán ser ratificados para el primer período de siete años, conforme a lo previsto en este decreto.
+Aquellos magistrados que conforme al texto constitucional que se reforma, no gocen de inamovilidad, al término del período por el cual fueron nombrados, podrán ser ratificados para el primer período de siete años, conforme a lo previsto en este decreto.
 
 Los servidores públicos del Poder Judicial que opten por la jubilación o por el procedimiento previsto en el párrafo anterior, como consecuencia de la aplicación del presente artículo, seguirán conservando en forma vitalicia los servicios médicos que regularmente proporciona el Tribunal a magistrados y jueces, pero estos no podrán ingresar nuevamente al servicio judicial, con excepción de los puestos eminentemente administrativos o docentes dentro de la institución.
 
-**Transitorio Cuarto.**
+Cuarto.- Los actuales magistrados del Tribunal de lo Contencioso Administrativo y del Tribunal de lo Contencioso Electoral concluirán sus funciones a la entrada en vigor del Decreto que contenga la Ley Orgánica del Poder Judicial del Estado y recibirán una pensión igual a la que por derecho les corresponde.
 
-Los actuales magistrados del Tribunal de lo Contencioso Administrativo y del Tribunal de lo Contencioso Electoral, concluirán sus funciones a la entrada en vigor del decreto que contenga la Ley Orgánica del Poder Judicial del Estado y recibirán una pensión igual a la que por derecho les corresponde.
+Independientemente de las reformas y adiciones propuestas en el presente Decreto, los magistrados citados en el párrafo anterior podrán ser reelectos para ocupar el cargo de Magistrados en la integración de los nuevos Tribunales; en caso de que lo fueren, se suspenderá el derecho a que se refiere el primer párrafo del presente transitorio.
 
-Independientemente de las reformas y adiciones propuestas en el presente decreto, los magistrados citados en el párrafo anterior podrán ser reelectos para ocupar el cargo de magistrados en la integración de los nuevos tribunales; en caso de que lo fueren, se suspenderá el derecho a que se refiere el primer párrafo del presente transitorio.
+Para el nombramiento y aprobación de los primeros magistrados que integrarán el Tribunal de lo Administrativo conforme a las reformas previstas en el presente decreto, se estará a lo dispuesto en el decreto que contenga la Ley Orgánica del Poder Judicial, en el que se deberá establecer, por única ocasión; que el Gobernador del Estado, previa convocatoria que se haga a los colegios de abogados, a las facultades de derecho y a la sociedad en general, proponga ante el Congreso, la lista de los candidatos a ocupar dichos cargos. El Congreso del Estado, previa comparecencia de las personas propuestas, emitirá su resolución dentro del improrrogable plazo de treinta días naturales.
 
-Para el nombramiento y aprobación de los primeros magistrados que integrarán el Tribunal de lo Administrativo conforme a las reformas previstas en el presente decreto, se estará a lo dispuesto en el decreto que contenga la Ley Orgánica del Poder Judicial, en el que se deberá establecer, por única ocasión, que el Gobernador del Estado, previa convocatoria que se haga a los colegios de abogados, a las facultades de derecho y a la sociedad en general, proponga ante el Congreso la lista de los candidatos a ocupar dichos cargos. El Congreso del Estado, previa comparecencia de las personas propuestas, emitirá su resolución dentro del improrrogable plazo de treinta días naturales.
+Quinto.- Los magistrados que integrarán, por primera vez, el Tribunal Electoral del Poder Judicial, deberán ser nombrados a más tardar el 14 de julio y entrarán en funciones el día 31 de julio, ambos de 1997.
 
-**Transitorio Quinto.**
+Sexto.- Para los efectos de los artículos tercero, cuarto y quinto del presente decreto, el Congreso del Estado deberá expedir una Ley Orgánica antes del 14 de junio de 1997.
 
-Los magistrados que integrarán por primera vez el Tribunal Electoral del Poder Judicial, deberán ser nombrados a más tardar el 14 de Julio y entrarán en funciones el día 31 de Julio, ambos de 1997.
+Séptimo.- Cuando la Constitución del Estado y las leyes se refieran al Registro Nacional de Ciudadanos, en tanto éste no entre en operación, se tomará en cuenta el Padrón Electoral.
 
-(F. DE E., P.O. 28 DE ABRIL DE 1997)
+Octavo.- En tanto no entren en operación la Procuraduría Social y el organismo a que se refiere el artículo 48 de la Constitución, las funciones que les corresponden conforme a este decreto y las leyes, continuarán bajo la competencia de los órganos e instituciones que actualmente las desarrollan.
 
-**Transitorio Sexto.**
+Noveno.- En tanto se expiden o reforman las leyes correspondientes, las funciones que conforme al presente decreto sean competencia del Tribunal de lo Administrativo, seguirán siendo ejercidas por los órganos que hasta este momento las desempeñan, conforme a los procedimientos que actualmente establecen las leyes.
 
-Para los efectos de los artículos tercero, cuarto y quinto del presente decreto, el Congreso del Estado deberá expedir una Ley Orgánica antes del 14 de Junio de 1997.
+Décimo.- El Tribunal de lo Contencioso Administrativo continuará en sus funciones en tanto no se integre el Tribunal de lo Administrativo. Los asuntos que en ese momento se encuentren pendientes de resolución pasarán a conocimiento de este último, el cual deberá dictar las resoluciones que correspondan, ajustándose a la legislación vigente a la fecha en que esos procedimientos iniciaron.
 
-**Transitorio Séptimo.**
+Décimo Primero.- En el supuesto de que la LIV Legislatura del Congreso del Estado tuviera que ratificar la designación de Procurador General de Justicia hecha por el Titular del Poder Ejecutivo en los términos del artículo 53 de la Constitución, para este único caso, el Congreso deberá ratificar tal designación por voto de por lo menos dos terceras partes de los diputados presentes.
 
-Cuando la Constitución del Estado y las leyes se refieran al Registro Nacional de Ciudadanos, en tanto éste no entre en operación, se tomará en cuenta el Padrón Electoral.
+Décimo Segundo.- En tanto se expiden o reforman las leyes correspondientes, las funciones que conforme al presente decreto sean competencia del Consejo General del Poder Judicial, seguirán siendo ejercidas por los órganos que hasta este momento las desempeñan, conforme a los procedimientos que actualmente establecen las leyes.
 
-**Transitorio Octavo.**
+Décimo Tercero.- Para integrar por primera ocasión al Consejo General del Poder Judicial, en el decreto respectivo se establecerá la duración que tendrá en el cargo cada uno de los consejeros, para los efectos de la sustitución escalonada a que se refiere el artículo 64 de la Constitución.
 
-En tanto no entren en operación la Procuraduría Social y el organismo a que se refiere el artículo 48 de la Constitución, las funciones que les corresponden conforme a este decreto y las leyes, continuarán bajo la competencia de los órganos e instituciones que actualmente las desarrollan.
+Décimo Cuarto.- En tanto se expiden o reforman las leyes correspondientes, las funciones que conforme al presente decreto sean competencia de los jueces municipales, seguirán siendo ejercidas por los órganos que hasta este momento las desempeñan, conforme a los procedimientos que actualmente establecen las leyes.
 
-**Transitorio Noveno.**
+Décimo Quinto.- Este Decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
-En tanto se expiden o reforman las leyes correspondientes, las funciones que conforme al presente decreto sean competencia del Tribunal de lo Administrativo, seguirán siendo ejercidas por los órganos que hasta este momento las desempeñan, conforme a los procedimientos que actualmente establecen las leyes.
+**ARTICULOS TRANSITORIOS DEL DECRETO NÚMERO 18344**
 
-**Transitorio Décimo.**
+Primero.- La presente reforma entrará en vigor 90 días después de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-El Tribunal de lo Contencioso Administrativo continuará en sus funciones en tanto no se integre el Tribunal de lo Administrativo. Los asuntos que en ese momento se encuentren pendientes de resolución pasarán a conocimiento de este último, el cual deberá dictar las resoluciones que correspondan, ajustándose a la legislación vigente a la fecha en que esos procedimientos iniciaron.
+Segundo.- Los ayuntamientos deberán adecuar sus reglamentos y disposiciones de carácter general conforme a lo dispuesto en este decreto, a mas tardar en un año a partir de su entrada en vigor.
 
-**Transitorio Décimo Primero.**
+**ARTICULOS TRANSITORIOS DEL DECRETO NÚMERO 19117**
 
-En el supuesto de que la LIV Legislatura del Congreso del Estado, tuviera que ratificar la designación de Procurador General de Justicia hecha por el titular del Poder Ejecutivo en los términos del artículo 53 de la Constitución, para este único caso el Congreso deberá ratificar tal designación por voto de por lo menos dos terceras partes de los diputados presentes.
+Primero. El presente decreto entrará en vigor a día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-**Transitorio Décimo Segundo.**
-
-En tanto se expiden o reforman las leyes correspondientes, las funciones que conforme al presente decreto sean competencia del Consejo General del Poder Judicial, seguirán siendo ejercidas por los órganos que hasta este momento las desempeñan, conforme a los procedimientos que actualmente establecen las leyes.
-
-**Transitorio Décimo Tercero.**
-
-Para integrar por primera ocasión el Consejo General del Poder Judicial, en el decreto respectivo se establecerá la duración que tendrá en el cargo cada uno de los consejeros, para los efectos de la sustitución escalonada a que se refiere el artículo 64 de la Constitución.
-
-**Transitorio Décimo Cuarto.**
-
-En tanto se expiden o reforman las leyes correspondientes, las funciones que conforme al presente decreto sean competencia de los jueces municipales, seguirán siendo ejercidas por los órganos que hasta este momento las desempeñan, conforme a los procedimientos que actualmente establecen las leyes.
-
-**Transitorio Décimo Quinto.**
-
-Este decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco."
-
-P.O. 14 DE ENERO DE 1999.
-
-**Artículo Primero.**
-
-Envíese copia certificada del presente proyecto de dictamen de decreto a los 124 ayuntamientos del estado, con el diario de debates, en el que conste las discusiones que hubiere provocado, para que con fundamento a lo establecido por el artículo 117 de la Constitución Política del Estado de Jalisco en vigor, procedan conforme a derecho corresponda.
-
-**Artículo Segundo.**
-
-El presente proyecto de decreto entrará en vigor, al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 15 DE JUNIO DE 1999.
-
-**Transitorio Primero.**
-
-Envíese copia certificada de la presente minuta proyecto de decreto a los 124 ayuntamientos del estado, con el Diario de Debates en el que consten las discusiones que hubiere provocado, para que con fundamento a lo establecido por el artículo 117 de la Constitución Política del Estado de Jalisco en vigor, procedan conforme a derecho corresponda.
-
-**Transitorio SEGUNDO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 1 DE ABRIL DE 2000.
-
-DECRETO NUMERO 17907.
-
-**Transitorio PRIMERO.**
-
-Envíese copia certificada del presente dictamen de decreto a los 124 ayuntamientos del estado, con el Diario de los Debates, en el que conste las discusiones que hubiere provocado, para que con fundamento a lo establecido por el artículo 117 de la Constitución Política del Estado de Jalisco en vigor, procedan conforme a derecho corresponda.
-
-**Transitorio SEGUNDO.**
-
-Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 1 DE ABRIL DE 2000.
-
-DECRETO NUMERO 17990.
-
-**Transitorio PRIMERO.**
-
-Envíese copia certificada del presente dictamen de decreto a los 124 ayuntamiento del estado, con el Diario de los Debates, en el que conste las discusiones que hubiere provocado, para que con fundamento a lo establecido en el artículo 117 de la Constitución Política del Estado de Jalisco en vigor, procedan conforme a derecho corresponde.
-
-**Transitorio SEGUNDO.**
-
-Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 30 DE MAYO DE 2000.
-
-DECRETO NUMERO 18039.
-
-**Transitorio Primero.**
-
-Envíese copia certificada del presente dictamen de decreto de ley a los 124 ayuntamientos del estado, con el diario de debates, en el que consten las discusiones que hubiere provocado, para que con fundamento a lo establecido en el artículo 117 de la Constitución Política del Estado de Jalisco en vigor procedan conforme a derecho corresponda.
-
-**Transitorio Segundo.**
-
-Se derogan las disposiciones legales en el ámbito estatal o municipal, en lo que se opongan a lo previsto en el presente decreto.
-
-**Transitorio Tercero.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 30 DE MAYO DE 2000.
-
-DECRETO NUMERO 18211.
-
-**Transitorio UNICO.**
-
-Una vez que se agote el procedimiento que establecen los artículos 117 y 118 de la Constitución Política de Estado, publíquese el presente decreto en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 30 DE MAYO DE 2000.
-
-DECRETO NUMERO 18228.
-
-**Transitorio PRIMERO.**
-
-Envíese copia certificada del presente dictamen de decreto a los 124 ayuntamientos del estado, con el diario de los debates, en el que conste las discusiones que hubiere provocado, para que con fundamento a lo establecido en el artículo 117 de la Constitución Política del Estado de Jalisco en vigor, procedan conforme a derecho corresponda.
-
-**Transitorio SEGUNDO.**
-
-Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 30 DE MAYO DE 2000.
-
-DECRETO NUMERO 18255.
-
-**Transitorio PRIMERO.**
-
-Envíese copia certificada del presente dictamen de decreto a los 124 ayuntamientos del Estado, con el diario de los debates, en el que consten las discusiones que hubiere provocado, para que con fundamento a lo establecido en el artículo 117 de la Constitución Política del Estado de Jalisco en vigor, procedan conforme a derecho corresponda.
-
-**Transitorio SEGUNDO.**
-
-El presente decreto que contiene la reforma de los artículos 25 de la Constitución Política del Estado y 58 de la Ley Orgánica del Poder Legislativo, entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 1 DE AGOSTO DE 2000.
-
-**Transitorio PRIMERO.**
-
-Envíese copia certificada del presente dictamen de decreto a los 124 Ayuntamientos del Estado, con el diario de los debates, en el que conste las discusiones que hubiere provocado, para que con fundamento a lo establecido en el artículo 117 de la Constitución Política del Estado de Jalisco en vigor, procedan conforme a derecho corresponda en lo relativo a la adición de la fracción VIII del artículo 15 de la misma Constitución.
-
-**Transitorio SEGUNDO.**
-
-El presente Decreto entrará en vigor 60 días después de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 19 DE DICIEMBRE DE 2000.
-
-DECRETO NÚMERO 18344.
-
-**Transitorio PRIMERO.**
-
-La presente reforma entrará en vigor 90 días después de su publicación en el periódico oficial "El Estado de Jalisco".
-
-**Transitorio SEGUNDO.**
-
-Los ayuntamientos deberán adecuar sus reglamentos y disposiciones de carácter general conforme a lo dispuesto en este decreto, a más tardar en un año a partir de su entrada en vigor.
-
-P.O. 19 DE DICIEMBRE DE 2000.
-
-DECRETO NÚMERO 18502.
-
-SE TRANSCRIBEN ÚNICAMENTE LOS TRANSITORIOS DEL DECRETO DE REFORMAS QUE SE RELACIONAN CON LA CONSTITUCIÓN.
-
-...
-
-**Transitorio TERCERO.**
-
-Las disposiciones contenidas en los artículos Primero y Segundo del presente decreto, entrarán en vigor el día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-**Transitorio CUARTO.**
-
-Envíese copia certificada del presente proyecto del dictamen de decreto a los 124 ayuntamientos del Estado, con el diario de debates, en el que conste las discusiones que hubiere provocado, para que con fundamento en lo establecido por el artículo 117 de la Constitución Política del Estado de Jalisco en vigor, procedan conforme a derecho corresponda.
-
-P.O. 15 DE MARZO DE 2001.
-
-**Transitorio PRIMERO.**
-
-: Envíese copia certificada del presente dictamen de decreto a los 124 ayuntamientos del Estado, con el diario de debates, en el que consten las discusiones que hubiere provocado, para que con fundamento en lo establecido por el artículo 117 de la Constitución Política del Estado de Jalisco en vigor, procedan conforme a derecho corresponda.
-
-**Transitorio SEGUNDO.**
-
-: El presente decreto que contiene la reforma de los artículos 30 de la Constitución Política del Estado y 91 de la Ley Orgánica del Poder Legislativo, entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 28 DE ABRIL DE 2001.
-
-**Transitorio PRIMERO.**
-
-Envíese copia certificada del presente dictamen de ley a los 124 ayuntamientos del Estado, con el diario de debates, en el que consten las discusiones que hubiere provocado, para que con fundamento en lo establecido por el artículo 117 de la Constitución Política del Estado de Jalisco, en vigor, procedan conforme a derecho corresponda.
-
-**Transitorio SEGUNDO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 7 DE JUNIO DE 2001.
-
-**Transitorio PRIMERO.**
-
-Envíese copia certificada del presente dictamen de decreto a los 124 ayuntamientos del Estado, con el diario de debates, en el que consten las discusiones que hubiere provocado, para que con fundamento en lo establecido por el artículo 117 de la Constitución Política del Estado de Jalisco en vigor, procedan conforme a derecho corresponda.
-
-**Transitorio SEGUNDO.**
-
-El presente decreto entrará en vigor el primero de marzo del 2001 previa su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 17 DE JULIO DE 2001.
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor a (sic) día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-**Transitorio SEGUNDO.**
-
-Los magistrados al Tribunal Electoral deberán ser nombrados a más tardar el día 22 de julio del año 2001.
+Segundo. Los magistrados al Tribunal Electoral deberán ser nombrados a más tardar el día 22 de julio del año 2001.
 
 Una vez que hubieren tomado protesta los magistrados electorales, deberán nombrar de inmediato al Presidente del Tribunal Electoral, integrar la Sala Permanente del Tribunal Electoral, constituir el Instituto de Investigaciones y Capacitación Electoral y designar a los Directores de dicha Institución.
 
-**Transitorio TERCERO.**
+Tercero. El segundo párrafo del artículo 78, de la Ley Orgánica del Poder Judicial, solo será aplicable a los magistrados electorales que se elijan con posterioridad a la publicación del presente decreto.
 
-El Congreso del Estado, deberá reformar la Legislación Estatal en materia Electoral, en un plazo de 90 días a partir de la vigencia del presente decreto.
+Cuarto. El segundo párrafo del artículo 78, de la Ley Orgánica del Poder Judicial, solo será aplicable a los magistrados electorales que se elijan con posterioridad a la publicación del presente decreto.
 
-**Transitorio CUARTO.**
+Quinto. Se deberán realizar las adecuaciones presupuestales necesarias de acuerdo con las leyes aplicables acorde a nueva estructura del Tribunal Electoral.
 
-El Segundo párrafo del artículo 78, de la Ley Orgánica del Poder Judicial, sólo será aplicable a los magistrados electorales que se elijan con posterioridad a la publicación del presente decreto.
+Sexto. Remítase copia certificada del expediente que se integre con motivo de la presente iniciativa a los 124 Ayuntamientos de la Entidad para los efectos de lo dispuesto por el artículo 117 de la Constitución Política del Estado de Jalisco.
 
-**Transitorio QUINTO.**
+**ARTICULOS TRANSITORIOS DEL DECRETO NÚMERO 19986**
 
-Se deberán realizar las adecuaciones presupuestales necesarias de acuerdo con las leyes aplicables acorde a nueva estructura del Tribunal Electoral.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”, aplicándose lo dispuesto en los siguientes artículos transitorios.
 
-**Transitorio SEXTO.**
+SEGUNDO.- Se abrogan todas las disposiciones legales y reglamentarias que se opongan al presente Decreto.
 
-Remítase copia certificada del expediente que se integre con motivo de la presente iniciativa a los 124 Ayuntamientos de la Entidad para los efectos de lo dispuesto por el artículo 117 de la Constitución Política del Estado de Jalisco.
+TERCERO. La revisión de la cuenta pública, que incluye el informe de avance de gestión financiera, conforme a las disposiciones de este Decreto, se efectuará a partir de la cuenta pública del año 2004. Las revisiones de las cuentas públicas de los años 1999, 2000, 2001, 2002 y 2003 se efectuarán conforme a las disposiciones vigentes en dichos ejercicios.
 
-P.O. 13 DE MARZO DE 2003.
+CUARTO. En todas las disposiciones legales o administrativas; resoluciones, contratos, convenios o actos expedidos o celebrados con anterioridad a la vigencia del presente Decreto, en que se haga referencia a la Contaduría Mayor de Hacienda, se entenderán referidos a la Auditoría Superior del Estado; igualmente, cuando se haga referencia al Contador Mayor, se entenderá referido al Auditor Superior.
 
-**Transitorio PRIMERO.**
+QUINTO. Los asuntos que se encuentren en trámite o en proceso en la Contaduría Mayor de Hacienda al entrar en vigor el presente Decreto, continuarán tramitándose, por la Auditoría Superior del Estado en los términos de las disposiciones vigentes antes de la entrada en vigor del presente Decreto.
 
-Envíese el presente decreto que contiene reformas a la Constitución Política del Estado de Jalisco, junto con los debates que hubiere provocado a los ayuntamientos del Estado, para los efectos del artículo 117 de la Constitución Política del Estado de Jalisco.
+SEXTO. La adición del párrafo octavo del artículo 33 de la Constitución Política del Estado de Jalisco, sólo será aplicable a los decretos que se expidan con posterioridad a la entrada en vigor de este Decreto.
 
-**Transitorio SEGUNDO.**
+SÉPTIMO. Por única (sic) y excepcionalmente, el Contador Mayor de Hacienda que se encuentre en funciones a la entrada en vigor de la presente reforma, durará en su cargo en la calidad de Auditor Superior del Estado hasta el 31 de julio de 2004.
 
-El presente decreto que contiene reformas a la Constitución Política del Estado de Jalisco, entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+OCTAVO. Remítase íntegramente copia certificado (sic) del expediente que se integre con motivo de la presente iniciativa a los 124 ayuntamientos del estado, para los efectos de lo dispuesto por el artículo 117 de la Constitución Política del Estado de Jalisco.
 
-P.O. 24 DE JUNIO DE 2003.
+**ARTICULOS TRANSITORIOS DEL DECRETO NÚMERO 20035**
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente decreto entrará en vigor el 1º. de enero del año 2004, previa su publicación en el periódico oficial “El Estado de Jalisco”.
 
-El presente decreto entrará en vigor el 1° de enero del año 2004, previa su publicación en el periódico oficial "El Estado de Jalisco".
+SEGUNDO.- Previo a la entrada en vigor del presente decreto, el Estado y los municipios deberán realizar las modificaciones legales y reglamentarias, según sea el caso, para el fin de promover el debido cumplimiento del presente decreto, así como incluir en sus respectivos presupuestos a partir del año 2004, una partida para hacer frente a su responsabilidad patrimonial.
 
-**Transitorio SEGUNDO.**
+TERCERO.- De conformidad con el artículo 118 de la Constitución Política del Estado de Jalisco, remítase el presente decreto al Titular del Poder Ejecutivo para su promulgación.
 
-Previo a la entrada en vigor del presente decreto, el Estado y los municipios deberán realizar las modificaciones legales y reglamentarias, según sea el caso, para el fin de promover el debido cumplimiento del presente decreto, así como incluir en sus respectivos presupuestos a partir del año 2004, una partida para hacer frente a su responsabilidad patrimonial.
+**ARTICULOS TRANSITORIOS DEL DECRETO NÚMERO 20256**
 
-**Transitorio TERCERO.**
+PRIMERO.- Remítase el presente decreto al Titular del Poder Ejecutivo del Estado para su promulgación de conformidad a lo establecido por el artículo 118 de la Constitución Política del estado de Jalisco.
 
-De conformidad con el artículo 118 de la Constitución Política del Estado de Jalisco, remítase el presente decreto al Titular del Poder Ejecutivo para su promulgación.
+SEGUNDO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-P.O. 5 DE AGOSTO DE 2003.
+TERCERO.- Con el objetivo de dar conocimiento de estas reformas a las comunidades indígenas, el titular del Poder Ejecutivo Estatal dispondrá que el texto íntegro de este decreto se traduzca a las lenguas de los pueblos indígenas radicados en el Estado, al igual que se establezcan los mecanismos para su plena difusión.
 
-**Transitorio PRIMERO.**
+CUARTO.- Los Poderes del Estado y sus ayuntamientos, deberán realizar las adecuaciones necesarias a las leyes y reglamentos para el cumplimiento de lo establecido en el presente decreto.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco", aplicándose lo dispuesto en los siguientes artículos transitorios.
+**ARTICULOS TRANSITORIOS DEL DECRETO NÚMERO 20138**
 
-**Transitorio SEGUNDO.**
+PRIMERO.- Envíese el presente decreto que contiene reformas a la Constitución Política del Estado de Jalisco, junto con los debates que hubiere provocado, a los ayuntamientos del Estado, para los efectos del artículo 117 de la Constitución Política del Estado de Jalisco.
 
-Se abrogan todas las disposiciones legales y reglamentarias que se opongan al presente Decreto.
+SEGUNDO.- El presente decreto que contiene reformas a la Constitución Política del Estado de Jalisco, entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-**Transitorio TERCERO.**
+TERCERO.- Lo dispuesto en el artículo 59, con relación a la prohibición para ser electo Magistrado a los que hayan sido vicepresidentes municipales, seguirá aplicando durante el año siguiente al término de las administraciones municipales del actual periodo Constitucional 2000-2003.
 
-La revisión de la cuenta pública, que incluye el informe de avance de gestión financiera, conforme a las disposiciones de este Decreto, se efectuará a partir de la cuenta pública del año 2004. Las revisiones de las cuentas públicas de los años 1999, 2000, 2001, 2002 y 2003 se efectuarán conforme a las disposiciones vigentes en dichos ejercicios.
+CUARTO.- La prohibición contenida en el artículo 59, con relación a los síndicos, no aplicará para los síndicos que se desempeñen en el actual periodo Constitucional 2000-2003.
 
-**Transitorio CUARTO.**
+**ARTICULOS TRANSITORIOS DEL DECRETO NÚMERO 20905**
 
-En todas las disposiciones legales o administrativas; resoluciones, contratos, convenios o actos expedidos o celebrados con anterioridad a la vigencia del presente Decreto, en que se haga referencia a la Contaduría Mayor de Hacienda, se entenderán referidos a la Auditoría Superior del Estado; igualmente, cuando se haga referencia al Contador Mayor, se entenderá referido al Auditor Superior.
+PRIMERO. El presente decreto que contiene reformas a la Constitución Política del Estado de Jalisco entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-**Transitorio QUINTO.**
+SEGUNDO. La presente reforma constitucional deja a salvo los derechos de los actuales consejeros para presentarse como candidatos a integrar el Instituto Electoral del Estado de Jalisco.
 
-Los asuntos que se encuentren en trámite o en proceso en la Contaduría Mayor de Hacienda al entrar en vigor el presente Decreto, continuarán tramitándose, por la Auditoría Superior del Estado en los términos de las disposiciones vigentes antes de la entrada en vigor del presente Decreto.
+**ARTICULOS TRANSITORIOS DEL DECRETO NÚMERO 21456**
 
-**Transitorio SEXTO.**
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-La adición del párrafo octavo del artículo 33 de la Constitución Política del Estado de Jalisco, sólo será aplicable a los decretos que se expidan con posterioridad a la entrada en vigor de este Decreto.
+SEGUNDO. Los consejeros designados con anterioridad al presente decreto terminarán su encargo, de conformidad a las normas con las que fueron electos.
 
-**Transitorio SÉPTIMO.**
+TERCERO.- Las reformas al artículo 56 de la Constitución Política del Estado, contenidas en el Artículo Único del presente decreto, aplicarán en beneficio del Presidente del Supremo Tribunal de Justicia electo para el periodo en vigencia.
 
-Por única y excepcionalmente, el Contador Mayor de Hacienda que se encuentre en funciones a la entrada en vigor de la presente reforma, durará en su cargo en la calidad de Auditor Superior del Estado hasta el 31 de julio de 2004.
+**ARTICULOS TRANSITORIOS DEL DECRETO NÚMERO 21857**
 
-**Transitorio OCTAVO.**
+PRIMERO.- Notifíquese a los municipios de Jalisco sobre la propuesta de reforma constitucional, para los efectos legales correspondientes.
 
-Remítase íntegramente copia certificado (sic) del expediente que se integre con motivo de la presente iniciativa a los 124 ayuntamientos del estado, para los efectos de lo dispuesto por el artículo 117 de la Constitución Política del Estado de Jalisco.
+SEGUNDO.- El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
-P.O. 29 DE ABRIL DE 2004.
+**ARTICULOS TRANSITORIOS DEL DECRETO NÚMERO 21928**
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
-Remítase el presente decreto al Titular del Poder Ejecutivo del Estado para su promulgación de conformidad a lo establecido por el artículo 118 de la Constitución Política del Estado de Jalisco.
+SEGUNDO.- Notifíquese a los ayuntamientos del estado de Jalisco para que manifiesten su aprobación, en los términos señalados por el artículo 117 de la Constitución local.
 
-**Transitorio SEGUNDO.**
+TERCERO.- Todos los magistrados del Supremo Tribunal de Justicia del estado de Jalisco, sean numerarios o supernumerarios, continuarán en el desempeño de su encargo por el plazo que para cada uno corresponda de acuerdo a su nombramiento y a las normas establecidas en la propia Constitución, con la calidad de magistrados propietarios y en igualdad de derechos y condiciones.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+CUARTO.- Los actuales magistrados del Supremo Tribunal de Justicia recibirán el haber por retiro a que se refiere el artículo 61 de la Constitución Política del estado de Jalisco y demás disposiciones legales aplicables.
 
-**Transitorio TERCERO.**
+**ARTICULOS TRANSITORIOS DEL DECRETO NÚMERO 22112**
 
-Con el objetivo de dar conocimiento de estas reformas a las comunidades indígenas, el titular del Poder Ejecutivo Estatal dispondrá que el texto íntegro de este decreto se traduzca a las lenguas de los pueblos indígenas radicados en el Estado, al igual que se establezcan los mecanismos para su plena difusión.
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
-**Transitorio CUARTO.**
+SEGUNDO.- Notifíquese a los ayuntamientos del estado de Jalisco, para que manifiesten su aprobación en los términos señalados por el artículo 117 de la Constitución local.
 
-Los Poderes del Estado y sus ayuntamientos, deberán realizar las adecuaciones necesarias a las leyes y reglamentos para el cumplimiento de lo establecido en el presente decreto.
+TERCERO. Se derogan todas las normas y disposiciones que se opongan al presente decreto.
 
-P.O. 2 DE SEPTIEMBRE DE 2004.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO NÚMERO 22222**
 
-**Transitorio PRIMERO.**
+Primero. Envíese a los ayuntamientos del estado la reforma a la Constitución Política del estado de Jalisco en sus artículos 15 fracción VI, 35 fracciones IV, XXIV, XXV y XXXV y 89 primer párrafo, y su adición de un artículo 35-Bis, y el Diario de los Debates, y de resultar que la mayoría de los ayuntamientos la aprueban, hágase la declaratoria de que la reforma propuesta forma parte de la Constitución Política del estado de Jalisco, en los términos del artículo 117 del ordenamiento antes indicado.
 
-Envíese el presente decreto que contiene reformas a la Constitución Política del Estado de Jalisco, junto con los debates que hubiere provocado, a los ayuntamientos del Estado, para los efectos del artículo 117 de la Constitución Política del Estado de Jalisco.
+Segundo. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco, previa declaratoria a la que se refiere el artículo 117 de la Constitución Política.
 
-**Transitorio SEGUNDO.**
+Tercero. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-El presente decreto que contiene reformas a la Constitución Política del Estado de Jalisco, entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+Cuarto. El actual Auditor Superior del Estado durará en el cargo hasta el 31 de julio de 2008, al término del cual podrá ser nuevamente designado, para lo cual deberán observarse los requisitos y procedimientos establecidos en los artículos 29, 30 y 31 de la Ley de Fiscalización y Auditoría Pública del Estado de Jalisco y sus Municipios.
 
-**Transitorio TERCERO.**
+Quinto. En caso de no haber designación de Auditor Superior del Estado al día 1° de agosto de 2008, el actual titular continuará en el cargo en tanto no sea electo uno nuevo o no sea aprobado el actual conforme a los procedimientos establecidos en la ley.
 
-Lo dispuesto en el artículo 59, con relación a la prohibición para ser electo Magistrado a los que hayan sido vicepresidentes municipales, seguirá aplicando durante el año siguiente al término de las administraciones municipales del actual periodo Constitucional 2000-2003.
+Sexto. Una vez que el Congreso de la Unión expida las normas a que se refiere el artículo 73, fracción XXVIII de la Constitución Política de los Estados Unidos Mexicanos, cualquier disposición constitucional estatal o reglamentaria de la misma se entenderá derogada al momento de la entrada en vigor de la legislación federal.
 
-**Transitorio CUARTO.**
+**ARTÍCULOS TRANSITORIOS DEL DECRETO NÚMERO 22228**
 
-La prohibición contenida en el artículo 59, con relación a los síndicos, no aplicará para los síndicos que se desempeñen en el actual periodo Constitucional 2000-2003.
+PRIMERO. El presente decreto entrará en vigor el día siguiente al de su publicación en el periódico oficial El Estado de Jalisco.
 
-P.O. 14 DE SEPTIEMBRE DE 2004.
+SEGUNDO. Para los efectos del artículo 117 de la Constitución Política del estado de Jalisco, remítase a los 125 ayuntamientos del estado, con los debates que hubiere provocado, a efecto de que remitan a esta Legislatura su voto en calidad de integrantes del poder revisor de la Constitución local.
 
-**Transitorio ÚNICO.**
-
-Este decreto que contiene reformas a la Constitución Política del Estado de Jalisco, entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco", previa declaratoria del procedimiento establecido en el artículo 117 de la Constitución Política del Estado.
-
-P.O. 26 DE MARZO DE 2005.
-
-**Transitorio UNICO.**
-
-El presente decreto entrará en vigor al día siguiente de publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 10 DE MAYO DE 2005.
-
-**Transitorio PRIMERO.**
-
-El presente decreto que contiene reformas a la Constitución Política del Estado de Jalisco entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-**Transitorio SEGUNDO.**
-
-La presente reforma constitucional deja a salvo los derechos de los actuales consejeros para presentarse como candidatos a integrar el Instituto Electoral del Estado de Jalisco.
-
-P.O. 13 DE ENERO DE 2007.
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial el "Estado de Jalisco".
-
-**Transitorio SEGUNDO.**
-
-Los consejeros designados con anterioridad al presente decreto terminarán su encargo, de conformidad a las normas con las que fueron electos.
-
-**Transitorio TERCERO.**
-
-Las reformas al artículo 56 de la Constitución Política del Estado, contenidas en el Artículo Único del presente decreto, aplicarán en beneficio del Presidente del Supremo Tribunal de Justicia electo para el período en vigencia.
-
-P.O. 5 DE JULIO DE 2007.
-
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial El Estado de Jalisco.
-
-P.O. 8 DE SEPTIEMBRE DE 2007.
-
-**Transitorio PRIMERO.**
-
-Notifíquese a los municipios de Jalisco sobre la propuesta de reforma constitucional, para los efectos legales correspondientes.
-
-**Transitorio SEGUNDO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
-
-P.O. 19 DE ENERO DE 2008.
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
-
-**Transitorio SEGUNDO.**
-
-Notifíquese a los ayuntamientos del estado de Jalisco para que manifiesten su aprobación, en los términos señalados por el artículo 117 de la Constitución local.
-
-**Transitorio TERCERO.**
-
-Todos los magistrados del Supremo Tribunal de Justicia del estado de Jalisco, sean numerarios o supernumerarios, continuarán en el desempeño de su encargo por el plazo que para cada uno corresponda de acuerdo a su nombramiento y a las normas establecidas en la propia Constitución, con la calidad de magistrados propietarios y en igualdad de derechos y condiciones.
-
-**Transitorio CUARTO.**
-
-Los actuales magistrados del Supremo Tribunal de Justicia recibirán el haber por retiro a que se refieren el artículo 61 de la Constitución Política del estado de Jalisco y demás disposiciones legales aplicables.
-
-P.O. 22 DE ENERO DE 2008.
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
-
-**Transitorio SEGUNDO.**
-
-Notifíquese a los ayuntamientos del estado de Jalisco, para que manifiesten su aprobación en los términos señalados por el artículo 117 de la Constitución local.
-
-**Transitorio TERCERO.**
-
-Se derogan todas las normas y disposiciones que se opongan, al presente decreto.
-
-P.O. 1 DE MAYO DE 2008.
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
-
-**Transitorio SEGUNDO.**
-
-Notifíquese a los municipios del estado de Jalisco sobre la propuesta de reforma constitucional, para los efectos legales correspondientes.
-
-P.O. 3 DE JULIO DE 2008.
-
-**Transitorio Primero.**
-
-Envíese a los ayuntamientos del estado la reforma a la Constitución Política del estado de Jalisco en sus artículos 15 fracción VI, 35 fracciones IV, XXIV, XXV y XXXV y 89 primer párrafo, y su adición de un artículo 35-Bis, y el Diario de los Debates, y de resultar que la mayoría de los ayuntamientos la aprueban, hágase la declaratoria de que la reforma propuesta forma parte de la Constitución Política del estado de Jalisco, en los términos del artículo 117 del ordenamiento antes indicado.
-
-**Transitorio Segundo.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco, previa declaratoria a la que se refiere el artículo 117 de la Constitución Política.
-
-**Transitorio Tercero.**
-
-Se derogan todas las disposiciones que se opongan al presente decreto.
-
-**Transitorio Cuarto.**
-
-El actual Auditor Superior del Estado durará en el cargo hasta el 31 de julio de 2008, al término del cual podrá ser nuevamente designado, para lo cual deberán observarse los requisitos y procedimientos establecidos en los artículos 29, 30 y 31 de la Ley de Fiscalización y Auditoría Pública del Estado de Jalisco y sus Municipios.
-
-**Transitorio Quinto.**
-
-En caso de no haber designación de Auditor Superior del Estado al día 1° de agosto de 2008, el actual titular continuará en el cargo en tanto no sea electo uno nuevo o no sea aprobado el actual conforme a los procedimientos establecidos en la ley.
-
-**Transitorio Sexto.**
-
-Una vez que el Congreso de la Unión expida las normas a que se refiere el artículo 73, fracción XXVIII de la Constitución Política de los Estados Unidos Mexicanos, cualquier disposición constitucional estatal o reglamentaria de la misma se entenderá derogada al momento de la entrada en vigor de la legislación federal.
-
-P.O. 5 DE JULIO DE 2008.
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor el día siguiente al de su publicación en el periódico oficial El Estado de Jalisco.
-
-**Transitorio SEGUNDO.**
-
-Para los efectos del artículo 117 de la Constitución Política del estado de Jalisco, remítase a los 125 ayuntamientos del estado, con los debates que hubiere provocado, a efecto de que remitan a esta Legislatura su voto en calidad de integrantes del poder revisor de la Constitución local.
-
-**Transitorio TERCERO.**
-
-Para los efectos de lo establecido en la fracción V del artículo 12 de la Constitución local, en un plazo no mayor a treinta días naturales contados a partir de la entrada en vigor del presente decreto, el Congreso del Estado procederá a integrar el Consejo General del Instituto Electoral y de Participación Ciudadana del estado de Jalisco, conforme a las siguientes bases:
+TERCERO. Para los efectos de lo establecido en la fracción V del artículo 12 de la Constitución local, en un plazo no mayor a treinta días naturales contados a partir de la entrada en vigor del presente decreto, el Congreso del Estado procederá a integrar el Consejo General del Instituto Electoral y de Participación Ciudadana del estado de Jalisco, conforme a las siguientes bases:
 
 a) Elegirá al Consejero Presidente, cuyo mandato concluirá el 31 de julio de 2011;
 
-b) Elegirá a tres consejeros electorales, que concluirán su mandato el 31 de julio de 2011, y
+b) Elegirá a tres consejeros electorales, que concluirán su mandato el 31 de julio de 2011; y
 
 c) Elegirá a tres consejeros electorales que concluirán su mandato el 31 de julio de 2010.
 
@@ -4334,389 +2569,157 @@ Los consejeros electorales y el Consejero Presidente del Instituto Electoral del
 
 Los consejeros en funciones que opten por no participar en el proceso de integración del nuevo organismo, o que participando, no sean electos mediante el procedimiento que realice el Poder Legislativo, percibirán por concepto de indemnización la cantidad equivalente a los sueldos que hubieren devengado de haber terminado el periodo para el que fueron electos.
 
-**Transitorio CUARTO.**
+CUARTO. El Instituto Electoral deberá elaborar, conforme a las bases que establece esta Constitución, el cálculo de financiamiento público que corresponde a los partidos políticos para los meses de julio a diciembre de 2008. Para estos efectos, se tomará como base el total de ciudadanos inscritos en el Padrón Electoral en el estado de Jalisco, con corte al mes de diciembre de 2007.
 
-El Instituto Electoral deberá elaborar, conforme a las bases que establece esta Constitución, el cálculo de financiamiento público que corresponde a los partidos políticos para los meses de julio a diciembre de 2008. Para estos efectos, se tomará como base el total de ciudadanos inscritos en el Padrón Electoral en el estado de Jalisco, con corte al mes de diciembre de 2007.
+QUINTO. Por única vez el Instituto Electoral deberá establecer, conforme a las bases legales que se expidan, tope de gastos de campaña para gobernador del estado en el año 2008, sólo para efecto de determinar el monto total de financiamiento privado que podrá obtener anualmente cada partido político.
 
-**Transitorio QUINTO.**
-
-Por única vez el Instituto Electoral deberá establecer, conforme a las bases legales que se expidan, tope de gastos de campaña para gobernador del estado en el año 2008, sólo para efecto de determinar el monto total de financiamiento privado que podrá obtener anualmente cada partido político.
-
-**Transitorio SEXTO.**
-
-Para los efectos de la toma de posesión de los cargos de elección popular, se estará conforme a las siguientes bases:
+SEXTO. Para los efectos de la toma de posesión de los cargos de elección popular, se estará conforme a las siguientes bases:
 
 a) Los munícipes electos en el proceso 2009, entrarán en funciones el primero de enero de 2010 y concluirán su encargo el 30 de septiembre de 2012;
 
-b) Los diputados electos en el proceso 2009, entrarán en funciones el primero de febrero de 2010 y concluirán su encargo el día 31 de octubre de 2012, y
+b) Los diputados electos en el proceso 2009, entrarán en funciones el primero de febrero de 2010 y concluirán su encargo el día 31 de octubre de 2012; y
 
 c) El gobernador electo en el proceso de 2012, entrará en funciones el primero de marzo de 2013 y concluirá su encargo el día 5 de diciembre de 2018.
 
-**Transitorio SÉPTIMO.**
+SÉPTIMO. El Congreso del Estado deberá realizar las adecuaciones que correspondan en las leyes respectivas, dentro de los treinta días naturales siguientes a la entrada en vigor del presente decreto.
 
-El Congreso del Estado deberá realizar las adecuaciones que correspondan en las leyes respectivas, dentro de los treinta días naturales siguientes a la entrada en vigor del presente decreto.
+OCTAVO. Se derogan todas las disposiciones que contravengan el presente decreto.
 
-**Transitorio OCTAVO.**
+NOVENO. El Instituto Electoral y de Participación Ciudadana del estado de Jalisco deberá realizar una evaluación de la distribución de distritos locales, con base en el censo general de población que se realice en el año 2010.
 
-Se derogan todas las disposiciones que contravengan el presente decreto.
+DÉCIMO. El proceso electoral 2009, iniciará con la convocatoria que apruebe y publique el Instituto Electoral y de Participación Ciudadana del estado de Jalisco, en la primera semana de diciembre de 2008.
 
-**Transitorio NOVENO.**
+**ARTÍCULOS TRANSITORIOS DEL DECRETO NÚMERO 22224**
 
-El Instituto Electoral y de Participación Ciudadana del estado de Jalisco deberá realizar una evaluación de la distribución de distritos locales, con base en el censo general de población que se realice en el año 2010.
+PRIMERO. El presente decreto entrará en vigor el día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
-**Transitorio DÉCIMO.**
+SEGUNDO. Notifíquese a los municipios del estado de Jalisco sobre la propuesta de reforma constitucional, para los efectos legales correspondientes.
 
-El proceso electoral 2009, iniciará con la convocatoria que apruebe y publique el Instituto Electoral y de Participación Ciudadana del estado de Jalisco, en la primera semana de diciembre de 2008.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO NÚMERO 24394/LX/13**
 
-P.O. 24 DE JULIO DE 2008.
+PRIMERO. El presente decreto entrará en vigor el primero de marzo de dos mil trece, previa su publicación en el periódico oficial El Estado de Jalisco.
 
-**Transitorio PRIMERO.**
+SEGUNDO. Durante el tiempo que dure el procedimiento de ratificación del Fiscal General, el Gobernador del Estado designará libre y directamente a quien deba encargarse del despacho de la Fiscalía General del Estado; la persona designada deberá cumplir los requisitos constitucionales para ser magistrado y acreditar, previo a su designación, los exámenes de control de confianza, de conformidad con la ley.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+TERCERO. En el proceso de creación e instalación de la Fiscalía General del Estado serán respetados los derechos laborales de los servidores públicos y trabajadores, en los términos de ley.
 
-**Transitorio SEGUNDO.**
+De igual forma serán respetados los derechos de los ministerios públicos, secretarios y actuarios del Ministerio Público; los peritos y los elementos operativos de las instituciones policiales se regirán por la fracción XIII del apartado B del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, la Ley General del Sistema Nacional de Seguridad Pública y demás disposiciones legales aplicables.
 
-Notifíquese a los municipios del estado de Jalisco sobre la propuesta de reforma constitucional, para los efectos legales correspondientes.
+CUARTO. No podrá ser Magistrado del Poder Judicial del Estado quien hubiere ocupado el cargo de Procurador General de Justicia del Estado durante el año previo a la designación, en términos del párrafo tercero de la fracción III del artículo 116 de la Constitución Política de los Estados Unidos Mexicanos.
 
-P.O. 2 DE JULIO DE 2009.
+**ARTICULOS TRANSITORIO DEL DECRETO 24859/LX/14**
 
-**Transitorio ÚNICO.**
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco, con excepción de lo establecido en los artículos siguientes.
 
-La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+SEGUNDO. Las disposiciones relativas al sistema de justicia adversarial entrarán en vigor una vez que se publique en el Periódico Oficial “El Estado de Jalisco” la declaratoria de incorporación prevista en el artículo segundo transitorio de la reforma a la Constitución Política de los Estados Unidos Mexicanos publicada en el Diario Oficial de la Federación el 18 de junio de 2008.
 
-P.O. 2 DE DICIEMBRE DE 2010.
+TERCERO. Los tres Poderes del Estado y los gobiernos municipales realizarán las acciones necesarias para aplicar el sistema acusatorio antes del 18 de junio de 2016 en todo el territorio del Estado de Jalisco.
 
-**Transitorio ÚNICO.**
+CUARTO. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+QUINTO. De conformidad con el artículo 118 de la Constitución Política del Estado de Jalisco, remítase el presente decreto al Titular del Poder Ejecutivo para su promulgación.
 
-P.O. 3 DE FEBRERO DE 2011.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 24904/LX/14**
 
-**Transitorio PRIMERO.**
+PRIMERO. El presente Decreto entrará en vigor el día de su publicación en el periódico oficial “El Estado de Jalisco.”
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+SEGUNDO. La reelección de diputados y munícipes aplicará para los electos en la jornada electoral del año 2015.
 
-**Transitorio SEGUNDO.**
+TERCERO. Por única ocasión la jornada electoral del 2018 tendrá lugar el primer domingo de julio de ese año.
 
-Notifíquese y envíese el presente decreto a los ayuntamientos del estado de Jalisco, para que manifiesten su aprobación en los términos señalados por el artículo 117 de la Constitución Política del Estado de Jalisco.
+CUARTO. El personal y recursos materiales del Tribunal Electoral del Poder Judicial del Estado pasarán íntegramente al Tribunal Electoral a que se refiere el presente Decreto. Los derechos laborales del personal serán respetados.
 
-P.O. 28 DE AGOSTO DE 2012.
+QUINTO. El Tribunal Electoral del Estado elaborará independientemente y entregará directamente al Poder Ejecutivo del Estado su proyecto de presupuesto para el ejercicio fiscal del año 2015, en la forma y términos que establezca la ley.
 
-**Transitorio ÚNICO.**
+SEXTO. Se autoriza a la Secretaría de Planeación, Administración y Finanzas a realizar las gestiones y adecuaciones administrativas y presupuestarias necesarias, derivadas del presente decreto, y deberá informar de las mismas al Congreso del Estado.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+SÉPTIMO. El Titular del Poder Ejecutivo deberá enviar al Congreso del Estado la terna para designar al Fiscal Especial en materia de Delitos Electorales dentro de los sesenta días siguientes a la entrada en vigor del presente decreto.
 
-P.O. 27 DE FEBRERO DE 2013.
+OCTAVO. Se derogan las disposiciones que se opongan al presente Decreto.
 
-**Transitorio PRIMERO.**
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 24891/LX/14**
 
-El presente decreto entrará en vigor el primero de marzo de dos mil trece, previa su publicación en el periódico oficial El Estado de Jalisco.
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
-**Transitorio SEGUNDO.**
+SEGUNDO. El Congreso del Estado deberá expedir la legislación secundaria dentro del plazo de un año contado a partir de la entrada en vigor del presente decreto.
 
-Durante el tiempo que dure el procedimiento de ratificación del Fiscal General, el Gobernador del Estado designará libre y directamente a quien deba encargarse del despacho de la Fiscalía General del Estado; la persona designada deberá cumplir los requisitos constitucionales para ser magistrado y acreditar, previo a su designación, los exámenes de control de confianza, de conformidad con la ley.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25437/LXI/15**
 
-**Transitorio TERCERO.**
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
-En el proceso de creación e instalación de la Fiscalía General del Estado serán respetados los derechos laborales de los servidores públicos y trabajadores, en los términos de ley.
-
-De igual forma serán respetados los derechos de los ministerios públicos, secretarios y actuarios del Ministerio Público; los peritos y los elementos operativos de las instituciones policiales se regirán por la fracción XIII del apartado b del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, la Ley General del Sistema Nacional de Seguridad Pública y demás disposiciones legales aplicables.
-
-**Transitorio CUARTO.**
-
-No podrá ser Magistrado del Poder Judicial del Estado quien hubiere ocupado el cargo de Procurador General de Justicia del Estado durante el año previo a la designación, en términos del párrafo tercero de la fracción III del artículo 116 de la Constitución Política de los Estados Unidos Mexicanos.
-
-P.O. 20 DE MARZO DE 2013.
-
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor el día de su publicación en el periódico oficial El Estado de Jalisco.
-
-P.O. 3 DE DICIEMBRE DE 2013.
-
-**Transitorio Único.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
-
-P.O. 17 DE DICIEMBRE DE 2013.
-
-DECRETO NÚMERO 24443/LX/13, POR EL QUE SE REFORMA LA FRACCIÓN II Y SE ADICIONA LA FRACCIÓN X AL ARTÍCULO 15 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO.
-
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco, previo cómputo y declaración de votación mayoritaria de los ayuntamientos, en los términos del artículo 117 de la Constitución Política del Estado de Jalisco.
-
-P.O. 17 DE DICIEMBRE DE 2013.
-
-DECRETO NÚMERO 24457/LX/13, POR EL QUE SE REFORMAN LOS ARTÍCULOS 8° Y 13 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO.
-
-**Transitorio PRIMERO.**
-
-(SIC). El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
-
-P.O. 10 DE ABRIL DE 2014.
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco, con excepción de lo establecido en los artículos siguientes.
-
-**Transitorio SEGUNDO.**
-
-Las disposiciones relativas al sistema de justicia adversarial entrarán en vigor una vez que se publique en el Periódico Oficial “El Estado de Jalisco” la declaratoria de incorporación prevista en el artículo segundo transitorio de la reforma a la Constitución Política de los Estados Unidos Mexicanos publicada en el Diario Oficial de la Federación el 18 de junio de 2008.
-
-**Transitorio TERCERO.**
-
-Los tres Poderes del Estado y los gobiernos municipales realizarán las acciones necesarias para aplicar el sistema acusatorio antes del 18 de junio de 2016 en todo el territorio del Estado de Jalisco.
-
-**Transitorio CUARTO.**
-
-Se derogan todas las disposiciones que se opongan al presente decreto.
-
-**Transitorio QUINTO.**
-
-De conformidad con el artículo 118 de la Constitución Política del Estado de Jalisco, remítase el presente decreto al Titular del Poder Ejecutivo para su promulgación.
-
-P.O. 19 DE JUNIO DE 2014.
-
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
-
-P.O. 8 DE JULIO DE 2014.
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor el día de su publicación en el periódico oficial "El Estado de Jalisco."
-
-**Transitorio SEGUNDO.**
-
-La reelección de diputados y munícipes aplicará para los electos en la jornada electoral del año 2015.
-
-**Transitorio TERCERO.**
-
-Por única ocasión la jornada electoral del 2018 tendrá lugar el primer domingo de julio de ese año.
-
-**Transitorio CUARTO.**
-
-El personal y recursos materiales del Tribunal Electoral del Poder Judicial del Estado pasarán íntegramente al Tribunal Electoral a que se refiere el presente Decreto. Los derechos laborales del personal serán respetados.
-
-**Transitorio QUINTO.**
-
-El Tribunal Electoral del Estado elaborará independientemente y entregará directamente al Poder Ejecutivo del Estado su proyecto de presupuesto para el ejercicio fiscal del año 2015, en la forma y términos que establezca la ley.
-
-**Transitorio SEXTO.**
-
-Se autoriza a la Secretaría de Planeación, Administración y Finanzas a realizar las gestiones y adecuaciones administrativas y presupuestarias necesarias, derivadas del presente decreto, y deberá informar de las mismas al Congreso del Estado.
-
-**Transitorio SÉPTIMO.**
-
-El Titular del Poder Ejecutivo deberá enviar al Congreso del Estado la terna para designar al Fiscal Especial en materia de Delitos Electorales dentro de los sesenta días siguientes a la entrada en vigor del presente decreto.
-
-**Transitorio OCTAVO.**
-
-Se derogan las disposiciones que se opongan al presente Decreto.
-
-P.O. 25 DE NOVIEMBRE DE 2014.
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
-
-**Transitorio SEGUNDO.**
-
-El Congreso del Estado deberá expedir la legislación secundaria dentro del plazo de un año contado a partir de la entrada en vigor del presente decreto.
-
-P.O. 28 DE JULIO DE 2015.
-
-DECRETO NÚMERO 24957/LX/14, POR EL QUE SE ADICIONA UN PÁRRAFO AL ARTÍCULO 52 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO.
-
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
-
-P.O. 28 DE JULIO DE 2015.
-
-DECRETO NÚMERO 25023/LX/14 POR EL QUE SE REFORMAN LOS ARTÍCULOS 4°, 5° Y 15 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO.
-
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
-
-P.O. 12 DE NOVIEMBRE DE 2015.
-
-**Transitorio ÚNICO.**
-
-EI presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "EI Estado de Jalisco".
-
-P.O. 19 DE DICIEMBRE DE 2015.
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
-
-**Transitorio SEGUNDO.**
-
-Los actuales consejeros del Instituto de Transparencia e Información Pública de Jalisco concluirán el periodo para el que fueron electos y podrán ser electos para un nuevo periodo de conformidad con el párrafo siguiente.
+SEGUNDO. Los actuales consejeros del Instituto de Transparencia e Información Pública de Jalisco concluirán el periodo para el que fueron electos y podrán ser electos para un nuevo periodo de conformidad con el párrafo siguiente.
 
 El Comisionado Presidente electo durará en el cargo cinco años; un comisionado será electo por un periodo de cinco años y, por única ocasión, se nombrará un comisionado por un periodo de cuatro años.
 
-P.O. 24 DE MAYO DE 2016.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25795/LXI/16**
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 25795/LXI/16 QUE REFORMA LOS ARTÍCULOS 12, 57 Y 111, DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO”.]*
+PRIMERO. Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-**Transitorio PRIMERO.**
+SEGUNDO: Las remuneraciones de los servidores públicos que al momento de la entrada en vigor del presente decreto se encuentren en contravención con el artículo 111, párrafo segundo, fracciones I y II de esta Constitución, no podrán ser disminuidas, pero permanecerán sin variaciones o incrementos nominales las anualidades que sean necesarias, a fin de ajustarse a los principios, lineamientos y bases establecidos en el presente decreto. Esta regla se aplicará solo durante la vigencia del nombramiento que los servidores estuvieran desempeñando a la entrada en vigor de este decreto, cuando otro nombramiento otorgado de manera posterior, deberá sujetarse a lo establecido por esta Constitución.
 
-Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+TERCERO. El Congreso y los ayuntamientos del Estado, en sus respectivos ámbitos competenciales y dentro de los ciento ochenta días naturales siguientes a su entrada en vigor, expedirán y adecuarán la legislación y normatividad, de conformidad con lo previsto en el presente Decreto, incluyendo las normas que especifiquen, tipifiquen y sancionen las conductas que contravengan o eludan las obligaciones que establece esta reforma constitucional.
 
-**Transitorio SEGUNDO.**
+CUARTO. El Congreso del Estado y los ayuntamientos aprobarán en los presupuestos de egresos, las remuneraciones de los servidores públicos, ajustadas conforme a lo señalado en el artículo 111. De igual forma presupuestarán las remuneraciones de aquellos servidores públicos que se encuentren en el supuesto del artículo segundo transitorio, a efecto de garantizar la no retroactividad de esta reforma durante la vigencia de su nombramiento.
 
-Las remuneraciones de los servidores públicos que al momento de la entrada en vigor del presente decreto se encuentren en contravención con el artículo 111, párrafo segundo, fracciones I y II de esta Constitución, no podrán ser disminuidas, pero permanecerán sin variaciones o incrementos nominales las anualidades que sean necesarias, a fin de ajustarse a los principios, lineamientos y bases establecidos en el presente decreto. Esta regla se aplicará solo durante la vigencia del nombramiento que los servidores estuvieran desempeñando a la entrada en vigor de este decreto, cualquier otro nombramiento otorgado de manera posterior, deberá sujetarse a lo establecido por esta Constitución.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25833/LXI/16**
 
-**Transitorio TERCERO.**
+PRIMERO.- El Presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-El Congreso y los ayuntamientos del Estado, en sus respectivos ámbitos competenciales y dentro de los ciento ochenta días naturales siguientes a su entrada en vigor, expedirán y adecuarán la legislación y normatividad, de conformidad con lo previsto en el presente Decreto, incluyendo las normas que especifiquen, tipifiquen y sancionen las conductas que contravengan o eludan las obligaciones que establece esta reforma constitucional.
+SEGUNDO.- El Congreso del Estado deberá hacer las modificaciones a la legislación estatal secundaria dentro de los treinta días contados a partir de la publicación del presente decreto.
 
-**Transitorio CUARTO.**
+TERCERO. Se deroga todo lo que se contravenga al presente decreto.
 
-El Congreso del Estado y los ayuntamientos aprobarán en los presupuestos de egresos, las remuneraciones de los servidores públicos, ajustadas conforme a lo señalado en el artículo 111. De igual forma presupuestarán las remuneraciones de aquellos servidores públicos que se encuentren en el supuesto del artículo segundo transitorio, a efecto de garantizar la no retroactividad de esta reforma durante la vigencia de su nombramiento.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25839/LXI/16**
 
-P.O. 16 DE JUNIO DE 2016.
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO 25833/LXI/16, QUE MODIFICA LOS ARTÍCULOS 2, 4, 6, 9, 11, 12, 28, 34, 47, 70, 78, 84 Y EL NOMBRE DEL CAPÍTULO I DEL TÍTULO SEGUNDO, DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO, ASÍ COMO ACUERDO LEGISLATIVO 480-LXI-16".]*
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-**Transitorio SEGUNDO.**
-
-El Congreso del Estado deberá hacer las modificaciones a la legislación estatal secundaria dentro de los treinta días contados a partir de la publicación del presente decreto.
-
-**Transitorio TERCERO.**
-
-Se deroga todo lo que contravenga al presente decreto.
-
-P.O. 20 DE AGOSTO DE 2016.
-
-*[N. DE E. TRANSITORIOS DEL "DECRETO 25839/LXI/16 QUE REFORMA LOS ARTÍCULOS 13 Y 55 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO".]*
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
-
-**Transitorio SEGUNDO.**
-
-Para el caso de los créditos vigentes otorgados por el Instituto de Pensiones del Estado de Jalisco, o cualquier otra institución estatal o municipal que otorgue créditos para la vivienda, cuyos montos se actualicen con base al salario mínimo, estos continuarán actualizándose bajo los términos y condiciones que hayan sido estipulados.
+SEGUNDO. Para el caso de los créditos vigentes otorgados por el Instituto de Pensiones del Estado de Jalisco, o cualquier otra institución estatal o municipal que otorgue créditos para la vivienda, cuyos montos se actualicen con base al salario mínimo, estos continuarán actualizándose bajo los términos y condiciones que hayan sido estipulados.
 
 Sin perjuicio de lo señalado en el párrafo anterior, en el evento de que el salario mínimo se incremente por encima de la inflación, la referida institución no podrá actualizar el saldo en moneda nacional de este tipo de créditos a una tasa que supere el crecimiento porcentual de la Unidad de Medida y Actualización durante el mismo año.
 
 El Instituto de Pensiones del Estado de Jalisco, o cualquier otra institución estatal o municipal que otorgue créditos para la vivienda, tendrá el plazo a que hace referencia el artículo sexto transitorio del decreto constitucional federal, en materia de desindexación del salario, para seguir otorgando créditos a la vivienda a que se referencie o actualicen con base al salario mínimo. En el evento de que el salario mínimo se incremente por encima de la inflación, las citadas instituciones no podrán actualizar el saldo en moneda nacional de este tipo de créditos a una tasa que supere el crecimiento porcentual de la Unidad de Medida y Actualización durante el mismo año.
 
-**Transitorio TERCERO.**
-
-Las autoridades estatales y municipales que para el cumplimiento de sus atribuciones utilicen formatos que hagan referencia a salarios mínimos como unidad o referencia para determinar la cuantía de las obligaciones o supuestos previstos en las leyes, podrán seguir usando dichos formatos, en cuyo caso se entenderá hecha la citación a la Unidad de Medida y Actualización.
+TERCERO. Las autoridades estatales y municipales que para el cumplimiento de sus atribuciones utilicen formatos que hagan referencia a salarios mínimos como unidad o referencia para determinar la cuantía de las obligaciones o supuestos previstos en las leyes, podrán seguir usando dichos formatos, en cuyo caso se entenderá hecha la citación a la Unidad de Medida y Actualización.
 
 Dichas autoridades deberán tomar las medidas necesarias para que los formatos que generen a partir del inicio de vigencia de este decreto hagan referencia a la Unidad de Medida y Actualización.
 
-P.O. 20 DE AGOSTO DE 2016.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25859/LXI/16**
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 25841/LXI/16 QUE REFORMA LA FRACCIÓN III DEL APARTADO A DEL ARTÍCULO 4°. DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO”.]*
+PRIMERO. Envíese lo conducente del presente decreto, junto con los debates que hubiere provocado, a los ayuntamientos del Estado, para los efectos del artículo 117 de nuestra constitución local.
 
-**Transitorio ÚNICO.**
+SEGUNDO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25865/LXI/16**
 
-P.O. 20 DE AGOSTO DE 2016.
+PRIMERO. Envíese lo conducente del presente decreto, junto con los debates que hubiere provocado, a los ayuntamientos del Estado, para los efectos del artículo 117 de nuestra Constitución Local.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO 25859/LXI/16 QUE REFORMAN (SIC) LOS ARTÍCULOS 91, FRACCIÓN II, 99 PRIMER PÁRRAFO, DEROGA LA FRACCIÓN III DEL ARTÍCULO 41 Y LOS ARTÍCULOS 100, 101, 102, 103, 104 Y 105 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO".]*
+SEGUNDO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-**Transitorio PRIMERO.**
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25886/LXI/16**
 
-Envíese lo conducente del presente decreto, junto con los debates que hubiere provocado, a los ayuntamientos del Estado, para los efectos del artículo 117 de nuestra constitución local.
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-**Transitorio SEGUNDO.**
+SEGUNDO. Derogado.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+TERCERO. El Congreso del Estado deberá expedir y armonizar la legislación secundaria al presente decreto en materia anticorrupción a más tardar el 18 de julio de 2017.
 
-P.O. 10 DE NOVIEMBRE DE 2016.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25911/LXI/16**
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 25865/LXI/16 QUE REFORMA LOS ARTÍCULOS 15, 26, 35, 35-BIS, 50, 57, 88, 89, 90, 91 Y 92 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO, ASÍ COMO ACUERDO LEGISLATIVO AL-834-LXI-16”.]*
+PRIMERO. Envíese el presente decreto que contiene reformas a la Constitución Política del Estado de Jalisco, para los efectos del artículo 117 de la Constitución Política del Estado de Jalisco.
 
-**Transitorio PRIMERO.**
+SEGUNDO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-Envíese lo conducente del presente decreto, junto con los debates que hubiere provocado, a los ayuntamientos del Estado, para los efectos del artículo 117 de nuestra Constitución Local.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 26373/LXI/16**
 
-**Transitorio SEGUNDO.**
+PRIMERO. El presente decreto entrará en vigor el día siguiente de su publicación en el periódico oficial “El Estado de Jalisco” salvo por lo dispuesto en el artículo siguiente.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
+SEGUNDO. La reforma al artículo 13, fracción IV, de la Constitución Política del Estado entrará en vigor en julio de 2018.
 
-P.O. 26 DE NOVIEMBRE DE 2016.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 26408/LXI/17**
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 25886/LXI/16 QUE REFORMA LOS ARTÍCULOS 8, 12, 15, 21, 35, 50, 80, 85, 92 Y 106 Y SE ADICIONA UN CAPÍTULO VI AL TÍTULO OCTAVO Y UN ARTÍCULO 107 TER, A LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO, ASÍ COMO ACUERDO LEGISLATIVO NÚMERO AL-845-LXI-16”.]*
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco" sin perjuicio de lo previsto en los transitorios siguientes.
 
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
-
-**Transitorio SEGUNDO.**
-
-(DEROGADO, P.O. 24 DE MARZO DE 2017)
-
-**Transitorio TERCERO.**
-
-El Congreso del Estado deberá expedir y armonizar la legislación secundaria al presente decreto en materia anticorrupción a más tardar el 18 de julio de 2017.
-
-P.O. 21 DE FEBRERO DE 2017.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO 25911/LXI/16 QUE REFORMA LA FRACCIÓN X DEL ARTÍCULO 15 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO”.]*
-
-**Transitorio PRIMERO.**
-
-Envíese el presente decreto que contiene reformas a la Constitución Política del Estado de Jalisco, para los efectos del artículo 117 de la Constitución Política del Estado de Jalisco.
-
-**Transitorio SEGUNDO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
-
-P.O. 24 DE MARZO DE 2017.
-
-*[N. DE E. TRANSITORIO DEL "DECRETO 26310/LXI/17, QUE DEROGA EL ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO 25886/LXI/16 Y ANEXO".]*
-
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor el día de su publicación en el periódico oficial El Estado de Jalisco.
-
-P.O. 20 DE MAYO DE 2017.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO 26217/LXI/16 QUE REFORMA EL ARTÍCULO 15 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO, ASÍ COMO ACUERDO LEGISLATIVO AL-1186-LXI-2017”.]*
-
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
-
-P.O. 2 DE JUNIO DE 2017.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO 26373/LXI/17 MEDIANTE EL CUAL SE REFORMAN LOS ARTÍCULOS 6, 12, 13, 18, 70, 73, 74 Y 75, TODOS DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO”.]*
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor el día de su publicación en el periódico oficial “El Estado de Jalisco”, salvo por lo dispuesto en el artículo siguiente.
-
-**Transitorio SEGUNDO.**
-
-La reforma al artículo 13, fracción IV, de la Constitución Política del Estado entrará en vigor en julio de 2018.
-
-P.O. 18 DE JULIO DE 2017.
-
-*[N. DE E. TRANSITORIOS DEL "DECRETO 26408/LXI/17 QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO, EN MATERIA DE COMBATE A LA CORRUPCIÓN, ASÍ COMO ACUERDO LEGISLATIVO AL-1319-LXI-17".]*
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco" sin perjuicio de lo previsto en los transitorios siguientes.
-
-**Transitorio SEGUNDO.**
-
-El Congreso del Estado deberá expedir las leyes y realizar las adecuaciones normativas correspondientes a más tardar el 14 de septiembre de 2017 de conformidad con lo previsto en el presente Decreto.
+SEGUNDO. El Congreso del Estado deberá expedir las leyes y realizar las adecuaciones normativas correspondientes a más tardar el 14 de septiembre de 2017 de conformidad con lo previsto en el presente Decreto.
 
 Asimismo se deberá de expedir la ley de responsabilidad ambiental en un término de 180 días a partir de la entrada en vigor del presente decreto.
 
@@ -4724,23 +2727,19 @@ El Congreso del Estado, deberá emitir las convocatorias y proveer lo necesario,
 
 El Sistema Anticorrupción del Estado de Jalisco y los órganos que esta Constitución ha creado para su implementación y desempeño, deberán estar funcionando a más tardar el primero de enero de 2018.
 
-**Transitorio TERCERO.**
-
-La reforma a los artículos 35 fracciones XVIII y XXXVI y 53 iniciará su vigencia en la misma fecha en que cobren vigencia las reformas a la Ley Orgánica del Poder Ejecutivo y a la Ley Orgánica de la Fiscalía General, ambas del Estado de Jalisco, necesarias para la implementación del presente, previa su publicación en el Periódico Oficial "El Estado de Jalisco".
+TERCERO. La reforma a los artículos 35 fracciones XVIII y XXXVI y 53 iniciará su vigencia en la misma fecha en que cobren vigencia las reformas a la Ley Orgánica del Poder Ejecutivo y a la Ley Orgánica de la Fiscalía General, ambas del Estado de Jalisco, necesarias para la implementación del presente, previa su publicación en el Periódico Oficial "El Estado de Jalisco".
 
 Quien al momento de la entrada en vigor de este Decreto ocupe la titularidad de la Fiscalía General continuará en el cargo sujeto a la posible remoción directa por parte del Ejecutivo del Estado, en cuyo caso la designación del nuevo Fiscal General se realizará conforme a las disposiciones de esta reforma, sin que dicho interinato impida que pueda ser postulado para el cargo definitivo.
 
 En el proceso de transición de la Fiscalía General del Estado como dependencia del Ejecutivo del Estado a organismo constitucional autónomo a que se refiere este Decreto, serán respetados los derechos laborales así como los derivados de la relación jurídica administrativa del personal de la Fiscalía General del Estado, en los términos de ley.
 
-En tanto se elige al Fiscal Especializado en Combate a la Corrupción, el Fiscal Central será el facultado para substanciar los procesos de investigación relacionado (sic) por posibles hechos de corrupción.
+En tanto se elige al Fiscal Especializado en Combate a la Corrupción, el Fiscal Central será el facultado para substanciar los procesos de investigación relacionado por posibles hechos de corrupción.
 
 Con el objeto de que el periodo de renovación del cargo de Fiscal General y Fiscal Especializado en Combate a la Corrupción no coincidan y puedan escalonarse, por única ocasión, el Fiscal Especializado en Combate a la Corrupción durará en su cargo ocho años.
 
 Para la elección del Fiscal Especializado en Combate a la Corrupción, el Congreso del Estado emitirá una convocatoria pública abierta a la sociedad.
 
-**Transitorio CUARTO.**
-
-En tanto se adecua la legislación secundaria en materia de responsabilidades administrativas y se designan a los magistrados del Tribunal de Justicia Administrativa, encargados de resolver los asuntos en esta materia, las salas unitarias del Tribunal de Justicia Administrativa tendrán las competencias que establece la Ley General de Responsabilidades Administrativas, para la resolución de juicios y recursos, a la que corresponderá conocer como primer instancia jurisdiccional; a su vez, el Pleno del Tribunal será competente para conocer de los recursos en contra de las resoluciones de las salas unitarias como segunda instancia jurisdiccional.
+CUARTO. En tanto se adecua la legislación secundaria en materia de responsabilidades administrativas y se designan a los magistrados del Tribunal de Justicia Administrativa, encargados de resolver los asuntos en esta materia, las salas unitarias del Tribunal de Justicia Administrativa tendrán las competencias que establece la Ley General de Responsabilidades Administrativas, para la resolución de juicios y recursos, a la que corresponderá conocer como primer instancia jurisdiccional; a su vez, el Pleno del Tribunal será competente para conocer de los recursos en contra de las resoluciones de las salas unitarias como segunda instancia jurisdiccional.
 
 Las referencias que hagan otras leyes y reglamentos al Tribunal de lo Administrativo, se entenderán hechas al Tribunal de Justicia Administrativa.
 
@@ -4754,25 +2753,17 @@ b) Un segundo magistrado durará en su cargo un periodo de seis años y
 
 c) Un tercer magistrado durará en su cargo un periodo de siete años.
 
-**Transitorio QUINTO.**
-
-En tanto se adecua la legislación local en materia de responsabilidades administrativas, la Auditoría Superior del Estado, en el ejercicio de sus atribuciones, estará a lo dispuesto por lo establecido por la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado de Jalisco y la Ley General de Responsabilidades Administrativas.
+QUINTO. En tanto se adecua la legislación local en materia de responsabilidades administrativas, la Auditoría Superior del Estado, en el ejercicio de sus atribuciones, estará a lo dispuesto por lo establecido por la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado de Jalisco y la Ley General de Responsabilidades Administrativas.
 
 En tanto se expida la ley estatal en materia de fiscalización superior, la revisión y los procedimientos de fiscalización de la cuenta pública se llevarán conforme a lo dispuesto por la legislación vigente al momento de presentar la cuenta pública.
 
-**Transitorio SEXTO.**
+SEXTO. En tanto se nombran a los titulares de los órganos internos de control, asumirán sus competencias quienes hayan venido ejerciendo las atribuciones de los órganos de control disciplinario, contralorías o cualquier otro ente con funciones análogas cualquiera que sea su denominación.
 
-En tanto se nombran a los titulares de los órganos internos de control, asumirán sus competencias quienes hayan venido ejerciendo las atribuciones de los órganos de control disciplinario, contralorías o cualquier otro ente con funciones análogas cualquiera que sea su denominación.
-
-**Transitorio SÉPTIMO.**
-
-El Congreso del Estado deberá elegir a los titulares de los órganos internos de control de los organismos constitucionales autónomos, conforme lo prevé la Constitución Política del Estado de Jalisco, una vez que realice la expedición o armonización legislativa correspondiente.
+SÉPTIMO. El Congreso del Estado deberá elegir a los titulares de los órganos internos de control de los organismos constitucionales autónomos, conforme lo prevé la Constitución Política del Estado de Jalisco, una vez que realice la expedición o armonización legislativa correspondiente.
 
 El titular del órgano de control interno del Instituto Electoral y de Participación Ciudadana del Estado de Jalisco que se encuentre en funciones a la entrada en vigor del mismo, continuará en su encargo en los términos en los que fue nombrado.
 
-**Transitorio OCTAVO.**
-
-Los Comités Coordinador y de Participación Social del Sistema Anticorrupción del Estado de Jalisco deberán ser designados conforme a la ley que regule el Sistema Anticorrupción del Estado de Jalisco.
+OCTAVO. Los Comités Coordinador y de Participación Social del Sistema Anticorrupción del Estado de Jalisco deberán ser designados conforme a la ley que regule el Sistema Anticorrupción del Estado de Jalisco.
 
 Por única ocasión y con el propósito de lograr el escalonamiento en el nombramiento de los integrantes del Comité de Participación Social, la Comisión de Selección nombrará a los integrantes del Comité de Participación Social, en los términos siguientes:
 
@@ -4786,339 +2777,151 @@ d) Un integrante que durará en su encargo cuatro años, y
 
 e) Un integrante que durará en su encargo cinco años.
 
-**Transitorio NOVENO.**
+NOVENO. El Poder Ejecutivo del Estado, deberá presentar ante el Congreso del Estado la iniciativa de decreto que contenga las adecuaciones presupuestales y administrativas del ejercicio fiscal en curso que resulten necesarias para la implementación de este Decreto y del Sistema Estatal Anticorrupción en términos de las disposiciones aplicables, en un plazo menor a ciento veinte días posteriores a su entrada en vigor; sin perjuicio de incluir en la iniciativa de Presupuesto de Egresos del Estado para el ejercicio fiscal del año 2018 las previsiones presupuestales necesarias para la implementación completa de esta reforma.
 
-El Poder Ejecutivo del Estado, deberá presentar ante el Congreso del Estado la iniciativa de decreto que contenga las adecuaciones presupuestales y administrativas del ejercicio fiscal en curso que resulten necesarias para la implementación de este Decreto y del Sistema Estatal Anticorrupción en términos de las disposiciones aplicables, en un plazo menor a ciento veinte días posteriores a su entrada en vigor; sin perjuicio de incluir en la iniciativa de Presupuesto de Egresos del Estado para el ejercicio fiscal del año 2018 las previsiones presupuestales necesarias para la implementación completa de esta reforma.
+DÉCIMO. Los procedimientos de responsabilidad administrativa iniciados con anterioridad a la entrada en vigor de la Ley General de Responsabilidades Administrativas continuarán desahogándose y serán concluidos conforme a las disposiciones de la Ley de Responsabilidades de los Servidores Públicos del Estado de Jalisco.
 
-**Transitorio DÉCIMO.**
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 26750/LXI/18**
 
-Los procedimientos de responsabilidad administrativa iniciados con anterioridad a la entrada en vigor de la Ley General de Responsabilidades Administrativas continuarán desahogándose y serán concluidos conforme a las disposiciones de la Ley de Responsabilidades de los Servidores Públicos del Estado de Jalisco.
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-P.O. 1 DE MARZO DE 2018.
+SEGUNDO. Las reformas aprobadas en el presente decreto no serán aplicables a los procesos para la designación o elección de funcionarios iniciados con anterioridad a su publicación.
 
-*[N. DE E. TRANSITORIO DEL "DECRETO 26486/LXI/17 QUE REFORMA LA FRACCIÓN III DEL ARTÍCULO 50 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO".]*
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27254/LXII/19**
 
-**Transitorio ÚNICO.**
+PRIMERO. Este decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 
-El presente decreto entrará en vigor el día 2 de febrero de 2018, previa su publicación en el periódico oficial "El Estado de Jalisco".
-
-P.O. 18 DE OCTUBRE DE 2018.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO 26750/LXI/18 QUE REFORMA LOS ARTÍCULOS 35 BIS, 37 Y 59 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO ASÍ COMO EL ACUERDO LEGISLATIVO AL-2081-LXI-18”.]*
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
-
-**Transitorio SEGUNDO.**
-
-Las reformas aprobadas en el presente decreto no serán aplicables a los procesos para la designación o elección de funcionarios iniciados con anterioridad a su publicación.
-
-P.O. 12 DE MARZO DE 2019.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO 26940/LXI/18 QUE REFORMA LOS ARTÍCULOS 21, 35, 37, 74 Y 81 BIS DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO, ASÍ COMO EL ACUERDO LEGISLATIVO NÚMERO AL-112-LXII-19”.]*
-
-**Transitorio Único.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
-
-P.O. 9 DE ABRIL DE 2019.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO 27254/LXII/19 SE CAMBIA LA DENOMINACIÓN DEL CAPÍTULO I DEL TÍTULO SEGUNDO Y SE REFORMA EL ARTÍCULO 11 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO, EN MATERIA DE PARTICIPACIÓN CIUDADANA”.]*
-
-**Transitorio PRIMERO.**
-
-Este decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
-
-**Transitorio SEGUNDO.**
-
-Las reformas en materia de revocación de mandato entrarán en vigor una vez que la Constitución Política de los Estados Unidos Mexicanos contemple dicha figura en las entidades federativas.
+SEGUNDO. Las reformas en materia de revocación de mandato entrarán en vigor una vez que la Constitución Política de los Estados Unidos Mexicanos contemple dicha figura en las entidades federativas.
 
 Una vez entrando en vigor el mecanismo de revocación de mandato, su regulación se ajustará en los términos que establezca la Constitución Política de los Estados Unidos Mexicanos.
 
-P.O. 3 DE SEPTIEMBRE DE 2019.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27269/LXII/19**
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO 27269/LXII/19 MEDIANTE EL CUAL SE REFORMA EL ARTÍCULO 71 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO, ASÍ COMO ACUERDO NÚMERO 28-LXII-19, EMITIDO POR EL CONGRESO DEL ESTADO DE JALISCO".]*
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-**Transitorio PRIMERO.**
+SEGUNDO. En respeto a la estabilidad laboral de los Magistrados que integran el Tribunal Electoral del Estado de Jalisco, el Pleno se integrará por 03 tres Magistrados una vez que fenezca el nombramiento de los que fueron designados por el Senado de la República el 2 dos de Octubre del 2014 dos mil catorce por el periodo de 5 cinco años.
 
-El presente decreto entrara en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+TERCERO. El Tribunal Electoral deberá de realizar las modificaciones y adecuaciones reglamentarias, presupuestales y administrativas necesarias para dar el cumplimiento debido al presente decreto.
 
-**Transitorio SEGUNDO.**
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27296/LXII/19**
 
-En respeto a la estabilidad laboral de los Magistrados que integran el Tribunal Electoral del Estado de Jalisco, el Pleno se integrará por 03 tres Magistrados una vez que fenezca el nombramiento de los que fueron designados por el Senado de la República el 02 dos de Octubre del 2014 dos mil catorce por el periodo de 05 cinco años.
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-**Transitorio TERCERO.**
+SEGUNDO. Las reformas constitucionales contenidas en los artículos 61 y 66 en lo relativo al periodo de duración en el cargo de los Magistrados del Supremo Tribunal de Justicia y del Tribunal de Justicia Administrativa del Estado de Jalisco, respectivamente, no serán aplicables a aquellos que se encuentren en funciones al momento de la entrada en vigor del presente decreto.
 
-El Tribunal Electoral deberá de realizar las modificaciones y adecuaciones reglamentarias, presupuestales y administrativas necesarias para dar el cumplimiento debido al presente decreto.
+TERCERO. La reforma constitucional contenida en el artículo 63, en lo que respecta a la reelección de jueces de primera instancia cada cuatro años, no será aplicable a quienes ya hayan sido ratificados; lo anterior no comprende la obligación de aprobar las evaluaciones de control de confianza.
 
-P.O. 10 DE SEPTIEMBRE DE 2019.
+CUARTO. El Congreso del Estado deberá aprobar las adecuaciones necesarias a la legislación local, dentro del plazo de noventa días hábiles a partir de la entrada en vigor del presente decreto.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 27296/LXII/19 QUE REFORMA LOS ARTÍCULOS 56, 57, 59, 60, 61, 63, 64, 65 Y 66 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO; EN MATERIA DEL PODER JUDICIAL Y DEL TRIBUNAL DE JUSTICIA ADMINISTRATIVA DEL ESTADO”.]*
+QUINTO. El Poder Judicial y el Tribunal de Justicia Administrativa dispondrán de un plazo de noventa días naturales a partir de la aprobación de las adecuaciones en sus respectivas leyes orgánicas, para crear el sistema de evaluación de control de confianza al que se refieren respectivamente los artículos 56 y 65 de esta Constitución. Una vez creado el sistema de evaluación de control de confianza, los magistrados y jueces que se encuentren en funciones, dispondrán de un plazo máximo de seis meses para acreditar haber aprobado las evaluaciones de control de confianza.
 
-**Transitorio PRIMERO.**
+SEXTO. Para efectos de cumplir con el último párrafo de los artículos 60 y 66, a partir de la siguiente vacante de magistrado o magistrada que se genere después de la entrada en vigor o que exista al momento de la entrada en vigor del presente decreto, se emitirán las convocatorias públicas una exclusiva para aspirantes mujeres y una exclusiva para aspirantes hombres y así sucesivamente, para lograr la igualdad en el número de magistrados entre hombres y mujeres.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+SÉPTIMO. El órgano a que se refiere el artículo 56 y 65 del presente decreto, deberá estar certificado en sus procesos de evaluación por organismos debidamente acreditados y reconocidos.
 
-**Transitorio SEGUNDO.**
+OCTAVO. Se derogan todas las disposiciones legales que se opongan al presente decreto.
 
-Las reformas constitucionales contenidas en los artículos 61 y 66 en lo relativo al periodo de duración en el cargo de los Magistrados del Supremo Tribunal de Justicia y del Tribunal de Justicia Administrativa del Estado de Jalisco, respectivamente, no serán aplicables a aquellos que se encuentren en funciones al momento de la entrada en vigor del presente decreto.
+**ARTÍCULOS TRANSITORIOS DEL DECRERO 27380/LXII/19**
 
-**Transitorio TERCERO.**
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-La reforma constitucional contenida en el artículo 63, en lo que respecta a la reelección de jueces de primera instancia cada cuatro años, no será aplicable a quienes ya hayan sido ratificados; lo anterior no comprende la obligación de aprobar las evaluaciones de control de confianza.
+SEGUNDO. El Congreso del Estado, deberá en un plazo de noventa días, a partir de la entrada en vigor del presente decreto, expedir la normatividad reglamentaria del artículo 117 Bis.
 
-**Transitorio CUARTO.**
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27917**
 
-El Congreso del Estado deberá aprobar las adecuaciones necesarias a la legislación local, dentro del plazo de noventa días hábiles a partir de la entrada en vigor del presente decreto.
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-**Transitorio QUINTO.**
+SEGUNDO. El Congreso del Estado deberá armonizar a más tardar el día 30 de junio de 2020 las disposiciones del Código Electoral del Estado de Jalisco aplicables a la presente reforma constitucional.
 
-El Poder Judicial y el Tribunal de Justicia Administrativa dispondrán de un plazo de noventa días naturales a partir de la aprobación de las adecuaciones en sus respectivas leyes orgánicas, para crear el sistema de evaluación de control de confianza al que se refieren respectivamente los artículos 56 y 65 de esta Constitución. Una vez creado el sistema de evaluación de control de confianza, los magistrados y jueces que se encuentren en funciones, dispondrán de un plazo máximo de seis meses para acreditar haber aprobado las evaluaciones de control de confianza.
+TERCERO. Por única ocasión y por una cuestión extraordinaria, con motivo de la contingencia sanitaria ocasionada por la enfermedad COVID-19, el siguiente proceso electoral en el que se elegirán diputados locales y munícipes, cuya jornada electoral será el primer domingo de junio de 2021, iniciará en la primera semana del mes de enero de ese año. Asimismo, las campañas electorales para diputados locales y munícipes tendrán una duración máxima de 30 días. El Consejo General del instituto Electoral y de Participación Ciudadana del Estado de Jalisco deberá aprobar el calendario integral del proceso electoral, cuando menos 30 días antes del inicio del proceso electoral, en lo relativo a las fechas para el proceso previstas por los artículos 156, 157, 183, 184 213, 214, 229, 232, y 240, y demás aplicables del Código Electoral del Estado de Jalisco en cuanto a lo siguiente:
 
-**Transitorio SEXTO.**
+1\. Fecha de expedición de la convocatoria para Consejeros Distritales y Municipales Electorales.
 
-Para efectos de cumplir con el último párrafo de los artículos 60 y 66, a partir de la siguiente vacante de magistrado o magistrada que se genere después de la entrada en vigor o que exista al momento de la entrada en vigor del presente decreto, se emitirán las convocatorias públicas una exclusiva para aspirantes mujeres y una exclusiva para aspirantes hombres y así sucesivamente, para lograr la Igualdad en el número de magistrados entre hombres y mujeres.
+2\. Fecha de instalación e inicio de funciones de los Consejos Distritales y Municipales Electorales.
 
-**Transitorio SÉPTIMO.**
+3\. Fecha para el registro de métodos de selección de candidatos de los partidos políticos.
 
-El órgano a que se refiere el artículo 56 y 65 del presente decreto, deberá estar certificado en sus procesos de evaluación por organismos debidamente acreditados y reconocidos.
+4\. Fecha para el registro de convenios de coalición de los partidos políticos.
 
-**Transitorio OCTAVO.**
+5\. Fecha para registro de plataforma de los partidos políticos.
 
-Se derogan todas las disposiciones legales que se opongan al presente decreto.
+6\. Fecha de inicio de los procesos internos para selección de candidatos de los partidos políticos.
 
-P.O. 2 DE OCTUBRE DE 2019.
+7\. Plazos para el registro interno de precandidatos en los partidos políticos.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 27380/LXII/19 QUE ADICIONA UN ARTÍCULO 117 BIS A LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO, ASÍ COMO EL ACUERDO LEGISLATIVO 30-LXII-19 POR EL QUE SE DECLARA APROBADA DICHA REFORMA CONSTITUCIONAL".]*
+8\. Fecha de inicio de las precampañas.
 
-**Transitorio PRIMERO.**
+9\. Plazos para la presentación de las solicitudes de registro de candidatos.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+10\. Fecha de inicio de las campañas.
 
-**Transitorio SEGUNDO.**
+11\. Fecha de emisión de la convocatoria dirigida a los ciudadanos interesados en postularse como candidatos independientes.
 
-El Congreso del Estado, deberá en un plazo de noventa días, a partir de la entrada en vigor del presente decreto, expedir la normatividad reglamentaria del artículo 117 Bis.
+12\. Fecha de presentación de la manifestación de la intención de los ciudadanos que pretendan postularse como candidatos independientes.
 
-P.O. 1 DE JULIO DE 2020.
+13\. Fecha para el inicio del acopio de firmas de apoyo ciudadano de candidatos independientes.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 27917/LXII/20 QUE REFORMA LOS ARTÍCULOS 6°, 11, 12, 13, 18, 19, 20, 21, 22, 23, 37, 73, 74, 75, Y 76 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DEL ESTADO (SIC) DE JALISCO EN MATERIA ELECTORAL”.]*
+Así mismo deberá emitir la convocatoria respectiva del proceso electoral local ordinario 2021.
 
-**Transitorio PRIMERO.**
+Para tales efectos, se faculta al Consejo General del instituto Electoral y de Participación Ciudadana del Estado de Jalisco para ajustar los plazos y términos del proceso electoral local ordinario 2021, en relación con los previstos en el Código Electoral del Estado de Jalisco. (Este Artículo corresponde al Tercero de los Transitorios del Decreto 27917/20 publicado en el periódico Oficial Estado de Jalisco el primero de Julio del 2020 y fue declarado invalido en tercer resolutivo de la sentencia derivada de la Acción de Inconstitucionalidad 165/2020 y sus acumuladas 166/2020 y 234/2020 pronunciada por el Pleno de la Suprema Corte de Justicia de la Nación, surtiendo efectos a partir del 30 de septiembre del 2020).
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+**ARTÍCULOS TRANSITORIOS AL DECRETO 28437/LXII/21**
 
-**Transitorio SEGUNDO.**
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-El Congreso del Estado deberá armonizar a más tardar el día 30 de junio de 2020 las disposiciones del Código Electoral del Estado de Jalisco aplicables a la presente reforma constitucional.
+SEGUNDO. Para efectos de la reforma constitucional envíese a los municipios del estado de Jalisco para su aprobación constitucional de conformidad al artículo 117 del mismo ordenamiento.
 
-*NOTA: EL 29 DE SEPTIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS OCTAVO, NOVENO, TEMA 3.1, DÉCIMO PRIMERO Y DÉCIMO CUARTO, ASÍ COMO EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 165/2020 Y SUS ACUMULADAS 166/2020 Y 234/2020, DECLARÓ LA INVALIDEZ DEL ARTÍCULO TRANSITORIO TERCERO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 30 DE SEPTIEMBRE DE 2020, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+TERCERO. Se otorga un plazo de 365 días hábiles para que se realicen las reformas, modificaciones y armonizaciones necesarias para el debido cumplimiento del presente dictamen de decreto.
 
-**Transitorio TERCERO.**
+**ARTÍCULOS TRANSITORIOS AL DECRETO 28504/LXII/21**
 
-POR ÚNICA OCASIÓN Y POR UNA CUESTIÓN EXTRAORDINARIA, CON MOTIVO DE LA CONTINGENCIA SANITARIA OCASIONADA POR LA ENFERMEDAD COVID-19, EL SIGUIENTE PROCESO ELECTORAL EN EL QUE SE ELEGIRÁN DIPUTADOS LOCALES Y MUNÍCIPES, CUYA JORNADA ELECTORAL SERÁ EL PRIMER DOMINGO DE JUNIO DE 2021, INICIARÁ EN LA PRIMERA SEMANA DEL MES DE ENERO DE ESE AÑO. ASIMISMO, LAS CAMPAÑAS ELECTORALES PARA DIPUTADOS LOCALES Y MUNÍCIPES TENDRÁN UNA DURACIÓN MÁXIMA DE 30 DÍAS. EL CONSEJO GENERAL DEL INSTITUTO ELECTORAL Y DE PARTICIPACIÓN CIUDADANA DEL ESTADO DE JALISCO DEBERÁ APROBAR EL CALENDARIO INTEGRAL DEL PROCESO ELECTORAL, CUANDO MENOS 30 DÍAS ANTES DEL INICIO DEL PROCESO ELECTORAL, EN LO RELATIVO A LAS FECHAS PARA EL PROCESO PREVISTAS POR LOS ARTÍCULOS 156, 157, 183, 184 213, 214, 229, 232, Y 240, Y DEMÁS APLICABLES DEL CÓDIGO ELECTORAL DEL ESTADO DE JALISCO EN CUANTO A LO SIGUIENTE:
+PRIMERO. Envíese lo conducente del presente decreto, junto con los debates que hubiere provocado a los ayuntamientos del Estado para los efectos del artículo 117 de nuestra constitución local.
 
-1\. FECHA DE EXPEDICIÓN DE LA CONVOCATORIA PARA CONSEJEROS DISTRITALES Y MUNICIPALES ELECTORALES.
+SEGUNDO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-2\. FECHA DE INSTALACIÓN E INICIO DE FUNCIONES DE LOS CONSEJOS DISTRITALES Y MUNICIPALES ELECTORALES.
+**ARTÍCULOS TRANSITORIOS AL DECRETO 28786/LXIII/22**
 
-3\. FECHA PARA EL REGISTRO DE MÉTODOS DE SELECCIÓN DE CANDIDATOS DE LOS PARTIDOS POLÍTICOS.
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco”.
 
-4\. FECHA PARA EL REGISTRO DE CONVENIOS DE COALICIÓN DE LOS PARTIDOS POLÍTICOS.
+SEGUNDO. Para efectos de lo dispuesto en el artículo 50 fracción XXVII de la Constitución Política del Estado de Jalisco que se reforma a través de este decreto, el Gobernador del Estado deberá realizar la revisión de los convenios vigentes, dentro de los primeros 6 meses a la entrada en vigor del presente decreto.
 
-5\. FECHA PARA REGISTRO DE PLATAFORMA DE LOS PARTIDOS POLÍTICOS.
+TERCERO. El Congreso del Estado deberá crear el marco normativo que regirá el Sistema Tributario Estatal dentro de los ciento ochenta días naturales siguientes a la entrada en vigor del presente decreto.
 
-6\. FECHA DE INICIO DE LOS PROCESOS INTERNOS PARA SELECCIÓN DE CANDIDATOS DE LOS PARTIDOS POLÍTICOS.
+CUARTO. A efecto de establecer condiciones más equitativas en las participaciones que les correspondan a los municipios, a partir del primero de enero de 2024 el porcentaje a distribuir será el 23% del total de las percepciones que obtenga el Estado correspondiente al fondo general de participaciones y respecto del 1% que se adicione se priorizarán como parámetros para su distribución los principios resarcitorios relativos al índice de marginación y combate a la pobreza. El Congreso del Estado contará con el término de noventa días para resolver las iniciativas y hacer las adecuaciones legales que correspondan a la Ley de Coordinación Fiscal del Estado de Jalisco y sus Municipios que deriven en esta disposición.
 
-7\. PLAZOS PARA EL REGISTRO INTERNO DE PRECANDIDATOS EN LOS PARTIDOS POLÍTICOS.
+**ARTÍCULOS TRANSITORIOS AL DECRETO 28826/LXIII/22**
 
-8\. FECHA DE INICIO DE LAS PRECAMPAÑAS.
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-9\. PLAZOS PARA LA PRESENTACIÓN DE LAS SOLICITUDES DE REGISTRO DE CANDIDATOS.
+SEGUNDO. Se autoriza al titular del Poder Ejecutivo del Estado para hacer los ajustes presupuestales necesarios para el cumplimiento del presente decreto.
 
-10\. FECHA DE INICIO DE LAS CAMPAÑAS.
+TERCERO. El Instituto Electoral y de Participación Ciudadana del Estado de Jalisco debe realizar las adecuaciones y ajustes presupuestales correspondientes en las prerrogativas para los partidos políticos emitiendo Acuerdo General que se ajuste al presente decreto.
 
-11\. FECHA DE EMISIÓN DE LA CONVOCATORIA DIRIGIDA A LOS CIUDADANOS INTERESADOS EN POSTULARSE COMO CANDIDATOS INDEPENDIENTES.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29229/LXIII/23**
 
-12\. FECHA DE PRESENTACIÓN DE LA MANIFESTACIÓN DE LA INTENCIÓN DE LOS CIUDADANOS QUE PRETENDAN POSTULARSE COMO CANDIDATOS INDEPENDIENTES.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-13\. FECHA PARA EL INICIO DEL ACOPIO DE FIRMAS DE APOYO CIUDADANO DE CANDIDATOS INDEPENDIENTES.
+SEGUNDO. Los efectos de lo dispuesto en este Decreto serán aplicados a partir de la proyección, programación y presupuestación del Presupuesto de Egresos del Estado para el ejercicio fiscal 2024.
 
-ASÍ MISMO DEBERÁ EMITIR LA CONVOCATORIA RESPECTIVA DEL PROCESO ELECTORAL LOCAL ORDINARIO 2021.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29540/LXIII/24**
 
-PARA TALES EFECTOS, SE FACULTA AL CONSEJO GENERAL DEL INSTITUTO ELECTORAL Y DE PARTICIPACIÓN CIUDADANA DEL ESTADO DE JALISCO PARA AJUSTAR LOS PLAZOS Y TÉRMINOS DEL PROCESO ELECTORAL LOCAL ORDINARIO 2021, EN RELACIÓN CON LOS PREVISTOS EN EL CÓDIGO ELECTORAL DEL ESTADO DE JALISCO.
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-P.O. 6 DE JULIO DE 2021.
+SEGUNDO. Las disposiciones relativas a la proyección, programación y presupuestación de la Universidad de Guadalajara, contenidas en los párrafos tercero y cuarto de la fracción IV del artículo 15 reformado mediante el presente decreto, serán aplicables a partir del ejercicio fiscal 2025.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 28326/LXII/21 QUE REFORMA LOS ARTÍCULOS 62 FRACCIÓN X, RECORRIÉNDOSE LAS FRACCIONES SUBSECUENTES Y EL 64, AMBOS DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO”.]*
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29529/LXIII/24**
 
-**Transitorio PRIMERO.**
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+SEGUNDO. El Congreso del Estado de Jalisco deberá incorporar en su legislación orgánica las figuras de los instrumentos de control político, así como su formato de desarrollo.
 
-P.O. 14 DE DICIEMBRE DE 2021.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29842/LXIV/25**
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 28374/LXII/21 QUE REFORMA EL ARTÍCULO 4º DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO, ASÍ COMO EL ACUERDO LEGISLATIVO 142/LXIII/21 EN EL QUE SE DECLARA APROBADO DICHO DECRETO CONFORME AL ARTÍCULO 117 DE LA PROPIA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO”.]*
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-**Transitorio PRIMERO.**
+SEGUNDO. El Congreso del Estado tendrá un plazo de 90 días naturales contados a partir de la entrada en vigor del presente decreto, para realizar las reformas a las leyes estatales que se requieran.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
-
-P.O. 14 DE DICIEMBRE DE 2021.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO 28437/LXII/21 QUE REFORMA LOS ARTÍCULOS 60, 61, 106 Y 116 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO, ASÍ COMO EL ACUERDO LEGISLATIVO 143/LXIII/21 EN EL QUE SE DECLARA APROBADO DICHO DECRETO CONFORME AL ARTÍCULO 117 DE LA PROPIA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO.]*
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
-
-**Transitorio SEGUNDO.**
-
-Para efectos de la reforma constitucional envíese a los municipios del estado de Jalisco para su aprobación constitucional de conformidad al artículo 117 del mismo ordenamiento.
-
-**Transitorio TERCERO.**
-
-Se otorga un plazo de 365 días hábiles para que se realicen las reformas, modificaciones y armonizaciones necesarias para el debido cumplimiento del presente dictamen de decreto.
-
-P.O. 19 DE FEBRERO DE 2022.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO 28504/LXII/21 QUE REFORMA LA FRACIÓN (SIC) I DEL ARTÍCULO 62 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO”.]*
-
-**Transitorio PRIMERO.**
-
-Envíese lo conducente del presente decreto, junto con los debates que hubiere provocado a los ayuntamientos del Estado para los efectos del artículo 117 de nuestra constitución local.
-
-**Transitorio SEGUNDO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
-
-P.O. 16 DE JUNIO DE 2022.
-
-*[N. DE E. TRANSITORIOS DEL "DECRETO 28786/LXIII/22 QUE REFORMA LOS ARTÍCULOS 15, 35 Y 50 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO".]*
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
-
-**Transitorio SEGUNDO.**
-
-Para efectos de lo dispuesto en el artículo 50 fracción XXVII de la Constitución Política del Estado de Jalisco que se reforma a través de este decreto, el Gobernador del Estado deberá realizar la revisión de los convenios vigentes, dentro de los primeros 6 meses a la entrada en vigor del presente decreto.
-
-**Transitorio TERCERO.**
-
-El Congreso del Estado deberá crear el marco normativo que regirá el Sistema Tributario Estatal dentro de los ciento ochenta días naturales siguientes a la entrada en vigor del presente decreto.
-
-**Transitorio CUARTO.**
-
-A efecto de establecer condiciones más equitativas en las participaciones que les correspondan a los municipios, a partir del primero de enero de 2024 el porcentaje a distribuir será el 23% del total de las percepciones que obtenga el Estado correspondiente al fondo general de participaciones y respecto del 1% que se adicione se priorizarán como parámetros para su distribución los principios resarcitorios relativos al índice de marginación y combate a la pobreza. El Congreso del Estado contará con el término de noventa días para resolver las iniciativas y hacer las adecuaciones legales que correspondan a la Ley de Coordinación Fiscal del Estado de Jalisco y sus Municipios que deriven en esta disposición.
-
-P.O. 27 DE OCTUBRE DE 2022.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO 28826/LXIII/22 QUE REFORMA EL ARTÍCULO 13 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO.]*
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
-
-**Transitorio SEGUNDO.**
-
-Se autoriza al titular del Poder Ejecutivo del Estado para hacer los ajustes presupuestales necesarios para el cumplimiento del presente decreto.
-
-**Transitorio TERCERO.**
-
-El Instituto Electoral y de Participación Ciudadana del Estado de Jalisco debe realizar las adecuaciones y ajustes presupuestales correspondientes en las prerrogativas para los partidos políticos emitiendo Acuerdo General que se ajuste al presente decreto.
-
-P.O. 27 DE OCTUBRE DE 2022.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO 28827/LXIII/22 QUE REFORMA LOS ARTÍCULOS 21 Y 74 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO”.]*
-
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
-
-P.O. 14 DE MARZO DE 2023.
-
-*[N. DE E. TRANSITORIO DEL "DECRETO 28863/LXIII/22 QUE REFORMA EL ARTÍCULO 4º DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO".]*
-
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
-
-P.O. 16 DE MARZO DE 2023.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO 28843/LXIII/22 QUE REFORMA EL ARTÍCULO 4° DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO, ASÍ COMO EL ACUERDO LEGISLATIVO 184/LXIII/23 QUE DECLARA APROBADA LA MINUTA DE DICHO DECRETO”.]*
-
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
-
-P.O. 25 DE JULIO DE 2023.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO 29229/LXII/23 QUE REFORMA EL ARTÍCULO 57 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO”.]*
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-**Transitorio SEGUNDO.**
-
-Los efectos de lo dispuesto en este Decreto serán aplicados a partir de la proyección, programación y presupuestación del Presupuesto de Egresos del Estado para el ejercicio fiscal 2024.
-
-P.O. 27 DE JULIO DE 2023.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO 29183/LXIII/23 QUE REFORMA EL ARTÍCULO 4° DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO”.]*
-
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
-
-P.O. 27 DE JULIO DE 2023.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO 29218/LXIII/23 QUE REFORMA LOS ARTÍCULOS 21, 37 Y 74 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO”.]*
-
-**Transitorio ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 14 DE MARZO DE 2024.
-
-*[N. DE E. TRANSITORIOS DEL "DECRETO 29540/LXIII/24 DEL CONGRESO DEL ESTADO QUE REFORMA EL ARTÍCULO 15 FRACCIÓN IV DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO, ASÍ COMO EL ACUERDO LEGISLATIVO 257/ LXIII/24 QUE DECLARA APROBADA LA MINUTA DE DICHO DECRETO".]*
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-**Transitorio SEGUNDO.**
-
-Las disposiciones relativas a la proyección, programación y presupuestación de la Universidad de Guadalajara, contenidas en los párrafos tercero y cuarto de la fracción IV del artículo 15 reformado mediante el presente decreto, serán aplicables a partir del ejercicio fiscal 2025.
-
-P.O. 12 DE OCTUBRE DE 2024.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO 29529/LXIII/24 DEL CONGRESO DEL ESTADO QUE REFORMA EL ARTÍCULO 35 FRACCIÓN XXX DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO, ASÍ COMO EL ACUERDO LEGISLATIVO 283/LXIII/24 QUE DECLARA APROBADA LA MINUTA DE DICHO DECRETO”.]*
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
-
-**Transitorio SEGUNDO.**
-
-El Congreso del Estado de Jalisco deberá incorporar en su legislación orgánica las figuras de los instrumentos de control político, así como su formato de desarrollo.
-
-P.O. 16 DE OCTUBRE DE 2025.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO 29842/LXIV/25 DEL CONGRESO DEL ESTADO, QUE REFORMA LOS ARTÍCULOS 9, 21, 35, 74, 97, 106 Y 107 TER, DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO”.]*
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-**Transitorio SEGUNDO.**
-
-El Congreso del Estado tendrá un plazo de 90 días naturales contados a partir de la entrada en vigor del presente decreto, para realizar las reformas a las leyes estatales que se requieran.
-
-**Transitorio TERCERO.**
-
-El Órgano Constitucional Autónomo denominado Instituto de Transparencia, Información Pública y Protección de Datos Personales del Estado de Jalisco se extinguirá en un plazo máximo de 90 días naturales contados a partir de la entrada en vigor del presente decreto o antes si entran en vigor las reformas a las leyes estatales a las que son referidas en el transitorio segundo del presente dictamen.
+TERCERO. El Órgano Constitucional Autónomo denominado Instituto de Transparencia, Información Pública y Protección de Datos Personales del Estado de Jalisco se extinguirá en un plazo máximo de 90 días naturales contados a partir de la entrada en vigor del presente decreto o antes si entran en vigor las reformas a las leyes estatales a las que son referidas en el transitorio segundo del presente dictamen.
 
 Se autoriza al Poder Ejecutivo para que, a través de la Secretaría de Administración, realice la extinción del organismo, facultándola para desempeñar actos de administración, dominio y pleitos y cobranzas, así como suscribir u otorgar títulos de crédito, incluyendo aquellas facultades que, en cualquier materia, requieran de poder o cláusula especial, y para realizar cualquier acción que coadyuve a la conclusión del proceso de extinción.
 
@@ -5130,96 +2933,362 @@ La Comisión estará conformada por un representante del Archivo General del Est
 
 La Comisión estará facultada para emitir criterios y adoptar las determinaciones administrativas necesarias para la extinción del organismo y ejecutar las acciones que correspondan para el cumplimiento de la normatividad aplicable.
 
-**Transitorio CUARTO.**
+CUARTO. En el proceso de extinción del Órgano Constitucional Autónomo, denominado Instituto de Transparencia, Información Pública y Protección de Datos Personales del Estado de Jalisco, la Secretaría de Administración deberá garantizar en todo momento el respeto estricto de los derechos laborales de los servidores públicos y trabajadores de dicho organismo en los términos de ley que corresponda a cada trabajador, considerando laudos de conformidad con la Ley para los Servidores Públicos del Estado de Jalisco y sus Municipios.
 
-En el proceso de extinción del Órgano Constitucional Autónomo, denominado Instituto de Transparencia, Información Pública y Protección de Datos Personales del Estado de Jalisco, la Secretaría de Administración deberá garantizar en todo momento el respeto estricto de los derechos laborales de los servidores públicos y trabajadores de dicho organismo en los términos de ley que corresponda a cada trabajador, considerando laudos de conformidad con la Ley para los Servidores Públicos del Estado de Jalisco y sus Municipios.
+QUINTO. Los Comisionados del Instituto de Transparencia, Información Pública y Protección de Datos Personales del Estado de Jalisco, así como la persona Titular de su Órgano Interno de Control, concluirán su encargo en el momento que se extinga el organismo garante de conformidad con el transitorio segundo y tercero del presente dictamen.
 
-**Transitorio QUINTO.**
+SEXTO. Los remanentes presupuestales del Instituto de Transparencia y Acceso a la Información Pública que resultaren de la extinción del organismo serán entregados a la Secretaría de Administración. Los recursos materiales con que cuente el Instituto serán transferidos a la Contraloría del Estado.
 
-Los Comisionados del Instituto de Transparencia, Información Pública y Protección de Datos Personales del Estado de Jalisco, así como la persona Titular de su Órgano Interno de Control, concluirán su encargo en el momento que se extinga el organismo garante de conformidad con el transitorio segundo y tercero del presente dictamen.
+SÉPTIMO. Quedan derogadas todas las disposiciones que se opongan a este decreto.
 
-**Transitorio SEXTO.**
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 30207/LXIV/26**
 
-Los remanentes presupuestales del Instituto de Transparencia y Acceso a la Información Pública que resultaren de la extinción del organismo serán entregados a la Secretaría de Administración. Los recursos materiales con que cuente el Instituto serán transferidos a la Contraloría del Estado.
+PRIMERO. – El presente Decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-**Transitorio SÉPTIMO.**
+SEGUNDO. – El Congreso del Estado de Jalisco, en el ámbito de su competencia, armonizará las leyes secundarias que resulten necesarias para adecuarlas al contenido del presente Decreto. Entre tanto, se aplicarán en lo conducente de manera directa las disposiciones constitucionales en la materia y, supletoriamente, las leyes electorales que no se contrapongan al presente Decreto.
 
-Quedan derogadas todas las disposiciones que se opongan a este decreto.
+TERCERO. – La integración de los Ayuntamientos prevista en el artículo 73, fracción II, surtirá efectos a partir del periodo administrativo municipal subsecuente.
 
-P.O. 17 DE JULIO DE 2026.
+CUARTO. – El Instituto Electoral y de Participación Ciudadana del Estado de Jalisco y el Tribunal Electoral del Estado de Jalisco revisarán y adecuarán sus disposiciones normativas, administrativas y presupuestarias para garantizar el cumplimiento de lo previsto en el presente Decreto.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 30207/LXIV/2026 DEL CONGRESO DEL ESTADO QUE REFORMA LOS ARTÍCULOS 11, 12, 13, 18, 26, 69 Y 73 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO, EN MATERIA POLÍTICO-ELECTORAL, ASÍ COMO EL ACUERDO LEGISLATIVO 347/LXIV/26 QUE DECLARA MINUTA DE DICHO DECRETO”.]*
+QUINTO. - El Instituto Electoral y de Participación Ciudadana del Estado de Jalisco, tendrá hasta antes de los noventa días del inicio del proceso electoral estatal, para emitir los lineamientos para la implementación del régimen de transparencia reforzada de candidaturas.
 
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
-
-**Transitorio SEGUNDO.**
-
-El Congreso del Estado de Jalisco, en el ámbito de su competencia, armonizará las leyes secundarias que resulten necesarias para adecuarlas al contenido del presente Decreto. Entre tanto, se aplicarán en lo conducente de manera directa las disposiciones constitucionales en la materia y, supletoriamente, las leyes electorales que no se contrapongan al presente Decreto.
-
-**Transitorio TERCERO.**
-
-La integración de los Ayuntamientos prevista en el artículo 73, fracción II, surtirá efectos a partir del periodo administrativo municipal subsecuente.
-
-**Transitorio CUARTO.**
-
-El Instituto Electoral y de Participación Ciudadana del Estado de Jalisco y el Tribunal Electoral del Estado de Jalisco revisarán y adecuarán sus disposiciones normativas, administrativas y presupuestarias para garantizar el cumplimiento de lo previsto en el presente Decreto.
-
-**Transitorio QUINTO.**
-
-El Instituto Electoral y de Participación Ciudadana del Estado de Jalisco, tendrá hasta antes de los noventa días del inicio del proceso electoral estatal, para emitir los lineamientos para la implementación del régimen de transparencia reforzada de candidaturas.
-
-**Transitorio SEXTO.**
-
-Las reformas contempladas en el artículo 26 surtirán sus efectos a partir del inicio de la Legislatura subsecuente. Los recursos públicos que resulten como economías o ahorros en los presupuestos anuales derivados de las reducciones realizadas en cumplimiento a este artículo tal como queda reformado, quedarán en el patrimonio de la Hacienda Pública del Estado de Jalisco.
+SEXTO. – Las reformas contempladas en el artículo 26 surtirán sus efectos a partir del inicio de la Legislatura subsecuente. Los recursos públicos que resulten como economías o ahorros en los presupuestos anuales derivados de las reducciones realizadas en cumplimiento a este artículo tal como queda reformado, quedarán en el patrimonio de la Hacienda Pública del Estado de Jalisco.
 
 Los Poderes Ejecutivo y Legislativo del Estado propiciarán que los recursos excedentes se destinen a obras de infraestructura pública en beneficio de la población, en los términos de la legislación aplicable, garantizando en todo momento los principios de legalidad, honradez, transparencia y austeridad.
 
-**Transitorio SÉPTIMO.**
+SÉPTIMO. – Se derogan todas las disposiciones que se opongan a lo dispuesto en el presente Decreto.
 
-Se derogan todas las disposiciones que se opongan a lo dispuesto en el presente Decreto.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29838/LXIV/25**
 
-P.O. 27 DE AGOSTO DE 2026.
+Primero. El presente Decreto entrara en vigor al día siguiente al de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-*[N. DE E. TRANSITORIO DEL "DECRETO 30201/LXIV/26 DEL CONGRESO DEL ESTADO QUE REFORMA EL PÁRRAFO QUINTO Y SE ADICIONA UN SEXTO PÁRRAFO RECORRIENDO EN SU ORDEN LOS SUBSECUENTES DE LA FRACCIÓN VI DEL ARTÍCULO 9; Y SE ADICIONA LA FRACCIÓN XXXIX DEL ARTÍCULO 35 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO, ASÍ COMO EL ACUERDO LEGISLATIVO 346/LXIV/26 QUE DECLARA APROBADA LA MINUTA DE DICHO DECRETO".]*
+Segundo. El Congreso del Estado tendrá un plazo de 180 días naturales a partir de la entrada en vigor del presente Decreto, para realizar las adecuaciones a las leyes que correspondan.
 
-**Transitorio PRIMERO.**
+Tercero. La Fiscalía Especializada en la Investigación del Delito de Tortura, entrará en funciones una vez que entren en vigor las reformas legales de las leyes secundarias.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+Cuarto. La estructura, procedimientos y atribuciones que se venían ejerciendo por la Fiscalía General del Estado en la materia, continuaran aplicándose hasta la entrada en funciones de la Fiscalía Especializada en la Investigación del Delito de Tortura.
 
-P.O. 19 DE SEPTIEMBRE DE 2026.
+Quinto. El Gobierno del Estado de Jalisco, deberá realizar las adecuaciones administrativas y presupuestales correspondientes para el cumplimiento gradual de las atribuciones de la Fiscalía Especializada en la Investigación del Delito de Tortura, en el siguiente ejercicio presupuestal.
 
-*[N. DE E. TRANSITORIO DEL "DECRETO 30177/LXIV/26 DEL CONGRESO DEL ESTADO QUE REFORMA EL ARTÍCULO 4 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO, ASÍ COMO EL ACUERDO LEGISLATIVO 352/LXIV/26 QUE DECLARA APROBADA LA MINUTA DE DICHO DECRETO".]*
+Sexto. Una vez realizadas las adecuaciones administrativas y presupuestales por parte del Gobierno del Estado de Jalisco, el Congreso del Estado deberá emitir la Convocatoria para la elección de Fiscal Especializado en la Investigación del Delito de Tortura
 
-**Transitorio Único.**
+TABLA DE REFORMAS Y ADICIONES
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco"
+2175\. Se reforman los artículos 13, 14, 19, 25 fracción II, 35 fracciones II y III, 42, 50, 51 y 66; se adiciona la fracción IV del artículo 25 y se suprime la fracción X del artículo 35, publicado en el Periódico Oficial El Estado de Jalisco del día 16 de septiembre 1922.
 
-P.O. 29 DE OCTUBRE DE 2026.
+2420\. Se reforma el artículo 8, publicado en el Periódico Oficial El Estado de Jalisco del día 26 de septiembre de 1924.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO 29838/LXIV/25 DEL CONGRESO DEL ESTADO QUE REFORMAN LOS ARTÍCULOS 21, 35, 35 BIS, 53, 59 Y 74 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO, ASÍ COMO EL ACUERDO LEGISLATIVO 321/LXIV/25 QUE DEJA SIN EFECTOS LA MINUTA DE ACUERDO LEGISLATIVO 315/LXIV/25 Y DECLARA APROBADA LA MINUTA DE DICHO DECRETO".]*
+2988\. Se reforman los artículos 8, 20 y 35, publicado en el Periódico Oficial El Estado de Jalisco del día 19 de febrero de 1927.
 
-**Transitorio Primero.**
+3494\. Se reforma el artículo 9, publicado en el Periódico Oficial El Estado de Jalisco del día 27 de septiembre de 1928.
 
-El presente Decreto entrara en vigor al día siguiente al de su publicación en el Periódico Oficial "El Estado de Jalisco".
+3683\. Se reforman los artículos 13 y 35, publicado en el Periódico Oficial El Estado de Jalisco del día 27 de junio de 1931.
 
-**Transitorio Segundo.**
+3737\. Se reforman los artículos 8, 9, 12, 14, 23 fracción XII, 25 fracción IV, 31 y 35 fracciones V y IX, publicado en el Periódico Oficial El Estado de Jalisco del día 27 de octubre de 1932.
 
-El Congreso del Estado tendrá un plazo de 180 días naturales a partir de la entrada en vigor del presente Decreto, para realizar las adecuaciones a las leyes que correspondan.
+3984\. Se reforma el artículo 42, publicado en el Periódico Oficial El Estado de Jalisco del día 21 de marzo de 1935.
 
-**Transitorio Tercero.**
+4522\. Se reforman los artículos 23 fracciones VIII, IX y XII, 29, 31, 37, 40 y 42, publicado en el Periódico Oficial El Estado de Jalisco del día 25 de marzo de 1939.
 
-La Fiscalía Especializada en la Investigación del Delito de Tortura, entrará en funciones una vez que entren en vigor las reformas legales de las leyes secundarias.
+5218\. Se reforma el artículo 28 (período de gobierno de 6 años), publicado en el Periódico Oficial El Estado de Jalisco del día 18 de febrero de 1947.
 
-**Transitorio Cuarto.**
+5342\. Se reforman los artículos 8, 37 y 42, publicado en el Periódico Oficial El Estado de Jalisco del día 6 de abril de 1948.
 
-La estructura, procedimientos y atribuciones que se venían ejerciendo por la Fiscalía General del Estado en la materia, continuaran aplicándose hasta la entrada en funciones de la Fiscalía Especializada en la Investigación del Delito de Tortura.
+5373\. Se reforman los artículos 4 fracción III, 8 y 37, publicado en el Periódico Oficial El Estado de Jalisco del día 25 de septiembre de 1948.
 
-**Transitorio Quinto.**
+5375\. Se declara que las reformas a los artículos 4 fracción III, 8 y 37 aprobadas por decreto 5373 forman parte de la Constitución, publicado en el Periódico Oficial El Estado de Jalisco del día 25 de septiembre de 1948.
 
-El Gobierno del Estado de Jalisco, deberá realizar las adecuaciones administrativas y presupuestales correspondientes para el cumplimiento gradual de las atribuciones de la Fiscalía Especializada en la Investigación del Delito de Tortura, en el siguiente ejercicio presupuestal.
+5505\. Se reforma el artículo 31, publicado en el Periódico Oficial El Estado de Jalisco del día 2 de marzo de 1950.
 
-**Transitorio Sexto.**
+5525\. Se declara que las reformas al artículo 31 aprobadas por decreto 5505 forman parte de la Constitución, publicado en el Periódico Oficial El Estado de Jalisco del día 7 de marzo 1950.
 
-Una vez realizadas las adecuaciones administrativas y presupuestales por parte del Gobierno del Estado de Jalisco, el Congreso del Estado deberá emitir la Convocatoria para la elección de Fiscal Especializado en la Investigación del Delito de Tortura
+5965\. Se reforma el artículo 4 fracción III (voto a la mujer), publicado en el Periódico Oficial El Estado de Jalisco del día 6 de noviembre de 1954.
+
+6005\. Se declara que las reformas y adiciones al artículo 4 fracción III aprobadas por decreto 5965 forman parte de la Constitución, publicado en el Periódico Oficial El Estado de Jalisco del día 30 de diciembre de 1954.
+
+7590\. Se reforman los artículos 9, 12 y 23 fracción X, publicado en el Periódico Oficial El Estado de Jalisco del día 18 de abril de 1961.
+
+8131\. Se reforma el artículo 35 adicionando la fracción XVII, publicado en el Periódico Oficial El Estado de Jalisco del día 15 de febrero de 1966.
+
+8377\. Se reforma y adiciona el artículo 25, publicado en el Periódico Oficial El Estado de Jalisco del día 2 de abril de 1968.
+
+8720\. Se reforman los artículos 13 y 66, publicado en el Periódico Oficial El Estado de Jalisco del día 28 de agosto de 1971.
+
+8762\. Se reforma el artículo 38, publicado en el Periódico Oficial El Estado de Jalisco del día 18 de enero de 1972.
+
+8834\. Se reforman y adicionan los artículos 9,10 fracción II (edad diputados 21 años), 23 fracción I, 25 fracciones II y VIII, publicado en el Periódico Oficial El Estado de Jalisco del día 5 de agosto de 1972.
+
+8890\. Se declara que forman parte de la Constitución las reformas y adiciones a los artículos 9, 10 fracción II, 23 fracción I, 25 fracciones II y VIII, publicado en el Periódico Oficial El Estado de Jalisco del día 7 de noviembre de 1972.
+
+9780\. Se reforman y adicionan los artículos 9, 21 y 37 (reforma política), publicado en el Periódico Oficial El Estado de Jalisco del día 24 de octubre de 1978.
+
+9822.Se modifica el artículo 13 (fecha del informe el primer sábado de febrero), publicado en el Periódico Oficial El Estado de Jalisco del día 2 de enero de 1979.
+
+9993\. Se reforma el artículo 55 (responsabilidad por delitos 4 años), publicado en el Periódico Oficial El Estado de Jalisco del día 31 de mayo de 1979.
+
+10982\. Se adiciona la fracción V del artículo 4 (arresto por 48 horas), publicado en el Periódico Oficial El Estado de Jalisco del día 29 de julio de 1982.
+
+11246\. Se reforma el título tercero en su artículo 23 fracciones XII y VIII; título cuarto en sus artículos 32 y 35 fracciones IX y XVI y título séptimo en sus artículos 47 al 57, publicado en el Periódico Oficial El Estado de Jalisco del día 5 de julio de 1983.
+
+11247\. Se reforma el título quinto en sus artículos 36, 37 y 38, publicado en el Periódico Oficial El Estado de Jalisco del día 7 de julio 1983.
+
+11249\. Se reforman los artículos 23 fracciones IV, VIII, XI y XII, los artículos 39, 40, 42 párrafos primero y sexto, 43, 44, 45, 46, 61, 62, 63, 64 y 65 (tribunales de Arbitraje y Contencioso), publicado en el Periódico Oficial El Estado de Jalisco del día 9 de julio de 1983.
+
+11604\. Se reforma el artículo 4 fracción V (arresto 36 horas), publicado en el Periódico Oficial El Estado de Jalisco del día 15 de noviembre de 1984.
+
+12788\. Se reforman y adicionan los artículos 2, 6, 8, 9, 10, 11, 12, 13, 14, 23, 25, 28, 30 y 36 y se agrega los transitorios cuarto, quinto y sexto, publicado en el Periódico Oficial El Estado de Jalisco del día 17 de octubre de 1987.
+
+12943\. Se modifican los artículos 34, 39, 40 fracciones II y IX, 41, 42, 43, 44, 45, 46 y 58 y adiciona la fracción IX del artículo 40. (Inamovilidad del Poder Judicial), publicado en el Periódico Oficial El Estado de Jalisco del día 12 de diciembre de 1987.
+
+13561\. Se adiciona un segundo párrafo al artículo cuarto transitorio y se reforma y adiciona el artículo quinto transitorio, publicado en el Periódico Oficial El Estado de Jalisco del día 19 de enero de 1989.
+
+13587\. Se reforma el artículo 24, publicado en el Periódico Oficial El Estado de Jalisco del día 10 de octubre de 1989.
+
+13749\. Se reforman los artículos 13 y cuarto transitorio segundo párrafo, publicado en el Periódico Oficial El Estado de Jalisco del día 2 de enero de 1990.
+
+14241\. Se reforman y adicionan los artículos 2, 4 fracs. VI y VII, 8, 23 frac. VIII y 36, publicado en el Periódico Oficial El Estado de Jalisco del día 20 de agosto de 1991. Sección II.
+
+*FE DE ERRATAS AL DECRETO 14241. 17 de septiembre de 1991.*
+
+14373\. Se modifica el artículo 29 párrafo segundo y se adicionan los artículos 35 fracción III y los transitorios quinto segundo párrafo y séptimo, publicado en el Periódico Oficial El Estado de Jalisco del día 2 de enero de 1992.
+
+14374\. Se reforma y adiciona los artículos 9 fracción I, 12, 17 párrafo segundo, 23 fracciones VII y XVI, 35 fracción IV, 40 primer párrafo y 49 primer párrafo, publicado en el Periódico Oficial El Estado de Jalisco del día 2 de enero de 1992.
+
+15028.- Modifica la denominación del Capítulo tercero del Título primero y reforma y adiciona los arts. 4, 23 frac. XXIV, 25 frac. VIII, 49 y 50 de la Constitución Política del Estado. (Derechos Humanos).-Ene.28 de 1993. Sec. II.
+
+15030.- Reforma la frac. III del artículo 23, adiciona el artículo 39, reforma el artículo 40 frac. VII y adiciona la frac. X al artículo 43. (Poder Judicial).-Jun.5 de 1993. Sec. II.
+
+15424\. Se reforman los artículos del 1 al 67, y se adicionan los artículos 68 al 112, publicado en el Periódico Oficial El Estado de Jalisco del día 13 de julio de 1994.
+
+16541.- Se reforman los arts. 8 frac. I; 11, 12 primer párrafo y las fracs. I, II y III; 13 fracs. II, III, IV y V; 18 párrafos primero y segundo; 19, 20 primer párrafo; 21 fracs. IV, V, VI, VII y VIII; 25, 26, 28 primer párrafo; 30, 33 párrafos tercero y sexto; 34 primer párrafo; 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111 y 112 y los Capítulos III del Título Segundo; III y IV del Título Octavo; se adicionan las fracciones IV, V, VI, VII, VIII, IX y X del artículo 12; el segundo párrafo del Artículo 13; el párrafo tercero del artículo 18; el segundo párrafo del artículo 19; las fracs. I, II, III, IV y V del artículo 20; la frac. V del artículo 28; séptimo, octavo y noveno párrafos del artículo 33; las fracs. I y II y párrafos segundo, tercero y cuarto del artículo 34; del artículo 35, las fracs. VII, VIII, IX y X por lo que se recorren en su orden las VII, X, XI y XII, para quedar como XI, XII, XIII y XIV; los arts. 113, 114, 115, 116, 117, 118 y 119; se deroga el Capítulo IV del Título Cuarto, denominado De la Diputación Permanente, publicado en el Periódico Oficial El Estado de Jalisco, el día 28 de abril de 1997. Edición especial. No.38-A.
+
+*FE DE ERRATAS AL DECRETO 16541. 29 de abril de 1997. Sec. III.*
+
+17526.-Adiciona un segundo párrafo al artículo 28 fracción I de la Constitución Política del Estado de Jalisco, publicado en el Periódico Oficial El Estado de Jalisco, el día 14 de enero de 1999. Sec. II.
+
+ACUERDO NÚMERO 236/98.- Declara aprobada la adición de un segundo párrafo a la fracción I del artículo 28 de la Constitución Política del Estado de Jalisco.-Aprobado Dic.29 de 1998.
+
+17833.-Se adiciona la fracción IX al artículo 21 de la Constitución Política del Estado de Jalisco.-Jun.15 de 1999. Sec. II.
+
+ACUERDO NÚMERO 398/99.-Declara aprobada la adición de la fracción IX al artículo 21 de la Constitución Política del Estado de Jalisco, aprobada mediante decreto número 17833.-Jun.15 de 1999. Sec. II.
+
+17907.- Se reforma el artículo 74 en su fracción II.- Abr. 1º.de 2000. Sec. II.
+
+17990.- Se reforma el artículo 15 fracciones III, IV, V y VI y se adiciona una fracción VII al propio artículo.- Abr.1º.de 2000. Sec. II.
+
+18039.- Se reforma y adiciona el artículo 108.- May.30 de 2000. Sec. IV.
+
+18211.- Se reforma el artículo 65 primer párrafo.- May.30 de 2000. Sec. IV.
+
+18228.- Se reforma la frac. I del artículo 97.- May.30 de 2000. Sec. IV.
+
+18255.- Se reforma el artículo 25 primer párrafo.- May.30 de 2000. Sec. IV.
+
+18267.- Se adiciona la frac. VIII al artículo 15.-Ago.1º.de 2000. Sec. IV.
+
+18344.- Se reforman los artículos 13 frac. IV, 35 fracs. IV, V y XI, 50, 70 frac. I, 73 fracs. I, II, III y IV, 74, 76 segundo párrafo, 77, 79 fracs. I, III, VIII y IX, 80 frac. III, 81 primer y segundo párrafos, 84 frac. II, 86 segundo y tercer párrafos, 89 primer y segundo párrafos, 93, 97 frac. I, y 111; se adicionan las fracs. VIII y IX al artículo 80, un tercer párrafo al artículo 81, un cuarto párrafo al artículo 86, y un tercer y cuarto párrafo al artículo 89, un segundo párrafo al artículo 100; y se deroga la frac. III del artículo 85.-Dic.19 de 2000. Sec. II.
+
+ACUERDO ECONÓMICO NÚMERO 778/00.-Se declara aprobada, conforme al artículo 117 de la Constitución Política del Estado, la minuta de Proyecto de Decreto número 18344, por la cual se reforman los arts. 13, 35, 50, 70, 73, 74, 76, 77, 79, 80, 86, 89, 97 y 100; adiciona el artículo 74, las fracs. VIII y IX al artículo 80, un tercer y cuarto párrafos al artículo 89; y se deroga la frac. III del artículo 85 de la propia Constitución Política del Estado de Jalisco.-Nov.16 de 2000.
+
+18502.-Se reforman las fracs. XXII y XXIII y se adiciona la frac. XXIV al artículo 50 de la Constitución Política del Estado; se reforman las fracs. II y V del artículo 30 de la Ley Orgánica del Poder Ejecutivo; y se crea la Ley para la Divulgación de la Legislación del Estado.-Dic.19 de 2000. Sec. II.
+
+ACUERDO ECONÓMICO NÚMERO 763/00.-Se declara que las reformas a las fracciones XXII y XXIII y la adición de la fracción XXIV del artículo 50 de la Constitución Política del Estado de Jalisco, aprobadas por decreto 18502, forman parte de la misma.-Nov.16 de 2000.
+
+18601.- Se reforma el artículo 30 (iniciativas desechadas).-Publicación 15 de marzo de 2001.
+
+ACUERDO ECONÓMICO NÚMERO 882/01.-Declara aprobada la minuta de decreto 18601, por la que se reforma el artículo 30 de la Constitución Política así como el artículo 91 de la Ley Orgánica del Poder Legislativo del Estado.-A.-Ene.18 de 2001. P.-Mar.15 de 2001.
+
+18738.- Se reforma la fracción XII del artículo 35 de la Constitución Política del Estado de Jalisco (Consejeros Ciudadanos de la Comisión Estatal de Derechos Humanos).-Abr.28 de 2001. Sec. II.
+
+ACUERDO ECONÓMICO NÚMERO 79/01.-Se declara aprobado el decreto 18738 que reforma la frac. XII del artículo 35 de la Constitución Política del Estado de Jalisco.-Aprobado Abr.26 de 2001.
+
+18785.- Adiciona la frac. X al artículo 21 de la Constitución Política del Estado de Jalisco y reforma los arts. 18 fracción VII y 30 de la Ley Electoral del Estado.-Jun. 7 de 2001. Sec. II.
+
+ACUERDO ECÓNOMICO NÚMERO 94/01.-Declara aprobada conforme al artículo 12 de la Constitución Política del Estado, la minuta de decreto número 18785, por el cual se adiciona la fracción X al artículo 21.-Aprobado May. 3 de 2001.
+
+19117.- Se reforman los artículos 57 párrafo séptimo, 69 primer y segundo párrafos y adicionó los párrafos quinto y sexto, y 71 de la Constitución Política; reforma el artículo 13 párrafo tercero y el Título Cuarto denominado Del Tribunal Electoral del Poder Judicial en sus artículos 74, 75, 77, 78, del 85 al 91, 98 y 99; deroga los artículos del 92 al 97 y adiciona los artículos 100 A, 100 B, 100 C, 100 D, 100 E, 100 F, 100 G, 100 H., 100 I, l00 J, l00 K, l00 L, l00 M, l00 N, l00 Ñ y 100 O de la Ley Orgánica del Poder Judicial, todos estos ordenamientos, del Estado de Jalisco.-Jul.17 de 2001. Sec. VI.
+
+*FE DE ERRATAS AL DECRETO 19117. 5 de diciembre de 2002.*
+
+ACUERDO ECONÓMICO NÚMERO 148/01.-Declara aprobada conforme al artículo 12 de la Constitución Política del Estado, la minuta de decreto número 19117, por el cual se reforman los artículos 57 párrafo séptimo, 69 y 71 de la Constitución Política; reforma el artículo 13 párrafo tercero y el Título Cuarto denominado Del Tribunal Electoral del Poder Judicial en sus artículos 74, 75, 77, 78, del 85 al 91, 98 y 99; deroga los artículos del 92 al 97 y adiciona los artículos 100 A, 100 B, 100 C, 100 D, 100 E, 100 F, 100 G, 100 H., 100 I, l00 J, l00 K, l00 L, l00 M, l00 N, l00 Ñ y 100 O de la Ley Orgánica del Poder Judicial.-Jul.17 de 2001. Sec. VI.
+
+19674.-Se reforman los artículos 61 y 69.-Mar.13 de 2003. Sec. II.
+
+ACUERDO ECONÓMICO NÚMERO 871/03.-Declara que las reformas aprobadas por decreto 19674 a los artículos 61 y 69 de la Constitución Política del Estado, forman parte de la misma.-Mar.13 de 2003. Sec. II.
+
+19986.- Se reforman los artículos 33, séptimo párrafo, 35 fracciones IV, XXIV y XXV, 89, 97 fracción I y 100 primer párrafo, y se adiciona un octavo párrafo al artículo 33 de la Constitución Política del Estado de Jalisco (Auditoría Superior del Estado). -Ago. 5 de 2003. Sec. II.
+
+20035.- Se adiciona al Título Octavo, el Capítulo V denominado “De la Responsabilidad Patrimonial del Estado y los Municipios”, con el artículo 107 bis.-Jun.24 de 2003. Sec. III.
+
+ACUERDO ECONÓMICO 967/03.- Se declara aprobado conforme al art. 117 de la Constitución Política del Estado de Jalisco, la minuta de Decreto número 19986, por el cual se reforman diversos artículos de la propia Constitución.-Ago.14 de 2003. Sec. II.
+
+20256.- Reforma el art. 4º, adiciona un párrafo cuarto al artículo 81 y deroga la frac. III del art. 15.-Abr.29 de 2004. Sec. II.
+
+20138 y Acuerdo Legislativo 329/04.-Se reforman el art. 12 frac. V; la frac. V del art. 59; y el art. 78.-Sep. 2 de 2004. Sec. III.
+
+20514 y Acuerdo Legislativo 393/04.-Reforma los arts. 35 frac. XXIV, 57 y 111.-Sep. 14 de 2004. Sec. II.
+
+20862.-Decreto que adiciona un párrafo al artículo 4 y reforma los artículos 8, 9, 15, 35, 92, 97 y 100.-Mar.26 de 2005. Sec. II.
+
+20905 y Acuerdo Legislativo 935/05.- Reforma los arts.12, 13, 20, 21, 34, 35, 50, 72, 75, 76, 78, 84, 92, 97,100 y 111 (Instituto Electoral).-May. 10 de 2005. Sec. III.
+
+*FE DE ERRATAS AL DECRETO 20905. 28 de mayo de 2005. Sec. II.*
+
+*FE DE ERRATAS AL DECRETO 20905. 1º.de julio de 2006.*
+
+21456/LVII/06.-Reforma los arts. 21, 35, 56, 57, 59, 60, 63, 64, 74, 97 y 102 de la Constitución Política del Estado de Jalisco.-Ene.13 de 2007. Sec. IV.
+
+21754/LVIII/06 y Acuerdo Legislativo 594/LIX/10.- Reforma el art. 56 de la Constitución Política del Estado (Instituto de Justicia Alternativa).-Dic. 2 de 2010. Sec. II.
+
+21861/LVIII/07 y Acuerdo Legislativo 171/LVIII/07.-Reforma los artículos 9º., 35, 97 y 100 de la Constitución Política del Estado de Jalisco.-Jul. 5 de 2007.
+
+21857/LVIII/07.- Se reforma el artículo 50 de la Constitución Política del Estado de Jalisco.-Sep. 8 de 2007. Sec. III.
+
+21928/LVIII/07.- Se reforman los artículos 58 y 61 de la Constitución Política del Estado de Jalisco.-Ene.19 de 2008. Sec. III.
+
+22112/LVIII/07.- Reforma los artículos 56 y 58 de la Constitución Política del Estado de Jalisco.-Ene.22 de 2008. Sec. III.
+
+22137/LVIII/07.- Se adicionan los artículos 35 (fracs. XXXV y XXXVI), 50, 74, 80, 81 Bis y 87 de la Constitución Política del estado de Jalisco (delimitación del territorio, áreas metropolitanas).-May.1º.de 2008. Sec. III.
+
+22222/LVIII/08.- Reforma la Constitución Política del Estado de Jalisco, en sus artículos 15 fracción VI, 35 fracciones IV, XXIV, XXV y XXXV (debe ser XXXIV) y (se omitieron las fracciones XXXV y XXXVI que fueron adicionadas por el decreto 22137), 89 primer párrafo y se adiciona un artículo 35 Bis, se incluye el acuerdo legislativo 551/LVIII/08.-Jul. 3 de 2008. Sec. IV.
+
+22224/LVIII/08.- Se reforman los artículos 3°., 14, 21, 25, 28, 33 y 112 de la Constitución Política del Estado de Jalisco (Contiene el Acuerdo Legislativo 569/LVIII/2008).-Jul.24 de 2008. Sec. II.
+
+22228/LVIII/08.- Se reforman los artículos 12, 13, 18, 20, 24, 35, 38, 42, 57, 70, 73 y 75 y se adiciona el artículo 116-bis de la constitución política del estado de Jalisco (se acorta la entrada en funciones del Gobernador al 6 de diciembre, Diputados al 1º. de noviembre y Munícipes al 1º. de octubre respectivamente, del año de la elección).- Jul. 5 de 2008. Sec. III.
+
+22631/LVIII/09.- Reforma y adiciona el artículo 4 de la Constitución Política y se reforma y adiciona el artículo 228 del Código Penal, ambos ordenamientos del Estado de Jalisco, así como acuerdo legislativo número 778/LVIII/09.-Jul 2 de 2009. Sec. V.
+
+23126/LIX/10.- Reforma el artículo 2º. de la Constitución Política del Estado de Jalisco, así como el Acuerdo Legislativo 682/LIX/10 (estado laico).-Feb. 3 de 2011. Sec. VI.
+
+23941/LIX/11.- Se reforma la denominación del Capítulo III del Título Primero y los arts. 4º., 10, 35 y 50 (Acuerdo Legislativo 1590/LIX/12).-Ago. 28 de 2012. Sec. III.
+
+24394/LX/13.- Reforma los artículos 21 fracción VII, 35 fracción XVIII, 35-Bis fracción VII inciso h), 37 fracción V, 53, 59 fracción V, 97 fracción I, y 100 primer párrafo, de la Constitución Política del Estado de Jalisco. Se publica también su correspondiente Acuerdo Legislativo que declara aprobadas las mencionadas reformas.- Feb. 27 de 2013. Núm. 21 Bis. Edición Especial.
+
+24401/LX/13.- Reforma el artículo 53, párrafo VI de la Constitución Política del Estado de Jalisco y su minuta.- Mar. 20 de 2013. Núm. 30 Bis. Edición Especial.
+
+24548/LX/13.- Se reforma el artículo 74 frac. IX de la Constitución Política del Estado de Jalisco.- Dic. 3 de 2013. Sec. VI.
+
+24443/LX/13.- Se reforma la frac. II y se adiciona la frac. X al art. 15 de la Constitución Política del Estado de Jalisco. Se publica también el acuerdo legislativo 644/LX/13 que declara aprobadas las mencionadas reformas.- Dic. 17 de 2013. Sec. VIII.
+
+24457/LX/13.- Reforma los artículos 8º y 13 de la Constitución Política del Estado de Jalisco. Se publica también el acuerdo legislativo 645/LX/13 que declara aprobadas las mencionadas reformas.- Dic. 17 de 2013. Sec. VIII.
+
+24859/LX/14.- Reforma los artículos 6º, 7º y 8º de la Constitución Política del Estado de Jalisco. Abr.- 10 de 2014 Sec. IV
+
+24563/LX/13.- Se reforma el artículo 15 de la Constitución Política del Estado de Jalisco.- Jun. 19 de 2014 Sec II.
+
+24904/LX/14.- Se reforman los artículos 6, 12, 13, 18, 20, 21, 22, 26, 35, 53, 56, 57, 64, 68, 69, 70, 71, 72, 73, 75, 92, 97, 100, 109 y 111; se adiciona un capítulo III al Título Sexto, denominado “Del Tribunal Electoral del Estado” e integrado por los artículos 68 a 71, y se recorre en su número y orden el actual capítulo III para ser capítulo IV, conservando su denominación “Del Tribunal de Arbitraje y Escalafón” e integrado por el artículo 72, todos de la Constitución Política del Estado de Jalisco.- Jul. 8 de 2014 Sec. V
+
+24891/LX/14.- Se reforma el artículo 4° de la Constitución Política del Estado de Jalisco.- Nov. 25 de 2014 sec. II.
+
+24957/LX/14.- Se adiciona un párrafo al artículo 52 de la Constitución Política del Estado de Jalisco.- Jul. 28 de 2015 sec. II. (Acción de inconstitucionalidad 75/2015, promovida por la Procuradora General de la República. Sep. 24 de 2016 sec. III)
+
+25023/LX/14.- Se reforman los artículos 4º, 5º y 15 de la Constitución Política del Estado de Jalisco.- Jul. 28 de 2015 sec. II.
+
+25422/LX/15.- Se reforma el artículo 53 de la Constitución Política del Estado de Jalisco.- Nov. 12 de 2015 sec. VI. (El 20 de febrero de 2017, el pleno de la Suprema Corte de Justicia de la Nación, en los considerandos quinto y sexto así como en el resolutivo tercero de la Sentencia dictada al resolver la acción de inconstitucionalidad 134/2015, declaró la invalidez del párrafo segundo del artículo 53, reformado mediante decreto 25422/LX/15, la cual surtió efectos el 21 de febrero de 2017, dicha acción de inconstitucionalidad, puede ser consultada en el Periódico Oficial El Estado de Jalisco de fecha Jun. 15 de 2017 sec.III).
+
+25437/LXI/15.- Se reforman los artículos 4º, 9º. 15, 35, 97 100 y 111 de la Constitución Política del Estado de Jalisco.- Dic. 19 de 2015 sec. LVII.
+
+25795/LXI/16.- Se reforman los artículos 12, 57 y 111 de la Constitución Política del Estado de Jalisco.- May. 24 de 2016. sec. III.
+
+25833/LXI/16.- Se reforman los artículos 2, 4, 6, 9, 11, 12, 28, 34, 47, 70, 78, 84 y se modifica el nombre del Capítulo I del Título Segundo de la Constitución Política del Estado de Jalisco.- Jun. 16 de 2016 sec. V. (Participación Ciudadana)
+
+25839/LXI/16.- Se reforman los artículos 13 y 55 de la Constitución Política del Estado de Jalisco.- Ago. 20 de 2016 sec. VII.
+
+25841/LXI/16.- Se reforma la fracción III del apartado A del artículo 4º de la Constitución Política del Estado de Jalisco.- Ago. 20 de 2016 sec. VII.
+
+25859/LXI/16.- Se reforman los artículos 91 y 99 y se derogan los artículos 100, 101, 102, 103, 104 y 105 de la Constitución Política del Estado de Jalisco (fuero).- Ago. 20 de 2016 sec. VII.
+
+25865/LXI/16.- Se reforman los artículos 15, 26, 35, 35-BIS, 50, 57, 88, 89, 90, 91 y 92 de la Constitución Política del Estado de Jalisco.- Nov. 10 de 2016 sec. IV.
+
+25886/LX/16.- Se reforman los artículos 8, 12, 15, 21, 35, 50, 80, 85, 92 y 106 y se adiciona un Capítulo VI al Título Octavo y un artículo 107 Ter, a la Constitución Política del Estado de Jalisco.- Nov. 26 de 2016 sec. LIV
+
+*Fe de erratas al decreto 25886/LX/16.- Mar. 25 de 2017 sec. XI.*
+
+25911/LXI/16.- Se reforma la fracción X del artículo 15 de la Constitución Política del Estado de Jalisco.- Feb. 21 de 2017 sec. V.
+
+26310/LXI/17, que deroga el Artículo Segundo Transitorio del decreto 25886/LXI/16 y anexo.- Mar. 24 de 2017 Ter.
+
+26217/LXI/16.- Se reforma el artículo 15 de la Constitución Política del Estado de Jalisco.- May. 20 de 2017 sec. IV.
+
+26373/LXI/17.- Se reforman los artículos 6, 12, 13, 18, 70, 73, 74 y 75 de la Constitución Política del Estado de Jalisco (financiamiento a partidos políticos).- Jun. 2 de 2017 Bis.
+
+(N. de E: De conformidad con el resolutivo SEXTO de la acción de inconstitucionalidad 38/2017, y acumulados 39/2017 y 60/2017, publicada en el Periódico Oficial El Estado de Jalisco de fecha 12 de diciembre de 2017 sec. V, se declara la invalidez de artículo 74, fracción IX, en la porción normativa salvo que se trate de regidores que buscan reelegirse y del artículo 75, en la porción normativa En el caso de los partidos políticos se requerirá adicionalmente que hubieren registrado planillas en el número de ayuntamientos que determine la ley.
+
+26408/LXI/17.- Se reforman los artículos 12, 21, 35, 35 bis, 53, 56, 57, 60, 64, 65, 66, 67, 72, 74, 90, 92, 99, 106, 107 y 107 Ter así como los Capítulos III y IV del Título Sexto y los Capítulos III y IV del Título Octavo; y el Capítulo IV del Título Sexto; y se adiciona el Capítulo V al Título Sexto; todos de la Constitución Política del Estado de Jalisco.- Jul. 18 de 2017 sec. IV.
+
+26486/LXI/17.- Reforma la fracción III del artículo 50 de la Constitución Política del Estado de Jalisco.- Mar. 1 de 2018 sec. IV.
+
+26750/LXI/18.- Se reforman los artículos 35 bis, 37 y 59 de la Constitución del Estado.- Oct. 18 de 2018 sec. II.
+
+26940/LXI/18.- Se reforman los artículos 21, 35, 37, 74 y 81Bis de la Constitución Política del Estado de Jalisco.- Mar. 12 de 2019 sec. IV
+
+27254/LXII/19.- Se cambia la denominación del capítulo I del Título Segundo y se reforma el artículo 11 de la Constitución Política del Estado de Jalisco.- Abr. 9 de 2019 sec. V
+
+27269/LXII/19.- Se reforma el artículo 71 de la Constitución Política del Estado de Jalisco.- Sep. 3 de 2019 sec. IV.
+
+27296/LXII/19.- Se reforman los artículos 56, 57, 59, 60, 61, 63, 64, 65 y 66 de la Constitución Política del Estado de Jalisco.- Sep. 10 de 2019 sec. IV
+
+27380/LXII/19.- Se adiciona un artículo 117 bis a la Constitución Política del Estado de Jalisco.- Oct. 2 de 2019 sec. BIS
+
+27917/LXII/20.- Se reforman los artículos 6°, 11, 12, 13, 18, 19, 20, 21, 22, 23, 37, 73, 74, 75, y 76 de la Constitución Política del Estado de Jalisco.- Jul. 1 de 2020 sec. Bis.
+
+28326/LXII/21.- Se reforman los artículos 62 fracción X, recorriéndose las fracciones subsecuentes y el 64, ambos de la Constitución Política del Estado de Jalisco.- Jul.6 de 2021 sec. VIII.
+
+28374/LXII/21.- Se reforma el artículo 4º de la Constitución Política del Estado de Jalisco.- Dic 14 de 2021 sec. XXVI
+
+ACUERDO 142/LXIII/21.- Se declara aprobado conforme al art. 117 de la Constitución Política del Estado de Jalisco, la minuta de Decreto número 28374/LXII/21, por el cual se reforma el artículo 4 de la propia Constitución. Dic.14 de 2021. Sec. XXVI
+
+28437/LXII/21. Se reforman los artículos 60, 61, 106, y 116 de la Constitución Política del Estado de Jalisco. Dic. 14 de 2021. Sec. XXVI
+
+ACUERDO 143/LXIII/21.- Se declara aprobado conforme al art. 117 de la Constitución Política del Estado de Jalisco, la minuta de Decreto número 28437/LXII/21, por el cual se reforman los artículos 60,61,106,y 116 de la propia Constitución. Dic.14 de 2021. Sec. XXVI
+
+28504/LXII/21.- Se reforma la fracción I del artículo 62 de la Constitución Política del Estado de Jalisco.- Feb. 19 de 2022 sec. IV.
+
+28786/LXIII/22.- Se reforman los artículos 15, 35 y 50 de la Constitución Política del Estado de Jalisco.- Jun. 16 de 2022, sec. VI.
+
+28826/LXIII/22.- Se reforma el artículo 13 de la Constitución Política del Estado de Jalisco.- Oct. 27 de 2022 sec. VI.
+
+28827/LXIII/22.- Se reforman los artículos 21 y 74 de la Constitución Política del Estado de Jalisco.- Oct. 27 de 2022 sec. VI.
+
+28863/LXIIII22.- Se reforma el artículo 4º de la Constitución Política del Estado de Jalisco.- Mar. 14 de 2023, sec. V.
+
+28843/LXIII/22.- Se reforma el artículo 4 de la Constitución Política del Estado de Jalisco.- Mar. 16 de 2023, sec. VII.
+
+29229/LXIII/23.- Se reforma el artículo 57 de la Constitución Política del Estado de Jalisco.- Jul. 25 de 2023, sec. V.
+
+29183/LXIII/23.- Se reforma el artículo 4 de la Constitución Política del Estado de Jalisco.- Jul. 27 de 2023, sec. V.
+
+29218/LXIII/23.- Se reforman los artículos 21, 37 y 74 de la Constitución Política del Estado de Jalisco.- Jul. 27 de 2023, sec. V.
+
+29540/LXIII/24.- Se reforma el artículo 15 fracción IV de la Constitución Política del Estado de Jalisco.- Mar. 14 de 2024, sec. VII.
+
+29529/LXIII/24.- Se reforma el artículo 35 fracción XXX de la Constitución Política del Estado de Jalisco.- Oct. 12 de 2024, sec. VIII.
+
+29842/LXIV/25.- Se reforman los artículos 9, 21, 35, 74, 97, 106 y 107 Ter, de la Constitución Política del Estado de Jalisco.- Oct. 16 de 2025, sec. III.
+
+30207/LXIV/26.- Se reforman los artículos 11, 12, 13, 18, 26, 69 y 73 de la Constitución Política del Estado de Jalisco.- Jul. 17 de 2026 sec. TER.
+
+30201/LXIV/26.- Se reforma el párrafo quinto y se adiciona un sexto párrafo recorriendo en su orden los subsecuentes de la fracción VI del artículo 9; y se adiciona la fracción XXXIX del artículo 35 de la Constitución Política del Estado de Jalisco.- Ago. 27 de 2026 sec. III.
+
+30177/LXIV/26.- Se reforma el artículo 4 de la Constitución Política del Estado de Jalisco.- Sep. 19 de 2026, sec. IV.
+
+29838/LXIV/25.- Se reforman los artículos 21, 35, 35 Bis, 53, 59 y 74, de la Constitución Política del Estado de Jalisco.- Oct. 29 de 2026, sec. IX
+
+A.L. 322/LXIV/25.- Aprueba aclaración de error en la minuta de Decreto 29838/LXIV/25.- Oct. 29 de 2026, sec. X
+
+29577/LXIII/24.- Se reforman los artículos 9°, 10, 12, 28 y 116-Bis de la Constitución Política del Estado de Jalisco.- Dic. 4 de 2026, sec. IV.
+
+TABLA DE ACCIONES DE INCONSTITUCIONALIDAD Y CONTROVERSIAS CONSTITUCIONALES
+
+Acción de Inconstitucionalidad 165/2020 y sus acumuladas 166/2020 y 234/2020 en resolutivos TERCERO y QUINTO pronunciada por el Pleno de la Suprema Corte de Justicia de la Nación, surtiendo efectos a partir del 30 de septiembre del 2020.
+
+Controversia Constitucional número 271/2025 pronunciada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación, declara inválidas porciones de los párrafos quinto y sexto del artículo 9º de la Constitución Política del Estado de Jalisco, surtiendo sus efectos a partir del 5 de junio de 2026, fecha en que fue notificado el Congreso del Estado de Jalisco.
+
+CONSTITUCIÓN POLÍTICA DEL ESTADO DE JALISCO
+
+APROBACIÓN: 8 DE JULIO DE 1917.
+
+PUBLICACIÓN: JULIO 21, 25 Y 28 Y AGOSTO 1º. DE 1917.
+
+VIGENCIA: 2 DE AGOSTO DE 1917.

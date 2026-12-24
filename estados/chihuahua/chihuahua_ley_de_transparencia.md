@@ -7,19 +7,19 @@ jurisdiction: Chihuahua
 published: '2015-08-29'
 last_reform: '2024-01-10'
 articles: 187
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=109620&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
-audit: mas_reciente
-audit_date: '2026-12-19'
-audit_note: 'Incluye una reforma posterior a la que muestra el congreso del estado en su propia versión. La Ley General de Transparencia y Acceso a la Información Pública (DOF 20-03-2025) cambió las reglas y las autoridades de la materia. No abroga por sí sola esta ley, pero no se encontró que el congreso local la haya armonizado: confirma qué autoridad y qué procedimiento aplican.'
+source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1063.doc
+publisher: H. Congreso del Estado de Chihuahua
+captured: '2026-12-23'
+audit: coincide
+audit_date: '2026-12-23'
+audit_note: 'La Ley General de Transparencia y Acceso a la Información Pública (DOF 20-03-2025) cambió las reglas y las autoridades de la materia. No abroga por sí sola esta ley, pero no se encontró que el congreso local la haya armonizado: confirma qué autoridad y qué procedimiento aplican.'
 ---
 
 # Ley de Transparencia y Acceso a la Información Pública del Estado de Chihuahua
 
-### Título PRIMERO · DISPOSICIONES GENERALES
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-#### Capítulo ÚNICO · Capítulo ÚNICO
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 1.
 
@@ -97,25 +97,25 @@ IX. Consejo Nacional. Consejo del Sistema Nacional de Transparencia, Acceso a la
 
 X. Datos abiertos. Los datos digitales de carácter público, accesibles en línea que pueden ser usados, reutilizados y redistribuidos, y que tienen las siguientes características:
 
-a. Accesibles: Los datos están disponibles para todos los usuarios y para cualquier propósito.
+a) Accesibles: Los datos están disponibles para todos los usuarios y para cualquier propósito.
 
-b. Integrales. Describen el tema a detalle y con los metadatos necesarios.
+b) Integrales. Describen el tema a detalle y con los metadatos necesarios.
 
-c. Gratuitos. Se obtienen sin contraprestación alguna.
+c) Gratuitos. Se obtienen sin contraprestación alguna.
 
-d. No discriminatorios. Los datos están disponibles para cualquier persona, sin necesidad de registro.
+d) No discriminatorios. Los datos están disponibles para cualquier persona, sin necesidad de registro.
 
-e. Oportunos. Son actualizados, periódicamente, conforme se generen.
+e) Oportunos. Son actualizados, periódicamente, conforme se generen.
 
-f. Permanentes. Se conservan en el tiempo, y las versiones históricas relevantes se mantendrán disponibles con identificadores adecuados al efecto.
+f) Permanentes. Se conservan en el tiempo, y las versiones históricas relevantes se mantendrán disponibles con identificadores adecuados al efecto.
 
-g. Primarios. Provienen de la fuente de origen con el máximo nivel de desagregación posible.
+g) Primarios. Provienen de la fuente de origen con el máximo nivel de desagregación posible.
 
-h. Legibles por máquinas. Aquellos datos estructurados, total o parcialmente, para ser procesados e interpretados por equipos electrónicos.
+h) Legibles por máquinas. Aquellos datos estructurados, total o parcialmente, para ser procesados e interpretados por equipos electrónicos.
 
-i. En formatos abiertos: Los datos estarán disponibles con el conjunto de características técnicas y de presentación que corresponden a la estructura lógica usada para almacenar datos en un archivo digital, cuyas especificaciones técnicas están disponibles públicamente, que no suponen una dificultad de acceso y que su aplicación y reproducción no estén condicionadas a contraprestación alguna.
+i) En formatos abiertos: Los datos estarán disponibles con el conjunto de características técnicas y de presentación que corresponden a la estructura lógica usada para almacenar datos en un archivo digital, cuyas especificaciones técnicas están disponibles públicamente, que no suponen una dificultad de acceso y que su aplicación y reproducción no estén condicionadas a contraprestación alguna.
 
-j. De libre uso. Citan la fuente de origen como único requerimiento para ser utilizados libremente.
+j) De libre uso. Citan la fuente de origen como único requerimiento para ser utilizados libremente.
 
 XI. Datos Personales. La información de cualquier tipo concerniente a personas identificadas o identificables.
 
@@ -209,9 +209,11 @@ Ninguna persona será objeto de inquisición judicial o administrativa aduciendo
 
 Los términos de todas las notificaciones previstas en esta Ley, empezarán a correr al día hábil siguiente al que se practiquen.
 
-### Título SEGUNDO · DEL INSTITUTO CHIHUAHUENSE PARA LA TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA
+### TÍTULO SEGUNDO · DEL INSTITUTO CHIHUAHUENSE PARA LA TRANSPARENCIA Y
 
-#### Capítulo I · DISPOSICIONES GENERALES
+ACCESO A LA INFORMACIÓN PÚBLICA
+
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 12.
 
@@ -251,8 +253,6 @@ Los estados financieros del Organismo Garante serán revisados y fiscalizados en
 
 ###### Artículo 17.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE NOVIEMBRE DE 2019*
-
 El Organismo Garante tendrá un Consejo General que será su órgano supremo y se le denominará Pleno, integrado por tres Comisionados (as) Propietarios (as) y tres Comisionados (as) Suplentes, quienes durarán en su encargo siete años y no podrán ser reelectos (as).
 
 Cada uno de los (las) Comisionados (as) será designado (a) por el H. Congreso del Estado, mediante el voto de cuando menos las dos terceras partes de los diputados presentes, a propuesta de la Junta de Coordinación Política.
@@ -265,11 +265,11 @@ El H. Congreso del Estado, al momento de la designación de los (las) Comisionad
 
 Para dar cumplimiento a lo señalado anteriormente, se seguirán las reglas siguientes:
 
-1\. Se invitará a los ciudadanos mediante convocatoria suscrita por los titulares de los tres Poderes del Estado, que se publicará 45 días hábiles anteriores a la conclusión del periodo de gestión de los (las) Comisionados (as), en los medios de comunicación impresos de mayor circulación en el Estado.
+1\) Se invitará a los ciudadanos mediante convocatoria suscrita por los titulares de los tres Poderes del Estado, que se publicará 45 días hábiles anteriores a la conclusión del periodo de gestión de los (las) Comisionados (as), en los medios de comunicación impresos de mayor circulación en el Estado.
 
-2\. En la convocatoria se establecerán los plazos, lugares y horarios de presentación de las solicitudes, los requisitos y la forma de acreditarlos.
+2\) En la convocatoria se establecerán los plazos, lugares y horarios de presentación de las solicitudes, los requisitos y la forma de acreditarlos.
 
-3\. Las y los interesados en participar acudirán a presentar su solicitud y anexarán la anuencia de sujetarse a los resultados que se obtengan y su autorización para el tratamiento de sus datos personales, mediante el siguiente procedimiento:
+3\) Las y los interesados en participar acudirán a presentar su solicitud y anexarán la anuencia de sujetarse a los resultados que se obtengan y su autorización para el tratamiento de sus datos personales, mediante el siguiente procedimiento:
 
 a) Se formará una comisión especial integrada por dos representantes del Poder Ejecutivo; dos del Poder Judicial y, en el caso del Poder Legislativo, por el (la) Presidente (a) del Congreso y los coordinadores de los Grupos Parlamentarios, o por quienes estos designen.
 
@@ -281,11 +281,11 @@ c) La comisión, por consenso, integrará un listado con 20 candidatos de entre 
 
 d) La Junta de Coordinación Política, analizará el expediente, perfil y el resultado de la evaluación y de la entrevista de cada uno de los seleccionados, para integrar y enviar una relación de 10 candidatos a la consideración del Pleno, acompañado de un informe en el que se asienten los motivos por los cuales fueron seleccionados, con el propósito de que este designe a los (las) Comisionados (as) y determine quiénes serán propietarios (as) y suplentes.
 
-*REFORMADO, P.O. 30 DE NOVIEMBRE DE 2019*
-
 En la conformación del Pleno del Organismo Garante, no habrá más de dos Comisionados (as) de un mismo género, tanto de los (las) propietarios (as) como de suplentes.
 
 En el procedimiento de designación se garantizará la transparencia, independencia y participación de la sociedad.
+
+*[Artículo reformado en la fracción VII mediante Decreto No. LXVI/RFCNT/0400/2019 I P.O. publicado en el P.O.E. No. 96 del 30 de noviembre de 2019]*
 
 ###### Artículo 18.
 
@@ -297,7 +297,7 @@ II. Un (a) Secretario (a) Ejecutivo (a).
 
 III. Las Direcciones y el personal que autorice el Pleno, de conformidad al presupuesto que se le asigne.
 
-#### Capítulo II · DE LAS ATRIBUCIONES DEL ORGANISMO GARANTE
+#### CAPÍTULO II · DE LAS ATRIBUCIONES DEL ORGANISMO GARANTE
 
 ###### Artículo 19.
 
@@ -443,8 +443,6 @@ l) Enviar para su publicación en el Periódico Oficial del Estado, los reglamen
 
 m) Dictar todas aquellas medidas para el mejor funcionamiento del Organismo Garante.
 
-*ADICIONADO, P.O. 13 DE MARZO DE 2019*
-
 n) Conocer y opinar sobre los informes que rinda la persona titular del Órgano Interno de Control.
 
 X. En materia de relaciones interinstitucionales:
@@ -461,6 +459,8 @@ e) Celebrar convenios con organismos internacionales para allegarse de recursos 
 
 f) Mantener una efectiva colaboración y coordinación con los Sujetos Obligados, a fin de lograr el cumplimiento de esta Ley.
 
+*[Artículo ADICIONADO en el Apartado B, fracción IX, un inciso n); mediante Decreto No. LXVI/RFLEY/0032 I P.O. publicado en el P.O.E. No. 21 del 13 de marzo de 2019]*
+
 ###### Artículo 20.
 
 El Organismo Garante, en el ámbito de sus atribuciones, coadyuvará con los Sujetos Obligados y representantes de la sociedad civil, en la implementación de mecanismos de colaboración para la promoción y formulación de políticas de apertura gubernamental y gobierno abierto.
@@ -473,33 +473,25 @@ El Organismo Garante, dada la naturaleza y trascendencia del asunto, podrá pres
 
 Para ser Comisionado (a) del Organismo Garante se requiere:
 
-*REFORMADO, P.O. 15 DE ENERO DE 2020*
-
 a) Ciudadanía mexicana.
-
-*REFORMADO, P.O. 15 DE ENERO DE 2020*
 
 b) No haber recibido condena por la comisión de algún delito doloso.
 
-*REFORMADO, P.O. 15 DE ENERO DE 2020*
-
 c) Contar con grado de licenciatura.
-
-*REFORMADO, P.O. 15 DE ENERO DE 2020*
 
 d) Contar con experiencia mínima de un año en materia de transparencia, acceso a la información pública y protección de datos personales.
 
 Dicha experiencia deberá ser comprobable mediante documentos expedidos por autoridades, organismos públicos u organizaciones en la materia.
 
-*REFORMADO, P.O. 15 DE ENERO DE 2020*
-
 e) No haber ocupado algún puesto de elección popular, la dirigencia de un partido o agrupación política, ministro de culto religioso, o la titularidad de la Fiscalía General del Estado, de alguna Secretaría de Estado, de organismos descentralizados y autónomos, o sus equivalentes en el orden federal, estatal o municipal, durante los dos años anteriores a su designación.
-
-*ADICIONADO, P.O. 10 DE ENERO DE 2024*
 
 f) No ser persona deudora alimentaria morosa, conforme a lo establecido en la Ley del Registro Estatal de Personas Deudoras Alimentarias Morosas de Chihuahua.
 
 Durante el tiempo que los (las) Comisionados (as) duren en su encargo no podrán tener ningún otro empleo, cargo o comisión, salvo en instituciones docentes o de beneficencia.
+
+*[Artículo adicionado en el primer párrafo el inciso f) mediante Decreto No. LXVII/RFLYC/0650/2023 I P.O. publicado en el P.O.E. No. 03 del 10 de enero de 2024 - Entrará en vigor 180días posteriores a su publicación en el Periódico Oficial del Estado, según su artículo Tercero Transitorio del presente decreto-]*
+
+*[Artículo reformado en los incisos a), b), c) y e) mediante Decreto No. LXVI/RFLEY/0411/2019 I P.O. publicado en el P.O.E. No. 5 del 15 de enero de 2020]*
 
 ###### Artículo 23.
 
@@ -561,7 +553,7 @@ X. Las demás que le confiera esta Ley y su reglamento.
 
 El Organismo Garante tendrá el carácter de Sujeto Obligado para todos los efectos de esta Ley, su reglamento y demás normatividad aplicable.
 
-#### Capítulo III · DEL CONSEJO CONSULTIVO DEL ORGANISMO GARANTE
+#### CAPÍTULO III · DEL CONSEJO CONSULTIVO DEL ORGANISMO GARANTE
 
 ###### Artículo 27.
 
@@ -603,31 +595,27 @@ VI. Opinar sobre la adopción de criterios generales en materia sustantiva.
 
 VII. Analizar y proponer la ejecución de programas, proyectos y acciones relacionados con la materia de transparencia y acceso a la información y su accesibilidad, así como la protección de datos personales.
 
-#### Capítulo IV · DEL ÓRGANO INTERNO DE CONTROL
+#### CAPÍTULO IV · DEL ÓRGANO INTERNO DE CONTROL
+
+*[Capítulo adicionado con sus artículos del 31 A al 31 H, mediante Decreto No. LXVI/RFLEY/0032/2018 I P.O. publicado en el P.O.E. No. 21 del 13 de marzo de 2019]*
 
 ###### Artículo 31 A.
-
-*ADICIONADO, P.O. 13 DE MARZO DE 2019*
 
 El Organismo Garante deberá contar con un Órgano Interno de Control, el cual estará dotado de autonomía técnica y de gestión para decidir sobre su funcionamiento y resoluciones.
 
 Tendrá a su cargo prevenir, corregir, investigar y calificar actos u omisiones que pudieran constituir responsabilidades administrativas del personal del Organismo Garante, así como de personas particulares vinculadas con faltas graves, y sancionar a aquellas distintas a las que son competencia del Tribunal Estatal de Justicia Administrativa; revisar el ingreso, egreso, manejo, custodia, aplicación de recursos públicos y presentar las denuncias por hechos u omisiones que pudieran ser constitutivos de delito ante la Fiscalía Especializada en Combate a la Corrupción.
 
-*REFORMADO, P.O. 7 DE AGOSTO DE 2021*
-
 El Órgano Interno de Control tendrá una persona titular que lo representará, y en su estructura orgánica garantizará la independencia de funciones entre las autoridades que lo conforman, las que serán al menos aquellas con atribuciones de investigación, las de substanciación y resolución, en su caso, así como las encargadas de la auditoría interna y mejora de la gestión pública. Para lo cual, contará con los recursos necesarios para el cumplimiento de su objeto y atribuciones legales.
 
 En el desempeño de su cargo, la persona titular del Órgano Interno de Control se sujetará a los principios previstos en la Ley General de Responsabilidades Administrativas.
 
-###### Artículo 31 B.
+*[Artículo reformado en el párrafo tercero mediante Decreto No. LXVI/RFLEY/1039/2021 XII P.E. publicado en el P.O.E. No. 63 del 07 de agosto de 2021]*
 
-*ADICIONADO, P.O. 13 DE MARZO DE 2019*
+###### Artículo 31 B.
 
 El Órgano Interno de Control tendrá las siguientes atribuciones:
 
 I. Las que contempla la Ley General de Responsabilidades Administrativas.
-
-*REFORMADA, P.O. 7 DE AGOSTO DE 2021*
 
 II. Fiscalizar y verificar que el ejercicio del gasto del Organismo Garante se realice conforme a la normatividad aplicable, los programas aprobados y los montos autorizados.
 
@@ -643,25 +631,15 @@ VII. Evaluar los informes de avance de la gestión financiera respecto de los pr
 
 VIII. Evaluar el cumplimiento de los objetivos y metas fijadas en los programas de naturaleza administrativa contenidos en el Presupuesto de Egresos del Organismo Garante, empleando la metodología que determine.
 
-*REFORMADA, P.O. 7 DE AGOSTO DE 2021*
-
 IX. Recibir quejas y denuncias conforme a las leyes y competencia aplicables.
-
-*REFORMADA, P.O. 7 DE AGOSTO DE 2021*
 
 X. Solicitar la información, efectuar visitas de inspección e intervenciones de control a las áreas y órganos del Organismo Garante para el cumplimento de sus funciones. Las solicitudes y visitas a que se refiere esta fracción podrán realizarse por la persona titular del Órgano Interno de Control o por conducto de las diversas áreas del propio Órgano Interno de Control a las que se les asignen de forma concurrente las mismas.
 
 XI. Recibir, tramitar y resolver las inconformidades, procedimientos y recursos administrativos que se promuevan en términos de la Ley de Adquisiciones, Arrendamientos y Contratación de Servicios del Estado, de la Ley de Obras Públicas y Servicios Relacionados con las Mismas del Estado de Chihuahua, y sus Reglamentos.
 
-*REFORMADA, P.O. 7 DE AGOSTO DE 2021*
-
 XII. Intervenir en los actos de entrega-recepción de las personas servidoras públicas del Organismo Garante de mandos medios y superiores, así como de quienes, por la naturaleza e importancia de sus funciones, manejo de recursos públicos, personal a su cargo o resguardo de información, deban realizar la entrega recepción, por determinación de quien tenga superioridad jerárquica o del Órgano Interno de Control, en los términos de la normatividad aplicable.
 
-*REFORMADA, P.O. 7 DE AGOSTO DE 2021*
-
 XIII. Participar en los comités, subcomités y demás órganos colegiados de los que el Órgano Interno de Control forme parte e intervenir en los actos que se deriven de los mismos.
-
-*REFORMADA, P.O. 7 DE AGOSTO DE 2021*
 
 XIV. Atender las solicitudes de las diferentes áreas administrativas del Organismo Garante en los asuntos de su competencia.
 
@@ -669,91 +647,67 @@ XV. Proponer los proyectos de modificación o actualización de su estructura or
 
 XVI. Formular el anteproyecto de presupuesto del Órgano Interno de Control.
 
-*REFORMADA, P.O. 7 DE AGOSTO DE 2021*
-
 XVII. Presentar de manera informativa al Pleno, en el mes de diciembre, un plan anual de trabajo para el siguiente ejercicio, el cual podrá ser modificado en atención a las circunstancias operativas del Órgano Interno de Control; así como un informe de gestión anual en el mes de febrero, respecto del ejercicio inmediato anterior al que se reporta.
 
 XVIII. Presentar al Pleno los informes respecto de los expedientes relativos a las faltas administrativas y, en su caso, sobre la imposición de sanciones en materia de responsabilidades administrativas.
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 7 DE AGOSTO DE 2021*
-
 XIX. Nombrar y remover libremente al personal del Órgano Interno de Control.
-
-*ADICIONADA, P.O. 7 DE AGOSTO DE 2021*
 
 XX. Certificar las copias de los documentos que se encuentren en los archivos del Órgano Interno de Control, así como de aquellos que por las actividades que realiza, tenga acceso o tenga a la vista, para el cumplimiento de sus funciones.
 
-*ADICIONADA, P.O. 7 DE AGOSTO DE 2021*
-
 XXI. Llevar los registros y libros de gobierno de los asuntos de su competencia.
-
-*ADICIONADA, P.O. 7 DE AGOSTO DE 2021*
 
 XXII. Emitir reglamentos, lineamientos, manuales, guías y disposiciones de carácter general que se requieran para la debida organización y funcionamiento del Órgano Interno de Control, así como para el ejercicio de las atribuciones que las leyes y demás ordenamientos jurídicos le otorgan; debiendo ordenar, en su caso, la publicación en el Periódico Oficial del Estado.
 
-*ADICIONADA, P.O. 7 DE AGOSTO DE 2021*
-
 XXIII. Presentar, a las diversas áreas administrativas del Órgano Garante, propuestas de mejora, diagnósticos, evaluaciones, programas, proyectos, sistemas tecnológicos o cualquier mecanismo para su mejor funcionamiento y operación del control interno institucional, incluyendo las del propio Órgano Interno de Control.
-
-*ADICIONADA, P.O. 7 DE AGOSTO DE 2021*
 
 XXIV. Concertar y celebrar, en los casos que estime necesarios, convenios de coordinación con las instancias que requiera con el propósito de apoyar y hacer más eficiente la fiscalización, sin detrimento de sus atribuciones directas.
 
-*ADICIONADA [N. DE E. REUBICADA], P.O. 7 DE AGOSTO DE 2021*
-
 XXV. Las demás que le confieran otros ordenamientos.
 
-###### Artículo 31 C.
+*[Artículo reformado en las fracciones II, IX, X, XII, XIII, XIV, XVII y XIX y se adiciona las fracciones de la XX a XXV mediante Decreto No. LXVI/RFLEY/1039/2021 XII P.E. publicado en el P.O.E. No. 63 del 07 de agosto de 2021]*
 
-*ADICIONADO, P.O. 13 DE MARZO DE 2019*
+###### Artículo 31 C.
 
 El Órgano Interno de Control deberá inscribir y mantener actualizada la información correspondiente del Sistema de Evolución Patrimonial, de declaración de intereses y constancia de presentación de declaración fiscal de las personas servidoras públicas del Organismo Garante, en coordinación con la Secretaría responsable del Control Interno del Ejecutivo, de conformidad con la Ley del Sistema Anticorrupción del Estado y la Ley General de Responsabilidades Administrativas.
 
 ###### Artículo 31 D.
 
-*ADICIONADO, P.O. 13 DE MARZO DE 2019*
-
 El Órgano Interno de Control, su titular y personal adscrito, cualquiera que sea su nivel, tienen impedimento para intervenir o interferir en forma alguna en el desempeño de las facultades y ejercicio de atribuciones conferidas a las y los servidores públicos del Organismo Garante.
+
+Las y los servidores públicos del Órgano Garante estarán obligados a proporcionar la información, permitir la revisión y atender los requerimientos que les presente el Órgano Interno de Control, para lo cual se les otorgará un plazo de dos hasta diez días hábiles, pudiendo ampliarse por causas debidamente justificadas cuando así lo solicite la parte requerida. Esta ampliación no podrá exceder en ningún caso la mitad del plazo previsto originalmente.
+
+Si transcurrido el plazo establecido por el Órgano Interno de Control, el área o persona servidora pública requerida, sin causa justificada, no atiende los requerimientos a que se refiere el párrafo anterior, aquel procederá a fincar las responsabilidades que correspondan.
+
+[Se declara la invalidez del artículo 31 D, párrafo segundo, en la porción normativa “de dos hasta diez días hábiles”, y párrafo tercero, por la Suprema Corte de Justicia de la Nación, en fecha 24 de junio de 2024, al emitir Resolución en la Acción de Inconstitucionalidad 133/2021 promovida por el Instituto Chihuahuense para la Transparencia y Acceso a la Información Pública.]
+
+*[Artículo adicionado con los párrafos segundo y tercero mediante Decreto No. LXVI/RFLEY/1039/2021 XII P.E. publicado en el P.O.E. No. 63 del 07 de agosto de 2021]*
 
 *NOTA: EL 24 DE JUNIO DE 2024 EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 133/2021, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA DEL PÁRRAFO SEGUNDO DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 25 DE JUNIO DE 2024 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
 
-*ADICIONADO, P.O. 7 DE AGOSTO DE 2021*
-
-Las y los servidores públicos del Órgano Garante estarán obligados a proporcionar la información, permitir la revisión y atender los requerimientos que les presente el Órgano Interno de Control, para lo cual se les otorgará un plazo DE DOS HASTA DIEZ DÍAS HÁBILES, pudiendo ampliarse por causas debidamente justificadas cuando así lo solicite la parte requerida. Esta ampliación no podrá exceder en ningún caso la mitad del plazo previsto originalmente.
-
 *NOTA: EL 24 DE JUNIO DE 2024 EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 133/2021, DECLARÓ LA INVALIDEZ DEL PÁRRAFO TERCERO DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 25 DE JUNIO DE 2024 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
 
-*ADICIONADO, P.O. 7 DE AGOSTO DE 2021*
-
-SI TRANSCURRIDO EL PLAZO ESTABLECIDO POR EL ÓRGANO INTERNO DE CONTROL, EL ÁREA O PERSONA SERVIDORA PÚBLICA REQUERIDA, SIN CAUSA JUSTIFICADA, NO ATIENDE LOS REQUERIMIENTOS A QUE SE REFIERE EL PÁRRAFO ANTERIOR, AQUEL PROCEDERÁ A FINCAR LAS RESPONSABILIDADES QUE CORRESPONDAN.
-
 ###### Artículo 31 E.
-
-*ADICIONADO, P.O. 13 DE MARZO DE 2019*
 
 La persona titular del Órgano Interno de Control durará en su encargo siete años, será designada por el Congreso del Estado, por el voto de cuando menos las dos terceras partes de las y los diputados presentes, conforme al procedimiento establecido en la Ley Orgánica del Poder Legislativo y su Reglamento.
 
 ###### Artículo 31 F.
 
-*ADICIONADO, P.O. 13 DE MARZO DE 2019*
-
 La persona titular del Órgano Interno de Control tendrá un nivel jerárquico igual al de una Dirección General o su equivalente en la estructura orgánica del Organismo Garante y mantendrá la coordinación técnica necesaria con la Auditoría Superior del Estado.
 
 ###### Artículo 31 G.
-
-*ADICIONADO, P.O. 13 DE MARZO DE 2019*
 
 La persona titular del Órgano Interno de Control se abstendrá de desempeñar cualquier otro empleo, trabajo o comisión públicos o privados, con excepción de los cargos de la docencia.
 
 ###### Artículo 31 H.
 
-*REFORMADO, P.O. 7 DE AGOSTO DE 2021*
-
 La persona titular del Órgano Interno de Control deberá remitir al Congreso del Estado, copia de su informe de gestión anual, en el mes de febrero del año siguiente al que se reporta.
 
-### Título TERCERO · DE LOS SUJETOS DE LA LEY
+*[Artículo reformado mediante Decreto No. LXVI/RFLEY/1039/2021 XII P.E. publicado en el P.O.E. No. 63 del 07 de agosto de 2021]*
 
-#### Capítulo I · DE LOS SUJETOS OBLIGADOS
+### TÍTULO TERCERO · DE LOS SUJETOS DE LA LEY
+
+#### CAPÍTULO I · DE LOS SUJETOS OBLIGADOS
 
 ###### Artículo 32.
 
@@ -843,7 +797,7 @@ IV. Procurar la accesibilidad de la información.
 
 V. Fomentar las prácticas de gobierno abierto.
 
-#### Capítulo II · DEL COMITÉ DE TRANSPARENCIA
+#### CAPÍTULO II · DEL COMITÉ DE TRANSPARENCIA
 
 ###### Artículo 35.
 
@@ -889,7 +843,7 @@ XIV. Establecer programas de capacitación en materia de transparencia, acceso a
 
 XV. Las demás que se desprendan de la normatividad aplicable.
 
-#### Capítulo III · DE LA UNIDAD DE TRANSPARENCIA
+#### CAPÍTULO III · DE LA UNIDAD DE TRANSPARENCIA
 
 ###### Artículo 37.
 
@@ -939,9 +893,9 @@ Cuando alguna área se niegue a colaborar con la Unidad de Transparencia, esta d
 
 Cuando persista la negativa de colaboración, la Unidad de Transparencia lo hará del conocimiento de la autoridad competente para que esta inicie, en su caso, el procedimiento de responsabilidad respectivo.
 
-### Título CUARTO · DEL ACCESO A LA INFORMACIÓN
+### TÍTULO CUARTO · DEL ACCESO A LA INFORMACIÓN
 
-#### Capítulo I · DISPOSICIONES GENERALES
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 40.
 
@@ -1133,9 +1087,7 @@ IV. Los demás derechos correspondientes, en los términos de la Ley o normativi
 
 No se considerarán en los costos de reproducción, los ajustes razonables que se realicen a la información.
 
-La información deberá ser entregada sin costo, cuando implique la entrega de no más de veinte hojas simples.
-
-La Unidad de Transparencia podrá exceptuar el pago de reproducción y envío atendiendo a las circunstancias socioeconómicas del solicitante.
+La información deberá ser entregada sin costo, cuando implique la entrega de no más de veinte hojas simples. La Unidad de Transparencia podrá exceptuar el pago de reproducción y envío atendiendo a las circunstancias socioeconómicas del solicitante.
 
 ###### Artículo 65.
 
@@ -1151,11 +1103,13 @@ Los Sujetos Obligados aperturarán una cuenta bancaria única y exclusivamente p
 
 ###### Artículo 68.
 
-Los costos para obtener la información deberán cubrirse de manera previa a la entrega. La Unidad de Transparencia tendrá disponible la información solicitada, durante un plazo mínimo de sesenta días hábiles, contado a partir de que el solicitante hubiere realizado, en su caso, el pago respectivo, el cual deberá efectuarse en un plazo no mayor a treinta días hábiles.
+Los costos para obtener la información deberán cubrirse de manera previa a la entrega.
+
+La Unidad de Transparencia tendrá disponible la información solicitada, durante un plazo mínimo de sesenta días hábiles, contado a partir de que el solicitante hubiere realizado, en su caso, el pago respectivo, el cual deberá efectuarse en un plazo no mayor a treinta días hábiles.
 
 Transcurridos dichos plazos, los Sujetos Obligados darán por concluida la solicitud y procederán, de ser el caso, a la destrucción del material en el que se reprodujo la información.
 
-#### Capítulo II · DE LA PLATAFORMA NACIONAL DE TRANSPARENCIA
+#### CAPÍTULO II · DE LA PLATAFORMA NACIONAL DE TRANSPARENCIA
 
 ###### Artículo 69.
 
@@ -1173,9 +1127,9 @@ III. Sistema de portales de obligaciones de transparencia.
 
 IV. Sistema de comunicación entre Organismos Garantes y Sujetos Obligados.
 
-### Título QUINTO · DE LAS OBLIGACIONES DE TRANSPARENCIA
+### TÍTULO QUINTO · DE LAS OBLIGACIONES DE TRANSPARENCIA
 
-#### Capítulo I · DISPOSICIONES GENERALES
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 71.
 
@@ -1217,7 +1171,7 @@ La información publicada por los sujetos obligados, en términos del presente T
 
 Los Sujetos Obligados, salvo disposición expresa en contrario, deberán mantener accesible la información en el portal de internet, durante los procesos electorales, comprendiendo dentro de ellos la etapa de las precampañas.
 
-#### Capítulo II · OBLIGACIONES DE TRANSPARENCIA COMUNES
+#### CAPÍTULO II · OBLIGACIONES DE TRANSPARENCIA COMUNES
 
 ###### Artículo 77.
 
@@ -1317,57 +1271,57 @@ XXVIII. La información sobre los resultados de los procedimientos de adjudicaci
 
 a) De licitaciones públicas o procedimientos de invitación restringida:
 
-1\. La convocatoria o invitación emitida, así como los fundamentos legales aplicados para llevarla a cabo.
+1\) La convocatoria o invitación emitida, así como los fundamentos legales aplicados para llevarla a cabo.
 
-2\. Los nombres de los participantes o invitados.
+2\) Los nombres de los participantes o invitados.
 
-3\. El nombre del ganador y las razones que lo justifican.
+3\) El nombre del ganador y las razones que lo justifican.
 
-4\. El área solicitante y la responsable de su ejecución.
+4\) El área solicitante y la responsable de su ejecución.
 
-5\. Las convocatorias e invitaciones emitidas.
+5\) Las convocatorias e invitaciones emitidas.
 
-6\. Los dictámenes y fallo de adjudicación.
+6\) Los dictámenes y fallo de adjudicación.
 
-7\. El contrato y, en su caso, sus anexos.
+7\) El contrato y, en su caso, sus anexos.
 
-8\. Los mecanismos de vigilancia y supervisión, incluyendo, en su caso, los estudios de impacto urbano y ambiental, según corresponda.
+8\) Los mecanismos de vigilancia y supervisión, incluyendo, en su caso, los estudios de impacto urbano y ambiental, según corresponda.
 
-9\. La partida presupuestal, de conformidad con el clasificador por objeto del gasto, en el caso de ser aplicable.
+9\) La partida presupuestal, de conformidad con el clasificador por objeto del gasto, en el caso de ser aplicable.
 
-10\. Origen de los recursos especificando si son federales, estatales o municipales, así como el tipo de fondo de participación o aportación respectiva.
+10\) Origen de los recursos especificando si son federales, estatales o municipales, así como el tipo de fondo de participación o aportación respectiva.
 
-11\. Los convenios modificatorios que, en su caso, sean firmados, precisando el objeto y la fecha de celebración.
+11\) Los convenios modificatorios que, en su caso, sean firmados, precisando el objeto y la fecha de celebración.
 
-12\. Los informes de avance físico y financiero sobre las obras o servicios contratados.
+12\) Los informes de avance físico y financiero sobre las obras o servicios contratados.
 
-13\. El convenio de terminación.
+13\) El convenio de terminación.
 
-14\. El finiquito.
+14\) El finiquito.
 
 b) De las adjudicaciones directas:
 
-1\. La propuesta enviada por el participante.
+1\) La propuesta enviada por el participante.
 
-2\. Los motivos y fundamentos legales aplicados para llevarla a cabo.
+2\) Los motivos y fundamentos legales aplicados para llevarla a cabo.
 
-3\. La autorización del ejercicio de la opción.
+3\) La autorización del ejercicio de la opción.
 
-4\. En su caso, las cotizaciones consideradas, especificando los nombres de los proveedores y los montos.
+4\) En su caso, las cotizaciones consideradas, especificando los nombres de los proveedores y los montos.
 
-5\. El nombre de la persona física o moral adjudicada.
+5\) El nombre de la persona física o moral adjudicada.
 
-6\. La unidad administrativa solicitante y la responsable de su ejecución.
+6\) La unidad administrativa solicitante y la responsable de su ejecución.
 
-7\. El número, fecha, el monto del contrato y el plazo de entrega o de ejecución de los servicios u obra.
+7\) El número, fecha, el monto del contrato y el plazo de entrega o de ejecución de los servicios u obra.
 
-8\. Los mecanismos de vigilancia y supervisión, incluyendo, en su caso, los estudios de impacto urbano y ambiental, según corresponda.
+8\) Los mecanismos de vigilancia y supervisión, incluyendo, en su caso, los estudios de impacto urbano y ambiental, según corresponda.
 
-9\. Los informes de avance sobre las obras o servicios contratados.
+9\) Los informes de avance sobre las obras o servicios contratados.
 
-10\. El convenio de terminación.
+10\) El convenio de terminación.
 
-11\. El finiquito.
+11\) El finiquito.
 
 XXIX. Los informes que por disposición legal generen los Sujetos Obligados.
 
@@ -1491,8 +1445,6 @@ V. Las cantidades recibidas por concepto de depósitos judiciales y fianzas, los
 
 VI. Las tesis y ejecutorias publicadas a través del órgano o medio de difusión, en su caso.
 
-*REFORMADA, P.O. 14 DE AGOSTO DE 2021*
-
 VII. Las versiones públicas de todas las sentencias emitidas.
 
 VIII. Las versiones estenográficas de las sesiones públicas, en su caso.
@@ -1501,9 +1453,9 @@ IX. La relacionada con los procesos de designación de los jueces.
 
 X. La lista de acuerdos que diariamente se publiquen.
 
-###### Artículo 81 BIS.
+*[Artículo reformado en la fracción VII mediante Decreto No. LXVI/RFLEY/1035/2021 XII P.E. publicado en el P.O.E. No. 65 del 14 de agosto de 2021]*
 
-*ADICIONADO, P.O. 14 DE AGOSTO DE 2021*
+###### Artículo 81 BIS.
 
 El Tribunal Estatal de Justicia Administrativa, además, deberá transparentar:
 
@@ -1518,6 +1470,8 @@ IV. Las versiones públicas de todas las sentencias definitivas.
 V. El calendario oficial de suspensión de labores.
 
 VI. La información adicional que acuerde su Pleno.
+
+*[Artículo adicionado mediante Decreto No. LXVI/RFLEY/1035/2021 XII P.E. publicado en el P.O.E. No. 65 del 14 de agosto de 2021]*
 
 ###### Artículo 82.
 
@@ -1729,21 +1683,21 @@ Las autoridades administrativas y jurisdiccionales en materia laboral, además, 
 
 I. Los documentos del registro de los sindicatos, que deberán contener, entre otros:
 
-a. El domicilio.
+a) El domicilio.
 
-b. Número de registro.
+b) Número de registro.
 
-c. Nombre del sindicato.
+c) Nombre del sindicato.
 
-d. Nombre de los integrantes del comité ejecutivo y comisiones que ejerzan funciones de vigilancia.
+d) Nombre de los integrantes del comité ejecutivo y comisiones que ejerzan funciones de vigilancia.
 
-e. Fecha de vigencia del comité ejecutivo.
+e) Fecha de vigencia del comité ejecutivo.
 
-f. Número de socios.
+f) Número de socios.
 
-g. Centro de trabajo al que pertenezcan.
+g) Centro de trabajo al que pertenezcan.
 
-h. Central a la que pertenezcan, en su caso.
+h) Central a la que pertenezcan, en su caso.
 
 II. Las tomas de nota.
 
@@ -1807,7 +1761,7 @@ III. Determinar las obligaciones de transparencia que deben cumplir y los plazos
 
 Los Sujetos Obligados del sector energético, además deberán transparentar la información a que se refiere el artículo 83 de la Ley General.
 
-#### Capítulo III · DE LA VERIFICACIÓN DE LAS OBLIGACIONES DE TRANSPARENCIA.
+#### CAPÍTULO III · DE LA VERIFICACIÓN DE LAS OBLIGACIONES DE TRANSPARENCIA.
 
 ###### Artículo 96.
 
@@ -1843,7 +1797,7 @@ Cuando el Organismo Garante considere que existe un incumplimiento total o parci
 
 Fenecido el plazo a que se refiere el artículo anterior, de subsistir dicho incumplimiento, el Pleno impondrá las medidas de apremio o sanciones, en su caso, conforme a lo establecido por esta Ley en un plazo no mayor a cinco días hábiles.
 
-#### Capítulo IV · DE LA DENUNCIA POR INCUMPLIMIENTO A LAS OBLIGACIONES DE TRANSPARENCIA
+#### CAPÍTULO IV · DE LA DENUNCIA POR INCUMPLIMIENTO A LAS OBLIGACIONES DE TRANSPARENCIA
 
 ###### Artículo 102.
 
@@ -1873,9 +1827,9 @@ La denuncia podrá presentarse, por escrito libre, en los formatos proporcionado
 
 I. Electrónico:
 
-a. A través de la Plataforma Nacional.
+a) A través de la Plataforma Nacional.
 
-b. Por correo electrónico, dirigido a la dirección electrónica que al efecto se establezca.
+b) Por correo electrónico, dirigido a la dirección electrónica que al efecto se establezca.
 
 II. Por escrito, ante la Unidad de Transparencia del Organismo Garante.
 
@@ -1917,9 +1871,9 @@ Las resoluciones que emita el Organismo Garante, a que se refiere este Capítulo
 
 El particular podrá impugnar la resolución por la vía del juicio de amparo que corresponda, en los términos de la legislación aplicable.
 
-### Título SEXTO · DE LA INFORMACIÓN CLASIFICADA
+### TÍTULO SEXTO · DE LA INFORMACIÓN CLASIFICADA
 
-#### Capítulo I · DE LAS DISPOSICIONES GENERALES DE LA CLASIFICACIÓN Y DESCLASIFICACIÓN DE LA INFORMACIÓN.
+#### CAPÍTULO I · DE LAS DISPOSICIONES GENERALES DE LA CLASIFICACIÓN Y DESCLASIFICACIÓN DE LA INFORMACIÓN.
 
 ###### Artículo 109.
 
@@ -2041,7 +1995,7 @@ Cuando un documento contenga partes o secciones reservadas o confidenciales, los
 
 La información contenida en las obligaciones de transparencia no podrá omitirse en las versiones públicas.
 
-#### Capítulo II · DE LA INFORMACIÓN RESERVADA
+#### CAPÍTULO II · DE LA INFORMACIÓN RESERVADA
 
 ###### Artículo 124.
 
@@ -2087,7 +2041,7 @@ II. Se trate de información relacionada con actos de corrupción de acuerdo con
 
 La información contenida en un documento que no esté expresamente reservada, se considerará de libre acceso al público.
 
-#### Capítulo III · DE LA INFORMACIÓN CONFIDENCIAL
+#### CAPÍTULO III · DE LA INFORMACIÓN CONFIDENCIAL
 
 ###### Artículo 128.
 
@@ -2131,7 +2085,7 @@ V. Cuando se transmita entre Sujetos Obligados y entre estos y los sujetos de de
 
 VI. Para efectos de la fracción IV del presente artículo, el Organismo Garante deberá aplicar la prueba de interés público, debiendo corroborarse una conexión patente entre la información confidencial y un tema de interés público y la proporcionalidad entre la invasión a la intimidad ocasionada por la divulgación de la información confidencial y el interés público de la información.
 
-#### Capítulo IV · DE LOS DATOS PERSONALES
+#### CAPÍTULO IV · DE LOS DATOS PERSONALES
 
 ###### Artículo 134.
 
@@ -2145,9 +2099,11 @@ Lo anterior, sin perjuicio a lo establecido por el artículo 133 de esta Ley.
 
 Los particulares, sin perjuicio de que sean considerados Sujetos Obligados, serán responsables de los datos personales que estén en su poder, de conformidad con la normatividad aplicable.
 
-### Título SÉPTIMO · DE LOS PROCEDIMIENTOS DE IMPUGNACIÓN EN MATERIA DE ACCESO A LA INFORMACIÓN
+### TÍTULO SÉPTIMO · DE LOS PROCEDIMIENTOS DE IMPUGNACIÓN EN MATERIA
 
-#### Capítulo ÚNICO · DEL RECURSO DE REVISIÓN ANTE EL ORGANISMO GARANTE
+DE ACCESO A LA INFORMACIÓN
+
+#### CAPÍTULO ÚNICO · DEL RECURSO DE REVISIÓN ANTE EL ORGANISMO GARANTE
 
 ###### Artículo 136.
 
@@ -2389,9 +2345,9 @@ En todo caso, los particulares podrán hacer valer el recurso de inconformidad a
 
 Por lo que se refiere al recurso de revisión en materia de Seguridad Nacional y la atracción de los recursos de revisión por parte del Instituto, se tramitarán en los términos de la Ley General.
 
-### Título OCTAVO · DE LAS MEDIDAS DE APREMIO, INFRACCIONES Y SANCIONES
+### TÍTULO OCTAVO · DE LAS MEDIDAS DE APREMIO, INFRACCIONES Y SANCIONES
 
-#### Capítulo I · DE LAS MEDIDAS DE APREMIO
+#### CAPÍTULO I · DE LAS MEDIDAS DE APREMIO
 
 ###### Artículo 160.
 
@@ -2399,11 +2355,11 @@ El Organismo Garante, podrá imponer al servidor público encargado de cumplir c
 
 I. Amonestación pública.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE FEBRERO DE 2017*
-
 II. Multa, de ciento cincuenta hasta mil quinientas veces el valor diario de la Unidad de Medida y Actualización vigente.
 
 Dichas medidas tendrán estrecha relación con la gravedad de la infracción, las condiciones económicas del infractor y la reincidencia, por lo que el Organismo Garante fundará y motivará la imposición de las mismas.
+
+*[Artículo reformado en la fracción II mediante Decreto No. LXV/RFCLC/0266/2017 I P.E. publicado en el P.O.E. No. 15 del 22 de febrero de 2017]*
 
 ###### Artículo 161.
 
@@ -2429,9 +2385,9 @@ Las multas que fijen el Instituto y el Organismo Garante se harán efectivas ant
 
 ###### Artículo 164.
 
-El Organismo Garante, para hacer efectiva la medida de apremio consistente en la multa, solicitará a la autoridad competente, para que (sic) un plazo máximo de quince días hábiles, contados a partir de que sea notificada dicha medida, proceda en los términos de la normatividad aplicable.
+El Organismo Garante, para hacer efectiva la medida de apremio consistente en la multa, solicitará a la autoridad competente, para que un plazo máximo de quince días hábiles, contados a partir de que sea notificada dicha medida, proceda en los términos de la normatividad aplicable.
 
-#### Capítulo II · DE LAS INFRACCIONES Y SANCIONES
+#### CAPÍTULO II · DE LAS INFRACCIONES Y SANCIONES
 
 ###### Artículo 165.
 
@@ -2503,15 +2459,9 @@ Las infracciones previstas en esta Ley, serán sancionadas con:
 
 I. Apercibimiento por escrito, tratándose de los supuestos previstos en las fracciones I, IV, VI, VII y XI del artículo 165 de esta Ley.
 
-*REFORMADO, P.O. 22 DE FEBRERO DE 2017*
-
 De hacer caso omiso al apercibimiento, se aplicará multa de ciento cincuenta a doscientas cincuenta veces el valor diario de la Unidad de Medida y Actualización vigente.
 
-*REFORMADA, P.O. 22 DE FEBRERO DE 2017*
-
-II. Multa de doscientas cincuenta a ochocientas veces el valor diario de la Unidad de Medida y Actualización vigente, en los casos previstos en las fracciones II, III y V del artículo 165 de esta Ley.
-
-*REFORMADA, P.O. 22 DE FEBRERO DE 2017*
+II. Multa de doscientas cincuenta a ochocientas cincuenta veces el valor diario de la Unidad de Medida y Actualización vigente, en los casos previstos en las fracciones II, III y V del artículo 165 de esta Ley.
 
 III. Multa de ochocientas a mil quinientas veces el valor diario de la Unidad de Medida y Actualización vigente, en los casos previstos en las fracciones VIII, IX, X, XII, XIII, XIV, XV y XVI del artículo 165 de esta Ley.
 
@@ -2522,6 +2472,8 @@ V. Separación definitiva del cargo público.
 VI. Inhabilitación para el ejercicio de un cargo público, hasta por seis años.
 
 Las sanciones previstas en las fracciones IV, V y VI, se aplicarán a quienes, previamente, hubieren sido acreedores a las sanciones contempladas en las fracciones I, II y III y, de nueva cuenta, cometan las infracciones a que se refiere el artículo 165 de esta Ley.
+
+*[Artículo reformado en la fracción I, párrafo segundo, así como las fracciones II y III mediante Decreto No. LXV/RFCLC/0266/2017 I P.E. publicado en el P.O.E. No. 15 del 22 de febrero de 2017]*
 
 ###### Artículo 173.
 
@@ -2555,140 +2507,232 @@ En caso de que el incumplimiento de las determinaciones del Organismo Garante im
 
 ## TRANSITORIOS
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- Esta Ley entrará en vigor el día 04 de mayo de 2016.
 
-Esta Ley entrará en vigor el día 04 de mayo de 2016.
+ARTÍCULO SEGUNDO.- Publíquese la presente Ley en el Periódico Oficial del Estado.
 
-**Artículo SEGUNDO.**
+ARTÍCULO TERCERO.- Una vez que entre en vigor la presente Ley, se abroga la Ley de Transparencia y Acceso a la Información Pública del Estado de Chihuahua, publicada en el Periódico Oficial del Estado, el día 15 de octubre de 2005.
 
-Publíquese la presente Ley en el Periódico Oficial del Estado.
+ARTÍCULO CUARTO.- El Organismo Garante, en el ejercicio de sus atribuciones, realizará las acciones necesarias para capacitar a los Sujetos Obligados sobre las disposiciones contenidas en la presente Ley, a efecto de conformar los órganos, establecer los procedimientos y llevar a cabo todas aquellas actividades tendientes a dar cabal cumplimiento a las disposiciones de la presente Ley.
 
-**Artículo TERCERO.**
+ARTÍCULO QUINTO.- Hasta en tanto entra en vigencia lo señalado en el Artículo Octavo Transitorio de la Ley General, el Organismo Garante y los Sujetos Obligados darán cumplimiento a lo previsto en dicho precepto.
 
-Una vez que entre en vigor la presente Ley, se abroga la Ley de Transparencia y Acceso a la Información Pública del Estado de Chihuahua, publicada en el Periódico Oficial del Estado, el día 15 de octubre de 2005.
+ARTÍCULO SEXTO.- Cuando los ordenamientos jurídicos hagan referencia a los (las) Consejeros (as) del Instituto Chihuahuense para la Transparencia y Acceso a la Información Pública, se entenderá que dicha referencia corresponde a los (las) Comisionados (as) del citado Organismo.
 
-**Artículo CUARTO.**
+ARTÍCULO SÉPTIMO.- El Poder Ejecutivo del Estado hará las provisiones necesarias en el Presupuesto de Egresos para el ejercicio fiscal de 2016, para el cumplimiento de las obligaciones y ejercicio de los derechos previstos en esta Ley.
 
-El Organismo Garante, en el ejercicio de sus atribuciones, realizará las acciones necesarias para capacitar a los Sujetos Obligados sobre las disposiciones contenidas en la presente Ley, a efecto de conformar los órganos, establecer los procedimientos y llevar a cabo todas aquellas actividades tendientes a dar cabal cumplimiento a las disposiciones de la presente Ley.
-
-**Artículo QUINTO.**
-
-Hasta en tanto entra en vigencia lo señalado en el Artículo Octavo Transitorio de la Ley General, el Organismo Garante y los Sujetos Obligados darán cumplimiento a lo previsto en dicho precepto.
-
-**Artículo SEXTO.**
-
-Cuando los ordenamientos jurídicos hagan referencia a los (las) Consejeros (as) del Instituto Chihuahuense para la Transparencia y Acceso a la Información Pública, se entenderá que dicha referencia corresponde a los (las) Comisionados (as) del citado Organismo.
-
-**Artículo SÉPTIMO.**
-
-El Poder Ejecutivo del Estado hará las provisiones necesarias en el Presupuesto de Egresos para el ejercicio fiscal de 2016, para el cumplimiento de las obligaciones y ejercicio de los derechos previstos en esta Ley.
-
-**Artículo OCTAVO.**
-
-Los (las) Comisionados (as) Propietarios (as) y Suplentes del Organismo Garante continuarán en sus cargos y, de ninguna forma, se afectarán los derechos derivados de su designación por el H. Congreso del Estado, y durarán en su encargo el periodo que se señala en el Decreto de su correspondiente designación.
+ARTÍCULO OCTAVO.- Los (las) Comisionados (as) Propietarios (as) y Suplentes del Organismo Garante continuarán en sus cargos y, de ninguna forma, se afectarán los derechos derivados de su designación por el H. Congreso del Estado, y durarán en su encargo el periodo que se señala en el Decreto de su correspondiente designación.
 
 Al personal de las Direcciones y Áreas Administrativas del mismo, de ninguna manera, se les afectarán sus derechos adquiridos en virtud de su relación laboral con el Instituto Chihuahuense para la Transparencia y Acceso a la Información Pública.
 
 D A D O en el Salón de Sesiones del Poder Legislativo, en la ciudad de Chihuahua, Chih., a los trece días del mes de julio del año dos mil quince.
 
-PRESIDENTA. DIP. LAURA DOMÍNGUEZ ESQUIVEL. Rúbrica. SECRETARIO. DIP. ELISEO COMPEÁN FERNÁNDEZ. Rúbrica. SECRETARIO. DIP. JESÚS JOSÉ DÍAZ MONÁRREZ. Rúbrica.
+PRESIDENTA DIP. LAURA DOMÍNGUEZ ESQUIVEL. Rúbrica. SECRETARIO. DIP. ELISEO COMPEÁN FERNÁNDEZ. SECRETARIO. DIP. JESÚS JOSÉ DÍAZ MONARREZ. Rúbrica.
 
-Por tanto mando se imprima, publique, circule y se le dé el debido cumplimiento.
+Por tanto manos de imprima, publique, circule y se le dé el debido cumplimiento.
 
-En la Ciudad de Chihuahua, Palacio de Gobierno del Estado, a los veintisiete días del mes de agosto del año dos mil quince.
+En la ciudad de Chihuahua, Palacio de gobierno del Estado, a los veintiséis días del mes de agosto del año dos mil quince.
 
 EL GOBERNADOR CONSTITUCIONAL DEL ESTADO. LIC. CÉSAR HORACIO DUARTE JÁQUEZ. Rúbrica. EL SECRETARIO GENERAL DE GOBIERNO. LIC. MARIO TREVIZO SALAZAR. Rúbrica.
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+DECRETO No. LXV/RFCLC/0266/2017 I P.E., mediante el cual se reforman disposiciones de la Constitución Política, así como de diversas Leyes y Códigos, todos del Estado de Chihuahua, en materia de desindexación del salario mínimo.
 
-P.O. 22 DE FEBRERO DE 2017.
+Publicado en el Periódico Oficial del Estado No. 15 del 22 de febrero de 2017
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NO. LXV/RFCLC/0266/2017 I P.E. POR EL QUE “SE REFORMAN LOS ARTÍCULOS 160, PÁRRAFO PRIMERO, FRACCIÓN II, Y 172, FRACCIÓN I, PÁRRAFO SEGUNDO, ASÍ COMO LAS FRACCIONES II Y III, AMBOS DE LA LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL ESTADO DE CHIHUAHUA".]*
+ARTÍCULO QUINCUAGÉSIMO QUINTO.- Se reforman los artículos 160, párrafo primero, fracción II, y 172, fracción I, párrafo segundo, así como las fracciones II y III, ambos de la Ley de Transparencia y Acceso a la Información Pública del Estado de Chihuahua.
 
-**Artículo PRIMERO.**
+**TRANSITORIOS**
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, de conformidad a lo dispuesto por el último párrafo del artículo 202 de la Constitución Política del Estado de Chihuahua.
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, de conformidad a lo dispuesto por el último párrafo del artículo 202 de la Constitución Política del Estado de Chihuahua.
 
-**Artículo SEGUNDO.**
+ARTÍCULO SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente Decreto, entendiéndose que la Unidad de Medida y Actualización será aplicable exclusivamente para los fines previstos en la Norma Federal que le da origen y en las presentes reformas, y que, cuando en las leyes se aluda al salario mínimo y su uso o referencia resulte aplicable, se tendrá como tal el salario mínimo diario general vigente en la Capital del Estado, salvo disposición en contrario.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto, entendiéndose que la Unidad de Medida y Actualización será aplicable exclusivamente para los fines previstos en la Norma Federal que le da origen y en las presentes reformas, y que, cuando en las leyes se aluda al salario mínimo y su uso o referencia resulte aplicable, se tendrá como tal el salario mínimo diario general vigente en la Capital del Estado, salvo disposición en contrario.
+ARTÍCULO TERCERO.- El salario mínimo no podrá ser utilizado como índice, unidad, base, medida o referencia para fines ajenos a su naturaleza.
 
-**Artículo TERCERO.**
+D A D O en el Salón de Sesiones del Poder Legislativo, en la ciudad de Chihuahua, Chih., a los veintiséis días del mes de enero del año dos mil diecisiete.
 
-El salario mínimo no podrá ser utilizado como índice, unidad, base, medida o referencia para fines ajenos a su naturaleza.
+PRESIDENTA. DIP. BLANCA AMELIA GÁMEZ GUTIÉRREZ. Rúbrica. SECRETARIA. DIP. ROCÍO GRISEL SÁENZ RAMÍREZ. Rúbrica. SECRETARIO. DIP. JESÚS VILLARREAL MACÍAS. Rúbrica.
 
-P.O. 13 DE MARZO DE 2019.
+Por tanto mando se imprima, publique, circule y se le dé el debido cumplimiento.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO N° LXVI/RFLEY/0032/2018 I P.O., SE REFORMAN, ADICIONAN Y DEROGAN DIVERSOS ARTÍCULOS DE LA LEY DE VIVIENDA, LEY DEL COLEGIO DE EDUCACIÓN PROFESIONAL TÉCNICA, LEY DE ENTIDADES PARAESTATALES, LEY DE LA COMISIÓN ESTATAL DE LOS DERECHOS HUMANOS, LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA, LEY ELECTORAL, LEY ORGÁNICA DEL PODER LEGISLATIVO, REGLAMENTO INTERIOR Y DE PRÁCTICAS PARLAMENTARIAS DEL PODER LEGISLATIVO Y LEY DEL SISTEMA ANTICORRUPCIÓN, TODAS DEL ESTADO DE CHIHUAHUA”.]*
+En la Ciudad de Chihuahua, Palacio de Gobierno del Estado, a los veinte días del mes de febrero del año dos mil diecisiete.
 
-**Artículo PRIMERO.**
+EL GOBERNADOR CONSTITUCIONAL DEL ESTADO. LIC. JAVIER CORRAL JURADO. Rúbrica. EL SECRETARIO GENERAL DE GOBIERNO. MTRO. SERGIO CÉSAR ALEJANDRO JÁUREGUI ROBLES. Rúbrica.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+DECRETO No. LXVI/RFLEY/0032/2018 I P.O., por medio del cual se reforman, adicionan y derogan diversos artículos de la Ley de Vivienda, Ley del Colegio de Educación Profesional Técnica, Ley de entidades Paraestatales, Ley de la Comisión Estatal de los Derechos Humanos, Ley de Transparencia y Acceso a la Información Pública, Ley Electoral, Ley Orgánica del Poder Legislativo, Reglamento Interior y de Prácticas Parlamentarias del Poder Legislativo y Ley del Sistema Anticorrupción.
 
-**Artículo SEGUNDO.**
+Publicado en el Periódico Oficial del Estado No. 21 del 13 de marzo de 2019
 
-Las Comisarías de las entidades paraestatales de la Administración Pública Estatal seguirán desempeñando sus funciones hasta en tanto la Secretaría de la Función Pública del Estado designe a las personas titulares de los Órganos Internos de Control.
+ARTÍCULO QUINTO.- Se ADICIONA al artículo 19, Apartado B, fracción IX, un inciso n); y al Título Segundo, un Capítulo IV con los artículos del 31 A al 31 H, de la Ley de Transparencia y Acceso a la Información Pública del Estado de Chihuahua.
 
-P.O. 30 DE NOVIEMBRE DE 2019.
+**TRANSITORIOS**
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. LXVI/RFLEY/0401/2019 I P.O., POR MEDIO DEL CUAL SE REFORMA EL ARTÍCULO 17, PÁRRAFOS I Y VII DE LA LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL ESTADO DE CHIHUAHUA”.]*
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-**Artículo PRIMERO.**
+ARTÍCULO SEGUNDO.- Las Comisarías de las entidades paraestatales de la Administración Pública Estatal seguirán desempeñando sus funciones hasta en tanto la Secretaría de la Función Pública del Estado designe a las personas titulares de los Órganos Internos de Control.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+D A D O en el Salón de Sesiones del Poder Legislativo, en la ciudad de Chihuahua, Chih., a los veintiún días del mes de noviembre del año dos mil dieciocho.
 
-**Artículo SEGUNDO.**
+PRESIDENTE. DIP. JESÚS VILLARREAL MACÍAS. Rúbrica. SECRETARIA. DIP. JANET FRANCIS MENDOZA BERBER. Rúbrica. SECRETARIA. DIP. CARMEN ROCÍO GONZÁLEZ ALONSO. Rúbrica.
 
-Las personas comisionadas propietarias y suplentes del Organismo Garante en cuestión continuarán en sus cargos para cumplir con el período para el cual fueron designadas y, de ninguna forma, se afectarán los derechos derivados de su designación por el H. Congreso del Estado, por lo que durarán en su encargo el período que se señala en el Decreto de su designación.
+Por tanto mando se imprima, publique, circule y se le dé el debido cumplimiento.
+
+En la Ciudad de Chihuahua, Palacio de Gobierno del Estado, a los once días del mes de marzo del año dos mil diecinueve.
+
+EL GOBERNADOR CONSTITUCIONAL DEL ESTADO. LIC. JAVIER CORRAL JURADO. Rúbrica. EL SECRETARIO GENERAL DE GOBIERNO. MTRO. SERGIO CÉSAR ALEJANDRO JÁUREGUI ROBLES. Rúbrica.
+
+DECRETO No. LXVI/RFLEY/0401/2019 I P.O., por medio del cual se reforma el Artículo 17, párrafo I y VII de la Ley de Transparencia y Acceso a la Información Pública del Estado de Chihuahua.
+
+Publicado en el Periódico Oficial del Estado No. 96 del 30 de noviembre de 2019
+
+ARTÍCULO ÚNICO.- Se reforma el artículo 17, párrafos primero y séptimo de la Ley de Transparencia y Acceso a la Información Pública del Estado de Chihuahua.
+
+**TRANSITORIOS**
+
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+
+ARTÍCULO SEGUNDO.- Las personas comisionadas propietarias y suplentes del Organismo Garante en cuestión continuarán en sus cargos para cumplir con el período para el cual fueron designadas y, de ninguna forma, se afectarán los derechos derivados de su designación por el H. Congreso del Estado, por lo que durarán en su encargo el período que se señala en el Decreto de su designación.
 
 El personal de las Direcciones y áreas administrativas del Organismo Garante, de ninguna manera sufrirá afectación en sus derechos adquiridos en virtud de su relación laboral con el Instituto Chihuahuense para la Transparencia y Acceso a la Información Pública.
 
-**Artículo TERCERO.**
+ARTÍCULO TERCERO.- El procedimiento previsto en el artículo 17, numeral 1) de la Ley de Transparencia y Acceso a la Información Pública del Estado de Chihuahua, en lo relativo a la convocatoria que debe emitirse por los tres Poderes del Estado para designar a quienes habrán de relevar a las comisionadas que concluyen su cargo el 31 de diciembre de 2019, no deberá llevarse a cabo, toda vez que la integración del Consejo General queda conformada con tres personas, tal como lo prevé la reforma contenida en el presente Decreto.
 
-El procedimiento previsto en el artículo 17, numeral 1) de la Ley de Transparencia y Acceso a la Información Pública del Estado de Chihuahua, en lo relativo a la convocatoria que debe emitirse por los tres Poderes del Estado para designar a quienes habrán de relevar a las comisionadas que concluyen su cargo el 31 de diciembre de 2019, no deberá llevarse a cabo, toda vez que la integración del Consejo General queda conformada con tres personas, tal como lo prevé la reforma contenida en el presente Decreto.
+D A D O en el Salón de Sesiones del Poder Legislativo, en la ciudad de Chihuahua, Chih., a los veintidós días del mes de octubre del año dos mil diecinueve.
 
-P.O. 15 DE ENERO DE 2020.
+PRESIDENTE. DIP. RENÉ FRÍAS BENCOMO. Rúbrica. SECRETARIA. DIP. CARMEN ROCÍO GONZÁLEZ ALONSO. Rúbrica. SECRETARIO. DIP. LORENZO ARTURO PARGA AMADO. Rúbrica.
 
-*[N. DE E. TRANSITORIO DEL "DECRETO N° LXVI/RFLEY/0411/2019 I P.O., POR MEDIO DEL CUAL SE REFORMA EL ARTÍCULO 22, PRIMER PÁRRAFO, EN SUS INCISOS A) AL E) DE LA LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL ESTADO DE CHIHUAHUA".]*
+Por tanto mando se imprima, publique, circule y se le dé el debido cumplimiento.
 
-**Artículo ÚNICO.**
+En la Ciudad de Chihuahua, Palacio de Gobierno del Estado, a los veintinueve días del mes de noviembre del año do mil diecinueve.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+EL GOBERNADOR CONSTITUCIONAL DEL ESTADO. LIC. JAVIER CORRAL JURADO. Rúbrica. EL SECRETARIO GENERAL DE GOBIERNO. MTRO LUIS FERNANDO MESTA SOULÉ. Rúbrica.
 
-P.O. 7 DE AGOSTO DE 2021.
+DECRETO No. LXVI/RFLEY/1035/2021 XII P.E., mediante el cual se reforman el artículo 81 y se adiciona el 81 Bis, a la Ley de Transparencia y Acceso a la Información Pública del Estado de Chihuahua.
 
-*[N. DE E. TRANSITORIO DEL "DECRETO NO. LXVI/RFLEY/1039/2021 XII P.E., POR MEDIO DEL CUAL SE REFORMAN LOS ARTÍCULOS 31 A, PÁRRAFO TERCERO; 31 B, FRACCIONES II, IX, X, XII, XIII, XIV, XVII Y XIX; Y 31 H. SE ADICIONAN A LOS ARTÍCULOS 31 B, LAS FRACCIONES XX A XXV; Y 31 D, LOS PÁRRAFOS SEGUNDO Y TERCERO; TODOS DE LA LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL ESTADO DE CHIHUAHUA".]*
+Publicado en el Periódico Oficial del Estado No. 65 del 14 de agosto de 2021
 
-**Artículo ÚNICO.**
+ARTÍCULO ÚNICO.- Se reforma el artículo 81, fracción VII, y se adiciona el artículo 81 Bis, a la Ley de Transparencia y Acceso a la Información Pública del Estado de Chihuahua.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**TRANSITORIOS**
 
-P.O. 14 DE AGOSTO DE 2021.
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO N° LXVI/RFLEY/1035/2021 XII P.E., MEDIANTE EL CUAL SE REFORMAN (SIC) EL ARTÍCULO 81 Y SE ADICIONA EL 81 BIS, A LA LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL ESTADO DE CHIHUAHUA".]*
-
-**Artículo PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
-
-**Artículo SEGUNDO.**
-
-El Poder Judicial del Estado y el Tribunal Estatal de Justicia Administrativa contarán con un plazo de 120 días naturales para realizar las acciones y adecuaciones necesarias que permitan la correcta aplicación del presente Decreto. Las plataformas y demás herramientas en donde se publiquen y difundan las sentencias en sus versiones públicas, deberán optimizarse para garantizar su manejo y consulta.
+ARTÍCULO SEGUNDO.- El Poder Judicial del Estado y el Tribunal Estatal de Justicia Administrativa contarán con un plazo de 120 días naturales para realizar las acciones y adecuaciones necesarias que permitan la correcta aplicación del presente Decreto. Las plataformas y demás herramientas en donde se publiquen y difundan las sentencias en sus versiones públicas, deberán optimizarse para garantizar su manejo y consulta.
 
 Lo anterior, sin perjuicio de lo dispuesto por el Artículo Segundo Transitorio de la reforma al artículo 73, fracción II de la Ley General de Transparencia y Acceso a la Información Pública, publicada en el Diario Oficial de la Federación el 13 de agosto de 2020, el cual establece un plazo perentorio para iniciar la publicación de las versiones públicas de todas las sentencias emitidas.
 
-P.O. 10 DE ENERO DE 2024.
+D A D O en el Salón de Sesiones del Poder Legislativo, en la ciudad de Chihuahua, Chih., a los veintidós días del mes de julio del año dos mil veintiuno.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO Nº LXVII/RFLYC/0650/2023 I P.O., MEDIANTE EL CUAL SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LAS LEYES DEL SISTEMA ESTATAL DE SEGURIDAD PÚBLICA ESTATAL; DEL DERECHO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA; ELECTORAL DE ENTIDADES PARAESTATALES DE LA COMISIÓN ESTATAL DE LOS DERECHOS HUMANOS DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA; ORGÁNICAS DE LA FISCALÍA GENERAL, DEL PODER EJECUTIVO, DEL PODER LEGISLATIVO Y DEL PODER JUDICIAL; REGLAMENTARIA Y ORGÁNICA DE LA FISCALÍA ANTICORRUPCIÓN; ASÍ COMO DE LOS CÓDIGOS MUNICIPAL CIVIL Y PENAL, TODOS ORDENAMIENTOS JURÍDICOS DEL ESTADO DE CHIHUAHUA”.]*
+PRESIDENTA. DIP. BLANCA GÁMEZ GUTIÉRREZ. Rúbrica. SECRETARIA. DIP. ROCIO GUADALUPE SARMIENTO RUFINO. Rúbrica. SECRETARIO DIP. JESÚS VILLARREAL MACÍAS. Rúbrica.
 
-**Artículo PRIMERO.**
+Por tanto mando se imprima, publique, circule y se le dé el debido cumplimiento.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, de acuerdo con las modalidades establecidas en los siguientes artículos.
+En la Ciudad de Chihuahua, Palacio de Gobierno del Estado, a los veintitrés días del mes de julio del año dos mil veintiuno.
 
-**Artículo SEGUNDO.**
+EL GOBERNADOR CONSTITUCIONAL DEL ESTADO. LIC. JAVIER CORRAL JURADO. Rúbrica. EL SECRETARIO GENERAL DE GOBIERNO. MTRO. LUIS FERNANDO MESTA SOULÉ. Rúbrica.
 
-El Artículo Octavo del presente Decreto, entrará en vigor al año de su publicación en el Periódico Oficial del Estado.
+DECRETO No. LXVII/RFLYC/0650/2023 I P.O., se reforman y adicionan diversas disposiciones de las Leyes del Sistema Estatal de Seguridad Pública; del Derecho de las Mujeres a una Vida Libre de Violencia; Electoral, de Entidades Paraestatales, de la Comisión Estatal de los Derechos Humanos, de Transparencia y Acceso a la Información Pública; Orgánicas de la Fiscalía General, del Poder Ejecutivo, Legislativo y Judicial; Reglamentaria y Orgánica de la Fiscalía Anticorrupción; así como de los Códigos Municipal, Civil y Penal.
 
-**Artículo TERCERO.**
+Publicado en el Periódico Oficial del Estado No. 03 del 10 de enero de 2024
 
-Los artículos Undécimo y Decimocuarto del presente Decreto, entrarán en vigor a los 180 días posteriores a su publicación en el Periódico Oficial del Estado.
+ARTÍCULO PRIMERO.- Se ADICIONA el artículo 227 Bis a la Ley del Sistema Estatal de Seguridad Pública.
+
+ARTÍCULO SEGUNDO.- Se REFORMAN los artículos 5, fracciones II y IV; 6, fracción II; 9, fracciones VI y VII; 17, fracciones I y VII; 28, párrafo primero; y 35, fracción I; se ADICIONA al artículo 9, la fracción VIII; todos de la Ley Estatal del Derecho de las Mujeres a una Vida Libre de Violencia.
+
+ARTÍCULO TERCERO.- Se REFORMAN los artículos 28, fracción LV; 29, fracción XLVI; se ADICIONAN a los artículos 28, fracción LVI; 29, fracción XLVII y 60 ter; todos del Código Municipal para el Estado de Chihuahua.
+
+ARTÍCULO CUARTO.- Se REFORMA el artículo 55 Bis del Código Civil del Estado de Chihuahua.
+
+ARTÍCULO QUINTO.- Se REFORMAN los artículos 98, tercer párrafo, inciso s); y 180 Bis, primer párrafo; se ADICIONAN a los artículos 126 bis, tercer párrafo, la fracción XII; 176 Bis, un segundo párrafo; y 180 Ter; todos del Código Penal del Estado de Chihuahua.
+
+ARTÍCULO SEXTO.- Se REFORMA el artículo 8 Bis, apartado A, inciso b) de la Ley Orgánica de la Fiscalía General del Estado de Chihuahua.
+
+ARTÍCULO SÉPTIMO.- Se ADICIONA el artículo 14 Bis a la Ley Orgánica del Poder Ejecutivo del Estado de Chihuahua.
+
+ARTÍCULO OCTAVO.- Se ADICIONA al artículo 8, apartado 1), el inciso f) de la Ley Electoral del Estado de Chihuahua.
+
+ARTÍCULO NOVENO.- Se ADICIONAN al artículo 20, las fracciones IV y V, de la Ley de Entidades Paraestatales del Estado de Chihuahua.
+
+ARTÍCULO DÉCIMO.- Se REFORMA el artículo 9, primer párrafo; y se le ADICIONA la fracción VII; de la Ley de la Comisión Estatal de los Derechos Humanos.
+
+ARTÍCULO UNDÉCIMO.- Se ADICIONA al artículo 22, primer párrafo, el inciso f), de la Ley de Transparencia y Acceso a la Información Pública del Estado de Chihuahua.
+
+ARTÍCULO DUODÉCIMO.- Se ADICIONA al artículo 73, primer párrafo, la fracción VI, de la Ley Reglamentaria y Orgánica de la Fiscalía Anticorrupción del Estado de Chihuahua.
+
+ARTÍCULO DECIMOTERCERO.- Se ADICIONA al artículo 128, la fracción VII de la Ley Orgánica del Poder Legislativo del Estado de Chihuahua.
+
+ARTÍCULO DECIMOCUARTO.- Se ADICIONA al artículo 27, primer párrafo, la fracción IV, de la Ley Orgánica del Poder Judicial del Estado de Chihuahua.
+
+**TRANSITORIOS**
+
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, de acuerdo con las modalidades establecidas en los siguientes artículos.
+
+ARTÍCULO SEGUNDO.- El Artículo Octavo del presente Decreto, entrará en vigor al año de su publicación en el Periódico Oficial del Estado.
+
+ARTÍCULO TERCERO.- Los artículos Undécimo y Decimocuarto del presente Decreto, entrarán en vigor a los 180 días posteriores a su publicación en el Periódico Oficial del Estado.
+
+D A D O en el Salón de Sesiones del Poder Legislativo, en la ciudad de Chihuahua, Chih., a los veintiocho días del mes de noviembre del año dos mil veintitrés.
+
+EN FUNCIONES DE PRESIDENTA. DIP. IVÓN SALAZAR MORALES. Rúbrica. SECRETARIA DIP. DIANA IVETTE PEREDA GUTIÉRREZ. Rúbrica. SECRETARIA. DIP. ANA GEORGINA ZAPATA LUCERO. Rúbrica.
+
+Por tanto mando se imprima, publique, circule y se le dé el debido cumplimiento.
+
+En la Ciudad de Chihuahua, Palacio de Gobierno del Estado, a los diecinueve días del mes de diciembre del año dos mil veintitrés.
+
+LA GOBERNADORA CONSTITUCIONAL DEL ESTADO. MTRA. MARÍA EUGENIA CAMPOS GALVÁN. Rúbrica. EL SECRETARIO GENERAL DE GOBIERNO. LIC. SANTIAGO DE LA PEÑA GRAJEDA. Rúbrica.
+
+ÍNDICE POR ARTÍCULOS
+
+ÍNDICE | ARTÍCULOS
+
+TÍTULO PRIMERO DISPOSICIONES GENERALES CAPÍTULO ÚNICO | DEL 1 AL 11
+
+TÍTULO SEGUNDO DEL INSTITUTO CHIHUAHUENSE PARA LA TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA CAPÍTULO I DISPOSICIONES GENERALES | DEL 12 AL 18
+
+CAPÍTULO II DE LAS ATRIBUCIONES DEL ORGANISMO GARANTE | DEL 19 AL 26
+
+CAPÍTULO III DEL CONSEJO CONSULTIVO DEL ORGANISMO GARANTE | DEL 27 AL 31
+
+TÍTULO TERCERO DE LOS SUJETOS DE LA LEY CAPÍTULO I DE LOS SUJETOS OBLIGADOS | DEL 32 AL 34
+
+CAPÍTULO II DEL COMITÉ DE TRANSPARENCIA | 35 Y 36
+
+CAPÍTULO III DE LA UNIDAD DE TRANSPARENCIA | DEL 37 AL 39
+
+TÍTULO CUARTO DEL ACCESO A LA INFORMACIÓN CAPÍTULO I DISPOSICIONES GENERALES | DEL 40 AL 68
+
+CAPÍTULO II DE LA PLATAFORMA NACIONAL DE TRANSPARENCIA | 69 Y 70
+
+TÍTULO QUINTO DE LAS OBLIGACIONES DE TRANSPARENCIA CAPÍTULO I DISPOSICIONES GENERALES | DEL 71 AL 76
+
+CAPÍTULO II OBLIGACIONES DE TRANSPARENCIA COMUNES | DEL 77 AL 95
+
+CAPÍTULO III DE LA VERIFICACIÓN DE LAS OBLIGACIONES DE TRANSPARENCIA | DEL 96 AL 101
+
+CAPÍTULO IV DE LA DENUNCIA POR INCUMPLIMIENTO A LAS OBLIGACIONES DE TRANSPARENCIA | DEL 102 AL 108
+
+TÍTULO SEXTO DE LA INFORMACIÓN CLASIFICADA CAPÍTULO I DE LAS DISPOSICIONES GENERALES DE LA CLASIFICACIÓN Y DESCLASIFICACIÓN DE LA INFORMACIÓN | DEL 109 AL 123
+
+CAPÍTULO II DE LA INFORMACIÓN RESERVADA | DEL 124 AL 127
+
+CAPÍTULO III DE LA INFORMACIÓN CONFIDENCIAL | DEL 128 AL 133
+
+CAPÍTULO IV DE LOS DATOS PERSONALES | 134 Y 135
+
+TÍTULO SÉPTIMO DE LOS PROCEDIMIENTOS DE IMPUGNACIÓN EN MATERIA DE ACCESO A LA INFORMACIÓN CAPÍTULO ÚNICO DEL RECURSO DE REVISIÓN ANTE EL ORGANISMO GARANTE | DEL 136 AL 159
+
+TÍTULO OCTAVO DE LAS MEDIDAS DE APREMIO, INFRACCIONES Y SANCIONES CAPÍTULO I DE LAS MEDIDAS DE APREMIO | DEL 160 AL 164
+
+CAPÍTULO II DE LAS INFRACCIONES Y SANCIONES | DEL 165 AL 178
+
+TRANSITORIOS | DEL PRIMERO AL OCTAVO
+
+**TRANSITORIOS DEL DECRETO LXV/RFCLC/0266/2017 I P.E. | DEL PRIMERO AL TERCERO**
+
+**TRANSITORIOS DEL DECRETO LXVI/RFLEY/0032/2018 I P.O. | PRIMERO Y SEGUNDO**
+
+**TRANSITORIOS DEL DECRETO LXVI/RFLEY/0401/2019 I P.O. | DEL PRIMERO AL TERCERO**
+
+**TRANSITORIOS DEL DECRETO LXVI/RFLEY/1035/2021 XII P.E. | PRIMERO Y SEGUNDO**
+
+**TRANSITORIOS DEL DECRETO LXVII/RFLYC/0650/2023 I P.O. | DEL PRIMERO AL TERCERO**

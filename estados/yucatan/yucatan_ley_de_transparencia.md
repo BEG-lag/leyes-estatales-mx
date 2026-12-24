@@ -7,11 +7,11 @@ jurisdiction: Yucatán
 published: '2025-08-28'
 last_reform: '2025-08-28'
 articles: 95
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=181436&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/ff7f99_Ley%20de%20Transparencia%20y%20Acceso%20a%20la%20Informaci%C3%B3n%20P%C3%BAblica%20del%20Estado%20de%20Yucat%C3%A1n%20(Nueva%20publicaci%C3%B3n%2028-agosto-2025).docx
+publisher: H. Congreso del Estado de Yucatán
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley de Transparencia y Acceso a la Información Pública del Estado de Yucatán
@@ -26,9 +26,11 @@ Objeto
 
 Esta ley es de orden público, interés social y observancia general en todo el territorio del Estado de Yucatán, tiene como fin garantizar el derecho humano al acceso a la información pública y promover la transparencia y rendición de cuentas.
 
-*NOTA: EL 13 DE ABRIL DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 194/2025, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LAS PORCIONES NORMATIVAS DEL SEGUNDO PÁRRAFO DE ESTE ARTÍCULO INDICADAS CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 22 DE ABRIL DE 2026 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA https://www.scjn.gob.mx/).*
+Esta ley tiene por objeto establecer los principios, bases generales y procedimientos para garantizar el derecho de acceso a la información pública en posesión de cualquier autoridad, agencia, comisión, comité, corporación, ente, entidad, institución, órgano, organismo o equivalente de los poderes Ejecutivo, Legislativo y Judicial, organismos constitucionales autónomos, [partidos políticos], fideicomisos y fondos públicos, así como de cualquier persona física, moral [o sindicato] que reciba y ejerza recursos públicos o realice actos de autoridad estatales o municipales.
 
-Esta ley tiene por objeto establecer los principios, bases generales y procedimientos para garantizar el derecho de acceso a la información pública en posesión de cualquier autoridad, agencia, comisión, comité, corporación, ente, entidad, institución, órgano, organismo o equivalente de los poderes Ejecutivo, Legislativo y Judicial, organismos constitucionales autónomos, PARTIDOS POLÍTICOS, fideicomisos y fondos públicos, así como de cualquier persona física, moral O SINDICATO que reciba y ejerza recursos públicos o realice actos de autoridad estatales o municipales.
+*Nota: Estas porciones normativas fueron invalidadas por extensión en Sesión de fecha 13 de abril de 2026, de la Suprema Corte de la Justicia de la Nación, mediante la controversia constitucional 194/2025.*
+
+*NOTA: EL 13 DE ABRIL DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 194/2025, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LAS PORCIONES NORMATIVAS DEL SEGUNDO PÁRRAFO DE ESTE ARTÍCULO INDICADAS CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 22 DE ABRIL DE 2026 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA https://www.scjn.gob.mx/).*
 
 ###### Artículo 2.
 
@@ -40,9 +42,9 @@ I. Áreas: las instancias que disponen o pueden disponer de la información púb
 
 II. Autoridad garante local: Transparencia para el Pueblo de Yucatán, órgano desconcentrado de la Secretaría Anticorrupción y Buen Gobierno previsto en la Constitución Política del Estado de Yucatán, que conocerá de los asuntos en materia de transparencia en términos de la fracción IV del artículo 3 de la Ley General de Transparencia y Acceso a la Información Pública.
 
-*NOTA: EL 13 DE ABRIL DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 194/2025, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LA PORCIÓN NORMATIVA DE LA FRACCIÓN III DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 22 DE ABRIL DE 2026 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA https://www.scjn.gob.mx/).*
+III. Autoridades garantes estatales: la autoridad garante local; el órgano de control y disciplina del Poder Judicial; los órganos de control interno de los organismos constitucionales autónomos; la Contraloría Interna del Poder Legislativo del Estado; [el Instituto Electoral y de Participación Ciudadana de Yucatán, en cuanto a la información pública de los partidos políticos; el Centro de Conciliación Laboral del Estado de Yucatán y los Tribunales Laborales del Poder Judicial del Estado, estos dos últimos en cuanto al acceso a la información pública de los sindicatos].
 
-III. Autoridades garantes estatales: la autoridad garante local; el órgano de control y disciplina del Poder Judicial; los órganos de control interno de los organismos constitucionales autónomos; la Contraloría Interna del Poder Legislativo del Estado; EL INSTITUTO ELECTORAL Y DE PARTICIPACIÓN CIUDADANA DE YUCATÁN, EN CUANTO A LA INFORMACIÓN PÚBLICA DE LOS PARTIDOS POLÍTICOS; EL CENTRO DE CONCILIACIÓN LABORAL DEL ESTADO DE YUCATÁN Y LOS TRIBUNALES LABORALES DEL PODER JUDICIAL DEL ESTADO, ESTOS DOS ÚLTIMOS EN CUANTO AL ACCESO A LA INFORMACIÓN PÚBLICA DE LOS SINDICATOS.
+*Nota: Esta porción normativa fue invalidada por extensión en Sesión de fecha 13 de abril de 2026, de la Suprema Corte de la Justicia de la Nación, mediante la controversia constitucional 194/2025.*
 
 IV. Comités de transparencia: los comités de transparencia de los sujetos obligados.
 
@@ -50,11 +52,15 @@ V. Ley general: la Ley General de Transparencia y Acceso a la Información Públ
 
 VI. Personas servidoras públicas: las citadas en el artículo 97 de la Constitución Política del Estado de Yucatán.
 
-*NOTA: EL 13 DE BARIL DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 194/2025, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LAS PORCIONES NORMATIVAS DE LA FRACCIÓN VII DE ESTE ARTÍCULO INDICADAS CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 22 DE ABRIL DE 2026 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA https://www.scjn.gob.mx/).*
+VII. Sujetos obligados: las dependencias, organismos públicos descentralizados y empresas de participación estatal mayoritaria del Poder Ejecutivo; el Poder Legislativo y la Auditoría Superior del Estado de Yucatán; el Tribunal Superior de Justicia del Estado de Yucatán, el Tribunal de Disciplina Judicial, el Tribunal de los Trabajadores al Servicio del Estado y de los Municipios, los tribunales y juzgados de primera instancia, los Tribunales Laborales, los juzgados de paz y el Órgano de Administración Judicial del Poder Judicial; los ayuntamientos; los organismos constitucionales autónomos; [los partidos políticos y agrupaciones políticas estatales y nacionales con registro en el Estado]; los fideicomisos y fondos públicos; las personas físicas y morales [o sindicatos] que reciban y ejerzan recursos públicos o realicen actos de autoridad en el ámbito estatal y municipal; y la Universidad Autónoma de Yucatán.
 
-VII. Sujetos obligados: las dependencias, organismos públicos descentralizados y empresas de participación estatal mayoritaria del Poder Ejecutivo; el Poder Legislativo y la Auditoría Superior del Estado de Yucatán; el Tribunal Superior de Justicia del Estado de Yucatán, el Tribunal de Disciplina Judicial, el Tribunal de los Trabajadores al Servicio del Estado y de los Municipios, los tribunales y juzgados de primera instancia, los Tribunales Laborales, los juzgados de paz y el Órgano de Administración Judicial del Poder Judicial; los ayuntamientos; los organismos constitucionales autónomos; LOS PARTIDOS POLÍTICOS Y AGRUPACIONES POLÍTICAS ESTATALES Y NACIONALES CON REGISTRO EN EL ESTADO; los fideicomisos y fondos públicos; las personas físicas y morales O SINDICATOS que reciban y ejerzan recursos públicos o realicen actos de autoridad en el ámbito estatal y municipal; y la Universidad Autónoma de Yucatán.
+*Nota: Esta porción normativa fue invalidada por extensión en Sesión de fecha 13 de abril de 2026, de la Suprema Corte de la Justicia de la Nación, mediante la controversia constitucional 194/2025.*
 
 VIII. Unidad de transparencia: el órgano interno del sujeto obligado encargado de la atención al público en materia de acceso a la información pública, y el vínculo entre el sujeto obligado y las personas solicitantes, además tendrá la responsabilidad de recibir y dar trámite a las solicitudes de acceso a la información y realizar las gestiones necesarias a fin de cumplir con las obligaciones de transparencia establecidas en esta ley.
+
+*NOTA: EL 13 DE ABRIL DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 194/2025, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LA PORCIÓN NORMATIVA DE LA FRACCIÓN III DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 22 DE ABRIL DE 2026 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA https://www.scjn.gob.mx/).*
+
+*NOTA: EL 13 DE BARIL DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 194/2025, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LAS PORCIONES NORMATIVAS DE LA FRACCIÓN VII DE ESTE ARTÍCULO INDICADAS CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 22 DE ABRIL DE 2026 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA https://www.scjn.gob.mx/).*
 
 ###### Artículo 3.
 
@@ -88,7 +94,9 @@ Ninguna persona será objeto de inquisición judicial o administrativa con motiv
 
 Acceso efectivo a la información
 
-El Estado garantizará el efectivo acceso de toda persona a la información en posesión de cualquier autoridad, agencia, comisión, comité, corporación, ente, entidad, institución, órgano, organismo o equivalente de los poderes Ejecutivo, Legislativo y Judicial del Estado, de los ayuntamientos, organismos constitucionales autónomos, PARTIDOS POLÍTICOS, fideicomisos y fondos públicos, así como de cualquier persona física, moral O SINDICATO que reciba y ejerza recursos públicos o realice actos de autoridad en el ámbito estatal y de los municipios.
+El Estado garantizará el efectivo acceso de toda persona a la información en posesión de cualquier autoridad, agencia, comisión, comité, corporación, ente, entidad, institución, órgano, organismo o equivalente de los poderes Ejecutivo, Legislativo y Judicial del Estado, de los ayuntamientos, organismos constitucionales autónomos, [partidos políticos], fideicomisos y fondos públicos, así como de cualquier persona física, moral [o sindicato] que reciba y ejerza recursos públicos o realice actos de autoridad en el ámbito estatal y de los municipios.
+
+*Nota: Esta porción normativa fue invalidada por extensión en Sesión de fecha 13 de abril de 2026, de la Suprema Corte de la Justicia de la Nación, mediante la controversia constitucional 194/2025.*
 
 ###### Artículo 8.
 
@@ -118,7 +126,9 @@ El derecho de acceso a la información y la clasificación de la información se
 
 Para el caso de la interpretación, se podrán considerar los criterios, determinaciones y opiniones de las autoridades garantes y los organismos internacionales en materia de transparencia y acceso a la información pública.
 
-### Título segundo · Responsables estatales en materia de transparencia y acceso a la información pública
+### Título segundo · Responsables estatales en materia de transparencia
+
+y acceso a la información pública
 
 #### Capítulo I · Sujetos obligados
 
@@ -554,9 +564,11 @@ Información obligatoria de los sujetos obligados
 
 Los sujetos obligados deberán publicar en sus sitios web y mantener actualizada, sin necesidad de que medie solicitud alguna, la información común establecida en los artículos 65 y 73 de la ley general.
 
-*NOTA: EL 13 DE ABRIL DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 194/2025, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LAS PORCIONES NORMATIVAS DEL SEGUNDO PÁRRAFO DE ESTE ARTÍCULO INDICADAS CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 22 DE ABRIL DE 2026 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA https://www.scjn.gob.mx/).*
+Además de la información señalada en el párrafo anterior, el Poder Ejecutivo y los municipios deberán poner a disposición del público y actualizar la prevista en el artículo 66; el Poder Legislativo, la prevista en el artículo 68; el Poder Judicial, la prevista en el artículo 69; los organismos autónomos, la prevista en el artículo 70; las instituciones públicas de educación superior dotadas de autonomía, la prevista en el artículo 74; [los partidos políticos nacionales con registro en el Estado, los partidos políticos locales, las agrupaciones políticas nacionales y las personas morales constituidas en asociación civil creadas por los ciudadanos que pretendan postularse como candidatos independientes, la prevista en el artículo 75]; los fideicomisos, fondos públicos, mandatos o cualquier contrato análogo, en lo que les resulte aplicable, la prevista, en el artículo 76; las autoridades administrativas y jurisdiccionales en materia laboral, la prevista en el artículo 77; [los sindicatos que reciban y ejerzan recursos públicos, la prevista en el artículo 78]; todos de la ley general. Las personas físicas o morales tendrán las obligaciones de transparencia que se determine en los términos del artículo 58 de esta ley.
 
-Además de la información señalada en el párrafo anterior, el Poder Ejecutivo y los municipios deberán poner a disposición del público y actualizar la prevista en el artículo 66; el Poder Legislativo, la prevista en el artículo 68; el Poder Judicial, la prevista en el artículo 69; los organismos autónomos, la prevista en el artículo 70; las instituciones públicas de educación superior dotadas de autonomía, la prevista en el artículo 74; LOS PARTIDOS POLÍTICOS NACIONALES CON REGISTRO EN EL ESTADO, LOS PARTIDOS POLÍTICOS LOCALES, LAS AGRUPACIONES POLÍTICAS NACIONALES Y LAS PERSONAS MORALES CONSTITUIDAS EN ASOCIACIÓN CIVIL CREADAS POR LOS CIUDADANOS QUE PRETENDAN POSTULARSE COMO CANDIDATOS INDEPENDIENTES, LA PREVISTA EN EL ARTÍCULO 75; los fideicomisos, fondos públicos, mandatos o cualquier contrato análogo, en lo que les resulte aplicable, la prevista, en el artículo 76; las autoridades administrativas y jurisdiccionales en materia laboral, la prevista en el artículo 77; LOS SINDICATOS QUE RECIBAN Y EJERZAN RECURSOS PÚBLICOS, LA PREVISTA EN EL ARTÍCULO 78; todos de la ley general. Las personas físicas o morales tendrán las obligaciones de transparencia que se determine en los términos del artículo 58 de esta ley.
+*Nota: Esta porción normativa fue invalidada por extensión en Sesión de fecha 13 de abril de 2026, de la Suprema Corte de la Justicia de la Nación, mediante la controversia constitucional 194/2025.*
+
+*NOTA: EL 13 DE ABRIL DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 194/2025, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LAS PORCIONES NORMATIVAS DEL SEGUNDO PÁRRAFO DE ESTE ARTÍCULO INDICADAS CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 22 DE ABRIL DE 2026 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA https://www.scjn.gob.mx/).*
 
 ###### Artículo 57.
 
@@ -616,7 +628,7 @@ Cualquier persona podrá denunciar ante las autoridades garantes estatales la fa
 
 ### Título quinto · Clasificación de la Información
 
-#### Capítulo único · Capítulo único
+#### Capítulo único
 
 ###### Artículo 64.
 
@@ -626,7 +638,7 @@ La clasificación es el proceso mediante el cual el sujeto obligado determina qu
 
 ### Título sexto · Procedimiento de Acceso a la Información Pública
 
-#### Capítulo único · Capítulo único
+#### Capítulo único
 
 ###### Artículo 65.
 
@@ -700,7 +712,9 @@ Los sujetos obligados, a través de sus unidades de transparencia, darán estric
 
 Medidas de apremio
 
-Las autoridades garantes estatales, en sus respectivos ámbitos de competencia, podrán imponer a las personas servidoras públicas, A LAS O LOS MIEMBROS DE LOS SINDICATOS O PARTIDOS POLÍTICOS o a las personas físicas o morales, para asegurar el cumplimiento de sus determinaciones, las siguientes medidas de apremio:
+Las autoridades garantes estatales, en sus respectivos ámbitos de competencia, podrán imponer a las personas servidoras públicas, [a las o los miembros de los sindicatos o partidos políticos] o a las personas físicas o morales, para asegurar el cumplimiento de sus determinaciones, las siguientes medidas de apremio:
+
+*Nota: Esta porción normativa fue invalidada por extensión en Sesión de fecha 13 de abril de 2026, de la Suprema Corte de la Justicia de la Nación, mediante la controversia constitucional 194/2025.*
 
 I. Amonestación pública.
 
@@ -750,7 +764,7 @@ Imposición de las medidas de apremio
 
 Las medidas de apremio serán impuestas por las autoridades garantes estatales y ejecutadas por sí mismas o con el apoyo de la autoridad competente, de conformidad con el procedimiento previsto en este capítulo.
 
-Cuando se trate de amonestación pública a personas servidoras públicos (sic), las autoridades garantes estatales podrán solicitar su ejecución al superior jerárquico inmediato de la persona infractora.
+Cuando se trate de amonestación pública a personas servidoras públicos, las autoridades garantes estatales podrán solicitar su ejecución al superior jerárquico inmediato de la persona infractora.
 
 ###### Artículo 78.
 
@@ -822,7 +836,7 @@ Prescripción
 
 Con independencia del carácter de las personas presuntas infractoras, las autoridades garantes estatales, para conocer, investigar, remitir documentación y, en su caso, sancionar, prescribirán en un plazo de cinco años a partir del día siguiente en que se hubieran cometido las infracciones o a partir del momento en que hubieren cesado, si fueren de carácter continuo.
 
-Las sanciones de carácter económico no podrán ser cubiertas con recursos públicos.
+Las sanciones de carácter económico no podrán ser cubiertas con recursos públicos
 
 ###### Artículo 83.
 
@@ -844,13 +858,17 @@ Las autoridades garantes estatales podrán denunciar ante las autoridades compet
 
 Vista
 
+[Ante incumplimientos en materia de transparencia y acceso a la información por parte de los partidos políticos, las autoridades garantes estatales, darán vista, según corresponda, al Instituto Nacional Electoral o al Instituto Electoral y de Participación Ciudadana del Estado de Yucatán, para que resuelvan lo conducente, sin perjuicio de las sanciones establecidas para los partidos políticos en las leyes aplicables].
+
+*Nota: Esta porción normativa fue invalidada por extensión en Sesión de fecha 13 de abril de 2026, de la Suprema Corte de la Justicia de la Nación, mediante la controversia constitucional 194/2025.*
+
+En el caso de probables infracciones relacionadas con fideicomisos o fondos públicos, [sindicatos] o personas físicas o morales que reciban y ejerzan recursos públicos o realicen actos de autoridad, las autoridades garantes estatales, deberán dar vista al órgano interno de control del sujeto obligado relacionado con estos, cuando sean personas servidoras públicas, con el fin de que instrumenten los procedimientos administrativos a que haya lugar.
+
+*Nota: Esta porción normativa fue invalidada por extensión en Sesión de fecha 13 de abril de 2026, de la Suprema Corte de la Justicia de la Nación, mediante la controversia constitucional 194/2025.*
+
 *NOTA: EL 13 DE ABRIL DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 194/2025, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DEL PRIMER PÁRRAFO DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 22 DE ABRIL DE 2026 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA https://www.scjn.gob.mx/).*
 
-ANTE INCUMPLIMIENTOS EN MATERIA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN POR PARTE DE LOS PARTIDOS POLÍTICOS, LAS AUTORIDADES GARANTES ESTATALES, DARÁN VISTA, SEGÚN CORRESPONDA, AL INSTITUTO NACIONAL ELECTORAL O AL INSTITUTO ELECTORAL Y DE PARTICIPACIÓN CIUDADANA DEL ESTADO DE YUCATÁN, PARA QUE RESUELVAN LO CONDUCENTE, SIN PERJUICIO DE LAS SANCIONES ESTABLECIDAS PARA LOS PARTIDOS POLÍTICOS EN LAS LEYES APLICABLES.
-
 *NOTA: EL 13 DE ABRIL DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 194/2025, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LA PORCIÓN NORMATIVA DEL SEGUNDO PÁRRAFO DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 22 DE ABRIL DE 2026 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA https://www.scjn.gob.mx/).*
-
-En el caso de probables infracciones relacionadas con fideicomisos o fondos públicos, SINDICATOS o personas físicas o morales que reciban y ejerzan recursos públicos o realicen actos de autoridad, las autoridades garantes estatales, deberán dar vista al órgano interno de control del sujeto obligado relacionado con estos, cuando sean personas servidoras públicas, con el fin de que instrumenten los procedimientos administrativos a que haya lugar.
 
 ###### Artículo 86.
 
@@ -948,67 +966,51 @@ Las multas que fijen las autoridades garantes estatales deberán hacerse efectiv
 
 Vencido el plazo establecido en el párrafo anterior sin que se hubiese satisfecho la multa, esta adquirirá el carácter de crédito fiscal a favor del erario estatal y se harán efectivas a través del procedimiento económico coactivo de ejecución, tendrán la prelación prevista para dichos créditos y se sujetarán a las disposiciones fiscales aplicables en la materia.
 
+Artículo segundo. Se expide la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Yucatán, para quedar como sigue:
+
 ## TRANSITORIOS
 
-**Artículo primero.**
+Entrada en vigor
 
-Este decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán, a excepción de las disposiciones relativas al Tribunal de Disciplina Judicial, que lo harán el 1 de septiembre 2025, conforme a lo previsto en el artículo sexto transitorio del Decreto 55/2025 por el que se modifica la Constitución Política del Estado de Yucatán, en materia de reforma al Poder Judicial del Estado de Yucatán, hasta entonces, el órgano de control interno del Tribunal Superior de Justicia y del Consejo de la Judicatura ejercerán las facultades que esta ley otorga al órgano de control y disciplina del Poder Judicial como autoridad garante estatal.
+Artículo primero. Este decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán, a excepción de las disposiciones relativas al Tribunal de Disciplina Judicial, que lo harán el 1 de septiembre 2025, conforme a lo previsto en el artículo sexto transitorio del Decreto 55/2025 por el que se modifica la Constitución Política del Estado de Yucatán, en materia de reforma al Poder Judicial del Estado de Yucatán, hasta entonces, el órgano de control interno del Tribunal Superior de Justicia y del Consejo de la Judicatura ejercerán las facultades que esta ley otorga al órgano de control y disciplina del Poder Judicial como autoridad garante estatal.
 
 Las disposiciones relativas al Órgano de Administración Judicial entrarán en vigor en el año 2027, conforme a lo previsto en el artículo décimo primero transitorio del referido decreto, hasta entonces el Consejo de la Judicatura ejercerá las facultades que esta ley otorga al Órgano de Administración Judicial como sujeto obligado.
 
 Abrogación
 
-**Artículo segundo.**
-
-A partir de la entrada en vigor de este decreto, quedarán abrogadas la Ley de Transparencia y Acceso a la Información Pública del Estado de Yucatán, publicada en el Diario Oficial del Gobierno del Estado de Yucatán el 2 de mayo de 2016, y la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Yucatán, publicada en el Diario Oficial del Gobierno del Estado de Yucatán el 17 de julio de 2017.
+Artículo segundo. A partir de la entrada en vigor de este decreto, quedarán abrogadas la Ley de Transparencia y Acceso a la Información Pública del Estado de Yucatán, publicada en el Diario Oficial del Gobierno del Estado de Yucatán el 2 de mayo de 2016, y la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Yucatán, publicada en el Diario Oficial del Gobierno del Estado de Yucatán el 17 de julio de 2017.
 
 Obligación normativa
 
-**Artículo tercero.**
-
-La persona titular del Ejecutivo del estado deberá expedir las adecuaciones correspondientes a los reglamentos y demás disposiciones aplicables, incluida la emisión del reglamento por el que se regule al órgano desconcentrado Transparencia para el Pueblo de Yucatán, dentro de los noventa días naturales siguientes a la entrada en vigor del presente decreto, a fin de armonizarlos a lo previsto en este.
+Artículo tercero. La persona titular del Ejecutivo del estado deberá expedir las adecuaciones correspondientes a los reglamentos y demás disposiciones aplicables, incluida la emisión del reglamento por el que se regule al órgano desconcentrado Transparencia para el Pueblo de Yucatán, dentro de los noventa días naturales siguientes a la entrada en vigor del presente decreto, a fin de armonizarlos a lo previsto en este.
 
 Obligación normativa
 
-**Artículo cuarto.**
-
-El órgano de control y disciplina del Poder Judicial; los órganos internos de control de los órganos constitucionales autónomos y la contraloría interna del Congreso del estado; en un plazo máximo de noventa días naturales contados a partir de la entrada en vigor del presente decreto deberán realizar las adecuaciones necesarias a su normativa interna para dar cumplimiento a lo dispuesto en este decreto.
+Artículo cuarto. El órgano de control y disciplina del Poder Judicial; los órganos internos de control de los órganos constitucionales autónomos y la contraloría interna del Congreso del estado; en un plazo máximo de noventa días naturales contados a partir de la entrada en vigor del presente decreto deberán realizar las adecuaciones necesarias a su normativa interna para dar cumplimiento a lo dispuesto en este decreto.
 
 Obligaciones normativas
 
-**Artículo quinto.**
-
-Los sujetos obligados a que se refiere este decreto deberán expedir, dentro de los ciento ochenta días naturales contados a partir de su entrada en vigor, la normativa necesaria para regular sus unidades y comités de transparencia y dar cumplimiento a las disposiciones contenidas en este decreto.
+Artículo quinto. Los sujetos obligados a que se refiere este decreto deberán expedir, dentro de los ciento ochenta días naturales contados a partir de su entrada en vigor, la normativa necesaria para regular sus unidades y comités de transparencia y dar cumplimiento a las disposiciones contenidas en este decreto.
 
 Procedimientos y asuntos en trámite
 
-**Artículo sexto.**
-
-Los procedimientos, así como los demás asuntos que se encuentren en trámite a la entrada en vigor de este decreto, se substanciarán y resolverán hasta su total conclusión conforme a las disposiciones anteriores que les sean aplicables.
+Artículo sexto. Los procedimientos, así como los demás asuntos que se encuentren en trámite a la entrada en vigor de este decreto, se substanciarán y resolverán hasta su total conclusión conforme a las disposiciones anteriores que les sean aplicables.
 
 Aplicación de la normativa vigente de los sujetos obligados
 
-**Artículo séptimo.**
-
-En tanto entra en vigor la normativa a que se refiere el artículo transitorio anterior, los sujetos obligados continuarán aplicando, en lo que no se oponga a esta ley, su normativa vigente.
+Artículo séptimo. En tanto entra en vigor la normativa a que se refiere el artículo transitorio anterior, los sujetos obligados continuarán aplicando, en lo que no se oponga a esta ley, su normativa vigente.
 
 Cese de funciones y atribuciones de los comisionados del instituto estatal
 
-**Artículo octavo.**
-
-Los comisionados del Instituto Estatal de Transparencia, Acceso a la Información Pública y Protección de Datos Personales concluirán sus funciones y atribuciones a la entrada en vigor de este decreto, conforme a lo establecido en el transitorio sexto del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de simplificación orgánica publicado en el Diario Oficial de la Federación el 20 de diciembre de 2024.
+Artículo octavo. Los comisionados del Instituto Estatal de Transparencia, Acceso a la Información Pública y Protección de Datos Personales concluirán sus funciones y atribuciones a la entrada en vigor de este decreto, conforme a lo establecido en el transitorio sexto del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de simplificación orgánica publicado en el Diario Oficial de la Federación el 20 de diciembre de 2024.
 
 Referencia al instituto
 
-**Artículo noveno.**
-
-En lo sucesivo, cuando en alguna norma se haga referencia al Instituto Estatal de Transparencia, Acceso a la Información Pública y Protección de Datos Personales se entenderá que se refiere a los entes públicos que adquieren sus atribuciones o funciones, según corresponda.
+Artículo noveno. En lo sucesivo, cuando en alguna norma se haga referencia al Instituto Estatal de Transparencia, Acceso a la Información Pública y Protección de Datos Personales se entenderá que se refiere a los entes públicos que adquieren sus atribuciones o funciones, según corresponda.
 
 Derechos laborales
 
-**Artículo décimo.**
-
-Los derechos laborales de las personas servidoras públicas del Instituto Estatal de Transparencia, Acceso a la Información Pública y Protección de Datos Personales serán respetados en los términos de la legislación aplicable.
+Artículo décimo. Los derechos laborales de las personas servidoras públicas del Instituto Estatal de Transparencia, Acceso a la Información Pública y Protección de Datos Personales serán respetados en los términos de la legislación aplicable.
 
 Las personas servidoras públicas del Instituto Estatal de Transparencia, Acceso a la Información Pública y Protección de Datos Personales que dejen de prestar sus servicios en el mencionado instituto y que estén obligadas a presentar declaración patrimonial y de intereses, de conformidad con las disposiciones jurídicas aplicables, lo realizarán en los sistemas de la Secretaría Anticorrupción y Buen Gobierno habilitados para tales efectos o en los medios que esta determine y conforme a la normativa aplicable a la Administración Pública del estado de Yucatán. Lo anterior también es aplicable a las personas que se hayan desempeñado como servidoras públicas en el mencionado instituto y que a la fecha de entrada en vigor del presente Decreto aún tengan pendiente cumplir con dicha obligación.
 
@@ -1016,17 +1018,13 @@ Las personas que dentro de los diez días previos a la entrada en vigor del pres
 
 Transferencia de recursos
 
-**Artículo décimo primero.**
-
-Los recursos humanos, materiales, financieros y presupuestales con que cuenta el Instituto Estatal de Transparencia, Acceso a la Información Pública y Protección de Datos Personales serán transferidos en un plazo no mayor a veinte días hábiles a partir de la entrada en vigor de este decreto, a la Secretaría Anticorrupción y Buen Gobierno.
+Artículo décimo primero. Los recursos humanos, materiales, financieros y presupuestales con que cuenta el Instituto Estatal de Transparencia, Acceso a la Información Pública y Protección de Datos Personales serán transferidos en un plazo no mayor a veinte días hábiles a partir de la entrada en vigor de este decreto, a la Secretaría Anticorrupción y Buen Gobierno.
 
 Las bases de datos, registros y sistemas informáticos con que cuenta Instituto Estatal de Transparencia, Acceso a la Información Pública y Protección de Datos Personales, incluidos aquellos que contengan registros históricos, serán transferidos a la Secretaría Anticorrupción y Buen Gobierno.
 
 Asuntos en trámite en materia de acceso a la información
 
-**Artículo décimo segundo.**
-
-Los procedimientos iniciados con anterioridad a la entrada en vigor de este decreto ante el Instituto Estatal de Transparencia, Acceso a la Información Pública y Protección de Datos Personales, en materia de acceso a la información pública, se sustanciarán ante Transparencia para el Pueblo de Yucatán conforme a las disposiciones aplicables vigentes al momento de su inicio.
+Artículo décimo segundo. Los procedimientos iniciados con anterioridad a la entrada en vigor de este decreto ante el Instituto Estatal de Transparencia, Acceso a la Información Pública y Protección de Datos Personales, en materia de acceso a la información pública, se sustanciarán ante Transparencia para el Pueblo de Yucatán conforme a las disposiciones aplicables vigentes al momento de su inicio.
 
 La defensa legal ante autoridades administrativas, jurisdiccionales y judiciales de los actos administrativos y jurídicos emitidos por el Instituto Estatal de Transparencia, Acceso a la Información Pública y Protección de Datos Personales, en materia de acceso a la información pública, se llevará a cabo por Transparencia para el Pueblo de Yucatán.
 
@@ -1034,9 +1032,7 @@ Transparencia para el Pueblo de Yucatán podrá remitir a la autoridad garante c
 
 Asuntos en trámite en materia de protección de datos
 
-**Artículo décimo tercero.**
-
-Los procedimientos iniciados con anterioridad a la entrada en vigor de este decreto ante el Instituto Estatal de Transparencia, Acceso a la Información Pública y Protección de Datos Personales, en materia de datos personales o cualquier otra distinta a la mencionada en el transitorio anterior, se sustanciarán conforme a las disposiciones vigentes al momento de su inicio ante la Secretaría Anticorrupción y Buen Gobierno a que se refiere este decreto.
+Artículo décimo tercero. Los procedimientos iniciados con anterioridad a la entrada en vigor de este decreto ante el Instituto Estatal de Transparencia, Acceso a la Información Pública y Protección de Datos Personales, en materia de datos personales o cualquier otra distinta a la mencionada en el transitorio anterior, se sustanciarán conforme a las disposiciones vigentes al momento de su inicio ante la Secretaría Anticorrupción y Buen Gobierno a que se refiere este decreto.
 
 La defensa legal ante autoridades administrativas, jurisdiccionales o judiciales de los actos administrativos y jurídicos emitidos por el Instituto Estatal de Transparencia, Acceso a la Información Pública y Protección de Datos Personales, en materia de datos personales o cualquier otra distinta a la mencionada en el transitorio anterior, así como el seguimiento de los que se encuentren en trámite, incluso los procedimientos penales y laborales, se llevará a cabo por la Secretaría Anticorrupción y Buen Gobierno.
 
@@ -1044,9 +1040,7 @@ La Secretaría Anticorrupción y Buen Gobierno podrá remitir a la autoridad gar
 
 Transferencia de expedientes y archivos
 
-**Artículo décimo cuarto.**
-
-Los expedientes y archivos que a la entrada en vigor de este decreto estén a cargo del Instituto Estatal de Transparencia, Acceso a la Información Pública y Protección de Datos Personales serán transferidos a la Secretaría Anticorrupción y Buen Gobierno en un plazo no mayor a veinte días hábiles contado a partir de la referida entrada en vigor de este decreto.
+Artículo décimo cuarto. Los expedientes y archivos que a la entrada en vigor de este decreto estén a cargo del Instituto Estatal de Transparencia, Acceso a la Información Pública y Protección de Datos Personales serán transferidos a la Secretaría Anticorrupción y Buen Gobierno en un plazo no mayor a veinte días hábiles contado a partir de la referida entrada en vigor de este decreto.
 
 La Secretaría Anticorrupción y Buen Gobierno en un plazo no mayor a treinta días naturales contado a partir de que reciba los expedientes y archivos que se mencionan en el párrafo anterior, podrá transferirlos a la autoridad correspondiente.
 
@@ -1054,44 +1048,56 @@ El órgano interno de control del Instituto Estatal de Transparencia, Acceso a l
 
 Integración del comité de transferencia
 
-**Artículo décimo quinto.**
-
-Para efectos de lo dispuesto en los transitorios décimo, décimo primero y décimo segundo de este decreto, el Pleno del Instituto Estatal de Transparencia, Acceso a la Información Pública y Protección de Datos Personales deberá integrar, a partir de la entrada en vigor de este decreto, un comité de transferencia conformado por los comisionados del mencionado instituto, seis personas servidoras públicas de este con al menos el nivel de dirección de área o equivalente, que tengan conocimiento o que se encuentren a su cargo los asuntos que se mencionan en los propios transitorios, una persona representante de la Consejería Jurídica, una persona representante de la Secretaría de Administración y Finanzas y una persona representante de la Secretaría Anticorrupción y Buen Gobierno.
+Artículo décimo quinto. Para efectos de lo dispuesto en los transitorios décimo, décimo primero y décimo segundo de este decreto, el Pleno del Instituto Estatal de Transparencia, Acceso a la Información Pública y Protección de Datos Personales deberá integrar, a partir de la entrada en vigor de este decreto, un comité de transferencia conformado por los comisionados del mencionado instituto, seis personas servidoras públicas de este con al menos el nivel de dirección de área o equivalente, que tengan conocimiento o que se encuentren a su cargo los asuntos que se mencionan en los propios transitorios, una persona representante de la Consejería Jurídica, una persona representante de la Secretaría de Administración y Finanzas y una persona representante de la Secretaría Anticorrupción y Buen Gobierno.
 
 El comité de transferencia estará vigente por un periodo de 30 días naturales, en el que sus integrantes participarán con las diversas autoridades competentes para la correspondiente entrega de los asuntos que se señalan en los transitorios antes citados, así como para realizar las demás acciones que se consideren necesarias para tales efectos.
 
 Instalación del comité
 
-**Artículo décimo sexto.**
-
-El Comité del Subsistema Estatal de Acceso a la Información Pública deberá instalarse a más tardar en sesenta días naturales, contado a partir de la entrada en vigor del presente decreto, previa convocatoria que al efecto emita la Secretaría Anticorrupción y Buen Gobierno.
+Artículo décimo sexto. El Comité del Subsistema Estatal de Acceso a la Información Pública deberá instalarse a más tardar en sesenta días naturales, contado a partir de la entrada en vigor del presente decreto, previa convocatoria que al efecto emita la Secretaría Anticorrupción y Buen Gobierno.
 
 Suspensión
 
-**Artículo décimo séptimo.**
-
-Para efectos de lo previsto en este decreto, se suspenden por un plazo de treinta días naturales contados a partir de la entrada en vigor de este decreto todos y cada uno de los trámites, procedimientos y demás medios de impugnación, establecidos en este instrumento y demás normativa aplicable, con excepción de la recepción y atención de las solicitudes de información que se tramitan a través de la Plataforma Nacional de Transparencia por las autoridades a que se refiere este decreto.
+Artículo décimo séptimo. Para efectos de lo previsto en este decreto, se suspenden por un plazo de treinta días naturales contados a partir de la entrada en vigor de este decreto todos y cada uno de los trámites, procedimientos y demás medios de impugnación, establecidos en este instrumento y demás normativa aplicable, con excepción de la recepción y atención de las solicitudes de información que se tramitan a través de la Plataforma Nacional de Transparencia por las autoridades a que se refiere este decreto.
 
 Cláusula derogatoria
 
-**Artículo décimo octavo.**
+Artículo décimo octavo. Se derogan todas las disposiciones de igual o menor rango que se opongan a este Decreto.
 
-Se derogan todas las disposiciones de igual o menor rango que se opongan a este Decreto.
-
-DADO EN EL SALÓN DE SESIONES “CONSTITUYENTES DE 1918” DEL RECINTO DEL PODER LEGISLATIVO, EN LA CIUDAD DE MÉRIDA, YUCATÁN, A LOS DOS DÍAS DEL MES DE JULIO DEL AÑO DOS MIL VEINTICINCO.- PRESIDENTA DIPUTADA CLAUDIA ESTEFANÍA BAEZA MARTÍNEZ.- SECRETARIO DIPUTADO RAFAEL GERARDO MONTALVO MATA.- SECRETARIO DIPUTADO FRANCISCO ROSAS VILLAVICENCIO.- RÚBRICAS.”
+DADO EN EL SALÓN DE SESIONES ‘‘CONSTITUYENTES DE 1918’’ DEL RECINTO DEL PODER LEGISLATIVO, EN LA CIUDAD DE MÉRIDA, YUCATÁN, A LOS DOS DÍAS DEL MES DE JULIO DEL AÑO DOS MIL VEINTICINCO.- PRESIDENTA DIPUTADA CLAUDIA ESTEFANÍA BAEZA MARTÍNEZ.- SECRETARIO DIPUTADO RAFAEL GERARDO MONTALVO MATA.- SECRETARIO DIPUTADO FRANCISCO ROSAS VILLAVICENCIO.- RÚBRICAS.”
 
 Y, por tanto, mando se imprima, publique y circule para su conocimiento y debido cumplimiento.
 
 Se expide este decreto en la sede del Poder Ejecutivo, en Mérida, Yucatán, a 1 de agosto de 2025.
 
-(RÚBRICA)
+( RÚBRICA )
 
 Mtro. Joaquín Jesús Díaz Mena
 
 Gobernador del Estado de Yucatán
 
-(RÚBRICA)
+( RÚBRICA )
 
 Mtro. Omar David Pérez Avilés
 
 Secretario General de Gobierno
+
+APÉNDICE
+
+Listado de los decretos que derogaron, adicionaron o reformaron diversos artículos de la Ley de Transparencia y Acceso a la Información Pública del Estado de Yucatán:
+
+\| DECRETO | FECHA DE PUBLICACIÓN EN EL DIARIO OFICIAL DEL GOBIERNO DEL ESTADO
+
+Ley de Transparencia y Acceso a la Información Pública del Estado de Yucatán Nueva ley publicada | 100 | 28/agosto/2025
+
+1, párrafo segundo: Esta ley tiene por objeto establecer los principios, bases generales y procedimientos para garantizar el derecho de acceso a la información pública en posesión de cualquier autoridad, agencia, comisión, comité, corporación, ente, entidad, institución, órgano, organismo o equivalente de los poderes Ejecutivo, Legislativo y Judicial, organismos constitucionales autónomos, [partidos políticos], fideicomisos y fondos públicos, así como de cualquier persona física, moral [o sindicato] que reciba y ejerza recursos públicos o realice actos de autoridad estatales o municipales. | | Nota: Esta porción normativa fue invalidada por extensión en Sesión de fecha 13 de abril de 2026, de la Suprema Corte de la Justicia de la Nación, mediante la controversia constitucional 194/2025.
+
+2 fracción III y VII: III. Autoridades garantes estatales: la autoridad garante local; el órgano de control y disciplina del Poder Judicial; los órganos de control interno de los organismos constitucionales autónomos; la Contraloría Interna del Poder Legislativo del Estado; [el Instituto Electoral y de Participación Ciudadana de Yucatán, en cuanto a la información pública de los partidos políticos; el Centro de Conciliación Laboral del Estado de Yucatán y los Tribunales Laborales del Poder Judicial del Estado, estos dos últimos en cuanto al acceso a la información pública de los sindicatos]. VII. Sujetos obligados: las dependencias, organismos públicos descentralizados y empresas de participación estatal mayoritaria del Poder Ejecutivo; el Poder Legislativo y la Auditoría Superior del Estado de Yucatán; el Tribunal Superior de Justicia del Estado de Yucatán, el Tribunal de Disciplina Judicial, el Tribunal de los Trabajadores al Servicio del Estado y de los Municipios, los tribunales y juzgados de primera instancia, los Tribunales Laborales, los juzgados de paz y el Órgano de Administración Judicial del Poder Judicial; los ayuntamientos; los organismos constitucionales autónomos; [los partidos políticos y agrupaciones políticas estatales y nacionales con registro en el Estado]; los fideicomisos y fondos públicos; las personas físicas y morales [o sindicatos] que reciban y ejerzan recursos públicos o realicen actos de autoridad en el ámbito estatal y municipal; y la Universidad Autónoma de Yucatán. | | Nota: Estas porciones normativas fueron invalidadas por extensión en Sesión de fecha 13 de abril de 2026, de la Suprema Corte de la Justicia de la Nación, mediante la controversia constitucional 194/2025.
+
+7 El Estado garantizará el efectivo acceso de toda persona a la información en posesión de cualquier autoridad, agencia, comisión, comité, corporación, ente, entidad, institución, órgano, organismo o equivalente de los poderes Ejecutivo, Legislativo y Judicial del Estado, de los ayuntamientos, organismos constitucionales autónomos, [partidos políticos], fideicomisos y fondos públicos, así como de cualquier persona física, moral [o sindicato] que reciba y ejerza recursos públicos o realice actos de autoridad en el ámbito estatal y de los municipios. | | Nota: Esta porción normativa fue invalidada por extensión en Sesión de fecha 13 de abril de 2026, de la Suprema Corte de la Justicia de la Nación, mediante la controversia constitucional 194/2025.
+
+56 párrafo segundo: Además de la información señalada en el párrafo anterior, el Poder Ejecutivo y los municipios deberán poner a disposición del público y actualizar la prevista en el artículo 66; el Poder Legislativo, la prevista en el artículo 68; el Poder Judicial, la prevista en el artículo 69; los organismos autónomos, la prevista en el artículo 70; las instituciones públicas de educación superior dotadas de autonomía, la prevista en el artículo 74; [los partidos políticos nacionales con registro en el Estado, los partidos políticos locales, las agrupaciones políticas nacionales y las personas morales constituidas en asociación civil creadas por los ciudadanos que pretendan postularse como candidatos independientes, la prevista en el artículo 75]; los fideicomisos, fondos públicos, mandatos o cualquier contrato análogo, en lo que les resulte aplicable, la prevista, en el artículo 76; las autoridades administrativas y jurisdiccionales en materia laboral, la prevista en el artículo 77; [los sindicatos que reciban y ejerzan recursos públicos, la prevista en el artículo 78]; todos de la ley general. Las personas físicas o morales tendrán las obligaciones de transparencia que se determine en los términos del artículo 58 de esta ley. | | Nota: Estas porciones normativas fueron invalidadas por extensión en Sesión de fecha 13 de abril de 2026, de la Suprema Corte de la Justicia de la Nación, mediante la controversia constitucional 194/2025.
+
+72 párrafo primero: Las autoridades garantes estatales, en sus respectivos ámbitos de competencia, podrán imponer a las personas servidoras públicas, [a las o los miembros de los sindicatos o partidos políticos] o a las personas físicas o morales, para asegurar el cumplimiento de sus determinaciones, las siguientes medidas de apremio: | | Nota: Esta porción normativa fue invalidada por extensión en Sesión de fecha 13 de abril de 2026, de la Suprema Corte de la Justicia de la Nación, mediante la controversia constitucional 194/2025.
+
+85 párrafo primero y porción normativa párrafo segundo: [Ante incumplimientos en materia de transparencia y acceso a la información por parte de los partidos políticos, las autoridades garantes estatales, darán vista, según corresponda, al Instituto Nacional Electoral o al Instituto Electoral y de Participación Ciudadana del Estado de Yucatán, para que resuelvan lo conducente, sin perjuicio de las sanciones establecidas para los partidos políticos en las leyes aplicables]. En el caso de probables infracciones relacionadas con fideicomisos o fondos públicos, [sindicatos] o personas físicas o morales que reciban y ejerzan recursos públicos o realicen actos de autoridad, las autoridades garantes estatales, deberán dar vista al órgano interno de control del sujeto obligado relacionado con estos, cuando sean personas servidoras públicas, con el fin de que instrumenten los procedimientos administrativos a que haya lugar. | | Nota: Estas porciones normativas fueron invalidadas por extensión en Sesión de fecha 13 de abril de 2026, de la Suprema Corte de la Justicia de la Nación, mediante la controversia constitucional 194/2025.

@@ -7,18 +7,18 @@ jurisdiction: Morelos
 published: '2025-11-25'
 last_reform: '2026-04-23'
 articles: 215
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=182504&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://marcojuridico.morelos.gob.mx/documentos/2864/download-word
+publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
+captured: '2026-12-23'
 audit: publicado
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley de Movilidad, Transporte y Seguridad Vial del Estado de Morelos
 
-### Título PRIMERO · DE LAS DISPOSICIONES GENERALES
+### TÍTULO PRIMERO · DE LAS DISPOSICIONES GENERALES
 
-#### Capítulo I · DEL OBJETO, PRINCIPIOS Y ÁMBITO DE APLICACIÓN
+#### CAPÍTULO I · DEL OBJETO, PRINCIPIOS Y ÁMBITO DE APLICACIÓN
 
 ###### Artículo 1.
 
@@ -34,7 +34,7 @@ Para los efectos de esta Ley, además de las definiciones contenidas en la Ley G
 
 I. Ayuntamientos, a los 36 Ayuntamientos que conforman el Estado Libre y Soberano de Morelos;
 
-II. Bicimoto eléctrica ligera, al vehículo de dos o tres ruedas provisto de un motor de baja potencia, que puede operar de dos formas: con un motor eléctrico auxiliar que únicamente asiste el pedaleo del conductor, desactivándose al dejar de pedalear o al alcanzar una velocidad determinada; o bien, como un motor de combustión interna de hasta 50 cm3 o eléctrico que permite la propulsión autónoma del vehículo mediante un acelerador, con una velocidad máxima limitada por diseño, cuya potencia nominal no excede los límites establecidos en las Normas Oficiales Mexicanas, y que por diseño no desarrolla velocidades superiores a las establecidas para vehículos de movilidad personal;
+II. Bicimoto eléctrica ligera, al vehículo de dos o tres ruedas provisto de un motor de baja potencia, que puede operar de dos formas: con un motor eléctrico auxiliar que únicamente asiste el pedaleo del conductor, desactivándose al dejar de pedalear o al alcanzar una velocidad determinada; o bien, como un motor de combustión interna de hasta 50 cm³ o eléctrico que permite la propulsión autónoma del vehículo mediante un acelerador, con una velocidad máxima limitada por diseño, cuya potencia nominal no excede los límites establecidos en las Normas Oficiales Mexicanas, y que por diseño no desarrolla velocidades superiores a las establecidas para vehículos de movilidad personal;
 
 III. Bloque Estratégico de Actuación, a la categorización del Estado de un sistema de transporte público, que combina su nivel de integración y su modelo de gestión, y que sirve como base para definir las acciones prioritarias de mejora, de conformidad con la política nacional de transporte público colectivo urbano;
 
@@ -136,7 +136,9 @@ LI. Vía Recreativa, al programa que consiste en la restricción temporal de la 
 
 LII. Violencias Contra las Mujeres, a cualquier acción u omisión, basada en su género, que les cause daño o sufrimiento en el espacio público o en los sistemas de movilidad y transporte.
 
-#### Capítulo II · DE LAS AUTORIDADES EN MATERIA DE MOVILIDAD Y SUS ATRIBUCIONES GENERALES
+#### CAPÍTULO II · DE LAS AUTORIDADES EN MATERIA DE MOVILIDAD
+
+Y SUS ATRIBUCIONES GENERALES
 
 ###### Artículo 4.
 
@@ -172,7 +174,9 @@ El Estado y los Ayuntamientos podrán celebrar convenios de coordinación para l
 
 Los Ayuntamientos podrán celebrar convenios de coordinación con el Poder Ejecutivo Estatal, a través de la Coordinación General, para la gestión coordinada de funciones operativas.
 
-#### Capítulo III · DE LAS ATRIBUCIONES DE LA PERSONA TITULAR DEL PODER EJECUTIVO ESTATAL
+#### CAPÍTULO III · DE LAS ATRIBUCIONES DE LA PERSONA TITULAR
+
+DEL PODER EJECUTIVO ESTATAL
 
 ###### Artículo 9.
 
@@ -206,7 +210,7 @@ El Poder Ejecutivo Estatal, a través de la autoridad competente, será responsa
 
 La Persona Titular del Poder Ejecutivo Estatal podrá delegar en la Coordinación General las facultades que estime pertinentes para la eficiente administración de la movilidad, el transporte y la seguridad vial, de conformidad con las disposiciones legales aplicables.
 
-#### Capítulo IV · DE LAS ATRIBUCIONES DE LA COORDINACIÓN GENERAL
+#### CAPÍTULO IV · DE LAS ATRIBUCIONES DE LA COORDINACIÓN GENERAL
 
 ###### Artículo 14.
 
@@ -264,7 +268,7 @@ La Coordinación General será la encargada de administrar el Fondo Estatal de M
 
 La Coordinación General coordinará las acciones de los Observatorios Ciudadanos de Movilidad, Transporte y Seguridad Vial, proveyendo la información y el apoyo logístico para su adecuado funcionamiento.
 
-#### Capítulo V · DE LAS ATRIBUCIONES DE LOS AYUNTAMIENTOS
+#### CAPÍTULO V · DE LAS ATRIBUCIONES DE LOS AYUNTAMIENTOS
 
 ###### Artículo 20.
 
@@ -310,7 +314,9 @@ Los Ayuntamientos podrán celebrar convenios entre sí para la gestión coordina
 
 Es facultad de los Ayuntamientos regular los servicios de estacionamiento en la vía pública, incluyendo la implementación de sistemas de parquímetros.
 
-#### Capítulo VI · DE LOS PRINCIPIOS RECTORES DE LA MOVILIDAD Y LA POLÍTICA PÚBLICA
+#### CAPÍTULO VI · DE LOS PRINCIPIOS RECTORES DE LA MOVILIDAD
+
+Y LA POLÍTICA PÚBLICA
 
 ###### Artículo 26.
 
@@ -360,7 +366,9 @@ XIX. Sostenibilidad financiera y ambiental, lograr sistemas de transporte con so
 
 XX. Transparencia y rendición de cuentas, garantizar la máxima publicidad y acceso a la información relacionada con la movilidad y la seguridad vial.
 
-#### Capítulo VII · DE LA JERARQUÍA DE LA MOVILIDAD Y EL ENFOQUE DE SISTEMAS SEGUROS
+#### CAPÍTULO VII · DE LA JERARQUÍA DE LA MOVILIDAD Y EL ENFOQUE
+
+DE SISTEMAS SEGUROS
 
 ###### Artículo 28.
 
@@ -408,9 +416,9 @@ Los factores de riesgo deberán ser tomados en cuenta con base en evidencia y co
 
 Las acciones de concertación son necesarias entre los sectores público, privado y social con enfoque multisectorial, a través de mecanismos eficientes y transparentes de participación.
 
-### Título SEGUNDO · DE LA GOBERNANZA Y LA PARTICIPACIÓN CIUDADANA
+### TÍTULO SEGUNDO · DE LA GOBERNANZA Y LA PARTICIPACIÓN CIUDADANA
 
-#### Capítulo I · DEL SISTEMA ESTATAL
+#### CAPÍTULO I · DEL SISTEMA ESTATAL
 
 ###### Artículo 31.
 
@@ -460,7 +468,7 @@ VI. Analizar y, en su caso, aprobar las metodologías para la realización de es
 
 VII. Las demás que le confiera esta Ley y demás normativa aplicable.
 
-#### Capítulo II · DEL CONSEJO ESTATAL
+#### CAPÍTULO II · DEL CONSEJO ESTATAL
 
 ###### Artículo 34.
 
@@ -508,7 +516,7 @@ IV. Dar seguimiento al cumplimiento de los objetivos de esta Ley, y
 
 V. Fungir como instancia de mediación en los conflictos que surjan entre los distintos actores de la movilidad.
 
-#### Capítulo III · DE LOS CONSEJOS MUNICIPALES
+#### CAPÍTULO III · DE LOS CONSEJOS MUNICIPALES
 
 ###### Artículo 37.
 
@@ -522,7 +530,7 @@ Su integración, organización y funcionamiento se regulará en el Reglamento.
 
 Los Consejos Municipales tendrán, en su ámbito territorial, funciones análogas a las del Consejo Estatal, enfocadas en la problemática local o municipal, y servirán como el principal canal de comunicación y coordinación con las autoridades municipales y la Coordinación General, debiendo promover también sus Observatorios Ciudadanos Municipales de Movilidad, Transporte y Seguridad Vial.
 
-#### Capítulo IV · DEL OBSERVATORIO CIUDADANO ESTATAL DE MOVILIDAD, TRANSPORTE Y SEGURIDAD VIAL
+#### CAPÍTULO IV · DEL OBSERVATORIO CIUDADANO ESTATAL DE MOVILIDAD, TRANSPORTE Y SEGURIDAD VIAL
 
 ###### Artículo 39.
 
@@ -552,9 +560,9 @@ IX. Fomentar la transparencia y la rendición de cuentas.
 
 La organización y funcionamiento del Observatorio Ciudadano Estatal de Movilidad, Transporte y Seguridad Vial se regulará en el Reglamento y demás normativa aplicable.
 
-### Título TERCERO · DE LOS INSTRUMENTOS DE PLANEACIÓN Y GESTIÓN
+### TÍTULO TERCERO · DE LOS INSTRUMENTOS DE PLANEACIÓN Y GESTIÓN
 
-#### Capítulo I · DE LA PLANEACIÓN, PROGRAMACIÓN Y PROYECCIÓN
+#### CAPÍTULO I · DE LA PLANEACIÓN, PROGRAMACIÓN Y PROYECCIÓN
 
 ###### Artículo 41.
 
@@ -598,7 +606,7 @@ V. De logística y transporte de carga urbana.
 
 La Coordinación General, a través de las unidades administrativas que determine su Reglamento, brindará asesoría técnica a los Ayuntamientos que así lo soliciten para la elaboración de sus programas, estudios y proyectos en la materia.
 
-#### Capítulo II · DEL SISTEMA ESTATAL DE INFORMACIÓN DE MOVILIDAD, TRANSPORTE Y SEGURIDAD VIAL
+#### CAPÍTULO II · DEL SISTEMA ESTATAL DE INFORMACIÓN DE MOVILIDAD, TRANSPORTE Y SEGURIDAD VIAL
 
 ###### Artículo 47.
 
@@ -660,7 +668,9 @@ La información contenida en el Sistema Estatal de Información de Movilidad, Tr
 
 La Coordinación General, con la participación del Consejo Estatal, definirá y publicará un Sistema de Indicadores Clave de Desempeño (KPIs) para evaluar el cumplimiento de los objetivos de la Estrategia Estatal. Estos indicadores medirán, al menos, la reducción de siniestros, los tiempos de viaje, la calidad del servicio de transporte público, la satisfacción de las personas usuarias y el cambio modal hacia la movilidad sostenible. Los resultados de estos indicadores serán públicos, de fácil acceso y se actualizarán de forma semestral en el portal de datos abiertos del portal de la Coordinación General. El Observatorio Ciudadano de Movilidad y Seguridad Vial utilizará estos indicadores como base para la elaboración de su opinión técnica anual y podrá emitir recomendaciones para la mejora del desempeño.
 
-#### Capítulo III · DE LOS INSTRUMENTOS DE GESTIÓN DE LA DEMANDA Y EL IMPACTO EN LA MOVILIDAD
+#### CAPÍTULO III · DE LOS INSTRUMENTOS DE GESTIÓN DE LA DEMANDA
+
+Y EL IMPACTO EN LA MOVILIDAD
 
 ###### Artículo 53.
 
@@ -688,7 +698,7 @@ El Reglamento establecerá los umbrales y tipologías de proyectos sujetos a est
 
 I. Desarrollos habitacionales de más de 50 viviendas;
 
-II. Centros comerciales, educativos, hospitalarios o de oficinas con una superficie construida mayor a 2,500 m2;
+II. Centros comerciales, educativos, hospitalarios o de oficinas con una superficie construida mayor a 2,500 m²;
 
 III. Zonas y parques industriales, y
 
@@ -720,9 +730,13 @@ II. A escala de corredor o ciudad, aportaciones en obra o económicas para finan
 
 Se crea el Fondo Estatal de Movilidad y Seguridad Vial, administrado por la Coordinación General, el cual operará en términos de la normativa aplicable y de conformidad con los lineamientos que en su momento expida la autoridad competente. A dicho fondo se destinarán los recursos derivados de multas por infracciones estatales a esta Ley. Sus recursos se emplearán exclusivamente para financiar los proyectos y programas previstos en esta Ley. Los recursos derivados de multas serán recaudados por la autoridad fiscal del Estado, la cual deberá enterarlos íntegramente a dicho Fondo en los términos que establezcan los convenios de colaboración correspondientes.
 
-### Título CUARTO · DE LA MODERNIZACIÓN Y TRANSFORMACIÓN DEL TRANSPORTE PÚBLICO
+### TÍTULO CUARTO · DE LA MODERNIZACIÓN Y TRANSFORMACIÓN
 
-#### Capítulo I · DE LAS DISPOSICIONES GENERALES DEL SERVICIO PÚBLICO
+DEL TRANSPORTE PÚBLICO
+
+#### CAPÍTULO I · DE LAS DISPOSICIONES GENERALES
+
+DEL SERVICIO PÚBLICO
 
 ###### Artículo 60.
 
@@ -742,9 +756,11 @@ II. Convencional, operado con autobuses, combis o tipo panel en rutas definidas,
 
 III. Servicio individual, es aquel que se presta sin itinerario ni horario fijo.
 
-#### Capítulo II · DEL RÉGIMEN DE LAS CONCESIONES DE TRANSPORTE PÚBLICO Y LOS MODELOS DE GESTIÓN
+#### CAPÍTULO II · DEL RÉGIMEN DE LAS CONCESIONES DE TRANSPORTE PÚBLICO
 
-##### Sección PRIMERA · DE LAS DISPOSICIONES COMUNES
+Y LOS MODELOS DE GESTIÓN
+
+##### SECCIÓN PRIMERA · DE LAS DISPOSICIONES COMUNES
 
 ###### Artículo 63.
 
@@ -862,7 +878,7 @@ III. La vigencia de la concesión, y
 
 IV. Derechos, obligaciones y demás particularidades.
 
-##### Sección SEGUNDA · DE LA CONCESIÓN PARA EL SERVICIO DE TRANSPORTE PÚBLICO COLECTIVO MODELO RUTA-EMPRESA
+##### SECCIÓN SEGUNDA · DE LA CONCESIÓN PARA EL SERVICIO DE TRANSPORTE PÚBLICO COLECTIVO MODELO RUTA-EMPRESA
 
 ###### Artículo 72.
 
@@ -914,7 +930,9 @@ XII. La obligación de solicitar a sus operadores la aprobación de los exámene
 
 XIII. Las obligaciones en materia de seguros, las causales de revocación, cancelación y terminación.
 
-##### Sección TERCERA · DE LA CONCESIÓN PARA EL SERVICIO DE TRANSPORTE PÚBLICO INDIVIDUAL (TAXI)
+##### SECCIÓN TERCERA · DE LA CONCESIÓN PARA EL SERVICIO
+
+DE TRANSPORTE PÚBLICO INDIVIDUAL (TAXI)
 
 ###### Artículo 76.
 
@@ -938,7 +956,9 @@ VI. La obligación de solicitar a sus operadores la aprobación de los exámenes
 
 VII. Un programa gradual de sustitución de la unidad vehicular por una unidad de bajas o cero emisiones, preferentemente eléctrica, de conformidad con las metas establecidas en la Estrategia Estatal y las Normas Oficiales Mexicanas. La Coordinación General podrá establecer incentivos para acelerar esta transición.
 
-##### Sección CUARTA · DE LA CONCESIÓN PARA EL SERVICIO DE TRANSPORTE PÚBLICO DE CARGA
+##### SECCIÓN CUARTA · DE LA CONCESIÓN PARA EL SERVICIO DE
+
+TRANSPORTE PÚBLICO DE CARGA
 
 ###### Artículo 78.
 
@@ -962,9 +982,11 @@ IV. La obligación de solicitar a sus operadores la aprobación de los exámenes
 
 V. La obligación de contar con seguros de cobertura amplia para daños a terceros, a la infraestructura vial y por riesgo ambiental, especialmente en el caso de carga especializada.
 
-#### Capítulo III · DEL SERVICIO DE TRANSPORTE PÚBLICO COMPLEMENTARIO LOCAL
+#### CAPÍTULO III · DEL SERVICIO DE TRANSPORTE PÚBLICO
 
-##### Sección PRIMERA · DE LAS DISPOSICIONES GENERALES
+COMPLEMENTARIO LOCAL
+
+##### SECCIÓN PRIMERA · DE LAS DISPOSICIONES GENERALES
 
 ###### Artículo 80.
 
@@ -982,7 +1004,7 @@ III. Determinación de Polígonos y Estudios Técnicos de Operación. La Coordin
 
 La prestación de este servicio requerirá de un permiso anual de operación expedido por la Coordinación General previo acuerdo de operación con los Ayuntamientos en donde se autorice dicha modalidad de transporte público. Este permiso no constituye una concesión de transporte público individual (taxi) y no otorga los mismos derechos ni está sujeto al mismo régimen. El permiso será de carácter personal, intransferible y estará vinculado a un único vehículo y a un operador específico. Su otorgamiento estará supeditado a la disponibilidad definida en los estudios técnicos que realice la Coordinación General para cada zona de servicio.
 
-##### Sección SEGUNDA · DE LA OPERACIÓN Y SUS REGLAS
+##### SECCIÓN SEGUNDA · DE LA OPERACIÓN Y SUS REGLAS
 
 ###### Artículo 82.
 
@@ -992,7 +1014,7 @@ La Coordinación General, previa opinión técnica del Ayuntamiento correspondie
 
 La tarifa para esta modalidad será establecida por la Coordinación General con base en los estudios de costos de operación para cada zona. Dicha tarifa deberá estar visible en todo momento para el usuario. La Coordinación General promoverá e incentivará la incorporación de sistemas de pago electrónico en estas unidades. El Reglamento podrá establecer la obligatoriedad de contar con aditamentos tecnológicos para el cobro, como terminales bancarias o sistemas de pago mediante códigos QR, como requisito para el refrendo del permiso en las zonas que por su desarrollo así lo ameriten.
 
-##### Sección TERCERA · DE LOS VEHÍCULOS Y SU VERIFICACIÓN
+##### SECCIÓN TERCERA · DE LOS VEHÍCULOS Y SU VERIFICACIÓN
 
 ###### Artículo 84.
 
@@ -1012,7 +1034,7 @@ Los vehículos adscritos a esta modalidad deberán someterse a una revisión fí
 
 Dicha revisión será realizada en los centros de verificación autorizados por la Coordinación General y evaluará, al menos, el correcto funcionamiento del sistema de frenos, suspensión, dirección, luces, llantas, identidad vehicular y cromática, así como la integridad estructural del vehículo, de conformidad con la normativa aplicable.
 
-##### Sección CUARTA · DE LOS OPERADORES
+##### SECCIÓN CUARTA · DE LOS OPERADORES
 
 ###### Artículo 86.
 
@@ -1030,7 +1052,9 @@ III. Nociones básicas de mecánica para la detección de fallas, y
 
 IV. Protocolos de atención al usuario, con énfasis en perspectiva de género y atención a personas con discapacidad.
 
-#### Capítulo IV · DE LOS DERECHOS Y OBLIGACIONES DE LAS PERSONAS CONCESIONARIAS
+#### CAPÍTULO IV · DE LOS DERECHOS Y OBLIGACIONES
+
+DE LAS PERSONAS CONCESIONARIAS
 
 ###### Artículo 88.
 
@@ -1098,7 +1122,7 @@ XV. Asegurar que al menos un porcentaje de su flota vehicular, que será determi
 
 XVI. Cumplir con las demás disposiciones de esta Ley, su Reglamento y el título de concesión.
 
-#### Capítulo V · DE LA TRANSFERENCIA DE DERECHOS
+#### CAPÍTULO V · DE LA TRANSFERENCIA DE DERECHOS
 
 ###### Artículo 90.
 
@@ -1108,9 +1132,11 @@ En caso de fallecimiento, incapacidad permanente o declaración de ausencia de u
 
 El procedimiento para la transferencia de derechos de las concesiones en todas sus modalidades será regulado en el Reglamento, garantizando la continuidad del servicio y la seguridad jurídica de los interesados.
 
-### Título QUINTO · DEL TRANSPORTE PRIVADO, DE CARGA Y EMPRESAS DE REDES DE TRANSPORTE
+### TÍTULO QUINTO · DEL TRANSPORTE PRIVADO, DE CARGA
 
-#### Capítulo I · DEL SERVICIO DE TRANSPORTE PRIVADO
+Y EMPRESAS DE REDES DE TRANSPORTE
+
+#### CAPÍTULO I · DEL SERVICIO DE TRANSPORTE PRIVADO
 
 ###### Artículo 92.
 
@@ -1142,7 +1168,7 @@ Para obtener un permiso de transporte privado o registro anual de operación de 
 
 Los vehículos destinados al transporte escolar y de personal deberán someterse a una revisión físico-mecánica anual de seguridad, la cual se enfocará en el estado de los sistemas de frenos, suspensión, dirección, llantas, luces y estructura del vehículo, y contar con dispositivos de control de velocidad, así como con personal operador debidamente certificado.
 
-#### Capítulo II · DEL SERVICIO DE TRANSPORTE DE CARGA
+#### CAPÍTULO II · DEL SERVICIO DE TRANSPORTE DE CARGA
 
 ###### Artículo 96.
 
@@ -1184,7 +1210,7 @@ II. Carga especializada o sobredimensionada cuyo peso, dimensiones o naturaleza 
 
 Para efecto de lo señalado en las fracciones anteriores, la Coordinación General establecerá las disposiciones normativas correspondientes, los requisitos técnicos, homologación, procedimientos de certificación, calibración y verificación periódica obligatoria de los Sistemas de Limitación de Velocidad.
 
-#### Capítulo III · DEL SERVICIO DE TRANSPORTE PRIVADO CONTRATADO A TRAVÉS DE EMPRESAS DE REDES DE TRANSPORTE (ERT)
+#### CAPÍTULO III · DEL SERVICIO DE TRANSPORTE PRIVADO CONTRATADO A TRAVÉS DE EMPRESAS DE REDES DE TRANSPORTE (ERT)
 
 ###### Artículo 101.
 
@@ -1272,7 +1298,9 @@ IV. Habilitar pagos por medios distintos a los autorizados en la plataforma, sal
 
 Las aplicaciones de las ERT que operen en el Estado deberán contar con un botón digital de pánico adscrito al vehículo, de fácil acceso, que al ser activado por el usuario o por el conductor envíe una alerta en tiempo real al centro de monitoreo de la ERT y, simultáneamente, al Centro de Coordinación, Comando, Control, Comunicaciones y Cómputo (C5) del Estado, compartiendo la geolocalización inmediata generada por la aplicación en el dispositivo móvil del usuario o del conductor, en su caso. La Coordinación General, en colaboración con las ERT y autoridades de seguridad, elaborará un protocolo detallado de integración tecnológica que será evaluado de forma periódica y actualizada progresivamente. Este protocolo deberá establecer estándares técnicos, requisitos de interoperabilidad y plazos de implementación, realizando pruebas piloto para garantizar su eficacia y la respuesta coordinada en emergencias.
 
-#### Capítulo IV · DEL SERVICIO DE TRANSPORTE EN VEHÍCULOS CON SISTEMA DE CONDUCCIÓN AUTOMATIZADA
+#### CAPÍTULO IV · DEL SERVICIO DE TRANSPORTE EN VEHÍCULOS
+
+CON SISTEMA DE CONDUCCIÓN AUTOMATIZADA
 
 ###### Artículo 109.
 
@@ -1350,9 +1378,9 @@ III. Integración de Sistemas de Cobro: Las ERT deberán garantizar que sus sist
 
 IV. Deberán realizar una aportación periódica al Fondo Estatal de Movilidad y Seguridad Vial, equivalente a un porcentaje no menor al 1.5% del valor de cada viaje realizado en el territorio estatal, en términos de la Ley General de Hacienda del Estado de Morelos y demás normativa aplicable.
 
-### Título SEXTO · DE LA MICROMOVILIDAD
+### TÍTULO SEXTO · DE LA MICROMOVILIDAD
 
-#### Capítulo I · DE LA REGULACIÓN
+#### CAPÍTULO I · DE LA REGULACIÓN
 
 ###### Artículo 115.
 
@@ -1370,9 +1398,9 @@ II. Equipamiento de Seguridad, los usuarios deberán portar casco de seguridad c
 
 III. Servicios de Alquiler (Sistemas de Micromovilidad Compartida), las personas morales que operen sistemas de micromovilidad compartida sin anclaje requerirán de un permiso de operación expedido por la Coordinación General. El Reglamento establecerá los requisitos para dicho permiso, incluyendo la definición de zonas de operación, el número máximo de unidades, las obligaciones de mantenimiento, la disposición de seguros y el correcto ordenamiento de los vehículos en el espacio público.
 
-### Título SÉPTIMO · DE LA INFRAESTRUCTURA PARA LA MOVILIDAD
+### TÍTULO SÉPTIMO · DE LA INFRAESTRUCTURA PARA LA MOVILIDAD
 
-#### Capítulo I · DE LOS PRINCIPIOS DE DISEÑO VIAL Y CALLES COMPLETAS
+#### CAPÍTULO I · DE LOS PRINCIPIOS DE DISEÑO VIAL Y CALLES COMPLETAS
 
 ###### Artículo 117.
 
@@ -1406,7 +1434,7 @@ Desincentivar la construcción de puentes peatonales. La infraestructura peatona
 
 La Coordinación General, en conjunto con las autoridades competentes en infraestructura y obras públicas, expedirá y mantendrá actualizado el Manual de Diseño de Calles para el Estado de Morelos, de observancia obligatoria para los proyectos de infraestructura vial estatales y municipales.
 
-#### Capítulo II · DE LA INFRAESTRUCTURA PARA LA MOVILIDAD CICLISTA
+#### CAPÍTULO II · DE LA INFRAESTRUCTURA PARA LA MOVILIDAD CICLISTA
 
 ###### Artículo 122.
 
@@ -1428,7 +1456,7 @@ IV. Comodidad, pavimentos en buen estado, anchos suficientes para permitir el re
 
 Toda nueva edificación de uso comercial, de servicios, educativa o pública, así como las terminales y estaciones principales de transporte público, deberán contar con estacionamientos para bicicletas seguros, de fácil acceso y en un número proporcional a su capacidad, conforme lo determine el Reglamento.
 
-#### Capítulo III · DE LAS AUDITORÍAS E INSPECCIONES DE INFRAESTRUCTURA
+#### CAPÍTULO III · DE LAS AUDITORÍAS E INSPECCIONES DE INFRAESTRUCTURA
 
 ###### Artículo 125.
 
@@ -1438,9 +1466,9 @@ Las autoridades estatales y municipales deberán realizar Auditorías de Segurid
 
 Las auditorías de seguridad vial deberán ser realizadas por personal técnico certificado y sus resultados serán públicos. Las recomendaciones emitidas deberán ser atendidas por la autoridad responsable del proyecto o de la vía, la cual deberá justificar técnicamente cualquier desviación.
 
-### Título OCTAVO · DE LA SEGURIDAD VIAL
+### TÍTULO OCTAVO · DE LA SEGURIDAD VIAL
 
-#### Capítulo I · DE LA GESTIÓN DE LA VELOCIDAD
+#### CAPÍTULO I · DE LA GESTIÓN DE LA VELOCIDAD
 
 ###### Artículo 127.
 
@@ -1468,7 +1496,7 @@ Las autoridades municipales deberán adecuar sus reglamentos de tránsito a los 
 
 Ninguna intersección, independientemente de la naturaleza de la vía, podrá tener una velocidad de operación mayor a 50 km/h en cualquiera de sus accesos.
 
-#### Capítulo II · DE LA PREVENCIÓN DE FACTORES DE RIESGO
+#### CAPÍTULO II · DE LA PREVENCIÓN DE FACTORES DE RIESGO
 
 ###### Artículo 130.
 
@@ -1496,7 +1524,7 @@ Es obligatorio para todas las personas que viajan en un vehículo motorizado el 
 
 Toda persona menor de doce años o con una estatura inferior a 1.35 metros deberá viajar en los asientos traseros del vehículo, utilizando un sistema de retención infantil debidamente certificado y adecuado a su edad, peso y talla.
 
-#### Capítulo III · DE LA SEGURIDAD EN MOTOCICLETAS
+#### CAPÍTULO III · DE LA SEGURIDAD EN MOTOCICLETAS
 
 ###### Artículo 135.
 
@@ -1514,7 +1542,7 @@ Las personas conductoras de motocicletas deberán circular en todo momento con l
 
 Todas las motocicletas que circulen en el Estado deberán contar con una placa de matrícula vigente y visible de circulación del Estado de Morelos y tarjeta de circulación física o digital, cuyos requisitos para su emisión estarán establecidos en el Reglamento de esta Ley. La Coordinación General promoverá, en coordinación con las autoridades de seguridad pública, operativos para verificar el cumplimiento de esta disposición.
 
-#### Capítulo IV · DE LA VERIFICACIÓN DE LAS CONDICIONES FÍSICO-MECÁNICAS Y ESTÁNDARES DE VEHÍCULOS
+#### CAPÍTULO IV · DE LA VERIFICACIÓN DE LAS CONDICIONES FÍSICO-MECÁNICAS Y ESTÁNDARES DE VEHÍCULOS
 
 ###### Artículo 139.
 
@@ -1552,9 +1580,9 @@ Todos los vehículos motorizados nuevos que se comercialicen en el estado de Mor
 
 Queda prohibido instalar o utilizar en los vehículos, dispositivos como "tumbaburros" o "mataburros", que por su diseño incrementen la severidad de las lesiones a peatones, ciclistas u ocupantes de otros vehículos en caso de siniestro, salvo en aquellos vehículos de emergencia o seguridad pública debidamente autorizados por la Coordinación General.
 
-### Título NOVENO · DE LAS LICENCIAS Y PERMISOS PARA CONDUCIR
+### TÍTULO NOVENO · DE LAS LICENCIAS Y PERMISOS PARA CONDUCIR
 
-#### Capítulo I · DISPOSICIONES GENERALES Y CLASIFICACIÓN
+#### CAPÍTULO I · DISPOSICIONES GENERALES Y CLASIFICACIÓN
 
 ###### Artículo 144.
 
@@ -1582,7 +1610,7 @@ V. Tipo E - Chofer de Transporte de Carga, para conducir vehículos destinados a
 
 Las licencias que expida la Coordinación General podrán ser impresas en material plástico o de forma digital, mediante aplicaciones tecnológicas, mismas que permitirán la acreditación de las habilidades y requisitos correspondientes para la conducción del tipo de vehículo de que se trate y tendrán plena validez en territorio nacional. El Reglamento establecerá las subcategorías, modalidades, vigencias y los requisitos específicos para cada tipo de licencia.
 
-#### Capítulo II · DE LA EXPEDICIÓN, RENOVACIÓN Y CERTIFICACIÓN
+#### CAPÍTULO II · DE LA EXPEDICIÓN, RENOVACIÓN Y CERTIFICACIÓN
 
 ###### Artículo 148.
 
@@ -1638,7 +1666,7 @@ Para la renovación de las licencias Tipo C – Chofer de Transporte Privado par
 
 La Coordinación General expedirá un certificado de idoneidad a las personas conductoras que aprueben el curso de capacitación obligatoria estipulada en el Reglamento. Dicho certificado será requisito indispensable para la obtención de las licencias Tipo B (en su modalidad de operación de plataformas de Empresas de Redes de Transporte), Tipo C – Chofer de Transporte Privado, Tipo D – Chofer de Transporte Público y Tipo E – Chofer de Carga.
 
-#### Capítulo III · DEL PERMISO DE CONDUCIR PARA MENORES DE EDAD
+#### CAPÍTULO III · DEL PERMISO DE CONDUCIR PARA MENORES DE EDAD
 
 ###### Artículo 153.
 
@@ -1656,7 +1684,7 @@ IV. Contar con una póliza de seguro de cobertura amplia para el vehículo que c
 
 El permiso para menores de edad sólo autorizará la conducción de vehículos particulares tipo A y motocicletas tipo B. Tendrá una vigencia máxima de un año, al término de este periodo deberán de tramitar de nuevo su expedición, estará sujeto a restricciones de horario y circulación que se establecerán en el Reglamento, tales como la prohibición de conducir durante la noche.
 
-#### Capítulo IV · DEL SISTEMA DE PUNTOS DE LA LICENCIA DE CONDUCIR
+#### CAPÍTULO IV · DEL SISTEMA DE PUNTOS DE LA LICENCIA DE CONDUCIR
 
 ###### Artículo 155.
 
@@ -1670,9 +1698,13 @@ El Reglamento de esta Ley establecerá el tabulador de puntos que se reducirán 
 
 La acumulación de un número determinado de infracciones o la pérdida total de los puntos será causa de suspensión o cancelación de la licencia, de acuerdo con lo que establezca el Reglamento. La reincidencia en la conducción bajo los efectos del alcohol será causa de cancelación definitiva de la licencia.
 
-### Título DÉCIMO · DE LOS DERECHOS Y OBLIGACIONES DE LAS PERSONAS USUARIAS
+### TÍTULO DÉCIMO · DE LOS DERECHOS Y OBLIGACIONES
 
-#### Capítulo I · DE LOS DERECHOS GENERALES DE LAS PERSONAS USUARIAS
+DE LAS PERSONAS USUARIAS
+
+#### CAPÍTULO I · DE LOS DERECHOS GENERALES
+
+DE LAS PERSONAS USUARIAS
 
 ###### Artículo 158.
 
@@ -1694,7 +1726,9 @@ IV. Acceder a los mecanismos de reparación integral del daño, en los términos
 
 Las autoridades competentes, en el ámbito de sus respectivas atribuciones, deberán emitir los protocolos de actuación necesarios para garantizar los derechos de las víctimas, los cuales serán de observancia obligatoria para las personas servidoras públicas.
 
-#### Capítulo II · DE LOS DERECHOS ESPECÍFICOS POR TIPO DE PERSONA USUARIA
+#### CAPÍTULO II · DE LOS DERECHOS ESPECÍFICOS
+
+POR TIPO DE PERSONA USUARIA
 
 ###### Artículo 161.
 
@@ -1740,7 +1774,7 @@ VIII. Que las unidades cumplan con los horarios y frecuencias establecidas, y
 
 IX. Presentar quejas y denuncias por la mala calidad del servicio y recibir una respuesta oportuna de la autoridad.
 
-#### Capítulo III · DE LAS OBLIGACIONES DE LAS PERSONAS USUARIAS
+#### CAPÍTULO III · DE LAS OBLIGACIONES DE LAS PERSONAS USUARIAS
 
 ###### Artículo 164.
 
@@ -1778,9 +1812,9 @@ IV. Ceder los asientos preferentes a quien los necesite, y
 
 V. No fumar, ingerir bebidas alcohólicas o consumir sustancias psicoactivas a bordo de las unidades.
 
-### Título DÉCIMO PRIMERO · DE LA EDUCACIÓN, CULTURA VIAL Y CAPACITACIÓN
+### TÍTULO DÉCIMO PRIMERO · DE LA EDUCACIÓN, CULTURA VIAL Y CAPACITACIÓN
 
-#### Capítulo I · DEL PROGRAMA ESTATAL DE EDUCACIÓN Y CULTURA VIAL
+#### CAPÍTULO I · DEL PROGRAMA ESTATAL DE EDUCACIÓN Y CULTURA VIAL
 
 ###### Artículo 167.
 
@@ -1820,7 +1854,7 @@ Las campañas de comunicación deberán utilizar mensajes claros, basados en evi
 
 Las autoridades estatales y municipales, en el ámbito de su competencia, promoverán entre sus empleados y las personas usuarias, estrategias para un uso reducido del automóvil en sus desplazamientos cotidianos, para contribuir a disminuir la congestión vial, la contaminación del aire y las emisiones de gases de efecto invernadero, así como a mejorar la eficiencia del sistema de movilidad, la seguridad vial, el entorno urbano y la calidad de vida de las personas usuarias de la vía.
 
-#### Capítulo II · DE LA FORMACIÓN Y CAPACITACIÓN PROFESIONAL
+#### CAPÍTULO II · DE LA FORMACIÓN Y CAPACITACIÓN PROFESIONAL
 
 ###### Artículo 172.
 
@@ -1858,9 +1892,9 @@ Las ERT deberán implementar un programa permanente de capacitación para sus co
 
 La Coordinación General celebrará convenios con instituciones de educación superior para fomentar la creación de programas académicos de licenciatura y posgrado especializados en materia de movilidad, transporte y seguridad vial.
 
-### Título DÉCIMO SEGUNDO · DE LA VERIFICACIÓN, INFRACCIONES Y SANCIONES
+### TÍTULO DÉCIMO SEGUNDO · DE LA VERIFICACIÓN, INFRACCIONES Y SANCIONES
 
-#### Capítulo I · DE LA VERIFICACIÓN Y SUPERVISIÓN
+#### CAPÍTULO I · DE LA VERIFICACIÓN Y SUPERVISIÓN
 
 ###### Artículo 179.
 
@@ -1928,7 +1962,7 @@ La ciudadanía podrá denunciar ante la Coordinación General o la autoridad mun
 
 Las personas físicas y morales están obligadas a proporcionar a los supervisores nombrados para tal efecto por la autoridad competente, previa acreditación como tales, los informes, documentos y datos que sean necesarios para el ejercicio de sus funciones.
 
-#### Capítulo II · DE LAS INFRACCIONES Y MEDIDAS DE SEGURIDAD
+#### CAPÍTULO II · DE LAS INFRACCIONES Y MEDIDAS DE SEGURIDAD
 
 ###### Artículo 186.
 
@@ -1978,7 +2012,7 @@ En caso de que un supervisor detecte un vehículo operando Servicios de Transpor
 
 El procedimiento para la liberación de los vehículos remitidos al depósito vehicular se establecerá en el Reglamento, y requerirá, como mínimo, el pago de la multa correspondiente y de los derechos por los servicios de arrastre y resguardo, cuyas tarifas serán aplicables conforme a las disposiciones normativas aplicables.
 
-#### Capítulo III · DE LAS SANCIONES
+#### CAPÍTULO III · DE LAS SANCIONES
 
 ###### Artículo 193.
 
@@ -2054,7 +2088,7 @@ XIV. Por accionar equipos con sonido estridente dentro de los vehículos.
 
 ###### Artículo 197.
 
-Se sancionará con multa de entre cien y trescientas veces el valor diario de la Unidad de Medida y Actualización, al que preste el servicio en cualquiera de sus modalidades careciendo de concesión, permiso o con placas de identificación de Transporte Públicoen (sic) vehículo distinto al autorizado. En caso de reincidencia, la multa ascenderá a entre trescientas y quinientas veces el valor diario de la Unidad de Medida y Actualización. Para garantizar el pago de esta sanción, la autoridad del transporte deberá retener en garantía el vehículo en el que se cometió la infracción.
+Se sancionará con multa de entre cien y trescientas veces el valor diario de la Unidad de Medida y Actualización, al que preste el servicio en cualquiera de sus modalidades careciendo de concesión, permiso o con placas de identificación de Transporte Públicoen vehículo distinto al autorizado. En caso de reincidencia, la multa ascenderá a entre trescientas y quinientas veces el valor diario de la Unidad de Medida y Actualización. Para garantizar el pago de esta sanción, la autoridad del transporte deberá retener en garantía el vehículo en el que se cometió la infracción.
 
 ###### Artículo 198.
 
@@ -2070,7 +2104,7 @@ a) Cuando opere un vehículo con la certificación no vigente;
 
 b) Cuando se presenten más de dos quejas de personas usuarias dentro de un periodo de noventa días naturales por no dar cambio exacto, o por ofender o discriminar a las y los pasajeros, y
 
-a) (sic) Cuando se presenten más de dos quejas de usuarios dentro de un periodo de noventa días naturales por no aplicar la exención de pago o descuentos correspondientes.
+a) Cuando se presenten más de dos quejas de usuarios dentro de un periodo de noventa días naturales por no aplicar la exención de pago o descuentos correspondientes.
 
 II. Por sesenta días:
 
@@ -2128,9 +2162,13 @@ Sin perjuicio de las sanciones aplicables a la persona operadora, la persona con
 
 La conducción de cualquier vehículo motorizado, así como los VCA que no cuenten con una póliza de seguro de responsabilidad civil por daños a terceros vigente será considerada una infracción grave. El vehículo podrá ser retirado de la circulación como medida de seguridad hasta que se acredite la contratación del seguro.
 
-### Título DÉCIMO TERCERO · DEL USO DE TECNOLOGÍAS PARA LA TRANSPARENCIA Y EL CONTROL DE LA SUPERVISIÓN OPERATIVA
+### TÍTULO DÉCIMO TERCERO · DEL USO DE TECNOLOGÍAS PARA LA TRANSPARENCIA
 
-#### Capítulo I · DEL USO DE EQUIPOS DE GRABACIÓN AUDIOVISUAL EN LABORES DE SUPERVISIÓN OPERATIVA
+Y EL CONTROL DE LA SUPERVISIÓN OPERATIVA
+
+#### CAPÍTULO I · DEL USO DE EQUIPOS DE GRABACIÓN AUDIOVISUAL
+
+EN LABORES DE SUPERVISIÓN OPERATIVA
 
 ###### Artículo 205.
 
@@ -2150,7 +2188,7 @@ IV. Confidencialidad y Privacidad, la información obtenida será tratada como c
 
 V. Integridad y No Alteración, se implementarán los mecanismos tecnológicos necesarios para asegurar que las grabaciones no puedan ser editadas, alteradas o eliminadas por personal no autorizado, garantizando la cadena de custodia digital.
 
-#### Capítulo II · DE LA OPERACIÓN DE LOS SISTEMAS DE GRABACIÓN
+#### CAPÍTULO II · DE LA OPERACIÓN DE LOS SISTEMAS DE GRABACIÓN
 
 ###### Artículo 207.
 
@@ -2170,7 +2208,7 @@ La grabación deberá continuar de manera ininterrumpida hasta la conclusión de
 
 Los sistemas de grabación audiovisual instalados en las patrullas se activarán de forma automática al encender el vehículo o las señales luminosas y sonoras de emergencia (torreta). Estos sistemas capturarán imágenes y audio del exterior del vehículo para documentar el contexto de las operaciones, así como del interior del habitáculo en la zona destinada a personas puestas a disposición, para garantizar el respeto a sus derechos humanos durante el traslado. La grabación de audio en la cabina de los supervisores solo se activará durante un procedimiento oficial o interacción directa con la ciudadanía, para proteger las conversaciones privadas del personal.
 
-#### Capítulo III · DE LA GESTIÓN, RESGUARDO Y ACCESO A LA INFORMACIÓN
+#### CAPÍTULO III · DE LA GESTIÓN, RESGUARDO Y ACCESO A LA INFORMACIÓN
 
 ###### Artículo 209.
 
@@ -2196,9 +2234,9 @@ Es responsabilidad del supervisor portar, cuidar y operar correctamente el equip
 
 La obstrucción intencional del lente o micrófono, la no activación deliberada de la cámara o micrófono durante una interacción obligatoria, así como la manipulación, daño o destrucción del equipo o las grabaciones, se sancionará conforme al régimen de responsabilidades aplicable, sin perjuicio de las responsabilidades penales que pudieran derivarse.
 
-### Título DÉCIMO CUARTO · DE LOS MEDIOS DE DEFENSA
+### TÍTULO DÉCIMO CUARTO · DE LOS MEDIOS DE DEFENSA
 
-#### Capítulo I · DE LOS MEDIOS DE IMPUGNACIÓN
+#### CAPÍTULO I · DE LOS MEDIOS DE IMPUGNACIÓN
 
 ###### Artículo 212.
 
@@ -2215,3 +2253,79 @@ La interposición del recurso suspenderá la ejecución del acto impugnado, part
 ###### Artículo 215.
 
 La autoridad resolverá el recurso de revisión en un plazo no mayor a treinta días hábiles contados a partir de la interposición del mismo, confirmando, modificando o revocando el acto impugnado. La resolución que recaiga al recurso será la que ponga fin al procedimiento en la vía administrativa.
+
+## TRANSITORIOS
+
+PRIMERA. Remítase la presente Ley a la Persona Titular del Poder Ejecutivo Estatal, para los efectos de lo dispuesto por los artículos 44, 47 y 70, fracción XVII, inciso a), de la Constitución Política del Estado Libre y Soberano de Morelos.
+
+SEGUNDA. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial "Tierra y Libertad", órgano de difusión oficial del Gobierno del Estado de Morelos.
+
+TERCERA. Se abroga la Ley de Transporte del Estado de Morelos, publicada en el Periódico Oficial "Tierra y Libertad", número 5172, del 26 de marzo de 2014, y se derogan todas las disposiciones de igual o menor rango jerárquico normativo que se opongan a la presente Ley.
+
+CUARTA. La Persona Titular del Poder Ejecutivo Estatal deberá expedir el Reglamento de la presente Ley en un plazo no mayor a ciento ochenta días naturales, contados a partir de la entrada en vigor de la presente Ley.
+
+QUINTA. El Sistema Estatal y el Consejo Estatal de Movilidad, Transporte y Seguridad Vial, así como el Observatorio Ciudadano Estatal, deberán quedar formalmente instalados en un plazo no mayor a ciento veinte días naturales, contados a partir de la entrada en vigor de la presente Ley.
+
+SEXTA. Los Ayuntamientos del estado de Morelos deberán crear, adecuar o modificar sus respectivos Reglamentos de Movilidad, Transporte y Seguridad Vial a las disposiciones de la presente Ley, en un plazo no mayor a ciento ochenta días naturales, contados a partir de la entrada en vigor de la presente Ley.
+
+SÉPTIMA. La Coordinación General de Movilidad y Transporte, deberá expedir y mantener actualizado el Manual de Diseño de Calles para el Estado de Morelos, en un plazo no mayor a ciento ochenta días naturales, contados a partir de la entrada en vigor de la presente Ley.
+
+OCTAVA. Las concesiones, permisos y autorizaciones otorgados con anterioridad a la entrada en vigor de la presente Ley continuarán vigentes en los términos en que fueron expedidos, acreditando estar debidamente regularizados en sus trámites, pero sus titulares que así lo deseen, podrán ajustarse a las obligaciones de transición, operación, seguridad y equipamiento que establece el nuevo ordenamiento en los plazos que fije el Reglamento.
+
+*NOTAS:*
+
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 1170, publicado en el Periódico Oficial “Tierra y Libertad”, número 6553 Extraordinaria, de fecha 2026/04/23. Vigencia: 2026/04/24. Antes decía: OCTAVA. Las concesiones, permisos y autorizaciones otorgados con anterioridad a la entrada en vigor de la presente Ley continuarán vigentes en los términos en que fueron expedidos, acreditando estar debidamente regularizados en sus trámites, pero sus titulares deberán ajustarse a las obligaciones de transición, operación, seguridad y equipamiento que establece el nuevo ordenamiento en los plazos que fije el Reglamento.*
+
+*NOVENA. Los procedimientos y recursos administrativos iniciados con anterioridad a la entrada en vigor de esta Ley se seguirán tramitando y se resolverán conforme a las disposiciones vigentes al momento de su inicio.*
+
+*DÉCIMA. Las disposiciones contenidas en la presente Ley que para su implementación requieran la erogación de recursos financieros, se realizarán conforme a la suficiencia presupuestal con que cuente la Coordinación General.*
+
+*DÉCIMA PRIMERA. Respecto a la atribución conferida a la Coordinación General en el artículo 15, fracción VI, de esta Ley, que faculta el establecimiento y operación de centros de evaluación y certificación para la obtención de licencias, la Coordinación General, en coordinación con la Secretaría de Administración y Finanzas del Poder Ejecutivo Estatal y demás autoridades competentes, deberá:*
+
+*I. Realizar, en un plazo no mayor a ciento ochenta días naturales a partir de la entrada en vigor de la presente Ley, un análisis exhaustivo de factibilidad administrativa, técnica y presupuestal para el establecimiento y operación de dichos centros, y*
+
+*II. Con base en el análisis referido, elaborar e implementar, en un plazo no mayor a treinta días naturales, un programa de implementación gradual que garantice la adecuada asignación de recursos humanos, materiales y financieros, así como la infraestructura tecnológica necesaria para asegurar la plena operatividad de los centros de evaluación y certificación.*
+
+*Lo anterior, conforme a la suficiencia presupuestal que al efecto autorice la Secretaría de Administración y Finanzas del Poder Ejecutivo Estatal, en términos de la normativa aplicable.*
+
+*DÉCIMA SEGUNDA. La Coordinación General deberá elaborar y publicar, en un plazo no mayor a ciento ochenta días naturales contados a partir de la entrada en vigor de la presente Ley, el Plan Maestro de Transición referido en el Artículo 74. Dicho Plan definirá las etapas, los incentivos y los plazos para la migración de las rutas operadas bajo esquemas de concesión individual a los modelos de gestión de ruta-empresa, cuenca de servicio o corredores, en congruencia con los principios de eficiencia, seguridad y sostenibilidad que rigen esta Ley.*
+
+*DÉCIMA TERCERA. Las concesiones de transporte público otorgadas bajo el modelo hombre-camión que se encuentren vigentes a la fecha de entrada en vigor de la presente Ley podrán continuar operando en las mismas condiciones establecidas en sus títulos originales, existiendo la posibilidad de organizarse, quienes así lo deseen, bajo la modalidad ruta-empresa, con la finalidad de obtener economías en la adquisición, administración, mantenimiento y operación del parque vehicular, y con ello, lograr la mejoría sustantiva en los estándares de calidad y mejoramiento constante del sistema de transporte público.*
+
+*DÉCIMA CUARTA. A partir de la primera renovación posterior a la entrada en vigor de esta Ley, cada concesión que se renueve deberá incorporar gradualmente ciertos estándares y requisitos de manera progresiva y escalonada, con el fin de asegurar que el servicio evolucione hacia los nuevos estándares de calidad y eficiencia para la gestión de la movilidad sostenible.*
+
+*DÉCIMA QUINTA. En un plazo no mayor a noventa días naturales a partir de la entrada en vigor de la presente Ley, la Coordinación General deberá establecer y publicar en el Periódico Oficial "Tierra y Libertad" los lineamientos y la periodicidad del Programa de Certificación para instructores de manejo e instituciones y escuelas de manejo a que se refiere el Artículo 176 de esta Ley, garantizando la continua actualización y estandarización de la formación impartida en materia de movilidad y seguridad vial en el Estado.*
+
+*Poder Legislativo del Estado de Morelos, Sesión Ordinaria de Pleno del día trece de noviembre de dos mil veinticinco.*
+
+*Diputadas y Diputados integrantes de la Mesa Directiva del Congreso del Estado de Morelos. Dip. Isaac Pimentel Mejía, presidente. Dip. Guillermina Maya Rendón, secretaria. Dip. Alberto Sánchez Ortega, secretario. Rúbricas.*
+
+*Por tanto, mando se imprima, publique, circule y se le dé el debido cumplimiento. Dado en la residencia del Poder Ejecutivo, Palacio de Gobierno, en la ciudad de Cuernavaca, capital del estado de Morelos, a los veinticuatro días del mes de noviembre del dos mil veinticinco.*
+
+*“SUFRAGIO EFECTIVO. NO REELECCIÓN”*
+
+*GOBERNADORA CONSTITUCIONAL DEL ESTADO*
+
+*LIBRE Y SOBERANO DE MORELOS*
+
+*MARGARITA GONZÁLEZ SARAVIA CALDERÓN*
+
+*SECRETARIO DE GOBIERNO*
+
+*EDGAR ANTONIO MALDONADO CEBALLOS*
+
+*RÚBRICAS.*
+
+DECRETO NÚMERO MIL CIENTO SETENTA POR EL QUE SE REFORMA LA DISPOSICIÓN TRANSITORIA OCTAVA DE LA LEY DE MOVILIDAD, TRANSPORTE Y SEGURIDAD VIAL DEL ESTADO DE MORELOS
+
+POEM No. 6553 Extraordinaria, de fecha 2026/04/23
+
+**DISPOSICIONES TRANSITORIAS**
+
+PRIMERA. Remítase el presente decreto a la Persona Titular del Poder Ejecutivo Estatal, para los efectos de lo dispuesto por los artículos 44, 47 y 70 fracción XVII, inciso a) de la Constitución Política del Estado Libre y Soberano de Morelos.
+
+SEGUNDA. El presente decreto entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial “Tierra y Libertad”, órgano de difusión del Gobierno del Estado de Morelos.
+
+TERCERA. Se derogan todas las disposiciones jurídicas de igual o menor rango jerárquico normativo que se opongan a lo dispuesto en el presente decreto.
+
+CUARTA. Se instruye a la Coordinación General de Movilidad y Transporte para que, en el ámbito de su competencia, realice las adecuaciones administrativas y reglamentarias necesarias para instrumentar los mecanismos de adhesión voluntaria previstos en la presente reforma, garantizando en todo momento la continuidad en la prestación del servicio público.

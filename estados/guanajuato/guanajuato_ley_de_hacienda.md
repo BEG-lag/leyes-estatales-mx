@@ -7,16 +7,17 @@ jurisdiction: Guanajuato
 published: '2019-12-30'
 last_reform: '2025-12-31'
 articles: 165
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=141405&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3692/034155ce-9f02-4f7e-84a3-c467c1b471bf.doc
+publisher: H. Congreso del Estado de Guanajuato
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
+transitory_source: 'Suprema Corte de Justicia de la Nación: el congreso publica menos transitorios'
 ---
 
 # Ley de Hacienda para el Estado de Guanajuato
 
-### Título Primero · Disposiciones generales
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 #### Capítulo Único · Generalidades
 
@@ -28,9 +29,9 @@ La presente Ley es de orden público y de observancia general, la cual tiene por
 
 ###### Artículo 2.
 
-Aplicabilidad de la Ley
-
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2024*
+
+Aplicabilidad de la Ley
 
 La aplicación de la presente Ley corresponderá al Poder Ejecutivo, por conducto de la Secretaría de Finanzas y del Servicio de Administración Tributaria del Estado de Guanajuato.
 
@@ -40,11 +41,11 @@ Supletoriedad de la Ley
 
 Para los casos no contemplados en las disposiciones de esta Ley, se aplicará supletoriamente lo dispuesto en el Código Fiscal para el Estado de Guanajuato.
 
-###### Artículo 4.
-
 Lugares y medios de pagos
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
+###### Artículo 4.
+
+*REFORMADO, P.O. 31DE DICIEMBRE DEL 2025*
 
 Los obligados a presentar avisos y declaraciones o aquellos que soliciten trámites o servicios, podrán realizarlos ante la autoridad fiscal competente o a través de los lugares que para tal efecto ésta autorice para su recepción.
 
@@ -74,15 +75,15 @@ VII. SATEG: al Servicio de Administración Tributaria del Estado de Guanajuato; 
 
 VIII. Secretaría: a la Secretaría de Finanzas.
 
-### Título Segundo · Impuestos
+### TÍTULO SEGUNDO · IMPUESTOS
 
 #### Capítulo Primero · Impuesto sobre Nóminas
 
-##### Sección I · Disposiciones generales
-
-###### Artículo 6.
+##### SECCIÓN I · DISPOSICIONES GENERALES
 
 Objeto del impuesto
+
+###### Artículo 6.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2021*
 
@@ -98,7 +99,7 @@ IV. Los pagos a personas físicas por concepto de honorarios, por la prestación
 
 ###### Artículo 6-A.
 
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2021*
+*ADICIONADO P.O. 31 DE DICIEMBRE DE 2021*
 
 Remuneraciones al trabajo personal subordinado
 
@@ -148,7 +149,7 @@ Así como las personas físicas, morales o unidades económicas cuando por su co
 
 La Federación, el Estado, los Municipios, sus entidades paraestatales, paramunicipales, y los organismos autónomos, están obligados al pago de este impuesto.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2021*
+*Párrafo Reformado P.O. 31-12-2021*
 
 Están obligadas a retener y enterar este impuesto a más tardar el día veintidós del mes siguiente al que corresponda el impuesto, las personas físicas, morales y unidades económicas que reciban servicios de personas físicas o morales o unidades económicas, cuyo domicilio esté ubicado fuera o dentro del territorio del estado, cuando pongan a disposición del contratante, personal que desempeñe sus funciones en las instalaciones del contratante o fuera de estas, estén o no bajo la dirección, supervisión, coordinación o dependencia del contratante, independientemente de la denominación que se le dé a la obligación contractual, siempre que el servicio se preste en el territorio de esta entidad federativa, en los términos del artículo 13 de la Ley Federal del Trabajo. El prestador de servicios determinará el impuesto a retener y lo desglosará en el Comprobante Fiscal Digital por Internet que para estos efectos expida.
 
@@ -216,7 +217,7 @@ Causación del impuesto
 
 Este impuesto se causará en el momento en que se realicen las erogaciones que constituyen su objeto y su pago deberá realizarse mediante declaración mensual, a más tardar el día veintidós del mes siguiente al que corresponda el impuesto.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
+*PÁRRAFO REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
 El pago de este impuesto deberá realizarse a través de los medios y puntos de pago que para tal efecto autorice la Secretaría de Finanzas en el mismo periodo que se establece para la declaración y que realicen los contribuyentes de este impuesto se entenderá como definitivo.
 
@@ -324,51 +325,49 @@ I. La base determinada conforme al artículo anterior se multiplicará por la ta
 
 II. En caso de que el contribuyente hubiere realizado pagos por el periodo o periodos calculados, éstos se restarán al resultado obtenido en la fracción anterior.
 
-##### Sección II · Régimen Simplificado del Impuesto Sobre Nóminas
-
-###### Artículo 17.
+##### SECCIÓN II · RÉGIMEN SIMPLIFICADO DEL IMPUESTO SOBRE NÓMINAS
 
 Aplicabilidad del régimen simplificado del Impuesto sobre Nóminas
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2021*
+###### Artículo 17.
+
+*Párrafo Reformado P.O. 31-12-2021*
 
 Las personas que tributen en el Régimen Simplificado de Confianza, previsto en la Sección IV Bis, Capítulo Segundo, Título Segundo de la presente Ley y que efectúen pagos a los que se refiere el artículo 6 de esta Ley, podrán optar por pagar el Impuesto Sobre Nóminas conforme a lo siguiente:
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 31 DE DICIEMBRE DE 2021*
+*REFORMADA P.O. 31 DE DICIEMBRE 2021*
 
 I. El impuesto se determinará por el producto del número total de las personas por las que el contribuyente realizó erogaciones, por el salario mínimo vigente, por treinta días. A dicho resultado se le aplicará la tasa establecida en el artículo 10 de la presente Ley.
 
 Para la determinación de este impuesto, se considerará para el cómputo del número de personas que percibieron erogaciones aquellos que por lo menos hayan laborado treinta días con el sujeto obligado de este impuesto; y
 
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2021*
+II. Los contribuyentes determinarán y enterarán el impuesto en forma bimestral, el cual tendrá el carácter de pago definitivo, a más tardar el día veintidós de los meses de marzo, mayo, julio, septiembre, noviembre y enero del año siguiente.
 
-II. Los contribuyentes determinarán y enterarán el impuesto en forma mensual a más tardar el día veintidós del mes siguiente al que corresponda el impuesto, el cual tendrá el carácter de pago definitivo.
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2021*
+*REFORMADO P.O. 31 DE DICIEMBRE 2021*
 
 Los sujetos obligados que opten por el procedimiento señalado en este artículo quedarán exentos del cumplimiento de las obligaciones señaladas en las fracciones II y IV del artículo 12 de la presente Ley.
+
+(SE ADICIONA UNA SECCIÓN III AL CAPÍTULO PRIMERO DEL TÍTULO SEGUNDO CON UN ARTÍCULO 17-A, P.O. 27 DE DICIEMBRE DE 2024)
 
 ##### Sección III · Destino del Impuesto Sobre Nóminas
 
 ###### Artículo 17-A.
 
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2024*
-
 Destino de los recursos
 
 Los ingresos que se obtengan por la recaudación del impuesto sobre nóminas a que hace referencia el presente Capítulo, deberán aplicarse preferentemente en los rubros de gasto social de inversión o capital, al saneamiento financiero de la hacienda pública estatal, así como para el fortalecimiento de la seguridad pública. El Ejecutivo del Estado, adicionalmente a la información que rinda en la cuenta pública estatal, remitirá de manera trimestral un informe al Congreso del Estado sobre el uso y aplicación de estos recursos.
 
-*ADICIONADO, P.O. 13 DE NOVIEMBRE DE 2025*
+*PÁRRAFO ADICIONADO P.O. 13 DE NOVIEMBRE 2025*
 
-En específico, de los ingresos que se obtengan por la recaudación del impuesto sobre nóminas a que hace referencia el presente Capítulo, se destinará el equivalente al 0.2 por ciento de la tasa de dicho impuesto, para la creación y funcionamiento de un proyecto de inversión con fines de desarrollo social y humano.
+En específico, de los ingresos que se obtengan por la recaudación del impuesto sobre nóminas a qué hace referencia el presente Capítulo, se destinará el equivalente al 0.2 Por ciento de la tasa de dicho impuesto, para la creación y funcionamiento de un proyecto de inversión con fines de desarrollo social y humano.
 
-*ADICIONADO, P.O. 13 DE NOVIEMBRE DE 2025*
+*PÁRRAFO ADICIONADO P.O. 13 DE NOVIEMBRE 2025*
 
-Asimismo, de los ingresos que se obtengan por la recaudación del impuesto sobre nóminas a que hace referencia el presente Capítulo, se destinará el equivalente al 0.1 por ciento de la tasa de dicho impuesto, para la realización de proyectos de inversión relacionados con el fortalecimiento de la seguridad pública.
+Así mismo, de los ingresos que se obtengan por la recaudación del impuesto sobre nóminas a que hace referencia el presente Capítulo, se destinará el equivalente al 0.1 por ciento de la tasa de dicho impuesto, para la realización de proyectos de inversión relacionados con el fortalecimiento de la seguridad pública.
 
 #### Capítulo Segundo · Impuestos Cedulares sobre los Ingresos de las Personas Físicas
 
-##### Sección I · Disposiciones Generales
+##### SECCIÓN I · DISPOSICIONES GENERALES
 
 ###### Artículo 18.
 
@@ -380,13 +379,17 @@ I. Por la prestación de servicios profesionales;
 
 II. Por el otorgamiento del uso o goce temporal de bienes inmuebles, ubicados en el territorio del Estado;
 
-III. Por la realización de actividades empresariales.
+III. Por la realización de actividades empresariales:
 
-a) (DEROGADO, P.O. 31 DE DICIEMBRE DE 2021)
+*Derogada, P.O. 31-12-2021*
 
-b) (DEROGADO, P.O. 31 DE DICIEMBRE DE 2021)
+a) Derogada
 
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2021*
+*Derogada, P.O. 31-12-2021*
+
+b) Derogada;
+
+*Párrafo Adicionado P.O. 31-12-2021*
 
 Asimismo, los contribuyentes que realicen las actividades a que hace referencia la presente fracción, por la enajenación de bienes o la prestación de servicios a través de Internet, mediante plataformas tecnológicas, aplicaciones informáticas y similares, enterarán el impuesto que corresponda de acuerdo con lo previsto en los artículos 37-A y 37-B de la presente Ley;
 
@@ -394,15 +397,17 @@ IV. Por la enajenación de bienes inmuebles.
 
 También están obligadas al pago de estos impuestos, las personas físicas no residentes en el Estado, que realicen las actividades mencionadas.
 
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2021*
+*PÁRRAFO ADICIONADO P.O. 31-12-2021*
 
 Los contribuyentes comprendidos en las fracciones I, II y III de este artículo que tributen en los términos de la Sección IV, Capítulo II, Título IV, de la Ley del Impuesto sobre la Renta, enterarán el impuesto que corresponda en los términos establecidos en la Sección IV Bis, Capítulo Segundo, Título Segundo de la presente Ley.
 
+*ARTÍCULO ADICIONADO P.O. 31-12-2021*
+
+Inscripción y actualización
+
+ante el Registro Estatal de Contribuyentes
+
 ###### Artículo 18-A.
-
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2021*
-
-Inscripción y actualización ante el Registro Estatal de Contribuyentes
 
 Los contribuyentes sujetos de los impuestos cedulares previstos en esta Ley, deberán inscribirse o actualizar sus obligaciones fiscales ante el Registro Estatal de Contribuyentes de conformidad con su régimen de tributación ante el Registro Federal de Contribuyentes.
 
@@ -416,7 +421,9 @@ Las personas físicas podrán ser objeto del procedimiento de discrepancia fisca
 
 I. Notificarán al contribuyente, el monto de las erogaciones detectadas, la información que se utilizó para conocerlas, el medio por el cual se obtuvo y la discrepancia resultante;
 
-II. Notificado el oficio a que se refiere la fracción anterior, el contribuyente contará con un plazo de veinte días para informar por escrito a las autoridades fiscales, contados a partir del día siguiente a la fecha de notificación, el origen o fuente de procedencia de los recursos con que efectuó las erogaciones detectadas y ofrecerá, en su caso, las pruebas que estime idóneas para acreditar que los recursos no constituyen ingresos gravados. Las autoridades fiscales podrán, por una sola vez, requerir información o documentación adicional al contribuyente, la que deberá proporcionar en el término de quince días contados a partir del día siguiente a aquel en que surta efectos la notificación de la solicitud respectiva; y
+II. Notificado el oficio a que se refiere la fracción anterior, el contribuyente contará con un plazo de veinte días para informar por escrito a las autoridades fiscales, contados a partir del día siguiente a la fecha de notificación, el origen o fuente de procedencia de los recursos con que efectuó las erogaciones detectadas y ofrecerá, en su caso, las pruebas que estime idóneas para acreditar que los recursos no constituyen ingresos gravados.
+
+Las autoridades fiscales podrán, por una sola vez, requerir información o documentación adicional al contribuyente, la que deberá proporcionar en el término de quince días contados a partir del día siguiente a aquel en que surta efectos la notificación de la solicitud respectiva; y
 
 III. Acreditada la discrepancia, ésta se presumirá ingreso gravado y se formulará la liquidación respectiva, considerándose como ingresos omitidos el monto de las erogaciones no aclaradas y aplicándose la tarifa prevista en la Ley de Ingresos, al resultado así obtenido.
 
@@ -438,7 +445,7 @@ Los contribuyentes que integran un coordinado conforme a lo dispuesto en el Titu
 
 Para los efectos de esta Ley, el coordinado se considerará como responsable del cumplimiento de las obligaciones fiscales a cargo de sus integrantes, respecto de las operaciones realizadas a través del coordinado, siendo los integrantes responsables solidarios respecto de dicho cumplimiento por la parte que les corresponda.
 
-##### Sección II · Impuesto Cedular por la Prestación de Servicios Profesionales
+##### SECCIÓN II · IMPUESTO CEDULAR POR LA PRESTACIÓN DE SERVICIOS PROFESIONALES
 
 ###### Artículo 22.
 
@@ -496,9 +503,9 @@ Las personas que efectúen las retenciones a que se refiere el presente artícul
 
 El impuesto del ejercicio se calculará disminuyendo a la totalidad de los ingresos obtenidos, las deducciones autorizadas correspondientes al mismo periodo y, en su caso, las pérdidas fiscales ocurridas en ejercicios anteriores que no se hubieren disminuido. A la utilidad fiscal que se obtenga se le aplicará la tasa prevista en el párrafo segundo del presente artículo. Contra el impuesto anual calculado en los términos de este párrafo, se podrá acreditar el importe de los pagos provisionales y, en su caso, el impuesto retenido durante el año de calendario. La declaración anual a que se refiere este párrafo se presentará en el mes de abril del año siguiente.
 
-###### Artículo 26.
-
 Determinación y entero por la prestación eventual de servicios profesionales
+
+###### Artículo 26.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2025*
 
@@ -528,7 +535,9 @@ V. Presentar declaraciones provisionales y anual; y
 
 VI. Conservar la contabilidad y los comprobantes de los asientos respectivos, así como aquellos necesarios para acreditar que se ha cumplido con las obligaciones fiscales, de conformidad con lo previsto por el Código.
 
-##### Sección III · Impuesto Cedular por el Otorgamiento del Uso o Goce Temporal de Bienes Inmuebles
+##### SECCIÓN III · IMPUESTO CEDULAR POR EL OTORGAMIENTO DEL USO
+
+O GOCE TEMPORAL DE BIENES INMUEBLES
 
 ###### Artículo 28.
 
@@ -592,7 +601,7 @@ V. Presentar declaraciones provisionales y anual; y
 
 VI. Conservar la contabilidad y los comprobantes de los asientos respectivos, así como aquellos necesarios para acreditar que se ha cumplido con las obligaciones fiscales, de conformidad con lo previsto por el Código.
 
-##### Sección IV · Impuesto Cedular por Actividades Empresariales
+##### SECCIÓN IV · IMPUESTO CEDULAR POR ACTIVIDADES EMPRESARIALES
 
 ###### Artículo 32.
 
@@ -610,21 +619,19 @@ Cuando una persona física tenga establecimientos, sucursales o agencias, en dos
 
 Las personas físicas no residentes en el estado que tengan uno o varios establecimientos permanentes en el mismo pagarán el impuesto cedular en los términos de esta Sección por los ingresos atribuibles a los mismos, derivados de las actividades empresariales.
 
-###### Artículo 33.
-
-*REFORMADO SU ACÁPITE, P.O. 24 DE DICIEMBRE DE 2020*
-
 Normatividad supletoria del impuesto
+
+###### Artículo 33.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2021*
 
 En lo relativo a los ingresos, deducciones y pérdidas fiscales se atenderá, adicionalmente a lo previsto en esta Ley, a lo establecido en el apartado correspondiente a las Disposiciones Generales, Capítulo II, Secciones I, III y IV, y Capítulo X del Título IV de la Ley del Impuesto sobre la Renta.
 
-###### Artículo 34.
-
 Presentación de declaración y pago
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2025*
+###### Artículo 34.
+
+*REFORMADO PÁRRAFO PRIMERO, P.O. 31 DE DICIEMBRE DE 2025*
 
 Los contribuyentes a que se refiere el artículo 32 de esta Ley, efectuarán pagos provisionales mensuales a cuenta del impuesto del ejercicio. El contribuyente deberá presentar su declaración a más tardar el día veintidós del mes inmediato posterior a aquél al que corresponda el pago, mediante las formas y medios que para el efecto autorice y dé a conocer el SATEG, a través de disposiciones de carácter general y efectuará su pago provisional en los medios y puntos autorizados por la Secretaría de Finanzas.
 
@@ -646,17 +653,25 @@ El impuesto del ejercicio se calculará disminuyendo a la totalidad de los ingre
 
 ###### Artículo 35.
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 2021)
+*DEROGADO, P.O. 31-12-2021*
+
+Régimen de Incorporación Fiscal
+
+Derogado.
 
 ###### Artículo 36.
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 2021)
+*DEROGADO, P.O. 31-12-2021*
 
-###### Artículo 37.
+Cálculo y Entero del Impuesto bajo el Régimen de Incorporación Fiscal
+
+Derogado
 
 Obligaciones de los Contribuyentes
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2021*
+###### Artículo 37.
+
+*Párrafo Reformado P.O. 31-12-2021*
 
 Los contribuyentes a que se refiere el artículo 32 de la presente Ley, además de las obligaciones establecidas en otros artículos de esta Ley y en las demás disposiciones fiscales, tendrán las siguientes:
 
@@ -666,11 +681,11 @@ El aviso a que se refiere esta fracción deberá ser presentado por cada uno de 
 
 II. Llevar los libros, registros, documentación que establezcan las leyes fiscales del Estado y sistemas de contabilidad, de conformidad con el Código.
 
-*ADICIONADA, P.O. 31 DE DICIEMBRE DE 2021*
+*Fracción Adicionada P.O. 31-12-2021*
 
 III. Presentar sus declaraciones provisionales y anual.
 
-*DEROGADO ÚLTIMO PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2021*
+*ÚLTIMO PÁRRAFO DEROGADO P.O. 31-12-2021*
 
 ###### Artículo 37-A.
 
@@ -736,11 +751,11 @@ Las obligaciones establecidas en las fracciones III, IV y V de este artículo, d
 
 El SATEG podrá incorporar al Registro Estatal de Contribuyentes, a los sujetos obligados en los términos de los artículos 37-A y el presente artículo, que tenga registrados el Servicio de Administración Tributaria, en términos de la colaboración en la materia.
 
+*Sección Adicionada con los artículos que la integran P.O. 31-12-2021*
+
 ##### Sección IV Bis · Régimen Simplificado de Confianza
 
 ###### Artículo 37-C.
-
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2021*
 
 Contribuyentes sujetos del Régimen
 
@@ -754,8 +769,6 @@ Los contribuyentes a que hace mención el párrafo anterior, podrán aplicar el 
 
 ###### Artículo 37-D.
 
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2021*
-
 Determinación del impuesto
 
 Los contribuyentes a que se refiere el artículo anterior calcularán y pagarán el impuesto en forma mensual a más tardar el día veintidós del mes inmediato posterior a aquél al que corresponda el pago, para lo cual podrán optar por alguno de los siguientes esquemas:
@@ -766,19 +779,17 @@ Para efectos del párrafo anterior, se deberán aplicar las deducciones autoriza
 
 II. Determinar los pagos mensuales considerando el total de los ingresos del mes de que se trate, que perciban por las actividades a que se refiere el primer párrafo del artículo 37-C de la presente Ley, efectivamente cobrados, sin incluir el Impuesto al Valor Agregado, aplicando la tasa que corresponda de acuerdo con la siguiente tabla:
 
-Monto de los ingresos efectivamente cobrados sin considerar el
+Monto de los ingresos efectivamente cobrados sin considerar el Impuesto al Valor Agregado | Tasa aplicable
 
-Impuesto al Valor Agregado Tasa aplicable
+Hasta \$25,000.00 | 2.00 por ciento
 
-Hasta \$25,000.00 2.00 por ciento
+Hasta \$50,000.00 | 2.10 por ciento
 
-Hasta \$50,000.00 2.10 por ciento
+Hasta \$83,333.33 | 2.20 por ciento
 
-Hasta \$83.333,33 2.20 por ciento
+Hasta \$208,333.33 | 2.30 por ciento
 
-Hasta \$208,333.33 2.30 por ciento
-
-Hasta \$3,500.000.00 2.50 por ciento
+Hasta \$3,500.000.00 | 2.50 por ciento
 
 Al impuesto determinado se acreditará, en su caso, el impuesto retenido durante el periodo.
 
@@ -786,11 +797,9 @@ Cuando los contribuyentes a que se refiere el artículo 37-C de la presente Ley,
 
 Los contribuyentes que tributen en términos de esta Sección permanecerán en el esquema de tributación por el que hayan optado, de acuerdo con las fracciones I y II del presente artículo, por todo el ejercicio fiscal. Con la posibilidad de cambiar de esquema en el ejercicio fiscal siguiente, de conformidad con las disposiciones de carácter general que al efecto emita el SATEG.
 
-Para efectos del segundo párrafo del artículo 18-A de la presente Ley, los contribuyentes a los cuales el SATEG inscriba o actualice en el Régimen previsto en la Sección IV Bis, Capítulo Segundo, Título Segundo de la presente Ley, serán incorporados al esquema señalado en la fracción l de este artículo, con la posibilidad de cambiar de esquema al momento de presentar su primera declaración del ejercicio, de conformidad con las disposiciones de carácter general que para tal efecto emita el SATEG.
+Para efectos del segundo párrafo del artículo 18-A de la presente Ley, los contribuyentes a los cuales el SATEG inscriba o actualice en el Régimen previsto en la Sección IV Bis, Capítulo Segundo, Título Segundo de la presente Ley, serán incorporados al esquema señalado en la fracción I de este artículo, con la posibilidad de cambiar de esquema al momento de presentar su primera declaración del ejercicio, de conformidad con las disposiciones de carácter general que para tal efecto emita el SATEG.
 
 ###### Artículo 37-E.
-
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2021*
 
 Declaración anual
 
@@ -800,25 +809,21 @@ I. Para aquellos contribuyentes que hayan optado por determinar el impuesto mens
 
 II. Para aquellos contribuyentes que hayan optado por determinar el impuesto mensual conforme a la fracción II del artículo 37-D de esta Ley, considerarán el total de los ingresos que perciban por las actividades a que se refiere el primer párrafo del artículo 37-C de esta Ley, efectivamente cobrados en el ejercicio, sin incluir el Impuesto al Valor Agregado, aplicando la tasa que corresponda de acuerdo con la siguiente tabla:
 
-Monto de los ingresos efectivamente cobrados sin considerar el
+Monto de los ingresos efectivamente cobrados sin considerar el Impuesto al Valor Agregado | Tasa aplicable
 
-Impuesto al Valor Agregado Tasa aplicable
+Hasta \$300,000.00 | 2.00 por ciento
 
-Hasta \$300,000.00 2.00 por ciento
+Hasta \$600,000.00 | 2.10 por ciento
 
-Hasta \$600,000.00 2.10 por ciento
+Hasta \$1,000,000.00 | 2.20 por ciento
 
-Hasta \$1,000,000.00 2.20 por ciento
+Hasta \$2,500,000.00 | 2.30 por ciento
 
-Hasta \$2,500,000.00 2.30 por ciento
-
-Hasta \$3,500.000.00 2.50 por ciento
+Hasta \$3,500.000.00 | 2.50 por ciento
 
 Los contribuyentes podrán acreditar a la cantidad que resulte, el impuesto pagado en las declaraciones mensuales y en su caso, el impuesto retenido durante el ejercicio.
 
 ###### Artículo 37-F.
-
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2021*
 
 Obligaciones de los contribuyentes
 
@@ -838,8 +843,6 @@ VI. Presentar declaraciones mensuales y anual.
 
 ###### Artículo 37-G.
 
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2021*
-
 Abandono del Régimen
 
 Los contribuyentes dejarán de tributar en el Régimen Simplificado de Confianza previsto en esta Sección, cuando abandonen dicho régimen ante el Registro Federal de Contribuyentes.
@@ -850,7 +853,7 @@ El SATEG podrá actualizar el régimen a los contribuyentes ante el Registro Est
 
 El SATEG podrá suspender ante el Registro Estatal de Contribuyentes a los contribuyentes de este régimen, cuando en el Registro Federal de Contribuyentes cuenten con el mismo estatus y no hayan presentado el aviso correspondiente ante el Registro Estatal de Contribuyentes. Sin perjuicio del ejercicio de las facultades de comprobación que lleve a cabo la autoridad, así como la imposición de sanciones.
 
-##### Sección V · Impuesto Cedular por Enajenación de Bienes Inmuebles
+##### SECCIÓN V · IMPUESTO CEDULAR POR ENAJENACIÓN DE BIENES INMUEBLES
 
 ###### Artículo 38.
 
@@ -914,9 +917,9 @@ Base del impuesto
 
 La base gravable de este impuesto será el monto de la ganancia obtenida de la diferencia entre los ingresos por enajenación de bienes inmuebles ya sea en efectivo, bienes, servicios, inclusive en crédito, con motivo de la enajenación de inmuebles, en términos de lo establecido en el artículo 39 y las deducciones establecidas en el artículo 38, tercer párrafo de la presente Ley.
 
-###### Artículo 41.
-
 Determinación y tasa del impuesto
+
+###### Artículo 41.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 24 DE DICIEMBRE DE 2020*
 
@@ -932,11 +935,15 @@ Práctica de avalúos
 
 Los contribuyentes podrán solicitar la práctica de un avalúo por corredor público titulado, institución de crédito o persona con Cédula Profesional de especialista en valuación o maestría en valuación debidamente registrada ante la autoridad oficial. El SATEG estará facultado para ordenar o tomar en cuenta el avalúo del bien objeto de la enajenación.
 
-##### Sección VI · Destino de los Impuestos Cedulares sobre Ingresos de las Personas Físicas
+(SE ADICIONA UNA SECCIÓN VI AL CAPÍTULO SEGUNDO DEL TÍTULO SEGUNDO
+
+CON UN ARTÍCULO 42-A, P.O. 27 DE DICIEMBRE DE 2024)
+
+##### Sección VI · Destino de los Impuestos Cedulares sobre los
+
+Ingresos de las Personas Físicas
 
 ###### Artículo 42-A.
-
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2024*
 
 Destino de los recursos
 
@@ -970,13 +977,11 @@ Causación y tasa del impuesto
 
 Este impuesto se causará y liquidará a la tasa del 2 por ciento, sobre la base gravable determinada conforme al artículo que antecede.
 
+*EPIGRAFE Y PÁRRAFO PRIMERO REFORMADO, 31 DE DICIEMBRE DE 2025*
+
 ###### Artículo 47.
 
-*REFORMADO SU EPÍGRAFE, P.O. 31 DE DICIEMBRE DE 2025*
-
 Época y forma de pago
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2025*
 
 El impuesto se pagará dentro de los diez días siguientes a la adquisición a través de los medios y puntos de pago que para tal efecto autorice la Secretaría de Finanzas.
 
@@ -988,7 +993,9 @@ Condición para registro o inscripción, baja o modificación en el padrón vehi
 
 La autoridad fiscal correspondiente no autorizará ningún registro o inscripción, baja o modificación en el padrón vehicular, cuando no se hubiera cubierto previamente este impuesto.
 
-#### Capítulo Cuarto · Impuestos sobre Loterías, Rifas, Sorteos y Concursos y Juegos y Sorteos con Apuestas
+(SE ADICIONA LA SECCIÓN I, DENOMINADA «IMPUESTO SOBRE LOTERÍAS, RIFAS, SORTEOS Y CONCURSOS AL CAPÍTULO CUARTO DEL TÍTULO SEGUNDO, P.O. 27 DE DICIEMBRE DE 2024)
+
+#### Capítulo Cuarto · Impuesto sobre Loterías, Rifas, Sorteos y Concursos y Juegos y Sorteos con Apuestas
 
 ##### Sección I · Impuesto sobre Loterías, Rifas, Sorteos y Concursos
 
@@ -1008,19 +1015,17 @@ Son sujetos de este impuesto las personas físicas o morales que obtengan ingres
 
 Determinación del impuesto
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE DICIEMBRE DE 2020*
-
 Este impuesto se determinará de acuerdo con la tasa del 6 por ciento, sobre la base gravable, constituida por el monto total del ingreso obtenido por los premios correspondientes a cada boleto o billete entero, sin deducción alguna.
 
 Los organismos descentralizados, sus sucursales o expendios autorizados, a que se refiere el artículo 49 de esta Ley, retendrán el impuesto causado y lo enterarán al SATEG, mediante declaración mensual en el formato autorizado, que deberán presentar dentro de los quince días del mes siguiente a aquél al que corresponda el pago en la que se señalarán los datos relativos a la identificación de los premios pagados y el impuesto retenido en el territorio del Estado.
+
+(SE ADICIONA UNA SECCIÓN II DENOMINADA «IMPUESTO SOBRE JUEGOS Y SORTEOS CON APUESTAS», INTEGRADA CON LOS ARTÍCULOS 51-A, 51-B, 51-C, 51-D, 51-E Y 51-F AL CAPÍTULO CUARTO DEL TÍTULO SEGUNDO, P.O. 27 DE DICIEMBRE DE 2024)
 
 ##### Sección II · Impuesto sobre Juegos y Sorteos con Apuestas
 
 ###### Artículo 51-A.
 
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2024*
-
-Objeto del Impuesto
+Objeto del impuesto
 
 Son objeto de este impuesto:
 
@@ -1041,8 +1046,6 @@ Quedan comprendidos en los juegos y sorteos con apuestas, aquellos establecimien
 También, los establecimientos o agencias que reciban información con fines de lucro en los que se apuesten sobre carreras de caballos, galgos o cualquier otra especie para tal fin en cualquier evento, en los términos de la Ley Federal de Juegos y Sorteos o la que regule la materia.
 
 ###### Artículo 51-B.
-
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2024*
 
 Sujetos obligados
 
@@ -1066,8 +1069,6 @@ d) Las personas arrendatarias o legítimas poseedoras de las máquinas de juegos
 
 ###### Artículo 51-C.
 
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2024*
-
 Base del impuesto
 
 La base del impuesto se constituirá conforme a lo siguiente:
@@ -1076,11 +1077,9 @@ I. Cuando se trate de las erogaciones, será el monto de aquellas efectuadas por
 
 Las erogaciones referidas en el párrafo anterior incluyen la carga y cualquier recarga adicional que se realice mediante tarjetas, bandas magnéticas, dispositivos electrónicos, fichas, contraseñas, comprobantes o cualquier otro medio que permitan participar en los juegos y sorteos con apuestas a que se refiere el objeto del impuesto, o el uso o acceso a las máquinas a que se refiere el objeto del impuesto, ya sea que dichos medios o dispositivos se usen en la fecha en que se efectúe el pago o en una posterior; y
 
-II. Cuando se trate de ingresos por premios, se considerará el valor total del permio (sic) correspondiente al de cada boleto, billete o cualquier otro medio electrónico o digital, sin deducción alguna.
+II. Cuando se trate de ingresos por premios, se considerará el valor total del permio correspondiente al de cada boleto, billete o cualquier otro medio electrónico o digital, sin deducción alguna.
 
 ###### Artículo 51-D.
-
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2024*
 
 Determinación y entero del impuesto
 
@@ -1102,8 +1101,6 @@ Para efectos de lo establecido en esta fracción, el impuesto será retenido por
 
 ###### Artículo 51-E.
 
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2024*
-
 Obligaciones de los contribuyentes
 
 Los operadores a que se refiere este Capítulo tendrán las siguientes obligaciones:
@@ -1122,9 +1119,7 @@ IV. Conservar la información de las personas físicas o morales que realicen la
 
 V. Llevar la contabilidad, de conformidad con el Código.
 
-###### Artículo 51-F.
-
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2024*
+###### Artículo 51 F.
 
 Determinación de presuntiva
 
@@ -1168,7 +1163,7 @@ Sujetos obligados
 
 Están obligados al pago de este impuesto, las personas físicas o morales que presten los servicios a que se refiere el artículo anterior, quienes deberán trasladar su importe a las personas que reciban los servicios objeto de este impuesto.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2022*
+*Párrafo reformado P.O. 30 Diciembre 2022*
 
 Cuando la contraprestación por servicios de hospedaje se cubra a través de una persona física o moral en su carácter de intermediaria, promotora o facilitadora a través de plataformas tecnológicas, estas tendrán la calidad de retenedoras de este impuesto.
 
@@ -1198,25 +1193,25 @@ Este impuesto se causará en el momento del pago por la prestación del servicio
 
 Este impuesto no se causa por los servicios de albergue o alojamiento prestados por hospitales, clínicas o sanatorios, conventos, asilos, seminarios, internados u orfanatos, casas de beneficencia o asistencia social.
 
-###### Artículo 57.
-
 Presentación de declaración y pago
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2025*
+*PÁRRAFO PRIMERO REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
+
+###### Artículo 57.
 
 Los contribuyentes a que se refiere el presente Capítulo deberán presentar su declaración definitiva, a más tardar el día veintidós del mes siguiente a aquél en que se perciban las contraprestaciones que dan origen al pago del impuesto, mediante las formas y medios que para el efecto autorice y dé a conocer el SATEG, a través de disposiciones de carácter general y efectuará su pago definitivo en los medios y puntos autorizados por la Secretaría de Finanzas.
 
 Los contribuyentes de este impuesto, deberán presentar sus declaraciones mensuales definitivas en términos de lo dispuesto en el presente artículo, aun cuando no exista impuesto a pagar o enterar, y continuarán haciéndolo en tanto no presenten los avisos que en su caso correspondan para efectos del Registro Estatal de Contribuyentes.
 
-*ADICIONADO, P.O. 30 DE DICIEMBRE DE 2022*
+*Párrafo adicionado P.O. 30-12-2022*
 
 Cuando la contraprestación por servicios de hospedaje se cubra a través de una intermediaria, promotora o facilitadora por medio de plataformas tecnológicas, estas determinarán, retendrán y enterarán mensualmente el impuesto a que se refiere este Capítulo, mediante declaraciones definitivas a más tardar el día veintidós del mes inmediato siguiente a aquél en que se cause.
 
-*ADICIONADO, P.O. 30 DE DICIEMBRE DE 2022*
+*Párrafo adicionado P.O. 30-12-2022*
 
 Las personas físicas o morales que presten los servicios quedan relevadas de la obligación de efectuar el cálculo y entero de este impuesto cuando la contraprestación del servicio de hospedaje se cubra a través de una intermediaria, promotora o facilitadora por medio de plataformas tecnológicas, exclusivamente sobre la base que se obtenga por estos medios, cuando éstos realicen el entero correspondiente.
 
-*ADICIONADO, P.O. 30 DE DICIEMBRE DE 2022*
+*Párrafo adicionado P.O. 30-12-2022*
 
 Las personas físicas o morales que presten los servicios y que no actualicen el supuesto a que hace mención el párrafo que antecede, estarán obligadas al cálculo y entero del impuesto sobre los ingresos que se obtengan sin la intermediación de una persona física o moral en su carácter de intermediaria, promotora o facilitadora, a través de una plataforma tecnológica.
 
@@ -1236,7 +1231,7 @@ III. Llevar los libros, registros, documentación que establezcan las leyes fisc
 
 ###### Artículo 58 Bis.
 
-*ADICIONADO, P.O. 30 DE DICIEMBRE DE 2022*
+*Artículo adicionado P.O. 30 Diciembre 2022*
 
 Obligaciones de los retenedores
 
@@ -1280,25 +1275,25 @@ III. Imposibiliten, por cualquier medio, el conocimiento de las operaciones que 
 
 ###### Artículo 60.
 
-*REFORMADO SU EPÍGRAFE, P.O. 27 DE DICIEMBRE DE 2024*
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 2024*
 
-Destino de los ingresos del impuesto por servicios de hospedaje
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE DICIEMBRE DE 2024*
+Distribución de los ingresos del Impuesto por Servicios de Hospedaje
 
 El total de los ingresos obtenidos de la recaudación de este impuesto, se destinarán a la constitución de un fondo de promoción y difusión para el turismo del Estado, a la inversión y desarrollo en paraderos turísticos, así como la participación del Estado en los fondos concurrentes con los gobiernos federal y municipales, y el sector privado en esta materia y se destinarán por conducto de la dependencia competente.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 27 DE DICIEMBRE DE 2024*
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 2024*
 
-La Secretaría, asignará a la dependencia correspondiente los ingresos a que hace referencia el párrafo anterior, dentro de los treinta días siguientes al mes en que se deba pagar este impuesto.
+La Secretaría, asignará a la dependencia correspondiente los ingresos a que hace referencia el párrafo anterior, dentro de los treinta días siguientes al mes en que se deba pagar este impuesto;
 
-I. (DEROGADA, P.O. 27 DE DICIEMBRE DE 2024)
+I. DEROGADO, P.O. 27 DE DICIEMBRE DE 2024.
 
-II. (DEROGADA, P.O. 27 DE DICIEMBRE DE 2024)
+II. DEROGADO, P.O. 27 DE DICIEMBRE DE 2024.
 
-III. (DEROGADA, P.O. 27 DE DICIEMBRE DE 2024)
+III. DEROGADO, P.O. 27 DE DICIEMBRE DE 2024.
 
-*DEROGADO PENÚLTIMO PÁRRAFO, P.O. 27 DE DICIEMBRE DE 2024*
+*PÁRRAFO DEROGADO, P.O. 27 DE DICIEMBRE DE 2024*
+
+Para efectos de la fracción anterior, la distribución se hará en proporción a la recaudación que registre cada Municipio, de no tener convenio celebrado, los recursos serán destinados en términos de la fracción II del presente artículo.
 
 En la cuenta pública estatal, se deberá reflejar la aplicación que se haga de lo recaudado por este concepto, en los términos de esta Ley.
 
@@ -1318,7 +1313,7 @@ Pago del impuesto
 
 Los contribuyentes pagarán el impuesto sobre tenencia o uso de vehículos, por año calendario, durante los tres primeros meses salvo que en el apartado correspondiente se establezca disposición en contrario.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
+*PÁRRAFO REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
 El impuesto se pagará en los medios y puntos de pago que para tal efecto autorice la Secretaría de Finanzas.
 
@@ -1366,7 +1361,7 @@ III. Los arrendatarios en contratos de arrendamiento puro o arrendamiento financ
 
 ###### Artículo 65.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2025=*
 
 Incumplimiento de la presentación del aviso de baja ante la Entidad Federativa
 
@@ -1422,7 +1417,7 @@ En el caso de vehículos nuevos, usados o importados, el impuesto deberá calcul
 
 Para los efectos del cómputo del plazo a que se refiere el párrafo anterior, salvo prueba en contrario, se presumirá que la fecha de adquisición o la fecha de importación es la asentada en la factura, endoso o pedimento de importación que corresponda.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
+*PÁRRAFO REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
 Los importadores ocasionales efectuarán el pago del impuesto a que se refiere este Capítulo, correspondiente al primer año de calendario, dentro los diez días hábiles siguientes a la fecha en que se hubiere importado el vehículo, a través de los medios y puntos de pago que para tal efecto autorice la Secretaría de Finanzas. Por el segundo y siguientes años de calendario, se estará a lo dispuesto en el artículo 62 de esta Ley.
 
@@ -1466,15 +1461,15 @@ El impuesto Sobre Tenencia o Uso de Vehículos se calculará como a continuació
 
 Todos los vehículos, incluidas motocicletas contarán con un monto exento de \$450,000.00. Cuando el valor total del vehículo sea superior al monto exento, el impuesto causado será la cantidad que resulte de disminuir a dicho valor el monto exento y aplicar al excedente la tasa que le corresponda conforme a la siguiente tabla:
 
-Límite inferior Límite superior Tasa para aplicarse resultante de resultante de sobre el excedente disminuir al disminuir al valor al monto exento valor total del total del vehículo vehículo el el monto exento monto exento
+Límite inferior resultante de disminuir al valor total del vehículo el monto exento | Límite superior resultante de disminuir al valor total del vehículo el monto exento | Tasa para aplicarse sobre el excedente al monto exento
 
-\$0.01 \$450,000.00 3 por ciento
+\$0.01 | \$450,000.00 | 3 por ciento
 
-\$450,000.01 \$900,000.00 4 por ciento
+\$450,000.01 | \$900,000.00 | 4 por ciento
 
-\$900,000.01 \$1,350,000.00 5 por ciento
+\$900,000.01 | \$1,350,000.00 | 5 por ciento
 
-\$1,350,000.01 En adelante 6 por ciento
+\$1,350,000.01 | En adelante | 6 por ciento
 
 *REFORMADO, P.O. 24 DE DICIEMBRE DE 2020*
 
@@ -1506,33 +1501,33 @@ En caso de que no sea posible conocer el año modelo del vehículo, y que tampoc
 
 #### Capítulo Séptimo · Impuesto a la Venta Final de Bebidas Alcohólicas
 
-###### Artículo 70.
-
 Objeto del impuesto
+
+###### Artículo 70.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2025*
 
 El objeto de este impuesto es gravar la venta final de bebidas alcohólicas llevada a cabo en el territorio del estado de Guanajuato, a excepción de los bienes cuyo gravamen se encuentre reservado a la Federación.
 
-Para efectos de este impuesto se entenderá como bebidas alcohólicas, las que a la temperatura de quince grados centígrados tengan una graduación alcohólica de más de tres grados Gay Lussac hasta cincuenta y cinco grados Gay Lussac, incluyendo el aguardiente y a los concentrados de bebidas alcohólicas aun cuando tengan una graduación alcohólica mayor, de conformidad con la Ley del Impuesto Especial sobre Producción y Servicios.
+*PÁRRAFO DEROGADO, 31 DE DICIEMBRE DE 2025.*
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2025*
 
 Se considera que la venta o consumo final de los bienes se efectúa en el territorio del estado cuando en este se realice la entrega de los mismos por parte del productor, envasador, distribuidor o importador, según sea el caso para su posterior venta la (sic) publico en general o consumo.
 
-###### Artículo 71.
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
-
 Sujetos obligados
 
-Están obligados al pago del impuesto las personas físicas o morales que realicen la venta final de bebidas alcohólicas llevada a cabo en territorio del estado de Guanajuato, en los establecimientos abiertos al público en general a excepción de la cerveza en todas sus presentaciones, aguamiel y productos de su fermentación.
+###### Artículo 71.
+
+*PARRAFO ADICIONADO, P.O. 31 DE DICIEMBRE DE 2025*
+
+Están obligados al pago del impuesto las personas físicas o morales que realicen la venta final de bebidas alcohólicas llevada a cabo en territorio del estado de Guanajuato, en los establecimientos abiertos al público en general a excepción de la cerveza en todas sus presentaciones, aguamiel y productos de su fermentación
+
+Base del impuesto
 
 ###### Artículo 72.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
-
-Base del impuesto
 
 La base de este impuesto será el precio percibido por la venta final de bebidas alcohólicas que se realice al público en general disminuyendo los impuestos al Valor Agregado y Especial sobre Producción y Servicios.
 
@@ -1548,31 +1543,31 @@ Causación y determinación del impuesto
 
 Este impuesto se causará en el momento en el que efectivamente se perciban los ingresos y sobre el monto que de ellos se obtenga y se determinará de acuerdo a la tasa del 4.5 por ciento.
 
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2025*
+(SE ADICIONA UN SEGUNDO PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2025)
 
 No se causará este impuesto por las ventas de bebidas alcohólicas cuando estas se realicen al público en general, en botellas abiertas o por copeo, para su consumo en el mismo lugar o establecimiento en el que se enajenen.
+
+No traslación del impuesto
 
 ###### Artículo 74.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-No traslación del impuesto
-
 Los contribuyentes sujetos al pago de este impuesto no lo trasladarán de forma expresa y por separado a las personas que adquieran las bebidas alcohólicas en términos del artículo 70 de esta Ley. El impuesto deberá incluirse en el precio de venta final, sin que se considere que forma parte del precio correspondiente ni se entienda violatorio de precios o tarifas, incluyendo los oficiales, por lo que no se desglosará en el comprobante que al efecto se emita.
+
+No acreditación del impuesto
 
 ###### Artículo 75.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-No acreditación del impuesto
-
 El impuesto no será acreditable contra otros impuestos estatales o contra impuestos federales.
+
+Presentación de declaraciones y pago
 
 ###### Artículo 76.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
-
-Presentación de declaraciones y pago
 
 Los contribuyentes a que se refiere el presente Capítulo deberán presentar su declaración definitiva, a más tardar el día veintidós del mes siguiente inmediato posterior a aquél en que se realice la venta final de bebidas alcohólicas, mediante las formas y medios que para el efecto autorice y dé a conocer el SATEG, a través de disposiciones de carácter general y efectuará su pago definitivo en los medios y puntos autorizados por la Secretaría de Finanzas.
 
@@ -1598,17 +1593,19 @@ II. Llevar los libros, registros, documentación que establezcan las leyes fisca
 
 III. Expedir y conservar comprobantes que acrediten los ingresos que perciban, mismos que deberán reunir los requisitos establecidos en el Código;
 
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
+*REFORMADA, P.O. 31 DE DICIEMBRE 2025*
 
 IV. Presentar declaraciones definitivas;
 
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
+*REFORMADA, P.O. 31 DE DICIEMBRE 2025*
 
 V. Conservar la contabilidad y los comprobantes de los asientos respectivos, así como aquellos necesarios para acreditar que se ha cumplido con las obligaciones fiscales, de conformidad con lo previsto por el Código; y
 
-*ADICIONADA, P.O. 31 DE DICIEMBRE DE 2025*
+*ADICIONA, P.O. 31 DE DICIEMBRE DE 2025*
 
 VI. Desglosar en los Comprobantes Fiscales Digitales por Internet correspondientes, la enajenación de cada bebida alcohólica sin importar su presentación, en términos de las disposiciones federales aplicables.
+
+(P.O. 30 DE NOVIEMBRE DE 2022, SE ADICIONA UN CAPÍTULO OCTAVO AL TÍTULO SEGUNDO DENOMINADO IMPUESTOS ECOLÓGICOS DE REMEDIACIÓN AMBIENTAL, INTEGRADO POR CINCO SECCIONES Y LOS ARTÍCULOS 78-A, a 78-Z.)
 
 #### Capítulo Octavo · Impuestos Ecológicos de Remediación Ambiental
 
@@ -1616,25 +1613,27 @@ VI. Desglosar en los Comprobantes Fiscales Digitales por Internet correspondient
 
 ###### Artículo 78-A.
 
-Objetivo y finalidad de los impuestos
+*REFORMADO, P.O. 26 DE DICIEMBRE 2023*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2023*
+Objetivo y finalidad de los impuestos
 
 El objetivo y finalidad de estos impuestos es que la Hacienda Pública del Estado cuente con recursos que le permitan atender su obligación a la protección de la salud y a un medio ambiente sano para la población, de conformidad con lo establecido en el artículo 4 de la Constitución Política de los Estados Unidos Mexicanos y el artículo 1, décimo tercer párrafo de la Constitución Política para el Estado de Guanajuato, a través del establecimiento de figuras impositivas que al mismo tiempo incentiven cambios en la conducta de los sujetos obligados para que favorezcan al medio ambiente.
 
 ###### Artículo 78-B.
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2024*
+*REFORMADO, P.O. 27 DE DICIEMBRE 2024*
 
 Supletoriedad
 
 Para efectos del presente Capítulo serán aplicables de manera supletoria la normativa y demás disposiciones vigentes en materia ambiental de competencia federal, estatal o municipal, que no sean contrarias a la naturaleza del derecho fiscal.
 
-##### Sección II · Impuesto para Remediación Ambiental por la emisión de Gases Contaminantes
+##### Sección II · Impuesto para Remediación Ambiental por la emisión
+
+de Gases Contaminantes
 
 ###### Artículo 78-C.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2023*
+*ARTÍCULO REFORMADO P.O. 31 DE MAYO DEL 2023*
 
 Objeto del impuesto
 
@@ -1646,75 +1645,69 @@ Asimismo, se consideran fuentes fijas, toda instalación establecida en un lugar
 
 ###### Artículo 78-D.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2023*
+*ARTÍCULO REFORMADO P.O. 31 DE MAYO DEL 2023*
 
 Sujetos obligados
 
 Están obligados al pago de este impuesto, las personas físicas y las personas morales, que cuenten o no con domicilio fiscal en el estado, que tengan fuentes fijas en las que se desarrollen actividades por las que se generen emisiones a la atmósfera gravadas por este impuesto en el territorio del Estado.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
+*PÁRRAFO REFORMADO P.O. 31 DE DICIEMBRE DEL 2025*
 
 También quedan comprendidos como sujetos de este impuesto, de manera enunciativa más no limitativa, la Federación, el Estado y los municipios; las empresas públicas del Estado y sus empresas subsidiarias, los organismos descentralizados federales, estatales y municipales; las empresas de participación estatal mayoritaria de carácter federal y estatal; las empresas de participación municipal mayoritaria, las comisiones, patronatos, comités, los fideicomisos constituidos por dependencias y entidades de la administración pública federal, estatal y municipal, así como las personas de derecho público con autonomía derivada de la Constitución Federal o del Estado.
 
 ###### Artículo 78-E.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2023*
+*PÁRRAFO REFORMADO P.O. 27 DE DICIEMBRE DEL 2024*
 
 Base del impuesto
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE DICIEMBRE DE 2024*
 
 La base de este impuesto son las emisiones directas de los gases de efecto invernadero establecidos en el presente artículo, expresadas en toneladas, fracción o ambas en su caso, generadas en las fuentes fijas por cada ejercicio fiscal, las cuales se calcularán de acuerdo con las metodologías establecidas por la autoridad competente en materia ambiental para el llenado de la Cédula de Operación Anual.
 
 Para la determinación de la base, el contribuyente deberá obtener el bióxido de carbono equivalente en toneladas, para lo cual, realizará la conversión de los gases establecidos en el artículo 78-C, párrafo segundo de esta Ley, multiplicando la tonelada, fracción o ambas en su caso del tipo de gas emitido por el factor al que corresponda conforme a la siguiente tabla:
 
-Gases de Efecto Invernadero Composición Molecular Factor
+Gases de Efecto Invernadero | Composición Molecular | Factor
 
-Bióxido de Carbono C02 1
+Bióxido de Carbono | CO₂ | 1
 
-Metano CH4 28
+Metano | CH₄ | 28
 
-Óxido nitroso N2O 265
+Óxido nitroso | N₂O | 265
 
-Carbono negro CN 900
+Carbono negro | CN | 900
 
-Gases de Efecto Invernadero Composición Factor
+Hidrofluorocarbonos | CHF3 | 12,400
 
-Molecular
+\| CHF2CF3 | 3,170
 
-Hidrofluorocarbonos CHF3 12,400
+\| CH2FCF3 | 1,300
 
-CHF2CF3 3,170
+\| CH3CHF2 | 138
 
-CH2FCF3 1,300
+\| CF3CHFCF3 | 3,350
 
-CH3CHF2 138
+\| CF3CH2CF3 | 8,060
 
-CF3CHFCF3 3,350
+\| CF3CHFCHFCF2CF3 | 1,650
 
-CF3CH2CF3 8,060
+Perfluorocarbonos | CF₄ | 6,630
 
-CF3CHFCHFCF2CF3 1,650
+\| C₂F₆ | 11,100
 
-Perfluorocarbonos CF4 6,630
+\| C₄F₁₀ | 9,200
 
-C2F6 11,100
+\| C₆F₁₄ | 7,910
 
-C4F10 9,200
-
-C6F14 7,910
-
-SF6 23,500
+\| SF₆ | 23,500
 
 Cuando los sujetos obligados cuenten con más de un establecimiento en el estado con fuentes fijas, deberán acumular las emisiones de bióxido de carbono equivalente que generen cada uno de estos para la determinación de la base.
 
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2025*
+*ADICIONADO P.O. 31 DE DICIEMBRE DEL 2025*
 
-Cuando los sujetos obligados cuenten con más de un establecimiento, sucursal, local y en general cualquier lugar que se utilice para el desempeño de sus actividades en el Estado de Guanajuato con fuentes fijas, deberán acumular las emisiones de bióxido de carbono equivalente que generen cada uno de estos para la determinación de la base.
+Cuando los sujetos obligados cuenten con más de un establecimiento, sucursal, local y en general cualquier lugar que se utilice para el desempeño de sus actividades en el Estado de Guanajuato con fuentes fijas, deberán acumular las emisiones de bióxido de carbono equivalente que generen cada uno de estos para la determinación de la base
 
 ###### Artículo 78-F.
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2024*
+*REFORMADO P.O. 27 DE DICIEMBRE DEL 2024*
 
 Causación y determinación del impuesto
 
@@ -1722,11 +1715,9 @@ El impuesto se causará al momento de que los sujetos obligados emitan a la atm�
 
 ###### Artículo 78-G.
 
-*ADICIONADO, P.O. 30 DE NOVIEMBRE DE 2022*
+*ARTÍCULO REFORMADO P.O. 31 DE MAYO DEL 2023*
 
 Presentación de declaraciones y pago
-
-*REFORMADO, P.O. 31 DE MAYO DE 2023*
 
 Los contribuyentes efectuarán pagos provisionales mensuales a cuenta del impuesto del ejercicio, a más tardar el día veintidós del mes inmediato posterior a aquel al que corresponda el pago, pudiendo optar por alguno de los siguientes esquemas:
 
@@ -1734,11 +1725,9 @@ I. Al total de toneladas emitidas de bióxido de carbono equivalente en término
 
 La metodología utilizada para la estimación de los gases de efecto invernadero que conformen el cálculo del impuesto en términos de esta fracción deberá ser la misma durante todo el ejercicio; o
 
-*REFORMADA, P.O. 27 DE DICIEMBRE DE 2024*
+*REFORMADA P.O. 27 DE DICIEMBRE DEL 2024*
 
 II. Al total de toneladas emitidas de gases de efecto invernadero reportadas en la última Cédula de Operación Anual, del orden de gobierno competente, se le aplicará el mecanismo de conversión previsto en el artículo 78-E de esta Ley; el bióxido de carbono equivalente que se obtenga se multiplicará por el 80 por ciento; el resultado se dividirá entre doce meses; y a la cantidad que se obtenga, se le aplicará la cuota establecida en el artículo 78-F de esta Ley.
-
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2024*
 
 Los contribuyentes presentarán declaración anual en agosto del año siguiente al que corresponda la declaración, manifestando el número total de emisiones de bióxido de carbono equivalente que correspondan a las emisiones de gases de efecto invernadero reportadas en la Cédula de Operación Anual del año que se declara, del orden de gobierno competente, y se multiplicará por la cuota referida en el artículo 78-F de esta Ley. Al resultado se le acreditarán los pagos provisionales mensuales efectuados de este impuesto; en el supuesto de que resulte impuesto a cargo, se realizará el entero correspondiente.
 
@@ -1750,8 +1739,6 @@ Con el objetivo de corroborar la información de las declaraciones en la determi
 
 ###### Artículo 78-H.
 
-*ADICIONADO, P.O. 30 DE NOVIEMBRE DE 2022*
-
 Obligaciones de los contribuyentes
 
 Los contribuyentes sujetos al pago de este impuesto tendrán las siguientes obligaciones:
@@ -1760,7 +1747,7 @@ I. Inscribirse en el Registro Estatal de Contribuyentes, dentro de los diez día
 
 El aviso a que se refiere esta fracción deberá ser presentado por cada local, establecimiento, agencia o sucursal que se ubique dentro del territorio del Estado;
 
-II. (DEROGADA, P.O. 31 DE MAYO DE 2023)
+II. FRACCIÓN DEROGADA P.O. 31 DE MAYO DEL 2023.
 
 III. Presentar declaraciones provisionales mensuales y declaración anual; y
 
@@ -1768,21 +1755,19 @@ IV. Poner a disposición de las autoridades, para los efectos del ejercicio de s
 
 ###### Artículo 78-I.
 
-(DEROGADO, P.O. 31 DE MAYO DE 2023)
+ARTÍCULO DEROGADO P.O. 31 DE MAYO DEL 2023.
 
-##### Sección III · Impuesto para Remediación Ambiental por la Emisión de Contaminantes al Suelo, Subsuelo y Agua
+##### Sección III · Impuesto para Remediación Ambiental por la Emisión de
+
+Contaminantes al Suelo, Subsuelo y Agua
 
 ###### Artículo 78-J.
-
-*ADICIONADO, P.O. 30 DE NOVIEMBRE DE 2022*
 
 Objeto del impuesto
 
 El objeto de este impuesto es la emisión de sustancias contaminantes que se depositen, desechen o descarguen al suelo, subsuelo o agua en el territorio del Estado.
 
 ###### Artículo 78-K.
-
-*ADICIONADO, P.O. 30 DE NOVIEMBRE DE 2022*
 
 Sujetos obligados
 
@@ -1792,187 +1777,159 @@ También quedan comprendidos como sujetos de este impuesto, la Federación, el E
 
 ###### Artículo 78-L.
 
-*ADICIONADO, P.O. 30 DE NOVIEMBRE DE 2022*
-
 Base del impuesto
 
 La base de este impuesto es la cantidad en metros cuadrados de terreno o metros cúbicos de agua afectados, según corresponda, con sustancias contaminantes que se emitan o se viertan desde la o las instalaciones o fuentes fijas, expresadas de la siguiente manera:
 
 I. Para suelo y subsuelo, en la cantidad de miligramos por kilogramo, base seca, obtenidos de muestras que se realicen conforme a las Normas Oficiales Mexicanas en cada cien metros cuadrados de terreno, de acuerdo con lo siguiente:
 
-a) Suelos contaminados por hidrocarburos: Las muestras para determinar la cantidad de miligramos por kilogramo, base seca, por cada cien metros cuadrados de terreno, se obtendrán conforme a la Norma Oficial Mexicana NOM-138-SEMARNAT/SSA1-2012 "Límites máximos permisibles de hidrocarburos en suelos y lineamientos para el muestreo en la caracterización y especificaciones para la remediación", publicada el 10 de septiembre de 2013.
+a) Suelos contaminados por hidrocarburos: Las muestras para determinar la cantidad de miligramos por kilogramo, base seca, por cada cien metros cuadrados de terreno, se obtendrán conforme a la Norma Oficial Mexicana NOM-138-SEMARNAT/SSA1-2012 «Límites máximos permisibles de hidrocarburos en suelos y lineamientos para el muestreo en la caracterización y especificaciones para la remediación», publicada el 10 de septiembre de 2013.
 
-Contaminante Cantidad de miligramos por kilogramo, base seca, por cada cien metros cuadrados de terreno
+Contaminante | Cantidad de miligramos por kilogramo, base seca, por cada cien metros cuadrados de terreno
 
-Benceno 6
+Benceno | 6
 
-Tolueno 40
+Tolueno | 40
 
-Etilbenceno 10
+Etilbenceno | 10
 
-Xilenos (suma de isómeros) 40
+Xilenos (suma de isómeros) | 40
 
-Benzo[a]pireno 2
+Benzo[a]pireno | 2
 
-Dibenzo[a,h]antraceno 2
+Dibenzo[a,h]antraceno | 2
 
-Benzo[a]antraceno 2
+Benzo[a]antraceno | 2
 
-Benzo[b]fluoranteno 2
+Benzo[b]fluoranteno | 2
 
-Benzo[k]fluoranteno 8
+Benzo[k]fluoranteno | 8
 
-Indeno (1,2,3-cd) pireno 2
+Indeno (1,2,3-cd) pireno | 2
 
-b) Suelos contaminados por arsénico, bario, berilio, cadmio, cromo hexavalente, mercurio, níquel, plata, plomo, selenio, talio y vanadio: Las muestras para determinar la cantidad de miligramos por kilogramo, base seca, por cada cien metros cuadrados de terreno, se obtendrán conforme a la Norma Oficial Mexicana NOM-147-SEMARNAT/SSA1-2004 "Que establece criterios para determinar las concentraciones de remediación de suelos contaminados por arsénico, bario, berilio, cadmio, cromo hexavalente, mercurio, níquel, plata, plomo, selenio, talio y vanadio", publicada el 2 de marzo de 2007.
+b) Suelos contaminados por arsénico, bario, berilio, cadmio, cromo hexavalente, mercurio, níquel, plata, plomo, selenio, talio y vanadio: Las muestras para determinar la cantidad de miligramos por kilogramo, base seca, por cada cien metros cuadrados de terreno, se obtendrán conforme a la Norma Oficial Mexicana NOM-147-SEMARNAT/SSA1-2004 «Que establece criterios para determinar las concentraciones de remediación de suelos contaminados por arsénico, bario, berilio, cadmio, cromo hexavalente, mercurio, níquel, plata, plomo, selenio, talio y vanadio», publicada el 2 de marzo de 2007.
 
-Contaminante Cantidad de miligramos por kilogramo, base seca, por cada cien metros cuadrados de terreno
+Contaminante | Cantidad de miligramos por kilogramo, base seca, por cada cien metros cuadrados de terreno
 
-Arsénico 22
+Arsénico | 22
 
-Bario 5,400
+Bario | 5,400
 
-Berilio 150
+Berilio | 150
 
-Cadmio 37
+Cadmio | 37
 
-Cromo Hexavalente 280
+Cromo Hexavalente | 280
 
-Mercurio 23
+Mercurio | 23
 
-Níquel 1,600
+Níquel | 1,600
 
-Plata 390
+Plata | 390
 
-Plomo 400
+Plomo | 400
 
-Selenio 390
+Selenio | 390
 
-Talio 5.2
+Talio | 5.2
 
-Vanadio 78
+Vanadio | 78
 
 II. Para agua en miligramos en litros, que se presenten por cada metro cúbico, con base en lo siguiente:
 
-Las muestras para determinar la cantidad de miligramos por litro por cada metro cubico de agua, se obtendrán conforme a la Norma Oficial Mexicana NOM-001-SEMARNAT-2021, "Que establece los límites permisibles de contaminantes en las descargas de aguas residuales en cuerpos receptores propiedad de la Nación", publicada el 11 de marzo de 2022.
+Las muestras para determinar la cantidad de miligramos por litro por cada metro cubico de agua, se obtendrán conforme a la Norma Oficial Mexicana NOM-001-SEMARNAT-2021, «Que establece los límites permisibles de contaminantes en las descargas de aguas residuales en cuerpos receptores propiedad de la Nación», publicada el 11 de marzo de 2022.
 
 a) Contaminantes en aguas residuales básicos en ríos, arroyos, canales y drenes:
 
-Contaminante Parámetros (\*)
+Contaminante | Parámetros (\*) (miligramos por litro, excepto cuando se especifique) por metro cúbico
 
-(miligramos por litro, excepto cuando se especifique) por metro cúbico
+Grasas y aceites | 15
 
-Grasas y aceites 15
+Sólidos suspendidos totales | 60
 
-Sólidos suspendidos totales 60
+Demanda química de oxígeno | 150
 
-Demanda química de oxígeno 150
+Carbono orgánico total\* | 38
 
-Carbono orgánico total\* 38
+Nitrógeno total | 25
 
-Nitrógeno total 25
+Fósforo total | 15
 
-Fósforo total 15
+Escherichia coli, (NMP/100 ml) | 250
 
-Escherichia coli, (NMP/100 ml) 250
+Enterococos fecales\* (NMP/100 ml) | 250
 
-Enterococos fecales\* (NMP/100 ml) 250
-
-\* Si cloruros es menor a 1000 mg/L se analiza y reporta DQO.
-
-\* Si cloruros es mayor o igual a 1000 mg/L se analiza y reporta COT.
-
-\* Si la conductividad eléctrica menor a 3500 u S/cm se analiza y reporta E. coli.
-
-\* Si la conductividad eléctrica es mayor o igual a 3500 u S/cm se analiza y reporta Enterococos fecales.
-
-DDO: Demanda Química de Oxígeno.
-
-COT: Carbono Orgánico Total.
+Si cloruros es menor a 1000 mg/L se analiza y reporta DQO. \* Si cloruros es mayor o igual a 1000 mg/L se analiza y reporta COT. \* Si la conductividad eléctrica menor a 3500 µS/cm se analiza y reporta E. coli. \* Si la conductividad eléctrica es mayor o igual a 3500 µS/cm se analiza y reporta Enterococos fecales. DD0: Demanda Química de Oxígeno. COT: Carbono Orgánico Total.
 
 b) Contaminantes en aguas residuales a embalses, lagos y lagunas:
 
-Contaminante Parámetros (\*)
+Contaminante | Parámetros (\*) (miligramos por litro, excepto cuando se especifique) por metro cúbico
 
-(miligramos por litro, excepto cuando se especifique) por metro cúbico
+Grasas y aceites | 15
 
-Grasas y aceites 15
+Sólidos suspendidos totales | 20
 
-Sólidos suspendidos totales 20
+Demanda química de oxígeno | 100
 
-Demanda química de oxígeno 100
+Carbono orgánico total\* | 25
 
-Carbono orgánico total\* 25
+Nitrógeno total | 15
 
-Nitrógeno total 15
+Fósforo total | 5
 
-Fósforo total 5
+Escherichia coli, (NMP/100 ml) | 250
 
-Escherichia coli, (NMP/100 ml) 250
+Enterococos fecales\* (NMP/100 ml) | 250
 
-Enterococos fecales\* (NMP/100 ml) 250
-
-\* Si cloruros es menor a 1000 mg/L se analiza y reporta DQO.
-
-\* Si cloruros es mayor o igual a 1000 mg/L se analiza y reporta COT.
-
-\* Si la conductividad eléctrica menor a 3500 u S/cm se analiza y reporta E. coli.
-
-\* Si la conductividad eléctrica es mayor o igual a 3500 u S/cm se analiza y reporta Enterococos fecales.
-
-DDO: Demanda Química de Oxígeno.
-
-COT: Carbono Orgánico Total.
+Si cloruros es menor a 1000 mg/L se analiza y reporta DQO. \* Si cloruros es mayor o igual a 1000 mg/L se analiza y reporta COT. \* Si la conductividad eléctrica menor a 3500 µS/cm se analiza y reporta E. coli. \* Si la conductividad eléctrica es mayor o igual a 3500 µS/cm se analiza y reporta Enterococos fecales. DD0: Demanda Química de Oxígeno. COT: Carbono Orgánico Total.
 
 c) Contaminantes en aguas residuales en ríos, arroyos, canales, drenes, ocasionado por metales pesados y cianuro:
 
-Contaminante Cantidad de miligramos por litro, por metro cúbico
+Contaminante | Cantidad de miligramos por litro, por metro cúbico
 
-Arsénico 0,2
+Arsénico | 0,2
 
-Cadmio 0,2
+Cadmio | 0,2
 
-Cianuro 1
+Cianuro | 1
 
-Cobre 4
+Cobre | 4
 
-Cromo 1
+Cromo | 1
 
-Mercurio 0,01
+Mercurio | 0,01
 
-Níquel 2
+Níquel | 2
 
-Plomo 0,2
+Plomo | 0,2
 
-Zinc 10
+Zinc | 10
 
 d) Contaminantes en aguas residuales en embalses, lagos y lagunas, ocasionado por metales pesados y cianuro:
 
-Contaminante Cantidad de miligramos por litro, por metro cúbico
+Contaminante | Cantidad de miligramos por litro, por metro cúbico
 
-Arsénico 0,1
+Arsénico | 0,1
 
-Cadmio 0,1
+Cadmio | 0,1
 
-Cianuro 1
+Cianuro | 1
 
-Cobre 4
+Cobre | 4
 
-Cromo 0,5
+Cromo | 0,5
 
-Mercurio 0,005
+Mercurio | 0,005
 
-Níquel 2
+Níquel | 2
 
-Plomo 0,2
+Plomo | 0,2
 
-Zinc 10
+Zinc | 10
 
 Para efectos de esta Sección, se entenderá que los valores presentados en este artículo representan una unidad de contaminantes en metros cuadrados de terreno o metros cúbicos de agua afectados según corresponda.
 
 ###### Artículo 78-M.
-
-*ADICIONADO, P.O. 30 DE NOVIEMBRE DE 2022*
 
 Causación y cuotas del impuesto
 
@@ -1984,13 +1941,11 @@ II. Agua: Contaminantes en aguas residuales básicos y en aguas residuales, ocas
 
 Si el suelo, subsuelo o agua fueron contaminados con dos o más sustancias de las mencionadas en este artículo la cuota se pagará por cada contaminante.
 
-###### Artículo 78-N.
-
-*ADICIONADO, P.O. 30 DE NOVIEMBRE DE 2022*
-
 Presentación de declaraciones y pago
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2025*
+###### Artículo 78-N.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
 Los contribuyentes a que se refiere la presente Sección efectuarán pagos provisionales mensuales a cuenta del ejercicio correspondiente mediante la presentación de declaración, a más tardar el día veintidós del mes inmediato posterior a aquél al que corresponda el pago, mediante las formas y medios que para el efecto autorice y dé a conocer el SATEG, a través de disposiciones de carácter general y efectuará su pago provisional en los medios y puntos autorizados por la Secretaría de Finanzas.
 
@@ -2010,8 +1965,6 @@ Para efectos del momento de causación y pago de este impuesto, las autoridades 
 
 ###### Artículo 78-P.
 
-*ADICIONADO, P.O. 30 DE NOVIEMBRE DE 2022*
-
 Obligaciones de los contribuyentes
 
 Los contribuyentes sujetos al pago de este impuesto tendrán las siguientes obligaciones:
@@ -2030,11 +1983,15 @@ IV. Presentar declaraciones provisionales mensuales y declaración anual; y
 
 V. Poner a disposición de las autoridades, para los efectos del ejercicio de sus facultades de fiscalización, la información, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto.
 
-##### Sección IV · Impuesto para Remediación Ambiental por el Depósito de Residuos
+*TITULO REFORMADO EN SU DENOMINACIÓN, P.O. 31 DE MAYO DE 2023*
+
+##### Sección IV · Impuesto para Remediación Ambiental por
+
+el Depósito de Residuos
 
 ###### Artículo 78-Q.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2023*
+*REFORMADO, P.O. 31 DE MAYO DEL 2023*
 
 Objeto del impuesto
 
@@ -2042,53 +1999,51 @@ El objeto de este impuesto es el depósito de residuos de manejo especial en sit
 
 ###### Artículo 78-R.
 
-*ADICIONADO, P.O. 30 DE NOVIEMBRE DE 2022*
-
 Consideraciones conceptuales para la aplicación del impuesto
 
 Para efectos de este impuesto se considera lo siguiente:
 
-*REFORMADA, P.O. 31 DE MAYO DE 2023*
+(REFOMADA, P.O. 31 DE MAYO DE 2023)
 
 I. Gran generador: Persona física o moral que genere una cantidad igual o superior a 10 toneladas de residuos al año o su equivalente en otra unidad de medida;
 
-*REFORMADA, P.O. 31 DE MAYO DE 2023*
+(REFOMADA, P.O. 31 DE MAYO DE 2023)
 
 II. Informe anual: Reporte integrado con el concentrado de las bitácoras, en el cual se manifieste los volúmenes de generación o las formas de manejo de los residuos de manejo especial;
 
-*REFORMADA, P.O. 31 DE MAYO DE 2023*
+(REFOMADA, P.O. 31 DE MAYO DE 2023)
 
 III. Manifiesto de entrega, transporte y recepción de residuos de manejo especial: Documento oficial, por el que el generador mantiene un estricto control sobre el transporte y destino de sus residuos dentro del territorio nacional;
 
-*REFORMADA, P.O. 31 DE MAYO DE 2023*
+(REFOMADA, P.O. 31 DE MAYO DE 2023)
 
 IV. Residuos de manejo especial: Aquellos generados en procesos productivos, actividades comerciales o de servicios, que no reúnen las características para ser considerados como peligrosos, así como residuos sólidos urbanos, salvo cuando estos últimos, sean producidos por grandes generadores;
 
-*REFORMADA, P.O. 31 DE MAYO DE 2023*
+(REFOMADA, P.O. 31 DE MAYO DE 2023)
 
 V. Sitio de disposición final: Lugar donde se depositan los residuos sólidos urbanos y de manejo especial en forma definitiva, situados en el estado.
 
-VI. (DEROGADA, P.O. 31 DE MAYO DE 2023)
+VI. DEROGADA, P.O. 31 DE MAYO DE 2023.
 
-VII. (DEROGADA, P.O. 31 DE MAYO DE 2023)
+VII. DEROGADA, P.O. 31 DE MAYO DE 2023.
 
-VIII. (DEROGADA, P.O. 31 DE MAYO DE 2023)
+VIII. DEROGADA, P.O. 31 DE MAYO DE 2023.
 
-IX. (DEROGADA, P.O. 31 DE MAYO DE 2023)
+IX. DEROGADA, P.O. 31 DE MAYO DE 2023.
 
-X. (DEROGADA, P.O. 31 DE MAYO DE 2023)
+X. DEROGADA, P.O. 31 DE MAYO DE 2023.
 
-XI. (DEROGADA, P.O. 31 DE MAYO DE 2023)
+XI. DEROGADA, P.O. 31 DE MAYO DE 2023.
 
 ###### Artículo 78-S.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2023*
+*ARTÍCULO REFORMADO, P.O. 31 DE MAYO DEL 2023*
 
 Sujetos obligados
 
 Son sujetos de este impuesto los grandes generadores, que cuenten o no con domicilio fiscal en el estado, que generen residuos de manejo especial y que por sí mismas o a través de un tercero, depositen en sitios de disposición final.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
+*PÁRRAFO REFORMADO, P.O. 31 DE DICIEMBRE DEL 2025*
 
 También quedan comprendidos como sujetos de este impuesto, de manera enunciativa más no limitativa, la Federación, el Estado y los municipios; los organismos descentralizados federales, estatales y municipales; las empresas de participación estatal mayoritaria de carácter federal y estatal; las empresas públicas del Estado y sus empresas subsidiarias; las empresas de participación municipal mayoritaria, las comisiones, patronatos, comités, los fideicomisos constituidos por dependencias y entidades de la administración pública federal, estatal y municipal, así como las personas de derecho público con autonomía derivada de la Constitución Federal o del Estado.
 
@@ -2104,27 +2059,23 @@ Es base gravable para este impuesto la cantidad en toneladas de residuos de mane
 
 Cuando los sujetos obligados cuenten con más de un establecimiento, sucursal, local y en general cualquier lugar que se utilice para el desempeño de sus actividades en el estado de Guanajuato, deberán acumular las toneladas de residuos de manejo especial que cada uno de éstos depositen en sitios de disposición final para la determinación de la base.
 
-###### Artículo 78-U.
+*EPIGRAFE REFORMADO, P.O. 31 DE DICIEMBRE DEL 2025*
 
-*REFORMADO SU EPÍGRAFE [N. DE E. REPUBLICADO], P.O. 31 DE DICIEMBRE DE 2025*
+###### Artículo 78-U.
 
 Causación del impuesto
 
-*REFORMADO, P.O. 31 DE MAYO DE 2023*
-
 Este impuesto se causará al momento de que se depositen los residuos de manejo especial en sitios de disposición final ubicados en el estado, con independencia del lugar de su generación.
-
-###### Artículo 78-V.
-
-*REFORMADO, P.O. 31 DE MAYO DE 2023*
 
 Determinación y pago del impuesto
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2025*
+*PÁRRAFO PRIMERO REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
+
+###### Artículo 78-V.
 
 Los contribuyentes a que se refiere la presente Sección efectuarán pagos provisionales mensuales a cuenta del impuesto del ejercicio, a más tardar el día veintidós del mes siguiente al que corresponda el pago, mediante las formas y medios que para el efecto autorice y dé a conocer el SATEG, a través de disposiciones de carácter general y efectuará su pago provisional en los medios y puntos autorizados por la Secretaría de Finanzas.
 
-La determinación se realizará aplicando a la base señalada en el artículo 78-T la cuota de 100 pesos
+La determinación se realizará aplicando a la base señalada en el artículo 78 -T la cuota de 100 pesos.
 
 El pago provisional se determinará considerando las toneladas depositadas en sitios de disposición final correspondientes al mes que se declara, de conformidad con los manifiestos de entrega, transporte y recepción de residuos de manejo especial, con independencia de que se depositen en uno o más sitios de disposición final.
 
@@ -2138,11 +2089,9 @@ Con el objetivo de corroborar la información de las declaraciones en la determi
 
 ###### Artículo 78-W.
 
-(DEROGADO, P.O. 31 DE MAYO DE 2023)
+ARTÍCULO DEROGADO, P.O. 31 DE MAYO DEL 2023.
 
 ###### Artículo 78-X.
-
-*ADICIONADO, P.O. 30 DE NOVIEMBRE DE 2022*
 
 Obligaciones de los contribuyentes
 
@@ -2152,25 +2101,29 @@ I. Inscribirse en el Registro Estatal de Contribuyentes, dentro de los diez día
 
 El aviso a que se refiere esta fracción deberá ser presentado por cada local, establecimiento, agencia o sucursal que se ubique dentro del territorio del Estado;
 
-II. (DEROGADA, P.O. 31 DE MAYO DE 2023)
+II. DEROGADA, P.O. 31 DE MAYO DE 2023.
 
-III. (DEROGADA, P.O. 31 DE MAYO DE 2023)
+III. DEROGADA, P.O. 31 DE MAYO DE 2023.
 
-IV. (DEROGADA, P.O. 31 DE MAYO DE 2023)
+IV. DEROGADA, P.O. 31 DE MAYO DE 2023.
 
 *REFORMADA, P.O. 31 DE MAYO DE 2023*
 
 V. Presentar declaraciones mensuales y anual;
 
-VI. (DEROGADA, P.O. 31 DE MAYO DE 2023)
+VI. DEROGADA, P.O. 31 DE MAYO DE 2023;
 
 VII. Poner a disposición de las autoridades, para los efectos del ejercicio de sus facultades de fiscalización, la información, registros y comprobantes que le sean solicitados, en relación con la determinación y pago de este impuesto.
 
-##### Sección V · Estímulos y Destino de los Impuestos Ecológicos de Remediación Ambiental
+##### Sección V · Estímulos y Destino de los
+
+Impuestos Ecológicos de Remediación Ambiental
 
 ###### Artículo 78-Y.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2023*
+*REFORMADO, P.O. 31 DE MAYO DEL 2023*
+
+Estímulos de los impuestos ecológicos
 
 Para efectos de lo establecido en la Sección III de este Capítulo, cuando exista una disminución de los contaminantes objeto de los impuestos y esta sea equivalente a un 20 por ciento o más entre un año fiscal y otro, se efectuará una reducción en un 20 por ciento del impuesto que le corresponda pagar en el ejercicio inmediato siguiente en el que se observe la disminución.
 
@@ -2178,53 +2131,49 @@ El SATEG emitirá las bases para acceder al esquema de reducción establecido en
 
 Para efectos de lo establecido en la Sección II de este Capítulo, los contribuyentes podrán ser sujetos de alguno de los estímulos siguientes, según corresponda:
 
-*REFORMADA, P.O. 27 DE DICIEMBRE DE 2024*
+*REFORMADA, P.O. 27 DE DICIEMBRE DEL 2024*
 
 I. Los sujetos obligados del impuesto contenido en la Sección II del presente Capítulo, no pagarán el impuesto por las primeras 35 toneladas de emisiones de bióxido de carbono equivalente generadas en un ejercicio.
 
 Cuando se superen las 35 toneladas previamente aludidas, el impuesto se pagará por cada tonelada excedente.
 
-II. (DEROGADA, P.O. 27 DE DICIEMBRE DE 2024)
+II. DEROGADA, P.O. 27 DE DICIEMBRE DEL 2024.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 27 DE DICIEMBRE DE 2024*
+*REFORMADA, P.O. 27 DE DICIEMBRE DEL 2024*
 
 III. Los contribuyentes participantes del Sistema de Comercio de Emisiones podrán acceder a un 25 por ciento de reducción de la cuota prevista en el artículo 78-F de la presente Ley por cada tonelada emitida de bióxido de carbono equivalente, en los términos de lo previsto en el artículo 78-G.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 27 DE DICIEMBRE DE 2024*
-
 Para acceder al esquema de reducción establecido en la presente fracción, el SATEG emitirá disposiciones de carácter general.
 
-a) (DEROGADO, P.O. 27 DE DICIEMBRE DE 2024)
+a) DEROGADO, P.O. 27 DE DICIEMBRE DEL 2024.
 
-b) (DEROGADO, P.O. 27 DE DICIEMBRE DE 2024)
+b) DEROGADO, P.O. 27 DE DICIEMBRE DEL 2024.
 
 Los sujetos obligados del impuesto establecido en la Sección IV de este Capítulo, podrán acceder a un máximo de reducción de la base del impuesto del 25 por ciento.
 
-Para acceder al esquema de reducción establecido en el párrafo que antecede, el SATEG emitirá disposiciones de carácter general.
+Para acceder al esquema de reducción establecido en el párrafo que antecede, el SATEG emitirá disposiciones de carácter general
 
 ###### Artículo 78-Z.
-
-*ADICIONADO, P.O. 30 DE NOVIEMBRE DE 2022*
 
 Destino de los recursos
 
 Los ingresos que se obtengan de la recaudación de los impuestos establecidos en este Capítulo se destinarán prioritariamente, a las áreas de mayor afectación ambiental y de rezago económico e incluirán las de coinversión con el Gobierno Federal o algún otro mecanismo financiero que permita potenciar estos recursos, en los rubros siguientes:
 
-*REFORMADA, P.O. 27 DE DICIEMBRE DE 2024*
+*REFORMADA, P.O. 27 DE DICIEMBRE DEL 2024*
 
 I. Programas y proyectos ambientales;
 
-*REFORMADA, P.O. 27 DE DICIEMBRE DE 2024*
+*REFORMADA, P.O. 27 DE DICIEMBRE DEL 2024*
 
 II. Obras, infraestructura y proyectos de inversión para el mejoramiento, restauración o remediación del equilibrio ecológico y protección al ambiente;
 
 III. Acciones estatales de inspección y vigilancia de fuentes fijas de contaminantes y de cumplimiento de las disposiciones ambientales aplicables;
 
-*REFORMADA, P.O. 27 DE DICIEMBRE DE 2024*
+*REFORMADA, P.O. 27 DE DICIEMBRE DEL 2024*
 
 IV. Atención a desastres naturales, sequías, acciones relacionadas con la adaptación y mitigación ante el cambio climático, así como de contingencias ambientales;
 
-*REFORMADA, P.O. 27 DE DICIEMBRE DE 2024*
+*REFORMADA, P.O. 27 DE DICIEMBRE DEL 2024*
 
 V. Generación y ejecución de proyectos para desarrollo sustentable y sostenible;
 
@@ -2232,7 +2181,7 @@ VI. Vivienda, para reubicación de los habitantes de zonas de riesgo; y
 
 VII. A las materias a que hace referencia la fracción II del artículo 8 de la Ley General de Cambio Climático.
 
-### Título Tercero · Derechos
+### TÍTULO TERCERO · DERECHOS
 
 #### Capítulo Primero · Reglas Generales
 
@@ -2256,13 +2205,13 @@ Prestación del servicio público
 
 La dependencia o servidor público que preste el servicio por el cual se paguen los derechos, procederá a la realización del mismo, cuando el interesado presente el comprobante de pago que al efecto se expida en términos de lo dispuesto en el artículo anterior.
 
+Servicios en materia de alcoholes
+
 ###### Artículo 82.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2021*
+*Artículo Reformado P.O. 31-12-2021*
 
-Servicios en materia de bebidas alcohólicas
-
-Para realizar los trámites y prestar los servicios previstos en la Ley de Bebidas Alcohólicas para el Estado de Guanajuato y sus Municipios, y en los demás casos que así lo dispongan los ordenamientos jurídicos, los interesados deberán acreditar que se encuentran al corriente de sus obligaciones fiscales estatales.
+Para realizar los trámites y prestar los servicios previstos en la Ley de Bebidas Alcohólicas para el Estado de Guanajuato y sus Municipios, y en los demás casos que así lo dispongan los ordenamientos jurídicos, los interesados deberán acreditar que se encuentran al corriente de sus obligaciones fiscales estatales
 
 ###### Artículo 83.
 
@@ -2278,7 +2227,7 @@ Derechos por registro y refrendo en materia vehicular
 
 Toda persona al adquirir un vehículo, deberá registrarlo a su nombre, presentando el aviso de alta mediante las formas y medios que para el efecto autorice y dé a conocer el SATEG, a través de disposiciones de carácter general, previo pago de los derechos e impuestos respectivos, dentro de los diez días hábiles siguientes a la fecha de la adquisición.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
+*PÁRRAFO REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
 Los documentos que acrediten el registro e identificación del vehículo deberán ser refrendados anualmente, dentro de los tres primeros meses de cada año, realizando el pago respectivo en los medios y puntos de pago que para tal efecto autorice la Secretaría de Finanzas.
 
@@ -2298,7 +2247,7 @@ III. Aquellos respecto de los cuales no se exhiba la documentación que acredite
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-IV. Cuando los propietarios o legítimos poseedores tengan adeudos con el fisco del estado de vehículos inscritos en el padrón vehicular estatal, hasta que estos se hayan cubierto;
+IV. Cuando los propietarios o legítimos poseedores tengan adeudos con el fisco del estado de vehículos inscritos en el padrón vehicular estatal, hasta que estos se hayan cubierto.
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2025*
 
@@ -2306,33 +2255,33 @@ V. Cuando los propietarios o legítimos poseedores cuenten con reporte de robo v
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2025*
 
-VI. Cuando los propietarios o legítimos poseedores de vehículos se encuentren omisos en el cumplimiento de trámites administrativos o en la presentación de los avisos relacionados con el Padrón vehicular estatal, Padrón de control estatal de motocicletas o el Padrón de Comerciantes en el ramo de vehículos tipo motocicletas, según corresponda.
-
-###### Artículo 86.
+VI. Cuando los propietarios o legítimos poseedores de vehículos se encuentren omisos en el cumplimiento de trámites administrativos o en la presentación de los avisos relacionados con el Padrón vehicular estatal, Padrón de control estatal de motocicletas o el Padrón de Comerciantes en el ramo de vehículos tipo motocicletas, según corresponda
 
 Avisos en materia vehicular
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2025*
+*PÁRRAFO PRIMERO REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
-Los propietarios o legítimos poseedores de vehículos de motor están obligados a presentar los avisos de modificación o baja en el registro estatal vehicular, por los supuestos establecidos en los artículos 86-A y 86-B de esta Ley.
+###### Artículo 86.
 
-I. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2025)
+Los propietarios o legítimos poseedores de vehículos de motor están obligados a presentar los avisos de modificación o baja en el registro estatal vehicular, por los supuestos establecidos en los artículos 86-A y 86-B de esta Ley:
 
-II. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2025)
+I. DEROGADA, P.O. 31 DE DICIEMBRE DE 2025;
 
-III. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2025)
+II. DEROGADA, P.O. 31 DE DICIEMBRE DE 2025;
 
-IV. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2025)
+III. DEROGADA, P.O. 31 DE DICIEMBRE DE 2025;
 
-V. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2025)
+IV. DEROGADA, P.O. 31 DE DICIEMBRE DE 2025;
 
-VI. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2025)
+V. DEROGADA, P.O. 31 DE DICIEMBRE DE 2025;
 
-VII. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2025)
+VI. DEROGADA, P.O. 31 DE DICIEMBRE DE 2025;
 
-VIII. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2025)
+VII. DEROGADA, P.O. 31 DE DICIEMBRE DE 2025;
 
-IX. (DEROGADA, P.O. 31 DE DICIEMBRE DE 2025)
+VIII. DEROGADA, P.O. 31 DE DICIEMBRE DE 2025;
+
+IX. DEROGADA, P.O. 31 DE DICIEMBRE DE 2025.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2025*
 
@@ -2388,15 +2337,15 @@ El SATEG para efectos de mantener actualizado el padrón vehicular podrá, de of
 
 I. Cuando las entidades federativas informen de manera oficial que han causado alta en sus padrones respectivos. Asimismo, de aquéllos que derivado de la consulta en el Registro Público Vehicular de la unidad administrativa federal competente, se obtenga como resultado la existencia de un registro posterior en otra Entidad Federativa;
 
-*REFORMADA, P.O. 26 DE DICIEMBRE DE 2023*
+*Fracción reformada P.O. 26 Diciembre 2023*
 
 II. Los que cuenten con adeudos por concepto del pago de refrendo anual de placas metálicas y tarjeta de circulación por diez ejercicios fiscales o más y que el año modelo del vehículo sea de veinte años o más;
 
-*REFORMADA, P.O. 30 DE DICIEMBRE DE 2022*
+*Fracción reformada P.O. 30 Diciembre 2022*
 
 III. Las placas demostración o traslado que hayan sido expedidas conforme a las abrogadas Ley de Tránsito y Transporte del Estado de Guanajuato y el Reglamento de Tránsito de la Ley de Tránsito y Transporte del Estado de Guanajuato y que las personas a las que les fueron otorgadas, hayan presentado el aviso correspondiente ante el Registro Federal de Contribuyentes para cesar la actividad comercial de compraventa de vehículos; y
 
-*ADICIONADA, P.O. 30 DE DICIEMBRE DE 2022*
+*Fracción reformada P.O. 30 Diciembre 2022*
 
 IV. Cuando con posterioridad a su registro primigenio, se detecten o se desprenda la utilización de documentos apócrifos o alterados.
 
@@ -2424,9 +2373,9 @@ Los propietarios o legítimos poseedores de vehículos y titulares de registros 
 
 Los créditos fiscales se causarán hasta el momento en que la autoridad declare la baja y subsistirán hasta en tanto sean cubiertos. En el caso de que éstos no se cubran, la autoridad fiscal atenderá el procedimiento respectivo para el cobro de créditos fiscales contemplado en el Código.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2022*
+*Párrafo reformado P.O. 30 Diciembre 2022*
 
-La declaración de la baja por parte del SATEG, no libera del cumplimiento de lo establecido en la fracción IV del artículo 85 y del párrafo tercero del artículo 86 de la presente Ley.
+La declaración de la baja por parte del SATEG, no libera del cumplimiento de lo establecido en la fracción IV del artículo 85 de la presente Ley.
 
 #### Capítulo Tercero · Derechos por Uso de Carreteras y Puentes Estatales de Cuota
 
@@ -2452,7 +2401,7 @@ Exención por los derechos por el uso de carreteras y puentes estatales de cuota
 
 No se pagarán los derechos por el uso de carreteras y puentes estatales de cuota, por los vehículos militares, policiales, de bomberos, ambulancias y auxilio turístico, siempre que por sus características y emblemas se identifiquen como vehículos para tales efectos.
 
-### Título Cuarto · Contribuciones de Mejoras
+### TÍTULO CUARTO · CONTRIBUCIONES DE MEJORAS
 
 #### Capítulo Único · Contribuciones de Mejoras por Obras Públicas
 
@@ -2616,7 +2565,7 @@ Realización de obras por el ejecutivo del estado y municipios
 
 Las obras públicas pueden ser realizadas a iniciativa del Ejecutivo del Estado, de los ayuntamientos, o de vecinos que tengan interés en su realización.
 
-### Título Quinto · Productos
+### TÍTULO QUINTO · PRODUCTOS
 
 #### Capítulo Único · Productos
 
@@ -2682,7 +2631,7 @@ II. La venta de esquilmos y desechos del Estado; y
 
 III. Cualquier otro acto productivo del Estado de acuerdo con las disposiciones o contratos que se celebren.
 
-### Título Sexto · Aprovechamientos
+### TÍTULO SEXTO · APROVECHAMIENTOS
 
 #### Capítulo Único · Aprovechamientos
 
@@ -2720,7 +2669,7 @@ Causación de recargos y gastos de ejecución
 
 Los recargos y los gastos de ejecución de contribuciones o aprovechamientos se causarán conforme a las tasas que se establezcan anualmente en la Ley de Ingresos.
 
-### Título Séptimo · Recursos Federales
+### TÍTULO SÉPTIMO · RECURSOS FEDERALES
 
 #### Capítulo Único · Recursos Federales
 

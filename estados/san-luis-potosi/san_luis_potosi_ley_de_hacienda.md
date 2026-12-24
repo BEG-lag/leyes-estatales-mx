@@ -10,8 +10,24 @@ articles: 168
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=13181&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-23'
+pending_reforms:
+- published: '2026-12-23'
+  gazette: Periódico Oficial del Estado de San Luis Potosí
+  decree: 0708
+  in_force: '2027-01-01'
+  articles:
+  - 36 Septies
+  - 36 Octies
+  - '37'
+  - '38'
+  - '63'
+  - 63 Bis
+  - '67'
+  - '68'
+  - 70 Ter
+  - 121 Bis
 ---
 
 # Ley de Hacienda para el Estado de San Luis Potosí

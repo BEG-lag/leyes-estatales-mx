@@ -7,18 +7,18 @@ jurisdiction: Yucatán
 published: '2015-12-18'
 last_reform: '2020-06-24'
 articles: 175
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=110806&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/f2d65b_LEY%20DE%20HACIENDA%20MUNICIPAL%20DEL%20ESTADO%20DE%20YUCAT%C3%81N%20(%C3%BAltima%20reforma%2024-JUNIO-2020).docx
+publisher: H. Congreso del Estado de Yucatán
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley de Hacienda Municipal del Estado de Yucatán
 
 ### Título primero · Disposiciones generales
 
-#### Capítulo único · Capítulo único
+#### Capítulo único
 
 ###### Artículo 1.
 
@@ -456,7 +456,7 @@ c) Valor comercial.
 
 Los avalúos que se practiquen para efecto del pago del impuesto sobre adquisición de bienes inmuebles tendrán una vigencia de seis meses, contados a partir de la fecha de su expedición.
 
-Los encargados de realizar avalúos conforme este artículo deberán cumplir con los requisitos adicionales que señale la autoridad fiscal estatal o municipal y observar, en la elaboración de sus dictámenes de avalúo, los procedimientos y lineamientos técnicos que, en su caso, se emitan. En caso contrario se harán acreedoras (sic) a la suspensión o cancelación de la autorización o registro, según corresponda, y a las sanciones pecuniarias a que haya lugar, sin perjuicio de la responsabilidad penal en que pudieran incurrir en caso de la comisión de algún delito fiscal.
+Los encargados de realizar avalúos conforme este artículo deberán cumplir con los requisitos adicionales que señale la autoridad fiscal estatal o municipal y observar, en la elaboración de sus dictámenes de avalúo, los procedimientos y lineamientos técnicos que, en su caso, se emitan. En caso contrario se harán acreedoras a la suspensión o cancelación de la autorización o registro, según corresponda, y a las sanciones pecuniarias a que haya lugar, sin perjuicio de la responsabilidad penal en que pudieran incurrir en caso de la comisión de algún delito fiscal.
 
 ###### Artículo 40.
 
@@ -588,23 +588,25 @@ Objeto
 
 El objeto de los derechos a que se refiere este capítulo lo constituyen las licencias y permisos que los municipios otorguen por los siguientes supuestos:
 
-*REFORMADA [N. DE E. REPUBLICADA], D.O. 24 DE JUNIO DE 2020*
-
 I. Las licencias, permisos o autorizaciones para el funcionamiento de establecimientos o locales cuyos giros sean la enajenación de bebidas alcohólicas o la prestación de servicios que incluyan el expendio de dichas bebidas, siempre que se efectúen total o parcialmente con el público en general.
 
-*REFORMADA [N. DE E. REPUBLICADA], D.O. 24 DE JUNIO DE 2020*
+*Fracción reformada DO 24-06-2020*
 
 II. Las licencias para instalación de anuncios de toda índole, conforme a la reglamentación municipal correspondiente.
 
-*REFORMADA [N. DE E. REPUBLICADA], D.O. 24 DE JUNIO DE 2020*
+*Fracción reformada DO 24-06-2020*
 
 III. Los permisos de construcción, reconstrucción, ampliación o demolición de inmuebles; de fraccionamientos; de construcción de pozos o albercas; de ruptura de banquetas, empedrados o pavimento.
 
-*ADICIONADA, D.O. 24 DE JUNIO DE 2020*
+*Fracción reformada DO 24-06-2020*
 
 IV. Las licencias, permisos o autorizaciones para el funcionamiento de establecimientos o locales comerciales o de servicios.
 
+*Fracción adicionada DO 24-06-2020*
+
 V. Cualquier otro tipo de permisos y autorizaciones de tipo eventual que se señalen en las leyes de ingresos de los municipios.
+
+*Fracción recorrida. Antes fracción IV. DO 24-06-2020*
 
 ###### Artículo 54.
 
@@ -618,33 +620,33 @@ Base
 
 La base para el pago de estos derechos será:
 
-*REFORMADA [N. DE E. REPUBLICADA], D.O. 24 DE JUNIO DE 2020*
-
 I. En relación con el funcionamiento de giros relacionados con la venta de bebidas alcohólicas, la base del gravamen será el tipo de autorización, licencia, permiso o revalidación de estos, así como el número de días y horas, tratándose de permisos eventuales o de funcionamiento en horarios extraordinarios. No podrán establecerse tarifas diferenciadas para el cobro de los derechos a los que se refiere esta fracción, salvo que la autoridad municipal así lo justifique y lo haga constar en la ley de ingresos respectiva.
 
-*REFORMADA [N. DE E. REPUBLICADA], D.O. 24 DE JUNIO DE 2020*
+*Fracción reformada DO 24-06-2020*
 
 II. Tratándose de licencias para anuncios, el metro cuadrado de superficie del anuncio.
 
-*REFORMADA [N. DE E. REPUBLICADA], D.O. 24 DE JUNIO DE 2020*
+*Fracción reformada DO 24-06-2020*
 
 III. En permisos de construcción, reconstrucción, ampliación y demolición de inmuebles, la base se determinará en función del metro cuadrado de superficie construida o demolida.
 
-*REFORMADA [N. DE E. REPUBLICADA], D.O. 24 DE JUNIO DE 2020*
+*Fracción reformada DO 24-06-2020*
 
 IV. Para la construcción de pozos y albercas, será base el metro cúbico de capacidad.
 
-*REFORMADA [N. DE E. REPUBLICADA], D.O. 24 DE JUNIO DE 2020*
+*Fracción reformada DO 24-06-2020*
 
 V. Por la construcción y demolición de bardas y obras lineales, será base el metro lineal de construcción.
 
-*REFORMADA [N. DE E. REPUBLICADA], D.O. 24 DE JUNIO DE 2020*
+*Fracción reformada DO 24-06-2020*
 
 VI. Los permisos para fraccionamientos serán en función de los metros cuadrados de superficie vendible.
 
-*ADICIONADA, D.O. 24 DE JUNIO DE 2020*
+*Fracción reformada DO 24-06-2020*
 
 VII. En relación con el funcionamiento de establecimientos o locales comerciales o de servicios, el tipo de autorización, licencia, permiso o revalidación de estos, así como el número de días y horas, tratándose de permisos eventuales o de funcionamiento en horarios extraordinarios.
+
+*Fracción adicionada DO 24-06-2020*
 
 ###### Artículo 56.
 
@@ -992,13 +994,15 @@ La tarifa aplicable a cada uno de los servicios de cementerios, será la que se 
 
 #### Capítulo XII · Derechos por servicios de la Unidad de Transparencia
 
-###### Artículo 104.
+*Denominación reformada DO 24-06-2020*
 
-*REFORMADO, D.O. 24 DE JUNIO DE 2020*
+###### Artículo 104.
 
 Objeto
 
 Es objeto del derecho por los servicios que presta la Unidad de Transparencia: la entrega de información a través de copias simples, copias certificadas, discos magnéticos, discos compactos y discos en formato DVD.
+
+*Artículo reformado DO 24-06-2020*
 
 ###### Artículo 105.
 
@@ -1008,11 +1012,11 @@ Son sujetos del derecho a que se refiere este capítulo, las personas que solici
 
 ###### Artículo 106.
 
-*REFORMADO, D.O. 24 DE JUNIO DE 2020*
-
 Base
 
 La base para el cálculo del derecho a que se refiere este capítulo, lo constituye la cantidad total del costo que la Unidad de Transparencia erogó para cumplir con la solicitud de información realizada por las personas físicas o morales.
+
+*Artículo reformado DO 24-06-2020*
 
 ###### Artículo 107.
 
@@ -1022,11 +1026,11 @@ La cuota a pagar por los derechos a que se refiere este capítulo, será determi
 
 ###### Artículo 108.
 
-*REFORMADO, D.O. 24 DE JUNIO DE 2020*
-
 Época de pago
 
 El pago de los derechos causados por el costo de cada uno de los insumos usados para la entrega de la información, se realizará de acuerdo a las leyes correspondientes de la materia.
+
+*Artículo reformado DO 24-06-2020*
 
 #### Capítulo XIII · Derechos por servicio de alumbrado público
 
@@ -1074,7 +1078,7 @@ Para efectos del cobro a que se refiere el artículo 111, segundo párrafo, de e
 
 ###### Artículo 115.
 
-Destino de los ingresos que se perciban por el cobro del (sic) derechos
+Destino de los ingresos que se perciban por el cobro del derechos
 
 Los ingresos que se perciban por el derecho a que se refiere este capítulo se destinarán al pago, mantenimiento y mejoramiento del servicio de alumbrado público que proporcione a los ayuntamientos.
 
@@ -1106,49 +1110,51 @@ Las cuotas para el pago de estos derechos serán fijadas en la ley de ingresos m
 
 #### Capítulo XV · Derechos por Servicios de Protección Civil Municipal
 
-###### Artículo 119 Bis.
+*Capítulo adicionado DO 24-06-2020*
 
-*ADICIONADO, D.O. 24 DE JUNIO DE 2020*
+###### Artículo 119 Bis.
 
 Objeto
 
 El objeto de los derechos establecidos en este capítulo son los servicios prestados por el municipio en materia de Protección Civil.
 
-###### Artículo 119 Ter.
+*Artículo adicionado DO 24-06-2020*
 
-*ADICIONADO, D.O. 24 DE JUNIO DE 2020*
+###### Artículo 119 Ter.
 
 Sujetos obligados al pago
 
 Son sujetos de los derechos establecidos en este capítulo las personas físicas o morales, instituciones públicas o privadas, que soliciten servicios en materia de protección civil.
 
-###### Artículo 119 Quater.
+*Artículo adicionado DO 24-06-2020*
 
-*ADICIONADO, D.O. 24 DE JUNIO DE 2020*
+###### Artículo 119 Quater.
 
 Base
 
 Servirá de base para el cobro de este derecho el tipo de servicio en materia de protección civil, el número de personal que conlleve realizar el servicio, así como el número de horas que se destinen a la prestación del servicio y que al efecto establezca la ley de ingresos del municipio correspondiente.
 
-###### Artículo 119 Quinquies.
+*Artículo adicionado DO 24-06-2020*
 
-*ADICIONADO, D.O. 24 DE JUNIO DE 2020*
+###### Artículo 119 Quinquies.
 
 Tarifa
 
 Los derechos por los servicios en materia de protección civil se causarán conforme a la tarifa que al efecto establezca la ley de ingresos del municipio correspondiente.
 
-###### Artículo 119 Sexies.
+*Artículo adicionado DO 24-06-2020*
 
-*ADICIONADO, D.O. 24 DE JUNIO DE 2020*
+###### Artículo 119 Sexies.
 
 Época y lugar de pago
 
 El pago de los derechos se hará al momento de solicitar el servicio en las oficinas de la tesorería municipal.
 
+*Artículo adicionado DO 24-06-2020*
+
 ### Título cuarto · Contribuciones de mejoras
 
-#### Capítulo único · Capítulo único
+#### Capítulo único
 
 ###### Artículo 120.
 
@@ -1270,7 +1276,7 @@ Conceptos por productos de sus bienes muebles
 
 Los municipios percibirán productos derivados de sus bienes muebles por los siguientes conceptos:
 
-I. Por enajenación de sus bienes muebles siempre y cuando estos resulten innecesarios para la administración municipal, o bien que resulte incosteable su mantenimiento y conservación.
+I. Por enajenación de sus bienes muebles, siempre y cuando estos resulten innecesarios para la administración municipal, o bien que resulte incosteable su mantenimiento y conservación.
 
 II. Por el arrendamiento de sus bienes muebles, cuyo costo será fijado por el tesorero municipal.
 
@@ -1542,33 +1548,25 @@ Serán ingresos extraordinarios aquellos recibidos del estado y la federación p
 
 ## TRANSITORIOS
 
-**Transitorio Primero.**
-
-Entrada en vigor
+Primero. Entrada en vigor
 
 Este decreto entrará en vigor el 1 de enero de 2016, previa publicación en el diario oficial del estado.
 
-**Transitorio Segundo.**
+Segundo. Abrogación
 
-Abrogación
+A partir de la entrada en vigor de esta ley, quedará abroga la Ley General de Hacienda para los Municipios del Estado de Yucatán, promulgada mediante Decreto 301 del Poder Ejecutivo y publicada en el diario oficial del estado, el 30 de diciembre de 2000.
 
-A partir de la entrada en vigor de esta ley, quedará abroga (sic) la Ley General de Hacienda para los Municipios del Estado de Yucatán, promulgada mediante Decreto 301 del Poder Ejecutivo y publicada en el diario oficial del estado, el 30 de diciembre de 2000.
-
-**Transitorio Tercero.**
-
-Vigencia de leyes aprobadas con anterioridad a esta ley
+Tercero. Vigencia de leyes aprobadas con anterioridad a esta ley
 
 Las leyes de hacienda de los municipios que hubieran sido aprobadas con anterioridad a esta ley continuarán vigentes.
 
-**Transitorio Cuarto.**
-
-Derogación tácita
+Cuarto. Derogación tácita
 
 Se derogan todas las disposiciones de igual o menor jerarquía que se opongan al contenido de este decreto.
 
-DADO EN LA SEDE DEL RECINTO DEL PODER LEGISLATIVO EN LA CIUDAD DE MÉRIDA, YUCATÁN, ESTADOS UNIDOS MEXICANOS A LOS OCHO DÍAS DEL MES DE DICIEMBRE DEL AÑO DOS MIL QUINCE.- PRESIDENTE DIPUTADO ANTONIO HOMÁ SERRANO.- SECRETARIA DIPUTADA MARÍA ESTER ALONZO MORALES.- SECRETARIO DIPUTADO RAFAEL GERARDO MONTALVO MATA. RÚBRICA.”
+DADO EN LA SEDE DEL RECINTO DEL PODER LEGISLATIVO EN LA CIUDAD DE MÉRIDA, YUCATÁN, ESTADOS UNIDOS MEXICANOS A LOS OCHO DÍAS DEL MES DE DICIEMBRE DEL AÑO DOS MIL QUINCE.- PRESIDENTE DIPUTADO ANTONIO HOMÁ SERRANO.- SECRETARIA DIPUTADA MARÍA ESTER ALONZO MORALES.- SECRETARIO DIPUTADO RAFAEL GERARDO MONTALVO MATA. RÚBRICA.
 
-Y, por tanto, mando se imprima, publique y circule para su conocimiento y debido cumplimiento.
+Y, por tanto, mando se imprima, publique y circule para su conocimiento y debido cumplimiento. .
 
 Se expide este decreto en la sede del Poder Ejecutivo, en Mérida, a 10 de diciembre de 2015.
 
@@ -1584,14 +1582,46 @@ Roberto Antonio Rodríguez Asaf
 
 Secretario General de Gobierno
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+Decreto 246
 
-D. O. 24 DE JUNIO DE 2020.
+Publicado en el Diario Oficial del Gobierno del Estado de Yucatán
 
-*[N. DE E. TRANSITORIO DEL "DECRETO 246/2020 POR EL QUE SE MODIFICA LA LEY DE HACIENDA MUNICIPAL DEL ESTADO DE YUCATÁN, EN MATERIA DE PROTECCIÓN CIVIL".]*
+el 24 de junio de 2020
 
-**Artículo único.**
+Por el que se reforma la Ley de Hacienda Municipal del Estado de Yucatán, en materia de protección civil
 
-Entrada en vigor
+Artículo Único. Se reforman las fracciones I, II y III, se adiciona una IV, recorriéndose la actual fracción IV para pasar a ser la V del articulo 53; se reforman las fracciones I, II, III, IV, V y VI, y se adiciona la fracción VII al artículo 55; se reforma la denominación del Capítulo XII del Título Tercero para quedar como “Derechos por servicios de la Unidad de Transparencia”; se reforman los artículos 104, 106 y 108; se adiciona un Capitulo XV al Título Tercero denominado "Derechos por Servicios de Protección Civil Municipal" conteniendo los artículos 119 Bis al 119 Sexies, todos de la Ley de Hacienda Municipal del Estado de Yucatán, para quedar como sigue:
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
+**Transitorio**
+
+Artículo Único. Entrada en vigor El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
+
+DADO EN LA SEDE DEL RECINTO DEL PODER LEGISLATIVO EN LA CIUDAD DE MÉRIDA, YUCATÁN, ESTADOS UNIDOS MEXICANOS A LOS DOCE DÍAS DEL MES DE JUNIO DEL AÑO DOS MIL VEINTE.- PRESIDENTA DIPUTADA LIZZETE JANICE ESCOBEDO SALAZAR.- SECRETARIA DIPUTADA KATHIA MARÍA BOLIO PINELO.- SECRETARIA DIPUTADA FÁTIMA DEL ROSARIO PERERA SALAZAR.- RÚBRICAS.”
+
+Y, por tanto, mando se imprima, publique y circule para su conocimiento y debido cumplimiento.
+
+Se expide este decreto en la sede del Poder Ejecutivo, en Mérida, Yucatán, a 22 de junio de 2020.
+
+( RÚBRICA )
+
+Lic. Mauricio Vila Dosal
+
+Gobernador del Estado de Yucatán
+
+( RÚBRICA )
+
+Abog. María Dolores Fritz Sierra
+
+Secretaria general de Gobierno
+
+APENDICE
+
+Listado de los decretos que derogaron, adicionaron o reformaron diversos artículos de la Ley de Hacienda Municipal del Estado de Yucatán.
+
+\| DECRETO No. | FECHA DE PUBLICACIÓN EN EL DIARIO OFICIAL DEL GOBIERNO DEL ESTADO.
+
+Ley General de Hacienda para los Municipios del Estado de Yucatán. (abrogada por el decreto 321 publicado el 18 de diciembre de 2015) | 301 | 30/XII/2000
+
+Ley de Hacienda Municipal del Estado de Yucatán. | 321 | 18/XII/2015
+
+Se reforman las fracciones I, II y III, se adiciona una IV, recorriéndose la actual fracción IV para pasar a ser la V del artículo 53; se reforman las fracciones I, II, III, IV, V y VI, y se adiciona la fracción VII al artículo 55; se reforma la denominación del Capítulo XII del Título Tercero para quedar como “Derechos por servicios de la Unidad de Transparencia”; se reforman los artículos 104, 106 y 108; se adiciona un Capitulo XV al Título Tercero denominado "Derechos por Servicios de Protección Civil Municipal" conteniendo los artículos 119 Bis al 119 Sexies, todos de la Ley de Hacienda Municipal del Estado de Yucatán | 246 | 24/VI/2020

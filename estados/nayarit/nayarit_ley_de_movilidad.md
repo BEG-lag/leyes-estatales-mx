@@ -7,18 +7,25 @@ jurisdiction: Nayarit
 published: '2020-01-07'
 last_reform: '2026-07-20'
 articles: 467
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=139839&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
-audit: coincide
-audit_date: '2026-12-19'
+source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/movilidad_del_estado_de_nayarit_ley_de-1.docx
+publisher: H. Congreso del Estado de Nayarit
+captured: '2026-12-23'
+audit: atrasado
+audit_date: '2026-12-23'
+pending_reforms:
+- published: '2026-12-14'
+  gazette: Periódico Oficial del Estado de Nayarit
+  in_force: '2026-12-15'
+  articles:
+  - '285'
+  - '343'
 ---
 
 # Ley de Movilidad del Estado de Nayarit
 
-### Título PRIMERO · DISPOSICIONES GENERALES
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-#### Capítulo ÚNICO · DEL OBJETO Y LOS PRINCIPIOS
+#### CAPÍTULO ÚNICO · DEL OBJETO Y LOS PRINCIPIOS
 
 ###### Artículo 1.
 
@@ -90,7 +97,7 @@ II Bis. Atención médica prehospitalaria: Es la otorgada a las personas cuya co
 
 *REFORMADA, P.O. 17 DE ABRIL DE 2024*
 
-III. Ciclista: Es aquella persona que conduce un vehículo de tracción física a través de pedales. Se considera ciclista a quienes conducen bicicletas asistidas o no, por motores eléctricos, siempre y cuando ésta desarrolle velocidades de hasta 25 kilómetros por hora. Las personas menores de doce años de edad a bordo de un vehículo no motorizado, serán consideradas peatones;
+III. Ciclista: Es aquella persona que conduce un vehículo de tracción física a través de pedales. Se considera ciclista a quienes que conducen bicicletas asistidas o no, por motores eléctricos, siempre y cuando ésta desarrolle velocidades de hasta 25 kilómetros por hora. Las personas menores de doce años de edad a bordo de un vehículo no motorizado serán consideradas peatones;
 
 IV. Ciclovía: es el nombre genérico dado a la parte de la infraestructura pública destinada de forma exclusiva o compartida con otros medios de transporte o movilidad, para la circulación de bicicletas. También conocida como ciclopista o carril bici, entre otras;
 
@@ -142,7 +149,7 @@ XXII. Permisionario: el titular de un permiso en materia de esta Ley;
 
 XXIII. Permiso: el acto jurídico administrativo en virtud del cual la autoridad competente autoriza de forma temporal a una persona física o moral para la prestación de un Servicio Especial de Transporte; también se otorgan permisos para bases de encierro, sitios de taxi, paraderos o cualquier otro elemento de movilidad;
 
-XXIV. (DEROGADA, P.O. 26 DE AGOSTO DE 2022)
+XXIV. DEROGADA, P.O. 26 AGOSTO DE 2022
 
 XXV. Policía vial: servidor público dependiente de la instancia municipal de seguridad pública y protección ciudadana, que tiene a su cargo las funciones técnicas y operativas en materia de prevención tanto de accidentes viales, como de infracciones a las normas de tránsito que determina esta Ley;
 
@@ -198,9 +205,11 @@ XLVI. Zona metropolitana: centros urbanos o conurbaciones que, por su complejida
 
 En la aplicación de la presente Ley y su Reglamento, concurrirán el Estado y los Municipios, en los ámbitos de sus respectivas competencias y conforme a las atribuciones que establece el presente ordenamiento.
 
-### Título SEGUNDO · DE LA MOVILIDAD
+### TÍTULO SEGUNDO · DE LA MOVILIDAD
 
-#### Capítulo I · DEL DERECHO A LA MOVILIDAD
+#### CAPÍTULO I · DEL DERECHO A LA MOVILIDAD
+
+*REFORMADO, P.O. 17 DE ABRIL DE 2024*
 
 ###### Artículo 6.
 
@@ -238,7 +247,7 @@ El derecho a la movilidad permite que las personas puedan elegir libremente la f
 
 ###### Artículo 7.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE ABRIL DE 2024*
+*REFORMADO, P.O. 17 DE ABRIL DE 2024*
 
 En el diseño vial, deberá darse un uso equitativo del espacio, entre los diferentes componentes de la movilidad; dando seguridad a los peatones y usuarios de transporte no motorizado, con la finalidad de impulsar la movilidad sostenible.
 
@@ -322,7 +331,9 @@ Los sistemas integrados de transporte podrán considerarse dentro de la planeaci
 
 El Poder Ejecutivo del Estado y los Municipios tomarán en cuenta las medidas necesarias para articular, los servicios para vehículos no motorizados y tracción humana.
 
-#### Capítulo II · DE LA JERARQUÍA
+#### CAPITULO II · DE LA JERARQUÍA
+
+*ADICIONADO, P.O. 17 DE ABRIL DE 2024*
 
 ###### Artículo 9.
 
@@ -350,7 +361,9 @@ Las obras de infraestructura vial urbana y carretera serán diseñadas y ejecuta
 
 El Poder Ejecutivo del Estado y los Ayuntamientos establecerán en sus respectivos reglamentos el uso prioritario de la vía a vehículos que presten servicios de emergencia, cuando la situación así lo requiera.
 
-#### Capítulo III · DE LOS PRINCIPIOS DE LA MOVILIDAD
+#### CAPÍTULO III · DE LOS PRINCIPIOS DE LA MOVILIDAD
+
+*ADICIONADO, P.O. 17 DE ABRIL DE 2024*
 
 ###### Artículo 10.
 
@@ -410,7 +423,7 @@ Los principios establecidos en la presente Ley constituirán un conjunto de par�
 
 El Poder Ejecutivo del Estado y los Ayuntamientos en el ámbito de sus competencias, vincularán los estudios técnicos aplicables a la movilidad y la seguridad vial, con los principios y criterios establecidos en la Ley General y en esta Ley.
 
-#### Capítulo IV · DE LA ACCESIBILIDAD UNIVERSAL
+#### CAPÍTULO IV · DE LA ACCESIBILIDAD UNIVERSAL
 
 ###### Artículo 11.
 
@@ -464,7 +477,7 @@ IV. Pluriculturalidad y multilingüismo: El espacio público y el sistema de tra
 
 V. Prioridad en el uso de la vía: El sistema de movilidad debe garantizar el uso equitativo del espacio público por parte de todos los usuarios, de acuerdo con la jerarquía de la movilidad y las necesidades territoriales de los centros de población.
 
-#### Capítulo V · DE LA SEGURIDAD VIAL
+#### CAPÍTULO V · DE LA SEGURIDAD VIAL
 
 ###### Artículo 14.
 
@@ -482,7 +495,7 @@ En materia de prevención de siniestros de tránsito, se deberán establecer est
 
 ###### Artículo 15.
 
-*REFORMADO PRIMER PARRAFO, P.O. 17 DE ABRIL DE 2024*
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE ABRIL DE 2024*
 
 El Estado y los Municipios en el ámbito de sus competencias, deberán establecer en sus reglamentos de movilidad el impulso de los programas de educación en materia de movilidad, para lograr un óptimo resultado. La Secretaría y los Ayuntamientos, deberán llevar a cabo en forma permanente campañas, programas y cursos de seguridad y educación vial, en los que se debe promover:
 
@@ -560,11 +573,11 @@ Deberá, así mismo, promover la creación y mantenimiento de nuevos elementos d
 
 *ADICIONADO, P.O. 17 DE ABRIL DE 2024*
 
-El Poder Ejecutivo del Estado y los Ayuntamientos, establecerán la utilización de dispositivos de control del tránsito y dispositivos de seguridad vial de manera progresiva, acordes a la evidencia internacional, en armonía con las regulaciones que se emitan sobre el diseño vial seguro, con el objeto (sic) atender los estándares nacionales que se definan en las instancias correspondientes.
+El Poder Ejecutivo del Estado y los Ayuntamientos, establecerán la utilización de dispositivos de control del tránsito y dispositivos de seguridad vial de manera progresiva, acordes a la evidencia internacional, en armonía con las regulaciones que se emitan sobre el diseño vial seguro, con el objeto atender los estándares nacionales que se definan en las instancias correspondientes.
 
-### Título TERCERO · DE LAS AUTORIDADES Y SUS ATRIBUCIONES EN MATERIA DE MOVILIDAD Y TRANSPORTE, SU COORDINACIÓN Y LA CONCURRENCIA
+### TÍTULO TERCERO · DE LAS AUTORIDADES Y SUS ATRIBUCIONES EN MATERIA DE MOVILIDAD Y TRANSPORTE, SU COORDINACIÓN Y LA CONCURRENCIA
 
-#### Capítulo I · DE LAS AUTORIDADES
+#### CAPÍTULO I · DE LAS AUTORIDADES
 
 ###### Artículo 21.
 
@@ -608,7 +621,7 @@ II. Emitir, a propuesta de la Secretaría, y con la participación técnica del 
 
 III. Otorgar, modificar, vigilar, revocar, cancelar y extinguir las concesiones del servicio público y especializado de transporte, con la intervención que en derecho corresponda a la Secretaría y a la Comisión Técnica de Movilidad, conforme al procedimiento previsto en esta Ley y su Reglamento;
 
-IV. (DEROGADA, P.O. 20 DE JULIO DE 2026)
+IV. DEROGADA, P.O. 20 DE JULIO DE 2026.
 
 *REFORMADA, P.O. 6 DE AGOSTO DE 2021*
 
@@ -642,7 +655,7 @@ XI. Dictar y aplicar, en cualquier tiempo, cuando así lo requiera el interés p
 
 XII. Formular, aprobar, aplicar, evaluar e informar las políticas de movilidad, estrategias y acciones relativas a la construcción y mantenimiento de la infraestructura carretera y de la infraestructura y equipamiento vial, atendiendo a los grupos vulnerables y al desarrollo del estado;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 17 DE ABRIL DE 2024*
+*REFORMADA, P.O. 17 DE ABRIL DE 2024*
 
 XIII. Designar a la persona que representará a la entidad y formará parte del Sistema Nacional de Movilidad y Seguridad Vial;
 
@@ -658,7 +671,7 @@ XV. Establecer la reglamentación para los estudios de impacto de movilidad y se
 
 XVI. Gestionar la seguridad vial y la movilidad urbana, interurbana, rural e insular, en el ámbito de su competencia, con base en lo establecido en esta Ley y demás disposiciones legales en la materia, y
 
-*ADICIONADA [REPUBLICADA Y REUBICADA ANTES FRACCIÓN XIII], P.O. 17 DE ABRIL DE 2024*
+*ADICIONADA, P.O. 17 DE ABRIL DE 2024*
 
 XVII. Las demás que le confieran las Leyes y los reglamentos aplicables.
 
@@ -674,13 +687,13 @@ I. Auxiliar a la Secretaría, según corresponda, en el desempeño de sus funcio
 
 II. Participar en la formulación de los Programas Integrales de Movilidad Sostenible, respecto de los servicios de transporte y de los otros modos de movilidad que se presten en el territorio municipal; y proponer al Ejecutivo del Estado las medidas tendientes al mejoramiento del servicio de transporte;
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 1 DE MARZO DE 2024*
+*REFORMADA, P.O. 1 DE MARZO DE 2024*
 
 III. Determinar las políticas en materia de estacionamientos públicos establecidos en las vías de circulación, en el ámbito de sus competencias.
 
 *ADICIONADO, P.O. 1 DE MARZO DE 2024*
 
-Asimismo, podrán establecer las bases para que el gobierno municipal realice los convenios de colaboración con centros comerciales y espacios privados de atención al público, para permitir el acceso a las autoridades competentes, con la finalidad de establecimiento de multas para las personas que estacionen su vehículo automotor en lugar exclusivo para personas con discapacidad, o frente a una rampa para uso de las personas con discapacidad;
+Asimismo, podrán establecer las bases para que el gobierno municipal realice los convenios de colaboración con centros comerciales y espacios privados de atención al público, para permitir el acceso a las autoridades competentes, con la finalidad de establecimiento de multas para las personas que estacionen su vehículo automotor en lugar exclusivo para personas con discapacidad, o frente a una rampa para uso de las personas con discapacidad.
 
 IV. Expedir de acuerdo a esta Ley, los permisos para estacionamiento público o pensión de vehículos, con indicación de las respectivas tarifas autorizadas y vigilar su correcto funcionamiento;
 
@@ -700,7 +713,7 @@ VI Bis. Implementar medidas enfocadas en reducir emisiones y demás externalidad
 
 VII. Impulsar la creación de programas de educación vial y en materia de movilidad, que garanticen la seguridad en las vías públicas, de las personas y de su patrimonio, así como la socialización de la presente Ley;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 17 DE ABRIL DE 2024*
+*REFORMADA, P.O. 17 DE ABRIL DE 2024*
 
 VIII. Participar en el Sistema Nacional de Movilidad y Seguridad Vial, de conformidad con lo establecido en el artículo 7 de la Ley General y los lineamientos que establezca el Sistema Nacional;
 
@@ -788,7 +801,7 @@ XXVIII. Prever en las disposiciones jurídicas aplicables, que los desarrollos i
 
 XXIX. En los municipios insulares, coordinar con las autoridades acciones de movilidad asequible, incluyente, segura y sustentable entre sus municipios y el territorio continental, y
 
-*ADICIONADA [REPUBLICADA Y REUBICADA ANTES FRACCIÓN VIII], P.O. 17 DE ABRIL DE 2024*
+*ADICIONADA, P.O. 17 DE ABRIL DE 2024*
 
 XXX. Las demás que establezcan la presente Ley y la normatividad aplicable.
 
@@ -804,7 +817,7 @@ Los instrumentos de planeación territorial y de desarrollo urbano a nivel munic
 
 Los municipios, en atención a sus condiciones territoriales y socioeconómicas, así como a su capacidad financiera y administrativa, podrán participar de manera coordinada con el Estado, en la formulación y aplicación de programas de transporte público de pasajeros cuando aquellos afecten su ámbito territorial, así como para la planeación, construcción y conservación de la infraestructura que para este servicio se requiera; por lo que sus políticas y acciones deberán diseñarse y ejecutarse conforme a lo dispuesto por la jerarquía de movilidad, los principios en materia de movilidad y las disposiciones de la presente Ley.
 
-#### Capítulo II · DEL SISTEMA ESTATAL DE MOVILIDAD DE NAYARIT
+#### CAPÍTULO II · DEL SISTEMA ESTATAL DE MOVILIDAD DE NAYARIT
 
 ###### Artículo 27.
 
@@ -838,7 +851,7 @@ VI. Optimizar el funcionamiento de la estructura administrativa y operativa de m
 
 ###### Artículo 30.
 
-*REFORMADO PRIMER PARRAFO, P.O. 17 DE ABRIL DE 2024*
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE ABRIL DE 2024*
 
 La Secretaría será la responsable de la planeación, diseño, ejecución y seguimiento de la política de movilidad y transporte; de los programas y acciones generales y particulares relativas a la prestación de los servicios del transporte público y especializado en el Estado de Nayarit, de conformidad con los principios y objetivos que establece la Ley General, esta Ley y con la Estrategia Nacional de Movilidad y Seguridad Vial.
 
@@ -1004,7 +1017,9 @@ XLVII. Expedir, revalidar, reponer, suspender, cancelar y llevar registro de las
 
 *REFORMADA, P.O. 8 DE ABRIL DE 2024*
 
-XLVII. Bis. Previa solicitud de la Secretaría de Desarrollo Sustentable, emitir opinión técnica de impacto de movilidad en los términos previstos por la Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano para el Estado de Nayarit y la Ley de Fraccionamientos y Acciones de Urbanización del Estado de Nayarit; de conformidad con su ámbito competencial establecido en la presente Ley y en la Ley General de Movilidad y Seguridad Vial;
+XLVII Bis. Previa solicitud de la Secretaría de Desarrollo Sustentable, emitir opinión técnica de impacto de movilidad en los términos previstos por la Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano para el Estado de Nayarit y la Ley de Fraccionamientos y Acciones de Urbanización del Estado de Nayarit; de conformidad con su ámbito competencial establecido en la presente Ley y en la Ley General de Movilidad y Seguridad Vial;
+
+Medidas de mejora en la operación de la movilidad, la Secretaría normará y coordinará lo concerniente a:
 
 XLVIII. La determinación los dispositivos de vialidad para agilizar la circulación de peatones y vehículos;
 
@@ -1030,7 +1045,7 @@ LIII. La participación en las acciones que en materia de protección al medio a
 
 LIV. La participación con las dependencias y entidades competentes, en la formulación y aplicación de las normas relativas al medio ambiente que incidan en la materia de movilidad y del servicio de transporte público y especializado;
 
-IV. La instrumentación en coordinación con otras dependencias y con los municipios, programas y campañas de educación para automovilistas, peatones, ciclistas y personas que usan el transporte público, encaminados a la prevención de accidentes, la sana convivencia vial y cortesía a través de la formación de una conciencia social de los problemas peatonales y viales y una cultura de la movilidad en la población;
+LV. La instrumentación en coordinación con otras dependencias y con los municipios, programas y campañas de educación para automovilistas, peatones, ciclistas y personas que usan el transporte público, encaminados a la prevención de accidentes, la sana convivencia vial y cortesía a través de la formación de una conciencia social de los problemas peatonales y viales y una cultura de la movilidad en la población;
 
 LVI. La propuesta para el tipo, calidad y frecuencia con que se deberá diseñar, impartir y coordinar cursos de capacitación en materia de su competencia, de manera directa o mediante los entes debidamente reconocidos por este;
 
@@ -1202,9 +1217,13 @@ Los acuerdos que tome el Consejo Consultivo de Movilidad, serán por mayoría de
 
 Todos los integrantes del Consejo Consultivo de Movilidad, tendrán voz y voto en los temas que se pongan a su consideración en las sesiones, los invitados tendrán derecho a voz, pero no a voto todas las sesiones tendrán el carácter de públicas y abiertas.
 
-### Título TERCERO BIS · DE LA PARTICIPACIÓN CIUDADANA
+### TÍTULO TERCERO BIS · DE LA PARTICIPACIÓN CIUDADANA
 
-#### Capítulo ÚNICO · DE LOS OBSERVATORIOS DE MOVILIDAD Y SEGURIDAD VIAL
+*ADICIONADO, P.O. 17 DE ABRIL DE 2024*
+
+#### CAPÍTULO ÚNICO · DE LOS OBSERVATORIOS DE MOVILIDAD Y SEGURIDAD VIAL
+
+*ADICIONADO, P.O. 17 DE ABRIL DE 2024*
 
 ###### Artículo 41 Bis.
 
@@ -1260,15 +1279,15 @@ En el orden municipal, podrán conformarse Observatorios Ciudadanos en materia d
 
 Las autoridades estatales y municipales deberán proporcionar a los Observatorios Ciudadanos de Movilidad la información sobre el proceso de reglamentación de la movilidad, del transporte y del tránsito, los planes de desarrollo urbano, de ordenamiento territorial metropolitanos, los actos administrativos y autorizaciones de uso de suelo, así como las bases de datos que forman la plataforma de información de la entidad federativa municipio, demarcación territorial y zona metropolitana.
 
-Los Observatorios Ciudadanos de Movilidad podrá (sic) llevar a cabo, de manera conjunta con el IPLANAY y los Institutos de Planeación Municipales, procesos de consulta y deliberación sobre temas de movilidad y seguridad vial.
+Los Observatorios Ciudadanos de Movilidad podrá llevar a cabo, de manera conjunta con el IPLANAY y los Institutos de Planeación Municipales, procesos de consulta y deliberación sobre temas de movilidad y seguridad vial.
 
-### Título CUARTO · DE LOS INSTRUMENTOS DE PLANEACIÓN EN MATERIA DE MOVILIDAD
+### TÍTULO CUARTO · DE LOS INSTRUMENTOS DE PLANEACIÓN EN MATERIA DE MOVILIDAD
 
-#### Capítulo I · DE LA PLANEACIÓN
+#### CAPÍTULO I · DE LA PLANEACIÓN
 
 ###### Artículo 42.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE ABRIL DE 2024*
+*REFORMADO, P.O. 17 DE ABRIL DE 2024*
 
 La planeación de la movilidad en el Estado de Nayarit deberá ser congruente con el Plan Nacional de Desarrollo, el Programa Nacional de Ordenamiento Territorial y Desarrollo Urbano, la Estrategia Nacional de Movilidad y Seguridad Vial, el Plan Estratégico, el Plan Estatal de Desarrollo, los Planes y los Programas conducentes, y demás instrumentos de planeación previstos en la normatividad aplicable.
 
@@ -1284,7 +1303,7 @@ El Poder Ejecutivo Estatal y los Ayuntamientos, deberán ajustar sus políticas 
 
 *ADICIONADO, P.O. 17 DE ABRIL DE 2024*
 
-La planeación, diseño e implementación de los planes de la infraestructura por parte del Poder Ejecutivo del Estado y los Ayuntamientos deberá (sic) regirse de manera que se prioricen a las poblaciones con mayor grado de vulnerabilidad, poco desarrollo tecnológico y de escasos recursos, de acuerdo con la siguiente prioridad, basada en el grado de urbanización:
+La planeación, diseño e implementación de los planes de la infraestructura por parte del Poder Ejecutivo del Estado y los Ayuntamientos deberá regirse de manera que se prioricen a las poblaciones con mayor grado de vulnerabilidad, poco desarrollo tecnológico y de escasos recursos, de acuerdo con la siguiente prioridad, basada en el grado de urbanización:
 
 a) Rurales;
 
@@ -1400,7 +1419,7 @@ Los servicios públicos referentes a movilidad, en todas sus modalidades, se pre
 
 En el Estado y los Municipios se gestionarán conjuntamente los planes, programas, estrategias y acciones de desarrollo urbano, de movilidad y de seguridad vial y desarrollará la normatividad o mecanismos de coordinación y cooperación administrativa para disminuir la desigualdad que resulta de la segregación territorial.
 
-#### Capítulo II · DE LOS INSTRUMENTOS DE PLANEACIÓN DE LA MOVILIDAD
+#### CAPÍTULO II · DE LOS INSTRUMENTOS DE PLANEACIÓN DE LA MOVILIDAD
 
 ###### Artículo 46.
 
@@ -1422,7 +1441,7 @@ Los programas y sus modificaciones serán formulados con base en los resultados 
 
 ###### Artículo 47.
 
-*REFORMADO PRIMER PARRAFO, P.O. 17 DE ABRIL DE 2024*
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE ABRIL DE 2024*
 
 El Programa Integral de Movilidad Sostenible del Estado, deberá considerar todas las medidas administrativas y operativas que garanticen el adecuado funcionamiento del Sistema de Movilidad y las políticas conducentes que mejoren las condiciones de viaje de los usuarios de acuerdo a los principios de esta Ley.
 
@@ -1430,13 +1449,13 @@ Corresponde a la Secretaría en coordinación con las demás autoridades compete
 
 ###### Artículo 48.
 
-*REFORMADO PRIMER PARRAFO, P.O. 17 DE ABRIL DE 2024*
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE ABRIL DE 2024*
 
 El Programa Integral de Movilidad Sostenible del Estado, deberá contener, como mínimo, lo siguiente:
 
 I. El diagnóstico;
 
-*REFORMADA, P.O. 17 DE ABRIL DE 2024*
+*REFORMADO, P.O. 17 DE ABRIL DE 2024*
 
 II. Los objetivos y metas específicos en función de las prioridades establecidas en el Plan Estratégico y el Plan Estatal de Desarrollo;
 
@@ -1448,13 +1467,13 @@ b. Promoción e integración del transporte público de pasajeros;
 
 c. Fomento del uso de la bicicleta y de los desplazamientos a pie, así como la accesibilidad para el desplazamiento de personas con discapacidad;
 
-*ADICIONADO, P.O. 17 DE ABRIL DE 2024*
+*ADICIONADA, P.O. 17 DE ABRIL DE 2024*
 
 c. Bis. Fomentar un diseño urbanístico que favorezca los desplazamientos no motorizados;
 
 d. Ordenación y aprovechamiento de la red vial primaria;
 
-*ADICIONADO, P.O. 17 DE ABRIL DE 2024*
+*ADICIONADA, P.O. 17 DE ABRIL DE 2024*
 
 d Bis. Aplicar la proximidad de servicios y promover una regulación responsable del uso del coche en la ciudad;
 
@@ -1468,7 +1487,7 @@ h. Transporte y distribución de mercancías y materiales objetos del transporte
 
 i. Gestión de transporte metropolitano;
 
-*ADICIONADO, P.O. 17 DE ABRIL DE 2024*
+*ADICIONADA, P.O. 17 DE ABRIL DE 2024*
 
 i Bis. Mejorar la integración social de los ciudadanos aportando una accesibilidad más universal.
 
@@ -1546,13 +1565,15 @@ El seguimiento, evaluación y control de la política, los programas y proyectos
 
 La Secretaría determinará un sistema de indicadores de Movilidad del Estado para orientar las decisiones de política pública en la materia, y pondrá a disposición de la ciudadanía un informe anual de los avances en materia de movilidad, así como del cumplimiento de los programas, acciones y políticas, a más tardar el 01 de diciembre de cada año, dicho sistema de evaluación formará parte del Sistema General del Estado coordinado por IPLANAY. De igual forma, el informe deberá remitirse a la Legislatura del Estado.
 
-#### Capítulo II BIS · DE LA BASE DE DATOS SOBRE MOVILIDAD
+#### CAPÍTULO II BIS · DE LA BASE DE DATOS SOBRE MOVILIDAD
+
+*ADICIONADO, P.O. 17 DE ABRIL DE 2024*
 
 ###### Artículo 54 Bis.
 
 *ADICIONADO, P.O. 17 DE ABRIL DE 2024*
 
-Para el seguimiento, evaluación y control de la política, planes, programas y proyectos en materia de movilidad y seguridad vial, el Poder Ejecutivo del Estado, mediante los convenios de coordinación respectivos, remitirá a la Secretaría de Desarrollo Agrario, Territorial y Urbano, a través de la Secretaria, la información generada en materia de movilidad y seguridad vial, para su integración en el Sistema de Información Territorial y Urbano.
+Para el seguimiento, evaluación y control de la política, planes, programas y proyectos en materia de movilidad y seguridad vial, el Poder Ejecutivo del Estado, mediante los convenios de coordinación respectivos, remitirá a la Secretaría de Desarrollo Agrario, Territorial y Urbano, a través de la Secretaría, la información generada en materia de movilidad y seguridad vial, para su integración en el Sistema de Información Territorial y Urbano.
 
 La información deberá ser remitida en datos georreferenciados y estadísticos, indicadores de movilidad, seguridad vial y gestión administrativa, así como indicadores incluidos en los instrumentos de planeación e información sobre el avance de los proyectos y programas locales.
 
@@ -1562,7 +1583,7 @@ La información deberá ser remitida en datos georreferenciados y estadísticos,
 
 La Secretaría integrará y administrará la Base de Datos sobre Movilidad en el Estado, la cual contendrá como mínimo lo siguiente:
 
-I. La información contenida en el REPUVE, en estricto apego a la Ley de Transparencia y Acceso a la Información Pública y la Ley (sic) Protección de Datos Personales en Posesión de Sujetos Obligados Estatales;
+I. La información contenida en el REPUVE, en estricto apego a la Ley de Transparencia y Acceso a la Información Pública y la Ley Protección de Datos Personales en Posesión de Sujetos Obligados Estatales;
 
 II. Licencias de conducir, incluyendo el tipo de licencia y seguros registrados por vehículo;
 
@@ -1588,7 +1609,7 @@ XII. Información sobre los resultados de las auditorías e inspecciones de segu
 
 Para el caso de vehículos no motorizados, específicamente bicicletas, monopatines, y otros vehículos sin motor de combustión interna, cuya velocidad máxima no supere veinticinco kilómetros por hora y peso menor a treinta y cinco kilogramos, no aplica el registro de vehículos salvo que la persona usuaria del vehículo necesite registrarlo por motivo de robo o extravío.
 
-#### Capítulo III · DE LOS CONVENIOS Y ACUERDOS DE COLABORACIÓN EN MATERIA DE MOVILIDAD
+#### CAPÍTULO III · DE LOS CONVENIOS Y ACUERDOS DE COLABORACIÓN EN MATERIA DE MOVILIDAD
 
 ###### Artículo 55.
 
@@ -1610,13 +1631,17 @@ VII. Las demás que esta Ley y otras disposiciones legales expresamente le confi
 
 Para el caso de los convenios o acuerdos a que se refiere este artículo, se deberán publicar en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
 
-#### Capítulo IV · DEL ESTUDIO DE EVALUACIÓN DE LA MOVILIDAD
+#### CAPÍTULO IV · DEL ESTUDIO DE EVALUACIÓN DE LA MOVILIDAD
 
 ###### Artículo 56.
 
 *REFORMADO, P.O. 17 DE ABRIL DE 2024*
 
 El estudio de Evaluación de la Movilidad tiene por objeto que la Secretaría evalúe y dictamine las posibles influencias o alteraciones generadas por la realización de obras y actividades privadas y públicas dentro del territorio del Estado de Nayarit, sobre los desplazamientos de personas y bienes, a fin de evitar o reducir los efectos negativos sobre la calidad de vida y la competitividad, propiciar el desarrollo sostenible del Estado, así como asegurar su congruencia con el Programa Integral de Movilidad, el Programa Integral de Seguridad Vial, el Plan Estratégico, el Plan Estatal de Desarrollo y los principios establecidos en esta Ley.
+
+*ADICIONADO, P.O. 8 DE ABRIL DE 2024*
+
+En materia de asentamientos humanos, ordenamiento territorial, desarrollo urbano y fraccionamientos, la evaluación y dictaminación de impacto de movilidad se estará a lo dispuesto, además de lo previsto por la presente Ley y la Ley General de Movilidad; por la Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano para el Estado de Nayarit y la Ley de Fraccionamientos y Acciones de Urbanización del Estado de Nayarit.
 
 ###### Artículo 57.
 
@@ -1660,7 +1685,7 @@ IV. Las demás que establezca el Reglamento.
 
 El incumplimiento en la solicitud, ejecución y cumplimiento de los Estudios de evaluación de la movilidad, serán sancionados de conformidad con lo establecido en esta Ley y su Reglamento.
 
-#### Capítulo V · DEL ESTUDIO DE INGENIERÍA DE TRÁNSITO
+#### CAPÍTULO V · DEL ESTUDIO DE INGENIERÍA DE TRÁNSITO
 
 ###### Artículo 61.
 
@@ -1712,7 +1737,7 @@ Durante la ejecución de las obras de señalamiento vial las dependencias corres
 
 Las dependencias correspondientes y la Secretaría de Infraestructura, en el ámbito de sus competencias y en coordinación con los municipios, deberán garantizar que, en todas las vialidades del Estado, exista señalización vial y nomenclatura, con el propósito de proporcionar una mayor orientación a la población y agilizar la fluidez del tránsito peatonal y vehicular.
 
-#### Capítulo VI · DE LOS ESTUDIOS DE MODELOS DE FLUJOS EN REDES DE TRANSPORTE
+#### CAPÍTULO VI · DE LOS ESTUDIOS DE MODELOS DE FLUJOS EN REDES DE TRANSPORTE
 
 ###### Artículo 68.
 
@@ -1754,7 +1779,9 @@ Dichos análisis deberán incluir, encuestas para determinar usuarios potenciale
 
 Dentro del desarrollo de los estudios deberá incluirse la aplicación de nuevas tecnologías, páginas web para el procesamiento de solicitudes, quejas y acciones de mejora o aplicaciones para teléfonos inteligentes donde aparezca en tiempo real la información de líneas, horarios y autobuses.
 
-#### Capítulo VII · DEL ESTUDIO DE FACTIBILIDAD, RENTABILIDAD Y VIABILIDAD, DEL DICTAMEN DE LA MOVILIDAD Y DEL DICTAMEN TÉCNICO
+#### CAPÍTULO VII · DEL ESTUDIO DE FACTIBILIDAD, RENTABILIDAD Y VIABILIDAD, DEL DICTAMEN DE LA MOVILIDAD Y DEL DICTAMEN TÉCNICO
+
+*REFORMADA SU DENOMINACIÓN, P.O. 26 DE AGOSTO DE 2022*
 
 ###### Artículo 73.
 
@@ -1828,7 +1855,7 @@ II. Si no es favorable, la improcedencia para el establecimiento de nuevos sitio
 
 La Secretaría emitirá el estudio de factibilidad, rentabilidad y viabilidad a que se refiere este artículo a petición de la Comisión Técnica de Movilidad.
 
-#### Capítulo VIII · DEL FONDO PARA LA MOVILIDAD SUSTENTABLE
+#### CAPÍTULO VIII · DEL FONDO PARA LA MOVILIDAD SUSTENTABLE
 
 ###### Artículo 79.
 
@@ -1854,9 +1881,9 @@ Los subsidios de carácter privado, serán aplicados a través de una adición a
 
 Los subsidios de proveniencia privada deberán ser canalizados a través del fondo de contingencia correspondiente, y no podrán ser pagados directamente al prestador del servicio, para lo cual se deberá comprobar su procedencia lícita.
 
-### Título QUINTO · DE LA INFRAESTRUCTURA PARA LA MOVILIDAD
+### TÍTULO QUINTO · DE LA INFRAESTRUCTURA PARA LA MOVILIDAD
 
-#### Capítulo I · DEL SISTEMA VIAL
+#### CAPÍTULO I · DEL SISTEMA VIAL
 
 ###### Artículo 82.
 
@@ -2034,7 +2061,9 @@ Las terminales de pasajeros son los lugares en donde se efectúa la salida y lle
 
 El Ejecutivo del Estado, a través de la Secretaría, en coordinación con la autoridad municipal, estará facultado para establecer estaciones-paraderos, terminales y centrales de pasajeros o de carga, bases de inicio y cierre de circuito, necesarias para el aprovechamiento del servicio de transporte.
 
-#### Capítulo II · DE LAS AUTORIZACIONES PARA LA INSTALACIÓN DE INFRAESTRUCTURA PARA LA MOVILIDAD
+#### CAPÍTULO II · DE LAS AUTORIZACIONES PARA LA INSTALACIÓN DE INFRAESTRUCTURA
+
+PARA LA MOVILIDAD
 
 ###### Artículo 96.
 
@@ -2068,7 +2097,7 @@ En todo el Estado y los municipios se consideran como vías públicas, para los 
 
 Para la utilización en cualquier forma de los derechos de vía en materia de movilidad y de transporte en el Estado, se requiere contar con la autorización de la autoridad competente conforme a esta Ley, y demás disposiciones aplicables.
 
-#### Capítulo III · DEL SERVICIO DE ESTACIONAMIENTO PÚBLICO
+#### CAPÍTULO III · DEL SERVICIO DE ESTACIONAMIENTO PÚBLICO
 
 ###### Artículo 99.
 
@@ -2128,7 +2157,7 @@ III. Tener depósitos de residuos sólidos peligrosos, y
 
 IV. Contar con mecanismos sanitarios para prevenir enfermedades trasmitidas por vectores, e incendios que pongan en riesgo la integridad de los bienes que tienen a su cargo.
 
-#### Capítulo IV · DE LAS ÁREAS DE TRANSFERENCIA INTERMODAL
+#### CAPÍTULO IV · DE LAS ÁREAS DE TRANSFERENCIA INTERMODAL
 
 ###### Artículo 105.
 
@@ -2184,9 +2213,9 @@ IV. Plataformas de Carga. Son zonas especializadas de manejo logístico de la ca
 
 Las especificaciones de la clasificación de las áreas de transferencia, los lineamientos para el uso y sanciones a los usuarios de estos espacios se establecerán en el Reglamento correspondiente.
 
-### Título SEXTO · DEL SISTEMA DE TRÁNSITO
+### TÍTULO SEXTO · DEL SISTEMA DE TRÁNSITO
 
-#### Capítulo I · DE LOS PEATONES Y CONDUCTORES
+#### CAPÍTULO I · DE LOS PEATONES Y CONDUCTORES
 
 ###### Artículo 110.
 
@@ -2380,7 +2409,7 @@ VII. No utilizar vehículos que carezcan de la autorización correspondiente y e
 
 VIII. En el caso de vehículos de carga pesada en general o de contenido peligroso, cuyo peso o capacidad exceda de diez mil kilogramos, deberán abstenerse de circular y efectuar maniobras de carga y descarga dentro del perímetro urbano de conformidad con los dictámenes emitidos por la Secretaría. Cuando por circunstancias especiales, sea necesaria la carga o descarga en dicha área de bienes contenidos en este tipo de unidades, la Secretaría en coordinación con las autoridades municipales de vialidad y tránsito podrán autorizar que tales maniobras se realicen en la misma y en que horarios efectuarlas.
 
-#### Capítulo II · DE LOS VEHÍCULOS
+#### CAPÍTULO II · DE LOS VEHÍCULOS
 
 ###### Artículo 128.
 
@@ -2484,7 +2513,7 @@ Quienes oferten en compra y venta, adquieran por enajenación o transmitan de cu
 
 La Secretaría, en su ámbito de competencia, deberá verificar la seguridad de los vehículos nuevos y en circulación, de acuerdo con las disposiciones normativas vigentes y aplicables.
 
-#### Capítulo III · DE LOS CICLISTAS
+#### CAPÍTULO III · DE LOS CICLISTAS
 
 ###### Artículo 139.
 
@@ -2524,7 +2553,7 @@ Los conductores de vehículos automotores deben otorgar al menos la distancia de
 
 El Gobierno del Estado y los Ayuntamientos instalarán y/o autorizarán a los particulares, la colocación de módulos para resguardo de bicicletas, dando prioridad a los lugares de concentración masiva de personas, como escuelas, parques, plazas públicas, teatros, centros comerciales, oficinas públicas y fábricas, entre otros.
 
-#### Capítulo IV · DE LOS MOTOCICLISTAS
+#### CAPÍTULO IV · DE LOS MOTOCICLISTAS
 
 ###### Artículo 142.
 
@@ -2606,9 +2635,9 @@ VI. Sistema de frenos efectivo para detener el vehículo.
 
 Queda prohibido a los conductores de motocicletas asirse a otros vehículos en movimiento.
 
-### Título SÉPTIMO · DE LA CONDUCCIÓN Y LA CIRCULACIÓN
+### TÍTULO SÉPTIMO · DE LA CONDUCCIÓN Y LA CIRCULACIÓN
 
-#### Capítulo I · DE LA CIRCULACIÓN EN LA VÍA PÚBLICA
+#### CAPÍTULO I · DE LA CIRCULACIÓN EN LA VÍA PÚBLICA
 
 ###### Artículo 148.
 
@@ -2640,7 +2669,7 @@ III. Polarizar u obscurecer el parabrisas y los cristales laterales delanteros d
 
 IV. Utilizar escapes ruidosos;
 
-V. volumen muy alto de música;
+V. El volumen muy alto de música;
 
 VI. Emplear aparatos de sonido para fines publicitarios, comerciales o de cualquier índole, sin la previa regulación y autorización para circular en determinadas rutas, por la autoridad competente, y
 
@@ -2734,7 +2763,7 @@ Las autoridades estatales o municipales, de vialidad y tránsito, no están facu
 
 La Secretaría y los Ayuntamientos podrán regular y ordenar la circulación de vehículos mediante el establecimiento de modalidades al flujo vehicular en días, horarios y vías, cuando así lo estimen pertinente, con objeto de mejorar las condiciones ambientales, de salud y de seguridad vial en puntos críticos o derivado de la realización de otras actividades públicas.
 
-#### Capítulo II · DE LA LICENCIA DE CONDUCIR
+#### CAPÍTULO II · DE LA LICENCIA DE CONDUCIR
 
 ###### Artículo 159.
 
@@ -2754,13 +2783,13 @@ La validez de las licencias para conducir que expida la Secretaría será hasta 
 
 Las licencias se clasifican:
 
-I. Automovilista;
+l. Automovilista;
 
-II. Chofer;
+ll. Chofer;
 
-III. Motociclista, y
+lll. Motociclista, y
 
-IV. Operador certificado del transporte público.
+lV. Operador certificado del transporte público.
 
 ###### Artículo 163.
 
@@ -2768,13 +2797,13 @@ IV. Operador certificado del transporte público.
 
 Para obtener o renovar licencia de conducir en cualquiera de sus tipos se requiere:
 
-I. Ser mayor de 18 años;
+l. Ser mayor de 18 años;
 
-II. Saber leer y escribir;
+ll. Saber leer y escribir;
 
-III. Presentar comprobantes de domicilio actual, así como identificación oficial vigente con fotografía, para el caso la credencial de elector, cédula profesional o pasaporte, expedidos por autoridades o instituciones legalmente facultadas para ese efecto;
+lll. Presentar comprobantes de domicilio actual, así como identificación oficial vigente con fotografía, para el caso la credencial de elector, cédula profesional o pasaporte, expedidos por autoridades o instituciones legalmente facultadas para ese efecto;
 
-IV. Demostrar aptitud física y mental para conducir, mediante la acreditación de los exámenes respectivos;
+lV. Demostrar aptitud física y mental para conducir, mediante la acreditación de los exámenes respectivos;
 
 *ADICIONADO, P.O. 17 DE ABRIL DE 2024*
 
@@ -2782,7 +2811,7 @@ Para personas con discapacidad, el examen de valoración deberá realizarse en f
 
 V. Acreditar mediante examen, conocimiento general de la presente Ley, y
 
-VI. Pagar los derechos correspondientes.
+Vl. Pagar los derechos correspondientes.
 
 *ADICIONADO, P.O. 17 DE ABRIL DE 2024*
 
@@ -2862,7 +2891,7 @@ En los casos señalados en los dos artículos anteriores, el titular de la licen
 
 Las licencias otorgadas a través de la Secretaría contarán con la tecnología que permita brindar información de los datos e historial del comportamiento de los conductores para que la autoridad competente emita en su caso las sanciones correspondientes.
 
-#### Capítulo III · DE LA LICENCIA DE OPERADOR CERTIFICADO Y SU GAFETE
+#### CAPÍTULO III · DE LA LICENCIA DE OPERADOR CERTIFICADO Y SU GAFETE
 
 ###### Artículo 175.
 
@@ -2976,9 +3005,9 @@ IV. Cuando haya sido suspendido más de dos veces por las causas señaladas en e
 
 V. Cuando así lo ordene la autoridad Judicial o Administrativa competentes.
 
-### Título OCTAVO · DEL SERVICIO PÚBLICO DE TRANSPORTE COLECTIVO
+### TÍTULO OCTAVO · DEL SERVICIO PÚBLICO DE TRANSPORTE COLECTIVO
 
-#### Capítulo I · DEL TRANSPORTE PÚBLICO
+#### CAPÍTULO I · DEL TRANSPORTE PÚBLICO
 
 ###### Artículo 182.
 
@@ -3088,7 +3117,7 @@ La Secretaría establecerá la colorimetría y cromática de los vehículos dest
 
 El corte de pintura de los vehículos que se utilicen para la prestación del servicio público de transporte, no deberá portar colores cuya combinación, diseño de conjunto o Leyendas complementarias, impliquen la promoción expresa o implícita de partidos o asociaciones políticas. La combinación de los colores propios de la bandera nacional, únicamente podrá ser utilizada como parte de los símbolos patrios de que formen parte, dentro del corte de pintura de los vehículos destinados al servicio.
 
-#### Capítulo II · DEL SERVICIO PÚBLICO DE TRANSPORTE SUBURBANO E INTERMUNICIPAL
+#### CAPÍTULO II · DEL SERVICIO PÚBLICO DE TRANSPORTE SUBURBANO E INTERMUNICIPAL
 
 ###### Artículo 199.
 
@@ -3118,7 +3147,7 @@ Los vehículos del servicio suburbano e intermunicipal deberán llevar letreros 
 
 Las rutas del servicio de transporte suburbano podrán integrarse de manera tarifaria con rutas del servicio urbano en aquellos Municipios en donde opere un sistema de rutas integradas.
 
-#### Capítulo III · DEL SERVICIO PÚBLICO DE TRANSPORTE DE TAXI
+#### CAPÍTULO III · DEL SERVICIO PÚBLICO DE TRANSPORTE DE TAXI
 
 ###### Artículo 204.
 
@@ -3148,7 +3177,7 @@ IV. Disponer de auto estéreo;
 
 V. Deberán tratarse de vehículos que no excedan los 5 años de antigüedad; cuatro puertas y capacidad para 5 pasajeros;
 
-VI. Contar con un identificador visible representado mediante una calcomanía de una dimensión al menos de 25 centímetros, que lo diferencie como taxi tipo B; (sic)
+VI. Contar con un identificador visible representado mediante una calcomanía de una dimensión al menos de 25 centímetros, que lo diferencie como taxi tipo B;
 
 ###### Artículo 207.
 
@@ -3188,7 +3217,7 @@ La Secretaría podrá practicar visitas de inspección al sitio, para verificar 
 
 Es obligación solidaria de los concesionarios y en su caso, de los propietarios de los vehículos afectos al servicio, garantizar que los operadores que conduzcan las unidades empleadas para su prestación en la modalidad de taxi, gocen de seguridad social y acceso a prestaciones, conforme lo establece la Ley Federal del Trabajo y demás ordenamientos aplicables.
 
-#### Capítulo IV · DEL SERVICIO PÚBLICO DE TAXI POR MEDIO DE APLICACIONES PARA EL CONTROL, PROGRAMACIÓN Y GEOLOCALIZACIÓN EN DISPOSITIVOS FIJOS O MÓVILES
+#### CAPÍTULO IV · DEL SERVICIO PÚBLICO DE TAXI POR MEDIO DE APLICACIONES PARA EL CONTROL, PROGRAMACIÓN Y GEOLOCALIZACIÓN EN DISPOSITIVOS FIJOS O MÓVILES
 
 ###### Artículo 214.
 
@@ -3228,7 +3257,7 @@ La Secretaría verificará que la información entregada cumpla con los requisit
 
 Para el caso de cumplir con lo previsto en el presente capítulo, la Secretaría entregará a las empresas especializadas por medio de aplicaciones móviles constancia y holograma que deberán ser colocados en el parabrisas del vehículo autorizado y el tarjetón de identificación del operador.
 
-#### Capítulo V · DEL SERVICIO PÚBLICO DE TRANSPORTE MIXTO
+#### CAPÍTULO V · DEL SERVICIO PÚBLICO DE TRANSPORTE MIXTO
 
 ###### Artículo 220.
 
@@ -3260,7 +3289,7 @@ El servicio de transporte mixto se sujetará a las disposiciones reglamentarias 
 
 Los concesionarios de transporte mixto deberán otorgar a los operadores que empleen para la prestación del servicio, seguridad social y acceso a prestaciones, conforme lo establece la Ley Federal del trabajo.
 
-#### Capítulo VI · DEL SERVICIO PÚBLICO DE TRANSPORTE DE CARGA
+#### CAPÍTULO VI · DEL SERVICIO PÚBLICO DE TRANSPORTE DE CARGA
 
 ###### Artículo 226.
 
@@ -3310,7 +3339,7 @@ Los servicios de carga especializada, son aquellos que requieren equipo especial
 
 En el caso de los vehículos referidos en el párrafo anterior, se aplicarán además de las normas establecidas en esta Ley, las emitidas por las autoridades competentes en materia de protección del medio ambiente, seguridad y protección civil y sujetarse a las normas técnicas emitidas por las autoridades competentes.
 
-#### Capítulo VII · DE LA ORGANIZACIÓN Y EL FUNCIONAMIENTO
+#### CAPÍTULO VII · DE LA ORGANIZACIÓN Y EL FUNCIONAMIENTO
 
 ###### Artículo 235.
 
@@ -3424,7 +3453,7 @@ Las personas morales y las que agrupen a los concesionarios, están obligadas a 
 
 En caso de transmisión de acciones o partes sociales de las personas morales concesionarias, éstas tendrán la obligación de notificar a la Secretaría, la cual podrá modificar, revocar o rescatar las concesiones correspondientes, a efecto de salvaguardar la correcta y continua prestación de los servicios y evitar la creación de monopolios.
 
-#### Capítulo VIII · DE LOS VEHÍCULOS CONCESIONADOS
+#### CAPÍTULO VIII · DE LOS VEHÍCULOS CONCESIONADOS
 
 ###### Artículo 254.
 
@@ -3432,7 +3461,7 @@ El servicio público de transporte colectivo podrá prestarse con vehículos que
 
 Queda prohibido convertir o adaptar vehículos de carga para la prestación del servicio, salvo en los casos que la Secretaría emita un dictamen que justifique la necesidad de modificación conforme a la demanda de usuarios y condición geográfica que dificulte la prestación del servicio con vehículos de mayor dimensión y capacidad.
 
-#### Capítulo IX · DE LOS HORARIOS E ITINERARIOS
+#### CAPÍTULO IX · DE LOS HORARIOS E ITINERARIOS
 
 ###### Artículo 255.
 
@@ -3478,9 +3507,9 @@ No podrán enrolarse vehículos amparados bajo una concesión de distinta modali
 
 El enrolamiento es el mecanismo mediante el cual se establece y regula la alternancia de vehículos amparados por una concesión para operar en una ruta concesionada sin incrementar el número de vehículos autorizados.
 
-### Título NOVENO · DE LA COMISIÓN TÉCNICA DE MOVILIDAD Y LAS TARIFAS DEL SERVICIO
+### TÍTULO NOVENO · DE LA COMISIÓN TÉCNICA DE MOVILIDAD Y LAS TARIFAS DEL SERVICIO
 
-#### Capítulo I · DE LA COMISIÓN TÉCNICA DE MOVILIDAD
+#### CAPÍTULO I · DE LA COMISIÓN TÉCNICA DE MOVILIDAD
 
 ###### Artículo 263.
 
@@ -3508,6 +3537,8 @@ II. Emitir las tarifas a que deba sujetarse la prestación del servicio público
 
 III. Elaborar los dictámenes con base en el estudio de factibilidad, rentabilidad y viabilidad que se relacionen con el otorgamiento, modificación, revocación o transmisión de permisos y concesiones del servicio público y especializado de transporte en sus respectivas modalidades.
 
+*ADICIONADO, 26 DE AGOSTO DE 2022*
+
 Cualquier modificación definitiva a una concesión deberá contar con el estudio de factibilidad, rentabilidad y viabilidad emitido por la Secretaría a través de la Dirección de Movilidad e Imagen Urbana;
 
 IV. Elaborar los dictámenes de Suspensión temporal de expedición de nuevas concesiones para el servicio de transporte público;
@@ -3522,7 +3553,7 @@ Para el ejercicio de las facultades a que se refieren las fracciones II y III de
 
 La Comisión Técnica de Movilidad, se reunirá cada año para rendir cuentas del modelo financiero de la operación del transporte público del Estado, y establecer las reglas, planes y programas que determinen la actualización de la misma.
 
-#### Capítulo II · DE LA POLÍTICA TARIFARIA
+#### CAPÍTULO II · DE LA POLÍTICA TARIFARIA
 
 ###### Artículo 266.
 
@@ -3588,7 +3619,7 @@ Para el Sistema de Transporte, se establecerá un sistema de recaudo, para produ
 
 La conformación, administración y operación del Sistema de Recaudo se sujetará a las disposiciones que al efecto se señalen en las reglas y lineamientos que se emitan por la Secretaría.
 
-#### Capítulo III · DE LA DEFINICIÓN Y METODOLOGÍA DE CÁLCULO DE LA TARIFA
+#### CAPÍTULO III · DE LA DEFINICIÓN Y METODOLOGÍA DE CÁLCULO DE LA TARIFA
 
 ###### Artículo 271.
 
@@ -3662,7 +3693,7 @@ Los concesionarios podrán solicitar al Secretario de la Comisión Técnica de M
 
 La Comisión analizará la información proporcionada por los concesionarios para determinar la factibilidad, tomando como base el estudio técnico que a su vez realice la Secretaría.
 
-#### Capítulo IV · DE LAS TARIFAS
+#### CAPÍTULO IV · DE LAS TARIFAS
 
 ###### Artículo 281.
 
@@ -3724,7 +3755,7 @@ La Secretaría determinará las medidas para que los menores de cuatro años ten
 
 En relación al servicio público en la modalidad de taxi, cuando la autoridad lo juzgue necesario a fin de garantizar el cobro de tarifas autorizadas, ordenará implementar en las unidades concesionadas, el dispositivo denominado taxímetro.
 
-#### Capítulo V · DEL SISTEMA DE COBRO Y PAGO DE LA TARIFA
+#### CAPÍTULO V · DEL SISTEMA DE COBRO Y PAGO DE LA TARIFA
 
 ###### Artículo 287.
 
@@ -3742,9 +3773,9 @@ La Secretaría determinará la subdivisión de los servicios del Sistema de Tran
 
 La Secretaría y los concesionarios definirán conjuntamente las especificaciones, cantidad y forma de adquisición de los equipos del sistema de cobro.
 
-### Título DÉCIMO · DEL SISTEMA ESTATAL DE TRANSPORTE
+### TÍTULO DÉCIMO · DEL SISTEMA ESTATAL DE TRANSPORTE
 
-#### Capítulo I · DE LA CLASIFICACIÓN DE TRANSPORTE
+#### CAPÍTULO I · DE LA CLASIFICACIÓN DE TRANSPORTE
 
 ###### Artículo 291.
 
@@ -3846,7 +3877,7 @@ Los programas de capacitación en materia de transporte podrán ser impartidos, 
 
 La Secretaría evaluará y supervisará la correcta impartición de los programas de capacitación a los que se refiere esta Ley; asimismo, en el ámbito de sus atribuciones administrativas y sin perjuicio de la intervención que corresponda a las autoridades federales competentes, verificará que los concesionarios de transporte público en las modalidades de transporte colectivo urbano, suburbano e intermunicipal, de taxi y servicio mixto, empleen para la prestación del servicio, únicamente operadores que gocen de prestaciones y acceso a la seguridad social, conforme a las disposiciones de la Ley Federal del Trabajo y demás ordenamientos aplicables. Esta disposición no aplicará en los casos en que la unidad utilizada para la prestación del servicio sea operada por el propio concesionario o permisionario.
 
-#### Capítulo II · DEL SISTEMA INTEGRADO DE TRANSPORTE MASIVO
+#### CAPÍTULO II · DEL SISTEMA INTEGRADO DE TRANSPORTE MASIVO
 
 ###### Artículo 300.
 
@@ -3862,7 +3893,7 @@ La constitución y los estatutos de cualquier persona moral que pretenda ser tit
 
 La Secretaría vigilará que la forma y bases de constitución de las personas morales que sean concesionarias, contribuyan a la modernización y el desempeño eficiente del sistema de transporte.
 
-#### Capítulo III · DE LA PUBLICIDAD EN EL SISTEMA DE TRANSPORTE
+#### CAPÍTULO III · DE LA PUBLICIDAD EN EL SISTEMA DE TRANSPORTE
 
 ###### Artículo 302.
 
@@ -3914,7 +3945,7 @@ VIII. Auto-reporte de posicionamiento cada minuto, y
 
 IX. Las demás que considere la Secretaría instalar.
 
-#### Capítulo IV · DE LAS ZONAS DE TRÁNSITO CONTROLADO
+#### CAPÍTULO IV · DE LAS ZONAS DE TRÁNSITO CONTROLADO
 
 ###### Artículo 307.
 
@@ -3956,9 +3987,9 @@ a. En las intersecciones se pueden diseñar las vialidades en efecto zigzag que 
 
 b. En zonas de baja densidad, en ocasiones, no se ocupa plenamente el estacionamiento en la vía. En este caso, mediante arbolado y mobiliario urbano, se puede mantener la alineación prevista.
 
-### Título DÉCIMO PRIMERO · DEL REGISTRO VEHICULAR Y DE MOVILIDAD
+### TÍTULO DÉCIMO PRIMERO · DEL REGISTRO VEHICULAR Y DE MOVILIDAD
 
-#### Capítulo I · DEL REGISTRO PÚBLICO DE MOVILIDAD
+#### CAPÍTULO I · DEL REGISTRO PÚBLICO DE MOVILIDAD
 
 ###### Artículo 311.
 
@@ -4030,7 +4061,7 @@ XI. De infracciones, sanciones y delitos relacionados con el transporte;
 
 XII. De operadores del transporte público;
 
-XIII. (DEROGADA, P.O. 26 DE AGOSTO DE 2022)
+XIII. DEROGADA, P.O. 26 DE AGOSTO DE 2022
 
 XIV. Las demás que sean necesarias a juicio de la Secretaría.
 
@@ -4076,7 +4107,7 @@ El titular, funcionarios y empleados del REPUMO, serán responsables de la confi
 
 De toda información, registro, folio, certificación que realice el REPUMO, deberá expedirse constancia por escrito debidamente firmada por el servidor público competente, previa exhibición y entrega del comprobante del pago de derechos que por este concepto realice el interesado, conforme a lo que disponga la Ley de Ingresos del Estado.
 
-#### Capítulo II · DEL REGISTRO PÚBLICO VEHÍCULAR
+#### CAPÍTULO II · DEL REGISTRO PÚBLICO VEHÍCULAR
 
 ###### Artículo 323.
 
@@ -4196,13 +4227,13 @@ Tratándose del registro de motocicletas, las solicitudes deberán satisfacer lo
 
 Los vehículos de propulsión humana y los de tracción animal deberán satisfacer los requisitos y condiciones que señale la autoridad.
 
-### Título DÉCIMO SEGUNDO · DE LAS CONCESIONES, PERMISOS Y AUTORIZACIONES PARA LA PRESTACIÓN DEL SERVICIO DE TRANSPORTE PÚBLICO
+### TÍTULO DÉCIMO SEGUNDO · DE LAS CONCESIONES, PERMISOS Y AUTORIZACIONES PARA LA PRESTACIÓN DEL SERVICIO DE TRANSPORTE PÚBLICO
 
-#### Capítulo I · DE LAS CONCESIONES
+#### CAPÍTULO I · DE LAS CONCESIONES
 
 ###### Artículo 341.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2022*
+*REFORMADO, P. O. 26 DE AGOSTO DE 2022*
 
 La prestación del servicio de transporte corresponde originariamente al titular del Poder Ejecutivo del Estado, quien lo podrá prestar de manera directa o a través de concesiones o permisos otorgados a personas físicas o morales constituidas con sujeción a las Leyes del país.
 
@@ -4212,11 +4243,9 @@ Las concesiones o permisos de transporte público son inembargables, imprescript
 
 ###### Artículo 342.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE JULIO DE 2026*
+*REFORMADO, P.O. 20 DE JULIO DE 2026*
 
 Las personas físicas o morales, para participar en la prestación del servicio público de transporte colectivo, requerirán obtener concesión según corresponda, expedida por la persona titular del Poder Ejecutivo del Estado por conducto de la Secretaría y estarán limitadas al número que esta determine, de conformidad a las necesidades de la prestación del servicio una vez que se hayan realizado el estudio de factibilidad, rentabilidad y viabilidad.
-
-*REFORMADO, P.O. 26 DE AGOSTO DE 2022*
 
 No se podrán expedir concesiones o permisos de transporte público sin el dictamen técnico emitido por la Comisión Técnica de Movilidad.
 
@@ -4228,15 +4257,9 @@ Previo a la expedición de una concesión o permiso, la persona titular de la Se
 
 Concluida dicha verificación, el procedimiento de análisis técnico, dictamen de la Comisión Técnica de Movilidad y resolución definitiva se desahogará conforme a los plazos y procedimiento que establezca el Reglamento.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2022*
-
 Las personas físicas o morales que cuenten con una concesión, permiso o cualquier otra autorización, deberán estar registradas en la Secretaría.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2022*
-
 Para el caso de renovación de concesión para el transporte colectivo de pasajeros, la persona física o moral, deberá solicitarlo por escrito seis meses previos a su vencimiento, acompañando la documentación requerida en los términos de Ley; en caso de no realizar la solicitud en el término establecido será causa de extinción, además de las señaladas en esta Ley.
-
-*REFORMADO, P.O. 26 DE AGOSTO DE 2022*
 
 Las concesiones únicamente se otorgarán a personas de nacionalidad mexicana, físicas o morales, según el servicio de que se trate, constituidas conforme a las Leyes del país.
 
@@ -4388,7 +4411,7 @@ La Comisión Técnica de Movilidad, determinará también la sustitución de las
 
 ###### Artículo 356.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE JULIO DE 2026*
+*REFORMADO, P.O. 20 DE JULIO DE 2026*
 
 La persona titular del Ejecutivo estatal, otorgará las concesiones a las personas físicas o morales, bajo los principios de imparcialidad, legalidad y transparencia, observando el siguiente procedimiento:
 
@@ -4426,11 +4449,13 @@ I. La antigüedad de los solicitantes como prestadores del servicio público, se
 
 II. El propio REPUMO, certificará si los solicitantes son o no titulares de concesiones del servicio público de transporte, indicando, en su caso, la modalidad, clase y datos del vehículo autorizado para operar al amparo de la misma.
 
-#### Capítulo II · DEL PROCEDIMIENTO DE CONCURSO O REGULARIZACIÓN PARA EL OTORGAMIENTO DE CONCESIONES
+#### CAPÍTULO II · DEL PROCEDIMIENTO DE CONCURSO O REGULARIZACIÓN
+
+PARA EL OTORGAMIENTO DE CONCESIONES
 
 ###### Artículo 359.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE JULIO DE 2026*
+*REFORMADO, P.O. 20 DE JULIO DE 2026*
 
 Quien tenga interés en obtener de la persona Titular del Ejecutivo del Estado, concesión o permiso para prestar el servicio público de transporte, deberá llenar el formato que para tal efecto expida la Secretaría y satisfacer los siguientes requisitos:
 
@@ -4510,7 +4535,7 @@ XIII. Informar al usuario con relación al seguro de responsabilidad civil que l
 
 XIV. Designar libremente, en caso de ser persona física el concesionario, a quien transmitir sus derechos derivados de la concesión, conforme al procedimiento establecido en el artículo siguiente de esta Ley.
 
-#### Capítulo III · DE LA VIGENCIA DE LAS CONCESIONES
+#### CAPÍTULO III · DE LA VIGENCIA DE LAS CONCESIONES
 
 ###### Artículo 362.
 
@@ -4518,29 +4543,31 @@ XIV. Designar libremente, en caso de ser persona física el concesionario, a qui
 
 La duración ordinaria de las concesiones para el servicio público de transporte colectivo de pasajeros y taxi será de diez años, y podrá prorrogarse a petición de sus titulares por periodos de igual tiempo, siempre que acrediten haber cumplido con las condiciones que para tal efecto se impongan y previo pago de derechos conforme a las leyes aplicables. Para otras modalidades de servicio concesionado, la duración será la que determine el Reglamento atendiendo a las características operativas de cada modalidad, sin poder ser inferior a cinco ni superior a diez años.
 
-#### Capítulo IV · DE LA CESIÓN DE DERECHOS DE LAS CONCESIONES
+#### CAPÍTULO IV
 
 ###### Artículo 363.
 
-(DEROGADO, P.O. 26 DE AGOSTO DE 2022)
+*DEROGADO, P.O. 26 DE AGOSTO DE 2022*
+
+DEROGADO, P.O. 26 DE AGOSTO DE 2022
 
 ###### Artículo 364.
 
-(DEROGADO, P.O. 26 DE AGOSTO DE 2022)
+DEROGADO, P.O. 26 DE AGOSTO DE 2022
 
 ###### Artículo 365.
 
-(DEROGADO, P.O. 26 DE AGOSTO DE 2022)
+DEROGADO, P.O. 26 DE AGOSTO DE 2022
 
 ###### Artículo 366.
 
-(DEROGADO, P.O. 26 DE AGOSTO DE 2022)
+DEROGADO, P.O. 26 DE AGOSTO DE 2022
 
 ###### Artículo 367.
 
-(DEROGADO, P.O. 26 DE AGOSTO DE 2022)
+DEROGADO, P.O. 26 DE AGOSTO DE 2022
 
-#### Capítulo V · DE LA NEGATIVA DEL OTORGAMIENTO DE CONCESIONES
+#### CAPÍTULO V · DE LA NEGATIVA DEL OTORGAMIENTO DE CONCESIONES
 
 ###### Artículo 368.
 
@@ -4552,7 +4579,7 @@ II. Cuando, con base en las opiniones, estudios y datos que proporcione la Comis
 
 III. Cuando la solicitud sea presentada por persona extranjera, que no acredite su calidad migratoria.
 
-#### Capítulo VI · DE LAS NUEVAS MODALIDADES DE TRANSPORTE PRIVADO DE PASAJEROS
+#### CAPÍTULO VI · DE LAS NUEVAS MODALIDADES DE TRANSPORTE PRIVADO DE PASAJEROS
 
 ###### Artículo 369.
 
@@ -4702,7 +4729,7 @@ V. Cumplir con las disposiciones fiscales y demás normatividad aplicable.
 
 El servicio de transporte contratado a través de aplicaciones móviles se prestará únicamente mediante una aplicación tecnológica y solicitado por el usuario a través de la misma, con posibilidad de seleccionar libremente el tipo de vehículo, acceso, modalidad de pago así como la facturación si lo desean; por lo que queda estrictamente prohibido a los conductores de vehículos mediante los que se preste el servicio de transporte a través de aplicaciones móviles aceptar paradas en la calle u ofertar de manera directa en la vía pública sus servicios.
 
-#### Capítulo VII · DE LAS APLICACIONES TECNOLÓGICAS
+#### CAPÍTULO VII · DE LAS APLICACIONES TECNOLÓGICAS
 
 ###### Artículo 379.
 
@@ -4730,7 +4757,9 @@ Las aplicaciones tecnológicas únicamente podrán generar cargos a los usuarios
 
 Las personas morales autorizadas que medien la contratación del servicio de transporte entre particulares y permisionarios a través de aplicaciones tecnológicas deberán cumplir con lo dispuesto por la normatividad aplicable en materia de protección de datos personales.
 
-#### Capítulo VIII · DE LOS PERMISOS PARA PRESTAR EL SERVICIO DE TRANSPORTE PRIVADO Y LOS SERVICIOS ESPECIALIZADOS
+#### CAPÍTULO VIII · DE LOS PERMISOS PARA PRESTAR EL SERVICIO DE TRANSPORTE
+
+PRIVADO Y LOS SERVICIOS ESPECIALIZADOS
 
 ###### Artículo 382.
 
@@ -4790,7 +4819,7 @@ El servicio especializado de transporte para personas con discapacidad, para su 
 
 Además, se regulará por los reglamentos, acuerdos, circulares, manuales de especificaciones técnicas y a las condiciones de operación que determine la Secretaría.
 
-#### Capítulo IX · DE LOS PERMISOS EXTRAORDINARIOS
+#### CAPÍTULO IX · DE LOS PERMISOS EXTRAORDINARIOS
 
 ###### Artículo 393.
 
@@ -4824,7 +4853,7 @@ IV. Los demás que resulten necesarios de conformidad con el motivo que de orige
 
 Los requisitos para este servicio serán presentados conforme a lo establecido en la normativa correspondiente, con las características y especificaciones que para tal efecto emita la Secretaría.
 
-#### Capítulo X · DE LOS PERMISOS PROVISIONALES
+#### CAPÍTULO X · DE LOS PERMISOS PROVISIONALES
 
 ###### Artículo 397.
 
@@ -4838,7 +4867,7 @@ II. A quien por disposición de autoridad jurisdiccional se le conceda la posibi
 
 Estos permisos y autorizaciones tendrán una vigencia máxima de sesenta días, renovables en tanto subsista la situación que originó su expedición y se tramitará de acuerdo al procedimiento que para el efecto se establezca en el reglamento respectivo.
 
-#### Capítulo XI · DE LAS CAUSAS DE EXTINCIÓN DE LAS AUTORIZACIONES, CONCESIONES Y PERMISOS
+#### CAPÍTULO XI · DE LAS CAUSAS DE EXTINCIÓN DE LAS AUTORIZACIONES, CONCESIONES Y PERMISOS
 
 ###### Artículo 398.
 
@@ -4860,11 +4889,11 @@ V. La omisión del pago de las contribuciones relacionadas con las autorizacione
 
 VI. Revocación;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 26 DE AGOSTO DE 2022*
+*REFORMADA [ADICIONADA], P.O. 26 DE AGOSTO DE 2022*
 
 VII. Mediante dictamen técnico que emita la Comisión Técnica de Movilidad, y
 
-*ADICIONADA [N. DE E. REUBICADA], P.O. 26 DE AGOSTO DE 2022*
+*ADICIONADA [ANTES FRACCIÓN VII] P.O. 26 DE AGOSTO DE 2022*
 
 VIII. Las demás que se deriven de la presente Ley y/o que se establezcan en su Reglamento.
 
@@ -4886,7 +4915,7 @@ En el caso previsto en la fracción II de este artículo, la Secretaría podrá 
 
 ###### Artículo 400.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE JULIO DE 2026*
+*REFORMADO, P.O. 20 DE JULIO DE 2026*
 
 La extinción de una autorización o permiso, por cualquiera de las causas establecidas en este ordenamiento u otros aplicables, será declarada administrativamente por la Secretaría.
 
@@ -4898,9 +4927,9 @@ Tratándose de concesiones de servicio público de transporte, la Comisión Téc
 
 En ambos supuestos se garantizará el derecho de audiencia y defensa de la persona titular afectada, conforme a lo establecido en el Reglamento y en la Ley de Justicia y Procedimientos Administrativos del Estado de Nayarit.
 
-### Título DÉCIMO TERCERO · DE LOS SUJETOS RELACIONADOS CON EL TRANSPORTE PÚBLICO Y PRIVADO
+### TÍTULO DÉCIMO TERCERO · DE LOS SUJETOS RELACIONADOS CON EL TRANSPORTE PÚBLICO Y PRIVADO
 
-#### Capítulo I · DE LOS CONCESIONARIOS Y PERMISIONARIOS
+#### CAPÍTULO I · DE LOS CONCESIONARIOS Y PERMISIONARIOS
 
 ###### Artículo 401.
 
@@ -4972,7 +5001,7 @@ XI. Realizar, alentar, permitir y participar en conductas que constituyan violen
 
 XII. Las demás que les establezca esta Ley, los reglamentos respectivos y demás disposiciones aplicables.
 
-#### Capítulo II · DE LOS OPERADORES DEL SERVICIO DE TRANSPORTE PÚBLICO
+#### CAPÍTULO II · DE LOS OPERADORES DEL SERVICIO DE TRANSPORTE PÚBLICO
 
 ###### Artículo 403.
 
@@ -4982,7 +5011,9 @@ Cuando el concesionario o permisionario no preste de manera directa el servicio 
 
 En todos los casos, los operadores deberán haber aprobado los cursos y programas de capacitación permanente que impartirá la Secretaría o el ente reconocido por éste, en los términos del reglamento de la presente Ley.
 
-#### Capítulo III · DE LA CAPACITACIÓN DE LOS OPERADORES DEL TRANSPORTE PÚBLICO DE PASAJEROS
+#### CAPÍTULO III · DE LA CAPACITACIÓN DE LOS OPERADORES
+
+DEL TRANSPORTE PÚBLICO DE PASAJEROS
 
 ###### Artículo 404.
 
@@ -4998,7 +5029,7 @@ Cualquier otro tipo de curso o programa de capacitación que impartan los munici
 
 Los cursos y programas de capacitación para los operadores de los servicios público y especial de transporte tendrán como finalidad mejorar las actitudes y aptitudes en la prestación del citado servicio.
 
-#### Capítulo IV · DE LOS USUARIOS DEL SERVICIO DE TRANSPORTE PÚBLICO
+#### CAPÍTULO IV · DE LOS USUARIOS DEL SERVICIO DE TRANSPORTE PÚBLICO
 
 ###### Artículo 406.
 
@@ -5034,7 +5065,7 @@ El usuario que no pueda presentar el recibo que le hubiere sido expedido al entr
 
 Los usuarios tienen interés legítimo y en consecuencia el derecho de denunciar ante la Secretaría, cualquier irregularidad que en su perjuicio haya sido ocasionado por los conductores, así como en la prestación del servicio público y especializado de transporte.
 
-#### Capítulo V · DE LA SUPERVISIÓN, VIGILANCIA Y EVALUACIÓN DEL SERVICIO
+#### CAPÍTULO V · DE LA SUPERVISIÓN, VIGILANCIA Y EVALUACIÓN DEL SERVICIO
 
 ###### Artículo 411.
 
@@ -5064,7 +5095,7 @@ Las disposiciones y sanciones que establece la presente Ley y sus reglamentos, d
 
 La Secretaría deberá buscar los mecanismos necesarios para facilitar a los usuarios las denuncias de cualquier irregularidad en la prestación del servicio de transporte público; para ello, se deberán observar los principios de oportunidad, imparcialidad, integridad y gratuidad, otorgando de forma expedita atención al quejoso e informar sobre las resoluciones adoptadas.
 
-#### Capítulo VI · DE LA EDUCACIÓN VIAL
+#### CAPÍTULO VI · DE LA EDUCACIÓN VIAL
 
 ###### Artículo 417.
 
@@ -5134,7 +5165,7 @@ Para cumplir con lo dispuesto por los artículos anteriores, la Secretaría podr
 
 La Secretaría podrá asimismo, celebrar los convenios necesarios con las autoridades competentes, para instrumentar los programas que deberán ser impartidos por los concesionarios y permisionarios en la capacitación de sus trabajadores.
 
-#### Capítulo VII · DE LOS MANUALES O GUÍAS DEL CONDUCTOR Y DE LOS PEATONES
+#### CAPÍTULO VII · DE LOS MANUALES O GUÍAS DEL CONDUCTOR Y DE LOS PEATONES
 
 ###### Artículo 424.
 
@@ -5172,7 +5203,7 @@ XI. Conservación y seguridad de los vehículos.
 
 La Secretaría propondrá a las autoridades educativas del Estado la integración de los manuales o guías a que se refiere esta Ley a fin de que se incorporen, a los programas relativos a la materia de educación cívica que se imparte en los planteles de educación básica.
 
-#### Capítulo VIII · DE LA MOVILIDAD URBANA NO MOTORIZADA
+#### CAPÍTULO VIII · DE LA MOVILIDAD URBANA NO MOTORIZADA
 
 ###### Artículo 427.
 
@@ -5182,9 +5213,9 @@ Los proyectos de infraestructura para crear ciclovías en las vialidades existen
 
 Los proyectos de infraestructura para crear ciclovías en las vialidades nuevas o en fraccionamientos de nueva creación, deberán seguir los lineamientos señalados en la Ley en la materia y deberán estar incluidos en el Dictamen de Congruencia que al efecto emitirá la Secretaría de Infraestructura del Gobierno del Estado.
 
-### Título DÉCIMO CUARTO · DE LAS SANCIONES, INFRACCIONES, CONTROLES ADMINISTRATIVOS Y DE LOS RECURSOS
+### TÍTULO DÉCIMO CUARTO · DE LAS SANCIONES, INFRACCIONES, CONTROLES ADMINISTRATIVOS Y DE LOS RECURSOS
 
-#### Capítulo I · DISPOSICIONES GENERALES
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 429.
 
@@ -5394,7 +5425,7 @@ c) Huir con o sin vehículo del lugar del accidente;
 
 d) Por conducir un vehículo automotor utilizando aparatos electrónicos de comunicación o cualquier otro análogo que representen un distractor para la conducción segura; exceptuando a los conductores que operen aparatos de radio frecuencia por motivo de su trabajo, así como, los vehículos de seguridad pública y ambulancias, y
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 26 DE AGOSTO DE 2022*
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE AGOSTO DE 2022*
 
 e) A quien conduzca cualquier vehículo bajo los efectos de sustancias psicotrópicas, estupefacientes o cualquier otra que altere el comportamiento de las personas o se encuentren en los supuestos del tercer párrafo del artículo 155 de esta Ley, así como arresto inconmutable de entre veinte y treinta y seis horas y de una a tres jornadas de trabajo a favor de la comunidad.
 
@@ -5414,13 +5445,13 @@ b) A quien oferte o preste el servicio público de transporte concesionado, sin 
 
 *REFORMADO, P.O. 26 DE AGOSTO DE 2022*
 
-c) A quien conduzca unidades de transporte de pasajeros o de carga bajo los efectos de sustancias psicotrópicas, estupefacientes o cualquier otra que altere el comportamiento de las personas o bajo los efectos del alcohol en los términos del artículo 155 de esta Ley, así como arresto inconmutable de entre veinte y treinta y seis horas y de una a tres jornadas de trabajo a favor de la comunidad.
+c) A quien conduzca unidades de transporte de pasajeros o de carga bajo los efectos de sustancias psicotrópicas, estupefacientes o cualquier otra que altere el comportamiento de las personas o bajo los efectos del alcohol en los términos del artículo 155 de esta Ley, así como arresto inconmutable de entre veinte y treinta y seis horas y de una a tres jornadas de trabajo a favor de la comunidad;
 
 *REFORMADO, P.O. 26 DE AGOSTO DE 2022*
 
 d) Si la infracción a que se refiere el inciso c) de la presente fracción, se comete prestando el servicio público de transporte concesionado, la multa aumentará de cien a ciento veinte días de la UMA;
 
-e) (DEROGADO, P.O. 26 DE AGOSTO DE 2022)
+e) DEROGADO, P.O. 26 DE AGOSTO DE 2022
 
 f) Por conducir un vehículo automotor destinado al servicio público y especializado utilizando aparatos electrónicos de comunicación o cualquier otro análogo que representen un distractor para la conducción segura; exceptuando a los conductores que operen aparatos de radio frecuencia por motivo de su trabajo.
 
@@ -5430,7 +5461,7 @@ VII. Se aplicará multa de 100 hasta 200 veces la UMA a quien altere por cualqui
 
 Los conductores de vehículos destinados al servicio de transporte público en cualquiera de sus modalidades que presenten algún grado de ingesta de alcohol, ya sea por medio de la sangre, aire expirado u orina o se detecte algún grado en el cuerpo de sustancias psicotrópicas, estupefacientes o cualquier otra que altere el comportamiento de las personas y produzca dependencia física o psicológica, se harán acreedores a la aplicación de la sanción pecuniaria contemplada en el presente ordenamiento y además a la suspensión de la licencia de manejo por un periodo de 15 hasta 60 días.
 
-#### Capítulo II · DE LAS INFRACCIONES, SU APLICACIÓN, CALIFICACIÓN Y EJECUCIÓN
+#### CAPÍTULO II · DE LAS INFRACCIONES, SU APLICACIÓN, CALIFICACIÓN Y EJECUCIÓN
 
 ###### Artículo 434.
 
@@ -5456,7 +5487,7 @@ El crédito fiscal derivado de una multa, podrá pagarse sin recargo alguno, den
 
 Si el infractor dentro de los diez días hábiles que sigan a la fecha de la infracción cubre el pago de la sanción impuesta, ésta podrá ser reducida hasta en un cincuenta por ciento.
 
-#### Capítulo III · DEL RECURSO DE REVISIÓN Y DE INCONFORMIDAD
+#### CAPÍTULO III · DEL RECURSO DE REVISIÓN Y DE INCONFORMIDAD
 
 ###### Artículo 438.
 
@@ -5492,61 +5523,33 @@ I. Los actos y resoluciones dictados por las autoridades estatales y municipales
 
 ## TRANSITORIOS
 
-**Transitorio PRIMERO.**
+PRIMERO. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
 
-La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
+SEGUNDO. La Ley de Movilidad para el Estado de Nayarit, deberá publicarse en el Periódico Oficial, Órgano del Gobierno del Estado del Nayarit.
 
-**Transitorio SEGUNDO.**
+TERCERO. Se abroga la Ley de Tránsito y Transporte del Estado de Nayarit, con numero de decreto 8066 publicada en el Periódico Oficial, Órgano del Gobierno del Estado del Nayarit con fecha 17 de diciembre de 1997.
 
-La Ley de Movilidad para el Estado de Nayarit, deberá publicarse en el Periódico Oficial, Órgano del Gobierno del Estado del Nayarit.
+CUARTO. Se derogan todas aquellas disposiciones que se opongan al presente ordenamiento.
 
-**Transitorio TERCERO.**
+QUINTO. El Ejecutivo del Estado deberá expedir el Reglamento de la Ley de Movilidad para el Estado de Nayarit, dentro de los 180 días contados a la entrada en vigor de la presente Ley.
 
-Se abroga la Ley de Tránsito y Transporte del Estado de Nayarit, con numero de decreto 8066 publicada en el Periódico Oficial, Órgano del Gobierno del Estado del Nayarit con fecha 17 de diciembre de 1997.
+SEXTO. Los ayuntamientos deberán expedir o adecuar los reglamentos municipales que deriven de esta Ley, dentro de los noventa días posteriores a la entrada en vigor de la presente Ley y su reglamento, permaneciendo entre tanto vigentes los reglamentos municipales existentes, en todo aquello que no se oponga al contenido de la presente Ley.
 
-**Transitorio CUARTO.**
+SÉPTIMO. El Reglamento Interior de la Secretaría de Movilidad del Estado de Nayarit y las reformas al Reglamento Interior de la Secretaría General de Gobierno deberán expedirse en un término de noventa días contado a partir de la publicación de la presente Ley.
 
-Se derogan todas aquellas disposiciones que se opongan al presente ordenamiento.
+OCTAVO. Las obligaciones y compromisos adquiridos por la Dirección General de Tránsito y Transporte del Gobierno del Estado de Nayarit, para la realización de sus funciones sustantivas, serán asumidas por la Secretaría y corresponderá a este continuar su cumplimiento.
 
-**Transitorio QUINTO.**
+NOVENO. Cualquier referencia en leyes, decretos, contratos, convenios y demás instrumentos normativos, que se haga a la Dirección General de Tránsito y Transporte del Gobierno del Estado de Nayarit, se entenderá hecha a la Secretaría de Movilidad.
 
-El Ejecutivo del Estado deberá expedir el Reglamento de la Ley de Movilidad para el Estado de Nayarit, dentro de los 180 días contados a la entrada en vigor de la presente Ley.
+DÉCIMO. La Secretaría General de Gobierno se coordinará con la Secretaría de Administración Finanzas del Gobierno del Estado, para realizar las acciones conducentes a efecto de que la Secretaría entre en funciones, como órgano centralizado del Gobierno del Estado de Nayarit en los términos señalados en el Artículo Primero.
 
-**Transitorio SEXTO.**
+DÉCIMO PRIMERO. Las Secretarías de Administración Finanzas y de Contraloría General, acompañarán en el proceso de modificación de la estructura de la Dirección General de Tránsito y Transporte del Gobierno del Estado de Nayarit.
 
-Los ayuntamientos deberán expedir o adecuar los reglamentos municipales que deriven de esta Ley, dentro de los noventa días posteriores a la entrada en vigor de la presente Ley y su reglamento, permaneciendo entre tanto vigentes los reglamentos municipales existentes, en todo aquello que no se oponga al contenido de la presente Ley.
+DÉCIMO SEGUNDO. Las concesiones, permisos y autorizaciones, otorgadas con apego a la Ley que se abroga, conservarán su vigencia, debiendo regirse en lo sucesivo y sin perjuicio de los derechos adquiridos, por las disposiciones de la presente Ley y su reglamentación.
 
-**Transitorio SÉPTIMO.**
+DÉCIMO TERCERO. Los trámites y procedimientos administrativos, los de aplicación de sanciones y la substanciación de los recursos iniciados o interpuestos antes de la entrada en vigor de la presente Ley, serán concluidos y resueltos por las autoridades correspondientes, de conformidad con las disposiciones legales vigentes al momento de su inicio o aplicación respectivos.
 
-El Reglamento Interior de la Secretaría de Movilidad del Estado de Nayarit y las reformas al Reglamento Interior de la Secretaría General de Gobierno deberán expedirse en un término de noventa días contado a partir de la publicación de la presente Ley.
-
-**Transitorio OCTAVO.**
-
-Las obligaciones y compromisos adquiridos por la Dirección General de Tránsito y Transporte del Gobierno del Estado de Nayarit, para la realización de sus funciones sustantivas, serán asumidas por la Secretaría y corresponderá a este continuar su cumplimiento.
-
-**Transitorio NOVENO.**
-
-Cualquier referencia en leyes, decretos, contratos, convenios y demás instrumentos normativos, que se haga a la Dirección General de Tránsito y Transporte del Gobierno del Estado de Nayarit, se entenderá hecha a la Secretaría de Movilidad.
-
-**Transitorio DÉCIMO.**
-
-La Secretaría General de Gobierno se coordinará con la Secretaría de Administración Finanzas del Gobierno del Estado, para realizar las acciones conducentes a efecto de que la Secretaría entre en funciones, como órgano centralizado del Gobierno del Estado de Nayarit en los términos señalados en el Artículo Primero.
-
-**Transitorio DÉCIMO PRIMERO.**
-
-Las Secretarías de Administración Finanzas y de Contraloría General, acompañarán en el proceso de modificación de la estructura de la Dirección General de Tránsito y Transporte del Gobierno del Estado de Nayarit.
-
-**Transitorio DÉCIMO SEGUNDO.**
-
-Las concesiones, permisos y autorizaciones, otorgadas con apego a la Ley que se abroga, conservarán su vigencia, debiendo regirse en lo sucesivo y sin perjuicio de los derechos adquiridos, por las disposiciones de la presente Ley y su reglamentación.
-
-**Transitorio DÉCIMO TERCERO.**
-
-Los trámites y procedimientos administrativos, los de aplicación de sanciones y la substanciación de los recursos iniciados o interpuestos antes de la entrada en vigor de la presente Ley, serán concluidos y resueltos por las autoridades correspondientes, de conformidad con las disposiciones legales vigentes al momento de su inicio o aplicación respectivos.
-
-**Transitorio DÉCIMO CUARTO.**
-
-A efecto de actualizar el Registro Estatal de Concesiones y Permisos, para contar con un control adecuado de las concesiones del servicio público de transporte y brindar certeza jurídica a quienes de manera continua y permanente lo han venido prestando sin contar formalmente con el acto administrativo de concesionamiento o con el título de concesión correspondiente, la Secretaría de Movilidad, instrumentará un programa de regularización, el que se publicará en el Periódico Oficial Órgano del Gobierno del Estado para quienes se encuentren en alguno de los supuestos siguientes:
+DÉCIMO CUARTO. A efecto de actualizar el Registro Estatal de Concesiones y Permisos, para contar con un control adecuado de las concesiones del servicio público de transporte y brindar certeza jurídica a quienes de manera continua y permanente lo han venido prestando sin contar formalmente con el acto administrativo de concesionamiento o con el título de concesión correspondiente, la Secretaría de Movilidad, instrumentará un programa de regularización, el que se publicará en el Periódico Oficial Órgano del Gobierno del Estado para quienes se encuentren en alguno de los supuestos siguientes:
 
 I. Se ostenten como concesionarios y se encuentran prestando el servicio público en virtud de un número económico otorgado a su nombre por la dirección general de tránsito y transporte sin que se hubiere concluido el procedimiento de otorgamiento de concesión correspondiente;
 
@@ -5568,41 +5571,25 @@ Los derechos por otorgamiento de concesión, por la transmisión de derechos de 
 
 La Comisión Técnica de Movilidad determinará la cancelación administrativa previa justificación de los registros de expedientes de concesiones respecto de los cuales no se tenga certeza en cuanto a su otorgamiento, titularidad o prestación del servicio.
 
-**Transitorio DÉCIMO QUINTO.**
+DÉCIMO QUINTO. A partir de la publicación de la presente Ley, se deberá incluir en la Ley de Ingresos para el Estado de Nayarit para el Ejercicio Fiscal 2020, los conceptos de cobro el relativo al permiso para prestar el servicio privado de pasajeros a través de aplicaciones móviles.
 
-A partir de la publicación de la presente Ley, se deberá incluir en la Ley de Ingresos para el Estado de Nayarit para el Ejercicio Fiscal 2020, los conceptos de cobro el relativo al permiso para prestar el servicio privado de pasajeros a través de aplicaciones móviles.
+DÉCIMO SEXTO. En un término de trecientos sesenta y cinco días contados días a partir de la entrada en vigor de la Ley deberá realizarse el Programa Integral de Movilidad Sustentable del Estado en alineación al Gran Plan Estatal y al Programa Estatal de Ordenamiento Territorial y Desarrollo Urbano.
 
-**Transitorio DÉCIMO SEXTO.**
+DÉCIMO SÉPTIMO. Posterior a la culminación del Programa Integral de Movilidad Sustentable del Estado, los ayuntamientos deberán realizar sus Programas integrales de Movilidad Sustentable Municipales.
 
-En un término de trecientos sesenta y cinco días contados días a partir de la entrada en vigor de la Ley deberá realizarse el Programa Integral de Movilidad Sustentable del Estado en alineación al Gran Plan Estatal y al Programa Estatal de Ordenamiento Territorial y Desarrollo Urbano.
+DÉCIMO OCTAVO. Dentro de los primeros cinco años contados a partir de la entrada en vigor de la presente Ley, se utilizará la aportación económica recaudada del servicio privado de pasajeros a través de aplicaciones móviles destinada hacia el Fondo para la Movilidad Sustentable, exclusivamente a la actualización y mejoramiento del parque vehicular y la prestación del servicio de taxi.
 
-**Transitorio DÉCIMO SÉPTIMO.**
-
-Posterior a la culminación del Programa Integral de Movilidad Sustentable del Estado, los ayuntamientos deberán realizar sus Programas integrales de Movilidad Sustentable Municipales.
-
-**Transitorio DÉCIMO OCTAVO.**
-
-Dentro de los primeros cinco años contados a partir de la entrada en vigor de la presente Ley, se utilizará la aportación económica recaudada del servicio privado de pasajeros a través de aplicaciones móviles destinada hacia el Fondo para la Movilidad Sustentable, exclusivamente a la actualización y mejoramiento del parque vehicular y la prestación del servicio de taxi.
-
-**Transitorio DÉCIMO NOVENO.**
-
-La Secretaría y los concesionarios del servicio crearán un fideicomiso, que se encargue de administrar el Sistema de Recaudo y la distribución de los ingresos provenientes de la tarifa y de la administración del sistema del servició público de transporte colectivo, así como de recursos aportados por otras instancias para infraestructura, en los términos que para tal efecto establezcan en las reglas de operación del fideicomiso.
+DÉCIMO NOVENO. La Secretaría y los concesionarios del servicio crearán un fideicomiso, que se encargue de administrar el Sistema de Recaudo y la distribución de los ingresos provenientes de la tarifa y de la administración del sistema del servició público de transporte colectivo, así como de recursos aportados por otras instancias para infraestructura, en los términos que para tal efecto establezcan en las reglas de operación del fideicomiso.
 
 Este fidecomiso entrara en funciones una vez que se homologue el sistema de cobro y el modelo de trasporte público en esquema empresarial.
 
 La entidad fiduciaria será aquella encargada de administrar los recursos producto de los ingresos del Sistema de Recaudo y distribuir en la cuantía establecida por el organismo, los recursos a que tiene derecho cada uno de los agentes del Sistema de Transporte Público por la operación del mismo.
 
-**Transitorio VIGÉSIMO.**
+VIGÉSIMO. La Comisión Técnica de Movilidad, podrá realizar el análisis respectivo de actualización de tarifa hasta el año 2022.
 
-La Comisión Técnica de Movilidad, podrá realizar el análisis respectivo de actualización de tarifa hasta el año 2022.
+VIGÉSIMO PRIMERO. La Secretaria de Movilidad dentro de los 180 días contados a la entrada en vigor de la presente Ley, creara el Registro Público de Movilidad.
 
-**Transitorio VIGÉSIMO.**
-
-PRIMERO. La Secretaria de Movilidad dentro de los 180 días contados a la entrada en vigor de la presente Ley, creara el Registro Público de Movilidad.
-
-**Transitorio VIGÉSIMO.**
-
-SEGUNDO. A efecto de realizar la regularización del transporte de carga dentro del transporte público y realizar el otorgamiento de concesiones a las personas físicas o morales que en la actualidad se encuentran realizando esta actividad y a fin regularizar su estatus jurídico e incorporar los datos correspondientes a el Registro Público de Movilidad, para contar con un control adecuado de las concesiones del servicio público de transporte y brindar certeza jurídica a quienes de manera continua y permanente lo han venido prestando sin contar formalmente con el acto administrativo de concesionamiento o con el título de concesión correspondiente, la Secretaría de Movilidad, instrumentará un programa de regularización, para que quienes se ostenten como permisionarios o acrediten que se encuentran prestando el servicio, contando con vehículos con las especificaciones técnicas requeridas en la presente Ley.
+VIGÉSIMO SEGUNDO. A efecto de realizar la regularización del transporte de carga dentro del transporte público y realizar el otorgamiento de concesiones a las personas físicas o morales que en la actualidad se encuentran realizando esta actividad y a fin regularizar su estatus jurídico e incorporar los datos correspondientes a el Registro Público de Movilidad, para contar con un control adecuado de las concesiones del servicio público de transporte y brindar certeza jurídica a quienes de manera continua y permanente lo han venido prestando sin contar formalmente con el acto administrativo de concesionamiento o con el título de concesión correspondiente, la Secretaría de Movilidad, instrumentará un programa de regularización, para que quienes se ostenten como permisionarios o acrediten que se encuentran prestando el servicio, contando con vehículos con las especificaciones técnicas requeridas en la presente Ley.
 
 El programa deberá iniciarse a más tardar dentro de los ciento veinte días siguientes a la entrada en vigor del presente decreto.
 
@@ -5612,150 +5599,286 @@ El titular del Poder Ejecutivo del Estado, dentro del programa de regularizació
 
 La Comisión Técnica de Movilidad determinará la cancelación administrativa previa justificación de los registros de expedientes de concesiones respecto de los cuales no se tenga certeza en cuanto a su otorgamiento, titularidad o prestación del servicio.
 
-**Transitorio VIGÉSIMO.**
+VIGÉSIMO TERCERO. El Titular del Poder Ejecutivo del Estado, dentro de los 180 días contados a partir de la entrada en vigor de la presente Ley nombrara a los integrantes de la Comisión Técnica de Movilidad. En tanto el Titular del Poder Ejecutivo del Estado no designe a los integrantes de la Comisión Técnica de Movilidad los integrantes de la Comisión Técnica de Transporte asumirán sus funciones.
 
-TERCERO. El Titular del Poder Ejecutivo del Estado, dentro de los 180 días contados a partir de la entrada en vigor de la presente Ley nombrara a los integrantes de la Comisión Técnica de Movilidad. En tanto el Titular del Poder Ejecutivo del Estado no designe a los integrantes de la Comisión Técnica de Movilidad los integrantes de la Comisión Técnica de Transporte asumirán sus funciones.
+VIGÉSIMO CUARTO. El Registro Público de Movilidad, dentro de los 180 días contados a partir de que entre en funciones, instrumentará un programa de inscripción de los conductores del transporte público asentando la antigüedad que tienen en ejercicio de su función, para lo cual, el Registro Público de Movilidad, tomará en consideración la documentación que presenten los conductores del transporte público, misma que deberá dar certeza de su antigüedad y permanencia en la conducción de unidades del transporte público.
 
-**Transitorio VIGÉSIMO.**
-
-CUARTO. El Registro Público de Movilidad, dentro de los 180 días contados a partir de que entre en funciones, instrumentará un programa de inscripción de los conductores del transporte público asentando la antigüedad que tienen en ejercicio de su función, para lo cual, el Registro Público de Movilidad, tomará en consideración la documentación que presenten los conductores del transporte público, misma que deberá dar certeza de su antigüedad y permanencia en la conducción de unidades del transporte público.
-
-D A D O en la Sala de Sesiones "Lic. Benito Juárez García" recinto oficial del Honorable Congreso del Estado de Nayarit, en Tepic, su Capital a los tres días del mes de diciembre del año dos mil diecinueve.
+D A D O en la Sala de Sesiones “Lic. Benito Juárez García” recinto oficial del Honorable Congreso del Estado de Nayarit, en Tepic, su Capital a los tres días del mes de diciembre del año dos mil diecinueve.
 
 Dip. Leopoldo Domínguez González, Presidente.- Rúbrica.- Dip. Margarita Morán Flores, Secretaria.- Rúbrica.- Dip. Marisol Sánchez Navarro, Secretaria.- Rúbrica.
 
 Y en cumplimiento a lo dispuesto en la Fracción II del Artículo 69 de la Constitución Política del Estado y para su debida observancia, promulgo el presente Decreto en la Residencia del Poder Ejecutivo de Nayarit en Tepic su capital, a los treinta días del mes de diciembre de dos mil diecinueve.- L.C. ANTONIO ECHEVARRÍA GARCÍA.- Rúbrica.- El Secretario General de Gobierno, Lic. José Antonio Serrano Guzmán.- Rúbrica.
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+*NOTA DE EDITOR: A CONTINUACIÓN, SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE ENMIENDAS A LA PRESENTE LEY*
 
-P.O. 6 DE AGOSTO DE 2021.
+P.O. 6 DE AGOSTO DE 2021
 
-*[N. DE E. TRANSITORIO DEL "DECRETO QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA LEY DE MOVILIDAD DEL ESTADO DE NAYARIT".]*
+ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
 
-**Transitorio ÚNICO.**
+P.O. 11 DE MAYO DE 2022
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
 
-P.O. 11 DE MAYO DE 2022.
+SEGUNDO. Los Ayuntamientos deberán armonizar sus respectivos reglamentos en materia de tránsito y movilidad en lo referente al presente Decreto dentro de los noventa días contados a partir de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO QUE REFORMA Y ADICIONA El ARTÍCULO 432 DE LA LEY DE MOVILIDAD DEL ESTADO DE NAYARIT”.]*
+TERCERO. Durante el periodo de 90 días naturales posteriores a la entrada en vigor del presente Decreto, los Ayuntamientos emprenderán campañas de información, concientización y respeto al ciclista; así mismo, durante el mismo plazo, las autoridades viales solo podrán amonestar a los infractores.
 
-**Transitorio PRIMERO.**
+P.O. 26 DE AGOSTO DE 2022
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
 
-**Transitorio SEGUNDO.**
+SEGUNDO. En un plazo no mayor a 90 días hábiles posteriores a la entrada en vigor del presente Decreto, se deberán realizar las adecuaciones reglamentarias.
 
-Los Ayuntamientos deberán armonizar sus respectivos reglamentos en materia de tránsito y movilidad en lo referente al presente Decreto dentro de los noventa días contados a partir de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
+*FE DE ERRATAS, P.O. 20 DE SEPTIEMBRE DE 2022*
 
-**Transitorio TERCERO.**
+Tratándose de las Concesiones de Transporte Público otorgadas a través del programa “Apoyo al Volante” en el año 2022, se tendrá la obligación de destinar unidades vehiculares en perfectas condiciones de uso, las cuales deberán tener una antigüedad máxima de 7 años a la fecha del otorgamiento.
 
-Durante el periodo de 90 días naturales posteriores a la entrada en vigor del presente Decreto, los Ayuntamientos emprenderán campañas de información, concientización y respeto al ciclista; así mismo, durante el mismo plazo, las autoridades viales solo podrán amonestar a los infractores.
+*FE DE ERRATAS, P.O. 20 DE SEPTIEMBRE DE 2022*
 
-P.O. 26 DE AGOSTO DE 2022.
+P.O. 4 DE ABRIL DE 2023
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE MOVILIDAD DEL ESTADO DE NAYARIT, EN MATERIA DE CONCESIONES O PERMISOS DE TRANSPORTE”.]*
+ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial Órgano del Gobierno del Estado de Nayarit.
 
-**Transitorio PRIMERO.**
+P.O. 1 DE MARZO DE 2024
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación, en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
 
-**Transitorio SEGUNDO.**
+SEGUNDO. Comuníquese el Decreto a los Ayuntamientos de la Entidad, para los efectos conducentes.
 
-En un plazo no mayor a 90 días hábiles posteriores a la entrada en vigor del presente Decreto, se deberán realizar las adecuaciones reglamentarias.
+TERCERO. Comuníquese el presente Decreto al Sistema para el Desarrollo Integral de la Familia del Estado de Nayarit, al Instituto Estatal Electoral de Nayarit, a la Universidad Autónoma de Nayarit, al Consejo Estatal para la Inclusión de Personas con Discapacidad de Nayarit y a la Comisión de Defensa de los Derechos Humanos para el Estado de Nayarit, como autoridades parte del Convenio de Colaboración en Materia de Proceso de Consulta a Personas con Discapacidad del Estado de Nayarit de fecha trece de julio de dos mil veintitrés, para su conocimiento y efectos correspondientes.
 
-(F. DE E., P.O. 20 DE SEPTIEMBRE DE 2022)
+CUARTO. El presente Decreto, deberá publicarse en lenguaje accesible y comprensible, utilizando toda herramienta o sistema que permita cumplir dicho elemento de accesibilidad para las personas con discapacidad.
 
-Tratándose de las Concesiones de Transporte Público otorgadas a través del programa "Apoyo al Volante" en el año 2022, se tendrá la obligación de destinar unidades vehiculares en perfectas condiciones de uso, las cuales deberán tener una antigüedad máxima de 7 años a la fecha del otorgamiento.
+P.O. 8 DE ABRIL DE 2024
 
-P.O. 4 DE ABRIL DE 2023.
+PRIMERO. El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado del Nayarit.
 
-*[N. DE E. TRANSITORIO DEL "DECRETO QUE ADICIONA UNA FRACCIÓN AL ARTÍCULO 31 DE LA LEY DE MOVILIDAD DEL ESTADO DE NAYARIT".]*
+SEGUNDO. Notifíquese el presente Decreto para sus efectos conducentes, a las personas titulares de la Secretaría de Desarrollo Sustentable y de la Secretaría de Movilidad.
 
-**Transitorio ÚNICO.**
+P.O. 17 DE ABRIL DE 2024
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial Órgano del Gobierno del Estado de Nayarit.
+PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
 
-P.O. 1 DE MARZO DE 2024.
+SEGUNDO.- En un plazo no mayor a 360 días hábiles, el Honorable Congreso del Estado deberá realizar la armonización de las leyes relacionadas para la implementación del presente Decreto.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO QUE REFORMA Y ADICIONA EL ARTÍCULO 24 DE LA LEY (SIC) MOVILIDAD DEL ESTADO DE NAYARIT, EN MATERIA DE PROTECCIÓN A LA MOVILIDAD DE LAS PERSONAS CON DISCAPACIDAD EN ESPACIOS PRIVADOS DE ATENCIÓN AL PÚBLICO".]*
+TERCERO.- En un plazo no mayor a 360 días hábiles, deberán armonizarse los reglamentos, acuerdos y demás disposiciones normativas que tengan relación con el presente Decreto.
 
-**Transitorio PRIMERO.**
+CUARTO.- De manera paulatina y en atención a la disponibilidad presupuestaria, deberá atenderse las obligaciones en materia de infraestructura y servicios bajo el principio de accesibilidad.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación, en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
+QUINTO.- Se derogan las disposiciones contrarias al presente Decreto.
 
-**Transitorio SEGUNDO.**
+P.O. 15 DE SEPTIEMBRE DE 2025
 
-Comuníquese el Decreto a los Ayuntamientos de la Entidad, para los efectos conducentes.
+ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
 
-**Transitorio TERCERO.**
+P.O. 20 DE JULIO DE 2026
 
-Comuníquese el presente Decreto al Sistema para el Desarrollo Integral de la Familia del Estado de Nayarit, al Instituto Estatal Electoral de Nayarit, a la Universidad Autónoma de Nayarit, al Consejo Estatal para la Inclusión de Personas con Discapacidad de Nayarit y a la Comisión de Defensa de los Derechos Humanos para el Estado de Nayarit, como autoridades parte del Convenio de Colaboración en Materia de Proceso de Consulta a Personas con Discapacidad del Estado de Nayarit de fecha trece de julio de dos mil veintitrés, para su conocimiento y efectos correspondientes.
+Primero. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
 
-**Transitorio CUARTO.**
+Segundo. - Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
 
-El presente Decreto, deberá publicarse en lenguaje accesible y comprensible, utilizando toda herramienta o sistema que permita cumplir dicho elemento de accesibilidad para las personas con discapacidad.
+Tercero. - Los asuntos y procedimientos que se encuentren en trámite ante la Secretaría de Movilidad o la Comisión Técnica de Movilidad al momento de la entrada en vigor del presente Decreto continuarán sustanciándose conforme a las disposiciones vigentes al inicio de cada trámite; sin embargo, en todo aquello que resulte aplicable, se estará a lo previsto en el presente Decreto cuando su aplicación resulte más favorable a la persona particular o al interés público.
 
-P.O. 8 DE ABRIL DE 2024.
+Cuarto. - El Ejecutivo del Estado deberá realizar las adecuaciones pertinentes al Reglamento de la Ley de Movilidad del Estado de Nayarit, dentro de los 120 días naturales, contados a partir de la entrada en vigor del presente Decreto.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA LEY DE MOVILIDAD DEL ESTADO DE NAYARIT, EN MATERIA DE IMPACTO URBANO”.]*
+LEY DE MOVILIDAD DEL ESTADO DE NAYARIT
 
-**Transitorio PRIMERO.**
+TÍTULO PRIMERO DISPOSICIONES GENERALES 1
 
-El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado del Nayarit.
+CAPÍTULO ÚNICO DEL OBJETO Y LOS PRINCIPIOS 1
 
-**Transitorio SEGUNDO.**
+TÍTULO SEGUNDO DE LA MOVILIDAD 8
 
-Notifíquese el presente Decreto para sus efectos conducentes, a las personas titulares de la Secretaría de Desarrollo Sustentable y de la Secretaría de Movilidad.
+CAPÍTULO I DEL DERECHO A LA MOVILIDAD 8
 
-P.O. 17 DE ABRIL DE 2024.
+CAPÍTULO V DE LA SEGURIDAD VIAL 19
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA LEY DE MOVILIDAD DEL ESTADO DE NAYARIT, EN MATERIA DE ARMONIZACION CON LA LEY GENERAL DE MOVILIDAD Y SEGURIDAD VIAL”.]*
+TÍTULO TERCERO DE LAS AUTORIDADES Y SUS ATRIBUCIONES EN MATERIA DE MOVILIDAD Y TRANSPORTE, SU COORDINACIÓN Y LA CONCURRENCIA 21
 
-**Transitorio PRIMERO.**
+CAPÍTULO I DE LAS AUTORIDADES 21
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
+CAPÍTULO II DEL SISTEMA ESTATAL DE MOVILIDAD DE NAYARIT 29
 
-**Transitorio SEGUNDO.**
+*ADICIONADO, P.O. 17 DE ABRIL DE 2024) 42*
 
-En un plazo no mayor a 360 días hábiles, el Honorable Congreso del Estado deberá realizar la armonización de las leyes relacionadas para la implementación del presente Decreto.
+TÍTULO CUARTO DE LOS INSTRUMENTOS DE PLANEACIÓN EN MATERIA DE MOVILIDAD 44
 
-**Transitorio TERCERO.**
+CAPÍTULO I DE LA PLANEACIÓN 44
 
-En un plazo no mayor a 360 días hábiles, deberán armonizarse los reglamentos, acuerdos y demás disposiciones normativas que tengan relación con el presente Decreto.
+*ADICIONADO, P.O. 17 DE ABRIL DE 2024) 44*
 
-**Transitorio CUARTO.**
+*ADICIONADO, P.O. 17 DE ABRIL DE 2024) 45*
 
-De manera paulatina y en atención a la disponibilidad presupuestaria, deberá atenderse las obligaciones en materia de infraestructura y servicios bajo el principio de accesibilidad.
+*REFORMADO, P.O. 17 DE ABRIL DE 2024) 45*
 
-**Transitorio QUINTO.**
+CAPÍTULO II DE LOS INSTRUMENTOS DE PLANEACIÓN DE LA MOVILIDAD 49
 
-Se derogan las disposiciones contrarias al presente Decreto.
+*ADICIONADO, P.O. 17 DE ABRIL DE 2024) 52*
 
-P.O. 15 DE SEPTIEMBRE DE 2025.
+*ADICIONADO, P.O. 17 DE ABRIL DE 2024) 52*
 
-*[N. DE E. TRANSITORIO DEL "DECRETO QUE REFORMA DIVERSAS FRACCIONES DE LOS ARTÍCULOS 44, 184 Y 294 DE LA LEY DE MOVILIDAD DEL ESTADO DE NAYARIT, EN MATERIA DE LENGUAJE INCLUSIVO Y ARMONIZACIÓN NORMATIVA".]*
+*ADICIONADO, P.O. 17 DE ABRIL DE 2024) 53*
 
-**Transitorio ÚNICO.**
+CAPÍTULO III DE LOS CONVENIOS Y ACUERDOS DE COLABORACIÓN EN MATERIA DE MOVILIDAD 54
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
+CAPÍTULO IV DEL ESTUDIO DE EVALUACIÓN DE LA MOVILIDAD 54
 
-P.O. 20 DE JULIO DE 2026.
+CAPÍTULO V DEL ESTUDIO DE INGENIERÍA DE TRÁNSITO 56
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE MOVILIDAD DEL ESTADO DE NAYARIT”.]*
+CAPÍTULO VI 58
 
-**Transitorio Primero.**
+DE LOS ESTUDIOS DE MODELOS DE FLUJOS EN REDES DE TRANSPORTE 58
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
+CAPÍTULO VII 59
 
-**Transitorio Segundo.**
+DEL ESTUDIO DE FACTIBILIDAD, RENTABILIDAD Y VIABILIDAD, DEL DICTAMEN DE LA MOVILIDAD Y DEL DICTAMEN TÉCNICO 59
 
-Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
+CAPÍTULO VIII DEL FONDO PARA LA MOVILIDAD SUSTENTABLE 61
 
-**Transitorio Tercero.**
+TÍTULO QUINTO DE LA INFRAESTRUCTURA PARA LA MOVILIDAD 62
 
-Los asuntos y procedimientos que se encuentren en trámite ante la Secretaría de Movilidad o la Comisión Técnica de Movilidad al momento de la entrada en vigor del presente Decreto continuarán sustanciándose conforme a las disposiciones vigentes al inicio de cada trámite; sin embargo, en todo aquello que resulte aplicable, se estará a lo previsto en el presente Decreto cuando su aplicación resulte más favorable a la persona particular o al interés público.
+CAPÍTULO I DEL SISTEMA VIAL 62
 
-**Transitorio Cuarto.**
+CAPÍTULO II DE LAS AUTORIZACIONES PARA LA INSTALACIÓN DE INFRAESTRUCTURA PARA LA MOVILIDAD 69
 
-El Ejecutivo del Estado deberá realizar las adecuaciones pertinentes al Reglamento de la Ley de Movilidad del Estado de Nayarit, dentro de los 120 días naturales, contados a partir de la entrada en vigor del presente Decreto.
+CAPÍTULO III 71
+
+DEL SERVICIO DE ESTACIONAMIENTO PÚBLICO 71
+
+CAPÍTULO IV DE LAS ÁREAS DE TRANSFERENCIA INTERMODAL 73
+
+TÍTULO SEXTO DEL SISTEMA DE TRÁNSITO 75
+
+CAPÍTULO I DE LOS PEATONES Y CONDUCTORES 75
+
+CAPÍTULO II DE LOS VEHÍCULOS 81
+
+CAPÍTULO III DE LOS CICLISTAS 84
+
+CAPÍTULO IV DE LOS MOTOCICLISTAS 85
+
+TÍTULO SÉPTIMO DE LA CONDUCCIÓN Y LA CIRCULACIÓN 87
+
+CAPÍTULO I DE LA CIRCULACIÓN EN LA VÍA PÚBLICA 87
+
+CAPÍTULO II DE LA LICENCIA DE CONDUCIR 91
+
+CAPÍTULO III DE LA LICENCIA DE OPERADOR CERTIFICADO Y SU GAFETE 94
+
+TÍTULO OCTAVO DEL SERVICIO PÚBLICO DE TRANSPORTE COLECTIVO 98
+
+CAPÍTULO I DEL TRANSPORTE PÚBLICO 98
+
+CAPÍTULO II DEL SERVICIO PÚBLICO DE TRANSPORTE SUBURBANO E INTERMUNICIPAL 101
+
+CAPÍTULO III DEL SERVICIO PÚBLICO DE TRANSPORTE DE TAXI 102
+
+CAPÍTULO IV DEL SERVICIO PÚBLICO DE TAXI POR MEDIO DE APLICACIONES PARA EL CONTROL, PROGRAMACIÓN Y GEOLOCALIZACIÓN EN DISPOSITIVOS FIJOS O MÓVILES 104
+
+CAPÍTULO V DEL SERVICIO PÚBLICO DE TRANSPORTE MIXTO 105
+
+CAPÍTULO VI 106
+
+DEL SERVICIO PÚBLICO DE TRANSPORTE DE CARGA 106
+
+CAPÍTULO VII DE LA ORGANIZACIÓN Y EL FUNCIONAMIENTO 108
+
+CAPÍTULO VIII DE LOS VEHÍCULOS CONCESIONADOS 111
+
+CAPÍTULO IX DE LOS HORARIOS E ITINERARIOS 112
+
+TÍTULO NOVENO DE LA COMISIÓN TÉCNICA DE MOVILIDAD Y LAS TARIFAS DEL SERVICIO 113
+
+CAPÍTULO I DE LA COMISIÓN TÉCNICA DE MOVILIDAD 113
+
+CAPÍTULO II DE LA POLÍTICA TARIFARIA 114
+
+CAPÍTULO III DE LA DEFINICIÓN Y METODOLOGÍA DE CÁLCULO DE LA TARIFA 116
+
+CAPÍTULO IV DE LAS TARIFAS 118
+
+CAPÍTULO V DEL SISTEMA DE COBRO Y PAGO DE LA TARIFA 120
+
+TÍTULO DÉCIMO 120
+
+DEL SISTEMA ESTATAL DE TRANSPORTE 120
+
+CAPÍTULO I 120
+
+DE LA CLASIFICACIÓN DE TRANSPORTE 120
+
+CAPÍTULO II DEL SISTEMA INTEGRADO DE TRANSPORTE MASIVO 125
+
+CAPÍTULO III DE LA PUBLICIDAD EN EL SISTEMA DE TRANSPORTE 126
+
+CAPÍTULO IV DE LAS ZONAS DE TRÁNSITO CONTROLADO 128
+
+TÍTULO DÉCIMO PRIMERO 129
+
+DEL REGISTRO VEHICULAR Y DE MOVILIDAD 129
+
+CAPÍTULO I 129
+
+DEL REGISTRO PÚBLICO DE MOVILIDAD 129
+
+CAPÍTULO II 132
+
+DEL REGISTRO PÚBLICO VEHÍCULAR 132
+
+TÍTULO DÉCIMO SEGUNDO DE LAS CONCESIONES, PERMISOS Y AUTORIZACIONES PARA LA PRESTACIÓN DEL SERVICIO DE TRANSPORTE PÚBLICO 135
+
+CAPÍTULO I DE LAS CONCESIONES 136
+
+CAPÍTULO II DEL PROCEDIMIENTO DE CONCURSO O REGULARIZACIÓN PARA EL OTORGAMIENTO DE CONCESIONES 143
+
+CAPÍTULO III DE LA VIGENCIA DE LAS CONCESIONES 146
+
+*CAPÍTULO IV DEROGADO, P.O. 26 DE AGOSTO DE 2022 146*
+
+CAPÍTULO V DE LA NEGATIVA DEL OTORGAMIENTO DE CONCESIONES 146
+
+CAPÍTULO VI DE LAS NUEVAS MODALIDADES DE TRANSPORTE PRIVADO DE PASAJEROS 147
+
+CAPÍTULO VII DE LAS APLICACIONES TECNOLÓGICAS 152
+
+CAPÍTULO VIII 152
+
+DE LOS PERMISOS PARA PRESTAR EL SERVICIO DE TRANSPORTE PRIVADO Y LOS SERVICIOS ESPECIALIZADOS 152
+
+CAPÍTULO IX 154
+
+DE LOS PERMISOS EXTRAORDINARIOS 154
+
+CAPÍTULO X DE LOS PERMISOS PROVISIONALES 155
+
+CAPÍTULO XI DE LAS CAUSAS DE EXTINCIÓN DE LAS AUTORIZACIONES, CONCESIONES Y PERMISOS 156
+
+TÍTULO DÉCIMO TERCERO DE LOS SUJETOS RELACIONADOS CON EL TRANSPORTE PÚBLICO Y PRIVADO 158
+
+CAPÍTULO I DE LOS CONCESIONARIOS Y PERMISIONARIOS 158
+
+CAPÍTULO II DE LOS OPERADORES DEL SERVICIO DE TRANSPORTE PÚBLICO 160
+
+CAPÍTULO III DE LA CAPACITACIÓN DE LOS OPERADORES DEL TRANSPORTE PÚBLICO DE PASAJEROS 161
+
+CAPÍTULO IV DE LOS USUARIOS DEL SERVICIO DE TRANSPORTE PÚBLICO 161
+
+CAPÍTULO V DE LA SUPERVISIÓN, VIGILANCIA Y EVALUACIÓN DEL SERVICIO 162
+
+CAPÍTULO VI DE LA EDUCACIÓN VIAL 163
+
+CAPÍTULO VII DE LOS MANUALES O GUÍAS DEL CONDUCTOR Y DE LOS PEATONES 165
+
+CAPÍTULO VIII DE LA MOVILIDAD URBANA NO MOTORIZADA 166
+
+TÍTULO DÉCIMO CUARTO DE LAS SANCIONES, INFRACCIONES, CONTROLES ADMINISTRATIVOS Y DE LOS RECURSOS 166
+
+CAPÍTULO I 166
+
+DISPOSICIONES GENERALES 166
+
+CAPÍTULO II DE LAS INFRACCIONES, SU APLICACIÓN, CALIFICACIÓN Y EJECUCIÓN 172
+
+CAPÍTULO III DEL RECURSO DE REVISIÓN Y DE INCONFORMIDAD 173
+
+TRANSITORIOS 174

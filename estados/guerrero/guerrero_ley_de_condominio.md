@@ -7,11 +7,11 @@ jurisdiction: Guerrero
 published: '2025-05-27'
 last_reform: '2025-05-27'
 articles: 102
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=180185&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-10'
+source: https://congresogro.gob.mx/legislacion/ordinarias/ARCHI/ley-propiedad-en-condominio-240.pdf
+publisher: H. Congreso del Estado de Guerrero
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley Número 240 de Propiedad en Condominio para el Estado de Guerrero
@@ -150,7 +150,7 @@ La extinción judicial del régimen de propiedad en condominio es aquélla que s
 
 ### Título Segundo · Régimen de Propiedad en Condominio de Inmuebles de Carácter Social
 
-#### Capítulo Único · Capítulo Único
+#### Capítulo Único
 
 ###### Artículo 16.
 
@@ -200,7 +200,7 @@ La unidad de propiedad privativa es el lote, departamento, construcción, vivien
 
 ###### Artículo 23.
 
-Se considerarán como partes integrantes del derecho de propiedad y de uso exclusivo de la persona condómina los elementos anexos que le correspondan, tales como: estacionamiento, cuarto de servicio, terrazas, azoteas, jaulas de tendido, bodegas, instalaciones interiores, lavaderos y cualquier otro elemento que no sea de uso común, (sic) forme parte de su unidad de propiedad privativa conforme a la escritura constitutiva.
+Se considerarán como partes integrantes del derecho de propiedad y de uso exclusivo de la persona condómina los elementos anexos que le correspondan, tales como: estacionamiento, cuarto de servicio, terrazas, azoteas, jaulas de tendido, bodegas, instalaciones interiores, lavaderos y cualquier otro elemento que no sea de uso común, forme parte de su unidad de propiedad privativa conforme a la escritura constitutiva.
 
 ###### Artículo 24.
 
@@ -1002,45 +1002,25 @@ Las sanciones previstas en la presente Ley se aplicarán sin perjuicio de aquell
 
 ## TRANSITORIOS
 
-**Transitorio Primero.**
+Primero. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guerrero.
 
-La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guerrero.
+Segundo. Se abroga la Ley de Propiedad en Condominio para el Estado de Guerrero Número 557, publicada en el Periódico Oficial del Gobierno del Estado de Guerrero No. 102, de fecha 13 de diciembre de 2002.
 
-**Transitorio Segundo.**
+Tercero. La Secretaría de Finanzas y Administración contará con un plazo de sesenta días naturales, contados a partir de la entrada en vigor de esta Ley, para habilitar y publicar en el Periódico Oficial del Gobierno del Estado de Guerrero, el registro estatal de personas administradoras de condominios. A partir de dicha publicación, las personas administradoras contarán con un plazo de noventa días naturales para llevar a cabo su registro obligatorio, en los términos establecidos por esta Ley.
 
-Se abroga la Ley de Propiedad en Condominio para el Estado de Guerrero Número 557, publicada en el Periódico Oficial del Gobierno del Estado de Guerrero No. 102, de fecha 13 de diciembre de 2002.
+Cuarto. Los Ayuntamientos del Estado contarán con un plazo de ciento ochenta días naturales, contados a partir de la entrada en vigor de esta Ley, para establecer e implementar programas de orientación y capacitación a través de cursos y talleres en materia condominal, en coordinación con las autoridades estatales, instituciones educativas y organismos especializados.
 
-**Transitorio Tercero.**
+Quinto. Las personas propietarias de unidades privativas en condominios que no cuenten con una Asociación Civil constituida conforme a lo dispuesto por esta Ley, dispondrán de un plazo de ciento ochenta días naturales, contados a partir de la entrada en vigor de la misma, para constituir su Asociación ante notaría pública, con ejercicio en el estado de Guerrero, salvo causa justificada, en atención al principio de certeza jurídica y sin perjuicio de la libertad de contratación reconocida en el marco constitucional, e inscribirla en el Registro Público de la Propiedad.
 
-La Secretaría de Finanzas y Administración contará con un plazo de sesenta días naturales, contados a partir de la entrada en vigor de esta Ley, para habilitar y publicar en el Periódico Oficial del Gobierno del Estado de Guerrero, el registro estatal de personas administradoras de condominios. A partir de dicha publicación, las personas administradoras contarán con un plazo de noventa días naturales para llevar a cabo su registro obligatorio, en los términos establecidos por esta Ley.
+Sexto. Los condominios o conjuntos condominales contarán con un plazo de ciento ochenta días naturales, contados a partir de la entrada en vigor de esta Ley, para adecuar su escritura constitutiva y su Reglamento del Condominio conforme a las disposiciones previstas en esta Ley. En tanto no se realicen dichas adecuaciones, seguirán vigentes los instrumentos existentes, en lo que no se opongan a la presente Ley.
 
-**Transitorio Cuarto.**
+Séptimo. Las personas administradoras, así como quienes integren Comités de Administración y Comités de Vigilancia en funciones al momento de la entrada en vigor de esta Ley, deberán cumplir con los requisitos de capacitación anual y registro estatal en un plazo máximo de noventa (90) días naturales contados a partir de la publicación del registro estatal previsto en el artículo segundo transitorio.
 
-Los Ayuntamientos del Estado contarán con un plazo de ciento ochenta días naturales, contados a partir de la entrada en vigor de esta Ley, para establecer e implementar programas de orientación y capacitación a través de cursos y talleres en materia condominal, en coordinación con las autoridades estatales, instituciones educativas y organismos especializados.
+Octavo. Los asuntos relacionados con el régimen de propiedad en condominio que se encuentren en trámite al momento de la entrada en vigor de esta Ley se resolverán conforme a las disposiciones de la legislación anterior, salvo que exista convenio expreso y por escrito entre las partes interesadas para sujetarse a lo establecido en esta Ley.
 
-**Transitorio Quinto.**
+Noveno. Lo dispuesto en el artículo 100 de esta Ley, en cuanto a la obligación de agotar previamente el procedimiento de mediación ante los Centros de Conciliación del Estado de Guerrero, será exigible únicamente cuando existan las condiciones materiales, técnicas y administrativas necesarias para su debida implementación.
 
-Las personas propietarias de unidades privativas en condominios que no cuenten con una Asociación Civil constituida conforme a lo dispuesto por esta Ley, dispondrán de un plazo de ciento ochenta días naturales, contados a partir de la entrada en vigor de la misma, para constituir su Asociación ante notaría pública, con ejercicio en el estado de Guerrero, salvo causa justificada, en atención al principio de certeza jurídica y sin perjuicio de la libertad de contratación reconocida en el marco constitucional, e inscribirla en el Registro Público de la Propiedad.
-
-**Transitorio Sexto.**
-
-Los condominios o conjuntos condominales contarán con un plazo de ciento ochenta días naturales, contados a partir de la entrada en vigor de esta Ley, para adecuar su escritura constitutiva y su Reglamento del Condominio conforme a las disposiciones previstas en esta Ley. En tanto no se realicen dichas adecuaciones, seguirán vigentes los instrumentos existentes, en lo que no se opongan a la presente Ley.
-
-**Transitorio Séptimo.**
-
-Las personas administradoras, así como quienes integren Comités de Administración y Comités de Vigilancia en funciones al momento de la entrada en vigor de esta Ley, deberán cumplir con los requisitos de capacitación anual y registro estatal en un plazo máximo de noventa (90) días naturales contados a partir de la publicación del registro estatal previsto en el artículo segundo transitorio.
-
-**Transitorio Octavo.**
-
-Los asuntos relacionados con el régimen de propiedad en condominio que se encuentren en trámite al momento de la entrada en vigor de esta Ley se resolverán conforme a las disposiciones de la legislación anterior, salvo que exista convenio expreso y por escrito entre las partes interesadas para sujetarse a lo establecido en esta Ley.
-
-**Transitorio Noveno.**
-
-Lo dispuesto en el artículo 100 de esta Ley, en cuanto a la obligación de agotar previamente el procedimiento de mediación ante los Centros de Conciliación del Estado de Guerrero, será exigible únicamente cuando existan las condiciones materiales, técnicas y administrativas necesarias para su debida implementación.
-
-**Transitorio Décimo.**
-
-Las medidas que adopte y las disposiciones que emita la persona administradora, dentro de sus funciones, con base en esta Ley y el Reglamento del Condominio, serán obligatorias para todas las personas condóminas
+Décimo. Las medidas que adopte y las disposiciones que emita la persona administradora, dentro de sus funciones, con base en esta Ley y el Reglamento del Condominio, serán obligatorias para todas las personas condóminas
 
 Undécimo. Se derogan todas las disposiciones legales, reglamentarias y administrativas de igual o menor jerarquía que se opongan a lo establecido en la presente Ley.
 
@@ -1054,11 +1034,11 @@ Rúbrica.
 
 DIPUTADA SECRETARIA.
 
-MARÍA DE JESÚS GALEANA RADILLA.
+DEYANIRA URIBE CUEVAS.
 
 Rúbrica.
 
-DIPUTADO SECRETARIO.
+DIPUTADA SECRETARIA.
 
 EDGAR VENTURA DE LA CRUZ.
 
@@ -1068,11 +1048,9 @@ En cumplimiento a lo dispuesto en los artículos 90 numeral 1 y 91 fracción II 
 
 LA GOBERNADORA CONSTITUCIONAL DEL ESTADO DE GUERRERO.
 
-MTRA. EVELYN CECIA SALGADO PINEDA.
+MTRA. EVELYN CECIA SALGADO PINEDA Rúbrica.
 
-Rúbrica.
-
-LA SUBSECRETARIA DE GOBIERNO, ASUNTOS JURÍDICOS Y DERECHOS HUMANOS ENCARGADA DE DESPACHO DE LA SECRETARÍA GENERAL DE GOBIERNO.
+LA SUBSECRETARIA DE GOBIERNO, ASUNTOS JURÍDICOS Y DERECHOS HUMANOS. ENCARGADA DE DESPACHO DE LA SECRETARÍA GENERAL DE GOBIERNO.
 
 DRA. ANACLETA LÓPEZ VEGA.
 

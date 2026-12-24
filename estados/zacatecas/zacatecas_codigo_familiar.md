@@ -7,34 +7,34 @@ jurisdiction: Zacatecas
 published: '1986-05-10'
 last_reform: '2026-08-22'
 articles: 782
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=8211&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://www.congresozac.gob.mx/65/ley&cual=104&tipo=doc
+publisher: H. Congreso del Estado de Zacatecas
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Código Familiar del Estado de Zacatecas
 
-## Libro PRIMERO · Libro PRIMERO
+## LIBRO PRIMERO
 
-### Título PRIMERO · Título PRIMERO
+### TÍTULO PRIMERO
 
-#### Capítulo UNICO · DISPOSICIONES GENERALES
+#### CAPÍTULO ÚNICO · DISPOSICIONES GENERALES
 
 ###### Artículo 1.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE OCTUBRE DE 2007*
-
 Las normas del derecho de familia son de orden social y tutelares de todos los integrantes de la Familia.
 
-*ADICIONADO, P.O. 19 DE FEBRERO DE 2003*
+*Párrafo reformado POG 3 de octubre de 2007 (Decreto 535*
 
 Se reconoce el derecho de toda persona a una vida libre de violencia y se promoverá el combate a la violencia familiar hasta su erradicación.
 
-*ADICIONADO, P.O. 19 DE FEBRERO DE 2003*
+*Párrafo adicionado POG 19 de febrero de 2003 (Decreto 196*
 
 En lo conducente, son aplicables a las instituciones que regula este ordenamiento, las disposiciones de la Ley para prevenir y atender la violencia familiar, que son de orden público e interés social.
+
+*Párrafo adicionado POG 19 de febrero de 2003 (Decreto 196*
 
 ###### Artículo 2.
 
@@ -54,113 +54,93 @@ El Estado promoverá la organización social y económica de la familia, mediant
 
 ###### Artículo 6.
 
-*REFORMADO, P.O. 29 DE MARZO DE 2000*
-
 El hombre y la mujer son iguales ante la ley. Esta protegerá la organización y el desarrollo de la familia. Toda persona tiene derecho a decidir de manera libre, responsable e informada, sobre el número y espaciamiento de sus hijos, tal como lo establece el artículo 4º de la Constitución Federal, sin que por ello se autorice el aborto, salvo en los casos señalados expresamente por la ley. La ley determinará los apoyos a la protección de los menores o incapacitados, a cargo de las instituciones públicas. Es deber de los padres preservar el derecho de los menores a la satisfacción de sus necesidades y a su salud física y mental en los términos de la Ley de los Derechos del Niño.
+
+*Artículo reformado POG 29-03-2000*
 
 ###### Artículo 7.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 Las disposiciones de esta ley son de orden público e irrenunciables, y los derechos y obligaciones en ella consignados no pueden ser objeto de convenio, salvo en aquellos casos que, sin contravenir disposiciones de orden público, las partes convengan sobre sus derechos, sin afectar a terceros, así como en las excepciones señaladas por la ley.
+
+*Artículo reformado POG 03-10-2007*
 
 ###### Artículo 8.
 
 Los extranjeros casados o que contraigan matrimonio o vivan en concubinato, domiciliados en el Estado, quedan sujetos a las disposiciones de esta ley por lo que toca a los bienes que posean y a los efectos que en relación con los mismos producen el matrimonio y el concubinato.
 
-### Título SEGUNDO · Título SEGUNDO
+### TÍTULO SEGUNDO
 
-#### Capítulo UNICO · DEL REGISTRO CIVIL DISPOSICIONES GENERALES
+#### CAPÍTULO ÚNICO · DEL REGISTRO CIVIL
+
+DISPOSICIONES GENERALES
 
 ###### Artículo 9.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE ENERO DE 2023*
-
 El Registro Civil es la institución de carácter público y de interés social, por la cual el Estado inscribe y da publicidad a los actos constitutivos o modificativos del estado civil de las personas físicas o individuales en lo que corresponde a:
 
-*ADICIONADA, P.O. 25 DE ENERO DE 2023*
+*Párrafo reformado POG 11-09-2021*
 
 I. Nacimiento;
 
-*ADICIONADA, P.O. 25 DE ENERO DE 2023*
-
 II. Reconocimiento de hijos;
-
-*ADICIONADA, P.O. 25 DE ENERO DE 2023*
 
 III. Adopción;
 
-*ADICIONADA, P.O. 25 DE ENERO DE 2023*
-
 IV. Matrimonio;
-
-*ADICIONADA, P.O. 25 DE ENERO DE 2023*
 
 V. Divorcio;
 
-*ADICIONADA, P.O. 25 DE ENERO DE 2023*
-
 VI. Tutela;
-
-*ADICIONADA, P.O. 25 DE ENERO DE 2023*
 
 VII. Emancipación;
 
-*ADICIONADA, P.O. 25 DE ENERO DE 2023*
-
 VIII. Concubinato;
-
-*ADICIONADA, P.O. 25 DE ENERO DE 2023*
 
 IX. Defunción de los mexicanos y extranjeros residentes en el territorio del Estado;
 
-*ADICIONADA, P.O. 25 DE ENERO DE 2023*
-
 X. Levantamiento de una nueva acta de nacimiento para el reconocimiento de identidad de género, previa la anotación correspondiente en el acta primigenia;
-
-*ADICIONADA, P.O. 25 DE ENERO DE 2023*
 
 XI. La inscripción de las sentencias ejecutorias que ordenen la rectificación de los asientos, declaren la ausencia, la presunción de muerte o la pérdida de la capacidad para administrar bienes;
 
-*ADICIONADA, P.O. 25 DE ENERO DE 2023*
-
 XII. Las sentencias que ordenen el levantamiento de una nueva acta por la reasignación para la concordancia con la identidad sexo-genérica autopercibida, y
-
-*ADICIONADA, P.O. 25 DE ENERO DE 2023*
 
 XIII. Los demás actos que así lo exijan las leyes.
 
-*REFORMADO, P.O. 4 DE FEBRERO DE 2026*
+*Párrafo reformado y adicionado POG 25-01-2023*
 
 El Registro Civil tendrá a su cargo, además, el Registro de Deudores Alimentarios Morosos del Estado de Zacatecas, en el que se inscribirá gratuitamente a las personas que hayan dejado de cumplir sus obligaciones alimentarias ordenadas por los jueces familiares y tribunales o establecidas por convenio judicial.
 
-###### Artículo 9 BIS.
+*Párrafo adicionado POG 11-09-2021*
 
-*ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2021*
+*Párrafo reformado POG 25-01-2023*
+
+*Párrafo reformado POG 04-02-2026*
+
+###### Artículo 9 Bis.
 
 El Oficial del Registro Civil expedirá las constancias de identidad como documento de identificación personal, previa solicitud del interesado y cumpliendo los requisitos previstos en el reglamento de la Dirección del Registro Civil.
 
 Se entiende por identidad al conjunto de características o elementos que distinguen a un individuo y lo hacen único frente a los demás, y que forman parte de los atributos de la personalidad establecidos en el artículo 24 del Código Civil del Estado de Zacatecas.
 
-###### Artículo 9 TER.
+*Artículo adicionado POG 11-09-2021*
 
-*ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2021*
+###### Artículo 9 Ter.
 
 El registro expedirá una constancia donde informe si un deudor alimentario se encuentra inscrito en el Registro de Deudores Alimentarios Morosos.
 
 El Oficial del Registro Civil, una vez hecha la inscripción a que se refiere el párrafo anterior, formulará solicitud al Registro Público de la Propiedad a efecto de que se anote la constancia en los folios reales de que sea propietario el deudor alimentario moroso.
 
-###### Artículo 9 QUÁTER.
+*Artículo adicionado POG 11-09-2021*
 
-*ADICIONADO, P.O. 25 DE ENERO DE 2023*
+###### Artículo 9 Quáter.
 
-Se entenderá por identidad de género la convicción personal e interna, tal como cada persona se percibe a sí misma, la cual puede corresponder o no al sexo asignado en el acta primigenia. En ningún caso será requisito acreditar intervención quirúrgica alguna, terapias u otro diagnóstico o procedimiento para el reconocimiento de la identidad de género. Los efectos de la nueva acta de nacimiento para identidad de género realizados serán oponibles a terceros desde de (sic) su levantamiento.
+Se entenderá por identidad de género la convicción personal e interna, tal como cada persona se percibe a sí misma, la cual puede corresponder o no al sexo asignado en el acta primigenia. En ningún caso será requisito acreditar intervención quirúrgica alguna, terapias u otro diagnóstico o procedimiento para el reconocimiento de la identidad de género. Los efectos de la nueva acta de nacimiento para identidad de género realizados serán oponibles a terceros desde de su levantamiento.
 
 Los derechos y obligaciones contraídas con anterioridad al proceso administrativo para el reconocimiento de identidad de género y a la expedición de la nueva acta, no se modificarán ni extinguirán con la nueva identidad jurídica de la persona, incluidos los provenientes de las relaciones propias del derecho de familia en todos sus órdenes y grados, los que se mantendrán inmodificables.
 
-###### Artículo 9 QUINTUS.
+*Artículo adicionado POG 25-01-2023*
 
-*ADICIONADO, P.O. 25 DE ENERO DE 2023*
+###### Artículo 9 Quintus.
 
 Pueden pedir el levantamiento de una nueva acta de nacimiento para el reconocimiento de la identidad de género, previa la anotación correspondiente en su acta de nacimiento primigenia, las personas que requieran el reconocimiento de su identidad de género. El reconocimiento respectivo se llevará a cabo ante las instancias y las autoridades correspondientes del Registro Civil de los Municipios del Estado cumpliendo todas las formalidades que exige el presente Código.
 
@@ -180,9 +160,9 @@ El acta de nacimiento primigenia quedará reservada y no se publicará ni expedi
 
 Una vez cumplido el trámite, se enviarán los oficios con la información, en calidad de reservada, a las dependencias, entidades y entes públicos de los tres órdenes de gobierno competentes, para los efectos legales procedentes.
 
-###### Artículo 9 Sexies.
+*Artículo adicionado POG 25-01-2023*
 
-*ADICIONADO, P.O. 25 DE ENERO DE 2023*
+###### Artículo 9 Sexies.
 
 Además de lo señalado en el artículo anterior, para el levantamiento del acta correspondiente, se deberá cumplir con los siguientes requisitos:
 
@@ -198,19 +178,21 @@ b. El nombre solicitado sin apellidos y, en su caso, el género solicitado.
 
 Posterior a la realización de la comparecencia, el oficial del Registro Civil expedirá y entregará al solicitante su nueva acta de nacimiento que contenga el reconocimiento de su nueva identidad de género.
 
-Asimismo, se remitirá a la Dirección de Registro Civil del Estado de Zacatecas para que se realice la reserva del acta primigenia, se homologue la Clave Única (sic) Registro de Población ante (sic) Registro Nacional de Población (RENAPO) y demás trámites que sean necesarios.
+Asimismo, se remitirá a la Dirección de Registro Civil del Estado de Zacatecas para que se realice la reserva del acta primigenia, se homologue la Clave Única Registro de Población ante Registro Nacional de Población (RENAPO) y demás trámites que sean necesarios.
 
-###### Artículo 9 SEPTIES.
+*Artículo adicionado POG 25-01-2023*
 
-*ADICIONADO, P.O. 25 DE ENERO DE 2023*
+###### Artículo 9 Septies.
 
 Lo establecido en los artículos 9 Quintus y 9 Sexies, también podrá realizarse en la Dirección de Registro Civil del Estado, dependiente de la Coordinación General Jurídica y, posteriormente, lo remitirá a la Oficialía del Registro Civil del Municipio de que se trate, en el cual se procederá de inmediato a hacer la anotación y la reserva correspondiente, así como a cumplir con las disposiciones previstas en este Código.
+
+*Artículo adicionado POG 25-01-2023*
 
 ###### Artículo 10.
 
 El Registro Civil, mediante la inscripción de los actos constitutivos o modificativos del estado civil de las personas, al darles publicidad, hará que surtan efectos contra terceros y que hagan prueba plena en todo lo que el oficial del registro civil, en el desempeño de sus funciones, dé fe de haber pasado en su presencia, sin perjuicio de las acciones que en contrario concedan las leyes.
 
-Las declaraciones de los comparecientes hechas en cumplimiento de lo mandado por este Código hacen fe hasta que se pruebe lo contrario.
+Las declaraciones de los comparecientes hechos en cumplimiento de lo mandado por este Código hacen fe hasta que se pruebe lo contrario.
 
 ###### Artículo 11.
 
@@ -228,13 +210,13 @@ En el asentamiento de las actas del Registro Civil, intervendrán: el Oficial en
 
 Las actas del Registro Civil se referirán exclusivamente a los hechos y circunstancias concernientes al estado civil de las personas, establecerán el principio o la extinción de la vida jurídica y acreditarán las relaciones a que se refiere el artículo 9° de esta ley.
 
-*ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2021*
-
 Las constancias de identidad son los documentos expedidos por las Oficialías del Registro Civil establecidas en los municipios, a través de los formatos expedidos por la misma, a las personas inscritas en los libros de las oficialías del registro civil o en aquellos de la propia Dirección, previa la solicitud del interesado.
 
-*ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2021*
+*Párrafo adicionado POG 11-09-2021*
 
 Las constancias de identidad son actos declarativos.
+
+*Párrafo adicionado POG 11-09-2021*
 
 ###### Artículo 15.
 
@@ -248,9 +230,9 @@ Las actas del Registro Civil, se asentarán en formatos especiales, en los térm
 
 Para asentar las actas del Registro Civil, se dispondrá de los formatos adecuados para los siguientes hechos o actos jurídicos: nacimiento, reconocimiento de hijos, matrimonio, divorcio, defunción. Asimismo, la inscripción de las resoluciones ejecutorias que declaren la ausencia, la presunción de muerte, la adopción, la tutela o la emancipación y la pérdida o limitación de la capacidad legal para administrar bienes.
 
-*ADICIONADO, P.O. 3 DE OCTUBRE DE 2007*
-
 El Registro Civil resguardará las inscripciones, por medios informáticos o aquellos que el avance tecnológico ofrezca, en una base de datos en la que se reproducirá la información contenida en las actas asentadas en las formas que el Registro Civil permita para la conservación de los mismos y la certeza sobre su autenticidad.
+
+*Párrafo adicionado POG 03-10-2007*
 
 ###### Artículo 18.
 
@@ -258,9 +240,9 @@ Los formatos del Registro Civil serán expedidos por la Secretaría de Finanzas 
 
 ###### Artículo 19.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 Una vez asentada el acta, los Oficiales del Registro Civil remitirán dos ejemplares al Archivo Estatal del mismo, otro a la Dirección General del Registro Nacional de Población e Identificación Personal de la Secretaría de Gobernación, otro al Instituto Nacional de Estadística, Geografía e Informática, a través de medios magnéticos y electrónicos o en la forma y plazos que establezca el Reglamento y un ejemplar al interesado; el original quedará en el archivo de la Oficialía del Registro Civil.
+
+*Artículo reformado POG 03-10-2007*
 
 ###### Artículo 20.
 
@@ -278,9 +260,9 @@ Toda persona puede solicitar copia certificada de los actos del Registro Civil o
 
 El estado civil de las personas sólo se comprueba con las actas del Registro Civil, sus copias certificadas o los documentos del apéndice; ningún otro medio de prueba es admisible para ese objeto, salvo los casos expresamente consignados en esta ley o en el Código Civil vigente en el Estado.
 
-*ADICIONADO, P.O. 13 DE DICIEMBRE DE 2014*
-
 Las copias certificadas emitidas mediante firma electrónica, también son medio de prueba, respecto del estado civil de las personas, cuando cumplan con las disposiciones contenidas en la Ley de Firma Electrónica del Estado de Zacatecas.
+
+*Párrafo adicionado POG 13-12-2014*
 
 ###### Artículo 24.
 
@@ -304,9 +286,9 @@ Los Oficiales del Registro Civil serán suplidos en sus faltas temporales por lo
 
 ###### Artículo 29.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 Para acreditar el estado civil adquirido por los mexicanos fuera de la República, serán bastantes las constancias que los interesados presenten de los actos relativos, siempre que se inscriban en cualquier oficina del Registro Civil de la República, conforme a las leyes del lugar en que se efectúe tal registro, y a lo dispuesto por el último párrafo del artículo 283 del Código de Procedimientos Civiles vigente en el Estado.
+
+*Artículo reformado POG 03-10-2007*
 
 ###### Artículo 30.
 
@@ -328,9 +310,9 @@ En las actas del Registro Civil se asentarán las anotaciones que relacionen el 
 
 Los actos y actas del estado civil del propio Oficial, de su cónyuge o concubino, ascendientes y descendientes de cualquiera de ellos no podrán autorizarse por el citado Oficial; se asentarán en las formas correspondientes, que serán autorizadas por el Oficial de la adscripción más próxima.
 
-### Título TERCERO · DE LAS ACTAS
+### TÍTULO TERCERO · DE LAS ACTAS
 
-#### Capítulo PRIMERO · DE LAS ACTAS DE NACIMIENTO
+#### CAPÍTULO PRIMERO · DE LAS ACTAS DE NACIMIENTO
 
 ###### Artículo 35.
 
@@ -340,21 +322,19 @@ Las declaraciones de nacimiento se harán presentando a la persona ante el Ofici
 
 Tienen obligación de declarar el nacimiento el padre y la madre conjunta o separadamente, dentro del término de noventa días siguientes a la fecha en que haya ocurrido.
 
-*REFORMADO, P.O. 13 DE DICIEMBRE DE 2014*
-
 Si el registro no se hiciere dentro del tiempo a que se refiere el párrafo que antecede y se tratare de un menor de seis años podrá hacerse extemporáneamente.
 
-*ADICIONADO, P.O. 25 DE MAYO DE 1994*
+*Reformado POG 13-12-2014*
 
 El médico o partera que atienda un alumbramiento estará obligado a notificar, dentro de las 72 horas siguientes, al Oficial del Registro Civil, Agente del Registro Civil, o en su defecto al Delegado Municipal del lugar donde hubiere ocurrido el nacimiento, los datos pertinentes para que se levante una constancia preliminar y se cite a los padres, o a uno de ellos si tal fuere el caso, para que presenten al infante y se complete el procedimiento de registro. Las leyes en materia de Salud determinarán las sanciones aplicables a los médicos o parteras que no cumplan con esta obligación.
 
-*ADICIONADO, P.O. 25 DE MAYO DE 1994*
+*Párrafo adicionado POG 25-05-1994*
 
 El Oficial del Registro Civil, en cuanto reciba la notificación a que se refiere el párrafo anterior, levantará la constancia respectiva en un libro sellado y foliado que se llevará para tales efectos, y citará, con apercibimiento de sanción, a los progenitores cuyos datos le hubieren sido comunicados. Si ninguno de ellos compareciese dentro de los noventa días siguientes a la fecha del nacimiento, se dará aviso al Consejo de Familia del Distrito Judicial que corresponda, a fin de que se procure la localización del menor y de los padres omisos y se tomen las medidas que en cada caso se requieran para que no resulten perjuicios a los derechos del menor.
 
-###### Artículo 37.
+*Párrafo adicionado POG 25-05-1994*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE SEPTIEMBRE DE 2021*
+###### Artículo 37.
 
 El acta de nacimiento contendrá:
 
@@ -364,9 +344,7 @@ II. El sexo de la persona presentada;
 
 III. Nombre propio;
 
-IV. Apellidos de los progenitores en el orden de prelación que acuerden; el orden elegido deberá mantenerse para todos los hijos de la misma filiación, si es diferente al acostumbrado, deberá establecerse como nota marginal en el acta.
-
-Cuando no haya acuerdo entre los progenitores, el Oficial del Registro Civil deberá especificar expresamente el orden de los apellidos, atendiendo al interés superior del menor;
+IV. Apellidos de los progenitores en el orden de prelación que acuerden; el orden elegido deberá mantenerse para todos los hijos de la misma filiación, si es diferente al acostumbrado, deberá establecerse como nota marginal en el acta. Cuando no haya acuerdo entre los progenitores, el Oficial del Registro Civil deberá especificar expresamente el orden de los apellidos, atendiendo al interés superior del menor;
 
 V. La razón de si el registrado se ha presentado vivo o muerto;
 
@@ -376,21 +354,23 @@ VII. Nombre, edad, domicilio, estado civil y nacionalidad de los padres, de los 
 
 VIII. El nombre, edad, domicilio y nacionalidad de los testigos.
 
-*ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2021*
+*Párrafo reformado POG 11-09-2021*
 
 Si la presentación la realiza una persona distinta a los padres, se anotará su nombre, apellidos, edad, domicilio y parentesco con el registrado.
 
-*ADICIONADO, P.O. 10 DE FEBRERO DE 2018*
+*Párrafo adicionado POG 11-09-2021*
 
 El Oficial del Registro Civil orientará a quien presente al menor para que el nombre propio con el que se pretende registrar no sea peyorativo, discriminatorio, infamante, denigrante, carente de significado, o que constituya un signo, símbolo o siglas, o bien, que exponga al registrado a ser motivo de burla, con el objeto de que el mismo contribuya, adecuadamente, al desarrollo de su identidad.
 
-*ADICIONADO, P.O. 24 DE AGOSTO DE 2019*
+*Párrafo adicionado POG 10 de febrero de 2018 (Decreto 204*
 
 Las copias certificadas de las actas de nacimiento expedidas por el Oficial del Registro Civil no perderán vigencia, por lo que se podrán utilizar en la realización de trámites ante cualquier ente público o privado, siempre que se encuentren legibles y no presenten alteraciones, tachaduras o enmendaduras visibles en su contenido.
 
-*ADICIONADO, P.O. 11 DE ENERO DE 2023*
+*Párrafo adicionado POG 24 de agosto de 2019 (Decreto 154*
 
 La primera copia certificada del acta de registro de nacimiento será gratuita.
+
+*Párrafo adicionado POG 11 de enero de 2023 (Decreto 142*
 
 ###### Artículo 38.
 
@@ -402,9 +382,9 @@ En los lugares en que no haya Oficial del Registro Civil el niño será presenta
 
 ###### Artículo 40.
 
-*REFORMADO, P.O. 25 DE MAYO DE 1994*
-
 Cuando no se presente la copia certificada del acta de matrimonio pero hubieren comparecido ambos progenitores, se levantará el acta de nacimiento con los datos que éstos declaren, bajo protesta de decir verdad. Si ocurre uno solo de los progenitores, se procederá conforme a las reglas siguientes:
+
+*Artículo reformado POG 25-05-1994*
 
 I. Si está presente el padre pero no la madre, aquel deberá declarar el nombre de la madre y los motivos de su ausencia. Si el caso fuese de los previstos en el artículo 332 de este Código, se procederá como se previene en el mismo. En los demás casos, se asentará en el acta el nombre de la madre y todos los datos pertinentes.
 
@@ -428,19 +408,19 @@ En las actas de nacimiento por ningún concepto se asentarán palabras que calif
 
 ###### Artículo 43.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE OCTUBRE DE 2007*
-
 Está prohibido al Oficial del Registro Civil y a los testigos que conforme a este Código deben asistir al acto, hacer inquisición sobre la paternidad cuando ante el comparecimiento de la madre para levantar el acta de nacimiento, hubiere optado por la omisión del nombre del otro progenitor. Pero cuando la presentación fuere hecha por alguna otra persona que provisionalmente se hubiere hecho cargo del menor y el compareciente demuestre que la madre falleció o esté imposibilitada para la atención de su hijo, se le requerirá para que declare el nombre del padre y los datos que pudieren conducir a su identificación y localización, incluyéndose en el acta los que sean pertinentes para dicho fin.
 
-*REFORMADO, P.O. 25 DE MAYO DE 1994*
+*Párrafo reformado POG 03-10-2007*
 
 La constancia así asentada no tendrá efecto alguno en materia de reconocimiento paterno, ya que éste se sujetará a las normas previstas en este Código, pero servirá de base para que, por conducto del Consejo de Familia del Distrito Judicial que corresponda, se promueva la investigación del paradero del presunto padre a fin de que, una vez localizado, se haga de su conocimiento la existencia del menor y el estado de abandono en que se encuentra.
 
+*Párrafo reformado POG 25-05-1994*
+
 ###### Artículo 44.
 
-*REFORMADO, P.O. 29 DE MARZO DE 2000*
-
 Toda persona que encontrare un recién nacido o en cuya casa o propiedad fuere expuesto alguno, deberá presentarlo al Registro Civil, con los vestidos, valores o cualesquiera otros objetos encontrados en él y declarará la hora, el día, mes y año en que lo hubiere hallado, dándose la debida intervención al Ministerio Público e informando de ello al Consejo Estatal de los Derechos del Niño para los efectos que señala la ley de la materia.
+
+*Artículo reformado POG 29-03-2000*
 
 ###### Artículo 45.
 
@@ -462,7 +442,7 @@ Si al dar aviso de un nacimiento se comunicara también la muerte del recién na
 
 Cuando se trate de parto múltiple, se levantará un acta por cada uno de los nacidos, haciéndose constar las particularidades que los distingan y quién nació primero según las noticias que sean comunicadas al Registro Civil por el médico, el cirujano o las personas que hayan asistido al parto.
 
-#### Capítulo SEGUNDO · DE LAS ACTAS DE RECONOCIMIENTO
+#### CAPÍTULO SEGUNDO · DE LAS ACTAS DE RECONOCIMIENTO
 
 ###### Artículo 50.
 
@@ -478,7 +458,7 @@ El acta de reconocimiento contendrá: Nombre, apellidos, fecha y lugar de nacimi
 
 ###### Artículo 53.
 
-Si el reconocimiento se hace por alguno de los otros medios establecidos por este Código se presentará copia certificada del documento al Oficial del Registro Civil, para que inserte la parte relativa del mismo en el acta, observándose las demás prescripciones de este Capítulo.
+Si el reconocimiento se hace por alguno de los otros medios establecidos por este Código se presentará copia certificada del documento al Oficial del Registro Civil, para que e la parte relativa del mismo en el acta, observándose las demás prescripciones de este Capítulo.
 
 ###### Artículo 54.
 
@@ -488,7 +468,7 @@ Si el reconocimiento se hiciere en Oficialía diferente de aquella en que se lev
 
 La omisión del registro en el caso del artículo cincuenta y tres, no quita los efectos legales al reconocimiento conforme a las disposiciones de este Código; pero los responsables de la omisión incurrirán en la sanción que imponga el Juez ante quien se haga valer el reconocimiento.
 
-#### Capítulo TERCERO · DE LAS ACTAS DE ADOPCION
+#### CAPÍTULO TERCERO · DE LAS ACTAS DE ADOPCIÓN
 
 ###### Artículo 56.
 
@@ -500,19 +480,27 @@ La falta de registro de la adopción no quita a ésta sus efectos legales, pero 
 
 ###### Artículo 58.
 
-(DEROGADO, P.O. 18 DE JULIO DE 2026)
+Se deroga.
+
+*Párrafo reformado POG 29-03-2017*
+
+*Párrafo adicionado POG 29-03-2017*
+
+*Artículo derogado POG 18-07-2026*
 
 ###### Artículo 59.
 
-*REFORMADO, P.O. 18 DE JULIO DE 2026*
-
 En la adopción se levantará un acta como si fuera de nacimiento, en los mismos términos que la que se expide para los hijos consanguíneos y se harán las anotaciones en el acta de nacimiento originaria, la cual quedará reservada. No se publicará ni se expedirá constancia alguna que revele el origen del adoptado, ni su condición de tal, salvo providencia dictada en juicio.
+
+*Artículo reformado POG 29-03-2017*
+
+*Artículo reformado POG 18-07-2026*
 
 ###### Artículo 60.
 
 El Juez o Tribunal que resuelva que una adopción queda sin efecto, remitirán dentro del término de ocho días contados desde la fecha en que causó estado, copias certificadas de su resolución a los Oficiales del Registro Civil del domicilio del o de los adoptantes y del adoptado, para que cancelen las actas de adopción y anoten en la de nacimiento del adoptado.
 
-#### Capítulo CUARTO · DE LAS ACTAS DE LA TUTELA Y EMANCIPACION
+#### CAPÍTULO CUARTO · DE LAS ACTAS DE LA TUTELA Y EMANCIPACIÓN
 
 ###### Artículo 61.
 
@@ -520,7 +508,7 @@ Pronunciado el auto de discernimiento de la tutela y cumplidas las formalidades 
 
 ###### Artículo 62.
 
-El acta insertará en su integridad la resolución por la que se confirió la tutela. Contendrá además:
+El acta ará en su integridad la resolución por la que se confirió la tutela. Contendrá además:
 
 I. La clase de incapacidad por la que se haya deferido la tutela;
 
@@ -536,9 +524,9 @@ Asentada el acta de tutela, se anotará en la de nacimiento del incapacitado, ob
 
 ###### Artículo 64.
 
-Las actas de emancipación por decreto judicial se formarán insertando a la letra la resolución del Juez que la autorizó. Se anotará el acta de nacimiento, expresando al margen de ella haber quedado emancipado el menor, citando la fecha de la misma, el número y la foja del acta respectiva. Si la resolución que decreta la emancipación no se registrase se estará a lo dispuesto por el artículo cincuenta y cinco de esta Ley.
+Las actas de emancipación por decreto judicial se formarán ando a la letra la resolución del Juez que la autorizó. Se anotará el acta de nacimiento, expresando al margen de ella haber quedado emancipado el menor, citando la fecha de la misma, el número y la foja del acta respectiva. Si la resolución que decreta la emancipación no se registrase se estará a lo dispuesto por el artículo cincuenta y cinco de esta Ley.
 
-#### Capítulo QUINTO · DE LAS ACTAS DE MATRIMONIO
+#### CAPÍTULO QUINTO · DE LAS ACTAS DE MATRIMONIO
 
 ###### Artículo 65.
 
@@ -556,47 +544,51 @@ IV. Bajo qué régimen matrimonial desean celebrar su matrimonio.
 
 Al escrito a que se refiere el artículo anterior se acompañarán:
 
-*REFORMADA, P.O. 29 DE MARZO DE 2017*
-
 I. El acta de nacimiento de los pretendientes;
 
-II. (DEROGADA, P.O. 29 DE MARZO DE 2017)
+*Fracción reformada POG 03-10-2007*
 
-*REFORMADA, P.O. 3 DE OCTUBRE DE 2007*
+*Fracción reformada POG 29-03-2017*
+
+II. …
+
+*Fracción derogada POG 29-03-2017*
 
 III. La declaración de dos testigos mayores de edad, que conozcan a los pretendientes. Si no hubiere dos testigos que conozcan a ambos pretendientes, deberán presentarse dos por cada uno de ellos;
 
-*REFORMADA, P.O. 3 DE OCTUBRE DE 2007*
+*Fracción reformada POG 03-10-2007*
 
 IV. Un certificado médico expedido por institución oficial, en el que haga constar que los pretendientes no padecen alguna enfermedad contagiosa, crónica o incurable;
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 11 DE SEPTIEMBRE DE 2021*
+*Fracción reformada POG 03-10-2007*
 
-V. El convenio que los pretendientes deberán celebrar con relación a los bienes presentes y a los que adquieran durante el matrimonio. Los términos en que se determinen los derechos y obligaciones objeto del convenio, podrán establecerse como resultado de un procedimiento de mediación familiar. En el convenio se expresará con toda claridad si el matrimonio se contrae bajo el régimen de sociedad conyugal, el de separación de bienes o el régimen mixto. No puede dejar de presentarse este convenio aún so pretexto de que los pretendientes carecen de bienes, pues en tal caso versará sobre los que adquieran durante el matrimonio.
+V. El convenio que los pretendientes deberán celebrar con relación a los bienes presentes y a los que adquieran durante el matrimonio. Los términos en que se determinen los derechos y obligaciones objeto del convenio, podrán establecerse como resultado de un procedimiento de mediación familiar. En el convenio se expresará con toda claridad si el matrimonio se contrae bajo el régimen de sociedad conyugal, el de separación de bienes o el régimen mixto. No puede dejar de presentarse este convenio aún so pretexto de que los pretendientes carecen de bienes, pues en tal caso versará sobre los que adquieran durante el matrimonio.;
 
-... (SIC)
+*Fracción reformada POG 03-10-2007*
 
-... (SIC)
+*Fracción reformada POG 19-12-2009*
+
+*Fracción reformada POG 11-09-2021*
 
 VI. Copia certificada del acta de defunción del cónyuge fallecido, si alguno de los cónyuges es viudo; o de la parte resolutiva de la sentencia de divorcio o de nulidad de matrimonio, en el caso de que alguno de los pretendientes hubiere sido casado anteriormente; y
 
 VII. Copia certificada de la dispensa de impedimentos si los hubo.
 
-*ADICIONADA, P.O. 17 DE AGOSTO DE 2016*
-
 VIII. Constancia expedida por el Oficial del Registro Civil en la que acrediten haber participado en el curso prematrimonial, de acuerdo a lo establecido en el artículo 106 del presente Código.
+
+*Fracción adicionada POG 17-08-2016*
 
 ###### Artículo 67.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 En el caso de que los pretendientes, por falta de conocimiento no puedan redactar el convenio a que se refiere la fracción V, del artículo anterior podrán acudir a la instancia de mediación del Poder Judicial del Estado. Para su orientación y elaboración o bien, lo redactará el Oficial del Registro Civil con los datos que los mismos pretendientes le suministren.
+
+*Artículo reformado POG 03-10-2007*
 
 ###### Artículo 68.
 
-*REFORMADO, P.O. 29 DE MARZO DE 2017*
-
 El Oficial del Registro Civil a quien se presente una solicitud de matrimonio que llene los requisitos enumerados en los artículos anteriores hará que los pretendientes reconozcan ante él, por separado, sus firmas. Las declaraciones de los testigos a que se refiere la fracción tercera del artículo sesenta y seis serán ratificadas, bajo protesta de decir verdad, ante el mismo Oficial del Registro Civil. Este, cuando lo considere necesario, se cerciorará de la autenticidad de las firmas que calcen el certificado médico, ordenando la ratificación correspondiente ante su presencia.
+
+*Artículo reformado POG 29-03-2017*
 
 ###### Artículo 69.
 
@@ -614,11 +606,15 @@ Se levantará luego el acta de matrimonio en la cual se hará constar:
 
 I. Los nombres, apellidos, nacionalidad, edades, ocupaciones, domicilios y lugares de nacimiento de los contrayentes;
 
-II. (DEROGADA, P.O. 29 DE MARZO DE 2017)
+II. …
+
+*Fracción derogada POG 29-03-2017*
 
 III. Los nombres, apellidos, nacionalidad, ocupación y domicilio de los padres;
 
-IV. (DEROGADA, P.O. 29 DE MARZO DE 2017)
+IV. …
+
+*Fracción derogada POG 29-03-2017*
 
 V. Que no hubo impedimento para el matrimonio o que, habiéndolo, se dispensó;
 
@@ -640,7 +636,7 @@ La celebración conjunta de matrimonio no exime al Oficial del cumplimiento estr
 
 ###### Artículo 73.
 
-Sólo por denuncia firme de la existencia de algún impedimento legal para contraer matrimonio, respecto de uno u otro de los pretendientes, o de ambos, hecha por escrito y en la presencia de dos testigos podrá suspenderse el acto, en este caso se levantará acta en la que se asiente el nombre, edad, estado civil, ocupación y domicilio del denunciante insertándose al pie de la letra la denuncia que firmarán los testigos y se remitirá original al Juez de Primera Instancia competente para que se haga la calificación del impedimento.
+Sólo por denuncia firme de la existencia de algún impedimento legal para contraer matrimonio, respecto de uno u otro de los pretendientes, o de ambos, hecha por escrito y en la presencia de dos testigos podrá suspenderse el acto, en este caso se levantará acta en la que se asiente el nombre, edad, estado civil, ocupación y domicilio del denunciante ándose al pie de la letra la denuncia que firmarán los testigos y se remitirá original al Juez de Primera Instancia competente para que se haga la calificación del impedimento.
 
 ###### Artículo 74.
 
@@ -664,7 +660,7 @@ El Oficial del Registro Civil que reciba una solicitud de matrimonio está plena
 
 También podrá exigirse declaración bajo protesta a los testigos que los interesados presenten; o a las personas que figuren como padres o tutores de los pretendientes y a los médicos que suscriban el certificado exigido en la fracción cuarta del artículo sesenta y seis de esta Ley.
 
-#### Capítulo SEXTO · DE LAS ACTAS DE DIVORCIO
+#### CAPÍTULO SEXTO · DE LAS ACTAS DE DIVORCIO
 
 ###### Artículo 79.
 
@@ -678,7 +674,7 @@ El acta de divorcio contendrá nombres, apellidos, edades, domicilios y nacional
 
 Extendida el acta se anotarán en las de nacimiento y matrimonio de los divorciados. La copia de la sentencia se archivará con el mismo número del acta de divorcio.
 
-#### Capítulo SEPTIMO · DE LAS ACTAS DE DEFUNCION
+#### CAPÍTULO SÉPTIMO · DE LAS ACTAS DE DEFUNCIÓN
 
 ###### Artículo 82.
 
@@ -700,13 +696,11 @@ III. Los nombres de los padres del difunto;
 
 IV. La causa o motivo que determinó la muerte, el destino del cadáver, nombre y ubicación del panteón o crematorio;
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 11 DE SEPTIEMBRE DE 2021*
-
-V. La hora, día, mes, año y lugar de la muerte y todos los informes que se tengan en caso de muerte violenta.
-
-*ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2021*
+V. La hora, día, mes, año y lugar de la muerte y todos los informes que se tengan en caso de muerte violenta;
 
 Si la causa fue por feminicidio o violencia familiar, determinada por sentencia firme, el Juez lo hará del conocimiento del Registro Civil para la anotación marginal correspondiente y lo informará al Sistema Estatal para Prevenir, Atender, Sancionar y Erradicar la Violencia contra las Mujeres, será obligación del Juez remitirlo al Oficial del Registro Civil;
+
+*Párrafo adicionado POG 11-09-2021*
 
 VI. Nombre, apellidos, número de cédula profesional y domicilio del médico que certifica la defunción;
 
@@ -744,21 +738,21 @@ El Jefe de cualquier puesto o destacamento militar tiene la obligación de dar p
 
 ###### Artículo 92.
 
-(DEROGADO, P.O. 3 DE OCTUBRE DE 2007)
+*Artículo derogado POG 03-10-2007*
 
-#### Capítulo OCTAVO · CONSTANCIAS DE IDENTIDAD
+#### CAPÍTULO OCTAVO · CONSTANCIAS DE IDENTIDAD
 
-###### Artículo 92 BIS.
+*Capítulo adicionado POG 11-09-2011*
 
-*ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2021*
+###### Artículo 92 Bis.
 
 Las personas que requieran obtener una constancia de identidad, deberán realizar la solicitud ante la Oficialía del Registro Civil del municipio en donde se encuentre inscrito el hecho de su nacimiento.
 
 Los requisitos para la emisión de la constancia de identidad se establecerán en el Reglamento de la Dirección del Registro Civil.
 
-###### Artículo 92 TER.
+*Artículo adicionado POG 11-09-2021*
 
-*ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2021*
+###### Artículo 92 Ter.
 
 Las constancias de identidad deberán contener lo siguiente:
 
@@ -776,21 +770,27 @@ Las constancias de identidad contendrán la firma del titular de la Oficialía d
 
 Los comparecientes podrán ser sujetos de responsabilidad penal, en el caso de que incurran en falsedad en sus declaraciones.
 
-### Título CUARTO · DE LA INSCRIPCION DE LAS EJECUTORIAS JUDICIALES RELATIVAS A LA INCAPACIDAD LEGAL DE ADMINISTRAR BIENES, A LA AUSENCIA O PRESUNCION DE MUERTE
+*Artículo adicionado POG 11-09-2021*
 
-#### Capítulo UNICO · Capítulo UNICO
+### TÍTULO CUARTO · DE LA INSCRIPCIÓN DE LAS EJECUTORIAS JUDICIALES RELATIVAS A LA INCAPACIDAD LEGAL DE ADMINISTRAR BIENES, A LA AUSENCIA O PRESUNCIÓN DE MUERTE
+
+#### CAPÍTULO UNICO
 
 ###### Artículo 93.
 
 Las Autoridades Judiciales que declaren perdida la capacidad legal de alguna persona para que administre bienes, la ausencia o presunción de muerte, remitirán al Oficial del Registro Civil donde exista alguna acta relacionada con el estado civil de la persona referida, testimonio de la resolución ejecutoria para que haga las anotaciones marginales del caso y archive el instrumento con el mismo número del acta.
 
-### Título QUINTO · DE LA RECTIFICACION, MODIFICACION Y ACLARACION DE ACTAS DEL REGISTRO CIVIL
+### TÍTULO QUINTO · DE LA RECTIFICACIÓN, MODIFICACIÓN Y ACLARACIÓN
+
+DE ACTAS DEL REGISTRO CIVIL
 
 ###### Artículo 94.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2009*
-
 La rectificación o modificación de un acta del Estado Civil, no puede hacerse sino ante el Juez de lo Familiar o Juez Municipal y en virtud de sentencia de éste, salvo el reconocimiento que voluntariamente haga un progenitor de su hijo, el cual se sujetará a las prescripciones de este Código, así como el cambio de régimen por el que se celebró el matrimonio, que podrá celebrarse por convenio de los cónyuges, ante notario público, quien deberá enviar el testimonio al Registro Civil ante quien se celebró el matrimonio para que haga la anotación correspondiente.
+
+*Artículo reformado POG 03-10-2007*
+
+*Artículo reformado POG 19-12-2009*
 
 ###### Artículo 95.
 
@@ -800,9 +800,9 @@ I. Por falsedad, cuando se alegue que el suceso registrado no ocurrió;
 
 II. Por enmienda, cuando se solicite variar un nombre u otra circunstancia esencial;
 
-*ADICIONADA, P.O. 19 DE DICIEMBRE DE 2009*
-
 III. Por cambio del régimen patrimonial del matrimonio, celebrado ante autoridad judicial o notario público, en los términos del presente Código.
+
+*Fracción adicionado POG 19-12-2009*
 
 ###### Artículo 96.
 
@@ -828,17 +828,19 @@ La sentencia que cause ejecutoria se comunicará al Oficial del Registro Civil y
 
 La aclaración de las actas del estado civil procede cuando en el registro existan errores mecanográficos, ortográficos, o de otra índole que no afecten a los datos esenciales de aquéllas, y podrán tramitarse ante el Oficial del Registro Civil, pero su aprobación por éste no produce efecto alguno sino hasta que notificado el Director, la confirme expresa y fundadamente.
 
-## Libro SEGUNDO · Libro SEGUNDO
+## LIBRO SEGUNDO
 
-### Título PRIMERO · GENERALIDADES DEL MATRIMONIO
+### TÍTULO PRIMERO · GENERALIDADES DEL MATRIMONIO
 
-#### Capítulo PRIMERO · DISPOSICIONES GENERALES
+#### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 ###### Artículo 100.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2021*
-
 El matrimonio es la unión jurídica de dos personas donde ambas, mediante una comunidad de vida, y procurándose respeto, igualdad y ayuda mutua, constituyan una familia.
+
+*Artículo reformado POG 03-10-2007*
+
+*Artículo reformado POG 29-12-2021*
 
 ###### Artículo 101.
 
@@ -854,69 +856,83 @@ El Estado establece el matrimonio como uno de los medios morales reconocidos por
 
 ###### Artículo 104.
 
-(DEROGADO, P.O. 3 DE OCTUBRE DE 2007)
+*Artículo reformado POG 15-07-1992*
+
+*Artículo derogado POG 03-10-2007*
 
 ###### Artículo 105.
 
-(DEROGADO, P.O. 3 DE OCTUBRE DE 2007)
+*Artículo reformado POG 15-07-1992*
 
-#### Capítulo SEGUNDO · DE LOS REQUISITOS PARA CONTRAER MATRIMONIO
+*Artículo derogado POG 03-10-2007*
+
+#### CAPÍTULO SEGUNDO · DE LOS REQUISITOS PARA CONTRAER MATRIMONIO
 
 ###### Artículo 106.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE OCTUBRE DE 2007*
-
 Para contraer matrimonio es necesario que ambos contrayentes sean mayores de edad.
 
-*REFORMADO, P.O. 17 DE AGOSTO DE 2016*
+*Párrafo reformado POG 03-10-2007*
 
 También es requisito para contraer matrimonio, la asistencia previa de los interesados a los cursos de orientación prematrimonial con perspectiva de género, que lleven a cabo las Oficialías del Registro Civil correspondientes.
 
-*ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2021*
+*Párrafo adicionado POG 24-04-2004*
+
+*Párrafo reformado POG 17-08-2016*
 
 Declaración de ambos contrayentes, bajo protesta de decir verdad, de no haber sido sentenciados por violencia familiar.
 
-*ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2021*
+*Párrafo adicionado POG 11-09-2021*
 
 Comprobante de que ninguno de los contrayentes se encuentra inscrito en el Registro de Deudores Alimentarios Morosos.
 
-*ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2021*
+*Párrafo adicionado POG 11-09-2021*
 
 En caso de que alguno lo hubiere sido, o se encuentra en el registro mencionado en el párrafo anterior, será necesario que el otro entregue al Oficial del Registro Civil una declaración firmada en la que manifieste conocer tal situación y que, a pesar de ello, mantiene su voluntad de contraer matrimonio.
 
-*ADICIONADO, P.O. 17 DE AGOSTO DE 2016*
+*Párrafo adicionado POG 11-09-2021*
 
 Las Oficialías del Registro Civil podrán celebrar los convenios de colaboración respectivos con las dependencias y entidades que consideren pertinentes, para recibir el apoyo profesional y técnico necesario para la realización de dichos cursos.
 
+*Párrafo adicionado POG 17-08-2016*
+
 ###### Artículo 107.
 
-(DEROGADO, P.O. 29 DE MARZO DE 2017)
+*Artículo reformado POG 11-11-2006*
+
+*Artículo reformado POG 03-10-2007*
+
+*Artículo derogado POG 29-03-2017*
 
 ###### Artículo 108.
 
-(DEROGADO, P.O. 29 DE MARZO DE 2017)
+*Artículo reformado POG 03-10-2007*
+
+*Artículo derogado POG 29-03-2017*
 
 ###### Artículo 109.
 
-(DEROGADO, P.O. 3 DE OCTUBRE DE 2007)
+*Artículo derogado POG 03-10-2007*
 
 ###### Artículo 110.
 
-(DEROGADO, P.O. 29 DE MARZO DE 2017)
+*Artículo reformado POG 03-10-2007*
+
+*Artículo derogado POG 29-03-2017*
 
 ###### Artículo 111.
 
-(DEROGADO, P.O. 29 DE MARZO DE 2017)
+*Artículo derogado POG 29-03-2017*
 
 ###### Artículo 112.
 
-(DEROGADO, P.O. 29 DE MARZO DE 2017)
+*Artículo derogado POG 29-03-2017*
 
 ###### Artículo 113.
 
-(DEROGADO, P.O. 29 DE MARZO DE 2017)
+*Artículo derogado POG 29-03-2017*
 
-#### Capítulo TERCERO · DE LOS IMPEDIMENTOS PARA CONTRAER MATRIMONIO
+#### CAPÍTULO TERCERO · DE LOS IMPEDIMENTOS PARA CONTRAER MATRIMONIO
 
 ###### Artículo 114.
 
@@ -924,49 +940,61 @@ Impedimento es todo hecho que legalmente prohíbe la celebración del matrimonio
 
 Son impedimentos para contraer matrimonio:
 
-*REFORMADA, P.O. 29 DE MARZO DE 2017*
-
 I. La falta de edad requerida por la Ley;
 
-II. (DEROGADA, P.O. 29 DE MARZO DE 2017)
+*Fracción reformada POG 29-03-2017*
+
+II. …
+
+*Fracción derogada POG 29-03-2017*
 
 III. El parentesco de consanguinidad legítima o natural, sin limitación de grado en la línea recta ascendente o descendente. En la línea colateral igual, el impedimento se extiende a los hermanos y medios hermanos. En la colateral desigual, el impedimento se extiende solamente a los tíos y sobrinos, siempre que estén en el tercer grado y no hayan obtenido dispensa;
 
 IV. El parentesco de afinidad en línea recta, sin limitación alguna;
 
-V. (DEROGADA, P.O. 11 DE SEPTIEMBRE DE 2021)
+V. Se deroga;
+
+*Fracción derogada POG 11-09-2021*
 
 VI. El atentado contra la vida de alguno de los casados para contraer matrimonio con el que quede libre;
 
-*REFORMADA, P.O. 3 DE OCTUBRE DE 2007*
-
 VII. La violencia o miedo graves para la celebración forzada del matrimonio;
 
-*REFORMADA, P.O. 3 DE OCTUBRE DE 2007*
+*Fracción reformada POG 03-10-2007*
 
 VIII. La enfermedad mental, la esterilidad o impotencia incurable para la cópula y las demás enfermedades crónicas e incurables, que sean, además, contagiosas o hereditarias, siempre que no haya manifestación expresa del libre consentimiento de los contrayentes de tener conocimiento y desestimar formalmente dicho impedimento;
 
-*REFORMADA, P.O. 3 DE OCTUBRE DE 2007*
+*Fracción adicionada POG 15-07-1992*
+
+*Fracción reformada POG 03-10-2007*
 
 IX. Padecer alguno de los estados de discapacidad a que se refiere la fracción II del artículo 409 de este Código, siempre que, no se haya formulado manifestación expresa del libre consentimiento de los contrayentes de tener conocimiento y desestimar formalmente los impedimentos, habiendo realizado estudios médicos que le demuestren fehacientemente al Juez de lo Familiar que tienen capacidad para decidir libremente;
 
-X. El matrimonio subsistente con persona distinta de aquella con quien se pretende contraer.
+*Fracción adicionada POG 15-07-1992*
 
-*REFORMADO, P.O. 29 DE MARZO DE 2017*
+*Fracción reformada POG 03-10-2007*
+
+X. El matrimonio subsistente con persona distinta de aquella con quien se pretende contraer.
 
 De estos impedimentos sólo son dispensables el parentesco de consanguinidad en la línea colateral desigual, así como aquellos en los que esté prevista la libre manifestación del consentimiento del o de los contrayentes, que desestimen formalmente el impedimento.
 
-###### Artículo 115.
+*Párrafo reformado POG 03-10-2007*
 
-*REFORMADO, P.O. 18 DE JULIO DE 2026*
+*Párrafo reformado POG 29-03-2017*
+
+###### Artículo 115.
 
 El adoptante no puede contraer matrimonio con el adoptado o sus descendientes.
 
+*Artículo reformado POG 15-07-1992*
+
+*Artículo reformado POG 18-07-2026*
+
 ###### Artículo 116.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 La mujer que quiera contraer nuevo matrimonio, dentro de los trescientos días después de la disolución del anterior, deberá presentar un certificado médico de no embarazo, o dentro de ese lapso dar a luz un hijo. En los casos de nulidad o de divorcio se contará ese tiempo desde que se interrumpió la cohabitación.
+
+*Artículo reformado POG 03-10-2007*
 
 ###### Artículo 117.
 
@@ -982,13 +1010,13 @@ Tratándose de zacatecanos que se casan en el extranjero, dentro de tres meses d
 
 Si la transcripción se hace dentro de esos tres meses, sus efectos civiles se retrotraerán a la fecha en que se celebró el matrimonio; si se hace después, sólo producirá efectos desde el día en que se hizo la transcripción.
 
-#### Capítulo CUARTO · DE LOS DERECHOS Y OBLIGACIONES QUE NACEN DEL MATRIMONIO
+#### CAPÍTULO CUARTO · DE LOS DERECHOS Y OBLIGACIONES QUE NACEN DEL MATRIMONIO
 
 ###### Artículo 120.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 El matrimonio establece entre los cónyuges igualdad de derechos y obligaciones.
+
+*Artículo reformado POG 03-10-2007*
 
 ###### Artículo 121.
 
@@ -996,21 +1024,21 @@ El matrimonio impone a los cónyuges deberes recíprocos de cohabitación, de fi
 
 ###### Artículo 122.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 Los cónyuges adquieren la obligación de alimentar, mantener, educar, criar y proteger a los hijos.
+
+*Artículo reformado POG 03-10-2007*
 
 ###### Artículo 123.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 Los cónyuges tienen derecho a decidir de manera libre, responsable e informada sobre el número y espaciamiento de sus hijos, así como a emplear cualquier método de procreación asistida para lograr su propia descendencia. Este derecho será ejercido de común acuerdo por los cónyuges en los términos establecidos por la Ley.
+
+*Artículo reformado POG 03-10-2007*
 
 ###### Artículo 124.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 Los cónyuges vivirán juntos en el domicilio conyugal, que es el lugar establecido de común acuerdo por ellos, en el cual ambos disfrutan de iguales derechos y obligaciones. Los Tribunales, con conocimiento de causa, podrán eximir de esta obligación a alguno de ellos, cuando el otro traslade su domicilio a país extranjero, a no ser que lo haga en servicio de la Patria, en servicio público o social, o cuando se establezca en un lugar insalubre o indecoroso.
+
+*Artículo reformado POG 03-10-2007*
 
 ###### Artículo 125.
 
@@ -1020,37 +1048,37 @@ Los derechos y obligaciones que nacen del matrimonio serán siempre iguales para
 
 ###### Artículo 126.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 Los cónyuges deben contribuir con sus ingresos al sustento de la familia, cualquiera que sea su régimen patrimonial.
+
+*Artículo reformado POG 03-10-2007*
 
 El desempeño de las actividades domésticas o el cuidado de los hijos se estimarán como contribución económica al sostenimiento del hogar.
 
+*Párrafo adicionado POG 03-10-2007*
+
 ###### Artículo 127.
 
-(DEROGADO, P.O. 3 DE OCTUBRE DE 2007)
+*Artículo derogado POG 03-10-2007*
 
 ###### Artículo 128.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 Los cónyuges y los hijos, en materia de alimentos tendrán derecho preferente sobre los ingresos y los bienes de quien tenga a su cargo el sostenimiento económico de la familia, sin que se afecte la conservación de la fuente de ingresos. Podrán demandar el aseguramiento de los bienes para hacer efectivos éstos.
+
+*Artículo reformado POG 03-10-2007*
 
 ###### Artículo 129.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 Los cónyuges tienen capacidad para administrar, contratar o disponer de sus bienes propios y ejercitar las acciones u oponer las excepciones que a ellos correspondan, sin que para tal objeto necesite uno de los cónyuges el consentimiento del otro, salvo lo que se estipule en las capitulaciones matrimoniales sobre administración de los bienes.
+
+*Artículo reformado POG 03-10-2007*
 
 ###### Artículo 130.
 
-*REFORMADO, P.O. 29 DE MARZO DE 2017*
-
 Cada cónyuge puede disponer libremente de los frutos de su trabajo cumpliendo previamente la obligación de contribuir a los gastos de la familia.
 
-###### Artículo 131.
+*Artículo reformado POG 29-03-2017*
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2009*
+###### Artículo 131.
 
 Cuando los cónyuges quieran contratar entre sí, los contratos se sujetarán a lo siguiente:
 
@@ -1058,33 +1086,47 @@ I. Si el matrimonio se celebró bajo el régimen de sociedad conyugal:
 
 a) La donación o compraventa entre ambos deberá ir acompañada de las capitulaciones matrimoniales con relación a estos bienes, que deberán quedar fuera del patrimonio común y la declaración del adquirente de que se constituye en deudor subsidiario hasta por el valor del inmueble transferido, con relación a las obligaciones que el enajenante hubiere contraído con anterioridad a la enajenación de que se trate, para que la transmisión del dominio sea válida.
 
+*Inciso adicionado POG 19-12-2009*
+
 b) El contrato de mandato para actos de dominio, invariablemente, deberá inscribirse en el Registro Público de la Propiedad y del Comercio.
+
+*Inciso adicionado POG 19-12-2009*
 
 c) El contrato de mandato para actos de dominio sólo procederá cuando el objeto se refiera a bienes determinados.
 
+*Inciso adicionado POG 19-12-2009*
+
 d) El contrato de mandato para actos de dominio no podrá ser irrevocable.
+
+*Inciso adicionado POG 19-12-2009*
 
 II. Si el matrimonio se celebró bajo el régimen de separación de bienes, deberá contener declaración del adquirente de que se constituye en deudor subsidiario hasta por el valor del inmueble transferido, con relación a las obligaciones que el enajenante hubiere contraído con anterioridad a la enajenación de que se trate, para que la transacción sea válida; y reunir los requisitos señalados en los incisos b), c) y d) de la fracción anterior.
 
 ###### Artículo 132.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2009*
-
 Cuando el matrimonio se encuentre celebrado bajo el régimen de sociedad conyugal, se requiere autorización judicial para que el cónyuge sea fiador o aval de su consorte o se obligue solidariamente con él en asuntos de interés exclusivo de cada uno de ellos, salvo cuando se trate de otorgar caución para que el otro obtenga su libertad.
+
+*Artículo reformado POG 03-10-2007*
+
+*Artículo reformado POG 19-12-2009*
 
 ###### Artículo 133.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2009*
-
 El contrato de compraventa podrá celebrarse entre los cónyuges, cuando el matrimonio esté sujeto a los regímenes de sociedad conyugal, de separación de bienes o bajo el régimen mixto, en los términos de este Código.
+
+*Artículo reformado POG 19-12-2009*
 
 ###### Artículo 134.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 Los cónyuges durante el matrimonio, podrán ejercitar los derechos y acciones que tengan el uno contra el otro; pero la prescripción entre ellos no corre mientras dure el matrimonio.
 
-#### Capítulo QUINTO · DEL CONTRATO DE MATRIMONIO CON RELACION A LOS BIENES. DISPOSICIONES GENERALES DE LOS REGIMENES PATRIMONIALES, MATRIMONIALES Y CONCUBINARIOS
+*Artículo reformado POG 03-10-2007*
+
+#### CAPÍTULO QUINTO · DEL CONTRATO DE MATRIMONIO CON RELACIÓN A LOS BIENES.
+
+DISPOSICIONES GENERALES
+
+DE LOS REGÍMENES PATRIMONIALES, MATRIMONIALES Y CONCUBINARIOS
 
 ###### Artículo 135.
 
@@ -1092,15 +1134,15 @@ El matrimonio puede celebrarse bajo el régimen de sociedad conyugal, bajo el de
 
 ###### Artículo 136.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2021*
-
 Los contrayentes, al celebrar el matrimonio, conservarán la propiedad y administración de los bienes que respectivamente les pertenezcan; por consiguiente todos los frutos y accesiones de dichos bienes, no serán comunes sino del dominio exclusivo de la persona a quien aquéllos correspondan, salvo lo establecido por esta ley respecto a los gananciales matrimoniales.
+
+*Artículo reformado POG 29-12-2021*
 
 ###### Artículo 137.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 Se llaman capitulaciones matrimoniales, al convenio que los contrayentes celebran previamente al matrimonio, así como a las modificaciones sucesivas que durante el mismo se hagan, respecto de los bienes que aporten al matrimonio, los que adquieran con motivo de éste o durante su vigencia; quedando expedita la vía de la mediación familiar para la obtención de los acuerdos que se requieran.
+
+*Artículo reformado POG 03-10-2007*
 
 ###### Artículo 138.
 
@@ -1108,9 +1150,9 @@ El Oficial del Registro Civil ante quien se celebre el matrimonio, debe asentar 
 
 ###### Artículo 139.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 Se llaman gananciales matrimoniales o concubinarios, a los frutos y provechos que se obtienen con el esfuerzo común de los cónyuges o concubinos, en la administración de los bienes comunes o personales, que sirven para el sostenimiento del hogar, y cuidado y educación de los hijos, sin perjuicio de que la propiedad y posesión de tales bienes la conserve quien tiene derecho a ello.
+
+*Artículo reformado POG 03-10-2007*
 
 ###### Artículo 140.
 
@@ -1126,41 +1168,41 @@ II. Las mejoras que los bienes de la comunidad hayan experimentado durante la vi
 
 III. Los bienes adquiridos con fondos o bienes comunes, o que sean el resultado del trabajo y esfuerzo de ambos.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 El cónyuge o concubinario que se dedicare al cuidado o administración de los bienes de cuyos frutos se obtiene lo necesario para el sostenimiento de la familia, o se dedique a las actividades domésticas, hubiere o no hijos, tendrá derecho a los gananciales o utilidades de dichos bienes en un cincuenta por ciento.
+
+*Párrafo reformado POG 03-10-2007*
 
 Las disposiciones generales contenidas en este Capítulo son aplicables en lo conducente a los concubinos.
 
 ###### Artículo 142.
 
-(DEROGADO, P.O. 3 DE OCTUBRE DE 2007)
+*Artículo derogado POG 03-10-2007*
 
 ###### Artículo 143.
 
-(DEROGADO, P.O. 3 DE OCTUBRE DE 2007)
+*Artículo derogado POG 03-10-2007*
 
 ###### Artículo 144.
 
-(DEROGADO, P.O. 3 DE OCTUBRE DE 2007)
+*Artículo derogado POG 03-10-2007*
 
 ###### Artículo 145.
 
-(DEROGADO, P.O. 3 DE OCTUBRE DE 2007)
+*Artículo derogado POG 03-10-2007*
 
 ###### Artículo 146.
 
-(DEROGADO, P.O. 3 DE OCTUBRE DE 2007)
+*Artículo derogado POG 03-10-2007*
 
 ###### Artículo 147.
 
-(DEROGADO, P.O. 3 DE OCTUBRE DE 2007)
+*Artículo derogado POG 03-10-2007*
 
 ###### Artículo 148.
 
 Si los cónyuges celebraron su matrimonio fuera del Estado de Zacatecas, pero dentro de la República, y adquieren bienes ubicados en el Estado de Zacatecas, la propiedad y administración de estos bienes, estén los consortes domiciliados o no en territorio del Estado, se regirán por lo que dispongan las capitulaciones expresas; o, en su defecto, por las disposiciones de este Código.
 
-#### Capítulo SEXTO · DE LA SOCIEDAD CONYUGAL
+#### CAPÍTULO SEXTO · DE LA SOCIEDAD CONYUGAL
 
 ###### Artículo 149.
 
@@ -1186,13 +1228,11 @@ f) La declaración de si el producto del trabajo de cada consorte corresponde ex
 
 g) Las reglas para la administración de la sociedad y las bases para su liquidación. Es nula toda la capitulación en la que se establezca que sólo uno de los consortes tendrá derecho a todas las utilidades. No puede renunciarse anticipadamente a las ganancias.
 
-###### Artículo 149 BIS.
+###### Artículo 149 Bis.
 
-*ADICIONADA, P.O. 23 DE JUNIO DE 2018*
+En la sociedad conyugal son propios de cada conyugué, salvo pacto en contrario que consté en las capitulaciones matrimoniales:
 
-En la sociedad conyugal son propios de cada cónyuge, salvo pacto en contrario que conste en las capitulaciones matrimoniales:
-
-I. Los bienes y derechos que le pertenezcan al tiempo de celebrarse el matrimonio, y los que posea antes de este, aunque no fuera dueño de ellos, si los adquiere por prescripción durante el matrimonio;
+I. Los bienes y derechos que le pertenezcan al tiempo de celebrarse el matrimonio, y los que posea antes de este, aunque no fuera dueños de ellos, si los adquiere por prescripción durante el matrimonio;
 
 II. Los bienes que adquiera después de contraído el matrimonio, por herencia, legado, donación o don de la fortuna;
 
@@ -1202,9 +1242,11 @@ IV. Los bienes que se adquieran con el producto de la venta o permuta de bienes 
 
 V. Objetos de uso personal;
 
-VI. Los instrumentos necesarios para el ejercicio de la profesión, arte u oficio, salvo cuando estos integren o pertenezcan a un establecimiento o explotación de carácter común. No perderán el carácter de privativos por el hecho de haber sido adquiridos con fondos comunes, pero en este caso el otro cónyuge que los conserve, deberá pagar a otro en la proporción que corresponda; y
+VI. Los instrumentos necesarios para el ejercicio de la profesión, arte u oficio, salvo cuando estos integren o pertenezcan a un establecimiento o explotación de carácter común. Ni perderán el carácter de privativos por el hecho de haber sido adquiridos con fondos comunes, pero en este caso el otro cónyuge que los conserve, deberá pagar a otro en la proporción que corresponda; y
 
 VII. Los bienes comprados a plazos por uno de los cónyuges antes de contraer matrimonio, tendrán el carácter de privativo cuando la totalidad o parte del precio aplazado se satisfaga con dinero propio de mismo cónyuge. Se exceptúan la vivienda, enseres y menaje familiares.
+
+*Artículo adicionado POG 23-06-2018*
 
 ###### Artículo 150.
 
@@ -1220,9 +1262,13 @@ Los actos de dominio sólo podrán realizarse por ambos cónyuges de común acue
 
 ###### Artículo 153.
 
-*REFORMADO, P.O. 29 DE MARZO DE 2017*
-
 La sociedad conyugal puede terminar antes de que se disuelva el matrimonio si así lo convienen los cónyuges. Debiendo tramitarse ante el Juez Familiar o ante Notario Público, y cualquiera de los cónyuges deberá hacer llegar al Oficial del Registro Civil que corresponda, copia certificada de la resolución o testimonio en que se haga constar el cambio, para que se hagan las anotaciones en el acta de matrimonio. Lo anterior previo el pago de derechos correspondientes. Los términos en que se determinen los derechos y obligaciones objeto del convenio pueden establecerse como resultado de un procedimiento de mediación.
+
+*Artículo reformado POG 03-10-2007*
+
+*Artículo reformado POG 19-12-2009*
+
+*Artículo reformado POG 29-03-2017*
 
 ###### Artículo 154.
 
@@ -1270,7 +1316,7 @@ Muerto uno de los cónyuges, continuará el que sobreviva en la posesión y admi
 
 Todo lo relativo a la formación de inventarios y solemnidades de la partición y adjudicación de los bienes se regirá por lo que dispone el Código de Procedimientos Civiles.
 
-#### Capítulo SEPTIMO · DE LA SEPARACION DE BIENES
+#### CAPÍTULO SÉPTIMO · DE LA SEPARACIÓN DE BIENES
 
 ###### Artículo 164.
 
@@ -1282,9 +1328,13 @@ La separación puede comprender no sólo los bienes de que sean dueños los cons
 
 ###### Artículo 166.
 
-*REFORMADO, P.O. 29 DE MARZO DE 2017*
-
 Durante el matrimonio, si así lo acuerdan los cónyuges, la separación de bienes puede terminar para ser sustituida por la sociedad conyugal o el régimen mixto, debiendo tramitarse ante el Juez Familiar o ante Notario Público, y cualquiera de los cónyuges deberá hacer llegar al Oficial del Registro Civil que corresponda, copia certificada de la resolución o testimonio en que se haga constar el cambio, para que se hagan las anotaciones en el acta de matrimonio. Lo anterior previo el pago de derechos correspondientes.
+
+*Artículo reformado POG 03-10-2007*
+
+*Artículo reformado POG 19-12-2009*
+
+*Artículo reformado POG 29-03-2017*
 
 ###### Artículo 167.
 
@@ -1304,31 +1354,29 @@ En este régimen corresponden a cada propietario, todos los productos y accesion
 
 ###### Artículo 171.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 Los bienes que los cónyuges adquieran en lo personal por donación, herencia, legado, por cualquier otro título gratuito o por don de la fortuna, serán del dominio exclusivo del que los reciba, a menos que se trate de donaciones de dependencias derivadas de programas de viviendas, o el donatario expresamente comparta la propiedad con el otro cónyuge.
+
+*Artículo reformado POG 03-10-2007*
 
 ###### Artículo 172.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2021*
-
 Ninguno de los cónyuges podrá cobrar retribución u honorario alguno por los servicios personales que le prestare a su consorte, o por los consejos y asistencia que le diere; pero si uno de los consortes, por causa de ausencia o impedimento del otro no originado por enfermedad, se encargare temporalmente de la administración de sus bienes, tendrá derecho a que se le retribuya por este servicio, en proporción a su importancia y el resultado que produjere.
+
+*Artículo reformado POG 29-12-2021*
 
 ###### Artículo 173.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2021*
-
 Los cónyuges que ejerzan la patria potestad se dividirán entre sí por partes iguales la mitad del usufructo que la ley les conceda.
+
+*Artículo reformado POG 29-12-2021*
 
 ###### Artículo 174.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2021*
-
 Los cónyuges responden entre sí, de los daños y perjuicios que pudiesen ocasionarse por dolo, culpa o negligencia.
 
-###### Artículo 174 BIS.
+*Artículo reformado POG 29-12-2021*
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2022*
+###### Artículo 174 Bis.
 
 Cualquiera de los cónyuges tendrá derecho a una compensación de hasta el cincuenta por ciento de los bienes generados durante el matrimonio o su valor equivalente, cuando se acredite lo siguiente:
 
@@ -1342,7 +1390,9 @@ No se tendrá derecho a esta compensación cuando se acredite que ambos cónyuge
 
 Para el cálculo de la compensación se deberán atender a las circunstancias especiales de cada caso.
 
-#### Capítulo OCTAVO · DE LAS DONACIONES ANTENUPCIALES
+*Artículo adicionado POG 18-06-2022*
+
+#### CAPÍTULO OCTAVO · DE LAS DONACIONES ANTENUPCIALES
 
 ###### Artículo 175.
 
@@ -1354,9 +1404,9 @@ II. Las donaciones que un extraño hace a alguno de los prometidos o a ambos, en
 
 ###### Artículo 176.
 
-*REFORMADO, P.O. 29 DE MARZO DE 2017*
-
 Son aplicables a las donaciones antenupciales las reglas de las donaciones comunes, en todo lo que no fueren contrarias a lo dispuesto por esta ley.
+
+*Artículo reformado POG 29-03-2017*
 
 ###### Artículo 177.
 
@@ -1378,19 +1428,19 @@ Las donaciones antenupciales no son revocables por ingratitud, a no ser que el d
 
 ###### Artículo 180.
 
-*REFORMADO, P.O. 11 DE SEPTIEMBRE DE 2021*
-
 Las donaciones antenupciales son revocables cuando, durante el matrimonio el donatario cometa violencia familiar, abandono de las obligaciones alimentarias, sostenga relaciones sexuales con persona distinta a su cónyuge u otras que a juicio del Juez de lo Familiar causen perjuicio al donante o a sus hijos.
 
-#### Capítulo NOVENO · DE LAS DONACIONES ENTRE CONSORTES
+*Artículo reformado POG 03-10-2007*
+
+*Artículo reformado POG 11-09-2021*
+
+#### CAPÍTULO NOVENO · DE LAS DONACIONES ENTRE CONSORTES
 
 ###### Artículo 181.
 
 Los consortes pueden hacerse donaciones, si no son contrarias a las reglas que en su caso rijan la sociedad conyugal y si no perjudican el derecho de los ascendientes o descendientes a recibir alimentos.
 
 ###### Artículo 182.
-
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2009*
 
 Son aplicables a las donaciones entre cónyuges las siguientes disposiciones:
 
@@ -1402,7 +1452,11 @@ III. La revocación por la única causa prevista en este artículo, sólo proced
 
 IV. La donación entre consortes se perfecciona con la muerte del donante o cuando transcurran tres años contados a partir de la fecha del otorgamiento de la escritura.
 
-#### Capítulo DECIMO · DE LOS MATRIMONIOS NULOS
+*Reformado POG 19-12-2009*
+
+#### CAPÍTULO DÉCIMO · DE LOS MATRIMONIOS NULOS
+
+*Reformado POG 03-10-2007*
 
 ###### Artículo 183.
 
@@ -1420,19 +1474,23 @@ La acción de nulidad que nace del error, sólo puede deducirse por el cónyuge 
 
 ###### Artículo 185.
 
-(DEROGADO, P.O. 29 DE MARZO DE 2017)
+*Artículo reformado POG 03-10-2007*
+
+*Artículo derogado POG 29-03-2017*
 
 ###### Artículo 186.
 
-(DEROGADO, P.O. 29 DE MARZO DE 2017)
+*Artículo derogado POG 29-03-2017*
 
 ###### Artículo 187.
 
-(DEROGADO, P.O. 29 DE MARZO DE 2017)
+*Artículo reformado POG 03-10-2007*
+
+*Artículo derogado POG 29-03-2017*
 
 ###### Artículo 188.
 
-(DEROGADO, P.O. 29 DE MARZO DE 2017)
+*Artículo derogado POG 29-03-2017*
 
 ###### Artículo 189.
 
@@ -1444,15 +1502,13 @@ La acción que nace de esta clase de nulidad y la que dimana del parentesco de a
 
 ###### Artículo 191.
 
-(DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2021)
+*Artículo derogado POG 11-09-2021*
 
 ###### Artículo 192.
 
 La acción de nulidad proveniente del atentado contra la vida de alguno de los cónyuges para casarse con el que queda libre, puede ser deducida por los hijos del cónyuge víctima del atentado, o por el Ministerio Público, dentro del término de seis meses, contados desde que se celebró el nuevo matrimonio.
 
 ###### Artículo 193.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE OCTUBRE DE 2007*
 
 El miedo y la violencia familiar serán causa de nulidad del matrimonio si se presentan algunas de las circunstancias siguientes:
 
@@ -1462,9 +1518,11 @@ II. Que el miedo haya sido causado o la violencia hecha al cónyuge o a la perso
 
 III. Que uno u otra haya subsistido al tiempo de celebrarse el matrimonio.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 La acción que nace de esta causa de nulidad sólo puede deducirse por el cónyuge agraviado dentro de sesenta días desde la fecha en que cesó la violencia familiar.
+
+*Reformado POG 03-10-2007*
+
+*Reformado POG 03-10-2007*
 
 ###### Artículo 194.
 
@@ -1472,9 +1530,9 @@ La nulidad que se funde en la embriaguez habitual, la farmacodependencia, la imp
 
 ###### Artículo 195.
 
-*REFORMADO, P.O. 15 DE JULIO DE 1992*
-
 Tienen derecho a pedir la nulidad en los casos previstos por la Fracción II del Artículo 409, el otro cónyuge o el tutor del incapacitado.
+
+*Artículo reformado POG 15-07-1992*
 
 ###### Artículo 196.
 
@@ -1516,9 +1574,9 @@ Si ha habido mala fe de parte de ambos consortes, el matrimonio produce efectos 
 
 ###### Artículo 205.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 La buena fe se presume. Para destruir esta presunción se requiere, prueba plena si la demanda de nulidad fuere entablada por uno sólo de los cónyuges, desde luego se dictarán las medidas provisionales necesarias para separar a los cónyuges, asegurar alimentos de los acreedores, y poner a los hijos al cuidado de la persona que de común acuerdo hubieren designado los cónyuges. Para conseguir dicho acuerdo, podrán acudir a la instancia de mediación del Poder Judicial del Estado. De no llegarse a un acuerdo lo decidirá el Juez de lo Familiar.
+
+*Artículo reformado POG 03-10-2007*
 
 ###### Artículo 206.
 
@@ -1534,7 +1592,9 @@ Declarada la nulidad del matrimonio, se observarán respecto de las donaciones a
 
 I. Las hechas por un tercero a los cónyuges, podrán ser revocadas;
 
-II. (DEROGADA, P.O. 11 DE SEPTIEMBRE DE 2021)
+II. Se deroga;
+
+*Fracción derogada POG 11-09-2021*
 
 III. Las hechas al inocente por el cónyuge que obró de mala fe quedarán subsistentes;
 
@@ -1546,13 +1606,13 @@ Si al declararse la nulidad del matrimonio la mujer estuviere encinta, se tomar�
 
 ###### Artículo 210.
 
-(DEROGADO, P.O. 3 DE OCTUBRE DE 2007)
+*Artículo derogado POG 03-10-2007*
 
 ###### Artículo 211.
 
-(DEROGADO, P.O. 3 DE OCTUBRE DE 2007)
+*Artículo derogado POG 03-10-2007*
 
-#### Capítulo DECIMO PRIMERO · DEL DIVORCIO
+#### CAPÍTULO DÉCIMO PRIMERO · DEL DIVORCIO
 
 ###### Artículo 212.
 
@@ -1570,29 +1630,31 @@ El divorcio disuelve el vínculo del matrimonio y deja a los ex-cónyuges en apt
 
 ###### Artículo 214.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE AGOSTO DE 2019*
-
 Las formas de divorcio son:
 
-*REFORMADA, P.O. 24 DE AGOSTO DE 2019*
+*Párrafo reformado POG 13 de septiembre de 2017 (Decreto 192) y 24-08-2019*
 
 I. Voluntario;
 
-II. (DEROGADA, P.O. 24 DE AGOSTO DE 2019)
+*Fracción reformada POG 24 de agosto de 2019 (Decreto 154*
 
-*ADICIONADA, P.O. 13 DE SEPTIEMBRE DE 2017*
+II. …
+
+*Fracción derogada POG 24 de agosto de 2019 (Decreto 154*
 
 III. Incausado, y
 
-*ADICIONADA, P.O. 13 DE SEPTIEMBRE DE 2017*
+*Fracción adicionada POG 13 de septiembre de 2017 (Decreto 192*
 
 IV. Administrativo.
 
+*Fracción adicionada POG 13 de septiembre de 2017 (Decreto 192*
+
 ###### Artículo 215.
 
-*REFORMADO, P.O. 13 DE SEPTIEMBRE DE 2017*
-
 No se podrá pedir divorcio ante el Juez de Primera Instancia y de lo Familiar, sino cuando los cónyuges tengan su domicilio conyugal en la jurisdicción de dicho Juez por lo menos seis meses antes de la fecha de la demanda; para entablar divorcio necesario, el actor deberá tener igualmente su domicilio dentro de la jurisdicción del Juez ante quien se presente la demanda.
+
+*Artículo reformado POG 13-09-2017*
 
 ###### Artículo 216.
 
@@ -1600,15 +1662,15 @@ En todo juicio de divorcio las audiencias serán secretas.
 
 ###### Artículo 217.
 
-*REFORMADO, P.O. 13 DE SEPTIEMBRE DE 2017*
-
 La muerte de uno de los cónyuges, acaecida durante el procedimiento de divorcio, pone fin a él, y en todo caso, los herederos del fallecido tienen los mismos derechos y obligaciones que tendrían si no se hubiese promovido el divorcio.
+
+*Artículo reformado POG 13-09-2017*
 
 ###### Artículo 218.
 
-*REFORMADO, P.O. 13 DE SEPTIEMBRE DE 2017*
-
 La reconciliación de los cónyuges pone término al procedimiento de divorcio, en cualquier estado en que se encuentre, si aún no hubiere sentencia ejecutoriada. Los interesados deben denunciar su reconciliación ante el Juez sin que la omisión de esta noticia destruya los efectos producidos por aquélla.
+
+*Artículo reformado POG 13-09-2017*
 
 ###### Artículo 219.
 
@@ -1616,35 +1678,35 @@ La ley presume la reconciliación después de promovido el divorcio, al haber co
 
 ###### Artículo 220.
 
-*REFORMADO, P.O. 13 DE SEPTIEMBRE DE 2017*
-
 Cuando los cónyuges dejaren pasar más de seis meses sin continuar el procedimiento de divorcio, el Tribunal, o la autoridad que conozca, declarará de oficio la caducidad del mismo y mandará archivar el expediente.
+
+*Artículo reformado POG 13-09-2017*
 
 ###### Artículo 221.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 En los procedimientos de divorcio el Juez, de oficio, deberá tomar las medidas necesarias para proteger el interés superior del niño garantizando el sustento de los hijos, la convivencia de éstos con ambos padres, salvo en los casos en que la ley disponga lo contrario, y lo relativo a la protección de la mujer que se encontrare embarazada.
+
+*Artículo reformado POG 03-10-2007*
 
 ###### Artículo 222.
 
 Ejecutoriada una sentencia de divorcio, el Juez que lo decretó remitirá copia de ella al Oficial del Registro Civil ante quien se celebró el matrimonio, para que levante el acta correspondiente y, además, para que publique un extracto de la resolución durante quince días, en las tablas destinadas a este efecto.
 
-#### Capítulo DECIMO SEGUNDO · Capítulo DECIMO SEGUNDO
+#### CAPÍTULO DÉCIMO SEGUNDO
 
-##### Sección PRIMERA · DEL DIVORCIO VOLUNTARIO
+##### SECCIÓN PRIMERA · DEL DIVORCIO VOLUNTARIO
 
 ###### Artículo 223.
 
-(DEROGADO, P.O. 11 DE SEPTIEMBRE DE 2021)
+*Artículo derogado POG 11-09-2021*
 
 ###### Artículo 224.
 
 Los cónyuges que pidan de conformidad su divorcio deberán acompañar en todo caso en su demanda, un convenio en el que se fijen los siguientes puntos:
 
-*REFORMADA, P.O. 28 DE FEBRERO DE 2024*
-
 I. A quién se confían los hijos de los cónyuges, así como el domicilio en el que habitarán, del que se informará en caso de cambio de este, tanto durante el procedimiento, como después de ejecutoriado el divorcio, en el caso de cambio de domicilio, deberá recaer autorización del juez;
+
+*Fracción reformado POG 28-02-2024*
 
 II. El modo de subvenir a las necesidades de los hijos, tanto durante el procedimiento, como después de ejecutoriado el divorcio, así como la forma de hacer el pago y la garantía que debe darse para asegurarlo;
 
@@ -1658,13 +1720,13 @@ VI. La manera de administrar los bienes de la sociedad conyugal durante el proce
 
 A este efecto se acompañará un inventario y avalúo de todos los bienes muebles e inmuebles de la sociedad.
 
-*ADICIONADO, P.O. 3 DE OCTUBRE DE 2007*
-
 Si alguno de los cónyuges o ambos, tuvieren duda respecto de los términos en que se determinarán los derechos y obligaciones objeto del convenio, podrán acudir a la instancia de mediación del Poder Judicial del Estado para alcanzar acuerdos satisfactorios para ambas partes.
+
+*Reformado POG 03-10-2007*
 
 ###### Artículo 225.
 
-(DEROGADO, P.O. 29 DE MARZO DE 2017)
+*Artículo derogado POG 29-03-2017*
 
 ###### Artículo 226.
 
@@ -1672,9 +1734,9 @@ Presentada la demanda, el Juez de Primera Instancia citará a los peticionarios 
 
 ###### Artículo 227.
 
-*REFORMADO, P.O. 29 DE MARZO DE 2000*
-
 Si el Juez tuviera motivos suficientes, a su juicio, para dudar de la firmeza de la decisión en los solicitantes, citará a éstos a una segunda junta, en la cual procurará restablecer entre ellos la concordia y cerciorarse de la completa libertad de ambos para solicitar el divorcio. Si insistieren los cónyuges en su propósito de divorciarse, citará el Juez a las partes para oír sentencia, la que se dictará dentro del término legal, y en ella volverá a estudiar la situación de los hijos, debiendo oír el parecer del Ministerio Público sobre todos los puntos del convenio, y del Consejo Estatal de los Derechos del Niño en relación a la situación de los menores.
+
+*Artículo reformado POG 29-03-2000*
 
 ###### Artículo 228.
 
@@ -1688,23 +1750,23 @@ El Juez presidirá personalmente las juntas de avenimiento en los divorcios volu
 
 Si el convenio no fuere aprobado, no podrá decretarse el divorcio.
 
-#### Capítulo DECIMO TERCERO · REGLAS GENERALES APLICABLES AL DIVORCIO
+#### CAPÍTULO DÉCIMO TERCERO · REGLAS GENERALES APLICABLES AL DIVORCIO
+
+*Denominación reformada POG 24 de agosto de 2019 (Decreto 154*
 
 ###### Artículo 231.
 
-(DEROGADO, P.O. 24 DE AGOSTO DE 2019)
+*Artículo reformado POG 19 de febrero de 2003 (Decreto 196), 1 de febrero de 2006 (Decreto 229) y 3 de octubre de 2007 (Decreto 535) y derogado 24 de agosto de 2019 (Decreto 154*
 
 ###### Artículo 232.
 
-(DEROGADO, P.O. 24 DE AGOSTO DE 2019)
+*Artículo derogado POG 24 de agosto de 2019 (Decreto 154*
 
 ###### Artículo 233.
 
-(DEROGADO, P.O. 24 DE AGOSTO DE 2019)
+*Artículo derogado POG 24 de agosto de 2019 (Decreto 154*
 
 ###### Artículo 234.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE OCTUBRE DE 2007*
 
 Mientras que se decreta el divorcio, al admitir la demanda el Juez, y en los casos que lo considere pertinente, con el auxilio de la instancia de mediación del Poder Judicial del Estado, de oficio dictará provisionalmente las siguientes medidas:
 
@@ -1714,25 +1776,15 @@ II. Señalar y asegurar los alimentos que debe dar el deudor alimenticio al cón
 
 III. Las que estime convenientes para que los cónyuges no se puedan causar perjuicios en sus respectivos bienes, ni en los de la sociedad conyugal;
 
-*REFORMADA, P.O. 3 DE OCTUBRE DE 2007*
-
 IV. Dictar, en su caso, las medidas precautorias para proteger a la mujer que quede embarazada;
 
 V. Poner a los hijos al cuidado de la persona que de común acuerdo hubieren designado los cónyuges, pudiendo ser uno de éstos. En defecto de ese acuerdo, el cónyuge que pide el divorcio propondrá la persona a cuyo cuidado deben quedar provisionalmente los hijos. El Juez, con audiencia del otro cónyuge, resolverá inmediatamente designando la persona que crea conveniente en caso de no ser aceptada la propuesta.
 
-*ADICIONADO, P.O. 3 DE OCTUBRE DE 2007*
-
-La custodia compartida se otorgará para proteger el interés superior del niño y solamente cuando exista común acuerdo entre los cónyuges. Presentarán un plan de custodia compartida especificando en qué términos y condiciones va a ejercerse el derecho de convivencia de los hijos, respetando los horarios de alimentación, estudio, descanso y condición de salud de los niños;
-
-*REFORMADA, P.O. 3 DE OCTUBRE DE 2007*
+La custodia compartida se otorgará para proteger el interés superior del niño y solamente cuando exista común acuerdo entre los cónyuges. Presentarán un plan de custodia compartida especificando en qué términos y condiciones va a ejercerse el derecho de convivencia de los hijos, respetando los horarios de alimentación, estudio, descanso y condición de salud de los niños. (sic)
 
 VI. En la sentencia que decrete el divorcio, el Juez determinará los derechos y obligaciones derivadas de la patria potestad que conservará cada uno de los cónyuges, respecto de la persona o personas y bienes de sus hijos, teniendo en cuenta el interés superior del niño, su salud, costumbres, educación y conservación de su patrimonio. Para tal efecto, podrá el Juez oír a los niños, por sí o por medio de un representante, al Ministerio Público, al Consejo Estatal de los Derechos del Niño, a los cónyuges, y en caso de estimarlo necesario, a los abuelos, tíos o hermanos mayores, pudiendo además discrecionalmente acordar de oficio cualquiera providencia que considere benéfica para los hijos;
 
-*REFORMADA, P.O. 3 DE OCTUBRE DE 2007*
-
 VII. Los hijos quedarán bajo el régimen de custodia compartida, salvo que no convenga al interés superior del niño, quedarán bajo la custodia del cónyuge no culpable. El Juez, en protección a los derechos de los niños, podrá disponer lo que considere más beneficioso para ellos, tomando en cuenta lo dispuesto en la fracción que precede y por la Ley Estatal de los Derechos de las Niñas, los Niños y los Adolescentes. Si los dos cónyuges fueran culpables, los hijos quedarán al cuidado de los ascendientes a quienes corresponda la patria potestad en defecto de los padres; y si no los hubiere se les nombrará un tutor;
-
-*ADICIONADA, P.O. 3 DE OCTUBRE DE 2007*
 
 VIII. En caso de violencia familiar; deberá decretarse además:
 
@@ -1742,11 +1794,15 @@ b) La salida del cónyuge agresor del domicilio conyugal y la prohibición de qu
 
 c) Cualquier otra medida que permita que cesen los actos de violencia familiar, con la finalidad de proteger la integridad y seguridad de las víctimas de violencia familiar.
 
+*Reformado POG 29-03-2000*
+
+*Reformado POG 03-10-2007*
+
 ###### Artículo 235.
 
-*REFORMADO, P.O. 29 DE MARZO DE 2000*
-
 El padre y la madre, aunque pierdan la patria potestad, quedan sujetos a todas las obligaciones que tienen para con sus hijos, observando en todo caso, la Ley de los Derechos del Niño.
+
+*Artículo reformado POG 29-03-2000*
 
 ###### Artículo 236.
 
@@ -1758,11 +1814,11 @@ Ejecutoriado el divorcio, se procederá desde luego a la división de los bienes
 
 ###### Artículo 238.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 En los casos de divorcio, el Juez, tomando en cuenta las circunstancias del caso y, entre ellas, la situación económica de los cónyuges, sentenciará al culpable al pago de alimentos en favor del inocente. Este derecho lo disfrutará durante el mismo tiempo que duró el matrimonio o en tanto no contraiga nupcias o viva en concubinato. Además, cuando por el divorcio se originen daños o perjuicios a los intereses del cónyuge inocente, el culpable responderá de ellos como autor.
 
 En los casos de violencia familiar, en la sentencia deberá condenarse al agresor a un tratamiento reeducativo, integral, especializado y gratuito, el cual será proporcionado por las unidades de atención a la violencia familiar.
+
+*Reformado POG 03-10-2007*
 
 ###### Artículo 239.
 
@@ -1770,19 +1826,19 @@ En virtud del divorcio los cónyuges recobrarán su entera capacidad para contra
 
 ###### Artículo 240.
 
-(DEROGADO, P.O. 24 DE AGOSTO DE 2019)
+*Artículo derogado POG 24 de agosto de 2019 (Decreto 154*
 
-#### Capítulo DECIMO TERCERO BIS · DIVORCIO INCAUSADO
+#### CAPÍTULO DÉCIMO TERCERO BIS · DIVORCIO INCAUSADO
+
+*Adicionado POG 13-09-2017*
 
 ###### Artículo 240 BIS.
 
-*ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2017*
-
 El divorcio incausado podrá solicitarse por uno de los cónyuges ante el Juez competente, sin que sea necesario señalar la causa por el cual lo solícita.
 
-###### Artículo 240 TER.
+*Artículo adicionado POG 13-09-2017*
 
-*ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2017*
+###### Artículo 240 TER.
 
 El cónyuge promovente del divorcio deberá acompañar a su solicitud, una propuesta de convenio que deberá contener los siguientes requisitos:
 
@@ -1798,25 +1854,29 @@ V. En el caso de que los cónyuges hayan celebrado el matrimonio bajo el régime
 
 VI. Las modalidades bajo las cuales el progenitor, que no tenga la guarda y custodia, ejercerá el derecho de visitas, respetando los horarios de comidas, descanso y estudio de los hijos.
 
-###### Artículo 240 QUATER.
+*Artículo adicionado POG 13-09-2017*
 
-*ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2017*
+###### Artículo 240 QUATER.
 
 El Juez está obligado a suplir la deficiencia de las partes en el convenio propuesto.
 
-#### Capítulo DECIMO TERCERO TER · DIVORCIO ADMINISTRATIVO
+*Artículo adicionado POG 13-09-2017*
+
+#### CAPÍTULO DÉCIMO TERCERO TER · DIVORCIO ADMINISTRATIVO
+
+*Adicionado POG 13-09-2017*
 
 ###### Artículo 240 QUINQUIES.
 
-*ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2017*
-
 Se entiende por divorcio administrativo, cuando ambos cónyuges convengan en divorciarse, y cubran todos los siguientes requisitos:
 
-I. (DEROGADA, P.O. 11 DE SEPTIEMBRE DE 2021)
+I. Se deroga;
 
-*REFORMADA, P.O. 24 DE AGOSTO DE 2019*
+*Fracción derogada POG 11-09-2021*
 
 II. No tengan hijos, o teniéndolos sean mayores de edad, salvo que se encuentren en estado de interdicción;
+
+*Fracción reformada POG 24 de agosto de 2019 (Decreto 154*
 
 III. La mujer demuestre que no está embarazada, y
 
@@ -1824,31 +1884,35 @@ IV. Hubieren liquidado de común acuerdo la sociedad conyugal de bienes, si est�
 
 Para el trámite respectivo deberán presentarse ante el Oficial del Registro Civil quien los identificará previamente y a quien le manifestarán su intención de divorciarse, comprobando los requisitos antes señalados.
 
-###### Artículo 240 Sexies.
+*Artículo adicionado POG 13 de septiembre de 2017 (Decreto 192*
 
-*ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2017*
+###### Artículo 240 SEXIES.
 
 El Oficial del Registro Civil levantará un acta en que hará constar la solicitud de divorcio y citará a los cónyuges para que se presenten a ratificarla a los 15 días, si los cónyuges la ratifican, el Oficial del Registro Civil los declarará divorciados, levantando el acta respectiva y haciendo la anotación correspondiente en el acta de matrimonio.
 
-###### Artículo 240 SEPTIES.
+*Artículo adicionado POG 13-09-2017*
 
-*ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2017*
+###### Artículo 240 SEPTIES.
 
 El divorcio administrativo será nulo si se demuestra que los cónyuges mintieron sobre los requisitos para obtener el divorcio, sin perjuicio de la responsabilidad penal correspondiente.
 
-###### Artículo 240 OCTIES.
+*Artículo adicionado POG 13-09-2017*
 
-*ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2017*
+###### Artículo 240 OCTIES.
 
 Para el caso que los solicitantes del divorcio administrativo no hayan celebrado su matrimonio ante el Oficial del Registro Civil que conozca del asunto, éste, una vez declarado el divorcio, remitirá copia de ella al Oficial del Registro Civil ante quien se celebró el matrimonio, para que levante el acta correspondiente y, además, para que publique un extracto de la resolución durante quince días, en las tablas destinadas a este efecto.
 
-#### Capítulo DECIMO CUARTO · DEL CONCUBINATO
+*Artículo adicionado POG 13-09-2017*
+
+#### CAPÍTULO DÉCIMO CUARTO · DEL CONCUBINATO
 
 ###### Artículo 241.
 
-*REFORMADO, P.O. 4 DE MAYO DE 2022*
-
 El concubinato es un matrimonio de hecho, es la unión entre dos personas libres de matrimonio y sin los impedimentos que la Ley señala para celebrarlo, que, de manera pública y permanente, hacen vida en común, como si estuvieran casados, si tal unión perdura durante más de dos años o procrearen hijos.
+
+*Artículo reformado POG 03-10-2007*
+
+*Artículo reformado POG 04-05-2022*
 
 ###### Artículo 242.
 
@@ -1864,23 +1928,23 @@ IV. En general los mismos derechos y obligaciones que tienen los hijos del matri
 
 ###### Artículo 243.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 La ruptura del concubinato, cesación de la vida en común, origina entre los concubinos derechos y obligaciones alimentarios y sucesorios, independientemente de los demás reconocidos en este Código. Al terminar la convivencia, la concubina o el concubino que carezca de ingresos o bienes suficientes para su sostenimiento, tienen derecho a una pensión alimenticia por un tiempo igual al que haya durado el concubinato, siempre que no contraiga matrimonio o viva en nuevo concubinato.
 
 Cuando los concubinos decidan terminar la convivencia y formalizar por la vía judicial los términos de la separación, podrán acudir a la instancia de mediación del Poder Judicial del Estado para convenirlos.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2022*
-
 El derecho a reclamar alimentos es imprescriptible.
+
+*Reformado POG 03-10-2007*
+
+*Párrafo reformado POG 18-06-2022*
 
 ###### Artículo 244.
 
 La concubina no tiene derecho a usar el apellido del concubino, aun cuando los hijos lleven el apellido de ambos.
 
-### Título SEGUNDO · Título SEGUNDO
+### TÍTULO SEGUNDO
 
-#### Capítulo PRIMERO · DEL PARENTESCO
+#### CAPÍTULO PRIMERO · DEL PARENTESCO
 
 ###### Artículo 245.
 
@@ -1888,15 +1952,17 @@ La Ley no reconoce más parentesco que los de consanguinidad, afinidad y civil.
 
 ###### Artículo 246.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
+El parentesco de consanguinidad es el vínculo que existe entre personas que descienden de un tronco común.
 
-El parentesco de consanguinidad es el vinculo que existe entre personas que descienden de un tronco común.
-
-También se considera parentesco por consanguinidad, el vinculo existente entre el hijo producto de la reproducción asistida y los cónyuges o concubinos que hubieren procurado el nacimiento.
-
-*REFORMADO, P.O. 18 DE JULIO DE 2026*
+También se considera parentesco por consanguinidad, el vínculo existente entre el hijo producto de la reproducción asistida y los cónyuges o concubinos que hubieren procurado el nacimiento.
 
 En la adopción se equiparará al parentesco por consanguinidad aquél que existe entre adoptado, el adoptante, los parientes de éste y los descendientes de aquél, como si el adoptado fuera hijo consanguíneo.
+
+*Reformado POG 03-10-2007*
+
+*Reformado POG 29-03-2017*
+
+*Párrafo reformado POG 18-07-2026*
 
 ###### Artículo 247.
 
@@ -1906,13 +1972,19 @@ Disuelto el matrimonio desaparece el parentesco por afinidad.
 
 ###### Artículo 248.
 
-*REFORMADO, P.O. 4 DE MAYO DE 2022*
-
 Se asimila al parentesco por afinidad la relación que resulta del concubinato. Esta asimilación sólo comprende los parientes consanguíneos en línea recta ascendiente o descendiente sin limitación de grado; y su único efecto es constituir un impedimento para el matrimonio.
+
+*Artículo reformado POG 04-05-2022*
 
 ###### Artículo 249.
 
-(DEROGADO, P.O. 18 DE JULIO DE 2026)
+Se deroga.
+
+*Artículo reformado POG 03-10-2007*
+
+*Artículo reformado POG 29-03-2017*
+
+*Artículo derogado POG 18-07-2026*
 
 ###### Artículo 250.
 
@@ -1934,7 +2006,7 @@ En la línea recta los grados se cuentan por el número de generaciones, o por e
 
 En la línea transversal los grados se cuentan por el número de generaciones, subiendo por una de las líneas y descendiendo por la otra; o por el número de personas que hay de uno a otro de los extremos que se consideren, excluyendo la del progenitor o tronco común.
 
-#### Capítulo SEGUNDO · DE LOS ALIMENTOS
+#### CAPÍTULO SEGUNDO · DE LOS ALIMENTOS
 
 ###### Artículo 255.
 
@@ -1944,17 +2016,13 @@ La obligación de dar alimentos es recíproca. El que los da tiene a su vez el d
 
 Es acreedor alimentista todo aquel que no puede bastarse a sí mismo, y es deudor alimentista el obligado a proporcionar alimentos, en los términos establecidos en este Capítulo.
 
-*ADICIONADO, P.O. 7 DE FEBRERO DE 2015*
-
 Los menores, las personas con discapacidad, los sujetos en estado de interdicción y el cónyuge que se dedique al hogar, gozan de la presunción de necesitar alimentos.
-
-*ADICIONADO, P.O. 7 DE FEBRERO DE 2015*
 
 El que recibe los alimentos está obligado a administrarlos única y exclusivamente para el acreedor alimentista, y tiene la obligación de utilizar la pensión para las necesidades propias del acreedor, a rendir cuentas y a justificar los gastos cuando así se le requiera, sobre todo cuando el acreedor alimentista sea menor de edad, persona con discapacidad o adulto mayor.
 
-*ADICIONADO, P.O. 7 DE FEBRERO DE 2015*
-
 En el caso de que quien administra los alimentos, los haya utilizado para fines distintos y se compruebe ante la autoridad judicial, se le impondrá una multa de veinte hasta cincuenta cuotas de salario mínimo, mismos que serán en beneficio del acreedor alimentista.
+
+*Reformado POG 07-02-2015*
 
 ###### Artículo 257.
 
@@ -1992,21 +2060,15 @@ El adoptante y el adoptado tienen obligación de darse alimentos, en los casos q
 
 ###### Artículo 265.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE FEBRERO DE 2015*
-
 Los alimentos comprenden:
-
-*ADICIONADA, P.O. 7 DE FEBRERO DE 2015*
 
 I. La comida, el vestido, la habitación, la atención médica, la hospitalaria y en su caso, los gastos de embarazo y parto;
 
-*ADICIONADA, P.O. 7 DE FEBRERO DE 2015*
-
 II. Con relación a las personas con discapacidad o declarados en estado de interdicción, en especial los menores con discapacidad, lo necesario y suficiente para lograr, en la medida de lo posible, su habilitación o rehabilitación, su desarrollo e inclusión en la sociedad; y
 
-*ADICIONADA, P.O. 7 DE FEBRERO DE 2015*
-
 III. Con relación a los adultos mayores que sean incapaces de satisfacer sus necesidades elementales, además de todo lo necesario para su atención geriátrica, se procurará que los alimentos se les proporcionen, integrándolos a la familia.
+
+*Reformado POG 07-02-2015*
 
 ###### Artículo 266.
 
@@ -2016,17 +2078,17 @@ Respecto de los menores, los alimentos comprenden, además, los gastos necesario
 
 El obligado a dar alimentos cumple la obligación asignando una pensión suficiente al acreedor alimentario, o incorporándolo a la familia. Si el acreedor se opone a ser incorporado, compete al Juez, según las circunstancias, fijar la manera de ministrar los alimentos.
 
-*ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2021*
-
 Aquella persona que incumpla con lo señalado con el párrafo anterior por un periodo de noventa días se constituirá en deudor alimentario moroso. El Juez de lo Familiar ordenará al Oficial de Registro Civil su inscripción en el Registro de Deudores Alimentarios Morosos, proporcionando los datos de identificación del deudor alimentario que obren en el expediente respectivo.
 
-*ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2021*
+*Párrafo adicionado POG 11-09-2021*
 
 El deudor alimentario moroso que acredite ante el Juez que han sido pagados en su totalidad los adeudos a que se refiere el párrafo anterior, podrá solicitar al mismo la cancelación de la inscripción.
 
-*ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2021*
+*Párrafo adicionado POG 11-09-2021*
 
 El Oficial del Registro Civil cancelará las inscripciones a que se refiere el segundo párrafo previa orden judicial.
+
+*Párrafo adicionado POG 11-09-2021*
 
 ###### Artículo 268.
 
@@ -2062,9 +2124,9 @@ IV. Los hermanos y demás parientes colaterales dentro del quinto grado; y
 
 V. El Ministerio Público.
 
-*ADICIONADA, P.O. 29 DE MARZO DE 2000*
-
 VI. El Consejo Estatal de los Derechos del Niño.
+
+*Reformado POG 29-03-2000*
 
 ###### Artículo 274.
 
@@ -2072,9 +2134,9 @@ Si las personas a que se refieren las fracciones II, III y IV del artículo ante
 
 ###### Artículo 275.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 El aseguramiento podrá consistir en hipoteca, prenda, fianza o depósito de cantidad bastante a cubrir los alimentos, o cualquiera otra forma de garantía suficiente a juicio del Juez, quien podrá remitir a las partes a un procedimiento de mediación, para alcanzar un acuerdo satisfactorio.
+
+*Reformado POG 03-10-2007*
 
 ###### Artículo 276.
 
@@ -2088,21 +2150,21 @@ En los casos en que los que ejerzan la patria potestad gocen de la mitad del usu
 
 Cesa la obligación de dar alimentos:
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 11 DE SEPTIEMBRE DE 2021*
-
 I. Cuando el obligado se encuentre impedido física o mentalmente para desempeñar una actividad productiva remunerada y carece de bienes o ingresos para soportarla.
 
-*ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2021*
+*Párrafo reformado POG 11-09-2021*
 
 El impedimento físico o mental debe ser judicialmente declarado;
+
+*Párrafo adicionado POG 11-09-2021*
 
 II. Cuando el alimentista deje de necesitar los alimentos;
 
 III. Si el alimentista, sin consentimiento del que debe dar los alimentos, abandona la casa de éste por causas injustificables;
 
-*ADICIONADA, P.O. 3 DE OCTUBRE DE 2007*
-
 IV. En caso de violencia familiar cometida por el acreedor alimentista, contra el que debe prestarlos.
+
+*Reformado POG 03-10-2007*
 
 ###### Artículo 279.
 
@@ -2124,77 +2186,69 @@ Las pensiones alimenticias decretadas por sentencia ejecutoria, aumentarán ipso
 
 Por lo tanto, bastará con que el interesado acredite ante el Juez del conocimiento el incremento del salario mínimo, para que aquél, de plano requiera al obligado aumente la pensión alimenticia decretada en los términos señalados en el artículo que antecede.
 
-#### Capítulo TERCERO · DE LA VIOLENCIA FAMILIAR
+#### CAPÍTULO TERCERO · DE LA VIOLENCIA FAMILIAR
 
-###### Artículo 283 BIS.
+*Reformado POG 01-02-2006*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE SEPTIEMBRE DE 2023*
+###### Artículo 283 Bis.
 
 Por violencia familiar se considera todo acto u omisión intencional, aislado o reiterado, dirigido a dominar, someter, controlar o agredir, de manera mediante el uso de la fuerza verbal, física o psicológica, castigo corporal y humillante, así como omisiones graves que se ejercen contra cualquier miembro de la familia por otro integrante de la misma, que atente contra su integridad física, psicológica, sexual, económica o patrimonial; ya sea que, se realicen dentro o fuera del domicilio conyugal y se produzcan o no lesiones. Los tipos de violencia familiar son los siguientes:
 
-*REFORMADA, P.O. 3 DE OCTUBRE DE 2007*
+Proemio reformado POG 30-09-2023
 
 I. Violencia Física: Toda agresión en la que se utilice cualquier objeto o arma, o se haga uso de alguna parte del cuerpo, para sujetar o lesionar físicamente a otro; así como el uso de sustancias para inmovilizarle, atentando contra su integridad física, y que tienen por objeto lograr su sometimiento o control y con el resultado o riesgo de producir lesión física, interna, externa o ambas.
 
-*REFORMADA, P.O. 3 DE OCTUBRE DE 2007*
-
 II. Violencia Psicológica: Comportamiento consistente en acciones u omisiones reiteradas, cuyas formas de expresión pueden ser prohibiciones, coacciones, condicionamientos, intimidaciones, amenazas, sevicia, humillaciones, celotipia, conductas de abandono, así como omisiones, que provoquen en quien las recibe, depresión o menoscabo, detrimento, disminución o afectación en la autoestima o la inteligencia emocional.
-
-*REFORMADA, P.O. 3 DE OCTUBRE DE 2007*
 
 III. Violencia Sexual: Conducta consistente en la agresión física o con intimidación u hostigamiento, para obligar o inducir a la realización de prácticas sexuales no deseadas o que generen dolor, con independencia que el generador de dicha violencia guarde o no relación conyugal, de pareja, afectiva o de parentesco con los receptores de la violencia familiar.
 
 Se entenderá asimismo como violencia sexual, la mutilación genital, y la violencia contra los derechos sexuales y reproductivos, la cual consiste en cualquier acto u omisión que impida o restrinja el libre ejercicio del derecho a la salud sexual y reproductiva, o afecte el ejercicio de la libertad sexual;
 
-*REFORMADA, P.O. 3 DE OCTUBRE DE 2007*
-
 IV. Violencia contra los derechos sexuales y reproductivos: Cualquier tipo de actuación que impida, o restrinja el libre ejercicio del derecho a la salud reproductiva de cualquier integrante de la familia y por tanto, afecte a la libertad para disfrutar de una vida sexual satisfactoria y sin riesgos para la salud, a la libertad para acceder o no a servicios de atención a la salud sexual y reproductiva, a los anticonceptivos y para ejercer o no el derecho a la paternidad o maternidad responsable;
-
-*REFORMADA, P.O. 3 DE OCTUBRE DE 2007*
 
 V. Violencia económica: Privación intencionada y no justificada legalmente de los recursos financieros para el bienestar físico y psicológico de los receptores de la violencia familiar o de algún miembro de la familia, cuyas formas de expresión pueden representar el incumplimiento de las responsabilidades alimentarias, para el sostenimiento familiar, o las limitaciones encaminadas a controlar el ingreso de las percepciones económicas o la discriminación en la disposición de los recursos compartidos;
 
-*REFORMADA, P.O. 3 DE OCTUBRE DE 2007*
-
 VI. Violencia patrimonial: Acto u omisión encaminado a apropiarse o destruir el patrimonio de la pareja o de cualquier miembro de la familia sin autorización, mismos que pueden consistir en el abuso de los ingresos, el apoderamiento, despojo, transformación, sustracción, destrucción, desaparición retención o distracción de objetos, documentos personales, bienes y valores, derechos patrimoniales o recursos económicos, y
-
-*REFORMADA, P.O. 22 DE AGOSTO DE 2026*
 
 VII. Violencia a través de interpósita persona. Para efectos de lo previsto en el presente Capítulo, este tipo de violencia se entenderá conforme a la definición establecida en la Ley de Acceso de las Mujeres a una Vida Libre de Violencias para el Estado de Zacatecas;
 
-*REFORMADA, P.O. 30 DE SEPTIEMBRE DE 2023*
+*Fracción adicionada POG 04-05-2022*
 
-VIII. Cualesquiera otras formas análogas que lesionen o sea (sic) susceptibles de dañar la libertad, dignidad o integridad de la familiar (sic);
+*Fracción reformada POG 22-08-2026*
 
-*ADICIONADA, P.O. 30 DE SEPTIEMBRE DE 2023*
+VIII. Cualesquiera otras formas análogas que lesionen o sea susceptibles de dañar la libertad, dignidad o integridad de la familiar;
+
+*Fracción reformada POG 30-09-2023*
 
 IX. Castigo corporal o físico es todo aquel acto cometido en contra de niñas, niños y adolescentes en el que se utilice la fuerza física, incluyendo golpes con la mano o con algún objeto, empujones, pellizcos, mordidas, tirones de cabello o de las orejas, obligar a sostener posturas incómodas, quemaduras, ingesta de alimentos hirviendo u otros productos o cualquier otro acto que tenga como objeto causar dolor o malestar, aunque sea leve, y
 
-*ADICIONADA, P.O. 30 DE SEPTIEMBRE DE 2023*
+*Fracción adicionada POG 30-09-2023*
 
-X. Castigo humillante es cualquier trato ofensivo, denigrante, desvalorizador, estigmatizante, ridiculizador y de menosprecio, y cualquier acto que tenga como objetivo provocar dolor, amenaza, molestia o humillación cometido en contra de niñas, niños y adolescentes.
+X. Castigo humillante es cualquier trato ofensivo, denigrante, desvalorizador, estigmatizante, ridiculizador y de menosprecio, y cualquier acto que tenga como objetivo provocar dolor, amenaza, molestia o humillación cometido en contra de niñas, niños y adolescentes. Las niñas, niños y adolescentes tienen derecho a recibir orientación, educación, cuidado y crianza de su madre, su padre o de quienes ejerzan la patria potestad, tutela o guarda y custodia, así como de los encargados y el personal de instituciones educativas, deportivas, religiosas, de salud, de asistencia social, y de cualquier otra índole que brinde asistencia a niñas, niños y adolescentes, sin que, en modo alguno, se autorice a estos el uso del castigo corporal ni el castigo humillante.
 
-*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2023*
-
-Las niñas, niños y adolescentes tienen derecho a recibir orientación, educación, cuidado y crianza de su madre, su padre o de quienes ejerzan la patria potestad, tutela o guarda y custodia, así como de los encargados y el personal de instituciones educativas, deportivas, religiosas, de salud, de asistencia social, y de cualquier otra índole que brinde asistencia a niñas, niños y adolescentes, sin que, en modo alguno, se autorice a estos el uso del castigo corporal ni el castigo humillante.
+*Fracción adicionada POG 30-09-2023*
 
 Serán considerados como violencia en los términos de este artículo, los actos que causen el mismo daño a un menor de edad, o se empleen medidas inadecuadas para reprenderlo, aunque se argumente como justificación la educación y formación del menor, en el uso del derecho de corregir.
 
-*ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2021*
+*Reformado POG 03-10-2007*
 
 De igual manera, se considera violencia familiar la alienación parental, consistente en la manipulación o inducción que un progenitor realice hacia su hijo o hija, mediante la desaprobación o crítica tendiente a producir en el menor rechazo, rencor, odio, miedo o desprecio hacia el otro progenitor.
 
-###### Artículo 283 TER.
+*Párrafo adicionado POG 11-09-2021*
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
+###### Artículo 283 Ter.
 
 También se consideran acciones de violencia familiar las previstas en este artículo, aún cuando el agresor y la víctima no habiten en el mismo domicilio, pero tengan o hayan tenido relación de parentesco, ya sea por consanguinidad, afinidad, adopción, matrimonio, concubinato u otra relación afín, o que convivan o que hayan convivido en el mismo domicilio y estén sujetos a patria potestad, tutela, guarda, protección, educación, cuidado, custodia, o que mantengan o hayan mantenido una relación afectiva, aún cuando no compartan el mismo domicilio.
 
-#### Capítulo CUARTO · REGISTRO DE DEUDORES ALIMENTARIOS MOROSOS
+*Artículo reformado POG 01-02-2006*
 
-###### Artículo 283 QUATER.
+*Artículo reformado POG 03-10-2007*
 
-*ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2021*
+#### CAPÍTULO CUARTO · REGISTRO DE DEUDORES ALIMENTARIOS MOROSOS
+
+*Capítulo adicionado POG 11-09-2021*
+
+###### Artículo 283 Quater.
 
 En el Registro de Deudores Alimentarios Morosos se harán las inscripciones a que se refiere el artículo 267 del presente Código. Dicho registro contendrá:
 
@@ -2210,9 +2264,9 @@ V. Órgano jurisdiccional que ordena el registro, y
 
 VI. Datos del expediente o causa jurisdiccional de la que deriva su inscripción.
 
-###### Artículo 283 QUINQUIES.
+*Artículo adicionado POG 11-09-2021*
 
-*ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2021*
+###### Artículo 283 Quinquies.
 
 La constancia de deudor alimentario moroso contendrá la siguiente información:
 
@@ -2234,9 +2288,9 @@ En caso de tener cubierta la totalidad de los pagos de la pensión alimenticia, 
 
 La constancia de deudor alimentario sin adeudo o de deudor alimentario moroso, será emitida a petición de parte interesada, dentro de los tres días hábiles siguientes al de la solicitud.
 
-###### Artículo 283 Sexies.
+*Artículo adicionado POG 11-09-2021*
 
-*ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2021*
+###### Artículo 283 Sexies.
 
 La inscripción en el Registro de Deudores Alimentarios Morosos tendrá los siguientes efectos:
 
@@ -2246,9 +2300,9 @@ II. Constituir prueba plena en el delito de abandono de familiares, y
 
 III. Inscribir en el registro público de la propiedad la cantidad adeudada.
 
-###### Artículo 283 SEPTIES.
+*Artículo adicionado POG 11-09-2021*
 
-*ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2021*
+###### Artículo 283 Septies.
 
 Procede la cancelación de la inscripción en el Registro de Deudores Alimentarios Morosos en los siguientes supuestos:
 
@@ -2260,9 +2314,11 @@ III. Cuando el deudor alimentario, una vez condenado, demuestra haber cumplido c
 
 En cualquier supuesto, el Juez de lo Familiar que hubiere ordenado la inscripción solicitará al Oficial del Registro Civil su cancelación.
 
-### Título TERCERO · Título TERCERO
+*Artículo adicionado POG 11-09-2021*
 
-#### Capítulo PRIMERO · DE LA PATERNIDAD Y FILIACION
+### TÍTULO TERCERO
+
+#### CAPÍTULO PRIMERO · DE LA PATERNIDAD Y FILIACIÓN
 
 ###### Artículo 284.
 
@@ -2276,11 +2332,9 @@ La filiación resulta de las presunciones legales, o del nacimiento, o del recon
 
 El Estado, a través de la autoridad y organismos que la ley señale, debe instruir sobre los deberes y derechos inherentes a la filiación a quienes hayan llegado a la pubertad.
 
-#### Capítulo SEGUNDO · DE LAS PRESUNCIONES DE PATERNIDAD
+#### CAPÍTULO SEGUNDO · DE LAS PRESUNCIONES DE PATERNIDAD
 
 ###### Artículo 287.
-
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
 
 Se presumen hijos de los cónyuges, salvo prueba en contrario;
 
@@ -2288,11 +2342,13 @@ I. Los hijos nacidos en cualquier momento después de la celebración del matrim
 
 II. Los hijos nacidos dentro de los trescientos días siguientes a la terminación del matrimonio, ya provenga ésta de la muerte del cónyuge, de la nulidad o de divorcio, siempre y cuando no hubiere contraído nuevo matrimonio la excónyuge. Este término se contará en los casos de divorcio o nulidad, después que de hecho quedaren separados los cónyuges.
 
+*Reformado POG 03-10-2007*
+
 ###### Artículo 288.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 Contra esta presunción se admitirán como prueba las de haber sido físicamente imposible al cónyuge tener relaciones sexuales con su cónyuge, en los primeros ciento veinte días de los trescientos que han precedido al nacimiento, así como aquellas derivadas de las pruebas científicas.
+
+*Artículo reformado POG 03-10-2007*
 
 ###### Artículo 289.
 
@@ -2300,11 +2356,15 @@ No basta el dicho de la madre para excluir de la paternidad al marido. Mientras 
 
 ###### Artículo 290.
 
-(DEROGADO PRIMER PÁRRAFO, P.O. 11 DE SEPTIEMBRE DE 2021)
+Se deroga.
 
-*REFORMADO, P.O. 11 DE SEPTIEMBRE DE 2021*
+*Párrafo derogado POG 11-09-2021*
 
 Los cónyuges no podrán desconocer el parentesco de los hijos que durante el matrimonio conciba su cónyuge mediante técnicas de reproducción asistida, si hubo consentimiento expreso en tales métodos.
+
+*Reformado POG 03-10-2007*
+
+*Párrafo reformado POG 11-09-2021*
 
 ###### Artículo 291.
 
@@ -2312,7 +2372,7 @@ El marido podrá desconocer al hijo nacido después de trescientos días contado
 
 ###### Artículo 292.
 
-(DEROGADO, P.O. 3 DE OCTUBRE DE 2007)
+*Artículo derogado POG 03-10-2007*
 
 ###### Artículo 293.
 
@@ -2324,9 +2384,9 @@ En todos los casos en que el marido tenga derecho de contradecir la paternidad d
 
 ###### Artículo 295.
 
-*REFORMADO, P.O. 15 DE JULIO DE 1992*
-
 Si el marido está bajo tutela por cualquier causa de las señaladas en la Fracción II del Artículo 409, este derecho puede ser ejercido por su tutor. Si éste no lo ejerciere, podrá hacerlo el marido después de haber salido de la tutela, pero siempre en el plazo antes designado, que se contará desde el día en que legalmente se declaró haber cesado el impedimento.
+
+*Artículo reformado POG 15-07-1992*
 
 ###### Artículo 296.
 
@@ -2338,7 +2398,7 @@ Los herederos del marido, excepto en el caso del artículo anterior, no podrán 
 
 ###### Artículo 298.
 
-(DEROGADO, P.O. 3 DE OCTUBRE DE 2007)
+*Artículo derogado POG 03-10-2007*
 
 ###### Artículo 299.
 
@@ -2352,9 +2412,9 @@ Si el hijo no nace vivo o viable, nadie puede entablar demanda sobre la paternid
 
 ###### Artículo 301.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 En el juicio de contradicción de la paternidad serán oídos la madre y el hijo, a quien, si fuere menor, se proveerá de un tutor interino, y en todo caso el Juez atenderá el interés superior del niño.
+
+*Artículo reformado POG 03-10-2007*
 
 ###### Artículo 302.
 
@@ -2370,45 +2430,45 @@ Puede haber transacción o arbitraje sobre los derechos pecuniarios que de la fi
 
 ###### Artículo 305.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE OCTUBRE DE 2007*
-
 Se presumen hijos de los concubinos:
-
-*REFORMADA, P.O. 3 DE OCTUBRE DE 2007*
 
 I. Los nacidos en cualquier momento desde que inició la vida en común;
 
 II. Los nacidos dentro de los trescientos días siguientes al en que cesó, la vida en común entre el concubinario y la concubina.
 
-#### Capítulo TERCERO · DE LA FILIACION DE LOS HIJOS
+*Reformado POG 03-10-2007*
+
+#### CAPÍTULO TERCERO · DE LA FILIACIÓN DE LOS HIJOS
+
+*Reformado POG 03-10-2007*
 
 ###### Artículo 306.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 La filiación de los hijos se prueba con el acta de nacimiento.
+
+*Artículo reformado POG 03-10-2007*
 
 ###### Artículo 307.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 A falta de acta o si ésta fuera defectuosa, incompleta, o si hubiese en ella omisión en cuanto a los nombres y apellidos o fuere judicialmente declarada falsa, la filiación puede probarse con la posesión de estado de hijo.
+
+*Artículo reformado POG 03-10-2007*
 
 ###### Artículo 308.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 En defecto de esa posesión de estado son admisibles todos los medios ordinarios de prueba que la ley autoriza; en todos los supuestos de hechos jurídicos en que haya dudas, presunciones, afirmaciones falsas, hechos contradictorios o que no han ocurrido, u otros de naturaleza semejante sobre la filiación, la maternidad o paternidad, dentro o fuera del matrimonio o por concubinato o cualquier otro supuesto jurídico semejante, se podrán realizar las pruebas científicas correspondientes, para resolver la controversia de los sujetos involucrados en los conflictos señalados. Quienes no acepten someterse a las pruebas citadas, se tendrán por ciertos los hechos que se les imputen, con todos los alcances legales, como si las pruebas se hubieran realizado y hubieren resultado positivas.
 
-#### Capítulo CUARTO · DE LAS PRUEBAS DE FILIACION DE LOS HIJOS
+*Artículo reformado POG 03-10-2007*
+
+#### CAPÍTULO CUARTO · DE LAS PRUEBAS DE FILIACIÓN DE LOS HIJOS
+
+*Reformado POG 03-10-2007*
 
 ###### Artículo 309.
 
-(DEROGADO, P.O. 3 DE OCTUBRE DE 2007)
+*Artículo derogado POG 03-10-2007*
 
 ###### Artículo 310.
-
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
 
 Si una persona ha sido reconocida constantemente como hijo por la familia del padre o de la madre, quedará probada la posesión de estado de hijo, si además concurren alguna de las siguientes circunstancias:
 
@@ -2418,11 +2478,13 @@ II. Que el padre o la madre lo haya tratado como hijo, proveyendo a su subsisten
 
 III. Que los presuntos padres tengan la edad exigida para contraer matrimonio, más la edad del presunto hijo.
 
+*Reformado POG 03-10-2007*
+
 ###### Artículo 311.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 La declaración de nulidad de matrimonio; haya habido buena o mala fe en los cónyuges al celebrarlo, no afectará la filiación de los hijos.
+
+*Artículo reformado POG 03-10-2007*
 
 ###### Artículo 312.
 
@@ -2446,53 +2508,57 @@ Las acciones a que se refieren los párrafos precedentes, prescriben a los cuatr
 
 ###### Artículo 314.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 La posesión de hijo no puede perderse sino por sentencia ejecutoriada, la cual admitirá los recursos que den las leyes en los juicios de mayor interés.
+
+*Artículo reformado POG 03-10-2007*
 
 ###### Artículo 315.
 
 Si el que está en posesión de los derechos de padre o de hijo fuere despojado de ellos o perturbado en su ejercicio sin que preceda sentencia por la cual deba perderlos, podrá usar de las acciones que establecen las leyes para que se le ampare o restituya en la posesión.
 
-#### Capítulo QUINTO · DE LA LEGITIMACION
+#### CAPÍTULO QUINTO
+
+*Derogado POG 03-10-2007*
 
 ###### Artículo 316.
 
-(DEROGADO, P.O. 3 DE OCTUBRE DE 2007)
+*Artículo derogado POG 03-10-2007*
 
 ###### Artículo 317.
 
-(DEROGADO, P.O. 3 DE OCTUBRE DE 2007)
+*Artículo derogado POG 03-10-2007*
 
 ###### Artículo 318.
 
-(DEROGADO, P.O. 3 DE OCTUBRE DE 2007)
+*Artículo derogado POG 03-10-2007*
 
 ###### Artículo 319.
 
-(DEROGADO, P.O. 3 DE OCTUBRE DE 2007)
+*Artículo derogado POG 03-10-2007*
 
 ###### Artículo 320.
 
-(DEROGADO, P.O. 3 DE OCTUBRE DE 2007)
+*Artículo derogado POG 03-10-2007*
 
 ###### Artículo 321.
 
-(DEROGADO, P.O. 3 DE OCTUBRE DE 2007)
+*Artículo derogado POG 03-10-2007*
 
-#### Capítulo SEXTO · DEL RECONOCIMIENTO DE LOS HIJOS
+#### CAPÍTULO SEXTO · DEL RECONOCIMIENTO DE LOS HIJOS
+
+*Reformado POG 03-10-2007*
 
 ###### Artículo 322.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 La filiación materna resulta del sólo hecho del nacimiento, si hubiere suposición de parto, suplantación de niño o cualquier conflicto o duda sobre la filiación, podrán realizarse las pruebas científicas correspondientes, además serán admisibles todos los medios de prueba; en los juicios de intestado o de alimentos, se justificará la filiación respecto de la madre dentro del mismo procedimiento.
+
+*Artículo reformado POG 03-10-2007*
 
 ###### Artículo 323.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 La filiación paterna se establece por el reconocimiento que se haga de los hijos o por una sentencia que declare la paternidad. Si hubiere negativa del presunto padre o cualquier conflicto de duda sobre la filiación, podrán realizarse las pruebas respectivas; y en el caso de concubinato, se podrá justificar la filiación respecto del padre en el mismo juicio de intestado o de alimentos y será suficiente probar los extremos legales señalados por la ley para demostrar el concubinato. Esta acción es transmisible por herencia e imprescriptible.
+
+*Artículo reformado POG 03-10-2007*
 
 ###### Artículo 324.
 
@@ -2512,9 +2578,9 @@ Puede reconocerse al hijo que aún no ha nacido y al que ha muerto si ha dejado 
 
 ###### Artículo 328.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 Los padres pueden reconocer a su hijo conjunta o separadamente. Aunque el reconocimiento sea posterior al nacimiento, los hijos adquieren todos sus derechos desde la fecha de nacimiento que consta en la primera acta.
+
+*Artículo reformado POG 03-10-2007*
 
 ###### Artículo 329.
 
@@ -2522,9 +2588,9 @@ El reconocimiento hecho por el padre puede ser contradicho por un tercero que a 
 
 ###### Artículo 330.
 
-*REFORMADO, P.O. 25 DE MAYO DE 1994*
-
 Salvo lo dispuesto por el artículo 326, el reconocimiento no es revocable por el que lo hace; y si se ha hecho en testamento, aunque éste se revoque no se tiene por revocado aquél.
+
+*Artículo reformado POG 25-05-1994*
 
 ###### Artículo 331.
 
@@ -2542,35 +2608,41 @@ V. Por confesión judicial directa y expresa.
 
 ###### Artículo 332.
 
-(DEROGADO, P.O. 3 DE OCTUBRE DE 2007)
+*Artículo reformado POG 25-05-1994*
+
+*Artículo derogado POG 03-10-2007*
 
 ###### Artículo 333.
 
-(DEROGADO, P.O. 3 DE OCTUBRE DE 2007)
+*Artículo derogado POG 03-10-2007*
 
 ###### Artículo 334.
 
-*REFORMADO, P.O. 25 DE MAYO DE 1994*
-
 Un cónyuge podrá reconocer al hijo habido fuera de matrimonio. Pero el que reconoce no tendrá derecho de llevar a su hijo a vivir en el domicilio conyugal, si no es con anuencia expresa de su consorte.
+
+*Artículo reformado POG 25-05-1994*
 
 ###### Artículo 335.
 
-*REFORMADO, P.O. 25 DE MAYO DE 1994*
-
 Si ambos progenitores contrajeron matrimonio entre sí, en el acta de reconocimiento que haga uno de ellos se asentará el nombre del otro, también como progenitor, y quedará probada la filiación del hijo respecto de ambos, aunque en el acto de contraer matrimonio no hubieren hecho el reconocimiento expreso ninguno de los dos.
+
+*Artículo reformado POG 25-05-1994*
 
 ###### Artículo 336.
 
-*REFORMADO, P.O. 25 DE MAYO DE 1994*
-
 La mujer casada puede reconocer sin consentimiento del esposo, a un hijo habido con persona distinta a éste antes de su matrimonio. Es aplicable lo dispuesto en la parte final del artículo 334.
+
+*Artículo reformado POG 25-05-1994*
 
 ###### Artículo 337.
 
-*REFORMADO, P.O. 11 DE SEPTIEMBRE DE 2021*
-
 Los padres biológicos tienen la obligación de reconocer a su hijo o hija, con independencia de la relación que exista entre ellos, con la finalidad de proteger el interés superior del niño y a efecto de privilegiar el derecho humano a la identidad.
+
+*Artículo reformado POG 25-05-1994*
+
+*Artículo reformado POG 03-10-2007*
+
+*Artículo reformado POG 11-09-2021*
 
 ###### Artículo 338.
 
@@ -2594,15 +2666,15 @@ Cuando la madre contradiga el reconocimiento hecho sin su consentimiento, quedar
 
 ###### Artículo 343.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 Cuando el padre y la madre que no vivan juntos reconozcan al hijo en el mismo acto, convendrán cuál de los dos ejercerá sobre él la custodia, y en caso de que no lo hicieren, el Juez de lo Familiar, oyendo a los padres, al Ministerio Público y, en su caso, al menor, resolverá atendiendo al interés superior del niño.
+
+*Artículo reformado POG 03-10-2007*
 
 ###### Artículo 344.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 En el caso de que el reconocimiento se efectúe sucesivamente por los padres que no vivan juntos, ejercerá la custodia el que primero hubiere reconocido, salvo que se conviniere otra cosa entre los padres y siempre que el Juez de lo Familiar no creyere necesario modificar el convenio por causa grave, con audiencia de los progenitores, del menor y del Ministerio Público. El Juez, velando por los intereses del hijo reconocido, si considera inconveniente que ejerza la custodia quien primero lo reconoció, podrá determinar que quede bajo la custodia de quien lo reconoció en segundo término.
+
+*Artículo reformado POG 03-10-2007*
 
 ###### Artículo 345.
 
@@ -2620,13 +2692,15 @@ V. Cuando el hijo haya recibido alimentos del presunto padre.
 
 ###### Artículo 346.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 El hijo tiene derecho de investigar la maternidad, la cual podrá probarse por cualquiera de los medios ordinarios; la indagación será discreta si la presunta madre es mujer casada. Esta restricción no surtirá efectos en los casos de menores que no hayan cumplido doce años de edad y no cuenten con medios de subsistencia; pero será requisito que los representantes legales del menor o el Ministerio Público, en su caso, comprueben que previamente se llevó a cabo una investigación de la paternidad, la cual tuvo por resultado que el presunto progenitor ya había fallecido o que, por sus condiciones de salud física o mental o su notoria insolvencia económica, no puede atender a las necesidades del menor.
+
+*Artículo reformado POG 25-05-1994*
+
+*Artículo reformado POG 03-10-2007*
 
 ###### Artículo 347.
 
-El hecho de dar alimentos constituye por sí solo una presunción juris-tantum de paternidad o maternidad que debe relacionarse con las demás pruebas.
+El hecho de dar alimentos constituye por sí solo una presunción juristantum de paternidad o maternidad que debe relacionarse con las demás pruebas.
 
 ###### Artículo 348.
 
@@ -2634,33 +2708,29 @@ Las acciones de investigación de paternidad o maternidad sólo pueden intentars
 
 ###### Artículo 349.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE OCTUBRE DE 2007*
-
 El hijo reconocido por el padre, por la madre o por ambos, así como el que haya acreditado su filiación en los términos de este Código, tiene derecho:
 
-*REFORMADA, P.O. 3 DE OCTUBRE DE 2007*
-
 I. A llevar el apellido de sus progenitores o ambos apellidos de quien lo reconozca;
-
-*REFORMADA, P.O. 3 DE OCTUBRE DE 2007*
 
 II. A ser alimentado por éstos;
 
 III. A percibir la porción hereditaria que fije la ley en caso de intestado, o los alimentos correspondientes si no fuere instituido heredero, en el caso de la sucesión testamentaria.
 
-###### Artículo 350.
+*Reformado POG 03-10-2007*
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
+###### Artículo 350.
 
 La acción que compete al hijo para reclamar su estado puede ser intentada por éste o sus herederos, si murió antes de cumplir veinticinco años, o si cayó en estado de incapacidad antes de esa edad, muriendo después en el mismo estado.
 
-#### Capítulo SEPTIMO · DE LA ADOPCION
+*Artículo reformado POG 03-10-2007*
+
+#### CAPÍTULO SÉPTIMO · DE LA ADOPCIÓN
 
 ###### Artículo 351.
 
-*REFORMADO, P.O. 29 DE MARZO DE 2017*
-
 La adopción es un parentesco equiparado al consanguíneo o civil, resultante del acto jurídico mediante el cual una o más personas asumen respecto de uno o varios menores de edad o incapacitados los derechos inherentes a la filiación de sangre.
+
+*Artículo reformado POG 29-03-2017*
 
 ###### Artículo 352.
 
@@ -2668,9 +2738,9 @@ Para adoptar se necesita ser mayor de veinticinco años de edad, en pleno ejerci
 
 ###### Artículo 353.
 
-*REFORMADO, P.O. 29 DE MARZO DE 2017*
-
 Los cónyuges o concubinos podrán adoptar conjuntamente cuando los dos estén conformes en considerar al adoptado como hijo. La adopción hecha sólo por uno de los cónyuges o concubinos, no puede tener lugar sin el consentimiento del otro y, en caso de incapacidad, por su representante legal.
+
+*Artículo reformado POG 29-03-2017*
 
 ###### Artículo 354.
 
@@ -2678,9 +2748,9 @@ Nadie puede ser adoptado por más de una persona, salvo en el caso previsto en e
 
 ###### Artículo 355.
 
-*REFORMADO, P.O. 29 DE MARZO DE 2017*
-
 La adopción hecha por extranjeros radicados legalmente en México, se rige por las disposiciones de este Código; sin embargo, en igualdad de circunstancias, se dará preferencia a mexicanos sobre extranjeros.
+
+*Artículo reformado POG 29-03-2017*
 
 ###### Artículo 356.
 
@@ -2688,7 +2758,11 @@ El tutor no puede adoptar al pupilo sino hasta después de que hayan sido defini
 
 ###### Artículo 357.
 
-(DEROGADO, P.O. 18 DE JULIO DE 2026)
+Se deroga.
+
+*Artículo reformado POG 29-03-2017*
+
+*Artículo derogado POG 18-07-2026*
 
 ###### Artículo 358.
 
@@ -2714,23 +2788,19 @@ III. Las personas que hayan acogido al que se pretende adoptar y lo traten como 
 
 IV. El Ministerio Público del lugar del domicilio del adoptado cuando éste no tenga padres conocidos, ni tutor, ni personas que ostensiblemente le impartan su protección y lo hayan acogido como hijo.
 
-*ADICIONADA, P.O. 29 DE MARZO DE 2000*
-
 V. Si el menor fuere expósito cuyos padres no sean localizados deberá otorgar su consentimiento al Consejo Estatal de los Derechos del Niño; en los demás casos bastará la opinión del mismo.
 
-*ADICIONADA, P.O. 16 DE MARZO DE 2013*
-
 VI. La Procuraduría de la Defensa del Menor, la Mujer y la Familia o el Sistema para el Desarrollo Integral de la Familia, cuando no hubiere las personas a que se refieren las fracciones anteriores.
-
-*ADICIONADO, P.O. 16 DE MARZO DE 2013*
 
 En su caso, estas instituciones pedirán la opinión de la persona que lo hayan acogido durante seis meses anteriores a la solicitud de adopción y lo trate como un hijo.
 
 Si el menor que se va a adoptar tiene más de catorce años, también se necesita su consentimiento para la adopción.
 
-*ADICIONADO, P.O. 16 DE MARZO DE 2013*
-
 El consentimiento podrá hacerse ante la Procuraduría de la Defensa del Menor, la Mujer y la Familia y deberá ratificarse ante Juez, ante el Ministerio Público o ante Notario Público, cuando se trate de menores que se encuentren albergados en instituciones públicas o privadas.
+
+*Reformado POG 29-03-2000*
+
+*Reformado POG 16-03-2013*
 
 ###### Artículo 360.
 
@@ -2746,17 +2816,15 @@ Se considerará consumada la adopción a partir del momento en que cause ejecuto
 
 ###### Artículo 363.
 
-*REFORMADO, P.O. 29 DE MARZO DE 2000*
-
 El Juez que apruebe la adopción remitirá copia de las diligencias respectivas al Oficial del Registro Civil del lugar para que levante el acta correspondiente, así como al Consejo Estatal de los Derechos del Niño, para el seguimiento de la situación del menor.
+
+*Artículo reformado POG 29-03-2000*
 
 ###### Artículo 364.
 
 La adopción procede aun cuando el adoptante o adoptantes tengan hijos, si se acredita plenamente que tienen la solvencia moral y material para formarlos, educarlos y cuidarlos. Aunque sobrevengan hijos al o a los adoptantes, ésta subsistirá.
 
 ###### Artículo 364 Bis.
-
-*ADICIONADO, P.O. 29 DE MARZO DE 2017*
 
 La adopción tendrá lugar, cuando además de los requisitos previstos por este Código y demás legislación aplicable, el Sistema Estatal para el Desarrollo Integral de la Familia, verifique y certifique que:
 
@@ -2780,105 +2848,157 @@ b) Se han tomado en consideración los deseos y opiniones del menor o incapacita
 
 c) El consentimiento del menor o incapacitado a la adopción, cuando sea necesario, ha sido dado libremente y por escrito, sin que medie pago o compensación de clase alguna.
 
-*ADICIONADA, P.O. 11 DE SEPTIEMBRE DE 2021*
+*Adicionado POG 29-03-2017*
 
 V. Que ninguno de los adoptantes se encuentre inscrito en el Registro de Deudores Alimentarios Morosos.
 
-#### Capítulo OCTAVO · DE LA ADOPCIÓN
+*Fracción adicionada POG 11-09-2021*
+
+#### CAPÍTULO OCTAVO · DE LA ADOPCIÓN
+
+*Adicionado POG 29-03-2017*
+
+*Denominación reformada POG 18-07-2026*
 
 ###### Artículo 364 Ter.
 
-*REFORMADO, P.O. 18 DE JULIO DE 2026*
-
 El adoptado se equipara al hijo consanguíneo para todos los efectos legales, incluyendo los impedimentos de matrimonio. El adoptado tiene en la familia del o los adoptantes los mismos derechos, deberes y obligaciones del hijo consanguíneo y debe llevar los apellidos del adoptante o adoptantes.
+
+*Artículo adicionado POG 29-03-2017*
+
+*Artículo reformado POG 18-07-2026*
 
 ###### Artículo 364 Quáter.
 
-*REFORMADO, P.O. 18 DE JULIO DE 2026*
-
 La adopción extingue la filiación preexistente entre el adoptado y sus progenitores y el parentesco con las familias de éstos, salvo para los impedimentos de matrimonio. En el supuesto de que el adoptante esté casado con alguno de los progenitores del adoptado no se extinguirán los derechos, obligaciones y demás consecuencias jurídicas que resultan de la filiación consanguínea.
+
+*Artículo adicionado POG 29-03-2017*
+
+*Artículo reformado POG 18-07-2026*
 
 ###### Artículo 364 Quinquies.
 
-*REFORMADO, P.O. 18 DE JULIO DE 2026*
-
 La adopción es irrevocable, pero puede demandarse la pérdida de la patria potestad por las mismas causales que en la filiación biológica.
+
+*Artículo adicionado POG 29-03-2017*
+
+*Artículo reformado POG 18-07-2026*
 
 ###### Artículo 364 Sexies.
 
-*REFORMADO, P.O. 18 DE JULIO DE 2026*
-
 Para que la adopción pueda tener efectos, además de las personas a que se refiere el artículo 359 de este Código, deberá otorgar su consentimiento el padre o madre del menor que se pretende adoptar, salvo que exista al respecto declaración judicial de abandono.
+
+*Artículo adicionado POG 29-03-2017*
+
+*Artículo reformado POG 18-07-2026*
 
 ###### Artículo 364 Septies.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE JULIO DE 2026*
-
 Tratándose de la adopción, el Registro Civil se abstendrá de proporcionar información sobre los antecedentes de la familia de origen del adoptado, excepto en los casos siguientes y contando con autorización judicial:
 
-*ADICIONADA, P.O. 29 DE MARZO DE 2017*
+*Párrafo reformado POG 18-07-2026*
 
 I. Para efectos de impedimento para contraer matrimonio, y
 
-*ADICIONADA, P.O. 29 DE MARZO DE 2017*
-
 II. Cuando el adoptado desee conocer sus antecedentes familiares, siempre y cuando sea mayor de edad, si fuere menor de edad se requerirá el consentimiento de los adoptantes.
+
+*Adicionado POG 29-03-2017*
 
 ###### Artículo 364 Octies.
 
-(DEROGADO, P.O. 18 DE JULIO DE 2026)
+Se deroga.
 
-#### Capítulo NOVENO · DE LA ADOPCIÓN SIMPLE
+*Artículo adicionado POG 29-03-2017*
+
+*Artículo derogado POG 18-07-2026*
+
+#### CAPÍTULO NOVENO · DE LA ADOPCIÓN SIMPLE
+
+SE DEROGA
+
+*Adicionado POG 29-03-2017*
+
+*Capítulo derogado POG 18-07-2026*
 
 ###### Artículo 364 Nonies.
 
-(DEROGADO, P.O. 18 DE JULIO DE 2026)
+Se deroga.
+
+*Artículo adicionado POG 29-03-2017*
+
+*Artículo derogado POG 18-07-2026*
 
 ###### Artículo 364 Decies.
 
-(DEROGADO, P.O. 18 DE JULIO DE 2026)
+Se deroga.
+
+*Artículo adicionado POG 29-03-2017*
+
+*Artículo derogado POG 18-07-2026*
 
 ###### Artículo 364 Undecies.
 
-(DEROGADO, P.O. 18 DE JULIO DE 2026)
+Se deroga.
+
+*Artículo adicionado POG 29-03-2017*
+
+*Artículo derogado POG 18-07-2026*
 
 ###### Artículo 365.
 
-(DEROGADO, P.O. 18 DE JULIO DE 2026)
+Se deroga.
+
+*Reformado POG 29-03-2000*
+
+*Reformado POG 03-10-2007*
+
+*Reformado POG 29-03-2017*
+
+*Artículo derogado POG 18-07-2026*
 
 ###### Artículo 366.
 
-(DEROGADO, P.O. 18 DE JULIO DE 2026)
+Se deroga.
+
+*Artículo derogado POG 18-07-2026*
 
 ###### Artículo 367.
 
-(DEROGADO, P.O. 18 DE JULIO DE 2026)
+Se deroga.
+
+*Artículo derogado POG 18-07-2026*
 
 ###### Artículo 368.
 
-(DEROGADO, P.O. 18 DE JULIO DE 2026)
+Se deroga.
+
+*Artículo derogado POG 18-07-2026*
 
 ###### Artículo 369.
 
-(DEROGADO, P.O. 18 DE JULIO DE 2026)
+Se deroga.
 
-#### Capítulo DÉCIMO · DE LA ADOPCIÓN INTERNACIONAL
+*Artículo reformado POG 29-03-2000*
+
+*Artículo derogado POG 18-07-2026*
+
+#### CAPÍTULO DECIMO · DE LA ADOPCIÓN INTERNACIONAL
+
+*Adicionado POG 03-10-2007*
 
 ###### Artículo 369 Bis.
 
-*ADICIONADO, P.O. 3 DE OCTUBRE DE 2007*
-
 La adopción internacional es el acto jurídico que celebran personas con residencia habitual fuera del territorio nacional. Esta adopción se regirá por los tratados internacionales ratificados por el Estado Mexicano y, en lo conducente, por las disposiciones de este Código.
+
+*Artículo adicionado POG 03-10-2007*
 
 ###### Artículo 369 Ter.
 
-*ADICIONADO, P.O. 3 DE OCTUBRE DE 2007*
-
 En igualdad de circunstancias se dará preferencia en la adopción a mexicanos respecto de extranjeros.
 
-###### Artículo 369 Quáter.
+*Artículo adicionado POG 03-10-2007*
 
-*ADICIONADO, P.O. 3 DE OCTUBRE DE 2007*
+###### Artículo 369 Quáter.
 
 Las adopciones internacionales promovidas por ciudadanos originarios de los países que son parte de la Convención Sobre Protección de Menores y Cooperación en Materia de Adopción Internacional, tendrán lugar cuando el Sistema Estatal para el Desarrollo Integral de la Familia, en su carácter de autoridad central, verifique y determine:
 
@@ -2890,21 +3010,23 @@ III. Que las personas, instituciones y autoridades, cuyo consentimiento se requi
 
 IV. Que las autoridades centrales del Estado de origen de los solicitantes, acrediten que han constatado que los futuros padres adoptivos son adecuados y aptos para adoptar, y que el menor ha sido o será autorizado para entrar y residir permanentemente en ese país.
 
-###### Artículo 369 Quintus.
+*Artículo adicionado POG 03-10-2007*
 
-*ADICIONADO, P.O. 3 DE OCTUBRE DE 2007*
+###### Artículo 369 Quintus.
 
 Una vez decretada la adopción, el Sistema Estatal para el Desarrollo Integral de la Familia, informará a la Secretaria de Relaciones Exteriores y a la autoridad migratoria dependiente de la Secretaria de Gobernación, para los efectos legales y administrativos subsecuentes.
 
-### Título CUARTO · DE LA PATRIA POTESTAD
+*Artículo adicionado POG 03-10-2007*
 
-#### Capítulo PRIMERO · DE LOS EFECTOS DE LA PATRIA POTESTAD RESPECTO DE LOS HIJOS
+### TÍTULO CUARTO · DE LA PATRIA POTESTAD
+
+#### CAPÍTULO PRIMERO · DE LOS EFECTOS DE LA PATRIA POTESTAD RESPECTO DE LOS HIJOS
 
 ###### Artículo 370.
 
-*REFORMADO, P.O. 19 DE FEBRERO DE 2003*
-
 Los ascendientes y descendientes, cualesquiera que sean su estado, edad o condición, tienen el deber recíproco de honrarse y respetarse.
+
+*Artículo reformado POG 19-02-2003*
 
 ###### Artículo 371.
 
@@ -2916,13 +3038,21 @@ La patria potestad se ejerce sobre la persona y los bienes de los hijos.
 
 ###### Artículo 373.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE SEPTIEMBRE DE 2021*
-
 Su ejercicio quedará sujeto en cuanto a la custodia y educación de los niños, a las modalidades que le impriman las resoluciones que se dicten, de acuerdo con las leyes aplicables y, en su caso, a las que convengan las partes como resultado de un procedimiento de mediación. El juez deberá resolver todo lo relativo a los derechos y obligaciones inherentes a la patria potestad, según el caso, atendiendo al interés superior de la niña o el niño. De oficio, o a petición de parte interesada durante el procedimiento, se allegará de los elementos necesarios para ello, debiendo escuchar a los padres y a la niña o al niño. En todo caso, protegerá y hará respetar el derecho de convivencia con los padres, salvo que exista peligro para la niña o el niño.
 
-*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2023*
+*Párrafo reformado POG 11-09-2021*
 
 Las niñas, niños y adolescentes tienen derecho a recibir orientación, educación, cuidado y crianza de su madre, de quienes ejerzan la patria potestad, sin que, en modo alguno, se autorice a estos el uso del castigo corporal ni el castigo humillante.
+
+*Párrafo adicionado POG 30-09-2023*
+
+Se deroga.
+
+*Reformado POG 05-07-1997*
+
+*Reformado POG 03-10-2007*
+
+*Párrafo derogado POG 11-09-2021*
 
 ###### Artículo 374.
 
@@ -2934,15 +3064,19 @@ II. Por el abuelo y abuela paternos;
 
 III. Por el abuelo y abuela maternos;
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 En los casos señalados en las fracciones II y III de este artículo no se establece un orden de prelación y el Juez, en resolución motivada, podrá alterarlo atendiendo al interés superior del niño.
+
+*Adicionado POG 11-11-2006*
+
+*Reformado POG 03-10-2007*
 
 ###### Artículo 375.
 
-*REFORMADO, P.O. 11 DE SEPTIEMBRE DE 2021*
-
 Cuando los dos progenitores han reconocido al hijo y viven juntos, ejercerán ambos la custodia; si vivieren separados, el juez deberá resolver todo lo relativo a los derechos y obligaciones inherentes a la custodia, según el caso y atendiendo al interés superior del niño o niña, para tales efectos, de oficio, o a petición de parte interesada, el juez se allegará de los elementos necesarios para determinar lo relativo a la custodia, debiendo escuchar a los padres y a la niña o al niño, salvo circunstancias especiales que se analizarán según lo dispuesto en los artículos 343 y 344 de este Código.
+
+*Artículo reformado POG 03-10-2007*
+
+*Artículo reformado POG 11-09-2021*
 
 ###### Artículo 376.
 
@@ -2954,17 +3088,19 @@ Si sólo fue adoptado por una persona, a ésta corresponde ejercer la patria pot
 
 ###### Artículo 378.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE SEPTIEMBRE DE 2021*
-
 A falta o impedimento del padre y de la madre, la patria potestad corresponde a los abuelos paternos o maternos.
 
-*ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2021*
+*Artículo reformado POG 11-11-2006*
+
+*Párrafo reformado POG 11-09-2021*
 
 Para determinar a quién corresponde ejercerla, el Juez tendrá en cuenta el interés superior del menor considerando la mayor identificación afectiva, las condiciones económicas, físicas y mentales de los abuelos, así como las circunstancias propias del caso y de ser posible la opinión del menor, para garantizarle un desarrollo integral.
 
-*ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2021*
+*Párrafo adicionado POG 11-09-2021*
 
 Para el caso dos o más menores de una misma familia que convivan juntos, el Juez procurará, si fuere posible, la continuación de dicha convivencia.
+
+*Párrafo adicionado POG 121-09-2021*
 
 ###### Artículo 379.
 
@@ -2972,33 +3108,35 @@ Mientras estuviere el hijo en la patria potestad, no podrá dejar la casa de los
 
 ###### Artículo 380.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 Las personas que tienen al hijo en custodia, deben educarlo y corregido con respeto a su dignidad; por tanto, queda prohibido todo tipo de violencia en los términos de lo dispuesto por el artículo 283 bis y demás relativos de este Código.
+
+*Reformado POG 19-02-2003*
+
+*Reformado POG 03-10-2007*
 
 ###### Artículo 381.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 Las Autoridades, en caso necesario, auxiliarán a los titulares, de la custodia en el ejercicio de ésta y de las demás facultades que la Ley les concede, haciendo uso de amonestaciones y correctivos que les presten el apoyo suficiente. Las diferencias surgidas con motivo de la custodia de los hijos menores de edad o de la regulación del régimen de convivencia, podrán ser resueltas mediante convenio que se obtenga de un procedimiento de mediación.
+
+*Artículo reformado POG 03-10-2007*
 
 ###### Artículo 382.
 
 Cuando llegue al conocimiento del Juez que quienes ejercen la patria potestad no cumplen con los deberes que ella les impone, lo hará saber al Ministerio Público, quien promoverá lo que corresponda en interés del sujeto a la patria potestad. El Ministerio Público deberá hacer esta promoción cuando los hechos lleguen a su conocimiento por otro medio distinto a la información del Juez.
 
-*ADICIONADO, P.O. 11 DE NOVIEMBRE DE 2006*
-
 Las personas señaladas en las fracciones II y III del artículo 374 de este Código, que no se encuentren ejerciendo la patria potestad, tendrán derecho a la comunicación y convivencia con el menor; en todo caso, podrán informar al Juez y al Ministerio Público de cualquier falta a los deberes de quienes la ejerzan.
 
-*ADICIONADO, P.O. 16 DE MARZO DE 2013*
-
 Además del Ministerio Público tiene acción para demandar la pérdida de la patria potestad, la Procuraduría de la Defensa del Menor, la Mujer y la Familia.
+
+*Reformado POG 11-11-2006*
+
+*Reformado POG 16-03-2013*
 
 ###### Artículo 383.
 
 El que está sujeto a la patria potestad no puede comparecer en Juicio, ni contraer obligación alguna, sin expreso consentimiento del que o de los que ejerzan aquel derecho.
 
-#### Capítulo SEGUNDO · DE LOS EFECTOS DE LA PATRIA POTESTAD RESPECTO DE LOS BIENES DEL HIJO
+#### CAPÍTULO SEGUNDO · DE LOS EFECTOS DE LA PATRIA POTESTAD RESPECTO DE LOS BIENES DEL HIJO
 
 ###### Artículo 384.
 
@@ -3084,7 +3222,7 @@ Los Jueces tienen facultad para tomar las medidas necesarias para impedir que, p
 
 Las personas que ejerzan la patria potestad, deben entregar a sus hijos, luego que éstos se emancipen o lleguen a la mayor edad, todos los bienes y frutos que les pertenecen.
 
-#### Capítulo TERCERO · DE LOS MODOS DE ACABARSE, PERDERSE Y SUSPENDERSE LA PATRIA POTESTAD
+#### CAPÍTULO TERCERO · DE LOS MODOS DE ACABARSE, PERDERSE Y SUSPENDERSE LA PATRIA POTESTAD
 
 ###### Artículo 401.
 
@@ -3104,25 +3242,27 @@ I. Cuando el que la ejerce es condenado expresamente a la pérdida de ese derech
 
 II. En los casos de divorcio, teniendo en cuenta lo establecido al efecto por esta ley;
 
-*REFORMADA, P.O. 3 DE OCTUBRE DE 2007*
-
 III. Cuando por las costumbres depravadas de quienes la ejerzan, violencia familiar, incumplimiento de las obligaciones alimentarias o abandono de sus deberes, pueda comprometerse la seguridad o la salud física o mental de los menores, aun cuando estos hechos no cayeren bajo la sanción de la ley penal; tomando en cuenta lo dispuesto por la legislación de los derechos del niño;
-
-*REFORMADA, P.O. 16 DE MARZO DE 2013*
 
 IV. La exposición por los que la ejercen; o los dejen abandonados por más de tres meses naturales, o dejen de asistir injustificadamente a convivir, si el menor quedara a cargo de alguna persona, considerando lo señalado en la fracción V del artículo 359 de este Código, o a cargo de una institución pública o privada de asistencia social. El abandono se actualizará, aunque no se comprometa la seguridad o salud física o mental de los menores.
 
-###### Artículo 403.
+*Reformado POG 29-03-2000*
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
+*Reformado POG 03-10-2007*
+
+*Reformado POG 16-03-2013*
+
+###### Artículo 403.
 
 Cuando los que ejerzan la patria potestad contraigan segundas nupcias no perderán por este hecho los derechos y obligaciones inherentes a la patria potestad.
 
+*Artículo reformado POG 03-10-2007*
+
 ###### Artículo 404.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 El nuevo cónyuge o concubino no ejercerá la patria potestad sobre los hijos o nietos de la unión anterior.
+
+*Artículo reformado POG 03-10-2007*
 
 ###### Artículo 405.
 
@@ -3134,17 +3274,13 @@ II. Por la ausencia declarada en forma;
 
 III. Por sentencia condenatoria que imponga como pena esa suspensión;
 
-*ADICIONADA, P.O. 3 DE OCTUBRE DE 2007*
-
-IV. Cuando exista la posibilidad de poner en riesgo la salud, el estado emocional o la vida de el ó los descendientes menores por parte de quien conserva la patria potestad, o
-
-*ADICIONADA, P.O. 3 DE OCTUBRE DE 2007*
+IV. Cuando exista la posibilidad de poner en riesgo la salud, el estado emocional o la vida de él o los descendientes menores por parte de quien conserva la patria potestad, o
 
 V. Por no permitir que se lleve a cabo la visita o convivencia decretadas por autoridad competente o en convenio aprobado judicialmente.
 
-###### Artículo 406.
+*Reformado POG 03-10-2007*
 
-*REFORMADO, P.O. 25 DE MAYO DE 1994*
+###### Artículo 406.
 
 Son causales de privación de la patria potestad a quien la ejerce:
 
@@ -3152,19 +3288,19 @@ I. Que trate, de palabra y/o de obra, a los que están sujetos a ella con injust
 
 II. Que de manera intencional o por negligencia, propicie que su educación sea física, intelectual o socialmente inadecuada;
 
-III. Que les imponga o fomente hábitos que puedan dañar su salud física o mental; y
+III. Que les imponga o fomente hábitos que puedan dañar su salud física o mental; y (sic)
 
 IV. Que incurra frecuentemente en actos y formas de conducta que impliquen malos ejemplos o que puedan contribuir a su corrupción;
 
-*ADICIONADA, P.O. 3 DE OCTUBRE DE 2007*
-
 V. Que realice cualquier acto de violencia familiar, de acuerdo a lo dispuesto en el artículo 283 bis, de este Código, y
-
-*ADICIONADA, P.O. 3 DE OCTUBRE DE 2007*
 
 VI. Que incumpla con sus obligaciones alimentarias.
 
 Las causales previstas en las fracciones II y III se tendrán por configuradas cuando quienes ejercen la patria potestad permitan intencionadamente que los que están sujetos a ella tengan acceso, libre y reiteradamente, a publicaciones o materiales audiovisuales cuyo contenido esté clasificado como exclusivo para adultos.
+
+*Reformado POG 25-05-1994*
+
+*Reformado POG 03-10-2007*
 
 ###### Artículo 407.
 
@@ -3174,15 +3310,15 @@ I. Cuando tengan setenta años cumplidos;
 
 II. Cuando por su mal estado habitual de salud, no puedan atender debidamente a su desempeño.
 
-### Título QUINTO · DE LA TUTELA
+### TÍTULO QUINTO · DE LA TUTELA
 
-#### Capítulo PRIMERO · DISPOSICIONES GENERALES
+#### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 ###### Artículo 408.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 La tutela es la institución de derecho de familia que tiene por objeto la guarda de la persona y bienes de los que, no estando sujetos a patria potestad, tienen incapacidad natural y legal, o solamente la segunda para gobernarse por sí mismos. La tutela puede también tener por objeto la representación interina del incapacitado en los casos especiales que señala la Ley. En la tutela se cuidará preferentemente de la persona de los incapacitados. Su ejercicio queda sujeto en cuanto a la guarda y educación de los niños, a las modalidades que le impriman las resoluciones que dicte el juez, de acuerdo con las Leyes aplicables; y a las que convengan como resultado de un procedimiento de mediación.
+
+*Artículo reformado POG 03-10-2007*
 
 ###### Artículo 409.
 
@@ -3190,17 +3326,17 @@ Tienen incapacidad natural y legal:
 
 I. Los menores de edad;
 
-*REFORMADA, P.O. 15 DE JULIO DE 1992*
-
 II. Los mayores de edad disminuidos en su inteligencia por locura, aunque tengan intervalos lúcidos; o aquellos que padezcan alguna afección originada por enfermedad o deficiencia persistente de carácter físico, psicológico o sensorial o por adicción a substancias tóxicas como el alcohol, los psicotrópicos o los estupefacientes; siempre que debido a la limitación en la inteligencia que esto les provoque no puedan gobernarse y obligarse por sí mismos, o manifestar su voluntad por algún medio.
 
-III. (DEROGADA, P.O. 15 DE JULIO DE 1992)
+III. …
 
-IV. (DEROGADA, P.O. 15 DE JULIO DE 1992)
+IV. …
+
+*Reformado POG 15-07-1992*
 
 ###### Artículo 410.
 
-(DEROGADO, P.O. 29 DE MARZO DE 2017)
+*Artículo derogado POG 29-03-2017*
 
 ###### Artículo 411.
 
@@ -3208,7 +3344,7 @@ La tutela es un cargo de interés público del que nadie puede eximirse, sino po
 
 ###### Artículo 412.
 
-El que se rehusa sin causa legal a desempeñar el cargo de tutor, es responsable de los daños y perjuicios que de su negativa resulten al incapacitado.
+El que se rehúsa sin causa legal a desempeñar el cargo de tutor, es responsable de los daños y perjuicios que de su negativa resulten al incapacitado.
 
 ###### Artículo 413.
 
@@ -3224,9 +3360,9 @@ El tutor y el curador pueden desempeñar respectivamente la tutela o la curatela
 
 ###### Artículo 416.
 
-*REFORMADO, P.O. 29 DE MARZO DE 2000*
-
 Cuando los intereses de alguno o algunos de los incapacitados sujetos a la misma tutela fueren opuestos, el tutor lo pondrá en conocimiento del Juez, quien nombrará un tutor especial que defienda los intereses de los incapacitados, que él mismo designará, mientras se resuelve el punto de oposición, debiendo comunicar de ello al Consejo Estatal de los Derechos del Niño para el seguimiento correspondiente.
+
+*Artículo reformado POG 29-03-2000*
 
 ###### Artículo 417.
 
@@ -3234,19 +3370,19 @@ Los cargos de tutor y de curador de un incapaz no pueden ser desempeñados al mi
 
 ###### Artículo 418.
 
-*REFORMADO, P.O. 29 DE MARZO DE 2000*
-
 Cuando fallezca una persona que ejerza la patria potestad sobre un incapacitado a quien deba nombrarse tutor, su ejecutor testamentario y, en caso de intestado, los parientes y personas con quienes haya vivido, o el denunciante de la sucesión, bajo la pena de multa equivalente a treinta días del salario mínimo, están obligados a dar parte del fallecimiento al Agente del Ministerio Público, dentro del término de ocho días, a fin de que promueva lo necesario para que se provea a la tutela del incapacitado; igualmente se comunicará del hecho al Consejo Estatal de los Derechos del Niño.
 
 Los Oficiales del Registro Civil, las autoridades administrativas y las judiciales tienen la obligación de dar aviso al mismo funcionario y al Consejo Estatal de los Derechos del Niño para igual efecto, de los casos en que sea necesario nombrar tutor y que lleguen a su conocimiento en el ejercicio de sus funciones.
 
-###### Artículo 419.
+*Reformado POG 29-03-2000*
 
-*REFORMADO, P.O. 30 DE AGOSTO DE 2008*
+###### Artículo 419.
 
 La tutela puede ser autodesignada, testamentaria, legítima o dativa.
 
 Toda persona mayor de edad capaz, puede designar tanto al tutor o tutores que deberán encargarse de su persona, y en su caso, de su patrimonio, como el curador en previsión, de encontrarse en los supuestos del artículo 409, fracción II. La designación del tutor o curador debe hacerse en escritura pública ante Notario que contenga expresamente todas las reglas a las cuales deberá sujetarse el tutor y es revocable en cualquier momento mediante la misma formalidad.
+
+*Adicionado POG 30-08-2008*
 
 ###### Artículo 420.
 
@@ -3258,11 +3394,11 @@ Los tutores y curadores no pueden ser removidos de su cargo, sin que previamente
 
 ###### Artículo 422.
 
-*REFORMADO, P.O. 15 DE JULIO DE 1992*
-
 El menor de edad que se encuentre en cualquiera de los casos a que se refiere la Fracción Segunda del Artículo 409, estará sujeto a la tutela de menores, mientras no llegue a la mayoría de edad.
 
 Sí al cumplir ésta continuare el impedimento, el incapaz se sujetará a nueva tutela, previo juicio de interdicción, en el cual serán oídos el tutor y el curador anteriores.
+
+*Reformado POG 15-07-1992*
 
 ###### Artículo 423.
 
@@ -3270,9 +3406,9 @@ Los hijos menores de un incapacitado quedarán bajo la patria potestad del ascen
 
 ###### Artículo 424.
 
-*REFORMADO, P.O. 15 DE JULIO DE 1992*
-
 El cargo de tutor respecto de las personas comprendidas en los casos a que se refiere la Fracción II del artículo 409, durará el tiempo que subsista la interdicción, cuando sea ejercido por los descendientes o por los ascendientes. El cónyuge solo tendrá obligación de desempeñar ese cargo mientras conserva su carácter de cónyuge. Los extraños que desempeñen la tutela de que se trata tienen derecho de que se les releve de ella a los diez años de ejercerla.
+
+*Artículo reformado POG 15-07-1992*
 
 ###### Artículo 425.
 
@@ -3286,7 +3422,7 @@ El Juez de Primera Instancia del domicilio del incapacitado, y si no lo hubiere,
 
 El Juez que no cumpla las prescripciones relativas a la tutela, además de las penas en que incurra conforme a las leyes, será responsable de los daños y perjuicios que sufran los incapaces.
 
-#### Capítulo SEGUNDO · DE LA TUTELA TESTAMENTARIA
+#### CAPÍTULO SEGUNDO · DE LA TUTELA TESTAMENTARIA
 
 ###### Artículo 428.
 
@@ -3338,7 +3474,7 @@ Si por un nombramiento condicional de tutor, o por cualquier otro motivo, faltar
 
 El adoptante que ejerza la patria potestad tiene derecho de nombrar tutor testamentario a su hijo adoptivo; aplicando a esta tutela lo dispuesto en los artículos anteriores.
 
-#### Capítulo TERCERO · DE LA TUTELA LEGITIMA DE LOS MENORES
+#### CAPÍTULO TERCERO · DE LA TUTELA LEGÍTIMA DE LOS MENORES
 
 ###### Artículo 440.
 
@@ -3348,9 +3484,9 @@ I. En los casos de suspensión o pérdida de la patria potestad, o de impediment
 
 II. Cuando deba nombrarse tutor por causa de divorcio;
 
-*ADICIONADA, P.O. 30 DE AGOSTO DE 2008*
-
 III. Cuando no haya tutor autodesignado.
+
+*Reformado POG 30-08-2008*
 
 ###### Artículo 441.
 
@@ -3360,9 +3496,9 @@ I. A los hermanos, prefiriendo a los que lo sean por ambas líneas;
 
 II. Por falta o incapacidad de los hermanos, a los demás colaterales dentro del cuarto grado, inclusive.
 
-*ADICIONADO, P.O. 3 DE OCTUBRE DE 2007*
-
 El Juez, en resolución motivada, podrá alterar el orden anterior atendiendo al interés superior del niño.
+
+*Reformado POG 03-10-2007*
 
 ###### Artículo 442.
 
@@ -3372,7 +3508,9 @@ Si hubiere varios parientes del mismo grado, el Juez elegirá entre ellos al que
 
 La falta temporal del tutor legítimo se suplirá en los términos establecidos en los dos artículos anteriores.
 
-#### Capítulo CUARTO · DE LA TUTELA DE LAS PERSONAS CON INCAPACIDAD NATURAL Y LEGAL
+#### CAPÍTULO CUARTO · DE LA TUTELA DE LAS PERSONAS CON INCAPACIDAD NATURAL Y LEGAL
+
+*Reformado POG 15-07-1992*
 
 ###### Artículo 444.
 
@@ -3388,7 +3526,7 @@ Cuando haya dos o más hijos, será preferido el que viva en compañía del padr
 
 ###### Artículo 447.
 
-Los padres son de derecho tutores de sus hijos, solteros o viudos, que no tengan hijos que puedan desempeñar la tutela, debiendo ponerse de acuerdo respecto de cual de los dos ejercerá el cargo. Y si no se ponen de acuerdo, el Juez elegirá al que le parezca más apto para el cargo. Faltando uno de ellos, ejercerá la tutela el otro.
+Los padres son de derecho tutores de sus hijos, solteros o viudos, que no tengan hijos que puedan desempeñar la tutela, debiendo ponerse de acuerdo respecto de cuál de los dos ejercerá el cargo. Y si no se ponen de acuerdo, el Juez elegirá al que le parezca más apto para el cargo. Faltando uno de ellos, ejercerá la tutela el otro.
 
 ###### Artículo 448.
 
@@ -3398,7 +3536,7 @@ A falta de tutor testamentario y de persona que con apego a los artículos anter
 
 El tutor del incapacitado que tenga hijos menores bajo su patria potestad, será también tutor de ellos, si no hay otro ascendiente a quien la ley llame al ejercicio de aquél derecho.
 
-#### Capítulo QUINTO · DE LA TUTELA LEGITIMA DE LOS MENORES ABANDONADOS Y DE LOS ACOGIDOS POR ALGUNA PERSONA, O DE LOS PROTEGIDOS EN ESTABLECIMIENTOS DE BENEFICENCIA
+#### CAPÍTULO QUINTO · DE LA TUTELA LEGÍTIMA DE LOS MENORES ABANDONADOS Y DE LOS ACOGIDOS POR ALGUNA PERSONA, O DE LOS PROTEGIDOS EN ESTABLECIMIENTOS DE BENEFICENCIA
 
 ###### Artículo 450.
 
@@ -3412,17 +3550,17 @@ Los directores de los hospitales y demás instituciones de beneficencia, donde s
 
 En el caso del artículo anterior, no es necesario el discernimiento del cargo.
 
-#### Capítulo SEXTO · DE LA TUTELA DATIVA
+#### CAPÍTULO SEXTO · DE LA TUTELA DATIVA
 
 ###### Artículo 453.
 
 Habrá lugar a la tutela dativa:
 
-*REFORMADA, P.O. 30 DE AGOSTO DE 2008*
-
 I. Cuando no haya tutor testamentario o autodesignado, ni persona a quien, conforme a la ley, corresponda la tutela legítima;
 
 II. Cuando el tutor testamentario o legítimo es coheredero o tiene cualquier otra oposición de intereses, y sólo para representar al incapaz en esos casos.
+
+*Reformado POG 30-08-2008*
 
 ###### Artículo 454.
 
@@ -3430,9 +3568,9 @@ El tutor dativo será nombrado por el Juez si el menor no ha cumplido catorce a�
 
 ###### Artículo 455.
 
-*REFORMADO, P.O. 29 DE MARZO DE 2000*
-
 Si el menor tiene más de catorce años, él mismo nombrará el tutor y el Juez confirmará el nombramiento, si no tiene justa causa en contrario. Para reprobar los ulteriores nombramientos que haga el menor, se oirá, a más del Ministerio Público, a un defensor que el mismo menor elegirá y al Consejo Estatal de los Derechos del Niño.
+
+*Artículo reformado POG 29-03-2000*
 
 ###### Artículo 456.
 
@@ -3448,9 +3586,9 @@ Si el Juez no hace oportunamente el nombramiento de tutor, es responsable de los
 
 ###### Artículo 459.
 
-*REFORMADO, P.O. 29 DE MARZO DE 2000*
-
 A los menores de edad que no están sujetos a la patria potestad ni a tutela testamentaria o legítima, aunque no tengan bienes, se les nombrará tutor dativo. La tutela en ese caso tendrá por objeto el cuidado de la persona del menor, a efecto de que reciba la educación que corresponda a su posibilidad económica y a sus aptitudes. El tutor será nombrado a petición del Ministerio Público, del Consejo Estatal de los Derechos del Niño, del mismo menor, y aún de oficio, por el Juez de Primera Instancia y de lo Familiar.
+
+*Artículo reformado POG 29-03-2000*
 
 ###### Artículo 460.
 
@@ -3478,7 +3616,7 @@ Si el menor sujeto a tutela dativa en los términos establecidos en este Capítu
 
 Siempre que por cualquier circunstancia, no existiere tutela ni quien ejerciere la patria potestad, en tanto se provee a la tutela que corresponda, le será nombrado un tutor dativo por el Juez de Primera Instancia del lugar.
 
-#### Capítulo SEPTIMO · DE LAS PERSONAS INHABILES PARA LA TUTELA Y DE LAS QUE DEBEN SER SEPARADAS DE ELLA
+#### CAPÍTULO SÉPTIMO · DE LAS PERSONAS INHÁBILES PARA LA TUTELA Y DE LAS QUE DEBEN SER SEPARADAS DE ELLA
 
 ###### Artículo 463.
 
@@ -3512,13 +3650,13 @@ XIII. Los tahúres de profesión;
 
 XIV. Los demás a quienes lo prohíba la Ley.
 
+*Reformado POG 05-07-1997*
+
 ###### Artículo 464.
 
 Serán separados de la tutela:
 
 I. Los que sin haber caucionado su manejo, conforme a la Ley, ejerzan la administración de la tutela;
-
-*REFORMADA, P.O. 25 DE MAYO DE 1994*
 
 II. Los que se condujeren mal o con negligencia en el desempeño de la tutela, ya sea respecto de la persona, ya respecto de la administración de los bienes del incapacitado. Serán aplicables en lo conducente las causales que, para la privación de la patria potestad, están previstas en el artículo 406 de este Código.
 
@@ -3530,19 +3668,21 @@ V. El tutor que pretenda contraer matrimonio con su pupilo;
 
 VI. El tutor que permanezca ausente por más de seis meses del lugar en que debe desempeñar la tutela.
 
-*ADICIONADA, P.O. 11 DE SEPTIEMBRE DE 2021*
+*Reformado POG 25-05-1994*
 
 VII. El tutor que haya sido sentenciado por violencia familiar.
 
-###### Artículo 465.
+*Fracción adicionada POG 11-09-2021*
 
-*REFORMADO, P.O. 15 DE JULIO DE 1992*
+###### Artículo 465.
 
 No pueden ser tutores ni curadores las personas comprendidas en la Fracción Segunda del Artículo 409, quienes hayan sido causa o fomentado directa o indirectamente tales enfermedades o padecimientos.
 
+*Reformado POG 15-07-1992*
+
 ###### Artículo 466.
 
-(DEROGADO, P.O. 15 DE JULIO DE 1992)
+*Artículo derogado POG 15-07-1992*
 
 ###### Artículo 467.
 
@@ -3560,7 +3700,7 @@ En el caso de que se trata en el artículo anterior, se proveerá a la tutela co
 
 Absuelto un tutor, volverá al ejercicio de su cargo. Si es condenado a una pena que no lleve consigo la inhabilitación para desempeñar la tutela, volverá a ésta al extinguir su condena, siempre que la pena impuesta no exceda de dos años de prisión.
 
-#### Capítulo OCTAVO · DE LAS EXCUSAS PARA EL DESEMPEÑO DE LA TUTELA
+#### CAPÍTULO OCTAVO · DE LAS EXCUSAS PARA EL DESEMPEÑO DE LA TUTELA
 
 ###### Artículo 471.
 
@@ -3572,9 +3712,9 @@ II. Los militares en servicio activo;
 
 III. Los que tengan bajo su patria potestad tres o más descendientes;
 
-*REFORMADA, P.O. 11 DE SEPTIEMBRE DE 2021*
-
 IV. Los que no puedan atender a la tutela sin menoscabo de su subsistencia;
+
+*Fracción reformada POG 11-09-2021*
 
 V. Los que por el mal estado habitual de su salud, o por su rudeza e ignorancia, no puedan atender debidamente la tutela;
 
@@ -3610,7 +3750,7 @@ El tutor que, sin excusa o desechada la que hubiere propuesto, no desempeña la 
 
 Muerto el tutor que está desempeñando la tutela, sus herederos o ejecutores testamentarios deberán dar aviso al Juez, quien proveerá inmediatamente al incapacitado del tutor que corresponda, según la ley.
 
-#### Capítulo NOVENO · DE LA GARANTIA QUE DEBEN PRESTAR LOS TUTORES PARA ASEGURAR SU MANEJO
+#### CAPÍTULO NOVENO · DE LA GARANTÍA QUE DEBEN PRESTAR LOS TUTORES PARA ASEGURAR SU MANEJO
 
 ###### Artículo 479.
 
@@ -3620,7 +3760,7 @@ I. En hipoteca o prenda;
 
 II. En fianza;
 
-La garantía prendaria que preste el tutor se constituye depositando las cosas dadas en prenda en una institución de crédito autorizada para recibir depósitos, y si no la hubiere en el lugar, se depositará en poder de persona de notoria solvencia y honorabilidad, que designe el Juez.
+La garantía prendaria que preste el tutor se constituye depositando las cosas dadas en prenda en una institución de crédito autorizado para recibir depósitos, y si no la hubiere en el lugar, se depositará en poder de persona de notoria solvencia y honorabilidad, que designe el Juez.
 
 Puede también constituirse prenda sin desposesión, en los términos de las disposiciones legales que reglamentan este contrato.
 
@@ -3638,7 +3778,7 @@ II. Por el de los bienes muebles y el de los enseres y semovientes de las fincas
 
 III. Por el de los productos de las mismas fincas, valuadas por peritos o por un término medio de un quinquenio, a elección del Juez;
 
-IV. Por el importe de las utilidades en dos años de las negociaciones mercantiles o industriales, calculadas por los libros si están llevados en debida forma; a juicio de peritos.
+V. Por el importe de las utilidades en dos años de las negociaciones mercantiles o industriales, calculadas por los libros si están llevados en debida forma; a juicio de peritos.
 
 ###### Artículo 482.
 
@@ -3694,7 +3834,7 @@ Si los tutores son varios, sólo se exigirá, a cada uno de ellos, garantía por
 
 El Juez responde subsidiariamente con el tutor de los daños y perjuicios que sufra el incapacitado por no haber exigido que se caucione el manejo de la tutela.
 
-#### Capítulo DECIMO · DEL DESEMPEÑO DE LA TUTELA
+#### CAPÍTULO DÉCIMO · DEL DESEMPEÑO DE LA TUTELA
 
 ###### Artículo 493.
 
@@ -3714,8 +3854,6 @@ El tutor está obligado:
 
 I. A alimentar y a educar al incapacitado;
 
-*REFORMADA, P.O. 29 DE MARZO DE 2000*
-
 II. A destinar, de preferencia, los recursos del incapacitado a la curación de sus enfermedades o a su regeneración, si es un ebrio consuetudinario o un adicto al consumo de estupefacientes o a las sustancias inhalantes;
 
 III. A formar inventario solemne y circunstanciado de cuanto constituye el patrimonio del incapacitado, dentro del término que el Juez designe, con intervención del curador y del mismo incapacitado, si goza de discernimiento y ha cumplido dieciséis años.
@@ -3730,9 +3868,9 @@ V. A representar al incapacitado en juicio y fuera de él, en todos los actos ci
 
 VI. A solicitar oportunamente la autorización judicial para todo lo que legalmente no puede hacer sin ella.
 
-*ADICIONADA, P.O. 29 DE MARZO DE 2000*
-
 VII. A respetar los derechos del niño, en los términos de la legislación estatal sobre la materia.
+
+*Reformado POG 29-03-2000*
 
 ###### Artículo 497.
 
@@ -3748,9 +3886,9 @@ El tutor destinará el menor a la carrera u oficio que éste elija, según sus c
 
 ###### Artículo 500.
 
-*REFORMADO, P.O. 29 DE MARZO DE 2000*
-
 Si el que tenía la patria potestad sobre el menor lo había dedicado a alguna carrera, el tutor no variará ésta, sin la aprobación del Juez, quien decidirá este punto prudentemente oyendo en todo caso al mismo menor, al curador, al Ministerio Público y al Consejo Estatal de los Derechos del Niño.
+
+*Artículo reformado POG 29-03-2000*
 
 ###### Artículo 501.
 
@@ -3758,15 +3896,17 @@ Si las rentas del menor no alcanzan a cubrir los gastos de alimentación y educa
 
 ###### Artículo 502.
 
-*REFORMADO, P.O. 29 DE MARZO DE 2000*
-
 Si los pupilos con alguna de las incapacidades a que se refiere el artículo 409 fracción II fueren indigentes, o carecieren de suficientes medios para los gastos que demanden su alimentación y educación, el tutor exigirá judicialmente la prestación de estos gastos a los parientes que tienen obligación legal de alimentar a los incapacitados. Las expensas que esto originen, serán cubiertas por el deudor alimentista. Cuando el mismo tutor sea el obligado a dar alimentos, por razón de su parentesco con su tutelado, el curador, el Ministerio Público y el Consejo Estatal de los Derechos del Niño, ejercitarán la acción a que este artículo se refiere.
+
+*Reformado POG 15-07-1992*
+
+*Reformado POG 29-03-2000*
 
 ###### Artículo 503.
 
-*REFORMADO, P.O. 15 DE JULIO DE 1992*
-
 Si los menores o mayores de edad con incapacidad como las que señala el Artículo 409 en su Fracción II no tienen personas que estén obligadas a alimentarlos, o si teniéndolas no pudieren hacerlo el tutor con autorización del juez de los (sic) familiar, quien oirá el parecer del curador y del consejo local de tutelas, pondrá al tutelado en un establecimiento de beneficencia pública o privada en donde pueda educarse y habilitarse. En su caso, si esto no fuere posible, el tutor procurará que los particulares suministren trabajo al incapacitado, compatible con su edad y circunstancias personales, con la obligación de aquel de alimentarlo y educarlo, pues continuará vigilando a su tutelado, a fin de que no sufra daño por lo excesivo del trabajo, lo insuficiente de la alimentación o lo defectuoso de la educación que se le imparta.
+
+*Artículo reformado POG 15-07-1992*
 
 ###### Artículo 504.
 
@@ -3844,9 +3984,9 @@ La autorización judicial a que se refiere el artículo anterior sólo se conced
 
 ###### Artículo 520.
 
-*REFORMADO, P.O. 15 DE JULIO DE 1992*
-
 Los bienes inmuebles, los derechos anexos a ellos y los muebles preciosos no pueden ser enajenados ni gravados por el tutor sino por causa de absoluta necesidad o por evidente utilidad del menor o del mayor con alguna de las incapacidades a las que se refiere el Artículo 409, Fracción II debidamente justificada y previa la conformidad del curador y la autorización judicial.
+
+*Artículo reformado POG 15-07-1992*
 
 ###### Artículo 521.
 
@@ -3858,11 +3998,11 @@ El tutor que no haga los depósitos o inversiones dentro de los plazos señalado
 
 ###### Artículo 523.
 
-*REFORMADO, P.O. 15 DE JULIO DE 1992*
-
 La venta de Bienes Raíces de los menores y mayores incapaces es nula si no se hace judicialmente en subasta pública. En la enajenación de alhajas y muebles preciosos, el Juez decidirá si conviene o no la almoneda pudiendo dispensarla, acreditada la utilidad que resulte al tutelado.
 
 Los tutores no podrán vender valores comerciales, industriales, títulos de rentas, acciones, frutos y ganados pertenecientes al incapacitado por menor valor del que se cotice en la plaza del día de la venta, ni dar fianza a nombre de su tutelado.
+
+*Reformado POG 15-07-1992*
 
 ###### Artículo 524.
 
@@ -3892,9 +4032,9 @@ Cesa la prohibición del artículo anterior, respecto de la venta de bienes, en 
 
 ###### Artículo 530.
 
-*REFORMADO, P.O. 29 DE MARZO DE 2000*
-
 El tutor, no podrá hacer pago de sus créditos contra el incapacitado, sin la conformidad del curador, del Consejo Estatal de los Derechos del Niño y la aprobación judicial.
+
+*Artículo reformado POG 29-03-2000*
 
 ###### Artículo 531.
 
@@ -3910,9 +4050,9 @@ El arrendamiento hecho de conformidad con el artículo anterior subsistirá por 
 
 ###### Artículo 534.
 
-*REFORMADO, P.O. 29 DE MARZO DE 2000*
-
 Sin autorización judicial no puede el tutor recibir dinero prestado en nombre del incapacitado. La autorización judicial, si se concede, fijará las estipulaciones y garantías del préstamo. En todos los casos se deberá comunicar al Consejo Estatal de los Derechos del Niño.
+
+*Artículo reformado POG 29-03-2000*
 
 ###### Artículo 535.
 
@@ -3956,15 +4096,17 @@ Si los bienes del incapacitado tuvieren un aumento en sus productos, debido excl
 
 ###### Artículo 545.
 
-*REFORMADO, P.O. 29 DE MARZO DE 2000*
-
 En caso de maltratamiento, de negligencia en los cuidados debidos al incapacitado o de mala administración de sus bienes, podrá el tutor ser removido de la tutela a petición del curador, de los parientes del incapacitado, del Consejo Local de Tutelas, del Ministerio Público o del Consejo Estatal de los Derechos del Niño.
+
+*Artículo reformado POG 15-07-1992*
+
+*Artículo reformado POG 29-03-2000*
 
 ###### Artículo 546.
 
 Para que pueda hacerse en la retribución de los tutores, el aumento extraordinario que permite el artículo 544, será requisito indispensable que por lo menos en dos años consecutivos haya obtenido el tutor la aprobación absoluta de sus cuentas.
 
-#### Capítulo DECIMO PRIMERO · DE LAS CUENTAS DE LA TUTELA
+#### CAPÍTULO DÉCIMO PRIMERO · DE LAS CUENTAS DE LA TUTELA
 
 ###### Artículo 547.
 
@@ -3976,9 +4118,11 @@ El Juez puede, en cualquier momento, exigir al tutor que le rinda cuenta de su a
 
 ###### Artículo 548-Bis.
 
-*REFORMADO, P.O. 29 DE MARZO DE 2000*
-
 También tiene el tutor obligación de rendir cuentas, cuando por causas graves que calificará el juez, la exijan el curador, el Consejo Local de Tutelas, el Ministerio Público, el Consejo Estatal de los Derechos del Niño, los propios incapaces señalados en la fracción II del artículo 409, o los menores que hayan cumplido dieciséis años de edad.
+
+*Artículo adicionado POG 15-07-1992*
+
+*Artículo reformado POG 29-03-2000*
 
 ###### Artículo 549.
 
@@ -4002,9 +4146,9 @@ Las cuentas deben rendirse en el lugar en que se desempeña la tutela.
 
 ###### Artículo 554.
 
-*REFORMADO, P.O. 15 DE JULIO DE 1992*
-
 Deben abonarse al tutor todos los gastos hechos debida y legalmente, aunque los haya anticipado de su propio caudal, y aun cuando de ellos no haya resultado utilidad a los menores y a los mayores de edad, incapaces, si esto ha sido sin culpa del primero.
+
+*Artículo reformado POG 15-07-1992*
 
 ###### Artículo 555.
 
@@ -4016,9 +4160,9 @@ No tiene derecho el tutor a ser indemnizado del daño que haya sufrido, por caus
 
 ###### Artículo 557.
 
-*REFORMADO, P.O. 15 DE JULIO DE 1992*
-
 La obligación de dar cuenta no puede ser dispensada en contrato o última voluntad, ni aún por el mismo tutelado; y si esa dispensa se pusiere como condición, en cualquier acto se tendrá por no puesta.
+
+*Artículo reformado POG 15-07-1992*
 
 ###### Artículo 558.
 
@@ -4040,7 +4184,7 @@ La garantía dada por el tutor no se cancelará, sino cuando las cuentas hayan s
 
 Hasta pasado un mes de la rendición y aprobación definitiva de las cuentas, es nulo todo convenio entre el tutor y el pupilo, ya mayor o emancipado, relativo a la administración de la tutela o a las cuentas mismas.
 
-#### Capítulo DECIMO SEGUNDO · DE LA EXTINCION DE LA TUTELA
+#### CAPÍTULO DÉCIMO SEGUNDO · DE LA EXTINCIÓN DE LA TUTELA
 
 ###### Artículo 563.
 
@@ -4054,7 +4198,7 @@ II. Cuando el incapacitado sujeto a tutela entre a la patria potestad.
 
 La muerte, incapacidad del tutor o ausencia declarada legalmente termina la tutela con relación al tutor. Tan pronto como llegue a conocimiento del Juez que un tutor ha muerto, o ha sido declarado incapaz o ausente, promoverá de inmediato el nombramiento del nuevo tutor.
 
-#### Capítulo DECIMO TERCERO · DE LA ENTREGA DE LOS BIENES
+#### CAPÍTULO DÉCIMO TERCERO · DE LA ENTREGA DE LOS BIENES
 
 ###### Artículo 565.
 
@@ -4108,7 +4252,7 @@ Todas las acciones por hechos relativos a la administración de la tutela que el
 
 Si la tutela hubiere fenecido durante la minoridad, el menor podrá ejercitar las acciones correspondientes contra el primer tutor y los que le hubieren sucedido en el cargo, computándose entonces los términos desde el día en que llegue a la mayor edad. Tratándose de los demás incapacitados, los términos se computarán desde que cese la incapacidad.
 
-#### Capítulo DECIMO CUARTO · DEL CURADOR
+#### CAPÍTULO DÉCIMO CUARTO · DEL CURADOR
 
 ###### Artículo 578.
 
@@ -4148,7 +4292,7 @@ El menor que hubiere cumplido catorce años si tiene discernimiento.
 
 ###### Artículo 587.
 
-(DEROGADO, P.O. 29 DE MARZO DE 2017)
+*Artículo derogado POG 29-03-2017*
 
 ###### Artículo 588.
 
@@ -4184,7 +4328,7 @@ El curador tiene derecho a ser relevado de la curaduría, pasados diez años des
 
 En los casos en que conforme a esta ley tenga que intervenir un curador, cobrará el honorario que señala el arancel a los procuradores, sin que por ningún otro motivo pueda pretender mayor retribución. Si hiciere algunos gastos en el desempeño de su cargo se le cubrirán conforme a derecho.
 
-#### Capítulo DECIMO QUINTO · DEL ESTADO DE INCAPACIDAD O INTERDICCION
+#### CAPÍTULO DÉCIMO QUINTO · DEL ESTADO DE INCAPACIDAD O INTERDICCIÓN
 
 ###### Artículo 594.
 
@@ -4216,13 +4360,13 @@ La acción para pedir la nulidad prescribe en tres o cinco años, según se trat
 
 Los menores de edad no pueden alegar la nulidad en las obligaciones que hubieren contraído sobre materias propias de la profesión o arte en que sean peritos. Tampoco pueden alegarla los menores, si han presentado certificados falsos del Registro Civil, para hacerse pasar como mayores o han manifestado dolosamente que lo eran.
 
-### Título SEXTO · Título SEXTO
+### TÍTULO SEXTO
 
-#### Capítulo UNICO · DE LA EMANCIPACION, DE LA MENOR EDAD Y LA MAYOR EDAD
+#### CAPÍTULO ÚNICO · DE LA EMANCIPACIÓN, DE LA MENOR EDAD Y LA MAYOR EDAD
 
 ###### Artículo 601.
 
-(DEROGADO, P.O. 29 DE MARZO DE 2017)
+*Artículo derogado POG 29-03-2017*
 
 ###### Artículo 602.
 
@@ -4232,17 +4376,19 @@ I. De la autorización judicial para la enajenación, gravamen o hipoteca de bie
 
 II. De un tutor para los negocios judiciales;
 
-III. (DEROGADA, P.O. 29 DE MARZO DE 2017)
+III. …
+
+*Reformado POG 29-03-2017*
 
 ###### Artículo 603.
 
-*REFORMADO, P.O. 25 DE MAYO DE 1994*
-
 Para los efectos de la aplicación de este Código y de la legislación civil en general, las personas físicas que no hayan cumplido dieciocho años son menores de edad.
 
-*ADICIONADO, P.O. 5 DE JULIO DE 1997*
-
 En la aplicación de este Código se deberá tener en cuenta lo que dispone la Ley de los Derechos del Niño en el Estado de Zacatecas, a fin de proporcionar defensa y protección a los menores.
+
+*Reformado POG 25-05-1994*
+
+*Reformado POG 05-07-1997*
 
 ###### Artículo 604.
 
@@ -4260,9 +4406,9 @@ El funcionamiento de tales instituciones queda sujeto a las modalidades que le i
 
 ###### Artículo 607.
 
-*REFORMADO, P.O. 29 DE MARZO DE 2000*
-
 Las providencias protectoras del incapaz, que esta ley establece, y las que juzguen pertinentes los Tribunales, se dictarán por ellos de oficio, o a petición del Ministerio Público, de los parientes del incapaz, de éste mismo si ya hubo cumplido catorce años, de su tutor, de su curador o del Consejo Estatal de los Derechos del Niño.
+
+*Artículo reformado POG 29-03-2000*
 
 ###### Artículo 608.
 
@@ -4270,13 +4416,13 @@ La mayor edad comienza a los dieciocho años cumplidos.
 
 ###### Artículo 609.
 
-*REFORMADO, P.O. 25 DE MAYO DE 1994*
-
 El mayor de edad dispone libremente de su persona y de sus bienes y tiene capacidad de ejercicio de sus derechos y obligaciones, conforme a las leyes respectivas.
 
-### Título SEPTIMO · DE LOS AUSENTES E IGNORADOS
+*Artículo reformado POG 25-05-1994*
 
-#### Capítulo PRIMERO · DE LAS MEDIDAS PROVISIONALES EN CASO DE AUSENCIA
+### TÍTULO SÉPTIMO · DE LOS AUSENTES E IGNORADOS
+
+#### CAPÍTULO PRIMERO · DE LAS MEDIDAS PROVISIONALES EN CASO DE AUSENCIA
 
 ###### Artículo 610.
 
@@ -4284,7 +4430,7 @@ El que se hubiere ausentado del lugar de su residencia y tuviere apoderado const
 
 ###### Artículo 611.
 
-Cuando una persona haya desaparecido y se ignore el lugar en que se halle y quien la represente, el Juez, a petición de parte o de oficio, nombrará un depositario de sus bienes, la citará por dos edictos publicados con intervalos de quince días, en el Periódico Oficial, Organo del Gobierno, y en uno de los de mayor circulación en el Estado, señalándose, para que se presente un término que no bajará de tres ni pasará de seis meses, y dictará las providencias necesarias para asegurar los bienes.
+Cuando una persona haya desaparecido y se ignore el lugar en que se halle y quien la represente, el Juez, a petición de parte o de oficio, nombrará un depositario de sus bienes, la citará por dos edictos publicados con intervalos de quince días, en el Periódico Oficial, Órgano del Gobierno, y en uno de los de mayor circulación en el Estado, señalándose, para que se presente un término que no bajará de tres ni pasará de seis meses, y dictará las providencias necesarias para asegurar los bienes.
 
 ###### Artículo 612.
 
@@ -4302,9 +4448,9 @@ Las obligaciones y facultades del depositario serán las que la ley asigne a los
 
 Se nombrará depositario:
 
-*REFORMADA, P.O. 8 DE JULIO DE 2023*
-
 I. A la o el cónyuge, a la concubina o concubino del ausente;
+
+*Fracción reformada POG 08-07-2023*
 
 II. A uno de los hijos mayores de edad que resida en el lugar; si hubiere varios, el Juez elegirá al que considere más apto;
 
@@ -4338,13 +4484,13 @@ Si el ausente está casado bajo el régimen de sociedad conyugal, ésta continua
 
 ###### Artículo 622.
 
-Si el cónyuge ausente fuere casado en segundas o ulteriores nupcias, y hubiere hijos del matrimonio o matrimonios anteriores, el Juez dispondrá que el cónyuge presente y los hijos del matrimonio o matrimonios anteriores, o sus legítimos representantes en su caso, nombren de acuerdo al depositario representante; mas si no estuvieren conformes, el Juez lo nombrará libremente dentro de los que representen el mayor interés jurídico.
+Si el cónyuge ausente fuere casado en segundas o ulteriores nupcias, y hubiere hijos del matrimonio o matrimonios anteriores, el Juez dispondrá que el cónyuge presente y los hijos del matrimonio o matrimonios anteriores, o sus legítimos representantes en su caso, nombren de acuerdo al depositario representante; más si no estuvieren conformes, el Juez lo nombrará libremente dentro de los que representen el mayor interés jurídico.
 
 ###### Artículo 623.
 
-*REFORMADO, P.O. 8 DE JULIO DE 2023*
-
 A falta de cónyuge, concubina o concubino, de descendientes o de ascendientes, será representante el heredero presuntivo. Si hubiere iguales con igual derecho, ellos mismos elegirán al que deba ser representante. Si no se ponen de acuerdo en la elección, la hará el Juez, prefiriendo al que en su concepto tenga mayor interés en la conservación de los bienes.
+
+*Artículo reformado POG 08-07-2023*
 
 ###### Artículo 624.
 
@@ -4388,7 +4534,7 @@ Cada seis meses, en el día correspondiente al que hubiere sido nombrado el repr
 
 El representante está obligado a promover la publicación de los edictos. La falta de cumplimiento de esa obligación hace responsable al representante de los daños y perjuicios que siga el ausente, y es causa legítima de remoción.
 
-#### Capítulo SEGUNDO · DE LA DECLARACION DE AUSENCIA
+#### CAPÍTULO SEGUNDO · DE LA DECLARACIÓN DE AUSENCIA
 
 ###### Artículo 632.
 
@@ -4436,7 +4582,7 @@ La declaración de ausencia se publicará por una vez en el Periódico Oficial y
 
 El fallo que se pronuncie en el juicio de declaración de ausencia, tendrá las mismas instancias que el Código de Procedimientos Civiles asigne a los negocios de mayor interés.
 
-#### Capítulo TERCERO · DE LOS EFECTOS DE LA DECLARACION DE AUSENCIA
+#### CAPÍTULO TERCERO · DE LOS EFECTOS DE LA DECLARACIÓN DE AUSENCIA
 
 ###### Artículo 641.
 
@@ -4516,7 +4662,7 @@ Muerto el que haya obtenido la posesión provisional, le sucederán sus heredero
 
 Si el ausente se presenta o si prueba su existencia antes de que sea declarada la presunción de muerte, recobrará sus bienes, con deducción de la mitad de los frutos y rentas, que quedarán a beneficio de los que han tenido la posesión provisional.
 
-#### Capítulo CUARTO · DE LA ADMINISTRACION DE LOS BIENES DEL AUSENTE CASADO
+#### CAPÍTULO CUARTO · DE LA ADMINISTRACIÓN DE LOS BIENES DEL AUSENTE CASADO
 
 ###### Artículo 659.
 
@@ -4534,7 +4680,7 @@ Si no hubiere sociedad conyugal y el cónyuge presente no fuere heredero ni tuvi
 
 Si el cónyuge ausente regresa o se probare su existencia, quedará restaurada la sociedad conyugal.
 
-#### Capítulo QUINTO · DE LA PRESUNCION DE MUERTE
+#### CAPÍTULO QUINTO · DE LA PRESUNCIÓN DE MUERTE
 
 ###### Artículo 663.
 
@@ -4544,13 +4690,19 @@ Cuando hayan transcurrido tres años desde la declaración de ausencia, el Juez,
 
 Respecto de los individuos que hayan desaparecido al tomar parte en una guerra, encontrándose a bordo de cualquier medio de transporte que sufra un siniestro, o al verificarse una explosión, incendio, terremoto, inundación u otro siniestro semejante, bastará que haya transcurrido un año, contado desde su desaparición, para que pueda hacerse la declaración de presunción de muerte, sin que en estos casos sea necesario que previamente se declare su ausencia; pero sí se tomarán las medidas provisionales autorizadas por este Título.
 
-*REFORMADO, P.O. 11 DE SEPTIEMBRE DE 2021*
-
 Tratándose de personas no localizadas por actos presumiblemente atribuibles a la delincuencia organizada, en los casos de secuestro y desaparición forzada, se estará a lo establecido en la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas, la Ley en Materia de Desaparición Forzada de Personas y Desaparición Cometida por Particulares para el Estado de Zacatecas, y la Ley que Establece el Procedimiento de Declaración Especial de Ausencia para Personas Desaparecidas en el Estado de Zacatecas.
 
-*DEROGADO TERCER PÁRRAFO, P.O. 11 DE SEPTIEMBRE DE 2021*
+*Párrafo reformado POG 11-09-2021*
 
-*DEROGADO CUARTO PÁRRAFO, P.O. 11 DE SEPTIEMBRE DE 2021*
+Derogado.
+
+*Párrafo Derogado POG 11-09-2021*
+
+Derogado.
+
+*Reformado POG 16-03-2013*
+
+*Párrafo derogado POG 11-09-2021*
 
 ###### Artículo 665.
 
@@ -4598,7 +4750,7 @@ La sentencia que declare la presunción de muerte de uno de los cónyuges, termi
 
 En el caso en que el cónyuge presente no fuere heredero, tendrá derecho a alimentos.
 
-#### Capítulo SEXTO · DE LOS EFECTOS DE LA AUSENCIA RESPECTO DE LOS DERECHOS EVENTUALES DEL AUSENTE
+#### CAPÍTULO SEXTO · DE LOS EFECTOS DE LA AUSENCIA RESPECTO DE LOS DERECHOS EVENTUALES DEL AUSENTE
 
 ###### Artículo 674.
 
@@ -4620,7 +4772,7 @@ Lo dispuesto en los artículos anteriores, debe entenderse sin perjuicio de las 
 
 Los que hayan entrado en la herencia harán suyos los frutos percibidos de buena fe, mientras el ausente no comparezca, o sus acciones no sean ejercitadas por sus representantes o por sus causahabientes.
 
-#### Capítulo SEPTIMO · DISPOSICIONES GENERALES
+#### CAPÍTULO SÉPTIMO · DISPOSICIONES GENERALES
 
 ###### Artículo 679.
 
@@ -4638,9 +4790,9 @@ El ausente y sus herederos tienen acción para reclamar los daños y perjuicios 
 
 El Ministerio Público velará por los intereses del ausente, será oído en todos los juicios que tengan relación con él, y en las declaraciones de ausencia y presunción de muerte.
 
-### Título OCTAVO · DEL PATRIMONIO DE FAMILIA
+### TÍTULO OCTAVO · DEL PATRIMONIO DE FAMILIA
 
-#### Capítulo UNICO · Capítulo UNICO
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 683.
 
@@ -4662,13 +4814,13 @@ La constitución del patrimonio de familia, no hace pasar la propiedad de los bi
 
 ###### Artículo 684 Bis.
 
-*ADICIONADO, P.O. 14 DE SEPTIEMBRE DE 1996*
-
 Los bienes a que se refiere la fracción III del artículo que antecede, integrarán el patrimonio de familia aún sin necesidad de constituirse como tal en los términos de ley; por lo cual quedan protegidos con las características que señala el artículo 691.
 
 Para que lo anterior surta efectos, deberá levantarse un inventario de los bienes, ratificarse e inscribirse en el Registro Público de la Propiedad y del Comercio.
 
 El solicitante deberá reunir los requisitos a que se refiere el artículo 685 de este Código, exceptuando la fracción V.
+
+*Artículo adicionado POG 14-09-1996*
 
 ###### Artículo 685.
 
@@ -4748,13 +4900,13 @@ Cada familia sólo puede constituir un patrimonio.
 
 ###### Artículo 694.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE OCTUBRE DE 2007*
-
 El valor máximo de los bienes afectados al patrimonio de familia será de sesenta mil cuotas de salario mínimo general vigente en la entidad, en la fecha en que se constituya el patrimonio, el que será susceptible de incremento periódico, en la medida en que se aumente el salario mínimo general.
 
-*REFORMADO, P.O. 14 DE SEPTIEMBRE DE 1996*
-
 Para determinar el valor de los bienes que constituyan el patrimonio de familia se atenderá a lo dispuesto en el artículo 451 del Código de Procedimientos Civiles.
+
+*Reformado POG 14-09-1996*
+
+*Reformado POG 03-10-2007*
 
 ###### Artículo 695.
 
@@ -4812,9 +4964,9 @@ El Ministerio Público será oído en la extinción y en la reducción del patri
 
 Extinguido el patrimonio de la familia, los bienes que lo formaban vuelven al pleno dominio del que lo constituyó, o pasan a sus herederos si aquél hubiere fallecido.
 
-### Título NOVENO · DEL NOMBRE DE LA MUJER CASADA, SOLTERA, VIUDA O DIVORCIADA
+### TÍTULO NOVENO · DEL NOMBRE DE LA MUJER CASADA, SOLTERA, VIUDA O DIVORCIADA
 
-#### Capítulo PRIMERO · Capítulo PRIMERO
+#### CAPÍTULO PRIMERO
 
 ###### Artículo 704.
 
@@ -4824,19 +4976,17 @@ Al celebrarse el matrimonio, la mujer elegirá el nombre que como casada usará.
 
 La mujer puede optar por los siguientes nombres:
 
-*REFORMADA, P.O. 3 DE OCTUBRE DE 2007*
-
 I. Conservar su apellido propio;
-
-*REFORMADA, P.O. 3 DE OCTUBRE DE 2007*
 
 II. Agregar al suyo el de su cónyuge.
 
+*Reformado POG 03-10-2007*
+
 ###### Artículo 706.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 En caso de no haber declaración expresa, la mujer conservará su nombre y apellidos propios.
+
+*Artículo reformado POG 03-10-2007*
 
 ###### Artículo 707.
 
@@ -4852,15 +5002,15 @@ Si a la muerte del esposo, la viuda llevaba el apellido de él, podrá seguir us
 
 ###### Artículo 710.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 Si la viuda usaba su apellido propio, continuará con éste, sin tener derecho a cambiarlo por el de su difunto esposo.
+
+*Artículo reformado POG 03-10-2007*
 
 ###### Artículo 711.
 
 La madre soltera continuará con su mismo nombre, aunque sus hijos sean reconocidos por su padre y lleven el apellido de éste.
 
-#### Capítulo SEGUNDO · DE LA PERSONALIDAD JURIDICA DE LA FAMILIA
+#### CAPÍTULO SEGUNDO · DE LA PERSONALIDAD JURÍDICA DE LA FAMILIA
 
 ###### Artículo 712.
 
@@ -4894,7 +5044,7 @@ La naturaleza jurídica del representante de la familia, es la de un mandatario 
 
 Cuando alguno de los miembros de la familia integre otra, dejará de formar parte de la primera.
 
-#### Capítulo TERCERO · LOS CONSEJOS DE FAMILIA
+#### CAPÍTULO TERCERO · LOS CONSEJOS DE FAMILIA
 
 ###### Artículo 720.
 
@@ -4916,11 +5066,11 @@ III. Estudio sobre las posibles causas del problema familiar;
 
 IV. De ser posible pruebas psicológicas y psiquiátricas de las partes contendientes;
 
-*REFORMADA, P.O. 29 DE MARZO DE 2000*
-
 V. Una vez entregado el reporte, el Juez Familiar, citará a las partes a una plática con el Consejo de Familia, a fin de que expongan su problema y considerarlo desde el punto de vista social y humano oyendo previamente la opinión del Consejo Estatal de los Derechos del Niño;
 
 VI. Lo anterior tendrá por objeto, evitar una posible ruptura en las relaciones familiares, procurando la avenencia de las partes.
+
+*Reformado POG 29-03-2000*
 
 ###### Artículo 723.
 
@@ -4964,47 +5114,47 @@ IX. Vigilar a los incapaces que realicen conductas antisociales, para tratar de 
 
 X. Recoger a los niños expósitos, abandonados o huérfanos, para internarlos en las instituciones públicas, en los términos de esta Ley;
 
-*REFORMADA, P.O. 29 DE MARZO DE 2000*
-
 XI. Informar al Consejo Estatal de los Derechos del Niño de la situación de los menores a consecuencia de los juicios de que tenga conocimiento;
-
-*ADICIONADA, P.O. 29 DE MARZO DE 2000*
 
 XII. Todas las demás funciones señaladas en este Código.
 
+*Reformado POG 25-05-1994*
+
+*Reformado POG 29-03-2000*
+
 ###### Artículo 726.
 
-*REFORMADO, P.O. 29 DE MARZO DE 2000*
-
 Cuando los Consejos de Familia tengan conocimiento, de que un cónyuge abandonó a otro y a sus hijos, sin recursos económicos para satisfacer sus necesidades, pondrán este hecho en conocimiento del Ministerio Público para que éste ejercite las acciones correspondientes; asimismo del Consejo Estatal de los Derechos del Niño.
+
+*Artículo reformado POG 29-03-2000*
 
 ###### Artículo 727.
 
 Los Consejos de Familia vigilarán la integración familiar, mediante programas de orientación, dando a conocer a las autoridades competentes la existencia de algún problema.
 
-#### Capítulo CUARTO · DE LA PROTECCION DE LAS PERSONAS CON DISCAPACIDAD, NIÑOS y ADULTOS MAYORES
+#### CAPÍTULO CUARTO · DE LA PROTECCIÓN DE LAS PERSONAS CON DISCAPACIDAD, NIÑOS Y ADULTOS MAYORES
+
+*Reformado POG 03-10-2007*
 
 ###### Artículo 728.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 Las personas con discapacidad, niños y adultos mayores, tienen derecho a la protección integral por cuenta y a cargo de su familia.
+
+*Artículo reformado POG 03-10-2007*
 
 ###### Artículo 729.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
-
 El Estado, deberá dar protección social y asistencia a los niños, enfermos, a las personas con discapacidad y adultos mayores en situación de desamparo.
+
+*Artículo reformado POG 03-10-2007*
 
 ###### Artículo 730.
 
-*REFORMADO, P.O. 25 DE MAYO DE 1994*
-
 Todo niño abandonado por sus padres y/o familiares, por causa de enfermedad o prisión, o como consecuencia de conducta irresponsable, quedará bajo la protección y cuidado del Sistema Estatal para el Desarrollo Integral de la Familia. La misma atención se prestará a los menores huérfanos de padre y madre que carezcan de los otros familiares que, de acuerdo con las disposiciones de este Código, estarán obligados a proporcionarles los medios indispensables para su subsistencia.
 
-###### Artículo 731.
+*Artículo reformado POG 25-05-1994*
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
+###### Artículo 731.
 
 Para cumplir con sus objetivos en materia de atención a los niños, a las personas con discapacidad y adultos mayores, el Sistema Estatal para el Desarrollo Integral de la Familia tendrá las siguientes funciones:
 
@@ -5016,19 +5166,25 @@ III. Procurar, con medios propios o en coordinación con otras instituciones pri
 
 IV. Informar al Consejo Estatal de los Derechos del Niño sobre la situación de los niños, bajo su custodia y posterior a la misma.
 
-###### Artículo 732.
+*Reformado POG 25-05-1994*
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
+*Reformado POG 29-03-2000*
+
+*Reformado POG 03-10-2007*
+
+###### Artículo 732.
 
 La protección de los adultos mayores y personas con discapacidad, desamparados, se llevará a cabo por el Sistema Estatal para el Desarrollo Integral de la Familia con asesoría de la Comisión Estatal para la Integración Social de las Personas con Discapacidad.
 
-###### Artículo 733.
+*Artículo reformado POG 03-10-2007*
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2007*
+###### Artículo 733.
 
 El Sistema Estatal para el Desarrollo Integral de la Familia y la Comisión Estatal para la Integración Social de las Personas con Discapacidad, para cumplir con los fines de este Código, podrán crear instituciones, en donde los adultos mayores y personas con discapacidad vivan, cuando carezcan de familia que les brinde protección o no posean los medios necesarios para hacerlo, gestionarles atención médica; y procurarán la construcción de Centros de Rehabilitación necesarios para lograr el restablecimiento de los mismos.
 
-#### Capítulo QUINTO · DE LA PLANIFICACION Y CONTROL DE LA NATALIDAD
+*Artículo reformado POG 03-10-2007*
+
+#### CAPÍTULO QUINTO · DE LA PLANIFICACION Y CONTROL DE LA NATALIDAD
 
 ###### Artículo 734.
 
@@ -5036,9 +5192,9 @@ Para los efectos de la interpretación y aplicación de este Código, se autoriz
 
 ###### Artículo 735.
 
-*REFORMADO, P.O. 25 DE MAYO DE 1994*
-
 Por disposición de la ley, una de las formas de ejercer la paternidad responsable es la conducta consciente de los padres, conociendo su situación social, económica y cultural, para determinar el número y espaciamiento de los hijos que quisieren tener.
+
+*Artículo reformado POG 25-05-1994*
 
 ###### Artículo 736.
 
@@ -5074,494 +5230,310 @@ La Planificación Familiar y Control de la Natalidad, tendrán un sentido educat
 
 ## TRANSITORIOS
 
-**Transitorio PRIMERO.**
+PRIMERO. - Las disposiciones de esta ley, no son renunciables, ni pueden modificarse por convenio.
 
-Las disposiciones de esta ley, no son renunciables, ni pueden modificarse por convenio.
+SEGUNDO. - Las disposiciones de este Código serán aplicables en todas las cuestiones familiares anteriores a su vigencia en los términos del primer párrafo del artículo catorce Constitucional.
 
-**Transitorio SEGUNDO.**
+TERCERO.- Quedan derogadas todas las disposiciones contenidas en la Ley del Registro Civil para el Estado de Zacatecas, promulgada en Decreto número ciento noventa y cinco y publicada en el Suplemento al número cinco del Periódico Oficial, Organo del Gobierno del Estado de fecha dieciséis de Enero de mil novecientos ochenta y dos; asimismo, los Títulos Quinto, Sexto, Séptimo, Octavo, Noveno, Décimo, Décimo Primero y Décimo Segundo del Libro Segundo, artículos del doscientos veintinueve al ochocientos treinta y tres del Código Civil vigente en el Estado, publicado como Suplemento al Periódico Oficial del Estado, de fecha dos de Marzo de mil novecientos sesenta y seis, y todas las leyes que se opongan a lo dispuesto en este Código.
 
-Las disposiciones de este Código serán aplicables en todas las cuestiones familiares anteriores a su vigencia en los términos del primer párrafo del artículo catorce Constitucional.
+CUARTO. - Esta legislación entrará en vigor en todo el Estado, sesenta días después de la fecha de su publicación.
 
-**Transitorio TERCERO.**
+QUINTO. - La capacidad jurídica de las personas se rige por lo dispuesto en este Código, aun cuando modifique o quite la que antes gozaba; pero los actos consumados por personas capaces quedan firmes, aun cuando se vuelvan incapaces conforme a la presente ley.
 
-Quedan derogadas todas las disposiciones contenidas en la Ley del Registro Civil para el Estado de Zacatecas, promulgada en Decreto número ciento noventa y cinco y publicada en el Suplemento al número cinco del Periódico Oficial, Organo del Gobierno del Estado de fecha dieciséis de Enero de mil novecientos ochenta y dos; asimismo, los Títulos Quinto, Sexto, Séptimo, Octavo, Noveno, Décimo, Décimo Primero y Décimo Segundo del Libro Segundo, artículos del doscientos veintinueve al ochocientos treinta y tres del Código Civil vigente en el Estado, publicado como Suplemento al Periódico Oficial del Estado, de fecha dos de Marzo de mil novecientos sesenta y seis, y todas las leyes que se opongan a lo dispuesto en este Código.
+SEXTO. - Los tutores ya nombrados, garantizarán su manejo de acuerdo con las disposiciones de esta ley, dentro del plazo de seis meses contados desde que entre en vigor, so pena de que sean removidos de su cargo si no lo hicieren.
 
-**Transitorio CUARTO.**
+SÉPTIMO. - Las disposiciones de este Código se aplicarán a los plazos que estuvieren corriendo para prescribir, hacer declaraciones de ausencia, presunción de muerte, o para cualquier otro acto jurídico, pero el tiempo transcurrido se computará aumentándolo o disminuyéndolo en la misma proporción que se haya aumentado o disminuido el nuevo término por la presente legislación.
 
-Esta legislación entrará en vigor en todo el Estado, sesenta días después de la fecha de su publicación.
-
-**Transitorio QUINTO.**
-
-La capacidad jurídica de las personas se rige por lo dispuesto en este Código, aun cuando modifique o quite la que antes gozaba; pero los actos consumados por personas capaces quedan firmes, aun cuando se vuelvan incapaces conforme a la presente ley.
-
-**Transitorio SEXTO.**
-
-Los tutores ya nombrados, garantizarán su manejo de acuerdo con las disposiciones de esta ley, dentro del plazo de seis meses contados desde que entre en vigor, so pena de que sean removidos de su cargo si no lo hicieren.
-
-**Transitorio SEPTIMO.**
-
-Las disposiciones de este Código se aplicarán a los plazos que estuvieren corriendo para prescribir, hacer declaraciones de ausencia, presunción de muerte, o para cualquier otro acto jurídico, pero el tiempo transcurrido se computará aumentándolo o disminuyéndolo en la misma proporción que se haya aumentado o disminuido el nuevo término por la presente legislación.
-
-**Transitorio OCTAVO.**
-
-La dote ya constituida será regida por las disposiciones de la ley bajo la que se constituyó y por las estipulaciones del contrato relativo.
+OCTAVO. - La dote ya constituida será regida por las disposiciones de la ley bajo la que se constituyó y por las estipulaciones del contrato relativo.
 
 Comuníquese al Ejecutivo del Estado para su promulgación y publicación.
 
-D A D O en la Sala de Comisiones de la H. Quincuagésima Primera Legislatura del Estado, a los veinticuatro días del mes de abril de mil novecientos ochenta y seis.- Diputado Presidente.- Profr. Leobardo Martínez Gallegos.- Rúbrica.- Diputado Secretario.- Martha Veyna de García.- Rúbrica.- Diputado Secretario.- Felipe de Jesús Ortiz H.- Rúbrica.
+D A D O en la Sala de Comisiones de la H. Quincuagésima Primera Legislatura del Estado, a los veinticuatro días del mes de abril de mil novecientos ochenta y seis.- Diputado Presidente.- Profr. Leobardo Martínez Gallegos.- Rúbrica.- Diputado Secretario.- Martha Veyna de García.- Rúbrica.- Diputado Secretario .- Felipe de Jesús Ortiz H.- Rúbrica.
 
 Y para que llegue a conocimiento de todos y se le dé el debido cumplimiento, mando se imprima, publique y circule.
 
 Dado en el Despacho del Poder Ejecutivo del Estado a los cinco días del mes de Mayo de mil novecientos ochenta y seis.- El Gobernador Constitucional del Estado.- José Guadalupe Cervantes Corona.- Rúbrica.- El Secretario de Gobierno.- Roberto Almanza Félix.- Rúbrica.
 
-N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.
+**ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.**
 
-P.O. 15 DE JULIO DE 1992.
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (10 DE MAYO DE 1986) PUBLICACIÓN ORIGINAL.
 
-**Artículo PRIMERO.**
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (15 DE JULIO DE 1992).
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Organo del Gobierno del Estado.
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-**Artículo SEGUNDO.**
+ARTÍCULO SEGUNDO. Las declaraciones de incapacidad o de nombramiento de tutor que actualmente se encuentren en trámite antes los tribunales competentes, en sus resoluciones que se dicten respecto a los motivos que les dieron origen, deberán apegarse al texto de los artículos reformados, debiendo declarar en sus puntos resolutivos el tipo de incapacidad que padezca la persona.
 
-Las declaraciones de incapacidad o de nombramiento de tutor que actualmente se encuentren en trámite antes los tribunales competentes, en sus resoluciones que se dicten respecto a los motivos que les dieron origen, deberán apegarse al texto de los artículos reformados, debiendo declarar en sus puntos resolutivos el tipo de incapacidad que padezca la persona.
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (25 DE MAYO DE 1994).
 
-P.O. 25 DE MAYO DE 1994.
+ÚNICO.- Las presentes reformas entrarán en vigor a partir de sesenta días naturales contados desde el día de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Zacatecas.
 
-**Transitorio UNICO.**
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (14 DE SEPTIEMBRE DE 1996).
 
-Las presentes reformas entrarán en vigor a partir de sesenta días naturales contados desde el día de su publicación en el Periódico Oficial, Organo del Gobierno del Estado de Zacatecas.
+PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano de Gobierno del Estado.
 
-P.O. 14 DE SEPTIEMBRE DE 1996.
+SEGUNDO.- Los juicios de competencia local o concurrente que se hayan iniciado con anterioridad a la fecha de inicio de vigencia del presente Decreto se regirán por las normas vigentes a la fecha de su inicio.
 
-**Transitorio PRIMERO.**
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (5 DE JULIO DE 1997).
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Organo de Gobierno del Estado.
+PRIMERO.- El presente Decreto entrará en vigor el día 1º de enero de 1998.
 
-**Transitorio SEGUNDO.**
+SEGUNDO.- Los menores de dieciocho años que se encuentren a disposición de autoridades del fuero común en prisión preventiva, sentenciados o cumpliendo una sanción privativa de libertad, serán trasladados a los lugares idóneos y puestos a disposición del Consejo Tutelar de Menores, sin demora, el mismo día en que entre en vigor el presente Decreto.
 
-Los juicios de competencia local o concurrente que se hayan iniciado con anterioridad a la fecha de inicio de vigencia del presente Decreto se regirán por las normas vigentes a la fecha de su inicio.
+TERCERO.- Para dar cumplimiento a lo dispuesto en el anterior artículo transitorio, la Secretaría General de Gobierno girará instrucciones a la Dirección de Prevención y Readaptación Social para que a partir de la publicación de este Decreto, levante y mantenga actualizado el censo de la población interna menor de dieciocho años en los Centros de Rehabilitación Social en la Entidad.
 
-P.O. 5 DE JULIO DE 1997.
+CUARTO. El Centro de la población interna menor de dieciocho años, deberá estar disponible a más tardar el día en que inicie su vigencia este Decreto y la Secretaría General de Gobierno lo hará el conocimiento de los Jueces del fuero común por conducto del Tribunal Superior de Justicia del Estado. Tal comunicado lo hará extensivo a los Tribunales Federales radicados en la Entidad.
 
-**Transitorio PRIMERO.**
+QUINTO.- Las actuaciones practicadas por lo (sic) órganos ministeriales y jurisdiccionales de fuero común, antes del inicio de vigencia de este Decreto, tendrán validez legal por lo que respecta a procesados, sentenciados y reos menores de dieciocho años, únicamente en lo que sean compatibles con el procedimiento que prevé el Código tutelar para Menores del Estado de Zacatecas.
 
-El presente Decreto entrará en vigor el día 1º de enero de 1998.
+SEXTO. El presupuesto de Egresos del Estado para el ejercicio fiscal de 1998, contemplará las previsiones necesarias para atender los requerimientos del Consejo Tutelar para Menores.
 
-**Transitorio SEGUNDO.**
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (29 DE MARZO DE 2000).
 
-Los menores de dieciocho años que se encuentren a disposición de autoridades del fuero común en prisión preventiva, sentenciados o cumpliendo una sanción privativa de libertad, serán trasladados a los lugares idóneos y puestos a disposición del Consejo Tutelar de Menores, sin demora, el mismo día en que entre en vigor el presente Decreto.
+UNICO.- El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-**Transitorio TERCERO.**
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (19 DE FEBRERO DE 2003).
 
-Para dar cumplimiento a lo dispuesto en el anterior artículo transitorio, la Secretaría General de Gobierno girará instrucciones a la Dirección de Prevención y Readaptación Social para que a partir de la publicación de este Decreto, levante y mantenga actualizado el censo de la población interna menor de dieciocho años en los Centros de Rehabilitación Social en la Entidad.
+ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-**Transitorio CUARTO.**
+ARTÍCULO SEGUNDO.- Se derogan las disposiciones que se opongan al presente decreto.
 
-El Centro de la población interna menor de dieciocho años, deberá estar disponible a más tardar el día en que inicie su vigencia este Decreto y la Secretaría General de Gobierno lo hará el conocimiento de los Jueces del fuero común por conducto del Tribunal Superior de Justicia del Estado. Tal comunicado lo hará extensivo a los Tribunales Federales radicados en la Entidad.
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (24 DE ABRIL DE 2004).
 
-**Transitorio QUINTO.**
+ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-Las actuaciones practicadas por lo (sic) órganos ministeriales y jurisdiccionales de fuero común, antes del inicio de vigencia de este Decreto, tendrán validez legal por lo que respecta a procesados, sentenciados y reos menores de dieciocho años, únicamente en lo que sean compatibles con el procedimiento que prevé el Código tutelar para Menores del Estado de Zacatecas.
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (1 DE FEBRERO DE 2006).
 
-**Transitorio SEXTO.**
+PRIMERO.- El Presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-El presupuesto de Egresos del Estado para el ejercicio fiscal de 1998, contemplará las previsiones necesarias para atender los requerimientos del Consejo Tutelar para Menores.
+SEGUNDO.- Se derogan todas las disposiciones que contravengan lo dispuesto en el presente Decreto.
 
-P.O. 29 DE MARZO DE 2000.
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (11 DE NOVIEMBRE DE 2006).
 
-**Transitorio UNICO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial, Organo del Gobierno del Estado.
+ARTÍCULO SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-P.O. 19 DE FEBRERO DE 2003.
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (3 DE OCTUBRE DE 2007).
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Organo del Gobierno del Estado.
+ARTÍCULO SEGUNDO.- Se derogan las disposiciones que contravengan este decreto.
 
-**Artículo SEGUNDO.**
+ARTÍCULO TERCERO.- La titular del Ejecutivo dentro de los noventa días siguientes a la entrada en vigor de este instrumento legislativo, deberá publicar en el Periódico Oficial, Órgano del Gobierno del Estado, las reformas al Reglamento del Registro Civil.
 
-Se derogan las disposiciones que se opongan al presente decreto.
+ARTÍCULO CUARTO.- Los juicios iniciados con anterioridad a la vigencia del presente decreto, deberán concluirse de conformidad con las disposiciones vigentes al momento de su interposición.
 
-P.O. 24 DE ABRIL DE 2004.
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (30 DE AGOSTO DE 2008).
 
-**Transitorio UNICO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Organo del Gobierno del Estado.
+ARTÍCULO SEGUNDO.- Se derogan todas aquellas disposiciones que contravengan este Decreto.
 
-P.O. 1 DE FEBRERO DE 2006.
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (19 DE DICIEMBRE DE 2009).
 
-**Transitorio PRIMERO.**
+Artículo primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-El Presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
+Artículo segundo.- Se derogan las disposiciones que contravengan este Decreto.
 
-**Transitorio SEGUNDO.**
+Artículo tercero.- Dentro de los noventa días naturales siguientes a la entrada en vigencia de este decreto, deberá reformarse la Ley del Notariado para el Estado de Zacatecas.
 
-Se derogan todas las disposiciones que contravengan lo dispuesto en el presente Decreto.
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (16 DE MARZO DE 2013).
 
-P.O. 11 DE NOVIEMBRE DE 2006.
+PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-**Artículo PRIMERO.**
+SEGUNDO.- Los procedimientos de presunción de muerte que iniciaron su trámite antes de la entrada en vigor de la presente reforma se regirán por lo dispuesto en el presente Decreto.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
+TERCERO.- Se derogan todas las disposiciones que contravengan el presente Decreto.
 
-**Artículo SEGUNDO.**
-
-Se derogan todas las disposiciones que se opongan al presente Decreto.
-
-P.O. 3 DE OCTUBRE DE 2007.
-
-**Artículo primero.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
-
-**Artículo segundo.**
-
-Se derogan las disposiciones que contravengan este decreto.
-
-**Artículo tercero.**
-
-La titular del Ejecutivo dentro de los noventa días siguientes a la entrada en vigor de este instrumento legislativo, deberá publicar en el Periódico Oficial, Órgano del Gobierno del Estado, las reformas al Reglamento del Registro Civil.
-
-**Artículo cuarto.**
-
-Los juicios iniciados con anterioridad a la vigencia del presente decreto, deberán concluirse de conformidad con las disposiciones vigentes al momento de su interposición.
-
-P.O. 30 DE AGOSTO DE 2008.
-
-**Artículo primero.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
-
-**Artículo segundo.**
-
-Se derogan todas aquellas disposiciones que contravengan este Decreto.
-
-P.O. 19 DE DICIEMBRE DE 2009.
-
-LA MODIFICACIÓN CON ANTELACIÓN CITADA, NO SEÑALA DISPOSICIONES TRANSITORIAS EN RELACIÓN CON LA PUESTA EN VIGENCIA DE LOS TEXTOS MODIFICADOS; EN CONSECUENCIA, SERÁN APLICABLES SUPLETORIAMENTE LAS REGLAS GENERALES DE INTERPRETACIÓN DE LAS NORMAS PREVISTAS EN EL ARTÍCULO 4o. DEL CÓDIGO CIVIL VIGENTE PARA EL ESTADO DE ZACATECAS.
-
-P.O. 16 DE MARZO DE 2013.
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
-
-**Transitorio SEGUNDO.**
-
-Los procedimientos de presunción de muerte que iniciaron su trámite antes de la entrada en vigor de la presente reforma se regirán por lo dispuesto en el presente Decreto.
-
-**Transitorio TERCERO.**
-
-Se derogan todas las disposiciones que contravengan el presente Decreto.
-
-P.O. 13 DE DICIEMBRE DE 2014.
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (13 DE DICIEMBRE DE 2014).
 
 DECRETO No. 217 POR EL QUE SE REFORMA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 36 DEL CÓDIGO FAMILIAR DEL ESTADO DE ZACATECAS.
 
-**Transitorio ÚNICO.**
+ÚNICO.- El presente Decreto entrará en vigor al siguiente día de su publicación en el Periódico Oficial, órgano del Gobierno del Estado.
 
-El presente Decreto entrará en vigor al siguiente día de su publicación en el Periódico Oficial, órgano del Gobierno del Estado.
-
-P.O. 13 DE DICIEMBRE DE 2014.
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (13 DE DICIEMBRE DE 2014).
 
 DECRETO No. 218 POR EL QUE SE ADICIONA EL PÁRRAFO SEGUNDO AL ARTÍCULO 23 DEL CÓDIGO FAMILIAR DEL ESTADO DE ZACATECAS.
 
-**Transitorio Primero.**
+Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
+Segundo.- Se derogan todas las disposiciones que contravengan al presente Decreto.
 
-**Transitorio Segundo.**
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (7 DE FEBRERO DE 2015).
 
-Se derogan todas las disposiciones que contravengan al presente Decreto.
+Único.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-P.O. 7 DE FEBRERO DE 2015.
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (17 DE AGOSTO DE 2016).
 
-**Transitorio Único.**
+Artículo primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
+Artículo segundo.- Se derogan todas las disposiciones que se opongan a este Decreto.
 
-P.O. 17 DE AGOSTO DE 2016.
+Artículo tercero.- Los Ayuntamientos de los cincuenta y ocho municipios del Estado, contarán con un plazo de 180 días naturales contados a partir del día siguiente (sic) la entrada en vigor del presente Decreto, para llevar a cabo las acciones necesarias e implementar la realización de los cursos prematrimoniales materia del presente instrumento legislativo.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 597.- SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO FAMILIAR DEL ESTADO DE ZACATECAS”.]*
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (29 DE MARZO DE 2017).
 
-**Artículo primero.**
+PRIMERO. El presente decreto entrará en vigor a los quince días de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
+SEGUNDO. El Poder Ejecutivo dentro del término de noventa días naturales contados a partir del día siguiente al de la publicación del Presente Decreto, deberá armonizar con las disposiciones de éste, los reglamentos correspondientes.
 
-**Artículo segundo.**
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (29 DE MARZO DE 2017).
 
-Se derogan todas las disposiciones que se opongan a este Decreto.
+PRIMERO. - El presente decreto entrará en vigor a los quince días de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-**Artículo tercero.**
+SEGUNDO. - Se derogan todas aquellas disposiciones que contravengan las disposiciones del presente Decreto.
 
-Los Ayuntamientos de los cincuenta y ocho municipios del Estado, contarán con un plazo de 180 días naturales contados a partir del día siguiente (sic) la entrada en vigor del presente Decreto, para llevar a cabo las acciones necesarias e implementar la realización de los cursos prematrimoniales materia del presente instrumento legislativo.
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (13 DE SEPTIEMBRE DE 2017).
 
-P.O. 29 DE MARZO DE 2017.
+Artículo primero. El presente Decreto entrará en vigor ciento ochenta días después de su publicación en el Periódico Oficial, Órgano de Gobierno del Estado.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 656.- SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO FAMILIAR, CÓDIGO CIVIL Y CÓDIGO DE PROCEDIMIENTOS CIVILES, TODOS DEL ESTADO DE ZACATECAS”.]*
+Artículo segundo. Dentro de los noventa días siguientes a la publicación del presente Decreto, se harán las modificaciones que correspondan al Código de Procedimientos Civiles vigente en el Estado y a los demás ordenamientos legales que sean necesarios para la plena vigencia de este instrumento legal.
 
-**Transitorio PRIMERO.**
+Artículo tercero. Se derogan las disposiciones que contravengan el presente Decreto.
 
-El presente decreto entrará en vigor a los quince días de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (10 DE FEBRERO DE 2018).
 
-**Transitorio SEGUNDO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al siguiente día de su publicación en el Periódico Oficial, Órgano de Gobierno del Estado.
 
-El Poder Ejecutivo dentro del término de noventa días naturales contados a partir del día siguiente al de la publicación del Presente Decreto, deberá armonizar con las disposiciones de éste, los reglamentos correspondientes.
+ARTÍCULO SEGUNDO.- Se derogan las disposiciones que contravengan el presente Decreto.
 
-P.O. 29 DE MARZO DE 2017.
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (23 DE JUNIO DE 2018).
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 657.- SE REFORMAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO FAMILIAR Y EL CÓDIGO DE PROCEDIMIENTOS CIVILES, AMBOS DEL ESTADO DE ZACATECAS”.]*
+“DECRETO NO. 396.- POR EL QUE SE ADICIONA EL ARTÍCULO 149 BIS DEL CÓDIGO FAMILIAR DEL ESTADO DE ZACATECAS”.
 
-**Transitorio PRIMERO.**
+Artículo primero. El presente Decreto entrará en vigor al siguiente día de su publicación en el Periódico Oficial, Órgano de Gobierno del Estado.
 
-El presente decreto entrará en vigor a los quince días de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
+Artículo segundo. Se derogan las disposiciones que contravengan el presente Decreto.
 
-**Transitorio SEGUNDO.**
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (24 DE AGOSTO DE 2019).
 
-Se derogan todas aquellas disposiciones que contravengan las disposiciones del presente Decreto.
+“DECRETO NO. 154.- SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES LEGALES DEL CÓDIGO FAMILIAR DEL ESTADO DE ZACATECAS”
 
-P.O. 13 DE SEPTIEMBRE DE 2017.
+Artículo primero. El presente Decreto entrará en vigor al siguiente día de su publicación en el Periódico Oficial, Órgano de Gobierno del Estado.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO 192 POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO FAMILIAR DEL ESTADO DE ZACATECAS".]*
+Artículo segundo. La Secretaría de Educación instruirá a las autoridades escolares para que en el ciclo escolar 2019-2020, y los subsecuentes, no exijan actas de nacimiento con una temporalidad específica para la realización de los trámites de inscripción.
 
-**Artículo primero.**
+Artículo tercero. Se derogan las disposiciones que contravengan el presente Decreto.
 
-El presente Decreto entrará en vigor ciento ochenta días después de su publicación en el Periódico Oficial, Órgano de Gobierno del Estado.
+Artículo cuarto. Los juicios de divorcio necesario que se encuentren en trámite a la entrada en vigor del presente decreto, seguirán substanciándose hasta su conclusión, de conformidad con las disposiciones en la materia que se derogan.
 
-**Artículo segundo.**
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (11 DE SEPTIEMBRE DE 2021).
 
-Dentro de los noventa días siguientes a la publicación del presente Decreto, se harán las modificaciones que correspondan al Código de Procedimientos Civiles vigente en el Estado y a los demás ordenamientos legales que sean necesarios para la plena vigencia de este instrumento legal.
+“DECRETO NO. 689.- SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO FAMILIAR DEL ESTADO DE ZACATECAS”.
 
-**Artículo tercero.**
+Artículo primero. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial, Órgano de Gobierno del Estado, sin perjuicio de lo previsto en el siguiente artículo.
 
-Se derogan las disposiciones que contravengan el presente Decreto.
+Artículo segundo. Las disposiciones relacionadas con la carta de identidad y con el Registro de Deudores Alimentarios Morosos, iniciarán su vigencia el 1 de enero del año 2022.
 
-P.O. 10 DE FEBRERO DE 2018.
+Artículo tercero. El Ejecutivo del Estado deberá prever en la iniciativa de Presupuesto de Egresos del Estado para el ejercicio fiscal 2022, que remita a la Legislatura, los recursos financieros suficientes para la Dirección del Registro Civil, dependiente de la Coordinación General Jurídica, con la finalidad de garantizar la creación del Registro de Deudores Alimentarios Morosos y la expedición de las cartas de identidad.
 
-[N. DE E. TRANSITORIOS DEL "DECRETO NO. 204 MEDIANTE EL CUAL SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 37 DEL CÓDIGO FAMILIAR DEL ESTADO DE ZACATECAS"
+Artículo cuarto. Se derogan las disposiciones que contravengan el presente Decreto.
 
-**Artículo PRIMERO.**
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (29 DE DICIEMBRE DE 2021).
 
-El presente Decreto entrará en vigor al siguiente día de su publicación en el Periódico Oficial, Órgano de Gobierno del Estado.
+“DECRETO NO. 42.- SE REFORMAN DIVERSOS ARTÍCULOS DEL CÓDIGO FAMILIAR DEL ESTADO DE ZACATECAS”.
 
-**Artículo SEGUNDO.**
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano de Gobierno del Estado.
 
-Se derogan las disposiciones que contravengan el presente Decreto.
+SEGUNDO. Se derogan todas las disposiciones que contravengan el presente Decreto.
 
-P.O. 23 DE JUNIO DE 2018.
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (04 DE MAYO DE 2022).
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 396.- POR EL QUE SE ADICIONA EL ARTÍCULO 149 BIS DEL CÓDIGO FAMILIAR DEL ESTADO DE ZACATECAS”.]*
+“DECRETO NO. 95.- REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA PARA EL ESTADO DE ZACATECAS, DEL CÓDIGO FAMILIAR DEL ESTADO DE ZACATECAS Y DEL CÓDIGO PENAL PARA EL ESTADO DE ZACATECAS”.
 
-**Artículo primero.**
+Artículo primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano de Gobierno del Estado.
 
-El presente Decreto entrará en vigor al siguiente día de su publicación en el Periódico Oficial, Órgano de Gobierno del Estado.
+Artículo segundo. Se derogan las disposiciones que contravengan el presente Decreto.
 
-**Artículo segundo.**
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (04 DE MAYO DE 2022).
 
-Se derogan las disposiciones que contravengan el presente Decreto.
+“DECRETO NO. 96.- SE REFORMAN DIVERSAS DISPOSICIONES DEL CÓDIGO FAMILIAR DEL ESTADO DE ZACATECAS”.
 
-P.O. 24 DE AGOSTO DE 2019.
+Artículo primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano de Gobierno del Estado.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO 154.- SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES LEGALES DEL CÓDIGO FAMILIAR DEL ESTADO DE ZACATECAS”.]*
+Artículo segundo. Se derogan las disposiciones que contravengan el presente Decreto.
 
-**Artículo primero.**
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (18 DE JUNIO DE 2022)
 
-El presente Decreto entrará en vigor al siguiente día de su publicación en el Periódico Oficial, Órgano de Gobierno del Estado.
+“DECRETO NO. 101. - SE ADICIONA UN ARTÍCULO 174 BIS AL CÓDIGO FAMILIAR DEL ESTADO DE ZACATECAS”.
 
-**Artículo segundo.**
+Artículo primero. El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-La Secretaría de Educación instruirá a las autoridades escolares para que en el ciclo escolar 2019-2020, y los subsecuentes, no exijan actas de nacimiento con una temporalidad específica para la realización de los trámites de inscripción.
+Artículo segundo. Se derogan todas aquellas disposiciones que contravengan el presente decreto.
 
-**Artículo tercero.**
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (18 DE JUNIO DE 2022)
 
-Se derogan las disposiciones que contravengan el presente Decreto.
+“DECRETO NO. 102. - SE REFORMA EL ARTÍCULO 243 DEL CÓDIGO FAMILIAR DEL ESTADO DE ZACATECAS”.
 
-**Artículo cuarto.**
+Artículo primero. El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-Los juicios de divorcio necesario que se encuentren en trámite a la entrada en vigor del presente decreto, seguirán substanciándose hasta su conclusión, de conformidad con las disposiciones en la materia que se derogan.
+Artículo segundo. Se derogan todas aquellas disposiciones que contravengan el presente decreto.
 
-P.O. 11 DE SEPTIEMBRE DE 2021.
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (11 DE ENERO DE 2023)
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 689.- SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO FAMILIAR DEL ESTADO DE ZACATECAS”.]*
+“DECRETO No. 142.- SE ADICIONA UN ÚLTIMO PÁRRAFO AL ARTÍCULO 37 AL CÓDIGO FAMILIAR DEL ESTADO DE ZACATECAS”.
 
-**Artículo primero.**
+Artículo primero. El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial, Órgano de Gobierno del Estado, sin perjuicio de lo previsto en el siguiente artículo.
+Artículo segundo. Se derogan todas aquellas disposiciones que contravengan el presente decreto.
 
-**Artículo segundo.**
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (25 DE ENERO DE 2023)
 
-Las disposiciones relacionadas con la carta de identidad y con el Registro de Deudores Alimentarios Morosos, iniciarán su vigencia el 1 de enero del año 2022.
+“DECRETO NO. 268.- REFORMAS Y ADICIONES AL CÓDIGO FAMILIAR DEL ESTADO DE ZACATECAS”.
 
-**Artículo tercero.**
+Artículo primero. El presente Decreto entrará en vigor 60 días posteriores a su publicación en el Periódico Oficial, Órgano de Gobierno del Estado.
 
-El Ejecutivo del Estado deberá prever en la iniciativa de Presupuesto de Egresos del Estado para el ejercicio fiscal 2022, que remita a la Legislatura, los recursos financieros suficientes para la Dirección del Registro Civil, dependiente de la Coordinación General Jurídica, con la finalidad de garantizar la creación del Registro de Deudores Alimentarios Morosos y la expedición de las cartas de identidad.
+Artículo segundo. El Ejecutivo del Estado tendrá un plazo de 60 días, contado a partir de la entrada en vigor del presente Decreto, para adecuar sus reglamentos en la materia.
 
-**Artículo cuarto.**
+Artículo tercero. Se derogan las disposiciones que contravengan el presente Decreto.
 
-Se derogan las disposiciones que contravengan el presente Decreto.
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (08 DE JULIO DE 2023).
 
-P.O. 29 DE DICIEMBRE DE 2021.
+“DECRETO NO. 297.- MEDIANTE EL CUAL SE REFORMA EL CÓDIGO FAMILIAR DEL ESTADO DE ZACATECAS, ASÍ COMO EL CÓDIGO CIVIL DEL ESTADO DE ZACATECAS”.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 42.- SE REFORMAN DIVERSOS ARTÍCULOS DEL CÓDIGO FAMILIAR DEL ESTADO DE ZACATECAS”.]*
+PRIMERO. - El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno de Zacatecas.
 
-**Transitorio PRIMERO.**
+SEGUNDO. - Se derogan todas las disposiciones que contravengan el presente decreto.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano de Gobierno del Estado.
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (30 DE SEPTIEMBRE DE 2023).
 
-**Transitorio SEGUNDO.**
+“DECRETO No. 325.- Mediante el cual se reforman y adicionan diversas disposiciones de la Ley de los Derechos de Niñas, Niños y Adolescentes y el Código Familiar, del Estado de Zacatecas”.
 
-Se derogan todas las disposiciones que contravengan el presente Decreto.
+Artículo primero. El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-P.O. 4 DE MAYO DE 2022.
+Artículo segundo. Se derogan todas aquellas disposiciones que contravengan el presente decreto.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 95.- REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA PARA EL ESTADO DE ZACATECAS, DEL CÓDIGO FAMILIAR DEL ESTADO DE ZACATECAS Y DEL CÓDIGO PENAL PARA EL ESTADO DE ZACATECAS”.]*
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (28 DE FEBRERO DE 2024).
 
-**Artículo primero.**
+“DECRETO No. 449.- Se reforma la fracción I del artículo 224 del Código Familiar del Estado de Zacatecas”.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano de Gobierno del Estado.
+Artículo primero. El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-**Artículo segundo.**
+Artículo segundo. Se derogan todas aquellas disposiciones que contravengan el presente decreto.
 
-Se derogan las disposiciones que contravengan el presente Decreto.
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (04 DE FEBERO DE 2026).
 
-P.O. 4 DE MAYO DE 2022.
+DECRETO No. 225.- Se Reforma el Código Familiar del Estado de Zacatecas, en materia de Registro de Deudores Alimentarios.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO No. 96.- SE REFORMAN DIVERSAS DISPOSICIONES DEL CÓDIGO FAMILIAR DEL ESTADO DE ZACATECAS".]*
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el primero de enero del año dos mil veintiséis, previa su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-**Artículo primero.**
+ARTÍCULO SEGUNDO. Se derogan todas aquellas disposiciones que contravengan el presente decreto.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano de Gobierno del Estado.
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (18 DE JULIO DE 2026).
 
-**Artículo segundo.**
+DECRETO No. 348.- Se Reforma y Deroga diversos Artículos del Código Familiar y el Código Civil, ambos del Estado de Zacatecas, en Materia de Adopción.
 
-Se derogan las disposiciones que contravengan el presente Decreto.
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-P.O. 18 DE JUNIO DE 2022.
+ARTÍCULO SEGUNDO. Se derogan todas aquellas disposiciones que contravengan el presente decreto.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NO. 101.- SE ADICIONA UN ARTÍCULO 174 BIS AL CÓDIGO FAMILIAR DEL ESTADO DE ZACATECAS".]*
+ARTÍCULO TERCERO. Los procesos administrativos y judiciales de adopción que se encuentren en trámite a la fecha de entrada en vigor del presente Decreto, se seguirán conforme a la normatividad aplicable al momento de su inicio, pero se podrá aplicar lo dispuesto en este Decreto en todo aquello que beneficie al interés superior de la niñez.
 
-**Artículo primero.**
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (22 DE AGOSTO DE 2026).
 
-El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
+DECRETO No. 334.- Se Reforman el Código Familiar, el Código Penal y la Ley Orgánica de la Fiscalía General de Justicia del Estado de Zacatecas, en materia de Derechos de las Mujeres, Prevención y Combate a la Violencia.
 
-**Artículo segundo.**
+Artículo primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano de Gobierno del Estado.
 
-Se derogan todas aquellas disposiciones que contravengan el presente decreto.
-
-P.O. 18 DE JUNIO DE 2022.
-
-*[N. DE E. TRANSITORIOS DEL "DECRETO No. 102.- SE REFORMA EL ARTÍCULO 243 DEL CÓDIGO FAMILIAR DEL ESTADO DE ZACATECAS".]*
-
-**Artículo primero.**
-
-El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
-
-**Artículo segundo.**
-
-Se derogan todas aquellas disposiciones que contravengan el presente decreto
-
-P.O. 11 DE ENERO DE 2023.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 142.- SE ADICIONA UN ÚLTIMO PÁRRAFO AL ARTÍCULO 37 AL CÓDIGO FAMILIAR DEL ESTADO DE ZACATECAS”.]*
-
-**Artículo primero.**
-
-El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
-
-**Artículo segundo.**
-
-Se derogan todas aquellas disposiciones que contravengan el presente decreto.
-
-P.O. 25 DE ENERO DE 2023.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO No. 268.- REFORMAS Y ADICIONES AL CÓDIGO FAMILIAR DEL ESTADO DE ZACATECAS”.]*
-
-**Artículo primero.**
-
-El presente Decreto entrará en vigor 60 días posteriores a su publicación en el Periódico Oficial, Órgano de Gobierno del Estado.
-
-**Artículo segundo.**
-
-El Ejecutivo del Estado tendrá un plazo de 60 días, contado a partir de la entrada en vigor del presente Decreto, para adecuar sus reglamentos en la materia.
-
-**Artículo tercero.**
-
-Se derogan las disposiciones que contravengan el presente Decreto.
-
-P.O. 8 DE JULIO DE 2023.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 297.- MEDIANTE EL CUAL SE REFORMA EL CÓDIGO FAMILIAR DEL ESTADO DE ZACATECAS, ASÍ COMO EL CÓDIGO CIVIL DEL ESTADO DE ZACATECAS”.]*
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno de Zacatecas.
-
-**Transitorio SEGUNDO.**
-
-Se derogan todas las disposiciones que contravengan el presente decreto.
-
-P.O. 30 DE SEPTIEMBRE DE 2023.
-
-*[N. DE E. TRANSITORIOS DEL "DECRETO NO. 325.- MEDIANTE EL CUAL SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES Y EL CÓDIGO FAMILIAR, DEL ESTADO DE ZACATECAS".]*
-
-**Artículo primero.**
-
-El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
-
-**Artículo segundo.**
-
-Se derogan todas aquellas disposiciones que contravengan el presente decreto.
-
-P.O. 28 DE FEBRERO DE 2024.
-
-*[N. DE E. TRANSITORIOS DEL "DECRETO NO. 449.- SE REFORMA LA FRACCIÓN I DEL ARTÍCULO 224 DEL CÓDIGO FAMILIAR DEL ESTADO DE ZACATECAS".]*
-
-**Artículo primero.**
-
-El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
-
-**Artículo segundo.**
-
-Se derogan todas aquellas disposiciones que contravengan el presente decreto.
-
-P.O. 4 DE FEBRERO DE 2026.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 225.- SE REFORMA EL CÓDIGO FAMILIAR DEL ESTADO DE ZACATECAS, EN MATERIA DE REGISTRO DE DEUDORES ALIMENTARIOS”.]*
-
-**Artículo PRIMERO.**
-
-El presente Decreto entrará en vigor el primero de enero del año dos mil veintiséis, previa su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas aquellas disposiciones que contravengan el presente decreto.
-
-P.O. 18 DE JULIO DE 2026.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 348.- SE REFORMA Y DEROGA DIVERSOS ARTÍCULOS DEL CÓDIGO FAMILIAR Y EL CÓDIGO CIVIL, AMBOS DEL ESTADO DE ZACATECAS, EN MATERIA DE ADOPCIÓN”.]*
-
-**Artículo PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas aquellas disposiciones que contravengan el presente decreto.
-
-**Artículo TERCERO.**
-
-Los procesos administrativos y judiciales de adopción que se encuentren en trámite a la fecha de entrada en vigor del presente Decreto, se seguirán conforme a la normatividad aplicable al momento de su inicio, pero se podrá aplicar lo dispuesto en este Decreto en todo aquello que beneficie al interés superior de la niñez.
-
-P.O. 22 DE AGOSTO DE 2026.
-
-*[N. DE E. TRANSITORIOS DEL "DECRETO NO. 334.- SE REFORMAN EL CÓDIGO FAMILIAR, EL CÓDIGO PENAL Y LA LEY ORGÁNICA DE LA FISCALÍA GENERAL DE JUSTICIA DEL ESTADO DE ZACATECAS, EN MATERIA DE DERECHOS DE LAS MUJERES, PREVENCIÓN Y COMBATE A LA VIOLENCIA".]*
-
-**Artículo primero.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano de Gobierno del Estado.
-
-**Artículo segundo.**
-
-Se derogan las disposiciones que se opongan al presente Decreto.
+Artículo segundo. Se derogan las disposiciones que se opongan al presente Decreto.

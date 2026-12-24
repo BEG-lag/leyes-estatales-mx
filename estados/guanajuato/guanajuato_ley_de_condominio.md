@@ -7,11 +7,11 @@ jurisdiction: Guanajuato
 published: '2012-09-11'
 last_reform: '2022-11-30'
 articles: 83
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=89380&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-10'
+source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3427/LPCIEG_REF_30Nov2022.doc
+publisher: H. Congreso del Estado de Guanajuato
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley de Propiedad en Condominio de Inmuebles para el Estado de Guanajuato
@@ -70,7 +70,9 @@ Aplicación de las disposiciones del condominio al conjunto condominal
 
 Las disposiciones de esta Ley relativas al condominio serán aplicables, en lo conducente, al conjunto condominal, con las disposiciones específicas que este mismo ordenamiento prevé para este último.
 
-#### Capítulo II · Constitución, modalidades, modificación y extinción del régimen de propiedad en condominio
+#### Capítulo II · Constitución, modalidades, modificación y extinción del
+
+régimen de propiedad en condominio
 
 ###### Artículo 4.
 
@@ -134,9 +136,9 @@ e) Agropecuario. Son aquéllos que se destinarán a las actividades agropecuaria
 
 f) Mixtos de usos compatibles. Son aquéllos en donde la unidad de propiedad privativa, se destina a dos o más usos de los señalados en los incisos anteriores.
 
-###### Artículo 7.
-
 Contenido de la escritura constitutiva del régimen.
+
+###### Artículo 7.
 
 La escritura pública constitutiva del régimen de propiedad en condominio incluirá:
 
@@ -402,7 +404,7 @@ Las asambleas generales se regirán por las siguientes disposiciones:
 
 I. Serán celebradas en las instalaciones del condominio. Cuando esto no sea posible, en un lugar apropiado para ese efecto perteneciente al mismo municipio en donde esté ubicado el condominio, seleccionado por el administrador con opinión del Comité de Vigilancia;
 
-*ADICIONADO, P.O. 23 DE NOVIEMBRE DE 2021*
+*PARRAFO ADICIONADO, P.O. 23 DE NOVIEMBRE DE 2021*
 
 Podrán realizarse a distancia mediante el uso de herramientas tecnológicas, ante una emergencia declarada por la autoridad respectiva que impida o haga inconveniente la presencia de los condóminos en el recinto destinado para tal efecto, atendiendo a las formalidades que establece la presente ley y los reglamentos correspondientes;
 
@@ -424,7 +426,7 @@ Cuando un solo condómino represente más del cincuenta por ciento del valor tot
 
 IX. Las resoluciones de la Asamblea General se aprobarán por mayoría simple, excepto en los casos en que esta Ley, la escritura constitutiva del régimen o el reglamento interno establezcan una mayoría especial;
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 23 DE NOVIEMBRE DE 2021*
+*PARRAFO REFORMADO, P.O. 23 DE NOVIEMBRE DE 2021*
 
 X. El secretario de la Asamblea General levantará el acta de la sesión, en la que se asentará el lugar, fecha, hora de inicio y de terminación, la indicación de modalidad a distancia en su caso, el orden del día, su desarrollo, los acuerdos aprobados con el señalamiento de la votación recaída a cada asunto del orden del día y las firmas del presidente y del secretario, de los miembros del Comité de Vigilancia que asistieron y de los condóminos que así lo soliciten. El acta se integrará al libro de actas de la Asamblea General.
 
@@ -530,7 +532,7 @@ a) Quién convoca;
 
 b) Tipo de Asamblea de que se trate;
 
-*REFORMADO, P.O. 23 DE NOVIEMBRE DE 2021*
+*INCISO REFORMADO, P.O. 23 DE NOVIEMBRE DE 2021*
 
 c) Hora, fecha, lugar de la celebración o indicar que se realizará bajo la modalidad a distancia estableciendo la plataforma y link respectivo;
 
@@ -900,9 +902,11 @@ XIX. Las bases para la elaboración del programa interno de protección civil, a
 
 XX. La obligación de condóminos, poseedores, administradores o miembros del Comité de Vigilancia, de acudir al Centro Estatal de Justicia Alternativa para resolver sus conflictos, antes de promoverlos en los tribunales. En caso de que se acuda a los tribunales, sin respetar este compromiso, procederá la excepción procesal de compromiso de mediación y conciliación, salvo lo establecido por el último párrafo del artículo 19 de esta Ley; y
 
-*ADICIONADA, P.O. 30 DE NOVIEMBRE DE 2022*
+*FRACCIÓN ADICIONADA, P.O. 30 NOVIEMBRE 2022*
 
 XXI. Los criterios de ajuste de los montos de las cuotas, en su caso, por la realización de actividades personales, comerciales, de las referidas en la Ley de Hospedaje a través de Plataformas Digitales del Estado de Guanajuato, o de cualquier otra índole, que signifiquen un mayor uso o aprovechamiento de áreas y bienes de uso común por condóminos o poseedores;
+
+*FRACCIÓN RECORRIDA EN SU ORDEN, P.O. 30 NOVIEMBRE 2022*
 
 XXII. Las materias que le reservan esta Ley y la escritura constitutiva del régimen.
 
@@ -1172,7 +1176,7 @@ En los casos en que el ejercicio de los derechos o el cumplimiento de las obliga
 
 Cuando la mediación y conciliación en sede judicial no produzca la celebración de un convenio que resuelva el conflicto y éste siga exteriorizándose en conductas que afecten la armonía condominal, el administrador o el Comité de Vigilancia, a solicitud de alguno de los que se encuentren inmersos en el conflicto, convocará a Asamblea General Extraordinaria, en cuyo orden del día se indique que uno de sus propósitos será el dar solución al conflicto. Para ese efecto, se precisará la naturaleza de éste y las personas entre quienes ha surgido el conflicto.
 
-*REFORMADO, P.O. 23 DE NOVIEMBRE DE 2021*
+*PARRAFO REFORMADO, P.O. 23 DE NOVIEMBRE DE 2021*
 
 El convocante de la Asamblea General Extraordinaria, solicitará la presencia de un mediador y conciliador itinerante del Centro Estatal de Justicia Alternativa, haciendo saber al subdirector correspondiente, el motivo de la solicitud, la fecha, hora y lugar en que se celebrará la Asamblea, si se realizará en modalidad a distancia y, en su caso, le hará llegar los documentos pertinentes para que se pueda agendar oportunamente la asistencia del personal del Centro Estatal de Justicia Alternativa.
 
@@ -1206,15 +1210,13 @@ En caso de incumplimiento de las obligaciones contraídas en el convenio a que s
 
 ## TRANSITORIOS
 
-**Artículo Primero.**
+Inicio de vigencia de la Ley
 
-La presente Ley entrará en vigor a los noventa días siguientes a su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Primero. La presente Ley entrará en vigor a los noventa días siguientes a su publicación en el Periódico Oficial del Gobierno del Estado.
 
 Adopción y regularización al nuevo régimen de propiedad en condominio
 
-**Artículo Segundo.**
-
-Los regímenes de propiedad en condominio existentes en el Estado a la fecha de la entrada en vigor de la presente Ley, contarán con un año para constituirse en Asamblea General para elegir administradores, para aprobar en su caso su reglamento interno y para modificar la escritura constitutiva del régimen que conforme a esta Ley están obligados, siempre y cuando no se afecten derechos adquiridos.
+Artículo Segundo. Los regímenes de propiedad en condominio existentes en el Estado a la fecha de la entrada en vigor de la presente Ley, contarán con un año para constituirse en Asamblea General para elegir administradores, para aprobar en su caso su reglamento interno y para modificar la escritura constitutiva del régimen que conforme a esta Ley están obligados, siempre y cuando no se afecten derechos adquiridos.
 
 Los condominios existentes a la fecha de entrada en vigor de la presente Ley, y que no cumplan con los requisitos establecidos en la misma, tendrán un término de un año para que se regularicen.
 
@@ -1222,29 +1224,25 @@ Para el cumplimiento de lo anterior, la Secretaría de Gobierno implementará un
 
 Plazo para modificar o expedir el Reglamento del Registro Público
 
-**Artículo Tercero.**
-
-El Gobernador del Estado contará con un plazo de treinta días contados a partir de la entrada en vigencia de la presente Ley, para realizar las modificaciones al Reglamento del Registro Público de la Propiedad del Estado de Guanajuato o, en su caso, para expedir uno nuevo.
+Artículo Tercero. El Gobernador del Estado contará con un plazo de treinta días contados a partir de la entrada en vigencia de la presente Ley, para realizar las modificaciones al Reglamento del Registro Público de la Propiedad del Estado de Guanajuato o, en su caso, para expedir uno nuevo.
 
 Remisiones a las disposiciones del Condominio y Conjunto Condominal vigentes
 
-**Artículo Cuarto.**
+Artículo Cuarto. Cuando el Código Civil para el Estado de Guanajuato o algún otro ordenamiento legal remita a las disposiciones relativas al Condominio y Conjunto Condominal, contenidas en la Sección Segunda, Capítulo Segundo, Título Cuarto del Libro Segundo del Código Civil para el Estado de Guanajuato, se entenderá que se refiere a la Ley de Propiedad en Condominio de Inmuebles para el Estado de Guanajuato.
 
-Cuando el Código Civil para el Estado de Guanajuato o algún otro ordenamiento legal remita a las disposiciones relativas al Condominio y Conjunto Condominal, contenidas en la Sección Segunda, Capítulo Segundo, Título Cuarto del Libro Segundo del Código Civil para el Estado de Guanajuato, se entenderá que se refiere a la Ley de Propiedad en Condominio de Inmuebles para el Estado de Guanajuato.
-
-TRANSITORIO DEL DECRETO
+**TRANSITORIO DEL DECRETO**
 
 Inicio de vigencia del decreto
 
-**Artículo ÚNICO.**
-
-El presente decreto entrará en vigor a los noventa días siguientes a su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTÍCULO ÚNICO. El presente decreto entrará en vigor a los noventa días siguientes a su publicación en el Periódico Oficial del Gobierno del Estado.
 
 LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO Y DISPONDRÁ QUE SE IMPRIMA, PUBLIQUE, CIRCULE Y SE LE DÉ EL DEBIDO CUMPLIMIENTO.- GUANAJUATO, GTO., 30 DE AGOSTO DE 2012.- ELVIRA PANIAGUA RODRÍGUEZ.- DIPUTADA PRESIDENTA.- JUAN CARLOS ACOSTA RODRÍGUEZ.- DIPUTADO SECRETARIO.- ALICIA MUÑOZ OLIVARES.- DIPUTADA SECRETARIA.- RÚBRICAS.
 
 Por lo tanto, mando se imprima, publique, circule y se le dé el debido cumplimiento.
 
 Dado en la residencia del Poder Ejecutivo, en la ciudad de Guanajuato, Gto., el 3 de septiembre de 2012.
+
+EL GOBERNADOR DEL ESTADO
 
 HÉCTOR GERMÁN RENÉ LÓPEZ SANTILLANA
 
@@ -1258,9 +1256,7 @@ P.O. 1 DE JULIO DE 2016.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 104, EXPEDIDO POR LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMAN DIVERSOS ORDENAMIENTOS, PARA ARMONIZAR LAS REFERENCIAS QUE SE CONTIENEN EN LOS MISMOS AL SALARIO MÍNIMO, Y QUEDAR COMO UNIDAD DE MEDIDA Y ACTUALIZACIÓN”.]*
 
-**Artículo Único.**
-
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único. El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 1 DE AGOSTO DE 2019.
 
@@ -1268,34 +1264,20 @@ P.O. 1 DE AGOSTO DE 2019.
 
 Inicio de vigencia del decreto
 
-**Artículo Primero.**
-
-El presente decreto entrará en vigor al día siguiente a su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Primero. El presente decreto entrará en vigor al día siguiente a su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 Actualización de los reglamentos municipales
 
-**Artículo Segundo.**
-
-Los ayuntamientos deberán actualizar los reglamentos y demás disposiciones a que se refiere este decreto, a más tardar en ciento ochenta días posteriores a su entrada en vigor.
+Artículo Segundo. Los ayuntamientos deberán actualizar los reglamentos y demás disposiciones a que se refiere este decreto, a más tardar en ciento ochenta días posteriores a su entrada en vigor.
 
 Programa de actualización de micro medición
 
-**Artículo Tercero.**
-
-Los organismos operadores contarán con un periodo de ciento ochenta días posteriores a la entrada en vigor del presente decreto para crear, impulsar e implementar un programa de actualización de micro medición para los usuarios que no cuenten con este servicio, generando acciones que faciliten la incorporación a este nuevo sistema.
+Artículo Tercero. Los organismos operadores contarán con un periodo de ciento ochenta días posteriores a la entrada en vigor del presente decreto para crear, impulsar e implementar un programa de actualización de micro medición para los usuarios que no cuenten con este servicio, generando acciones que faciliten la incorporación a este nuevo sistema.
 
 P.O. 23 DE NOVIEMBRE DE 2021.
 
-*[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 3 QUE EMITE LA SEXAGÉSIMA QUINTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSOS ARTÍCULOS DE LA LEY DE PROPIEDAD EN CONDOMINIO DE INMUEBLES PARA EL ESTADO DE GUANAJUATO".]*
-
-**Artículo Único.**
-
-El presente decreto entrará en vigor al día siguiente a su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único. El presente decreto entrará en vigor al día siguiente a su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 30 DE NOVIEMBRE DE 2022.
 
-*[N. DE E. TRANSITORIO DEL "DECRETO LEGISLATIVO NÚMERO 110, MEDIANTE EL CUAL SE ADICIONA LA FRACCIÓN XXI, RECORRIENDOSE EN SU ORDEN LA ACTUAL FRACCIÓN XXI PARA PASAR COMO FRACCIÓN XXII DEL ARTÍCULO 51 DE LA LEY DE PROPIEDAD EN CONDOMINIO DE INMUEBLES PARA EL ESTADO DE GUANAJUATO".]*
-
-**Artículo Único.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente decreto entrará en vigor al día siguiente a su publicación en el Periódico Oficial del Gobierno del Estado.

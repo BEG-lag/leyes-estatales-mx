@@ -7,24 +7,24 @@ jurisdiction: Jalisco
 published: '1984-04-03'
 last_reform: '2025-10-16'
 articles: 336
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=5833&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20de%20Hacienda%20Municipal%20del%20Estado%20de%20Jalisco%20-111125.doc
+publisher: H. Congreso del Estado de Jalisco
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley de Hacienda Municipal del Estado de Jalisco
 
-## Libro PRIMERO · Disposiciones Preliminares
+## LIBRO PRIMERO · DISPOSICIONES PRELIMINARES
 
-### Título UNICO · Título UNICO
+### TITULO UNICO
 
-#### Capítulo I · Disposiciones Generales
+#### CAPITULO I · Disposiciones Generales
 
-###### Artículo 1°.
+###### Artículo 1.
 
-La Hacienda Pública de los Municipios del Estado de Jalisco, para cubrir los gastos de su administración, percibirá en cada Ejercicio Fiscal los ingresos derivados de los Impuestos, Contribuciones Especiales, Derechos, Productos, Aprovechamientos y Participaciones que se establezcan en las Leyes Fiscales y Convenios de Coordinación subscritos, o que se subscriban, para tales efectos.
+La Hacienda Pública de los municipios del estado de Jalisco, para cubrir los gastos de su administración, percibirá en cada Ejercicio Fiscal los ingresos derivados de los Impuestos, Contribuciones Especiales, Derechos, Productos, Aprovechamientos y Participaciones que se establezcan en las Leyes Fiscales y Convenios de Coordinación subscritos, o que se subscriban, para tales efectos.
 
 ###### Artículo 2°.
 
@@ -52,17 +52,15 @@ Son Aprovechamientos, los recargos, las multas y los demás ingresos de derecho 
 
 ###### Artículo 8°.
 
-Son Participaciones, las cantidades que los Municipios del Estado de Jalisco tienen derecho a percibir, de los ingresos federales y estatales, conforme a las Leyes respectivas y a los Convenios de Coordinación que se hayan subscrito, o se subscriban, para tales efectos.
+Son Participaciones, las cantidades que los Municipios del estado de Jalisco tienen derecho a percibir, de los ingresos federales y estatales, conforme a las Leyes respectivas y a los Convenios de Coordinación que se hayan subscrito, o se subscriban, para tales efectos.
 
 ###### Artículo 8 bis.
-
-*REFORMADO, P.O. 25 DE JULIO DE 2000*
 
 Además de los ingresos que forman parte de la Hacienda Municipal, los municipios percibirán:
 
 I. Las aportaciones y donaciones federales para fines específicos que a través de los diferentes fondos establezcan el Presupuesto de Egresos de la Federación, la Ley de Coordinación Fiscal y los convenios respectivos;
 
-II. Las aportaciones estatales y de organismos públicos para fines específicos que establezcan sus respectivos presupuestos de egresos y los convenios respectivos;
+II. Las aportaciones estatales y de organismos públicos para fines específicos que establezcan sus respectivos presupuestos de egresos y los convenios respectivos; y
 
 III. Las aportaciones y donaciones que perciba el municipio de particulares destinados para fines específicos.
 
@@ -76,11 +74,9 @@ Todo ingreso que perciba el Municipio deberá integrarse al acervo común de la 
 
 ###### Artículo 10.
 
-Las Leyes de ingresos municipales establecerán, anualmente los ingresos ordinarios de naturaleza fiscal que deban recaudarse, así como las tarifas correspondientes.
+Las leyes de ingresos municipales establecerán, anualmente los ingresos ordinarios de naturaleza fiscal que deban recaudarse, así como las tarifas correspondientes.
 
-###### Artículo 10 bis.
-
-*ADICIONADO, P.O. 5 DE JULIO DE 2008*
+###### Artículo 10 Bis.
 
 Corresponde a los Ayuntamientos, en los términos de la Ley del Gobierno y la Administración Pública Municipal del Estado de Jalisco, determinar los servidores públicos municipales que tendrán la obligación de caucionar el ejercicio de su función, misma que no podrá ser liberada en tanto no sea aprobada la cuenta pública o no exista liberación de responsabilidad por parte de la Auditoría Superior.
 
@@ -92,11 +88,11 @@ Será facultad exclusiva de los Ayuntamientos, el cobro de sus impuestos, contri
 
 Son Leyes Fiscales del Municipio:
 
-I. La presente Ley;
+I. La presente ley;
 
 II. La Ley de Ingresos de cada Municipio; y
 
-III. Las Leyes y demás disposiciones de carácter hacendario, aplicables en el Municipio.
+III. Las leyes y demás disposiciones de carácter hacendario, aplicables en el Municipio.
 
 ###### Artículo 13.
 
@@ -110,15 +106,9 @@ Las normas de derecho tributario que establezcan cargas a los particulares y las
 
 ###### Artículo 15.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE JUNIO DE 1999*
-
 El Congreso del Estado aprobará a más tardar al día treinta de noviembre de cada año, las leyes de ingresos de los municipios, en las que se determinarán las tarifas, cuotas y tasas con que deba afectarse cada uno (sic) de las fuentes específicas por esta ley y, en su caso, las bases para su fijación.
 
-*ADICIONADO, P.O. 19 DE FEBRERO DE 1998*
-
 Si por cualquier circunstancia el Congreso del Estado no aprobara la Ley de Ingresos respectiva, se tendrá como ley de ingresos aprobada para ese determinado ejercicio fiscal, la ley de ingresos que se hubiere aprobado para el ejercicio fiscal inmediato anterior.
-
-*REFORMADO, P.O. 23 DE NOVIEMBRE DE 2019*
 
 Para la elaboración de presupuestos y control de las erogaciones municipales, se estará a lo que disponga la Ley Reglamentaria del Titulo Quinto de la Constitución Política del Estado de Jalisco, La Ley de Fiscalización Superior Rendición de Cuentas del Estado de Jalisco y sus Municipios y demás ordenamientos.
 
@@ -126,15 +116,11 @@ Para la elaboración de presupuestos y control de las erogaciones municipales, s
 
 La interpretación de las Leyes Fiscales relativas a la Hacienda Municipal, corresponde al Ayuntamiento, sin que ello implique variaciones en cuanto al sujeto, objeto, base, cuota, tasa o tarifa de los gravámenes, infracciones y sanciones.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2009*
-
 Los ayuntamientos, las autoridades hacendarias del Municipio, así como los particulares, cuando consideren que alguna disposición de las leyes fiscales municipales es confusa, podrán solicitar al Congreso del Estado que fije su interpretación.
-
-*DEROGADO TERCER PÁRRAFO, P.O. 5 DE AGOSTO DE 2014*
 
 ###### Artículo 17.
 
-En las controversias que surjan entre el Fisco Municipal y el Fisco Federal o del Estado, sobre preferencia en el cobro de los créditos a que esta Ley se refiere, se considerará como acreedor preferente a la autoridad que haya embargado primero.
+En las controversias que surjan entre el Fisco Municipal y el Fisco Federal o del Estado, sobre preferencia en el cobro de los créditos a que esta ley se refiere, se considerará como acreedor preferente a la autoridad que haya embargado primero.
 
 ###### Artículo 18.
 
@@ -148,13 +134,13 @@ II. Que la vigencia y exigibilidad por cantidad líquida del derecho del crédit
 
 ###### Artículo 19.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE AGOSTO DE 1998*
-
-Los impuestos, contribuciones especiales, derechos, aprovechamientos, participaciones y aportaciones federales para fines específicos que deba percibir el Municipio, se regularán por esta ley y por las leyes de ingresos respectivas. En todo lo no previsto por las mismas, se atenderá, en lo conducente las leyes fiscales, estatales y federales, la jurisprudencia en materia fiscal y Derecho Común.
+Los impuestos, contribuciones especiales, derechos, aprovechamientos, participaciones y aportaciones federales para fines específicos que deba percibir el Municipio, se regularán por esta ley y por las leyes de ingresos respectivas. En todo lo no previsto por las mismas, se atenderá, en lo conducente las leyes fiscales, estatales y federales, la jurisprudencia en materia fiscal y el Derecho Común.
 
 Los productos se regularán por las disposiciones legales indicadas en el párrafo anterior o por lo que, en su caso, prevengan los contratos o concesiones respectivas.
 
-#### Capítulo II · De las Autoridades Fiscales, sus Atribuciones y del Procedimiento Administrativo
+#### CAPÍTULO II · De las Autoridades Fiscales, sus Atribuciones
+
+Y del Procedimiento Administrativo
 
 ###### Artículo 20.
 
@@ -164,31 +150,17 @@ I. El Ayuntamiento;
 
 II. El Presidente Municipal;
 
-*REFORMADA, P.O. 5 DE JULIO DE 2008*
-
 III. El funcionario encargado de la hacienda municipal cualquiera que sea su denominación en la presente ley o en los reglamentos municipales;
-
-*REFORMADA [N. DE E. ADICIONADA], P.O. 11 DE NOVIEMBRE DE 2006*
 
 IV. El servidor público encargado del área de ingresos, en aquellos municipios en que exista;
 
-*REFORMADA, P.O. 9 DE OCTUBRE DE 2014*
-
 V. Los delegados y agentes municipales, en aquellos municipios que existan;
-
-*REFORMADA, P.O. 9 DE OCTUBRE DE 2014*
 
 VI. Los organismos públicos descentralizados municipales o intermunicipales que operan y administran los servicios de agua potable y alcantarillado, en cuanto a las atribuciones que por delegación les confieren en esta materia los acuerdos o convenios que crean estos organismos, exceptuándose la facultad económico-coactiva, la cual sólo podrán ejercerla cuando el Congreso del Estado, mediante ley, les otorgue el carácter de organismo fiscal autónomo; fuera de estos casos, sólo podrá ser ejercida por los funcionarios encargados de las haciendas municipales o por los servidores públicos que determine cada municipio; y
 
-*REFORMADA, P.O. 9 DE OCTUBRE DE 2014*
-
 VII. Las demás autoridades municipales a quienes las leyes confieran atribuciones en materia fiscal.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 9 DE OCTUBRE DE 2014*
-
 Con excepción del Presidente Municipal, los regidores, ya sea en lo individual, o como integrantes de las Comisiones Edilicias, carecen del carácter de autoridades fiscales, por lo que están impedidas para ejercer las atribuciones a que se refiere esta ley o para realizar cualquier función ejecutiva.
-
-*REFORMADO, P.O. 11 DE OCTUBRE DE 2011*
 
 Las autoridades fiscales del Estado podrán coordinarse con las del Municipio para el mejor cumplimiento de esta ley y de las leyes de ingresos municipales, en cuyo caso se les considerará autoridades fiscales municipales y ejercerán las atribuciones de los funcionarios encargados de las haciendas municipales que se les señalen en los convenios o acuerdos respectivos; por lo que en contra de los actos que realicen, cuando actúen en los términos de este precepto, sólo procederán los recursos y medios de defensa establecidos en esta ley o en la ley estatal en materia de procedimiento administrativo.
 
@@ -198,8 +170,6 @@ Son atribuciones del Ayuntamiento:
 
 I. Celebrar convenios con los gobiernos Federal y Estatal, para la recaudación y cobro de contribuciones, cuando esto represente un beneficio para la Hacienda Municipal; y
 
-*REFORMADA, P.O. 5 DE JULIO DE 2008*
-
 II. Formular la normatividad que rija a la dependencia encargada de la Hacienda Municipal, cualquiera que sea su denominación en la presente ley o en los reglamentos municipales, y todos aquellos reglamentos que tiendan a facilitar el cumplimiento de las disposiciones hacendarias.
 
 ###### Artículo 22.
@@ -207,8 +177,6 @@ II. Formular la normatividad que rija a la dependencia encargada de la Hacienda 
 Son atribuciones del Presidente Municipal:
 
 I. Ordenar la baja de establecimientos comerciales, industriales o de prestación de servicios en los casos en que se omita el aviso de clausura, por muerte o ausencia de los contribuyentes, debiendo recaer acuerdo escrito fundado y motivado sobre el particular;
-
-(F. DE E., P.O. 7 DE JUNIO DE 1984)
 
 II. Condonar parcialmente las multas por infracciones a las disposiciones fiscales, debiendo recaer acuerdo escrito debidamente motivado sobre el particular;
 
@@ -230,11 +198,7 @@ X. Las demás que le otorguen las Leyes y Reglamentos, de carácter fiscal.
 
 ###### Artículo 23.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2021*
-
-Son atribuciones del Tesorero o Encargado de la Hacienda Municipal:
-
-*REFORMADA, P.O. 29 DE AGOSTO DE 1998*
+Son atribuciones del Tesorero o Encargado de la Hacienda Municipal :
 
 I. Efectuar la recaudación y cobro de impuestos, contribuciones especiales, derechos, productos, aprovechamientos, participaciones y aportaciones federales para fines específicos;
 
@@ -258,8 +222,6 @@ VI. Ordenar la clausura de los establecimientos, en los términos de esta Ley;
 
 VII. Ordenar se intervengan las taquillas de cualquier diversión o espectáculo público, cuando los sujetos pasivos no cumplan con las disposiciones que señala esta Ley;
 
-*REFORMADA, P.O. 6 DE JULIO DE 2021*
-
 VIII. Delegar facultades a Servidores Públicos de Tesorería o la Hacienda Municipal para el despacho y vigilancia de los asuntos que sean de su competencia;
 
 IX. Autorizar a los Delegados Municipales, en los términos de esta Ley, para efectuar la recaudación de los fondos provenientes del cumplimiento de las Leyes Fiscales;
@@ -276,8 +238,6 @@ d) Se recabe de los Servidores Públicos y de los fedatarios, los informes y dat
 
 e) Emplear cualquiera de los siguientes medios de apremio, que juzguen eficaces, para hacer cumplir sus determinaciones:
 
-*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
-
 1\. La multa de 1 a 16 veces el valor diario de la Unidad de Medida y Actualización que se duplicará en caso de reincidencia;
 
 2\. El auxilio de la fuerza pública; y
@@ -286,9 +246,7 @@ e) Emplear cualquiera de los siguientes medios de apremio, que juzguen eficaces,
 
 f) Se embarguen precautoriamente los bienes, el establecimiento o la negociación, cuando el contribuyente no atienda tres requerimientos de la autoridad, por una misma omisión. El embargo quedará sin efectos, cuando el contribuyente cumpla con la obligación de que se trate, o dos meses después de practicado el embargo, si la obligación no es cumplida y las autoridades fiscales no inician el ejercicio de sus facultades de comprobación;
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
-g) Allegarse las pruebas necesarias, para denunciar al Ministerio Público la posible comisión de delitos fiscales o, en su caso, para formular la querella respectiva. Las actuaciones que practique el personal autorizado de la Tesorería o Hacienda Municipal, tendrá el mismo valor probatorio que la Ley relativa concede a las actas de la Policía Judicial; la propia Tesorería o Hacienda Municipal, a través de los agentes hacendarios que designe; será coadyuvante del Ministerio Público, en los términos del Código de Procedimientos Penales;
+g) Allegarse las pruebas necesarias, para denunciar al Ministerio Público la posible comisión de delitos fiscales o, en su caso, para formular la querella respectiva. Las actuaciones que practique el personal autorizado de la Tesorería o Hacienda Municipal, tendrá el mismo valor probatorio que la ley relativa concede a las actas de la Policía Judicial; la propia Tesorería, a través de los agentes hacendarios que designe; será coadyuvante del Ministerio Público, en los términos del Código de Procedimientos Penales;
 
 h) Comprobar los ingresos de los contribuyentes. A este efecto, se presumirá, salvo prueba en contrario, que la información contenida en los libros, registros, sistemas de contabilidad, documentación comprobatoria y correspondencia que se encuentre en poder del contribuyente, corresponde a operaciones celebradas por él, aún cuando aparezca sin su nombre o a nombre de otra persona;
 
@@ -300,21 +258,11 @@ XI. Hacer efectiva al sujeto pasivo o responsable solidario, que haya incurrido 
 
 XII. Fijar las cuotas o porcentajes que cubrirán los contribuyentes por cualquiera de los conceptos de ingresos que se establezcan en esta ley, de conformidad con las tarifas de mínimos y máximos que se señalen en las Leyes de Ingresos Municipales; así como para, modificar en el curso del año, las cuotas de pago periódico de Impuestos y Derechos, dentro de dichos límites, cuando no correspondan a la importancia del negocio o del servicio prestado; y
 
-XIII. Las demás que le otorguen otras Leyes o disposiciones fiscales.
-
-*REFORMADO [N. DE E. DEROGADO SEGUNDO PÁRRAFO], P.O. 5 DE JULIO DE 2008*
-
-*REFORMADO [N. DE E. DEROGADO TERCER PÁRRAFO], P.O. 5 DE JULIO DE 2008*
-
-*REFORMADO [N. DE E. DEROGADO CUARTO PÁRRAFO], P.O. 5 DE JULIO DE 2008*
+XIII. Las demás que le otorguen otras leyes o disposiciones fiscales.
 
 ###### Artículo 23 bis.
 
-*REFORMADO, P.O. 21 DE FEBRERO DE 2017*
-
 El servidor público encargado del área de ingresos, en los municipios donde exista, tendrá las atribuciones a que se refieren las fracciones I, II, IV, VI y XII del artículo anterior, con excepción del inciso b) de la fracción III, sin perjuicio de las facultades de las demás autoridades fiscales.
-
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
 
 Dicho servidor público deberá aceptar en todo momento las órdenes y determinaciones del Tesorero o Encargado de la Hacienda Municipal.
 
@@ -324,19 +272,11 @@ Son atribuciones de los Delegados y Agentes Municipales:
 
 I. Ejercer la vigilancia que demande el cumplimiento de las Leyes Fiscales, Reglamentos, Instructivos, Circulares y demás disposiciones aplicables;
 
-*REFORMADA, P.O. 6 DE JULIO DE 2021*
-
 II. Recaudar los fondos provenientes del cumplimiento de las Leyes Fiscales, que deba percibir el Erario Municipal a nombre propio o por cuenta ajena, previa autorización del Tesorero o Encargado de la Hacienda Municipal;
 
-*REFORMADA, P.O. 6 DE JULIO DE 2021*
-
-III. Concentrar los ingresos recaudados en los términos y plazos que fije el Tesorero o Encargado de la Hacienda Municipal;
-
-*REFORMADA, P.O. 6 DE JULIO DE 2021*
+III.Concentrar los ingresos recaudados en los términos y plazos que fije el Tesorero o Encargado de la Hacienda Municipal;
 
 IV. Poner a consideración del Tesorero o Encargado de la Hacienda Municipal las directrices, normas y criterios técnicos en materia de ingresos, así como evaluarlos, además de rendirle los informes que éstos soliciten; y
-
-*REFORMADA, P.O. 6 DE JULIO DE 2021*
 
 V. En general, ejecutar las facultades que expresamente les reconozcan las disposiciones fiscales y las que el Tesorero o Encargado de la Hacienda Municipal le confiera.
 
@@ -348,7 +288,7 @@ I. Sólo se practicarán por mandamiento escrito de autoridad fiscal competente 
 
 a) El nombre de la persona o negociación que va a ser visitada y el lugar donde ésta deba llevarse a cabo. Cuando se ignore el nombre de la persona o negociación que va a ser visitada, se señalarán datos suficientes que permitan su identificación;
 
-b) El nombre de la persona o personas que deban desahogar la diligencia, las cuales podrán ser substituidas, aumentadas o reducidas en su número por la autoridad que expidió la orden. En estos casos, se comunicará por escrito al visitado estas circunstancias, pero la visita será válidamente practicada por cualquier supervisor; y
+b) El nombre de la persona o personas que deban desahogar la diligencia, las cuales podrán ser substituidas, aumentadas o reducidas en su número por la autoridad que expidió la orden. En estos casos, se comunicará por escrito al visitado estas circunstancias pero la visita será válidamente practicada por cualquier supervisor; y
 
 c) Las obligaciones fiscales que vayan a verificarse, así como el periodo o aspecto que abarque la visita;
 
@@ -364,8 +304,6 @@ VI. El visitado o la persona con quien se entienda la diligencia, los testigos y
 
 VII. Con las mismas formalidades indicadas en la fracción anterior, se levantarán actas parciales o complementarias para hacer constar hechos concretos en el curso de una visita o después de su conclusión; y
 
-*REFORMADA, P.O. 6 DE JULIO DE 2021*
-
 VIII. El visitado, o quien lo represente, podrán inconformarse con los hechos contenidos en las actas, mediante escrito que deberá presentar dentro de los cuarenta y cinco días siguientes a la conclusión de las mismas, ante la Tesorería o Hacienda Municipal, en el que expresará las razones de su inconformidad, y acompañará las pruebas documentales pertinentes. El plazo para inconformarse podrá ampliarse a instancia justificada del interesado, a juicio de la Tesorería o Hacienda Municipal. En caso de que no se formule inconformidad, no se ofrezcan pruebas o no se rindan las ofrecidas, se perderá el derecho de hacerlo posteriormente y se tendrá al visitado conforme con los hechos asentados en las actas.
 
 ###### Artículo 26.
@@ -378,15 +316,13 @@ Los actos y resoluciones de las autoridades fiscales se presumirán legales. Sin
 
 ###### Artículo 28.
 
-El personal oficial que intervenga en los diversos trámites relativos a la aplicación de las disposiciones fiscales, estará obligado a guardar absoluta reserva en lo concerniente a las declaraciones y datos suministrados por los contribuyentes o por terceros con ellos relacionados. Dicha reserva, no comprenderá los casos que señalen las leyes fiscales y aquellos en que deban suministrarse datos a los servidores públicos encargados de la administración y la defensa de los intereses fiscales del municipio, a las autoridades judiciales en proceso del orden penal o a los Tribunales competentes que conozcan de pensiones alimenticias.
+El personal oficial que intervenga en los diversos trámites relativos a la aplicación de las disposiciones fiscales, estará obligado a guardar absoluta reserva en lo concerniente a las declaraciones y datos suministrados por los contribuyentes o por terceros con ellos relacionados. Dicha reserva, no comprenderá los casos que señalen las leyes fiscales y aquellos en que deban suministrarse datos a los servidores públicos encargados de la administración y la defensa de los intereses fiscales del municipio, a las autoridades judiciales en proceso del orden penal o a los tribunales competentes que conozcan de pensiones alimenticias.
 
-#### Capítulo III · De los Sujetos, sus Derechos y Obligaciones
+#### CAPITULO III · De los Sujetos, sus Derechos y Obligaciones
 
 ###### Artículo 29.
 
 Sujeto pasivo de un crédito fiscal es la persona física o moral que, de acuerdo con las Leyes, está obligada al pago de una prestación determinada, al fisco municipal.
-
-(F. DE E., P.O. 7 DE JUNIO DE 1984)
 
 También es sujeto pasivo cualquiera agrupación que constituya una unidad económica diversa de la de sus miembros. Para la aplicación de las Leyes Fiscales, se asimilan estas Agrupaciones a las personas morales.
 
@@ -408,8 +344,6 @@ VI. Los servidores públicos, así como los notarios y corredores públicos que 
 
 VII. Los terceros que, para garantizar obligaciones fiscales de otros, constituyan depósito, prenda o hipoteca o permitan el secuestro de bienes de su propiedad, hasta por el valor de los otorgados en garantías;
 
-*REFORMADA, P.O. 6 DE JULIO DE 2021*
-
 VIII. Los propietarios o poseedores de inmuebles o establecimientos en los que se exploten diversiones públicas, salvo cuando den aviso a la Tesorería o Hacienda Municipal de la celebración del contrato respectivo, a más tardar, ocho días antes de que inicien operaciones;
 
 IX. Respecto del pago de créditos fiscales derivados de la propiedad o posesión de bienes inmuebles, o de operaciones de cualquier naturaleza relativas a los mismos:
@@ -428,17 +362,11 @@ f) Los adquirentes de predios, en relación al impuesto y sus accesorios insolut
 
 g) Cuando se construya al amparo de una licencia municipal a nombre de determinada persona, distinta de quien aparezca como adquirente en el acto o contrato translativo celebrado con la fraccionadora o propietaria, el constructor será el responsable del Impuesto sobre Transmisiones Patrimoniales, causado con motivo del contrato celebrado con la persona a nombre de quien se autorizó la licencia para construir; ya que, para los efectos de este Impuesto, se considera que hubo una operación translativa de propiedad, por la sola circunstancia de que la licencia de construcción se solicite y expida a nombre de una persona que, posteriormente, no aparezca como adquirente, en un contrato celebrado con la fraccionadora o con el propietario, salvo prueba en contrario;
 
-X. Los representantes legales de los sujetos de gravámenes, en forma subsidiaria excepto los apoderados para pleitos y cobranzas.
-
-*REFORMADA, P.O. 25 DE JULIO DE 2000*
+X. Los representantes legales de los sujetos de gravámenes, en forma subsidiaria excepto los apoderados para pleitos y cobranzas;
 
 XI. Los comisionistas, respecto de los créditos fiscales a cargo de sus comitentes, derivados de operaciones que sean motivo del contrato de comisión y los comitentes por los créditos fiscales a cargo de los comisionistas, por las operaciones relativas al mismo contrato;
 
-*ADICIONADA, P.O. 25 DE JULIO DE 2000*
-
 XII. Los peritos valuadores acreditados que al practicar avalúos omitan datos o proporcionen características falsas de los inmuebles y que den como resultado la omisión parcial o total de impuestos o derechos; y
-
-*REFORMADA, P.O. 25 DE JULIO DE 2000*
 
 XIII. Las demás personas que señalen las leyes.
 
@@ -458,21 +386,17 @@ III. Las demás personas que señalen las Leyes Fiscales.
 
 Están exentos del pago de Impuestos, Contribuciones Especiales y Derechos, salvo lo que las Leyes Fiscales determinen:
 
-*REFORMADA, P.O. 21 DE JULIO DE 2001*
-
 I. Los bienes de dominio público de la Federación, de los Estados o los Municipios, salvo que tales bienes sean utilizados por entidades paraestatales o por particulares, bajo cualquier título, para fines administrativos o propositivos distintos a los de su objeto público; y
 
 II. Las demás personas que, de modo general, señalen las Leyes Fiscales Municipales.
 
 ###### Artículo 33.
 
-Para los efectos fiscales, se considera domicilio de los sujetos pasivos, responsables solidarios o responsables objetivos, el que establezcan las Leyes Fiscales y, a falta de disposición de dichas Leyes, los siguientes:
+Para los efectos fiscales, se considera domicilio de los sujetos pasivos, responsables solidarios o responsables objetivos, el que establezcan las leyes fiscales y, a falta de disposición de dichas leyes, los siguientes:
 
 I. Tratándose de personas físicas:
 
 a) La casa en que habitan;
-
-(F. DE E., P.O. 7 DE JUNIO DE 1984)
 
 b) El lugar en que habitualmente realicen actividades o tengan bienes que den lugar a obligaciones fiscales, en todo lo que se relacione con éstas. En dichos casos, las autoridades fiscales podrán considerar también, como domicilio, la casa habitacional de la persona física; y
 
@@ -480,11 +404,11 @@ c) A falta de domicilio, en los términos indicados en los incisos anteriores, e
 
 II. En el caso de las personas morales:
 
-a) El lugar en que esté ubicado el negocio o donde se encuentre establecida la administración del mismo, a elección de las Autoridades Fiscales;
+a) El lugar en que esté ubicado el negocio o donde se encuentre establecida la administración del mismo, a elección de las autoridades fiscales;
 
 b) A falta de los anteriores, el lugar en que se hubiese realizado el hecho generador de la obligación fiscal; y
 
-III. Tratándose de personas físicas o morales, residentes fuera del municipio, que realicen actividades gravadas dentro del territorio del mismo, a través de representantes, se considerará como su domicilio el del representante.
+III. Tratándose de personas físicas o morales, residentes fuera del Municipio, que realicen actividades gravadas dentro del territorio del mismo, a través de representantes, se considerará como su domicilio el del representante.
 
 ###### Artículo 34.
 
@@ -492,19 +416,15 @@ Los interesados directamente en situaciones reales y concretas que planteen cons
 
 ###### Artículo 35.
 
-Las instancias o peticiones que formulen a las autoridades fiscales deberán ser resueltas en los términos que la Ley fije o, a falta de término establecido, dentro del plazo de 3 meses. El silencio de las autoridades fiscales se considerará como resolución negativa, cuando no den respuesta en el término que corresponda.
+Las instancias o peticiones que formulen a las autoridades fiscales deberán ser resueltas en los términos que la ley fije o, a falta de término establecido, dentro del plazo de 3 meses. El silencio de las autoridades fiscales se considerará como resolución negativa, cuando no den respuesta en el término que corresponda.
 
 ###### Artículo 36.
-
-*REFORMADO, P.O. 11 DE MAYO DE 2019*
 
 Las resoluciones favorables a los particulares, excepto la autorización para (sic) funcionamiento de giros, no podrán ser revocadas o nulificadas por las autoridades administrativas. Cuando deban ser nulificadas, será necesario promover su nulidad ante el Tribunal de Justicia Administrativa.
 
 ###### Artículo 37.
 
 Son obligaciones de los contribuyentes:
-
-*REFORMADA [N. DE E. ESTE PÁRRAFO], P.O. 6 DE JULIO DE 2021*
 
 I. Obtener su licencia de funcionamiento mediante la presentación de su solicitud de empadronamiento ante la Tesorería o Hacienda Municipal u Oficialía Mayor de padrón y licencias en su caso, dentro de los 15 días siguientes a la fecha de iniciación de sus operaciones a excepción de los giros que se señalan expresamente en esta ley, los que deberán antes de iniciar operaciones, obtener la autorización correspondiente.
 
@@ -514,9 +434,7 @@ Para los efectos de este artículo, se considera como fecha de iniciación de op
 
 II. Presentar las manifestaciones, declaraciones y avisos correspondientes, dentro de los plazos que establece esta Ley;
 
-III. Pagar los Impuestos, Contribuciones Especiales, Derechos, Productos y Aprovechamientos, en la forma y términos que establezcan las Leyes respectivas;
-
-*REFORMADA, P.O. 6 DE JULIO DE 2021*
+III. Pagar los Impuestos, Contribuciones Especiales, Derechos, Productos y Aprovechamientos, en la forma y términos que establezcan las eyes respectivas;
 
 IV. Proporcionar a la Tesorería o Hacienda Municipal y a otras autoridades competentes, todos los documentos e informes que las mismas requieran, dentro del plazo que para ello fije la Dependencia solicitante;
 
@@ -530,8 +448,6 @@ Los contribuyentes que no cumplan con las obligaciones señaladas en esta Ley, s
 
 ###### Artículo 38.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2021*
-
 Los sujetos responsables objetivos y responsables solidarios, en los casos que establezcan las disposiciones fiscales, tendrán obligación de presentar declaraciones, manifestaciones o avisos, en las formas que al efecto apruebe la Tesorería o Hacienda Municipal, y de proporcionar los datos e informes que en dichas formas se requieran.
 
 Las declaraciones, manifestaciones o avisos, salvo disposición en contrario, se presentarán en las Oficinas Fiscales respectivas; en todos los casos, se devolverá al interesado una copia sellada. Cuando las disposiciones fiscales no señalen plazo para la presentación de las declaraciones, manifestaciones o avisos, se tendrá por establecido el de quince días, siguientes a la realización del hecho de que se trate.
@@ -542,15 +458,15 @@ Las declaraciones, manifestaciones o avisos, deberán ser firmados por el sujeto
 
 ###### Artículo 40.
 
-(F. DE E., P.O. 7 DE JUNIO DE 1984)
-
 En los casos de cambio de nombre, denominación o razón social, domicilio o actividad, aumento o disminución de capital social, traspaso de la negociación y clausura de las actividades, los contribuyentes deberán dar aviso a la Tesorería Municipal, en las formas aprobadas consignando todos los datos que las mismas requieran, dentro de los quince días siguientes a la fecha en que hubiese ocurrido cualquiera de tales hechos.
 
 ###### Artículo 41.
 
 Cuando un establecimiento sea objeto de traspaso, simultáneamente al aviso correspondiente, el adquirente deberá cumplir con la obligación de registrarse o empadronarse.
 
-#### Capítulo IV · Del Nacimiento y Extinción de los Créditos Fiscales
+#### CAPITULO IV · Del Nacimiento y Extinción de los Créditos
+
+Fiscales
 
 ###### Artículo 42.
 
@@ -574,13 +490,9 @@ IV. Si el crédito se determina mediante un convenio, en el término que éste l
 
 ###### Artículo 44.
 
-*REFORMADO, P.O. 21 DE FEBRERO DE 2017*
-
 La falta de pago de un crédito fiscal, en la fecha o plazo establecido en las disposiciones respectivas, determina que el crédito sea exigible en los términos de esta ley.
 
-###### Artículo 44 Bis.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 21 DE FEBRERO DE 2017*
+###### Artículo 44 bis.
 
 Cuando no se cubran las contribuciones por concepto de los impuestos, derechos, aprovechamientos y contribuciones especiales municipales, dentro de los plazos establecidos por la ley, así como de las devoluciones a cargo del fisco municipal, se actualizarán por el transcurso del tiempo y con motivo de los cambios de precios en el país, para lo cual se aplicará el factor de actualización a las cantidades que se deban actualizar.
 
@@ -598,19 +510,13 @@ Las cantidades actualizadas, conservará (sic) la naturaleza jurídica que tení
 
 ###### Artículo 45.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2021*
-
 Las facultades de la Tesorería o Hacienda Municipal para determinar la existencia de obligaciones fiscales, señalar las bases de su liquidación o fijarlas en cantidad líquida, para imponer sanciones por infracciones a las disposiciones fiscales, así como las facultades de verificar el cumplimiento o incumplimiento de dichas disposiciones, se extinguen en el término de cinco años, no sujeto a interrupción ni suspensión. Dicho término empezará a correr a partir:
 
 I. Del día siguiente al día que hubiese vencido el plazo establecido por las disposiciones fiscales para presentar declaraciones, manifestaciones y avisos;
 
 II. Del día siguiente al día que se produjo el hecho generador del crédito fiscal, si no existiera obligación de presentar declaraciones, manifestaciones o avisos; y
 
-(F. DE E., P.O. 7 DE JUNIO DE 1984)
-
 III. Del día siguiente al día que se hubiese cometido la infracción a las disposiciones fiscales; pero si la infracción fuera de carácter continuo, el término correrá a partir del día siguiente al día que hubiese cesado.
-
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
 
 Las facultades de la Tesorería o Hacienda Municipal para investigar hechos constitutivos de delitos en materia fiscal, no se extinguirán conforme a este artículo.
 
@@ -624,8 +530,6 @@ Para los efectos del párrafo anterior, los sujetos pasivos informarán a las Au
 
 Las obligaciones y los créditos fiscales a que esta Ley se refiere podrán garantizarse en algunas de las formas siguientes:
 
-*REFORMADA, P.O. 6 DE JULIO DE 2021*
-
 I. Depósito de dinero en la Tesorería o Hacienda Municipal;
 
 II. Prenda o hipoteca;
@@ -638,13 +542,9 @@ V. Por obligación solidaria, asumida por tercero que compruebe su idoneidad y s
 
 La garantía de un crédito fiscal deberá comprender los vencimientos futuros, los recargos y gastos de ejecución.
 
-*ADICIONADO, P.O. 9 DE DICIEMBRE DE 1997*
-
 En el caso del Impuesto Predial, no se hará necesario constituir garantía alguna, en tanto se instaure el procedimiento administrativo de ejecución.
 
 ###### Artículo 48.
-
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
 
 La Tesorería o Hacienda Municipal dictará las reglas sobre los requisitos que deban reunir las garantías; vigilará que sean suficientes, tanto en el momento de su aceptación como con posterioridad y, si no lo fueren, exigirá su ampliación o procederá al secuestro de otros bienes. La misma Tesorería o Hacienda Municipal podrá dispensar la garantía del interés fiscal cuando, en relación con el monto del crédito respectivo, sean notorias la amplia solvencia del deudor o la insuficiencia de su capacidad económica.
 
@@ -652,19 +552,13 @@ La Tesorería o Hacienda Municipal dictará las reglas sobre los requisitos que 
 
 El pago de los créditos fiscales deberá hacerse en efectivo. Los giros postales, telegráficos o bancarios, y los cheques certificados se admitirán como efectivo.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
 Discrecionalmente, la Tesorería o Hacienda Municipal admitirá como medio de pago, los cheques de cuentas personales de los contribuyentes, expedidos por éstos para pagar créditos fiscales a cargo del propio librador.
-
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
 
 La falta de pago inmediato de un cheque expedido para cubrir un crédito fiscal, por parte de la institución a cuyo cargo se hubiese librado, dará derecho a la Tesorería o Hacienda Municipal para exigir del librador, el pago del importe del mismo y una indemnización del 20 % del valor del cheque.
 
 Esta indemnización y el cobro del cheque, se notificará y se hará efectivo, mediante los procedimientos establecidos en esta Ley para los demás créditos fiscales, sin perjuicio de la denuncia de hechos respectiva, ante las autoridades competentes, en cada caso necesario.
 
 ###### Artículo 50.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2021*
 
 La Tesorería o Hacienda Municipal podrá conceder prórroga para el pago de los créditos fiscales o para que los mismos sean cubiertos en parcialidades. La prórroga o el plazo, dentro del cual deban pagarse las parcialidades, no excederá de un año salvo que se trate de adeudos cuantiosos correspondientes a Ejercicios Fiscales anteriores, casos en los que el plazo podrá ser hasta de tres años.
 
@@ -710,8 +604,6 @@ II. Los recargos y las multas; y
 
 III. Los Impuestos, Contribuciones Especiales, Derechos, Productos y Aprovechamientos distintos de los señalados en la fracción anterior, por orden de antigüedad.
 
-*ADICIONADO, P.O. 9 DE DICIEMBRE DE 1997*
-
 Tratándose del Impuesto Predial, los pagos parciales que efectúe el contribuyente se aplicarán en el orden siguiente:
 
 I. Gastos de ejecución;
@@ -722,13 +614,11 @@ III. Recargos e impuestos, de manera proporcional y por orden de antigüedad.
 
 ###### Artículo 55.
 
-*REFORMADO, P.O. 9 DE DICIEMBRE DE 1997*
+El contribuyente, cuando se proponga intentar recursos o medios de defensa a efecto de impugnar la determinación o liquidación de una obligación fiscal, podrá realizar el pago del crédito fiscal “bajo protesta”, conforme a las siguientes disposiciones:
 
-El contribuyente, cuando se proponga intentar recursos o medios de defensa a efecto de impugnar la determinación o liquidación de una obligación fiscal, podrá realizar el pago del crédito fiscal "bajo protesta", conforme a las siguientes disposiciones:
+I. Las autoridades, a solicitud del interesado, expresada al momento de efectuar el pago, deberán hacer constar que éste se realizó “bajo protesta” y el contribuyente tendrá el derecho de hacer valer el recurso de reconsideración ante la propia autoridad, dentro del plazo de dos meses;
 
-I. Las autoridades, a solicitud del interesado, expresada al momento de efectuar el pago, deberán hacer constar que éste se realizó "bajo protesta" y el contribuyente tendrá el derecho de hacer valer el recurso de reconsideración ante la propia autoridad, dentro del plazo de dos meses;
-
-II. De no asentarse, por cualquier motivo, la constancia de que el pago efectuado se realizó "bajo protesta", el plazo para interponer el recurso correspondiente será de veinte días hábiles, contados a partir del día siguiente a la fecha del pago;
+II. De no asentarse, por cualquier motivo, la constancia de que el pago efectuado se realizó “bajo protesta”, el plazo para interponer el recurso correspondiente será de veinte días hábiles, contados a partir del día siguiente a la fecha del pago;
 
 III. El pago así efectuado extingue el crédito fiscal, y no implica consentimiento con la disposición o resolución a la que se dé cumplimiento; y
 
@@ -740,8 +630,6 @@ Una vez liquidado, definitivamente, un crédito fiscal, no se admitirá reclamac
 
 ###### Artículo 57.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2021*
-
 La Tesorería o Hacienda Municipal estará obligada a devolver las cantidades que hubiesen sido pagadas indebidamente, conforme a las reglas que siguen:
 
 I. Cuando el pago de lo indebido, total o parcialmente, se hubiese efectuado en cumplimiento de resolución de autoridad, que determine la existencia de un crédito fiscal, lo fije en cantidad líquida o dé las bases para su liquidación; el derecho a la devolución nace cuando dicha resolución hubiese quedado insubsistente; y
@@ -751,8 +639,6 @@ II. Tendrán derecho a la devolución de lo pagado en exceso o indebidamente, ex
 ###### Artículo 58.
 
 Para que se haga la devolución de cantidades pagadas indebidamente, será necesario:
-
-*REFORMADA, P.O. 6 DE JULIO DE 2021*
 
 I. Que dicte acuerdo el Tesorero o Encargado de la Hacienda Municipal; y
 
@@ -764,9 +650,7 @@ Si dentro de dicho plazo no se efectúa la devolución, el fisco municipal pagar
 
 ###### Artículo 59.
 
-La compensación entre los fiscos de los Municipios y de éstos con el del Estado, podrá operar respecto de cualquier clase de créditos o deudas, si unos y otras son líquidas y exigibles y si existe acuerdo al respecto entre ambas partes.
-
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
+La compensación entre los fiscos de los municipios y de éstos con el del Estado, podrá operar respecto de cualquier clase de créditos o deudas, si unos y otras son líquidas y exigibles y si existe acuerdo al respecto entre ambas partes.
 
 La compensación será declarada por la Tesorería o Hacienda Municipal, a petición de la Entidad interesada.
 
@@ -780,19 +664,15 @@ Las obligaciones ante el fisco municipal y los créditos a favor de éste por im
 
 La prescripción del crédito principal extingue simultáneamente los recargos y gastos de ejecución.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
 La prescripción se inicia, a partir de la fecha en que el crédito o el cumplimiento de la obligación pudieron ser legalmente exigidos, y será reconocida o declarada por la Tesorería o Hacienda Municipal de oficio o a petición de cualquier interesado.
 
 ###### Artículo 62.
-
-*REFORMADO, P.O. 29 DE OCTUBRE DE 2011*
 
 La prescripción se interrumpe:
 
 I. Con cada gestión de cobro del acreedor, notificada dentro del procedimiento administrativo de ejecución;
 
-II. Por el reconocimiento expreso o tácito del deudor, respecto de la existencia de la obligación de que se trate, o
+II. Por el reconocimiento expreso o tácito del deudor, respecto de la existencia de la obligación de que se trate; o
 
 III. Cuando el contribuyente desocupe su domicilio fiscal sin presentar el aviso de cambio correspondiente o cuando señale de manera incorrecta su domicilio fiscal, así como cuando no dé el aviso correspondiente de cambio de nombre, razón o denominación social.
 
@@ -800,41 +680,23 @@ De los requisitos señalados en las fracciones I y II del presente artículo deb
 
 ###### Artículo 63.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2021*
-
 La Tesorería o Hacienda Municipal de oficio podrá declarar o los particulares podrán solicitar que se declare la prescripción de algún crédito fiscal a su cargo, o que se han extinguido las facultades de las autoridades para determinarlo o liquidarlo.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
-Para que la Tesorería o Hacienda Municipal pueda llevar a cabo la declaración de la prescripción de algún crédito deberá obrar constancia de que el contribuyente no haya podido ser requerido o no lo puedan localizar en el domicilio del giro.
-
-*REFORMADO, P.O. 11 DE MAYO DE 2019*
+Para que la Tesorería o Hacienda Municipal pueda llevar a cabo la declaración de la prescripción de algún crédito deberá obrar constancia de que el contribuyente no haya podido ser requerido o no lo puedan localizar en el domicilio del giro
 
 Si la autoridad determina el crédito o realiza el cobro, sólo podrá ejercitarse el recurso establecido en esta ley. Contra la resolución que declare y funde la negativa de prescripción o caducidad, será competente el Tribunal de Justicia Administrativa.
 
 ###### Artículo 64.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2021*
-
 La Tesorería o Hacienda Municipal, previa autorización del Ayuntamiento, podrá cancelar créditos fiscales en las cuentas públicas, por incosteabilidad en el cobro o por insolvencia del deudor, de los responsables solidarios o de los responsables objetivos; en los siguientes casos:
-
-*REFORMADA, P.O. 4 DE MAYO DE 2004*
 
 I. Se consideran créditos de cobro incosteable:
 
-*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
-
 a) Aquellos cuyo importe sea inferior o igual al equivalente en moneda nacional a cuatro tantos del valor diario de la Unidad de Medida y Actualización vigente, y no se pague voluntariamente, dentro de los 90 días siguientes a la fecha en que sea exigible;
-
-*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
 
 b) Aquellos cuyo importe sea inferior o igual a trescientos tantos del valor diario de la Unidad de Medida y Actualización vigente, y cuyo costo de recuperación rebase el 75% del importe del crédito, y no se pague voluntariamente, dentro de los 90 días siguientes a la fecha en que sea exigible; y
 
-(F. DE E., P.O. 6 DE NOVIEMBRE DE 2004)
-
 c) Aquellos cuyo costo de recuperación sea igual o mayor a su importe.
-
-*REFORMADA, P.O. 4 DE MAYO DE 2004*
 
 II. Se consideran insolventes, en el siguiente orden de preferencia, los deudores, responsables solidarios o responsables objetivos:
 
@@ -844,11 +706,7 @@ b) Cuando no se puedan localizar de conformidad a los procedimientos legales.
 
 c) Cuando hubieran fallecido sin dejar bienes que puedan ser objeto del procedimiento administrativo de ejecución.
 
-*REFORMADO, P.O. 4 DE MAYO DE 2004*
-
 Cuando el deudor tenga dos o más créditos a su cargo, todos ellos se sumarán para determinar si se cumplen los requisitos señalados, por este artículo.
-
-*REFORMADO, P.O. 4 DE MAYO DE 2004*
 
 El Ayuntamiento de cada municipio, deberá dar a conocer las reglas de carácter general, para la aplicación de este artículo.
 
@@ -858,23 +716,25 @@ La cancelación de créditos fiscales por la incosteabilidad en el cobro o por i
 
 ###### Artículo 66.
 
-Unicamente el Congreso del Estado, mediante disposición de carácter general, podrá condonar o eximir, total o parcialmente, del cumplimiento de obligaciones fiscales, cuando por causas graves se afecte la situación de alguna región o rama de actividad económica del municipio.
+Unicamente (sic) el Congreso del Estado, mediante disposición de carácter general, podrá condonar o eximir, total o parcialmente, del cumplimiento de obligaciones fiscales, cuando por causas graves se afecte la situación de alguna región o rama de actividad económica del municipio.
 
-## Libro SEGUNDO · De los Ingresos
+## LIBRO SEGUNDO · DE LOS INGRESOS
 
-### Título PRIMERO · Impuestos
+### TITULO PRIMERO · Impuestos
 
-#### Capítulo I · Disposiciones Generales
+#### CAPITULO I · Disposiciones Generales
 
 ###### Artículo 67.
 
-Los Impuestos se liquidarán y pagarán, de conformidad con las tarifas, tasas o cuotas, que al efecto señalan las Leyes de Ingresos Municipales.
+Los impuestos se liquidarán y pagarán, de conformidad con las tarifas, tasas o cuotas, que al efecto señalan las Leyes de Ingresos Municipales.
 
 ###### Artículo 68.
 
-En el caso de celebrarse convenios entre los gobiernos Estatal y Municipal para la recaudación de los Impuestos establecidos en este título se estará a lo señalado en los convenios respectivos.
+En el caso de celebrarse convenios entre los gobiernos Estatal y Municipal para la recaudación de los impuestos establecidos en este título se estará a lo señalado en los convenios respectivos.
 
-#### Capítulo II · Impuesto sobre Actividades Comerciales Industriales y de Prestación de Servicios
+#### CAPITULO II · Impuesto sobre Actividades Comerciales
+
+Industriales y de Prestación de Servicios
 
 ###### Artículo 69.
 
@@ -882,7 +742,7 @@ Es objeto de este impuesto la realización de actividades comerciales, industria
 
 ###### Artículo 70.
 
-Son sujetos de este impuesto, las personas físicas o morales que, habitual o eventualmente, realicen actividades gravadas por este capítulo, cuyas operaciones sean realizadas o que surtan sus efectos en el territorio de los Municipios del Estado.
+Son sujetos de este impuesto, las personas físicas o morales que, habitual o eventualmente, realicen actividades gravadas por este capítulo, cuyas operaciones sean realizadas o que surtan sus efectos en el territorio de los municipios del Estado.
 
 Igualmente son sujetos del impuesto, las unidades económicas que, habitual o eventualmente, realicen actividades gravadas.
 
@@ -892,13 +752,9 @@ Será base de este impuesto, el monto de los ingresos percibidos y, en su caso, 
 
 ###### Artículo 72.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2021*
-
 Quienes realicen en forma permanente actividades gravadas por este impuesto, efectuarán el pago en la Tesorería o Hacienda Municipal o en las instituciones bancarias autorizadas para ese fin, a más tardar el día 20 de cada mes.
 
 Tratándose de giros que inicien operaciones después de transcurrida la fecha a que se refiere el párrafo anterior, efectuarán el pago, simultáneamente a la prestación del aviso correspondiente.
-
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
 
 Quienes realicen actividades en forma eventual, efectuarán el pago, diariamente, en la Tesorería o Hacienda Municipal.
 
@@ -924,7 +780,7 @@ VIII. Las asociaciones de obreros y campesinos constituidas para la producción 
 
 IX. La enajenación de valores y de títulos de crédito.
 
-#### Capítulo III · Impuesto sobre Diversiones Públicas
+#### CAPITULO III · IMPUESTO SOBRE DIVERSIONES PÚBLICAS
 
 ###### Artículo 74.
 
@@ -946,19 +802,15 @@ II. Los ingresos totales determinados estimativamente, atendiendo a la importanc
 
 ###### Artículo 77.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2021*
-
 El pago de este impuesto se efectuará en la Tesorería o Hacienda Municipal o en las instituciones bancarias autorizadas para ese fin, de conformidad a lo siguiente:
 
 I. Quienes realicen en forma permanente actividades gravadas:
 
-a) Cuando el pago se determine en función a los ingresos obtenidos, a más tardar el día veinte del mes siguiente al que se hubiera percibido el ingreso, presentando, al efecto, una declaración de los ingresos obtenidos en las formas aprobadas.
+a) Cuando el pago se determine en función a los ingresos obtenidos, a más tardar el día veinte del mes siguiente al que se hubiera percibido el ingreso, presentando, al efecto, una declaración de los ingresos obtenidos en las formas aprobadas;
 
 b) Cuando el pago se determine en forma distinta a la señalada en el inciso anterior, a más tardar, el día veinte de cada mes; y
 
 II. Quienes realicen en forma eventual actividades gravadas, efectuarán el pago diariamente.
-
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
 
 En el caso de esta fracción, la Tesorería o Hacienda Municipal podrá autorizar al contribuyente para enterar el impuesto causado, al siguiente día hábil de aquel en que se celebre la actividad.
 
@@ -968,39 +820,25 @@ Además de las obligaciones establecidas en otras disposiciones, los contribuyen
 
 I. Cuando exploten habitualmente la diversión pública en establecimiento fijo:
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
 a) Obtener su licencia de funcionamiento, mediante la presentación de su solicitud de empadronamiento ante la Tesorería o Hacienda Municipal u Oficialía Mayor de Padrón y Licencias en su caso, haciendo uso de las formas aprobadas y proporcionando los datos y los documentos que la misma exija, a más tardar, el día anterior al que vayan a dar principio a la explotación de las diversiones;
 
 b) Presentar los avisos de cambio de giro o de domicilio, suspensión de actividades, traspaso o clausura, ante las mismas autoridades, previamente a la fecha en que ocurran tales hechos o circunstancias;
 
 II. Cuando la explotación se realice en forma eventual o si realizándose permanentemente, no se cuenta con establecimiento fijo:
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
 a) Presentar un informe ante la Tesorería o Hacienda Municipal u Oficialía Mayor de Padrón y Licencias en su caso, que indique el período durante el que se realizarán los hechos o actos que originen el impuesto a más tardar, el día anterior al que se inicien;
-
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
 
 b) Otorgar garantía, a satisfacción de la Tesorería o Hacienda Municipal, u Oficialía Mayor de padrón y licencias en su caso, en alguna de las formas previstas en esta Ley, que no será inferior al impuesto estimado, correspondiente a un día de actividad;
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
 c) Dar el aviso correspondiente, en los casos de ampliación del período de explotación, ante la Tesorería o Hacienda Municipal, u Oficialía Mayor de Padrón y Licencias en su caso, a más tardar, el último día que comprende el aviso cuya vigencia se vaya a ampliar;
 
-*ADICIONADO, P.O. 11 DE MAYO DE 1995*
-
-En el caso de que se utilicen medios electrónicos para la expedición de boletos o control de asistencia a los eventos, espectáculos o diversiones públicas, las personas físicas o jurídicas responsables de la operación de estos medios, previamente pondrán a disposición de la autoridad municipal los manuales de operación de los sistemas; y entregar al día siguiente los reportes de resultados que se les soliciten.
-
-*REFORMADA, P.O. 6 DE JULIO DE 2021*
+En el caso de que se utilicen medios electrónicos para la expedición de boletos o control de asistencia a los eventos, espectáculos o diversiones públicas, las personas físicas o jurídicas responsables de la operación de estos medios, previamente pondrán a disposición de la autoridad municipal los manuales de operación de los sistemas; y entregar al día siguiente los reportes de resultados que se les soliciten;
 
 III. Presentar ante la Tesorería o Hacienda Municipal, u Oficialía Mayor de Padrón y Licencias en su caso, para su resello, el boletaje que será utilizado, cuando menos, un día antes de que se verifique la diversión;
 
 IV. No vender boletos en tanto no estén resellados por la Autoridad Municipal;
 
 V. Permitir a los supervisores que designe la Autoridad Municipal, la verificación o determinación del pago del impuesto, dándoles las facilidades que requieran para su cumplimiento; y
-
-*REFORMADA, P.O. 6 DE JULIO DE 2021*
 
 VI. En general, adoptar las medidas de control que, para la correcta determinación de este impuesto, establezca la Tesorería o Hacienda Municipal.
 
@@ -1016,7 +854,9 @@ I. Los bienes inmuebles en que se exploten diversiones públicas, cuando sean pr
 
 II. El equipo y las instalaciones que se utilicen en la diversión.
 
-#### Capítulo IV · Impuesto sobre Matanza de Ganado, Aves y otras Especies Animales
+#### CAPITULO IV · Impuesto Sobre Matanza de Ganado,
+
+Aves y otras Especies Animales
 
 ###### Artículo 81.
 
@@ -1034,17 +874,15 @@ Es base para el pago de este impuesto, el número de animales sacrificados.
 
 ###### Artículo 84.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
 El pago de este impuesto se hará en forma anticipada, en la Tesorería o Hacienda Municipal o en el Rastro Municipal, a los recaudadores autorizados para este fin, cuando en este se efectúe el sacrificio.
 
 ###### Artículo 85.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
 Los contribuyentes de este impuesto están obligados a efectuar la matanza de animales en los Rastros Municipales o en los lugares que para ese efecto autorice el Presidente Municipal, debiendo dar aviso a la Tesorería o Hacienda Municipal. Asimismo, están obligados a comprobar la propiedad de los animales.
 
-#### Capítulo V · Impuesto sobre Posesión y Explotación de Carros Fúnebres
+#### CAPITULO V · Impuesto Sobre Posesión y Explotación
+
+de Carros Fúnebres
 
 ###### Artículo 86.
 
@@ -1060,8 +898,6 @@ Es base para el pago de este impuesto, el número de unidades que se tengan en e
 
 ###### Artículo 89.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
 El pago de este impuesto se hará en la Tesorería o Hacienda Municipal o en las instituciones bancarias autorizadas para ese fin, a más tardar, el día veinte de cada mes. Respecto a las unidades que sean registradas después de transcurrido dicho plazo, se efectuará el pago simultáneamente al registro correspondiente.
 
 ###### Artículo 90.
@@ -1070,19 +906,13 @@ Estarán exentas del pago de este impuesto, las instituciones de asistencia y se
 
 ###### Artículo 91.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
 Los contribuyentes de este impuesto, simultáneamente a la presentación de su solicitud de empadronamiento, deberán presentar a la Tesorería o Hacienda Municipal, una relación de las unidades que posean y exploten, así como todos los datos que ésta exija, manifestando las altas y bajas de dichas unidades cuando éstas ocurran.
 
-#### Capítulo VI · Del Impuesto Predial
+#### CAPITULO VI · Del Impuesto Predial
 
 ###### Artículo 92.
 
-*REFORMADO, P.O. 9 DE DICIEMBRE DE 1997*
-
 Es objeto del impuesto predial, según el caso, la propiedad, la copropiedad, el condominio, la posesión, el usufructo y el derecho de superficie de predios, así como de las construcciones edificadas sobre los mismos.
-
-*REFORMADO, P.O. 23 DE NOVIEMBRE DE 2019*
 
 Para los efectos de este impuesto, se estará a las definiciones que sobre diversos conceptos contiene la Ley de Catastro Municipal del Estado de Jalisco.
 
@@ -1110,8 +940,6 @@ IX. Los propietarios de predios donde se ubiquen plantas de beneficio, estableci
 
 ###### Artículo 94.
 
-*REFORMADO, P.O. 9 DE DICIEMBRE DE 1997*
-
 La determinación de la base del impuesto predial se sujetará a las siguientes disposiciones:
 
 I. La base de este impuesto será el valor fiscal de los predios y de las construcciones o edificaciones;
@@ -1122,35 +950,25 @@ III. Asimismo, el valor fiscal deberá ser determinado y declarado por los contr
 
 IV. Los contribuyentes determinarán y declararán el valor fiscal en los formatos autorizados;
 
-V. La determinación y declaración del valor fiscal deberá comprender las superficies, tanto del terreno como de las construcciones permanentes realizadas en el mismo, aún cuando un tercero tenga derecho sobre ellas;
+IV. La determinación y declaración del valor fiscal deberá comprender las superficies, tanto del terreno como de las construcciones permanentes realizadas en el mismo, aún cuando un tercero tenga derecho sobre ellas;
 
-VI. Para determinar el valor fiscal se estará al valor de los predios y en su caso de las construcciones, mismo que deberá apegarse al valor real, considerando a éste como el que rija en el mercado, por metro cuadrado, durante el último bimestre del año inmediato anterior;
+V. Para determinar el valor fiscal se estará al valor de los predios y en su caso de las construcciones, mismo que deberá apegarse al valor real, considerando a éste como el que rija en el mercado, por metro cuadrado, durante el último bimestre del año inmediato anterior;
 
-VII. La autoridad catastral deberá proporcionar a los contribuyentes que así lo soliciten, los valores y demás datos de los predios de su propiedad existentes en dicha dependencia, para la elaboración de la citada determinación y declaración;
+VI. La autoridad catastral deberá proporcionar a los contribuyentes que así lo soliciten, los valores y demás datos de los predios de su propiedad existentes en dicha dependencia, para la elaboración de la citada determinación y declaración;
 
-VIII. Si el causante acepta tanto los valores como los datos proporcionados por la autoridad catastral, así como la determinación del valor fiscal y la liquidación correspondiente para el impuesto predial, podrá optar por efectuar el pago, con lo cual se tendrá por cumplida la obligación de la declaración, sin necesidad de ningún otro aviso o manifestación; y sin perjuicio de poder intentar las acciones a que se refiere el artículo 55 de esta Ley;
+VII. Si el causante acepta tanto los valores como los datos proporcionados por la autoridad catastral, así como la determinación del valor fiscal y la liquidación correspondiente para el impuesto predial, podrá optar por efectuar el pago, con lo cual se tendrá por cumplida la obligación de la declaración, sin necesidad de ningún otro aviso o manifestación; y sin perjuicio de poder intentar las acciones a que se refiere el artículo 55 de esta Ley;
 
-IX. Cuando el causante no acepte los valores o alguno de los datos proporcionados por la autoridad catastral, podrá solicitar la rectificación de los mismos;
-
-*REFORMADA, P.O. 6 DE JULIO DE 2021*
+VIII. Cuando el causante no acepte los valores o alguno de los datos proporcionados por la autoridad catastral, podrá solicitar la rectificación de los mismos;
 
 X. Si la resolución emitida por la autoridad catastral con motivo de la rectificación solicitada por el causante tampoco fuere aceptada, el contribuyente podrá presentar ante la Tesorería o Hacienda Municipal, un avalúo por su cuenta y costo, que comprenda las características particulares del inmueble a valor real, y que sea realizado por perito valuador acreditado en los términos de la Ley de Catastro Municipal;
 
-*REFORMADA, P.O. 6 DE JULIO DE 2021*
-
 XI. Si el contribuyente incumple con lo establecido en las fracciones I, II, III y IV de este artículo, o bien los valores declarados y determinados sean inferiores a los valores de mercado, la Tesorería o Hacienda Municipal procederá a determinar el valor fiscal del predio y construcciones, con base en los datos del inmueble que proporcione la autoridad catastral, aplicando las tablas de valores unitarios aprobados por el Congreso del Estado, y publicados en los términos de la Ley de Catastro Municipal; y
-
-*REFORMADA, P.O. 25 DE JULIO DE 2000*
 
 XII. La aprobación y publicación de las tablas de valores unitarios a que se refiere la fracción anterior, deberán ser anteriores a la fecha de publicación de la Ley de Ingresos Municipal para el ejercicio fiscal en que las mismas vayan a tener vigencia. En caso de que no se publiquen tablas de valores para ese ejercicio fiscal, regirán los valores que hubieran sido aplicados en el ejercicio fiscal inmediato anterior.
 
 ###### Artículo 95.
 
-*REFORMADO, P.O. 9 DE DICIEMBRE DE 1997*
-
 La base del impuesto se cambiará:
-
-*REFORMADA, P.O. 23 DE NOVIEMBRE DE 2019*
 
 I. Cuando proceda la revaluación del predio, con construcciones o sin ellas, por efecto de alguna de las causas establecidas en la Ley de Catastro Municipal del Estado de Jalisco; y
 
@@ -1158,79 +976,53 @@ II. Cuando por cualquier circunstancia el valor fiscal con que esté registrado 
 
 ###### Artículo 96.
 
-*REFORMADO, P.O. 9 DE DICIEMBRE DE 1997*
-
 La nueva base surtirá efectos:
 
 I. A partir del primer bimestre del ejercicio fiscal en que el valor se declaró o debió haber sido declarado por el contribuyente, conforme a las disposiciones del artículo 94 de esta Ley;
 
-*REFORMADA, P.O. 25 DE JULIO DE 2000*
-
 II. A partir del siguiente bimestre a aquél en que se le notifique el nuevo avalúo, cuando éste sea efectuado de conformidad con lo dispuesto en el artículo 95 de esta Ley;
-
-*REFORMADA, P.O. 25 DE JULIO DE 2000*
 
 III. A partir del bimestre siguiente a aquél en que se produzca el hecho, acto o contrato que le dé origen; y
 
-*ADICIONADA, P.O. 25 DE JULIO DE 2000*
-
-IV. A partir del siguiente bimestre a aquel en que se encuentre cubierto el impuesto predial, en los casos de valuación masiva o motivada por permisos de construcción y manifestaciones espontáneas de los contribuyentes, si resultara incremento en el impuesto a cargo del contribuyente y estuviere al corriente de dicho pago.
+IV. A partir del siguiente bimestre a aquél en que se encuentre cubierto el impuesto predial, en los casos de valuación masiva o motivada por permisos de construcción y manifestaciones espontáneas de los contribuyentes, si resultara incremento en el impuesto a cargo del contribuyente y estuviere al corriente de dicho pago.
 
 ###### Artículo 97.
-
-*REFORMADA, P.O. 6 DE JULIO DE 2021*
 
 Cuando el contribuyente incumpla con lo establecido en las fracciones I y II del artículo 94 de esta ley y no se hayan obtenido los elementos técnicos necesarios para determinar el valor fiscal correspondiente al predio, la Tesorería o Hacienda Municipal solicitará a la autoridad catastral, proceda a valuar el mismo provisionalmente con apoyo en los datos de que disponga, cuidando que los valores aplicados se asemejen a los valores reales de predios con características similares. El valor así determinado surtirá efectos de valor fiscal.
 
 ###### Artículo 98.
 
-*REFORMADO, P.O. 9 DE DICIEMBRE DE 1997*
-
 El impuesto predial se causará y pagará, conforme a las bases, tasas, cuotas y tarifas que fijen las leyes de ingresos municipales.
 
 ###### Artículo 99.
-
-*REFORMADO, P.O. 9 DE DICIEMBRE DE 1997*
 
 En los casos de predios urbanos baldíos colindantes a un predio edificado, podrá aplicársele la tasa establecida en la ley de ingresos municipal, respectiva a predios urbanos edificados, cuando su uso se destine como accesorio del predio construido, previo dictamen de la autoridad catastral y a solicitud del propietario del predio edificado.
 
 ###### Artículo 100.
 
-*REFORMADO, P.O. 9 DE DICIEMBRE DE 1997*
+En los casos en que los predios urbanos baldíos cuyas áreas constituyan jardines ornamentales, tengan un mantenimiento adecuado y permanente y sea visible desde el exterior, previa reclasificación realizada por la autoridad catastral correspondiente, se les aplicará una tarifa inferior o igual a .5, que sea establecida en la ley de ingresos municipal aplicable, sobre la tasa del impuesto predial respectivo.
 
-En los casos en que los predios urbanos baldíos cuyas áreas constituyan jardines ornamentales, tengan un mantenimiento adecuado y permanente y sea visible desde el exterior, previa reclasificación realizada por la autoridad catastral correspondiente, se les aplicará una tarifa inferior o igual a.5, que sea establecida en la ley de ingresos municipal aplicable, sobre la tasa del impuesto predial respectivo.
-
-###### Artículo 100-Bis.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2021*
+###### Artículo 100 Bis.
 
 En los casos en que la persona física o jurídica lleve a cabo la naturación del techo de su propiedad o implemente jardines verticales, y lo acredite mediante constancia expedida por la dependencia municipal para verificar el cumplimiento de las normas de edificación, en la cual certifique el cumplimiento de los lineamientos de la norma estatal de naturación de techo, la Tesorería o Hacienda Municipal podrá aplicar un descuento sobre el pago del impuesto predial, en los siguientes términos:
 
-*REFORMADO, P.O. 8 DE AGOSTO DE 2017*
-
 I. Del 20% a los contribuyentes que lleven a cabo la naturación extensiva del techo de su propiedad; y
 
-*REFORMADO, P.O. 8 DE AGOSTO DE 2017*
+II. Del 30% a los contribuyentes que lleven a cabo la naturación intensiva del techo de su propiedad o implemente jardines verticales
 
-II. Del 30% a los contribuyentes que lleven a cabo la naturación intensiva del techo de su propiedad o implemente jardines verticales.
-
-###### Artículo 100-Ter.
-
-*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2023*
+###### Artículo 100 Ter.
 
 El municipio podrá otorgar un beneficio fiscal hasta del 25% consistente en la aplicación de un descuento sobre el impuesto predial a los contribuyentes propietarios de bienes inmuebles que implementen, y acrediten mediante constancia expedida por la dependencia municipal correspondiente, por la instalación de un sistema de captación de agua pluvial, o la instalación de un sistema fotovoltaico que garantice una disminución de al menos un 50% en el consumo de energía eléctrica.
 
 ###### Artículo 101.
 
-(DEROGADO, P.O. 27 DE DICIEMBRE DE 1997)
+Se deroga.
 
 ###### Artículo 102.
 
-(DEROGADO, P.O. 27 DE DICIEMBRE DE 1997)
+Se deroga.
 
 ###### Artículo 103.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2021*
 
 El pago de este impuesto deberá efectuarse dentro de los primeros quince días del primer mes de cada bimestre, en la oficina recaudadora que le corresponda al contribuyente, por la ubicación del predio, o en la recaudadora autorizada por la Tesorería o Hacienda Municipal, o en cualquier institución bancaria autorizada para tal efecto.
 
@@ -1238,35 +1030,25 @@ Podrán hacerse pagos anticipados, sin perjuicio del cobro de diferencias por ca
 
 Tratándose de ejidos y comunidades agrarias, el pago del impuesto podrá efectuarse, dentro del plazo general a que se refiere el párrafo primero de este artículo, o bien, por anualidades vencidas, durante el mes de enero del año siguiente al que corresponda el pago.
 
-*REFORMADO, P.O. 3 DE MARZO DE 2011*
-
 En las leyes de ingresos de cada municipio, el ayuntamiento correspondiente podrá establecer estímulos fiscales, tarifas y descuentos en materia de impuesto predial, así como los sujetos, condiciones y términos para su aplicación, de conformidad con las disposiciones de la ley en materia de promoción económica y de este ordenamiento.
 
 ###### Artículo 104.
-
-*REFORMADO, P.O. 25 DE JULIO DE 2000*
 
 Quedan exentos del pago de este impuesto los bienes del dominio público de la Federación, del Estado y de sus municipios, salvo que tales bienes sean utilizados por entidades paraestatales o por particulares, bajo cualquier título, para fines administrativos o propósitos distintos de los de su objeto público.
 
 ###### Artículo 105.
 
-*REFORMADO, P.O. 26 DE AGOSTO DE 2014*
-
-Tratándose de bienes inmuebles afectos al Patrimonio Cultural, sus titulares pagarán el impuesto predial multiplicando el monto del mismo por la tarifa aplicable que desde el.4 y hasta el.05 establezcan las leyes de ingresos municipales.
+Tratándose de bienes inmuebles afectos al Patrimonio Cultural, sus titulares pagarán el impuesto predial multiplicando el monto del mismo por la tarifa aplicable que desde el .4 y hasta el .05 establezcan las leyes de ingresos municipales.
 
 Para los efectos de esta ley y de las leyes de ingresos municipales, se considerarán bienes inmuebles afectos al Patrimonio Cultural, aquellos predios o fincas que se encuentren inscritos en el Inventario del Patrimonio Cultural del Estado de Jalisco o cuenten con Declaratoria.
 
-A los predios propiedad de las asociaciones religiosas legalmente constituidas, se les aplicará una tarifa de factor.5 sobre la base que resulte al aplicar la ley de ingresos municipal que corresponda.
+A los predios propiedad de las asociaciones religiosas legalmente constituidas, se les aplicará una tarifa de factor .5 sobre la base que resulte al aplicar la ley de ingresos municipal que corresponda.
 
 ###### Artículo 106.
-
-*REFORMADO, P.O. 9 DE DICIEMBRE DE 1997*
 
 El monto del impuesto se determinará de conformidad con las bases, tasas, cuotas y tarifas que al efecto establezcan las leyes de ingresos municipales en vigor, de acuerdo a las disposiciones de los artículos 94 y 95 de esta Ley.
 
 Para calcular el monto este (sic) del impuesto predial a pagar, se procederá a multiplicar el valor fiscal por la tasa que le corresponda, determinada en la respectiva ley de ingresos municipal, adicionándole además la cuota fija que se establezca en el mismo ordenamiento y, en su caso, multiplicándolo por la tarifa correspondiente.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 22 DE DICIEMBRE DE 2018*
 
 En el caso de las Leyes de Ingresos que prevean una forma de cálculo distinta a la señalada en el párrafo anterior, se aplicará para el cálculo del monto del impuesto el procedimiento previsto en la propia Ley de Ingresos del Municipio que corresponda.
 
@@ -1276,65 +1058,43 @@ Tratándose de cementerios, el impuesto a pagar durante el año, se liquidará s
 
 ###### Artículo 108.
 
-*REFORMADO, P.O. 30 DE OCTUBRE DE 2010*
-
 En caso de predios no empadronados de excedencias, construcciones, reconstrucciones o ampliaciones no manifestadas por cualquier causa, la liquidación comprenderá cinco años anteriores a la fecha de que la autoridad catastral lo detecte, salvo que el causante pruebe que tales hechos y omisiones ocurrieron con fecha ulterior, y la liquidación se aplicará a partir del siguiente bimestre de su manifestación.
 
 Cuando el contribuyente se encuentre al corriente del pago del impuesto predial de la parte registrada y acuda espontáneamente ante la autoridad municipal a realizar la manifestación, la autoridad expedirá dentro de los 10 días hábiles siguientes constancia en la cual establezca que es acreedor a dicho beneficio fiscal.
 
 ###### Artículo 109.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2021*
-
 Para los efectos del cambio de la base del impuesto, los sujetos del mismo, están obligados a presentar los avisos correspondientes ante la Tesorería o Hacienda Municipal respectiva, dentro de los sesenta días naturales siguientes al que se celebren o se realicen, según el caso, los contratos, permisos, hechos o actos siguientes:
 
 I. De compraventa, venta con reserva de dominio, promesa de venta o cualquier otro translativo de dominio de bienes inmuebles;
 
-II. De construcción, reconstrucción, ampliación, modificación, demolición de construcciones ya existentes; y
-
-*ADICIONADA, P.O. 9 DE DICIEMBRE DE 1997*
+II. De construcción, reconstrucción, ampliación, modificación, demolición de construcciones ya existentes;
 
 III. De urbanización de predios; y
 
-*REFORMADA, P.O. 9 DE DICIEMBRE DE 1997*
-
 IV. De fusión, subdivisión y relotificación de predios.
-
-*REFORMADO, P.O. 23 DE NOVIEMBRE DE 2019*
 
 Se tendrán por cumplidas estas obligaciones, respecto a la fracción I, con la presentación de los avisos exigidos por esta ley, para el pago del impuesto sobre transmisiones patrimoniales; y para las fracciones II, III y IV, con los avisos que señale la Ley de Catastro Municipal del Estado de Jalisco.
 
 ###### Artículo 110.
 
-*REFORMADO, P.O. 9 DE DICIEMBRE DE 1997*
-
 Los sujetos del impuesto deberán manifestar a la autoridad catastral que corresponda al lugar de la ubicación del predio, sus cambios de domicilio, dentro de los quince días siguientes a aquél en que se efectúen. Si no lo hicieren se tendrá como domicilio, para todos los efectos legales, el que hubiesen señalado anteriormente o, en su defecto, el predio mismo.
 
 ###### Artículo 111.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2021*
-
 Las autoridades judiciales o administrativas previamente al remate de inmuebles, recabarán de la Tesorería o Hacienda Municipal un informe sobre los créditos fiscales que con motivo del inmueble se hayan originado hasta la fecha de la subasta.
-
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
 
 Si del informe apareciese algún crédito fiscal insoluto, la autoridad retendrá del producto del remate la cantidad suficiente a cubrirlo, remitiéndola inmediatamente a la Tesorería o Hacienda Municipal para que ésta extienda y envíe el recibo correspondiente, que será entregado al adquirente del inmueble.
 
-#### Capítulo VII · Impuesto sobre Transmisiones Patrimoniales
+#### CAPITULO VII · Impuesto Sobre Transmisiones Patrimoniales
 
 ###### Artículo 112.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE ABRIL DE 1999*
-
 Es Objeto de este impuesto, el traslado del dominio, de la propiedad o de los derechos de copropiedad sobre bienes inmuebles, por cualquier hecho, acto o contrato, ya sea que comprendan el suelo, o el suelo y las construcciones adheridas a él, incluyendo los accesorios y las instalaciones especiales que pertenezcan al inmueble, siempre que se ubique en el territorio de los municipios que comprende el Estado, y que una misma operación no se grave dos veces.
 
-*REFORMADO, P.O. 1 DE ABRIL DE 1999*
+Para efectos de este artículo, se entiende que existe traslado de dominio o de derechos de propiedad o copropiedad de bienes inmuebles siempre que se realice:
 
-Para efectos de este artículo se entiende que existe traslado de dominio o de derechos de propiedad o copropiedad de bienes inmuebles siempre que se realice:
-
-*REFORMADA, P.O. 21 DE FEBRERO DE 2017*
-
-I. Todo acto por el que se transmita la propiedad, incluyendo la donación, la que ocurra por causa de muerte y la aportación a toda clase de asociaciones o sociedades, a excepción de las que se realicen al constituírse la sociedad conyugal.
+I. Todo acto por el que se transmita la propiedad, incluyendo la donación, la que ocurra por causa de muerte y la aportación a toda clase de asociaciones o sociedades, a excepción de las que se realicen al constituirse la sociedad conyugal.
 
 II. La compraventa en la que el vendedor se reserva la propiedad, aun cuando la transferencia de ésta opere con posterioridad;
 
@@ -1346,11 +1106,7 @@ V. La fusión de sociedades;
 
 VI. La dación en pago y la liquidación, reducción de capital, pago en especie de remanentes utilidades o dividendos de asociaciones o sociedades civiles o mercantiles;
 
-*REFORMADA, P.O. 9 DE DICIEMBRE DE 1997*
-
 VII. La constitución de usufructo o su acrecentamiento, transmisión de la nuda propiedad, así como la extinción del usufructo;
-
-*REFORMADA, P.O. 9 DE DICIEMBRE DE 1997*
 
 VIII. Usucapión o Prescripción positiva;
 
@@ -1370,39 +1126,27 @@ a) En el acto en que el fideicomisario designado ceda sus derechos o dé instruc
 
 b) En el acto en que el fideicomitente ceda sus derechos, si entre éstos se incluye el de que los bienes se transmitan a su favor;
 
-*REFORMADA, P.O. 9 DE DICIEMBRE DE 1997*
-
 XI. La división, liquidación de la copropiedad o de la sociedad conyugal o legal, por lo que se refiere a los excedentes del valor que le correspondería a la porción de cada copropietario o cónyuge;
 
-*REFORMADA, P.O. 25 DE FEBRERO DE 1999*
-
-XII. Las transmisiones de la propiedad realizadas en procedimientos judiciales o administrativos, exceptuándose los casos previstos por el inciso b) de la fracción II del artículo 975 de la Ley Federal del Trabajo, en cuyo caso se les aplicará el factor 0.03 sobre el monto del impuesto de transmisiones patrimoniales que les corresponda pagar;
-
-*REFORMADA, P.O. 9 DE DICIEMBRE DE 1997*
+XII. Las transmisiones de la propiedad realizadas en procedimientos judiciales o administrativos, exceptuándose los casos previstos por el inciso b) de la fracción II del artículo 975 de la Ley Federal del Trabajo, en cuyo caso se les aplicara (sic) el factor 0.03 sobre el monto del impuesto de transmisiones patrimoniales que les corresponda pagar;
 
 XIII. La constitución y transmisión del derecho de superficie;
 
-XIV. (DEROGADA, P.O. 29 DE JUNIO DE 1991)
+XIV. Se deroga;
 
-XIV. bis. (DEROGADA, P.O. 28 DE FEBRERO DE 2004)
+XIV. Bis. Derogada;
 
-XV. Cualquier otro acto o contrato por el que se transmitan bienes inmuebles o derechos sobre los mismos.
-
-*REFORMADA [N. DE E. REPUBLICADA], P.O. 2 DE DICIEMBRE DE 2014*
-
-XVI. Las transmisiones que se realicen mediante actos o contratos objeto de este impuesto, por personas físicas o morales a las que se les lleve a cabo una auditoría ambiental por parte de la Secretaría de Medio Ambiente y Desarrollo Territorial, misma que deberá emitir el dictamen técnico respectivo sobre la procedencia de la solicitud para la obtención de estímulos fiscales en actividades de prevención y disminución de la contaminación ambiental, de conformidad con la Ley Estatal del Equilibrio Ecológico y la Protección al Ambiente; o bien, que la dirección o departamento de ecología o medio ambiente del municipio de que se trate, lleve a cabo una inspección ambiental a dichas personas y como resultado de la misma se obtenga la aprobación del municipio respectivo de este estímulo fiscal por actividades de prevención y disminución de la contaminación ambiental, conforme al reglamento de ecología o medio ambiente municipal correspondiente; podrán ser beneficiados en las leyes de ingresos correspondiente con la aplicación de una tarifa de factor 0.4 sobre el monto del impuesto, o la aplicación de la tarifa que se establezca en la ley de ingresos correspondiente.
+XV. cualquier otro acto o contrato por el que se transmitan bienes inmuebles o derechos sobre los mismos.
 
 Tratándose de permutas, se considerará que se efectúan dos adquisiciones.
 
-###### Artículo 113.
+XVI. Las transmisiones que se realicen mediante actos o contratos objeto de este impuesto, por personas físicas o morales a las que se les lleve a cabo una auditoría ambiental por parte de la Secretaría de Medio Ambiente y Desarrollo Territorial, misma que deberá emitir el dictamen técnico respectivo sobre la procedencia de la solicitud para la obtención de estímulos fiscales en actividades de prevención y disminución de la contaminación ambiental, de conformidad con la Ley Estatal del Equilibrio Ecológico y la Protección al Ambiente; o bien, que la dirección o departamento de ecología o medio ambiente del municipio de que se trate, lleve a cabo una inspección ambiental a dichas personas y como resultado de la misma se obtenga la aprobación del municipio respectivo de este estímulo fiscal por actividades de prevención y disminución de la contaminación ambiental, conforme al reglamento de ecología o medio ambiente municipal correspondiente; podrán ser beneficiados en las leyes de ingresos correspondiente con la aplicación de una tarifa de factor 0.4 sobre el monto del impuesto, o la aplicación de la tarifa que se establezca en la ley de ingresos correspondiente.
 
-*REFORMADO, P.O. 1 DE ABRIL DE 1999*
+###### Artículo 113.
 
 Es sujeto de este impuesto la persona física o jurídica que, como resultado de cualquiera de los actos jurídicos o contratos a que se refiere el artículo inmediato anterior, adquiera el dominio, derechos de propiedad, copropiedad o cualquier derecho real sobre uno o más bienes inmuebles.
 
 ###### Artículo 114.
-
-*REFORMADO, P.O. 10 DE SEPTIEMBRE DE 2019*
 
 En la determinación de la base del impuesto sobre transmisiones patrimoniales, se aplicarán las siguientes disposiciones:
 
@@ -1416,19 +1160,13 @@ Tratándose de la transmisión, cualquiera que sea la forma en que se haga, de i
 
 Por lo que ve al destino o uso del inmueble materia de la operación, el adquiriente lo manifestará en el contrato o escritura pública, bajo protesta de decir verdad; en caso que manifieste destino o uso habitacional unifamiliar y posteriormente lo destine a otro uso o fin diverso, el adquiriente deberá pagar el diferencial, de haberlo, con actualización y recargos correspondientes, conforme a lo dispuesto en los incisos a) y b) que anteceden.
 
-*REFORMADA, P.O. 23 DE NOVIEMBRE DE 2019*
-
 II. Tratándose de inmuebles que no cuenten con accesorios o instalaciones especiales, deberá presentarse avalúo practicado por perito valuador acreditado o dictamen de valor elaborado por la autoridad catastral, conforme a las disposiciones de la Ley de Catastro Municipal del Estado de Jalisco;
 
 III. Tratándose de inmuebles que cuenten con accesorios o instalaciones especiales, deberá practicarse avalúo por perito valuador acreditado;
 
 IV. Los peritos valuadores acreditados deberán presentar sus avalúos ante la autoridad catastral municipal para fines de revisión y, en su caso, aprobación;
 
-*REFORMADA, P.O. 6 DE JULIO DE 2021*
-
 V. Si las autoridades advierten que los avalúos consignan valores inferiores a los reales, se practicará nuevo avalúo por un perito valuador acreditado, con cargo a la Tesorería o Hacienda Municipal correspondiente, a efecto de dar cumplimiento a lo dispuesto en la fracción II de este artículo;
-
-*REFORMADA, P.O. 23 DE NOVIEMBRE DE 2019*
 
 VI. Cuando el contribuyente considere que el dictamen de valor asignado al inmueble, con base en lo preceptuado en la fracción I de este artículo, es superior al valor real, podrá solicitar la reclasificación de los datos catastrales, a fin de que la autoridad catastral haga la ratificación o rectificación según corresponda, en los términos de la Ley de Catastro Municipal del Estado de Jalisco;
 
@@ -1442,8 +1180,6 @@ X. Tratándose de permutas será base de este impuesto el 100% cien por ciento d
 
 XI. En los casos de transmisión o cesión de derechos hereditarios, o de disolución de copropiedad o de sociedad legal, la base del impuesto será el valor de la parte proporcional del bien o bienes que correspondan a los derechos que se transmiten o en que se incrementen las correspondientes porciones de los copropietarios o coherederos, determinado de acuerdo con lo señalado en las fracciones I y II de este artículo;
 
-*REFORMADA, P.O. 6 DE JULIO DE 2021*
-
 XII. Si en la disolución de copropiedad o de la sociedad legal se recurre a la compensación de valores pecuniarios que repercuta en los inmuebles a repartir, la Tesorería o Hacienda Municipal estará facultada para exigir que se acredite la existencia de los mismos a efecto de determinar este impuesto;
 
 XIII. Cuando los inmuebles que forman el patrimonio de la copropiedad o sociedad conyugal se ubiquen en distintos municipios, el excedente se cubrirá en aquél en que exista el mayor porcentaje de valor del patrimonio; y
@@ -1452,13 +1188,9 @@ XIV. En el caso de municipios que no cuenten con tablas de valores actualizadas,
 
 ###### Artículo 115.
 
-*REFORMADO, P.O. 7 DE DICIEMBRE DE 2006*
-
 El impuesto sobre transmisiones patrimoniales se causará y liquidará aplicando la tasa o tarifa que establezca la ley de ingresos de cada municipio a la base determinada conforme a las disposiciones del artículo 114 de esta ley.
 
 ###### Artículo 116.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2021*
 
 El pago de este impuesto deberá efectuarse ante la Tesorería o Hacienda Municipal respectiva y, en su caso, ante las oficinas recaudadoras de la Secretaría de la Hacienda Pública, dentro de los dos meses siguientes a la fecha del documento en que se haga constar el hecho, acto o contrato correspondiente, o en la que se verifique el suceso o el supuesto preestablecido en el documento constitutivo del acto jurídico.
 
@@ -1466,25 +1198,19 @@ Para los efectos del pago del impuesto en caso de escrituras, adjudicaciones o c
 
 ###### Artículo 117.
 
-*REFORMADO, P.O. 28 DE FEBRERO DE 2004*
-
 Quedan exentos del pago de este impuesto y en su caso de la responsabilidad solidaria:
 
 I. La Federación, el Estado y sus Municipios, respecto de la adquisición de bienes que se vayan a destinar al dominio público, que sean afectos al pago de este impuesto; salvo que tales bienes se destinen para ser usados por entidades paraestatales o por particulares, bajo cualquier título, para fines administrativos o propósitos distintos a los de su objeto público;
 
 II. Los Estados extranjeros por la adquisición de inmuebles, en caso de reciprocidad;
 
-III. La persona a quien por rescisión o cualquier otra ineficacia del contrato que conste en resolución judicial ejecutoriada, le hubieren sido devueltos los bienes o derechos que transmitió; y
+III. La persona a quien por rescisión o cualquier otra ineficacia del contrato que conste en resolución judicial ejecutoriada, le hubieren sido devueltos los bienes o derechos que trasmitió; y
 
-IV. Cuando por cualquier causa regresen los bienes o derechos al enajenante dentro de los 60 días naturales de la fecha en que se celebró el contrato de transmisión.
-
-*ADICIONADA, P.O. 23 DE JUNIO DE 2005*
+IV. Cuando por cualquier causa regresen los bienes o derechos al enajenante dentro de los 60 días naturales de la fecha en que se celebró el contrato de transmisión;
 
 V. Los trabajadores que encontrándose en huelga, acepten destinar sus salarios caídos o créditos laborales para la adquisición de partes sociales o activos de la empresa en la que laboran, o de nuevas empresas que reanudarán la producción de sus plantas para la fabricación de los mismos o similares bienes; así como a las empresas que dichos trabajadores constituyan, y a las personas morales donde las empresas de los trabajadores participen como socios o las empresas que adquieran bienes para participar con los trabajadores en conjunto a fin de reactivar las plantas industriales que estén en huelga.
 
 ###### Artículo 117 Bis.
-
-*ADICIONADO, P.O. 6 DE SEPTIEMBRE DE 2018*
 
 En los actos de sucesión testamentaria, intestamentaria, cláusula de beneficiario y cláusula testamentaria de predios rústicos o urbanos, en donde adquieran familiares en línea recta ascendente o descendente hasta el segundo grado o entre cónyuges, se harán las siguientes consideraciones tomando como base el valor del acervo hereditario:
 
@@ -1494,8 +1220,6 @@ II. Cuando se trate de dos o más inmuebles se deberán presentar los respectivo
 
 III. En los casos de sucesión testamentaria o intestamentaria, se tomará en cuenta para su aplicación la fecha que corresponda a la de escritura pública en donde se hayan protocolizado las constancias de juicio respectivo o se haya hecho constar la adjudicación de los bienes; en los casos de cláusula de beneficiario y/o cláusula testamentaria, será la de la fecha de defunción del propietario del inmueble correspondiente.
 
-*REFORMADA, P.O. 6 DE JULIO DE 2021*
-
 IV. En casos excepcionales y previo estudio socioeconómico del o de los adquirientes, el Tesorero o Encargado de la Hacienda Municipal podrá otorgar pago a plazos del impuesto causado, de acuerdo con lo que establece el artículo 50 de la presente Ley.
 
 En todos los casos para aplicar estos beneficios, se deberá presentar copia certificada de la escritura donde conste dichos actos.
@@ -1504,13 +1228,9 @@ Dichos beneficios fiscales deberán ser solicitados por los ayuntamientos al Con
 
 ###### Artículo 118.
 
-*REFORMADO, P.O. 9 DE DICIEMBRE DE 1997*
-
 Los notarios públicos o quienes hagan sus veces, las autoridades judiciales y los particulares, tratándose de documentos privados y otorgados fuera del Estado, así como los servidores públicos, en su caso, deberán dar aviso a la autoridad catastral municipal de los actos o contratos en que intervengan, cuando se transmita la propiedad o derechos sobre inmuebles, o se modifiquen los datos de éstos, aun cuando no resulten gravados por este impuesto.
 
 ###### Artículo 119.
-
-*REFORMADO, P.O. 9 DE DICIEMBRE DE 1997*
 
 Los avisos a que se refiere el artículo anterior, se harán en las formas oficiales autorizadas. Para tal efecto, los obligados deberán proporcionar los datos que en las mismas se requieran y acompañar los siguientes documentos:
 
@@ -1520,19 +1240,15 @@ II. Comprobante donde se acredite que no existe adeudo por concepto de impuesto 
 
 III. Si se trata de predios bajo el régimen de propiedad en condominio, deberá presentar:
 
-a) Copia de la escritura pública donde se haga constar el acto constitutivo del régimen de propiedad en condominio; con los elementos que establece el Código Civil del Estado;
+a). Copia de la escritura pública donde se haga constar el acto constitutivo del régimen de propiedad en condominio; con los elementos que establece el Código Civil del Estado;
 
-b) Copia del plano del condominio, conforme a las normas técnicas;
+b). Copia del plano del condominio, conforme a las normas técnicas;
 
-c) Descripción de las unidades en condominio, donde se precisen los lotes, departamentos o locales de áreas privativas; así como las áreas e instalaciones de uso común.
-
-*ADICIONADA, P.O. 25 DE JULIO DE 2000*
+c). Descripción de las unidades en condominio, donde se precisen los lotes, departamentos o locales de áreas privativas; así como las áreas e instalaciones de uso común; y
 
 IV. Dictamen de opinión de uso del suelo expedido por la dependencia encargada de la planeación urbana de la municipalidad, donde existan planes de desarrollo urbano.
 
 ###### Artículo 120.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE DICIEMBRE DE 1997*
 
 Los avisos deberán presentarse a la autoridad catastral municipal, dentro de los dos meses siguientes a la fecha del documento en que se haga constar el hecho, acto o contrato, o en que tenga verificativo el suceso o el supuesto preestablecido en el documento constitutivo del acto jurídico.
 
@@ -1546,8 +1262,6 @@ Los notarios, o quienes hagan sus veces, los registradores y las autoridades, no
 
 En todo caso, al margen de la matriz y en los testimonios o en los documentos privados, deberá asentarse la constancia de pago o la de que éste no se causa.
 
-*ADICIONADO, P.O. 9 DE DICIEMBRE DE 1997*
-
 El Notario que al formalizar un negocio traslativo de dominio, lo hiciere sin exigir que el avalúo lleve la aprobación de la autoridad catastral municipal, incurrirá en responsabilidad solidaria con quien resulte responsable de la omisión.
 
 ###### Artículo 122.
@@ -1556,11 +1270,9 @@ Tratándose de las partes que intervengan en la adquisición de bienes inmuebles
 
 ###### Artículo 123.
 
-*REFORMADO, P.O. 9 DE DICIEMBRE DE 1997*
-
 Para enajenar cualquier inmueble o transmitir algún derecho real, el causante deberá presentar comprobante donde se acredite que no existe adeudo por concepto de impuesto predial en la fecha en que se autoricen las escrituras, actos o contratos.
 
-#### Capítulo VIII · Impuesto sobre Explotación de Semovientes
+#### CAPITULO VIII · Impuesto sobre Explotación de Semovientes
 
 ###### Artículo 124.
 
@@ -1588,13 +1300,9 @@ Es base para el pago de este impuesto el número de animales que se tengan en ex
 
 ###### Artículo 127.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
 El pago de este impuesto se efectuará mensualmente en la Tesorería o Hacienda Municipal o en las instituciones de banca autorizadas para ese fin, a más tardar, el día veinte del mes siguiente al que se cause el impuesto, presentando declaración en la que se expresen los semovientes explotados durante el mes anterior.
 
 ###### Artículo 128.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2021*
 
 Queda exenta del pago de este impuesto la explotación de animales destinada al autoconsumo familiar o a la investigación, siempre que cualquiera de los dos hechos se compruebe a satisfacción de la Tesorería o Hacienda Municipal, y no excedan de:
 
@@ -1610,11 +1318,11 @@ V. Aves, 20 cabezas; y
 
 VI. Colmenas, 5 unidades.
 
-#### Capítulo IX · Impuestos Extraordinarios
+#### CAPÍTULO IX · IMPUESTOS EXTRAORDINARIOS
 
 ###### Artículo 129.
 
-Los Municipios podrán promover ante la Legislatura del Estado, la creación de un impuesto extraordinario para la realización de obras materiales de utilidad general, cuando la ejecución de éstas sea inaplazable y no se disponga de recursos suficientes para cubrir su costo.
+Los municipios podrán promover ante la Legislatura del Estado, la creación de un impuesto extraordinario para la realización de obras materiales de utilidad general, cuando la ejecución de éstas sea inaplazable y no se disponga de recursos suficientes para cubrir su costo.
 
 En este caso, el impuesto sólo estará vigente en tanto se recaudan los ingresos indispensables para cubrir el costo de la obra.
 
@@ -1626,15 +1334,11 @@ En la promoción con que se inicie la creación de un Impuesto Extraordinario, e
 
 El objeto, el sujeto, los responsables solidarios, la base, el pago y demás elementos constitutivos del impuesto, se determinarán en el decreto que en su caso expida el Congreso del Estado.
 
-#### Capítulo X · Del Impuesto sobre Negocios Jurídicos
+#### CAPITULO X · DEL IMPUESTO SOBRE NEGOCIOS JURÍDICOS
 
 ###### Artículo 131 bis.
 
-*ADICIONADO, P.O. 7 DE AGOSTO DE 1999*
-
 Es objeto de este impuesto:
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE JULIO DE 2000*
 
 I. La realización, celebración o expedición de los actos o contratos relativos a construcción, reconstrucción o ampliación de inmuebles.
 
@@ -1642,33 +1346,21 @@ En todos los casos en que se efectúen actos comprendidos en el párrafo anterio
 
 No se considerarán como objeto de este impuesto los casos de autoconstrucción. Se entiende que existe autoconstrucción cuando se agoten los siguientes requisitos:
 
-*REFORMADO, P.O. 25 DE JULIO DE 2000*
-
 1\. Que el propietario del terreno donde se efectúe la obra, sea quien la realice, ya sea personalmente o con el auxilio de no más de tres personas ajenas a su familia;
-
-*REFORMADO, P.O. 25 DE JULIO DE 2000*
 
 2\. Que la propiedad del terreno y de la construcción recaiga en una sola persona y que ésta acredite no poseer más propiedades, mediante certificación que al efecto expida la Dirección de Catastro; y
 
-*REFORMADO, P.O. 25 DE JULIO DE 2000*
-
 3\. Que el permiso de construcción esté expedido por las autoridades competentes, a nombre del propietario del inmueble, y que éste o su asesor acrediten su carácter de responsable de la obra.
-
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
 
 Para los efectos de la excepción anterior, la Tesorería o Hacienda Municipal podrá efectuar la declaratoria de no causación correspondiente, siempre que lo solicite el interesado, dentro de los treinta días siguientes de la iniciación de la obra, y compruebe encontrarse en el caso de autoconstrucción.
 
-*REFORMADA, P.O. 25 DE JULIO DE 2000*
-
 II. Son sujetos de este impuesto las personas físicas o jurídicas que asuman el costo de la obra en los actos o contratos. Será responsable solidario el propietario del bien;
-
-*REFORMADA, P.O. 25 DE JULIO DE 2000*
 
 III. Será base para el pago de este impuesto, el costo total de las obras que tengan por objeto la construcción, reconstrucción y ampliación de obras materiales, calculado conforme a las tablas de valores unitarios aprobadas por el Congreso del Estado;
 
-IV. Este impuesto se liquidará y pagará de conformidad con la tarifa que al efecto señale la Ley de ingresos del Municipio.
+Se abroga el párrafo;
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
+IV. Este impuesto se liquidará y pagará de conformidad con la tarifa que al efecto señale la Ley de ingresos del Municipio.
 
 Siempre que por virtud de algún acto o contrato público o privado, cualquier persona adquiera una propiedad como terreno, teniendo construcción al momento del acto o del otorgamiento del contrato respectivo, que no hubiera sido hecha por el adquirente del terreno, la Tesorería o Hacienda Municipal procederá a cobrar al sujeto pasivo la diferencia de los impuestos realmente causados y a imponer, como sanción pecuniaria, una multa hasta de tres tantos del crédito fiscal omitido, más accesorios, pues en estos casos y para los efectos de este impuesto se considera que no solamente se transmitió el terreno sin construir, sino también la construcción misma;
 
@@ -1676,11 +1368,7 @@ V. El pago de este impuesto se efectuará dentro de los plazos que a continuaci�
 
 En los casos de contratos de construcción, reconstrucción, ampliación o demolición de inmuebles, dentro de los treinta días siguientes a la fecha de firma del mismo. A falta de contrato escrito, dentro de los treinta días siguientes a la fecha de inicio de la construcción.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
 Independientemente de la fecha del contrato, los sujetos pasivos del impuesto están obligados a presentar por escrito, ante la Tesorería o Hacienda Municipal, un aviso de construcción, dentro de los diez días siguientes al inicio de la misma.
-
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
 
 Para los efectos de esta fracción, los contribuyentes presentarán declaración ante la Oficina de Recaudación correspondiente, o donde, en su caso lo disponga la Tesorería o Hacienda Municipal, a la que anexarán copia del documento en que se haga constar el acto o contrato gravado.
 
@@ -1690,23 +1378,13 @@ a) La Federación, el Estado y los municipios;
 
 b) Los contratos de construcción que celebren las empresas paraestatales y organismos descentralizados;
 
-*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
-
 c) Los contratos de construcción o financiamiento relativos a la edificación de viviendas de interés social, ubicadas en el cajón salarial menor a 2 veces el valor diario de la Unidad de Medida y Actualización; y
-
-*REFORMADO, P.O. 23 DE AGOSTO DE 2012*
 
 d) La realización de actos o contratos, cuando su objeto sea la construcción, reconstrucción y ampliación de inmuebles destinados a viviendas de interés social, unifamiliar y de tipo popular, según las definiciones previstas en la Ley de Ingresos del municipio que corresponda; en caso de no tenerla, se sujetará a la siguiente definición:
 
-*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
-
 1\. Se entiende por vivienda de interés social aquella cuyo valor catastral no exceda de quince veces el valor diario de la Unidad de Medida y Actualización, elevados al año en el área geográfica donde se localice el inmueble; y
 
-*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
-
 2\. Se entiende por vivienda popular aquella cuyo valor catastral no exceda de veinticinco veces el valor diario de la Unidad de Medida y Actualización, elevados al año, en el área geográfica donde se localice el inmueble; y
-
-*REFORMADA [N. DE E. REPUBLICADA], P.O. 2 DE DICIEMBRE DE 2014*
 
 VII. Las personas físicas o morales a las que se les lleve a cabo una auditoría ambiental por parte de la Secretaría de Medio Ambiente y Desarrollo Territorial, misma que deberá emitir el dictamen técnico respectivo sobre la procedencia de la solicitud para la obtención de estímulos fiscales en actividades de prevención y disminución de la contaminación ambiental, de conformidad con la Ley Estatal del Equilibrio Ecológico y la Protección al Ambiente; o bien, que la dirección o departamento de ecología o medio ambiente del municipio de que se trate, lleve a cabo una inspección ambiental a dichas personas y como resultado de la misma se obtenga la aprobación del municipio respectivo de este estímulo fiscal por actividades de prevención y disminución de la contaminación ambiental, conforme al reglamento de ecología o medio ambiente municipal correspondiente; podrán ser beneficiados en la ley de ingresos correspondiente con la aplicación de una tarifa de factor 0.4 sobre el monto del impuesto o la aplicación de la tarifa que se establezca en la ley de ingresos correspondiente.
 
@@ -1718,29 +1396,75 @@ No se dará trámite ni se registrará documento alguno si no obra en él dicha 
 
 En el caso de que las obligaciones estipuladas estén sujetas a alguna condición, se causará el impuesto como si fuesen puras y simples.
 
-#### Capítulo XI · IMPUESTO SOBRE ESPECTACULOS PUBLICOS
+#### CAPÍTULO XI · IMPUESTO SOBRE ESPECTÁCULOS PÚBLICOS
 
-##### Sección PRIMERA · Del Objeto
+##### SECCIÓN PRIMERA · DEL OBJETO
 
-###### Artículo 131 bis-A.
-
-*ADICIONADO, P.O. 7 DE DICIEMBRE DE 1999*
+###### Artículo 131 Bis-A.
 
 Es objeto del impuesto sobre espectáculos públicos, el ingreso que se obtenga por concepto de la explotación de los espectáculos como teatro, ballet, ópera, circo, lucha libre, box, taurinos, fútbol, basquetbol, beisbol, y demás espectáculos deportivos, excepto charrería; espectáculos de carpa, variedades, conciertos, audiciones musicales, exhibiciones de cualquier naturaleza y otros espectáculos de carácter artístico.
 
 No se considerarán objeto de este impuesto los ingresos que obtenga la Federación, el Estado y los Municipios por las diversiones y espectáculos públicos que directamente realicen. Tampoco se considerarán objeto de este impuesto los ingresos que se perciban por el boleto de entrada en los eventos de exposición para el fomento de actividades comerciales, industriales, agrícolas, ganaderas y de pesca, así como los ingresos que se obtengan por la celebración de eventos cuyos fondos se canalicen a instituciones asistenciales o de beneficencia.
 
-##### Sección SEGUNDA · De los Sujetos
+##### SECCIÓN SEGUNDA · DE LOS SUJETOS
 
-##### Sección TERCERA · De la Base y Cuota
+Son sujetos de este impuesto las personas físicas, jurídicas o unidades económicas que perciban los ingresos a que se refiere el artículo anterior.
 
-##### Sección CUARTA · Del Pago
+##### SECCIÓN TERCERA · DE LA BASE Y CUOTA
 
-##### Sección QUINTA · De las Obligaciones
+Es base para el pago de este impuesto el monto total de los ingresos obtenidos.
 
-### Título SEGUNDO · De los Derechos
+En la cuota, este impuesto se liquidará de conformidad con la tarifa que al efecto señale la Ley de Ingresos Municipal a que corresponda. En caso de que en una misma función se presenten dos o más espectáculos, el impuesto se causará con el porcentaje más alto.
 
-#### Capítulo I · Disposiciones Generales
+##### SECCIÓN CUARTA · DEL PAGO
+
+El pago de este impuesto deberá realizarse en la Oficina de la Tesorería o Hacienda Municipal correspondiente, ó en las Instituciones Bancarias autorizadas para este fin, dentro de los siguientes plazos:
+
+a) Cuando los espectáculos públicos se realicen permanentemente en establecimientos fijos, será a más tardar el día veinte del mes siguiente al que se hubiesen percibido los ingresos, presentando al efecto una declaración de los ingresos obtenidos en las formas aprobadas; y
+
+b) Cuando se trate de contribuyentes eventuales, al terminar cada actividad o función, efectuarán el pago diariamente.
+
+En el caso del párrafo anterior, la Tesorería o Hacienda Municipal podrá autorizar al contribuyente de que se trate, para enterar del impuesto causado, al siguiente día hábil de aquél en que se celebre la actividad o función.
+
+##### SECCIÓN QUINTA · DE LAS OBLIGACIONES
+
+Los contribuyentes de este impuesto cuando exploten los espectáculos públicos en establecimiento fijo, tienen, además las siguientes obligaciones:
+
+a) Presentarse ante la Tesorería o Hacienda Municipal u Oficialía de Padrón y Licencias en su caso, para llenar la solicitud para la obtención de su licencia de funcionamiento, haciendo uso de las formas aprobadas y proporcionando los requisitos que en ella se requieran, mínimo el día anterior al que vayan a dar principio a la explotación de los espectáculos;
+
+b) Presentar avisos de cambio de giro o domicilio, suspensión de actividades, traspaso ó clausura ante las autoridades mencionadas en el párrafo que antecede previamente a la fecha en que ocurran tales actos o circunstancias;
+
+c) Cuando los espectáculos públicos se realicen en forma eventual, o no cuenten con establecimiento fijo deberán:
+
+1\) Presentar un informe ante la Tesorería o Hacienda Municipal u Oficialía Mayor de Padrón y Licencias en su caso, que indique el período durante el que se realizarán los hechos o actos que originen el impuesto, a más tardar el día anterior al que se inicien;
+
+2\) Previamente al inicio de las actividades, otorgar garantía, a satisfacción de la Tesorería o Hacienda Municipal u Oficialía Mayor de Padrón y Licencias en su caso, en alguna de las formas previstas en esta ley, que no será inferior al impuesto estimado, correspondiente a un día de actividad;
+
+3\) Dar el aviso correspondiente, en los casos de ampliación del período de explotación, ante la Tesorería o Hacienda Municipal, u Oficialía Mayor de Padrón y Licencias en su caso, a más tardar, el último día que comprende el aviso cuya vigencia se vaya a ampliar;
+
+d) En el caso de que se utilicen medios electrónicos para la expedición de boletos o control de asistencia a los eventos, o espectáculos públicos, las personas físicas o jurídicas responsables de la operación de estos medios, previamente pondrán a disposición de la autoridad municipal los manuales de operación de los sistemas; y entregar al día siguiente los reportes de resultados que se les soliciten;
+
+e) Presentar ante la Tesorería o Hacienda Municipal u Oficialía Mayor de Padrón y Licencias en su caso, para su resello, el boletaje y el programa que corresponda a cada función, cuando menos un día antes de que se verifiquen los espectáculos;
+
+f) No vender boletos en tanto no están resellados por las autoridades municipales;
+
+g) Permitir a los supervisores que designe el ayuntamiento o sus oficinas de recaudación municipal, la verificación y determinación del pago del impuesto, dándoles las facilidades que requieran para su cumplimiento;
+
+h) En general, adoptar las medidas de control que, para la correcta determinación de este impuesto, establezca la Tesorería o Hacienda Municipal;
+
+i) Este impuesto, en ningún caso, deberá ser trasladado al espectador.
+
+Cuando los sujetos de este impuesto, obligados a otorgar garantía de acuerdo con lo dispuesto en el inciso c), numeral 2 de la fracción anterior no hubieran cumplido con tal obligación, la autoridad Municipal podrá suspender el espectáculo hasta en tanto no se garantice el pago del impuesto, para lo cual, el supervisor que se designe solicitará el auxilio de la fuerza pública.
+
+Quedan preferentemente afectos a garantizar el pago de este impuesto:
+
+a) Los bienes inmuebles en que se exploten espectáculos públicos, cuando sean propiedad de los contribuyentes de este impuesto; y
+
+b) El equipo y las instalaciones que se utilicen en el mencionado espectáculo.
+
+### TITULO SEGUNDO · DE LOS DERECHOS
+
+#### CAPÍTULO I · Disposiciones Generales
 
 ###### Artículo 132.
 
@@ -1758,7 +1482,7 @@ V. Agua y alcantarillado;
 
 VI. Rastro;
 
-VII. Registro Civil;
+VII. Registro civil;
 
 VIII. Certificaciones;
 
@@ -1772,13 +1496,9 @@ Los derechos por la prestación de servicios que proporcionan las diversas depen
 
 ###### Artículo 134.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
 El importe de las tasas o cuotas que para cada derecho señalan las Leyes de Ingresos Municipales, deberán ser cubiertos en la Tesorería o Hacienda Municipal o en el lugar que al efecto señale la misma.
 
 ###### Artículo 135.
-
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
 
 La dependencia o el servidor público que preste el servicio, por el cual se paguen los derechos, procederá a la realización del mismo, al presentarle el interesado el recibo oficial que acredite su pago ante la Tesorería o Hacienda Municipal; ningún otro comprobante justificará el pago correspondiente.
 
@@ -1788,15 +1508,11 @@ El servidor público que preste algún servicio por el que se cause un derecho, 
 
 ###### Artículo 137.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
 En caso de discrepancia acerca de la procedencia o cuantía del derecho, cuando de su pago dependa la prestación del servicio o el desarrollo de una actividad, la consignación del importe fijado por el Tesorero o Encargado de la Hacienda Municipal, en los términos establecidos por las Leyes Fiscales, dará lugar a la prestación de dicho servicio o al desarrollo de la actividad.
 
-#### Capítulo II · Licencias, Permisos y Registros
+#### CAPITULO II · Licencias, Permisos Y Registros
 
 ###### Artículo 138.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2021*
 
 Previo estudio que al efecto practiquen las autoridades municipales, las licencias se otorgarán por cada giro y no por domicilio o propietario. Se entiende por giro toda actividad concreta, ya sea comercial, industrial o de prestación de servicios, según la clasificación de los padrones de la Tesorería o Hacienda Municipal.
 
@@ -1806,8 +1522,6 @@ Los establecimientos que realicen diversas actividades concretas deberán obtene
 
 Las licencias otorgadas por la Autoridad Municipal no conceden a sus titulares derechos permanentes ni definitivos; en tal virtud, la autoridad que las expida podrá en cualquier momento en los casos que señala esta Ley, acordar su revocación sin derecho a devolución de cantidad alguna.
 
-*REFORMADO, P.O. 11 DE OCTUBRE DE 2011*
-
 En el caso de giros restringidos sobre venta y consumo de bebidas alcohólicas, se estará a lo dispuesto en la presente ley y demás disposiciones legales y reglamentarias aplicables.
 
 ###### Artículo 140.
@@ -1816,13 +1530,9 @@ Las licencias, permisos y registros a que se refiere este Capítulo, deberán ob
 
 ###### Artículo 141.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
-El período de refrendo de licencias, tanto en giros como en anuncios, se iniciará el primero de enero y concluirá el día último de febrero, pudiendo prorrogarse con carácter general cuando así lo determine, mediante acuerdo escrito, la Tesorería o Hacienda Municipal, no excediendo dicha prórroga del día último del mes de abril.
+El período de refrendo de licencias, tanto en giros como en anuncios, se iniciará el primero de enero y concluirá el día último de febrero, pudiendo prorrogarse con carácter general cuando así lo determine, mediante acuerdo escrito, la Tesorería o Hacienda Municipal, no excediendo dicha prórroga del día último del mes de abril
 
 ###### Artículo 142.
-
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
 
 En los casos de cambio de denominación o razón social, domicilio o actividad, traspaso de la negociación y clausura de actividades, los contribuyentes están obligados a devolver las licencias y las placas de inscripción a la Tesorería o Hacienda Municipal, simultáneamente a la presentación del aviso correspondiente.
 
@@ -1836,8 +1546,6 @@ Tratándose de los permisos a que se refiere este capítulo, serán solidariamen
 
 I. Las personas físicas o morales responsables de la colocación de los anuncios; y
 
-*REFORMADA, P.O. 6 DE JULIO DE 2021*
-
 II. Los propietarios de los muebles o inmuebles donde se instalen los anuncios. Estos se liberarán de la responsabilidad, dando aviso por escrito a la Tesorería o Hacienda Municipal de las existencias de dichos anuncios, dentro de los 15 días siguientes a su instalación.
 
 ###### Artículo 145.
@@ -1846,33 +1554,25 @@ Quedan exentos del pago de este derecho los anuncios que exclusivamente sirvan p
 
 ###### Artículo 146.
 
-*REFORMADO, P.O. 9 DE DICIEMBRE DE 1997*
-
 Los titulares de los bienes inmuebles donde se realicen acciones urbanísticas deberán pagar los derechos correspondientes, a efecto de obtener los dictámenes, autorizaciones, aprobaciones, licencias, permisos, aportaciones, incorporaciones y certificaciones que se establecen en la ley en materia de desarrollo urbano y en esta ley, conforme a las tarifas y cuotas que se autoricen en las leyes de ingresos municipales.
 
 ###### Artículo 147.
-
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Se aplicará una reducción de cuando menos el cincuenta por ciento de las cuotas y tarifas para determinar los derechos señalados en el artículo anterior, respecto de las acciones urbanísticas de vivienda promovidas o financiadas por las dependencias, organismos, fideicomisos y fondos públicos para la vivienda.
 
 Se aplicará una reducción de cuando menos el ochenta por ciento en las cuotas o tarifas para determinar los derechos señalados en el artículo anterior, respecto de las acciones urbanísticas que se realicen en bienes inmuebles afectos al Patrimonio Cultural del Estado, encauzados a su conservación y rehabilitación.
 
-#### Capítulo III · Inspección y Vigilancia
+#### CAPITULO III · Inspección y Vigilancia
 
 ###### Artículo 148.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2021*
-
 Los Contribuyentes sujetos a pago periódico por concepto de derechos por inspección y vigilancia para la seguridad pública, están obligados a otorgar una garantía equivalente hasta por el importe de seis mensualidades, cuando a juicio del Tesorero o Encargado de la Hacienda Municipal el giro no ofrezca las suficientes garantías de solvencia, o cuando la índole de las operaciones sea susceptible de sustraerse a la acción del fisco.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
-Tratándose de eventos que se vayan a realizar por una sola vez o por períodos limitados de tiempo, están obligados los contribuyentes a otorgar la garantía que señale el Tesorero o Encargado de la Hacienda Municipal.
+Tratándose de eventos que se vayan a realizar por una sola vez o por períodos limitados de tiempo, están obligados los contribuyentes a otorgar la garantía que señale el Tesorero o Encargado de la Hacienda Municipal
 
 ###### Artículo 149.
 
-Los derechos que las Leyes de ingresos municipales fijan mensualmente por la inspección y vigilancia para la seguridad pública, deberán ser cubiertos durante los días del primero al veinte del mes a que corresponda el pago, y los que se fijen en forma anual, durante el mes de enero de cada año.
+Los derechos que las leyes de ingresos municipales fijan mensualmente por la inspección y vigilancia para la seguridad pública, deberán ser cubiertos durante los días del primero al veinte del mes a que corresponda el pago, y los que se fijen en forma anual, durante el mes de enero de cada año.
 
 Cuando se trate de actividades eventuales que causen derechos por este concepto, el pago deberá efectuarse de la siguiente forma:
 
@@ -1880,7 +1580,7 @@ a) Si es posible controlar los ingresos, mediante declaración que deberá prese
 
 b) Si el pago debe efectuarse a cuota fija, previamente al acto que lo motiva.
 
-#### Capítulo IV · Inspección Sanitaria
+#### CAPITULO IV · Inspección Sanitaria
 
 ###### Artículo 150.
 
@@ -1900,7 +1600,7 @@ Las Agencias de Inhumaciones serán solidariamente responsables de los Derechos 
 
 Para los efectos del cobro de los Derechos por este concepto, se entenderá por Establo, Granja y Apiario, lo que sobre el particular señale el Art. 143.
 
-#### Capítulo V · Aseo Público
+#### CAPITULO V · Aseo Público
 
 ###### Artículo 154.
 
@@ -1908,57 +1608,47 @@ Sólo se causará el pago de Derechos por concepto de aseo público, cuando el s
 
 ###### Artículo 155.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
 Los usuarios que requieran servicios especiales de aseo público en forma constante, celebrarán contrato con el Ayuntamiento, en el cual se fijará, entre otros, la forma de prestación de éstos y el pago que corresponda, de conformidad a lo establecido en las Leyes de Ingresos Municipales. Dicho pago se efectuará en la Tesorería o Hacienda Municipal o en las Instituciones Bancarias autorizadas, dentro de los primeros cinco días del mes en que se cause.
 
 ###### Artículo 156.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
 Los derechos por aseo público a que se refiere esta Ley, cuando no se presten en forma constante y bajo contrato, deberán pagarse en la Tesorería o Hacienda Municipal previamente a la prestación del servicio. En caso que el servicio se preste en rebeldía del usuario, se le notificará el costo del mismo para que, en un término de cinco días, realice el pago correspondiente.
 
-#### Capítulo VI · Agua y Alcantarillado
+#### CAPITULO VI · Agua y Alcantarillado
 
 ###### Artículo 157.
-
-*REFORMADO, P.O. 18 DE AGOSTO DE 2012*
 
 La regulación de los derechos o cualquier otro ingreso que se establezcan por la prestación de los servicios públicos de agua potable, alcantarillado, tratamiento y disposición de aguas residuales y los procedimientos para su determinación, se sujetarán a lo previsto en la Ley del Agua para el Estado de Jalisco y sus Municipios.
 
 ###### Artículo 158.
 
-(DEROGADO, P.O. 18 DE AGOSTO DE 2012)
+Se deroga.
 
 ###### Artículo 159.
 
-(DEROGADO, P.O. 18 DE AGOSTO DE 2012)
+Se deroga.
 
 ###### Artículo 160.
 
-(DEROGADO, P.O. 18 DE AGOSTO DE 2012)
+Se deroga.
 
 ###### Artículo 161.
 
-(DEROGADO, P.O. 18 DE AGOSTO DE 2012)
+Se deroga.
 
-#### Capítulo VII · Rastro
+#### CAPITULO VII · Rastro
 
 ###### Artículo 162.
-
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
 
 Los Derechos que las Leyes de Ingresos Municipales fijen por este concepto deberán ser cubiertos en forma anticipada en la Tesorería o Hacienda Municipal, o en el Rastro Municipal, a los recaudadores autorizados para este fin, cuando en éste se efectúe el sacrificio.
 
 ###### Artículo 163.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
 El sacrificio de ganado, aves y otras especies, deberá efectuarse en los Rastros Municipales o en los lugares que para este efecto autorice el Presidente Municipal, debiendo dar aviso a la Tesorería o Hacienda Municipal para que ésta verifique el cobro de los derechos correspondientes.
 
 ###### Artículo 164.
 
-La autorización para el sacrificio fuera de los Rastros Municipales sólo se concederá, previo el pago de los Derechos que correspondan.
+La autorización para el sacrificio fuera de los Rastros Municipales sólo se concederá, previo el pago de los derechos que correspondan.
 
 ###### Artículo 165.
 
@@ -1974,7 +1664,7 @@ La Autoridad Municipal queda facultada para retener carnes, cuando sea descubier
 
 Igualmente, queda facultada para confiscar carnes no aptas para el consumo humano, las cuales deberán ser incineradas de inmediato.
 
-#### Capítulo VIII · Registro Civil
+#### CAPITULO VIII · Registro Civil
 
 ###### Artículo 168.
 
@@ -1990,27 +1680,21 @@ Los derechos que las Leyes de Ingresos Municipales fijen por este concepto, debe
 
 Los Oficiales del Registro Civil están obligados, en todos los casos, a consignar en las actas, el lugar y la hora en que se celebre el acto, así como el número del recibo oficial de pago de los derechos causados, cuando éste tenga verificativo en horas extraordinarias o a domicilio.
 
-###### Artículo 170 Bis.
-
-*ADICIONADO, P.O. 9 DE OCTUBRE DE 2014*
+###### Artículo 170 bis.
 
 Estarán exentos de derechos a que se refiere éste capítulo el registro de nacimientos, que se realicen en las oficinas del Registro Civil y dentro del horario de labores que establezca el Ayuntamiento, o bien, fuera de las oficinas o del horario, cuando exista causa justificada.
 
 Así mismo, estará exento del pago del derecho correspondiente, la expedición de la primera copia certificada del acta del registro de nacimiento.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 25 DE ENERO DE 2020*
-
 Las constancias de inexistencia expedidas por el Oficial del municipio en donde ocurrió el nacimiento y del Archivo General del Registro Civil del Estado, no tendrán costo alguno cuando tengan por objeto el registro extemporáneo.
 
-#### Capítulo IX · Certificaciones
+#### CAPITULO IX · Certificaciones
 
 ###### Artículo 171.
 
 Causarán los derechos a que se refiere este Capítulo, la expedición por parte de Servidores Públicos de los Ayuntamientos, de toda clase de certificados, certificaciones o copias de documentos existentes en los archivos de las oficinas municipales, a solicitud de los interesados.
 
 ###### Artículo 172.
-
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
 
 Los Derechos que las Leyes de Ingresos Municipales fijen por este concepto, deberán ser cubiertos en forma anticipada en la Tesorería o Hacienda Municipal, o en los lugares que ésta autorice para tal efecto.
 
@@ -2020,25 +1704,19 @@ No causarán el pago de derechos por certificaciones:
 
 I. Las que asiente la autoridad municipal respecto de la clausura de establecimientos, para fines fiscales;
 
-*REFORMADA, P.O. 9 DE OCTUBRE DE 2014*
-
 II. Las que las autoridades municipales asienten en los expedientes de los negocios que se tramitan ante ellas;
-
-*REFORMADA, P.O. 9 DE OCTUBRE DE 2014*
 
 III. Los certificados de buena conducta o de insolvencia que expida la autoridad municipal, y que se destinen para realizar trámites relativos a la educación; y
 
-*ADICIONADA, P.O. 9 DE OCTUBRE DE 2014*
-
 IV. Las que expidan los Oficiales del Registro Civil respecto de inexistencias de actas de nacimiento.
 
-#### Capítulo X · Seguridad Pública y Tránsito
+#### CAPITULO X · Seguridad Pública y Tránsito
 
 ###### Artículo 174.
 
 Los ingresos que por estos conceptos correspondan a los Municipios, se establecerán anualmente en las Leyes de Ingresos correspondientes.
 
-#### Capítulo XI · Derechos no Especificados
+#### CAPITULO XI · Derechos no Especificados
 
 ###### Artículo 175.
 
@@ -2046,13 +1724,11 @@ Causarán los derechos a que se refiere este Capítulo, aquellos otros servicios
 
 ###### Artículo 176.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
 Los Derechos que las Leyes de Ingresos Municipales fijen por este concepto, deberán ser cubiertos en la Tesorería o Hacienda Municipal o en los lugares que ésta autorice para tal efecto, dentro de los plazos que se señalen.
 
-### Título TERCERO · De los Productos
+### TITULO TERCERO · De Los Productos
 
-#### Capítulo I · Disposiciones Generales
+#### CAPITULO I · Disposiciones Generales
 
 ###### Artículo 177.
 
@@ -2070,35 +1746,23 @@ IV. Productos diversos.
 
 Para la percepción de estos ingresos se estará a lo dispuesto, según el caso, en esta Ley, en las Leyes de Ingresos Municipales, en los contratos o concesiones respectivos o en las escrituras constitutivas o decretos que den nacimiento a los establecimientos o empresas municipales y, en defecto de ellos, en las disposiciones legales que les sean aplicables.
 
-#### Capítulo II · Bienes Muebles e Inmuebles
+#### CAPITULO II · Bienes Muebles e Inmuebles
 
 ###### Artículo 179.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE NOVIEMBRE DE 2016*
-
 Sólo podrán ser enajenados o donados los bienes inmuebles municipales, en los casos previstos en las leyes, o cuando resulten antieconómicos en su conservación y mantenimiento conforme a las siguientes bases:
-
-*REFORMADA, P.O. 6 DE JULIO DE 2021*
 
 I. La Tesorería o Hacienda Municipal formará un expediente en que se acredite que existen las condiciones antes mencionadas y en él incluirá el proyecto para una construcción inmobiliaria o para la ejecución de obras de necesidad o utilidad notorias, a las que invariablemente destinará, el producto de la enajenación, si fuera el caso;
 
-*REFORMADA, P.O. 6 DE JULIO DE 2021*
-
 II. Cuando la enajenación sea a través de compraventa, ésta se efectuará en subasta pública que anuncie y presida el Tesorero o Encargado de la Hacienda Municipal, con citación del Síndico del Ayuntamiento; y
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 8 DE ABRIL DE 2014*
-
 III. No se puede realizar la enajenación o donación de ningún bien de dominio privado durante los últimos seis meses de la Administración Pública Municipal.
-
-*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2016*
 
 Dichas enajenaciones o donaciones, para que tengan validez jurídica, deberán ser aprobadas por el Ayuntamiento mediante votación calificada.
 
 Las ventas que se efectúen en contravención a este artículo serán nulas de pleno derecho.
 
 ###### Artículo 180.
-
-*REFORMADO, P.O. 21 DE JULIO DE 2001*
 
 Podrán ser materia de arrendamiento los bienes inmuebles municipales, cuando no se destinen a la administración o a la prestación de servicios públicos, mediante la celebración del contrato respectivo que apruebe el Ayuntamiento, el cual será suscrito por el Síndico del Ayuntamiento, oyendo al Tesorero Municipal para efectos de determinar el importe del arrendamiento, con la persona que en concurso público ofrezca mejores condiciones.
 
@@ -2110,25 +1774,17 @@ Queda prohibido el subarrendamiento de bienes inmuebles propiedad del Municipio.
 
 ###### Artículo 182.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2021*
-
-La Tesorería o Hacienda Municipal llevará un inventario de los bienes muebles e inmuebles propiedad del municipio, el cual deberá ser permanentemente actualizado, debiendo comunicar la Auditoría Superior, las altas y bajas que se realicen a más tardar el día cinco del mes siguiente del que se haya efectuado el movimiento.
-
-*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+La Tesorería o Hacienda Municipal llevará un inventario de los bienes muebles e inmuebles propiedad del municipio, el cual deberá ser permanentemente actualizado, debiendo comunicar (sic) la Auditoría Superior, las altas y bajas que se realicen a más tardar el día cinco del mes siguiente del que se haya efectuado el movimiento.
 
 La obligación anterior no será aplicable cuando se trate de bienes muebles cuyo valor no exceda del importe equivalente a diez veces el valor diario de la Unidad de Medida y Actualización.
 
 ###### Artículo 183.
 
-*REFORMADO, P.O. 21 DE JULIO DE 2001*
-
 Ningún bien mueble podrá ser dado de baja, sin el previo acuerdo del Ayuntamiento.
 
-#### Capítulo III · Cementerios
+#### CAPITULO III · Cementerios
 
 ###### Artículo 184.
-
-*REFORMADO, P.O. 23 DE NOVIEMBRE DE 2019*
 
 La inhumación de cadáveres solamente podrá hacerse en los cementerios municipales, salvo las concesiones que en los términos de la Ley del Gobierno y la Administración Pública Municipal del Estado de Jalisco otorguen los ayuntamientos a los particulares para la prestación de este servicio público.
 
@@ -2144,7 +1800,7 @@ No causarán los Productos señalados en este Capítulo, las inhumaciones de per
 
 Pagarán productos por este concepto quienes soliciten, en propiedad o arrendamiento, lotes de los cementerios municipales para la construcción de fosas.
 
-#### Capítulo IV · Piso
+#### CAPITULO IV · Piso
 
 ###### Artículo 188.
 
@@ -2154,8 +1810,6 @@ Pagarán también productos por este concepto, las personas que hagan uso de la 
 
 ###### Artículo 189.
 
-*REFORMADO, P.O. 7 DE AGOSTO DE 1999*
-
 Los productos a que se refiere este capítulo se cobrarán por metro cuadrado, lineal o fracción, según lo determine la ley de ingresos municipal.
 
 ###### Artículo 190.
@@ -2164,19 +1818,17 @@ El pago de los productos señalados en este capítulo, se hará por adelantado.
 
 ###### Artículo 191.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
+Los recibos que deba expedir la Tesorería o Hacienda Municipal y los boletos para el cobro de productos, por uso de piso, deberán ser enviados a la Auditoría Superior para su registro y control.
 
-Los recibos que deba expedir la Tesorería o Hacienda Municipal y los boletos para el cobro de productos, por uso de piso, deberán ser enviados a la Auditoria Superior para su registro y control.
-
-#### Capítulo V · Productos Diversos
+#### CAPITULO V · Productos Diversos
 
 ###### Artículo 192.
 
 Quedan comprendidos dentro de este capítulo, los ingresos que obtenga el Erario Municipal por la explotación, enajenación o arrendamiento de bienes propiedad del Municipio, distintos a los señalados en los capítulos anteriores, o por la realización de actividades que no correspondan al desarrollo de sus funciones propias de Derecho Público.
 
-### Título CUARTO · De los Aprovechamientos
+### TITULO CUARTO · De los Aprovechamientos
 
-#### Capítulo UNICO · Disposiciones Generales
+#### CAPITULO UNICO · Disposiciones Generales
 
 ###### Artículo 193.
 
@@ -2208,29 +1860,29 @@ XII. Gastos de ejecución; y
 
 XIII. Otros no especificados.
 
-### Título QUINTO · De las Participaciones
+### TITULO QUINTO · De Las Participaciones
 
-#### Capítulo UNICO · Clasificación
+#### CAPITULO UNICO · Clasificación
 
 ###### Artículo 194.
 
 Quedan comprendidos dentro de esta clasificación los ingresos que obtenga el Municipio por concepto de Participaciones Federales y Estatales, de conformidad a lo dispuesto en las Leyes que las concedan y en los convenios que, en su caso, se celebren o se hayan celebrado.
 
-### Título SEXTO · De las Aportaciones Federales para Fines Específicos
+### TÍTULO SEXTO · DE LAS APORTACIONES FEDERALES
 
-#### Capítulo UNICO · Capítulo UNICO
+PARA FINES ESPECÍFICOS
+
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 194 bis.
 
-*ADICIONADO, P.O. 29 DE AGOSTO DE 1998*
-
 Las aportaciones federales para fines específicos que a través de los diferentes fondos le corresponden al Municipio, se percibirán en los términos que establezcan el Presupuesto de Egresos de la Federación, la Ley de Coordinación Fiscal y los convenios respectivos.
 
-## Libro TERCERO · De los Ilícitos Fiscales
+## LIBRO TERCERO · De los Ilícitos Fiscales
 
-### Título UNICO · De las Infracciones y Sanciones
+### TITULO UNICO · De las Infracciones y Sanciones
 
-#### Capítulo UNICO · Disposiciones Generales
+#### CAPITULO UNICO · Disposiciones Generales
 
 ###### Artículo 195.
 
@@ -2260,27 +1912,19 @@ VI. Cuando las infracciones se estimen leves, y siempre que no traigan o puedan 
 
 VII. Cuando se estime que la infracción cometida es leve y que no ha tenido como consecuencia la evasión del crédito fiscal, se impondrá el mínimo de la sanción que corresponda, apercibiéndose al infractor de que se le castigará como reincidente, si volviere a incurrir en la infracción;
 
-VIII. Cuando se omita una prestación fiscal que corresponda a los actos o contratos que se hagan constar en escrituras públicas, la sanción se impondrá exclusivamente a los Notarios o Corredores Públicos, los otorgantes sólo quedarán obligados a pagar los Impuestos omitidos. Si la infracción se cometiere por inexactitud o falsedad de los datos proporcionados por los interesados, al Notario o Corredor la sanción se aplicará entonces a los mismos interesados;
+VIII Cuando se omita una prestación fiscal que corresponda a los actos o contratos que se hagan constar en escrituras públicas, la sanción se impondrá exclusivamente a los Notarios o Corredores Públicos, los otorgantes sólo quedarán obligados a pagar los impuestos omitidos. Si la infracción se cometiere por inexactitud o falsedad de los datos proporcionados por los interesados, al Notario o Corredor la sanción se aplicará entonces a los mismos interesados;
 
 IX. Cuando la liquidación de alguna prestación fiscal esté encomendada a Servidores Públicos del Municipio o del Estado, éstos serán responsables de las infracciones que se cometan y se les aplicarán las sanciones que correspondan, quedando únicamente obligados los contribuyentes a pagar la prestación omitida;
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 6 DE JULIO DE 2021*
-
 X. La Tesorería o Hacienda Municipal se abstendrá de imponer sanciones, cuando se haya incurrido en infracciones a causa de fuerza mayor o de caso fortuito, o cuando se enteren, en forma espontánea los créditos fiscales no cubiertos, dentro de los plazos señalados por las disposiciones respectivas. No se considerará que el entero es espontáneo, cuando:
-
-*REFORMADO, P.O. 21 DE FEBRERO DE 2017*
 
 a) La omisión sea descubierta por las autoridades fiscales;
 
-*REFORMADO, P.O. 21 DE FEBRERO DE 2017*
-
 b) Medie requerimiento, visita, excitativa o cualquiera otra gestión de cobro efectuada por las mismas;
-
-*REFORMADO, P.O. 21 DE FEBRERO DE 2017*
 
 c) Se trate de actos o contratos que se hagan constar ante los notarios o corredores públicos y éstos incumplan con lo establecido en el artículo 116 de la presente ley; y
 
-XI. Cuando las multas impuestas por las autoridades fiscales se paguen dentro de los plazos establecidos en las disposiciones respectivas, la sanción se reducirá en la cantidad que señalen los Reglamentos correspondientes; a falta de éstos, se reducirán en un 20 % de su monto, sin necesidad de que la autoridad que la impuso dicte nueva resolución.
+XI. Cuando las multas impuestas por las autoridades fiscales se paguen dentro de los plazos establecidos en las disposiciones respectivas, la sanción se reducirá en la cantidad que señalen los reglamentos correspondientes; a falta de éstos, se reducirán en un 20 % de su monto, sin necesidad de que la autoridad que la impuso dicte nueva resolución.
 
 ###### Artículo 198.
 
@@ -2294,9 +1938,7 @@ Las multas cuya imposición hubiese quedado firme deberán ser condonadas totalm
 
 ###### Artículo 200.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2021*
-
-Se establece la clausura, como un procedimiento de orden público, a efecto de suspender actividades y actos de cualquiera (sic) naturaleza, que puedan constituir o constituyan una conducta ilegal o delictiva que contravenga las Leyes Fiscales Municipales. Lo anterior, sin perjuicio de las facultades que otorga esta Ley al Tesorero o Encargado de la Hacienda Municipal para la aplicación de sanciones.
+Se establece la clausura, como un procedimiento de orden público, a efecto de suspender actividades y actos de cualquier (sic) naturaleza, que puedan constituir o constituyan una conducta ilegal o delictiva que contravenga las Leyes Fiscales Municipales. Lo anterior, sin perjuicio de las facultades que otorga esta Ley al Tesorero o Encargado de la Hacienda Municipal para la aplicación de sanciones.
 
 La clausura podrá ser temporal o definitiva, en los casos siguientes:
 
@@ -2314,19 +1956,19 @@ Para efectuar las clausuras que señalan las fracs. III, IV y V de este artícul
 
 Tratándose de giros en los que se realicen actividades en forma eventual o que se encuentren en los casos señalados en las fracs. I y II de este artículo, se procederá en forma inmediata a la clausura sin mediar plazo alguno.
 
-## Libro CUARTO · Del Ejercicio del Gasto, Contabilidad y Cuenta Pública
+## LIBRO CUARTO · Del Ejercicio Del Gasto, Contabilidad
 
-### Título PRIMERO · Disposiciones Generales
+Y Cuenta Pública
 
-#### Capítulo UNICO · Del Gasto Público
+### TITULO PRIMERO · Disposiciones Generales
+
+#### CAPITULO UNICO · Del Gasto Público
 
 ###### Artículo 201.
 
 Se entiende por gasto público municipal, el conjunto de las erogaciones por concepto de gasto corriente, inversión física, inversión financiera, así como pagos de pasivo o deuda pública que realice el Ayuntamiento.
 
 ###### Artículo 202.
-
-*REFORMADO, P.O. 5 DE JULIO DE 2008*
 
 El gasto público municipal, para su correcta aplicación y la consecución de sus objetivos, se basará en el presupuesto de egresos, el que deberá formularse con base en programas que señale los objetivos, las metas con base en indicadores de desempeño y las unidades responsables de su ejecución, traducidos en capítulos, conceptos y partidas presupuestales.
 
@@ -2336,19 +1978,13 @@ La elaboración del presupuesto deberá realizarse por cada año calendario, en 
 
 ###### Artículo 203.
 
-*REFORMADO, P.O. 23 DE NOVIEMBRE DE 2019*
-
 Las actividades de revisión y evaluación del gasto público municipal, estarán a cargo de la Auditoría Superior y el Congreso del Estado, de conformidad con la Constitución Política y la Ley de Fiscalización Superior y Rendición de Cuentas, ambos ordenamientos del Estado de Jalisco.
 
 ###### Artículo 204.
 
-*REFORMADO, P.O. 5 DE JULIO DE 2008*
-
 Los ayuntamientos, a solicitud de la Auditoría Superior, proporcionarán a ésta, todos los datos estadísticos e información general que puedan contribuir a una mejor comprensión y evaluación de las partidas presupuestales.
 
 ###### Artículo 205.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2021*
 
 La Tesorería o Hacienda Municipal, con relación al gasto público, tendrá las siguientes atribuciones:
 
@@ -2364,13 +2000,11 @@ V. Autorizar, previamente, los pagos o erogaciones de fondos que deban hacerse c
 
 VI. De acuerdo con las modificaciones al presupuesto en ejercicio, y para la preparación del mismo para el ejercicio fiscal siguiente, deberá realizar estudios de carácter presupuestal, con el propósito de formar estadística razonada, respecto al desenvolvimiento de los servicios públicos, y determinar si su costo corresponde a la función que desarrollan, con fines de economía y eficiencia en el ejercicio del gasto público.
 
-### Título SEGUNDO · Del Presupuesto de Egresos
+### TITULO SEGUNDO · Del Presupuesto de Egresos
 
-#### Capítulo I · De la Preparación del Presupuesto
+#### CAPITULO I · DE LA PREPARACIÓN DEL PRESUPUESTO
 
 ###### Artículo 206.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 4 DE ABRIL DE 2017*
 
 El gasto público del municipio se basará en el presupuesto que se elaborará para cada año calendario y su preparación comprenderá todas aquellas tareas que se señalan en el presente capítulo.
 
@@ -2378,41 +2012,27 @@ El Plan Municipal de Desarrollo y los programas que de él se deriven serán bas
 
 ###### Artículo 207.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
 El Presidente Municipal, a través de la Tesorería o Hacienda Municipal, determinará los lineamientos del gasto, así como las políticas y normas que se aplicarán durante la elaboración del anteproyecto de presupuesto de egresos, a los cuales tendrán que sujetarse las dependencias y entidades municipales mencionadas en el artículo 20 de esta Ley.
 
 ###### Artículo 208.
-
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
 
 La Tesorería o Hacienda Municipal emitirá los manuales e instructivos para la formulación de los anteproyectos de presupuesto de egresos y los remitirá oportunamente a las dependencias y entidades municipales.
 
 ###### Artículo 209.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2021*
-
 La Tesorería o Hacienda Municipal realizará estudios pertinentes con el propósito de formular una política de gasto público razonada respecto al desenvolvimiento de los indicadores de impacto en la sociedad y de contar con criterios financieros que permitan incrementar la eficiencia en el aprovechamiento de los arbitrios del municipio.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 4 DE ABRIL DE 2017*
 
 Los recursos para cubrir los adeudos del ejercicio fiscal anterior, previstos en el proyecto de presupuesto de egresos, podrán ser hasta por el 2.5 por ciento de los ingresos totales del municipio.
 
 ###### Artículo 210.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 4 DE ABRIL DE 2017*
-
 El importe del presupuesto de egresos, no deberá exceder de la estimación de los ingresos señalados para el ejercicio correspondiente por la Ley de Ingresos y de los excedentes que provengan del ejercicio inmediato anterior.
 
 ###### Artículo 211.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 4 DE ABRIL DE 2017*
-
 Para la formulación del proyecto de presupuesto de egresos del gobierno municipal, de las dependencias y entidades municipales elaborarán sus anteproyectos con base en los programas respectivos, ajustándose a los principios de racionalidad, austeridad, disciplina presupuestal, motivación, certeza, equidad, proporcionalidad y perspectiva de género, así como a los montos que establezca el Presidente Municipal, por conducto de la Tesorería o el área Encargada de la Hacienda.
 
 ###### Artículo 212.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 4 DE ABRIL DE 2017) (F. DE E., P.O. 13 DE MAYO DE 2017*
 
 Los anteproyectos de presupuesto a que se refiere el presente artículo deben contener las plantillas de personal en las que se especifiquen los empleos públicos del municipio y se señale el total de las remuneraciones a que tengan derecho cada uno de los servidores públicos municipales, las cuales deben ser acordes a lo dispuesto por los artículos 127 de la Constitución Política de los Estados Unidos Mexicanos y 111 de la Constitución Política del Estado de Jalisco, así como a lo dispuesto por la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios y demás disposiciones legales aplicables, sin que bajo ninguna circunstancia, puedan incorporarse ingresos extraordinarios o por el fin del encargo, adicionales a la remuneración.
 
@@ -2428,17 +2048,13 @@ Se exceptúa del cumplimiento de la presente fracción, el monto erogado por sen
 
 Los gastos en servicios personales que sean estrictamente indispensables para la implementación de nuevas leyes federales o locales, así como reformas a las mismas, podrán autorizarse sin sujetarse al límite establecido en la presente fracción, hasta por el monto que específicamente se requiera para dar cumplimiento a lo establecido en esta Ley.
 
-#### Capítulo II · De la Estructura del Presupuesto
+#### CAPITULO II · DE LA ESTRUCTURA DEL PRESUPUESTO
 
 ###### Artículo 213.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 4 DE ABRIL DE 2017) (F. DE E., P.O. 13 DE MAYO DE 2017*
 
 La estructura del proyecto de presupuesto de egresos, tendrá una base programática y se le dará una sustentación lo suficientemente amplia, que abarque todas las responsabilidades del Gobierno Municipal por conducto de todas sus entidades y dependencias.
 
 ###### Artículo 214.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 4 DE ABRIL DE 2017) (F. DE E., P.O. 13 DE MAYO DE 2017*
 
 El proyecto de Presupuesto de Egresos del Municipio se integrará con los documentos que se refieren a:
 
@@ -2472,51 +2088,35 @@ XIII. Situación que guardan las obligaciones de pago derivadas de los contratos
 
 XIV. Descripción de los riesgos relevantes para las finanzas municipales, incluyendo los montos de Deuda Contingente, acompañados de su propuesta de acción para enfrentarlos;
 
-*REFORMADA, P.O. 16 DE OCTUBRE DE 2025*
-
 XV. Los resultados de las finanzas públicas que abarquen un periodo de los tres últimos años y el ejercicio fiscal en cuestión, de acuerdo con los formatos que emita el Consejo Nacional de Armonización Contable para este fin;
-
-*ADICIONADA, P.O. 16 DE OCTUBRE DE 2025*
 
 XVI. Los municipios en el ámbito de sus atribuciones y conforme a sus posibilidades técnicas podrán incluir anexos transversales en sus presupuestos de egresos en materia de cuidados, atención a víctimas de los delitos de desaparición y desaparición forzada, derechos humanos y niños, niñas y adolescentes; entendiendo como anexos transversales a los documentos que forman parte del Presupuesto donde se refleja la concurrencia de Programas Presupuestarios y/o componentes de éstos, Unidades Presupuestales y Unidades Responsables, cuyos recursos son destinados a obras, acciones y servicios vinculados con temas prioritarios; y
 
 XVII. En general, toda información que se considere útil para mostrar la propuesta en forma clara y completa.
 
-*REFORMADO, P.O. 23 DE NOVIEMBRE DE 2019*
-
-La proyección y resultados a que se refiere (sic) las fracciones VII y XV, comprenderán sólo un año para el caso de los Municipios con una población menor a 200,000 habitantes, de acuerdo con el último censo o conteo de población que publique el Instituto Nacional de Estadística y Geografía. Dichos Municipios contarán con el apoyo técnico de la Secretaría de la Hacienda Pública para cumplir con lo previsto en este artículo.
+La proyección y resultados a que se refiere las fracciones VII y XV, comprenderán sólo un año para el caso de los Municipios con una población menor a 200,000 habitantes, de acuerdo con el último censo o conteo de población que publique el Instituto Nacional de Estadística y Geografía. Dichos Municipios contarán con el apoyo técnico de la Secretaría de la Hacienda Pública para cumplir con lo previsto en este artículo.
 
 ###### Artículo 215.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 4 DE ABRIL DE 2017*
-
 El proyecto de Presupuestos de Egresos de los Municipios se deberán elaborar conforme a lo establecido en esta Ley, en la Ley General de Contabilidad Gubernamental y las normas que emita el Consejo Nacional de Armonización Contable, con base en objetivos, parámetros cuantificables e indicadores del desempeño; debiendo ser congruentes con los planes estatales y municipales de desarrollo y los programas derivados de los mismos e incluirán cuando menos objetivos anuales, estrategias y metas.
 
-#### Capítulo III · De la Iniciativa, Aprobación y Reformas al Presupuesto
+#### CAPITULO III · DE LA INICIATIVA, APROBACIÓN Y REFORMAS AL PRESUPUESTO
 
 ###### Artículo 216.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 4 DE ABRIL DE 2017*
 
 El Presidente Municipal deberá presentar al Ayuntamiento, para su aprobación a más tardar el primer día hábil del mes de diciembre de cada año, el proyecto de presupuesto de egresos que reúna los requisitos señalados en esta ley, para ejercer en el año siguiente, y deberá transcurrir un plazo mínimo de diez días antes de que el Ayuntamiento proceda a su discusión.
 
 ###### Artículo 217.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 4 DE ABRIL DE 2017*
-
 El Ayuntamiento dará trámite a la Iniciativa del proyecto de Presupuesto de Egresos presentado, procediendo a su estudio y análisis para su aprobación.
 
 ###### Artículo 218.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 4 DE ABRIL DE 2017*
-
 El Presupuesto de Egresos deberá ser aprobado a más tardar el 30 de diciembre. En caso de que para el día 31 de diciembre no sea aprobado el Presupuesto de Egresos correspondiente se aplicará el ejercicio del año inmediato anterior, incluyendo sus modificaciones.
 
-#### Capítulo IV · Del Ejercicio del Gasto
+#### CAPITULO IV · DEL EJERCICIO DEL GASTO
 
 ###### Artículo 219.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 4 DE ABRIL DE 2017*
 
 No procederá pago alguno que no esté comprendido en el Presupuesto de Egresos y en sus modificaciones posteriores o con cargo a Ingresos excedentes, atendiendo lo establecido en el artículo 21 de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios. Los Municipios deberán revelar en la cuenta pública y en los informes que periódicamente entreguen al Congreso del Estado, la fuente de ingresos con la que se haya pagado el nuevo gasto, distinguiendo el gasto etiquetado y no etiquetado.
 
@@ -2528,8 +2128,6 @@ Se considerará que el Balance presupuestario cumple con el principio de sosteni
 
 ###### Artículo 220.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 4 DE ABRIL DE 2017*
-
 Se podrá incurrir en un balance presupuestario de recursos disponibles negativo, solo mediante aprobación del Congreso del Estado, cuando:
 
 I. Se presente una caída en el Producto Interno Bruto nacional en término (sic) reales, y lo anterior origine una caída en las participaciones federales con respecto a lo aprobado en el Presupuesto de Egresos de la Federación, y ésta no logre compensarse con los recursos que, en su caso, reciban del Fondo de Estabilización de los Ingresos de las Entidades Federativas en los términos del artículo 19 de la Ley Federal de Presupuesto y Responsabilidad Hacendaria;
@@ -2540,13 +2138,13 @@ III. Se tenga la necesidad de prever un costo mayor al 2 por ciento del Gasto no
 
 Debido a las razones excepcionales a que se refiere este artículo, el Ayuntamiento podrá proponer al Congreso del Estado que apruebe un Balance presupuestario de recursos disponibles negativo, para lo cual deberá presentar una iniciativa (sic) contenga cuando menos los siguientes elementos:
 
-a) Las razones excepcionales que justifican el Balance presupuestario de recursos disponibles negativos (sic), conforme a lo establecido en este artículo;
+a) Las razones excepcionales que justifican el Balance presupuestario de recursos disponibles negativos, conforme a lo establecido en este artículo;
 
 b) Las fuentes de recursos necesarias y el monto específico para cubrir el Balance presupuestario de recursos negativo; y
 
 c) El número de ejercicios fiscales y las acciones requeridas para que dicho Balance presupuestario de recursos disponibles negativo sea eliminado y se restablezca el Balance presupuestario de recursos disponibles sostenible.
 
-En caso de que durante el ejercicio fiscal disminuyan los ingresos previstos en la Ley de Ingresos correspondiente, los ayuntamientos a efecto de cumplir con el principio de sostenibilidad del balance presupuestario y del balance presupuestario de recursos disponibles, de acuerdo con la en (sic) la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, deberán aplicar ajustes al Presupuesto de Egresos en los rubros de gasto en el siguiente orden:
+En caso de que durante el ejercicio fiscal disminuyan los ingresos previstos en la Ley de Ingresos correspondiente, los ayuntamientos a efecto de cumplir con el principio de sostenibilidad del balance presupuestario y del balance presupuestario de recursos disponibles, de acuerdo con la en la (sic) Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, deberán aplicar ajustes al Presupuesto de Egresos en los rubros de gasto en el siguiente orden:
 
 a) Gastos de comunicación social;
 
@@ -2556,11 +2154,9 @@ c) Gasto en servicios personales, prioritariamente las erogaciones por concepto 
 
 En caso de que los ajustes anteriores no sean suficientes para compensar la disminución de ingresos, podrán realizarse ajustes en otros conceptos de gasto, siempre y cuando se procure no afectar los programas sociales.
 
-En caso de registrase (sic) ingresos excedentes derivados de ingresos de libre disposición, estos ingresos se deberán destinar en términos de lo establecido por la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
+En caso de registrase ingresos excedentes derivados de ingresos de libre disposición, estos ingresos se deberán destinar en términos de lo establecido por la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
 
 ###### Artículo 221.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 4 DE ABRIL DE 2017*
 
 Una vez aprobado el Presupuesto de Egresos, para el ejercicio del gasto, el Gobierno Municipal deberá observar las disposiciones siguientes:
 
@@ -2586,8 +2182,6 @@ IV. Sólo procederá hacer pagos con base en el Presupuesto de Egresos autorizad
 
 V. La asignación global de servicios personales aprobada originalmente en el Presupuesto de Egresos no podrá incrementarse durante el ejercicio fiscal. Lo anterior, exceptuando el pago de sentencias laborales definitivas emitidas por la autoridad competente.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
 La Tesorería o Hacienda Municipal contará con un sistema de registro y control de las erogaciones de servicios personales;
 
 VI. Deberán tomar medidas para racionalizar el Gasto corriente.
@@ -2604,31 +2198,23 @@ Los Municipios y sus Entes Públicos deberán observar lo previsto en este artí
 
 Las autorizaciones a las que se hace mención en dichos artículos serán realizadas por las autoridades municipales.
 
-#### Capítulo V · De las Modificaciones
+### TITULO TERCERO · De la Cuenta Pública
 
-### Título TERCERO · De la Cuenta Pública
-
-#### Capítulo I · De la Revisión
+#### CAPITULO I · De la Revisión
 
 ###### Artículo 222.
 
-Para los efectos de esta Ley, la cuenta pública del Municipio está constituida por los estados contables y financieros, y demás información que muestre el registro de las operaciones derivadas de la aplicación de las Leyes de Ingresos y del ejercicio del gasto público municipal, la incidencia de las mismas operaciones y de otras cuentas en el activo y pasivo totales de la Hacienda municipal, y en un patrimonio neto, incluyendo el origen y aplicación de los recursos, así como el resultado de las operaciones del Ayuntamiento y los estados detallados de la Deuda Pública Municipal.
+Para los efectos de esta Ley, la Cuenta Pública del Municipio está constituida por los estados contables y financieros, y demás información que muestre el registro de las operaciones derivadas de la aplicación de las Leyes de Ingresos y del ejercicio del gasto público municipal, la incidencia de las mismas operaciones y de otras cuentas en el activo y pasivo totales de la Hacienda municipal, y en un patrimonio neto, incluyendo el origen y aplicación de los recursos, así como el resultado de las operaciones del Ayuntamiento y los estados detallados de la Deuda Pública Municipal.
 
 ###### Artículo 223.
-
-*REFORMADO, P.O. 5 DE JULIO DE 2008*
 
 La revisión de las cuentas públicas anuales que deben presentar los ayuntamientos de la entidad, se realizarán de acuerdo a lo dispuesto por el artículo 35-Bis de la Constitución Política del Estado.
 
 ###### Artículo 224.
 
-*REFORMADO, P.O. 5 DE JULIO DE 2008*
-
 La Auditoría Superior del Estado, para el cumplimiento de las atribuciones que le confiere la Constitución Política Local, tiene facultades para revisar toda clase de libros, instrumentos, documentos y objetos, practicar visitas, inspecciones y auditorías y, en general, recabar los elementos de información necesarios, para cumplir con sus funciones.
 
 ###### Artículo 225.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE JULIO DE 2001*
 
 La revisión de la cuenta pública de los municipios precisará el ingreso y el gasto público; determinará el resultado de la gestión financiera; verificará si el ingreso deriva de la aplicación de las leyes de ingresos; comprobará si el gasto público se ajustó a los presupuestos, y si se han cumplido los programas aprobados por el Ayuntamiento.
 
@@ -2638,39 +2224,27 @@ Si de la revisión aparecieren discrepancias entre las cantidades gastadas y las
 
 ###### Artículo 226.
 
-*REFORMADO, P.O. 5 DE JULIO DE 2008*
-
 A solicitud de la Auditoría Superior, el encargado de la hacienda municipal informará de los actos, convenios o contratos de los que resulten derechos u obligaciones para el Ayuntamiento, con el objeto de verificar si de sus términos y condiciones, pudieran derivarse daños, en contra de la hacienda pública municipal o impliquen incumplimiento de alguna ley relacionada con la materia.
 
 ###### Artículo 227.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
-El Tesorero o Encargado de la Hacienda Municipal está obligado a proporcionar a la Auditoría Superior la información que se le solicite y a permitir la práctica de visitas, inspecciones y auditorias necesarias, que éste determine, para el esclarecimiento de los hechos.
+El Tesorero o Encargado de la Hacienda Municipal está obligado a proporcionar a la Auditoría Superior la información que se le solicite y a permitir la práctica de visitas, inspecciones y auditorias necesarias, que éste determine, para el esclarecimiento de los hechos
 
 ###### Artículo 228.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
 Si el Tesorero o Encargado de la Hacienda Municipal se negare a proporcionar la información solicitada por la Auditoria Superior del Estado, o no permitiera la revisión de los libros, instrumentos y documentos comprobatorios y justificativos del ingreso y del gasto público, ni permitiera la práctica de visitas, inspecciones y auditorias, la Auditoría Superior del Estado resolverá lo conducente y en los términos de la Ley de Fiscalización Superior y de Auditoria Pública del Estado de Jalisco.
 
-#### Capítulo II · De la Contabilidad
+#### CAPITULO II · De la Contabilidad
 
 ###### Artículo 229.
-
-*REFORMADO, P.O. 5 DE JULIO DE 2008*
 
 Con el objeto de uniformar los criterios en materia de contabilidad municipal y archivo contable, la Auditoría Superior del Estado, dará a conocer con toda oportunidad, el catalogo de cuentas de ingresos y egresos, las normas, procedimientos, métodos y sistemas que emita e implante con base en los ordenamientos correspondientes y las disposiciones federales que al efecto expida el Congreso de la Unión.
 
 ###### Artículo 230.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
 El Tesorero o Encargado de la Hacienda Municipal llevará su propia contabilidad, en la cual incluirá las cuentas para registrar tanto activos, pasivos, capital, patrimonio, ingresos, costos y gastos, así como las asignaciones, compromisos y ejercicio correspondiente, y las partidas de su propio presupuesto.
 
 ###### Artículo 231.
-
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
 
 La contabilidad de la Tesorería o Hacienda Municipal se llevará con base acumulativa para determinar costos y facilitar la formulación, ejercicio y evaluación de los presupuestos y sus programas, con objetivos, metas y unidades responsables, de su ejercicio.
 
@@ -2680,25 +2254,19 @@ Los sistemas de contabilidad deberán diseñarse y operarse en forma que facilit
 
 ###### Artículo 233.
 
-*REFORMADO, P.O. 5 DE JULIO DE 2008*
-
 El encargado de la hacienda municipal suministrará a la Auditoría Superior la información contable, financiera y de cualquiera otra índole que le requiera.
 
 ###### Artículo 234.
-
-*REFORMADO, P.O. 5 DE JULIO DE 2008*
 
 La Auditoría Superior determinará la forma y términos en que el encargado de la hacienda municipal deberá llevar a cabo sus registros auxiliares y contabilidad y, en su caso, rendir sus informes y cuentas para fines de contabilización y consolidación. Asimismo, examinará periódicamente el funcionamiento del sistema y los procedimientos de contabilidad de cada dependencia de hacienda municipal y podrá autorizar sus modificaciones o simplificación y adecuarlas a las disposiciones federales que expida el Congreso de la Unión.
 
 ###### Artículo 235.
 
-*REFORMADO, P.O. 23 DE NOVIEMBRE DE 2019*
-
 Los estados financieros y demás información financiera y contable que emanen de la contabilidad de las haciendas municipales, serán consolidados por la Auditoría Superior del Estados (sic) y enviados al Congreso del Estado de conformidad con la Ley de Fiscalización Superior y Rendición de Cuentas del Estado de Jalisco y sus Municipios.
 
-### Título CUARTO · De las Responsabilidades
+### TITULO CUARTO · De las Responsabilidades
 
-#### Capítulo UNICO · De los Sujetos
+#### CAPITULO UNICO · De los Sujetos
 
 ###### Artículo 236.
 
@@ -2706,11 +2274,7 @@ Para los efectos de esta Ley, incurre en responsabilidad toda persona física o 
 
 ###### Artículo 236 bis.
 
-*ADICIONADO, P.O. 28 DE FEBRERO DE 2004*
-
 Los Ayuntamientos están obligados a conservar la documentación comprobatoria de su contabilidad de archivos físicos por seis años.
-
-*REFORMADO, P.O. 5 DE JULIO DE 2008*
 
 La Auditoría Superior del Estado, podrá autorizar la destrucción de la documentación del primer año de la administración saliente, al inicio de una nueva, siempre y cuando se haya emitido la aprobación de la última cuenta pública anual de la que concluye su ejercicio constitucional.
 
@@ -2722,7 +2286,7 @@ Se exceptúa de lo dispuesto en este artículo la documentación relativa a los 
 
 Las responsabilidades que conforme a esta Ley se finquen, tienen por objeto cubrir a la Hacienda Municipal el monto de los daños y perjuicios estimables en dinero.
 
-Las responsabilidades administrativas se fincarán cuando procedan, independientemente de las señaladas por otras Leyes, así como de la sanción penal que imponga la autoridad judicial competente.
+Las responsabilidades administrativas se fincarán cuando procedan, independientemente de las señaladas por otras leyes, así como de la sanción penal que imponga la autoridad judicial competente.
 
 ###### Artículo 238.
 
@@ -2738,15 +2302,13 @@ Las responsabilidades que se constituyan a cargo de los servidores públicos, no
 
 ###### Artículo 240.
 
-*REFORMADO, P.O. 23 DE NOVIEMBRE DE 2019*
-
 Si de la revisión de la cuenta pública de la hacienda municipal, se determinasen responsabilidades, la Auditoría Superior del Estado, realizará las acciones que correspondan en los términos de la Ley de Fiscalización Superior y Rendición de Cuentas del Estado de Jalisco y sus Municipios.
 
-## Libro QUINTO · De los Procedimientos y Recursos
+## LIBRO QUINTO · De los Procedimientos y Recursos
 
-### Título PRIMERO · De los Procedimientos
+### TITULO PRIMERO · De Los Procedimientos
 
-#### Capítulo I · Disposiciones Generales
+#### CAPITULO I · Disposiciones Generales
 
 ###### Artículo 241.
 
@@ -2763,8 +2325,6 @@ Las notificaciones de los citatorios, emplazamientos, solicitudes de informes o 
 I. Personalmente;
 
 II. Mediante oficio entregado por mensajero, o por correo certificado con acuse de recibo; y
-
-*REFORMADA, P.O. 1 DE ENERO DE 1991*
 
 III. Por edicto, en los siguientes casos:
 
@@ -2828,9 +2388,9 @@ Las autoridades fiscales podrán habilitar los días y horas inhábiles. Esta ci
 
 Salvo que las disposiciones fiscales, o resoluciones, señalen una fecha para la iniciación de los términos, éstos se computarán a partir del día hábil siguiente del que surta sus efectos la notificación, o en el que se realicen los hechos, o las circunstancias que las disposiciones legales o resoluciones administrativas prevengan.
 
-#### Capítulo II · Del Procedimiento Administrativo de Ejecución
+#### CAPITULO II · Del Procedimiento Administrativo de Ejecución
 
-##### Sección PRIMERA · Disposiciones Generales
+##### SECCION PRIMERA · Disposiciones Generales
 
 ###### Artículo 252.
 
@@ -2840,15 +2400,13 @@ No satisfecho un crédito fiscal dentro del plazo, que para el efecto señalen l
 
 Los vencimientos que ocurran durante el procedimiento, incluyendo recargos, gastos de ejecución y cualquiera otro, se harán efectivos, juntamente con el crédito inicial, sin necesidad de notificación ni otras formalidades especiales.
 
-##### Sección SEGUNDA · Del Requerimiento
+##### SECCION SEGUNDA · Del Requerimiento
 
 ###### Artículo 254.
 
 En el caso del Artículo 252, la autoridad ejecutora ordenará requerir al deudor para que efectúe el pago y, en caso de no hacerlo en el acto, se le embargarán bienes suficientes para hacer efectivo el crédito fiscal y sus consecuencias legales.
 
-(F. DE E., P.O. 7 DE JUNIO DE 1984)
-
-El requerimiento de pago se notificará, según el caso, en los términos de las fracs. I o III del Art. 242 de esta Ley.
+El requerimiento de pago se notificará, según el caso, en los términos de las fracS I o III del Art. 242 de esta Ley.
 
 Cuando el requerimiento se haga personalmente, el ejecutor entregará copia del mandamiento de ejecución a la persona con quien entienda la diligencia y levantará acta pormenorizada, de la que también entregará copia.
 
@@ -2856,13 +2414,11 @@ Si la exigibilidad se origina por cese de la prórroga o de la autorización par
 
 ###### Artículo 255.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
 Este procedimiento se radicará en la Tesorería o Hacienda Municipal donde debió hacerse el pago.
 
 ###### Artículo 256.
 
-Para iniciar un procedimiento de cobro en contra de un responsable solidario, o de un responsable objetivo del crédito fiscal, será necesario hacerles notificación, en la que se expresará:
+Para iniciar un procedimiento de cobro en contra de un responsable solidario, o de un responsable objetivo del crédito fiscal será necesario hacerles notificación, en la que se expresará:
 
 I. El nombre del contribuyente;
 
@@ -2872,7 +2428,7 @@ III. Los motivos y fundamentos por los que se les considera responsables del cr�
 
 IV. El plazo para el pago, que será de quince días, salvo que la Ley señale otro.
 
-##### Sección TERCERA · Del Secuestro Administrativo
+##### SECCION TERCERA · Del Secuestro Administrativo
 
 ###### Artículo 257.
 
@@ -2890,13 +2446,9 @@ V. En los casos que prevengan otras disposiciones.
 
 Tratándose de las fracs. III y IV de este artículo, la autoridad deberá iniciar el procedimiento tendiente a determinar y liquidar el crédito fiscal, en un plazo que no excederá de treinta días.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 21 DE FEBRERO DE 2017*
-
 Se podrá practicar embargo precautorio, sobre los bienes o la negación del contribuyente, dinero, metales preciosos, depósitos bancarios o cualquier otro depósito en moneda nacional o extranjera que se realicen en cualquier tipo de cuenta que tenga a su nombre el contribuyente en alguna de las entidades financieras o sociedades cooperativas de ahorro y préstamo, para asegurar el interés fiscal, cuando el crédito fiscal no se (sic) exigible pero haya sido determinado por el contribuyente o por la autoridad en el ejercicio de sus facultades de comprobación, cuando a juicio de ésta exista peligro inminente de que el obligado realice cualquier maniobra tendiente a evadir su cumplimiento. En este caso, la autoridad trabará el embargo.
 
 ###### Artículo 258.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2021*
 
 El ejecutor que designe la Tesorería o Hacienda Municipal se constituirá en el domicilio del deudor y practicará la diligencia del secuestro administrativo, con las mismas formalidades de las notificaciones personales.
 
@@ -2906,13 +2458,9 @@ En el caso de la frac. IV del artículo anterior, quien realice el acto de inspe
 
 ###### Artículo 259.
 
-*REFORMADO, P.O. 21 DE FEBRERO DE 2017*
-
 El deudor, o en su defecto, la persona con quien se entienda la diligencia, tendrá derecho a designar los bienes que deben embargarse.
 
 ###### Artículo 259-A.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 21 DE FEBRERO DE 2017*
 
 El ejecutor podrá hacer la designación de bienes que deban embargarse o asegurarse, si el deudor no lo hace o si los señalados no son suficientes para garantizar el crédito fiscal, debiendo de sujetarse al siguiente orden:
 
@@ -2936,8 +2484,6 @@ i) Depósitos bancarios o cualquier otro depósito en moneda nacional o extranje
 
 ###### Artículo 259-B.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 21 DE FEBRERO DE 2017*
-
 La inmovilización que proceda como consecuencia del embargo de depósitos a que se refiere el artículo anterior, derivado de créditos firmes, dará lugar a que la autoridad fiscal otorgue cinco días naturales para que el deudor presente garantía suficiente, y en caso de no hacerlo o no sea suficiente, el encargado de la hacienda municipal o quien haga sus funciones, ordenará a la entidad financiera o sociedades cooperativas de ahorro y préstamo, la transferencia de los recursos hasta por el monto del crédito fiscal a favor del ayuntamiento. En el caso de que los recursos transferidos sean por el total del crédito fiscal, se habrá de ordenar la liberación del embargo en el término de tres días a partir de realizada la transferencia.
 
 ###### Artículo 260.
@@ -2952,8 +2498,6 @@ a) Bienes ubicados fuera de la jurisdicción municipal; o
 
 b) Bienes que ya reporten cualquier gravamen.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
 Si al estarse practicando la diligencia de embargo, el deudor manifiesta su deseo de hacer el pago del crédito y de los accesorios causados, el ejecutor suspenderá dicha diligencia y acompañará al deudor a la Tesorería o Hacienda Municipal correspondiente, a efecto de que realice el entero, debiendo constar el pago en el acta relativa, entregándole copia para constancia.
 
 ###### Artículo 261.
@@ -2963,8 +2507,6 @@ Si los bienes señalados para la traba de ejecución están ya embargados por ot
 ###### Artículo 262.
 
 Si al designarse bienes para el secuestro administrativo, se opusiere un tercero fundándose en el dominio de ellos, no se practicará el embargo de éstos, si se demuestra en el mismo acto la propiedad con prueba documental suficiente, a juicio del ejecutor.
-
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
 
 La resolución dictada tendrá el carácter de provisional y deberá ser sometida, en todos los casos, a ratificación de la Tesorería Municipal, la que deberá allegarse los documentos exhibidos en el momento de la oposición. Si a juicio de la Tesorería o Hacienda Municipal las pruebas no son suficientes, ordenará al ejecutor que continúe con el embargo y notificará al interesado que puede hacer valer la tercería en los términos de esta Ley.
 
@@ -2980,7 +2522,9 @@ III. Los libros, instrumentos, útiles y mobiliario, indispensable para el ejerc
 
 IV. La maquinaria, enseres y semovientes, propios de las actividades de las negociaciones industriales, comerciales de prestación de servicios, agrícolas y ganaderas, en cuanto fueren necesarios para su funcionamiento, pero podrán ser objeto de embargo, cuando éste recaiga en la totalidad de la negociación;
 
-V. Las armas, vehículos y caballos que los Militares en servicio deban usar conforme a las Leyes;
+V. Las armas, vehículos y caballos que los Militares en servicio deban usar conforme a las
+
+Leyes;
 
 VI. Los granos, mientras éstos no hayan sido cosechados, pero no los derechos sobre las siembras;
 
@@ -3004,23 +2548,17 @@ XV. Las servidumbres, cuando no se embargue también el predio dominante.
 
 ###### Artículo 264.
 
-Cuando se embarguen negociaciones industriales, comerciales, de prestación de servicios, agrícola y ganadera y se practique intervención con cargo a la caja de dichas negociaciones, las autoridades correspondientes podrán ordenar que se retenga hasta el 25 % de los ingresos diarios, a fin de abonar al importe del crédito fiscal reclamado.
+Cuando se embarguen negociaciones industriales, comerciales, de prestación de servicios, agrícola y ganadera y se practique intervención con cargo a la caja de dichas negociaciones, las autoridades correspondientes podrán ordenar que se retenga hasta el 25% de los ingresos diarios, a fin de abonar al importe del crédito fiscal reclamado.
 
 ###### Artículo 265.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2021*
 
 El ejecutor trabará ejecución de bienes bastantes para garantizar las prestaciones pendientes de pago, los gastos de ejecución y los vencimientos futuros, poniendo todo lo secuestrado, previa identificación bajo la guarda del o de los depositarios que fueren necesarios y que, salvo cuando los hubiese designado anticipadamente la Tesorería o Hacienda Municipal, nombrará el ejecutor en el mismo acto de la diligencia. El nombramiento de depositario podrá recaer en el ejecutado.
 
 El embargo de toda clase de negociaciones se regirá por lo establecido en esta Ley, y en su defecto, por las disposiciones del Código de Procedimientos Civiles del Estado.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
 Si la negociación embargada fuera improductiva o estuviese abandonada, la Tesorería o Hacienda Municipal podrá arrendarla a terceros, debidamente capacitados. En igualdad de circunstancias, será preferido para el arrendamiento el propio deudor, si el abandono o improductividad hubiesen tenido como origen causas no imputables a él.
 
 ###### Artículo 266.
-
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
 
 El secuestro de crédito será notificado personalmente por el ejecutor a los deudores de lo embargado, para que hagan el pago de los adeudos a su cargo en la caja de la Tesorería o Hacienda Municipal apercibidos de doble pago, en caso de desobediencia.
 
@@ -3036,13 +2574,9 @@ El Ministerio Público asumirá, en este caso, las facultades que concede a los 
 
 ###### Artículo 268.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
 Cuando se aseguren dinero, metales preciosos, acciones, bonos o cualquier otro título de crédito o de valores, y alhajas u objetos de arte, el depositario los entregará inmediatamente, previo inventario, en la caja de la Tesorería o Hacienda Municipal, la que los conservará, bajo su más estricta responsabilidad, cuidando de hacer efectivos los títulos a su vencimiento, dejando constancia de ellos en el expediente de ejecución y aplicando el efectivo como se dispone en el artículo siguiente.
 
 ###### Artículo 269.
-
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
 
 Las sumas de dinero objeto del secuestro, así como el importe de los frutos y productos de los bienes secuestrados, o hasta el 25 % de los ingresos diarios de las negociaciones embargadas, se aplicarán en los términos del Art. 302, inmediatamente que se reciba en la caja de la Tesorería o Hacienda Municipal. Si se embargare un inmueble, los frutos y productos se aplicarán de acuerdo con lo dispuesto en el Art. 18, en su caso.
 
@@ -3052,11 +2586,7 @@ Si el deudor o cualquiera otra persona impidiere materialmente al ejecutor el ac
 
 ###### Artículo 271.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2021*
-
 Si durante el secuestro administrativo, la persona con quien se entienda la diligencia no abriere las puertas de las construcciones, edificios o casas que se embargaren, o donde se presuma que existen bienes muebles embargables, el ejecutor, previo acuerdo fundado del Tesorero o Encargado de la Hacienda Municipal, hará que ante dos testigos, sean rotas las cerraduras que fuere (sic) necesario, según el caso, para que el depositario tome posesión del inmueble, o para que siga adelante la diligencia.
-
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
 
 En igual forma procederá el ejecutor, cuando la persona con quien se entienda la diligencia no abriere los muebles que aquel suponga guarden dinero, alhajas, objetos de arte u otros bienes embargables; pero si no fuere factible romper o forzar las cerraduras, el mismo ejecutor trabará embargo en los muebles cerrados y en su contenido y los señalará y enviará en depósito a la Tesorería o Hacienda Municipal, donde serán abiertos en el término de tres días por el deudor o por su representante legal y, en caso contrario, por un experto designado por la Tesorería o Hacienda Municipal.
 
@@ -3064,79 +2594,51 @@ Si no fuere factible romper o forzar las cerraduras de cajas u otros objetos uni
 
 ###### Artículo 272.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
 Cualquier otra dificultad que se suscite tampoco impedirá la prosecución de la diligencia de embargo. El ejecutor la subsanará discrecionalmente, a reserva de lo que disponga el Tesorero o Encargado de la Hacienda Municipal.
 
 ###### Artículo 273.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
-El Tesorero o Encargado de la Hacienda Municipal, bajo su responsabilidad, nombrará y removerá libremente a los depositarios, quienes tendrán el carácter de administradores en los embargos de bienes raíces y de interventores encargados de la caja de las negociaciones comerciales, industriales, agrícolas y ganaderas
+El Tesorero o Encargado de la Hacienda Municipal, bajo su responsabilidad, nombrará y removerá libremente a los depositarios, quienes tendrán el carácter de administradores en los embargos de bienes raíces y de interventores encargados de la caja de las negociaciones comerciales, industriales, agrícolas y ganaderas.
 
 ###### Artículo 274.
 
 El depositario, sea administrador o interventor, desempeñará su cargo dentro de las normas jurídicas en vigor, con todas las facultades y responsabilidades inherentes, y tendrá en particular las siguientes obligaciones:
 
-*REFORMADA, P.O. 6 DE JULIO DE 2021*
-
 I. Garantizar su manejo a satisfacción del Tesorero o Encargado de la Hacienda Municipal;
-
-*REFORMADA, P.O. 6 DE JULIO DE 2021*
 
 II. Manifestar a la Tesorería o Hacienda Municipal su domicilio legal y el de su casa-habitación, así como el cambio de los mismos;
 
-*REFORMADA, P.O. 6 DE JULIO DE 2021*
-
 III. Remitir a la Tesorería o Hacienda Municipal inventario de los bienes o negociaciones objeto del secuestro, con expresión de los valores determinados en el momento del embargo, incluso los de arrendamiento, si se hicieron constar en la diligencia o, en caso contrario, luego que sean recabados. En todo caso, en el inventario se hará constar la ubicación de los bienes o el lugar donde se guarden, a cuyo respecto todo depositario dará cuenta a la Tesorería o Hacienda Municipal de los cambios de localización que se efectuaren;
-
-*REFORMADA, P.O. 6 DE JULIO DE 2021*
 
 IV. Recaudar los frutos y productos de los bienes secuestrados, o hasta el 25 % de los ingresos diarios de las negociaciones embargadas, y entregar su importe en la caja de la Tesorería o Hacienda Municipal diariamente o a medida que se efectúe el ingreso;
 
 V. Ejercitar ante las autoridades competentes las acciones y actos de gestión necesarios, para hacer efectivos los créditos materia del depósito o incluidos en él, así como las rentas, regalías y cualesquiera otras prestaciones, en numerario o en especie;
 
-*REFORMADA, P.O. 6 DE JULIO DE 2021*
-
 VI. Erogar los gastos de administración, mediante aprobación de la Tesorería o Hacienda Municipal, cuando sean depositarios administradores, o ministrar el importe de tales gastos, previa la comprobación procedente, si sólo fueren depositarios interventores;
 
-*REFORMADA, P.O. 6 DE JULIO DE 2021*
-
 VII. Rendir cuentas mensuales comprobadas a la Tesorería o Hacienda Municipal; y
-
-*REFORMADA, P.O. 6 DE JULIO DE 2021*
 
 VIII. El depositario interventor que tuviere conocimiento de irregularidades en el manejo de las negociaciones sujetas a embargo o de operaciones que pongan en peligro los intereses del Fisco Municipal, dictará las medidas provisionales urgentes, que estime necesarias, para proteger dichos intereses y dará cuenta a la Tesorería o Hacienda Municipal, la que podrá ratificarlas o modificarlas.
 
 ###### Artículo 275.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
 Si las medidas urgentes que dicten los depositarios interventores en los casos previstos en la frac. VIII. del artículo anterior, no fuesen acatadas por el deudor o el personal de la negociación secuestrada, la Tesorería o Hacienda Municipal ordenará de plano que el depositario interventor se convierta en administrador, o sea substituido por un depositario administrador, quien tomará posesión de su cargo desde luego.
 
 ###### Artículo 276.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE NOVIEMBRE DE 2019*
-
 El embargo de derechos reales o posesorios sobre bienes inmuebles o de negociaciones de cualquier género, se inscribirá en el Registro Público de la Propiedad y del Comercio y en la Dirección de Catastro de la Secretaría de la Hacienda Pública del Estado.
 
-La inscripción en la última Dependencia se verificará, cuando no se encuentren registrados los bienes en la primera. Cuando los bienes raíces o negociaciones queden comprendidos en la jurisdicción de dos o más oficinas del Registro Público de la Propiedad y del Comercio, o Delegaciones de Catastro, en todas ellas se inscribirá el secuestro.
+La inscripción en la última dependencia se verificará, cuando no se encuentren registrados los bienes en la primera. Cuando los bienes raíces o negociaciones queden comprendidos en la jurisdicción de dos o más oficinas del Registro Público de la Propiedad y del Comercio, o Delegaciones de Catastro, en todas ellas se inscribirá el secuestro.
 
 ###### Artículo 277.
-
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
 
 Los secuestros administrativos podrán ampliarse en cualquier momento del procedimiento de ejecución, cuando la Tesorería o Hacienda Municipal estime que los bienes embargados son insuficientes para cubrir las prestaciones fiscales insolutas y los vencimientos inmediatos.
 
 ###### Artículo 278.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
 Terminada la diligencia de embargo, el ejecutor devolverá el expediente al Tesorero o Encargado de la Hacienda Municipal para que verifique si se ha cumplido, en sus términos, el procedimiento administrativo de ejecución. En caso contrario, mandará reponerlo a partir de la deficiencia substancial que apareciere.
 
 ###### Artículo 279.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2021*
 
 Son gastos de ejecución, a cargo de los deudores de créditos fiscales, las erogaciones que efectúen las Tesorerías o Haciendas Municipales durante el procedimiento administrativo de ejecución, en cada caso concreto; a saber:
 
@@ -3152,15 +2654,15 @@ V. Cualquier otro gasto o erogación que, con el carácter de extraordinario, se
 
 ###### Artículo 280.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2021*
-
 A falta de disposición expresa en las Leyes de Ingresos Municipales, los gastos de ejecución y de embargo se harán efectivos por la Tesorería o Hacienda Municipal, conjuntamente con el crédito fiscal, conforme a lo siguiente:
 
 Con relación a los gastos de ejecución:
 
 I. Por la notificación de requerimientos para el cumplimiento de obligaciones no satisfechas dentro de los plazos legales, de cuyo posterior cumplimiento se derive o no el pago extemporáneo de prestaciones fiscales, y por las diligencias de requerimiento de pago, cuando el monto del crédito fiscal sea:
 
-Límite Inferior Límite Superior Cuota Fija % para aplicarse sobre el excedente de límite inferior
+Límite Límite Cuota % para aplicarse
+
+Inferior Superior Fija sobre el excedente de Límite Inferior
 
 De \$ 0.00 a \$ 2 000.00 \$ 260.00
 
@@ -3172,13 +2674,15 @@ De "4 000.01 a " 5 000.00 " 370.00 más 2.5
 
 De "5 000.01 a " 6 000.00 " 395.00 más 1.5
 
-De "6 000.01 en adelante "410.00 más 1.0
+De "6 000.01 en adelante " 410.00 más 1.0
 
 Por lo que respecta a los gastos de embargo:
 
 II. Por las diligencias de embargo; así como las de remoción del deudor como depositario, que impliquen extracciones de bienes, cuando el monto del crédito fiscal sea:
 
-Límite Inferior Límite Superior Cuota Fija %para aplicarse sobre el excedente del límite inferior
+Límite Límite Cuota % para aplicarse
+
+Inferior Superior Fija sobre el excedente de Límite Inferior
 
 De \$ 0.00 a \$ 2 000.00 \$ 300.00
 
@@ -3190,17 +2694,13 @@ De " 4 000.01 a " 5 000.00 " 450.00 más 3.5
 
 De " 5 000.01 a " 6 000.00 " 485.00 más 2.0
 
-De " 6 000.01 en adelante. " 505.00 más 1.0
+De " 6 000.01 en adelante " 505.00 más 1.0
 
 III. Los demás gastos que se eroguen en el procedimiento deberán reembolsarse.
 
 El cobro de honorarios conforme a las tarifas señaladas, en ningún caso, excederá de los siguientes límites:
 
-*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
-
 a) Del importe de 30 veces el valor diario de la Unidad de Medida y Actualización, por requerimientos no satisfechos dentro de los plazos legales, de cuyo posterior cumplimiento se derive el pago extemporáneo de prestaciones fiscales; ni
-
-*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
 
 b) Del importe de 45 veces el valor diario de la Unidad de Medida y Actualización, por diligencias de embargo y por las de remoción del deudor como depositario, que impliquen extracciones de bienes.
 
@@ -3208,11 +2708,9 @@ Todos los gastos de ejecución serán a cargo del contribuyente y, en ningún ca
 
 No procederá el cobro de gastos de ejecución, cuando las diligencias practicadas durante el procedimiento resultaren improcedentes, porque ya estuviera cumplida la obligación, o ésta hubiese quedado insubsistente por resolución de autoridad competente.
 
-##### Sección CUARTA · De los Remates
+##### SECCION CUARTA · De los Remates
 
 ###### Artículo 281.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2021*
 
 La Tesorería o Hacienda Municipal procederá al remate de los bienes embargados, después de transcurrir el décimo sexto día de haber practicado el embargo, si en contra de éste no hubiere objeción, o cuando quede firme la resolución que, en su caso, se dicte.
 
@@ -3220,11 +2718,7 @@ En los casos de las fracs. II, III y IV del Art. 257, cuando los créditos se ha
 
 ###### Artículo 282.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2021*
-
 Salvo los casos que esta Ley autoriza; toda venta se hará en subasta pública, que se celebrará en el Local de la Tesorería o Hacienda Municipal.
-
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
 
 La Tesorería o Hacienda Municipal, con objeto de tener un mayor rendimiento, podrá designar otro lugar para la venta u ordenar que los bienes embargados se vendan en lotes o fracciones o en piezas sueltas.
 
@@ -3233,8 +2727,6 @@ La Tesorería o Hacienda Municipal, con objeto de tener un mayor rendimiento, po
 Las demás autoridades del Estado, podrán sacar a remate, bienes embargados por las autoridades fiscales municipales, debiendo aplicarse el producto de dicho remate, respetando las preferencias establecidas por el artículo 18 de esta Ley.
 
 Los remates que se celebren en contravención a lo dispuesto en el párrafo anterior, serán nulos, y las adjudicaciones que se hagan, como consecuencia de ellos, carecerán de todo valor y eficacia jurídica.
-
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
 
 Sin embargo, las autoridades mencionadas podrán secuestrar el remanente que, llegado el caso, resulte del remate administrativo para los efectos del Art. 303, salvo que se garantice el interés fiscal, a satisfacción de la Tesorería o Hacienda Municipal.
 
@@ -3246,15 +2738,9 @@ La base para el remate de los bienes embargados, será la que resulte del avalú
 
 Al practicarse el avalúo pericial se observarán las reglas siguientes:
 
-*REFORMADA, P.O. 6 DE JULIO DE 2021*
-
 I. La Tesorería o Hacienda Municipal nombrará un perito y lo hará saber al interesado, para que manifieste su conformidad o inconformidad con el nombramiento, dentro de un término de tres días siguientes a la notificación;
 
-*REFORMADA, P.O. 6 DE JULIO DE 2021*
-
 II. Si transcurrido el término a que se refiere la fracción anterior, el deudor no hace ninguna manifestación, servirá de base para el remate el avalúo que practique el perito designado por la Tesorería o Hacienda Municipal, y si dentro del mismo término expresa su inconformidad, al hacerlo designará el perito que le corresponda; y
-
-*REFORMADA, P.O. 6 DE JULIO DE 2021*
 
 III. En caso de discrepancia en los avalúos practicados por los peritos, el Tesorero o Encargado de la Hacienda Municipal hará el nombramiento de un tercero.
 
@@ -3266,11 +2752,7 @@ Para proceder al remate de bienes inmuebles, derechos reales o posesorios y de n
 
 El remate deberá ser convocado para una fecha fijada dentro de los treinta días siguientes a la determinación del precio que deberá servir de base. La última publicación de la convocatoria se efectuará, por lo menos, dentro de los diez días anteriores a la fecha del remate.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
 La convocatoria se fijará en el sitio visible y usual de la Tesorería o Hacienda Municipal y en los lugares públicos que se juzgue conveniente.
-
-*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
 
 La convocatoria se publicará en el Periódico Oficial El Estado de Jalisco, por una sola vez, y dos veces, de diez en diez días, en uno de los diarios de mayor circulación de la localidad, cuando se trate de bienes inmuebles; tratándose de bienes muebles, cuando el valor de éstos exceda del importe de 40 veces el valor diario de la Unidad de Medida y Actualización vigente.
 
@@ -3288,13 +2770,9 @@ IV. Postura legal;
 
 V. El importe del adeudo y sus accesorios; y
 
-*REFORMADA, P.O. 6 DE JULIO DE 2021*
-
 VI. Nombre de los acreedores que hayan aparecido en los certificados de gravámenes a que se refiere el artículo siguiente, si por carecer de su domicilio la Tesorería o Hacienda Municipal no pudo notificarlos personalmente.
 
 ###### Artículo 289.
-
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
 
 Los acreedores que aparezcan en los certificados de gravámenes serán citados para el acto del remate, en forma personal, si la Tesorería o Hacienda Municipal conoce su domicilio; en caso contrario, se tendrá como citación la que se haga en las convocatorias en que se anuncie el remate, en las que deberá expresarse el nombre de los acreedores.
 
@@ -3302,21 +2780,17 @@ Los acreedores citados tendrán derecho a concurrir al remate y hacer las observ
 
 ###### Artículo 290.
 
-Mientras no se apruebe el remate, el deudor puede librarse de la ejecución haciendo el pago de las cantidades reclamadas, de los vencimientos ocurridos, y de los gastos ya causados. Agregará un 5 % sobre el importe de la postura, cuando el remate ya se haya fincado, para indemnizar al comprador.
+Mientras no se apruebe el remate, el deudor puede librarse de la ejecución haciendo el pago de las cantidades reclamadas, de los vencimientos ocurridos, y de los gastos ya causados. Agregará un 5% sobre el importe de la postura, cuando el remate ya se haya fincado, para indemnizar al comprador.
 
 ###### Artículo 291.
 
-Será postura legal la que cubra el 80 % del valor señalado como base para el remate.
+Será postura legal la que cubra el 80% del valor señalado como base para el remate.
 
 ###### Artículo 292.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2021*
 
 Para tener derecho a comparecer como postor en un remate, deberá formularse escrito en el que se haga la postura, debiendo hacer depósitos por el importe de, cuando menos, el 10 % del valor fijado a los bienes en la convocatoria, en la Tesorería o Hacienda Municipal.
 
 El importe de los depósitos que se constituyan servirá de garantía, para el cumplimiento de las obligaciones que contraigan los postores, por las adjudicaciones que se les hagan de los bienes rematados.
-
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
 
 Inmediatamente después de fincado el remate, previa orden de la Tesorería o Hacienda Municipal, se devolverán los certificados de depósito a los postores, excepto el que corresponda al postor admitido, cuyo valor continuará como garantía del cumplimiento de su obligación y, en su caso, como parte del precio de venta.
 
@@ -3336,11 +2810,7 @@ III. Lo que se ofrezca de contado y los términos en que habrá de pagarse la di
 
 ###### Artículo 295.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2021*
-
 El día y hora señalados en la convocatoria, el Tesorero o Encargado de la Hacienda Municipal, después de pasar lista de las personas que hubiesen presentado postura, hará saber a las que estén presentes cuáles posturas fueron calificadas como legales y les dará a conocer cuál es la mejor, concediendo plazos sucesivos de cinco minutos, hasta que la última postura no sea mejorada.
-
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
 
 El Tesorero o Encargado de la Hacienda Municipal fincará el remate en favor de quien hubiese hecho la mejor postura.
 
@@ -3348,13 +2818,9 @@ Si en la última postura se ofrece igual suma por dos o más solicitantes, se de
 
 ###### Artículo 296.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
 Fincado y aprobado el remate, se aplicará el depósito constituido y el postor, dentro de los cinco días siguientes a la fecha del remate, enterará en la caja de la Tesorería o Hacienda Municipal el saldo de la cantidad de contado ofrecida en su postura o mejoras, y constituirá las garantías a que se hubiese obligado, por la parte del precio que quedare adeudando, en los términos de esta ley.
 
 ###### Artículo 297.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2021*
 
 Hecho el pago a que se refiere el artículo anterior, y cuando proceda, designado el Notario por el postor, se citará al deudor para que, dentro del plazo de tres días, otorgue y firme la escritura de venta correspondiente, apercibido de que, si no lo hace, el Tesorero o Encargado de la Hacienda Municipal la otorgará y firmará en su rebeldía.
 
@@ -3364,29 +2830,19 @@ El deudor, aun en el caso de rebeldía, responde por el saneamiento para el caso
 
 ###### Artículo 298.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2021*
-
 Los bienes inmuebles pasarán a ser propiedad del comprador, libres de todo gravamen fiscal y, a fin de que se cancelen los que reportare, el Tesorero o Encargado de la Hacienda Municipal que finque el remate, deberá comunicar al Registro Público de la Propiedad y del Comercio o a la Dirección de Catastro, en su caso, la transmisión de dominio de los inmuebles.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
-Los encargados del Registro Público de la Propiedad y del Comercio deberán inscribir las transmisiones de dominio de los bienes inmuebles que resulten de los remates celebrados por la Tesorería o Hacienda Municipal, y procederán a hacer las cancelaciones de gravámenes que sean procedentes, como consecuencia de la transmisión o adjudicación.
+Los encargados del Registro Público de la Propiedad y del Comercio deberán inscribir las transmisiones de dominio de los bienes inmuebles que resulten de los remates celebrados por la Tesorería o Hacienda Municipal, y procederán a hacer las cancelaciones de gravámenes que sean procedentes, como consecuencia de la transmisión o adjudicación
 
 ###### Artículo 299.
-
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
 
 Inmediatamente que se hubiese otorgado y firmado la escritura en que conste la adjudicación de un inmueble, el Tesorero o Encargado de la Hacienda Municipal dispondrá que se entregue al adquirente, dando las órdenes necesarias, aún las de desocupación, si estuviere habitado por el deudor o por terceros que no tuvieren contrato para acreditar el uso, en los términos que establece el Código Civil, o tuviere contrato celebrado con posterioridad al secuestro administrativo a que se refiere esta ley. Si el adquirente lo solicita, se le dará a conocer como dueño del inmueble, a las personas que designe.
 
 ###### Artículo 300.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
 Si el remate fuere de bienes muebles, la Tesorería o Hacienda Municipal otorgará la factura correspondiente, una vez satisfecho el precio.
 
 ###### Artículo 301.
-
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
 
 Queda estrictamente prohibido adquirir los bienes objeto de un remate, por sí o por medio de interpósita persona, al Tesorero o Encargado de la Hacienda Municipal, personal de la Hacienda Municipal, y a las personas que hubiesen intervenido por parte del fisco Municipal, en los procedimientos de ejecución. El remate efectuado con infracción a este precepto, será nulo y a los infractores se les sancionará con la multa que señalan las Leyes de Ingresos Municipales.
 
@@ -3394,7 +2850,7 @@ Queda estrictamente prohibido adquirir los bienes objeto de un remate, por sí o
 
 El producto del remate se aplicará al pago del crédito fiscal, en el orden siguiente:
 
-I. Los Impuestos, Contribuciones Especiales, Derechos, Productos y Aprovechamientos, que dieron lugar al embargo;
+I. Los impuestos, Contribuciones Especiales, Derechos, Productos y Aprovechamientos, que dieron lugar al embargo;
 
 II. Los vencimientos ocurridos durante el procedimiento de ejecución;
 
@@ -3406,7 +2862,7 @@ Cuando hubiere varios créditos en un mismo procedimiento de ejecución, la apli
 
 ###### Artículo 303.
 
-Si hubiere otros acreedores, los derechos del Fisco Municipal se determinarán de acuerdo con la prelación que establece el Art. 17, y las reglas que señala el artículo 18 de esta ley.
+Si hubiere otros acreedores, los derechos del Fisco Municipal se determinarán de acuerdo con la prelación que establece el Art. 17, y las reglas que señala el Art. 18 de esta ley.
 
 ###### Artículo 304.
 
@@ -3424,19 +2880,15 @@ IV. Hasta por el monto del adeudo, si éste no excede la cantidad en que deba fi
 
 Cuando no se hubiese fincado el remate en la primera almoneda, se fijará nueva fecha y hora para que, dentro de los quince días siguientes, se lleve a cabo la segunda almoneda, cuya convocatoria se hará en los términos de esta ley, con la salvedad de que la publicación se hará por una sola vez.
 
-La base para el remate, en la segunda almoneda, se determinará deduciendo un 20 % de la señalada para la primera.
+La base para el remate, en la segunda almoneda, se determinará deduciendo un 20% de la señalada para la primera.
 
 Si tampoco se fincare el remate en la segunda almoneda, se convocará a una tercera, conforme las mismas reglas que la segunda.
 
-La base para el remate, en tercera almoneda, será fijada deduciendo un 20 % de la segunda.
+La base para el remate, en tercera almoneda, será fijada deduciendo un 20% de la segunda.
 
 ###### Artículo 306.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2021*
-
 La Tesorería o Hacienda Municipal podrá vender fuera de subasta, cuando se trate de objetos de fácil descomposición o deterioro, o de materias inflamables o semovientes y cuando, después de celebrada una almoneda declarada desierta, se presente con posterioridad un comprador que satisfaga en efectivo el precio íntegro, que no sea inferior a la base de la primera almoneda.
-
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
 
 Cuando se trate de bienes raíces o de bienes muebles que habiendo salido, por lo menos, en dos almonedas y no se hubiesen presentado postores las Tesorería o Haciendas Municipales efectuarán su venta al mejor comprador.
 
@@ -3446,11 +2898,9 @@ También procederá la venta fuera de subasta, cuando el embargado señale al pr
 
 Las cantidades excedentes, después de haber hecho la aplicación del producto del remate, venta fuera de subasta o adjudicación de los bienes secuestrados, se entregarán al embargado, salvo que medie orden escrita de autoridad competente, o que el propio embargado acepte, también por escrito, que se haga entrega parcial o total del saldo a un tercero.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
 En caso de conflicto, el remate permanecerá en depósito en la Tesorería o Hacienda Municipal, en tanto resuelvan los Tribunales competentes.
 
-##### Sección QUINTA · De las Tercerías (F. DE E., P.O. 7 DE JUNIO DE 1984)
+##### SECCION QUINTA · De las Tercerias
 
 ###### Artículo 308.
 
@@ -3462,17 +2912,13 @@ II. No se haya aplicado al pago de las prestaciones fiscales adeudadas el precio
 
 ###### Artículo 309.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
-El tercerista presentará por duplicado, ante la Tesorería o Hacienda Municipal, instancia escrita legalmente fundada, a la que anexará los documentos que acrediten el derecho que ejercite. De la promoción del tercerista, se correrá traslado al deudor, para que conteste dentro de un término de tres días
+El tercerista presentará por duplicado, ante la Tesorería o Hacienda Municipal, instancia escrita legalmente fundada, a la que anexará los documentos que acrediten el derecho que ejercite. De la promoción del tercerista, se correrá traslado al deudor, para que conteste dentro de un término de tres días.
 
 ###### Artículo 310.
 
 Transcurrido el término a que se refiere el artículo anterior, de oficio, se abrirá a prueba la controversia por diez días, en los que las partes podrán ofrecer y rendir las pruebas establecidas por el derecho común, excepto la de confesión y la testimonial.
 
 ###### Artículo 311.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2021*
 
 Las Tesorerías o Haciendas Municipales, con vista de las pruebas presentadas, resolverán en un término de diez días:
 
@@ -3490,25 +2936,21 @@ Para determinar la preferencia de los créditos en las Tercerías, se estará a 
 
 ###### Artículo 313.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
 Los terceros opositores podrán ocurrir ante la Tesorería o Hacienda Municipal, señalando otros bienes propiedad del deudor del crédito fiscal, libres de todo gravamen y suficientes para garantizar las prestaciones fiscales adeudadas; esta circunstancia no obliga a la Tesorería o Hacienda Municipal a levantar el embargo sobre los bienes a que se refiera la oposición.
 
 ###### Artículo 314.
 
 Los terceros que, satisfechas las pretensiones fiscales, pretendan cobrar algún crédito sobre el remanente del producto del remate, sólo podrán hacerlo antes de que el remanente sea devuelto o distribuido, y siempre que concurra alguna de las circunstancias siguientes:
 
-*REFORMADA, P.O. 6 DE JULIO DE 2021*
-
 I. Que el deudor se conforme con ello, por escrito ante el Tesorero o Encargado de la Hacienda Municipal; y
 
 II. Que medie orden escrita de autoridad competente.
 
-*REFORMADO, P.O. 6 DE JULIO DE 2021*
-
 En caso de conflicto, las cantidades de dinero o valores que constituyan el remanente, permanecerán en depósito en la Tesorería o Hacienda Municipal, mientras resuelven las autoridades competentes.
 
-#### Capítulo III · Del Procedimiento de Revocación d (sic) Licencias
+#### CAPITULO III · Del Procedimiento de Revocación
+
+d Licencias
 
 ###### Artículo 315.
 
@@ -3524,8 +2966,6 @@ III. Por razones de interés público, debidamente justificadas.
 
 La revocación deberá sujetarse al siguiente procedimiento:
 
-*REFORMADA, P.O. 27 DE ABRIL DE 2021*
-
 I. Cuando el Presidente Municipal o el funcionario municipal que este designe para tal efecto, tenga conocimiento de la existencia de cualquiera de las causas señaladas en el artículo anterior, iniciará mediante acuerdo escrito el procedimiento de revocación;
 
 II. Dicho acuerdo se le notificará al interesado concediéndole un plazo de cinco días, contados a partir de la fecha de la notificación, a fin de que comparezca a hacer valer lo que a sus intereses convenga, y a ofrecer las pruebas que estime necesarias.
@@ -3534,65 +2974,43 @@ En caso de no comparecer, se le tendrá por conforme con las causas que se le at
 
 III. Las pruebas que ofrezca el interesado deberán desahogarse, en un término que no exceda de diez días, a partir de su ofrecimiento;
 
-*REFORMADA, P.O. 27 DE ABRIL DE 2021*
-
 IV. Dentro de los cinco días siguientes de transcurrido el término probatorio, el Presidente Municipal o el funcionario municipal que este designe para tal efecto, resolverá en definitiva sobre la revocación; y
 
 V. Dicha resolución, invariablemente, deberá ser notificada al interesado y, cuando en ésta se determine la revocación, se le concederá un término de setenta y dos horas para que suspenda sus actividades. De no hacerlo, se procederá a la clausura del Giro.
 
 ###### Artículo 316 Bis.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE OCTUBRE DE 2014*
-
 La revocación de las licencias o permisos para operar los giros restringidos establecidos en la Ley para Regular la Venta y el Consumo de Bebidas Alcohólicas del Estado de Jalisco, se sujeta a los procedimientos establecidos en los ordenamientos municipales respectivos, y en su defecto al siguiente procedimiento:
-
-*REFORMADA, P.O. 27 DE ABRIL DE 2021*
 
 I. Cuando el Presidente Municipal o el funcionario municipal que este designe para tal efecto, tenga conocimiento de la existencia de cualquiera de las causas de revocación señaladas en los artículos 315 de la Ley de Hacienda Municipal del Estado de Jalisco y 58 de la Ley para Regular la Venta y Consumo de Bebidas Alcohólicas, o lo señalado por los ordenamientos municipales respectivos, iniciará mediante acuerdo escrito el procedimiento de revocación;
 
-*ADICIONADA, P.O. 31 DE OCTUBRE DE 1996*
-
 II. Dicho acuerdo se le notificará en forma personal al interesado concediéndole un plazo de cinco días, contados a partir de la fecha de la notificación, a fin de que comparezca para hacer valer lo que a su interés convenga, y ofrecer las pruebas que estime adecuadas;
-
-*ADICIONADA, P.O. 31 DE OCTUBRE DE 1996*
 
 III. En caso de que el interesado no comparezca, se le tendrá por conforme con las causas que se le atribuyan, y se resolverá en definitiva;
 
-*ADICIONADA, P.O. 31 DE OCTUBRE DE 1996*
-
 IV. Las pruebas que ofrezca el interesado deberán desahogarse, en un término que no exceda de diez días, a partir de su ofrecimiento;
-
-*REFORMADA, P.O. 27 DE ABRIL DE 2021*
 
 V. Dentro de los quince días siguientes de transcurrido el término probatorio, el Presidente Municipal o el funcionario municipal que este designe para tal efecto, dictaminará sobre la procedencia de la revocación. Dicha resolución será notificada al interesado;
 
-*ADICIONADA, P.O. 31 DE OCTUBRE DE 1996*
-
-VI. Cuando el interesado sea el responsable de las causales de la revocación, se le concederá un término de setenta y dos horas para que suspenda sus actividades. De no hacerlo, se procederá a la clausura del giro, y
-
-*REFORMADA, P.O. 27 DE ABRIL DE 2021*
+VI. Cuando el interesado sea el responsable de las causales de la revocación, se le concederá un término de setenta y dos horas para que suspenda sus actividades. De no hacerlo, se procederá a la clausura del giro; y
 
 VII. Cuando las causales de la revocación no sean imputables al interesado, se le concederá el término que acuerde el Presidente Municipal o el funcionario municipal que este designe para tal efecto, para que suspenda sus actividades o, en su caso, cambie el domicilio del establecimiento o local donde las realice.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 9 DE OCTUBRE DE 2014*
 
 Los Consejos municipales de giros restringidos sobre venta y consumo de bebidas alcohólicas a que se refiere la ley de la materia, al ser órganos honoríficos de consulta, no pueden participar en este procedimiento, ni en ningún otro que tenga que ver con la emisión de actos administrativos consistentes en licencias o permisos de giros.
 
 ###### Artículo 317.
 
-Contra la revocación de Licencias, no procederá el Recurso de Reconsideración que establece esta Ley.
+Contra la revocación de Licencias, no procederá el Recurso de Reconsideración que establece esta ley.
 
-### Título SEGUNDO · Del Recurso de Reconsideración
+### TITULO SEGUNDO · Del Recurso de Reconsideración
 
-#### Capítulo UNICO · De su Procedencia y Tramitación
+#### CAPITULO UNICO · De su Procedencia y Tramitación
 
 ###### Artículo 318.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE MAYO DE 2019*
-
 En contra de los actos y procedimientos precisados en el artículo siguiente, y que emanen de las autoridades fiscales municipales, sólo procederá el recurso administrativo de reconsideración; sin embargo, el afectado podrá optar entre interponer el recurso a que se refiere este capítulo, o demandar su nulidad ante el Tribunal de Justicia Administrativa, siguiendo el procedimiento establecido para ese efecto en la Ley Orgánica del Tribunal de Justicia Administrativa y en la Ley de Justicia Administrativa, ambos ordenamientos del Estado de Jalisco.
 
-La resolución que se dicte en el recurso de Reconsideración será también impugnable ante el citado Tribunal.
+La Resolución que se dicte en el recurso de Reconsideración será también impugnable ante el citado Tribunal.
 
 ###### Artículo 319.
 
@@ -3600,7 +3018,7 @@ Este recurso procederá:
 
 I. Contra resoluciones definitivas en que se determinen créditos fiscales, o se niegue la devolución de las cantidades pagadas indebidamente;
 
-II. Contra el procedimiento ejecutivo, cuando se afirme:
+II. Contra el procedimiento ejecutivo cuando se afirme:
 
 a) Que el crédito que se exige se ha extinguido por cualquiera de los medios que para el efecto establece esta ley;
 
@@ -3612,37 +3030,29 @@ III. En los casos en que las notificaciones se hicieren en contravención a las 
 
 La declaratoria de nulidad de notificación traerá como consecuencia la de las actuaciones posteriores a la notificación anulada, que tengan relación con ella.
 
-*REFORMADO, P.O. 11 DE MAYO DE 2019*
-
 Cuando se haya interpuesto algún medio de defensa ante el Tribunal de Justicia Administrativa, será improcedente la solicitud de nulidad de notificaciones ante la autoridad administrativa, mediante el recurso de reconsideración, y se hará valer mediante ampliación de la demanda respectiva.
 
 ###### Artículo 320.
 
 La tramitación de este Recurso se sujetará a las normas siguientes:
 
-*REFORMADA, P.O. 9 DE DICIEMBRE DE 1997*
-
 I. Se interpondrá por el recurrente, mediante escrito que presentará ante la autoridad que dictó o realizó el acto impugnado, dentro de los quince días siguientes a aquél en que surta efectos su notificación, expresando los agravios que aquel le cause, ofreciendo las pruebas que se proponga rendir, y acompañando copia de la resolución combatida. Si el recurrente no cumple con esta última obligación, la autoridad encargada de resolver el recurso lo prevendrá para que, en un término de cinco días, exhiba dicha copia, apercibido que de no hacerlo será desechado.
 
 Si el contribuyente hizo el pago del crédito fiscal, el plazo para interponer este recurso será (sic) que corresponda conforme lo dispuesto en las fracciones I y II del artículo 55 de esta ley.
 
-Si el recurrente tiene su domicilio en población distinta de lugar en que se reside la autoridad citada, podrá enviar su escrito, dentro del mismo término, por correo certificado con acuse de recibo, o bien, presentarlo ante la autoridad que le haya notificado la resolución. En estos casos, se tendrá como fecha de presentación del escrito respectivo, la del día en que se entrega en la oficina de correos, o a la autoridad que efectuó la notificación;
+Si el recurrente tiene su domicilio en población distinta de (sic) lugar en que se reside la autoridad citada, podrá enviar su escrito, dentro del mismo término, por correo certificado con acuse de recibo, o bien, presentarlo ante la autoridad que le haya notificado la resolución. En estos casos, se tendrá como fecha de presentación del escrito respectivo, la del día en que se entrega en la oficina de correos, o a la autoridad que efectuó la notificación;
 
 II. En este recurso, no será admisible la prueba de confesión de las autoridades;
 
 III. Las pruebas que ofrezca el recurrente deberá relacionarlas con cada uno de los hechos controvertidos, sin el cumplimiento de este requisito serán desechadas de plano;
 
-IV. Se tendrán por no ofrecidas las pruebas documentales, si éstos no se acompañan al escrito en que se interponga el recurso y, en ningún caso, ni de oficio ni a petición de parte, serán recabadas por la autoridad, salvo que obren en el expediente en que se haya originado la resolución combatida;
+IV. Se tendrán por no ofrecidas las pruebas documentales, si éstos no se acompañan al escrito en que se interponga el recurso y, en ningún caso, ni de oficio ni a petición de parte, serán recabadas por la autoridad, salvo que obren en el expediente en que se haya originado la resolución combatida.
 
 V. Las autoridades fiscales podrán pedir que se les rindan los informes que estimen pertinentes, por parte de quienes hayan intervenido en el acto reclamado;
 
 VI. La autoridad encargada de resolver el recurso acordará lo que proceda, sobre su admisión y la de las pruebas que el recurrente hubiese ofrecido, que fueren pertinentes e idóneas para dilucidar las cuestiones controvertidas, ordenando su desahogo, dentro del improrrogable plazo de quince días; y
 
-*REFORMADA, P.O. 6 DE JULIO DE 2021*
-
 VII. Vencido el plazo para la rendición de las pruebas, la Tesorería o Hacienda Municipal dictará resolución en un término, que no excederá de treinta días. El silencio de la autoridad significará que la Resolución es negativa.
-
-*REFORMADO, P.O. 11 DE MAYO DE 2019*
 
 El recurrente podrá decidir esperar la resolución expresa o impugnar la negativa ficta ante el Tribunal de Justicia Administrativa.
 
@@ -3652,21 +3062,13 @@ En todo lo no previsto por la presente Ley, se atenderá a lo dispuesto en las d
 
 ## TRANSITORIOS
 
-**Transitorio Primero.**
+Primero.- Esta Ley entrará en vigor tres días después de su publicación en el Periódico Oficial El Estado de Jalisco.
 
-Esta Ley entrará en vigor tres días después de su publicación en el Periódico Oficial El Estado de Jalisco.
+Segundo.- Se abrogan las disposiciones contenidas en la Ley de Hacienda Municipal, contenida en Decreto Número 4720, expedido por el Congreso del Estado, junto con sus reformas.
 
-**Transitorio Segundo.**
+Tercero.- Los procedimientos iniciados y que se encuentren en trámite con anterioridad a la vigencia de esta Ley, se regirán por las disposiciones en vigor en la época de su iniciación y, las resoluciones que se dicten tendrán definitividad para los efectos del Juicio de Garantías, sin que contra las mismas pueda promoverse el Juicio de nulidad ante el Tribunal de lo Contencioso Administrativo del Estado.
 
-Se abrogan las disposiciones contenidas en la Ley de Hacienda Municipal, contenida en Decreto Número 4720, expedido por el Congreso del Estado, junto con sus reformas.
-
-**Transitorio Tercero.**
-
-Los procedimientos iniciados y que se encuentren en trámite con anterioridad a la vigencia de esta Ley, se regirán por las disposiciones en vigor en la época de su iniciación y, las resoluciones que se dicten tendrán definitividad para los efectos del Juicio de Garantías, sin que contra las mismas pueda promoverse el Juicio de nulidad ante el Tribunal de lo Contencioso Administrativo del Estado.
-
-**Transitorio Cuarto.**
-
-Para calcular el importe de las cantidades en dinero a que alude esta Ley, se tendrá como base el salario mínimo general vigente en cada municipio.
+Cuarto.- Para calcular el importe de las cantidades en dinero a que alude esta Ley, se tendrá como base el salario mínimo general vigente en cada municipio.
 
 Salón de Sesiones del Congreso del Estado
 
@@ -3696,391 +3098,77 @@ El Secretario General de Gobierno
 
 Lic. Eugenio Ruiz Orozco
 
-N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 14235**
 
-P.O. 31 DE MARZO DE 1990.
+Artículo Primero.- Los predios cuyo valor se determine en operaciones translativas de dominio, a partir del 1º de julio de 1991, pagarán el Impuesto Predial únicamente sobre el valor de tablas de terreno y construcción, vigentes para cada Municipio, y aprobado por las Juntas Tabuladoras correspondientes.
 
-**Transitorio Unico.**
+Artículo Segundo.- El presente Decreto entrará en vigor el día 1º. primero de julio de 1991 mil novecientos noventa y uno, previa su publicación en el Periódico Oficial El Estado de Jalisco.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial El Estado de Jalisco.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 15311**
 
-P.O. 1 DE ENERO DE 1991.
+PRIMERO.- Las asociaciones religiosas legalmente constituidas y que hubieren obtenido la declaratoria de procedencia por parte de la Secretaría de Gobernación a partir del 16 de julio de 1992 a la fecha de publicación del presente decreto, podrán beneficiarse de la excención del pago del Impuesto sobre Transmisiones Patrimoniales, hasta el 31 de diciembre de 1997.
 
-**Transitorio Unico.**
+SEGUNDO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial El Estado de Jalisco.
 
-El presente Decreto entrará en vigor el día primero de enero de mil novecientos noventa y uno, previa su publicación en el Periódico Oficial El Estado de Jalisco.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 16912**
 
-P.O. 29 DE JUNIO DE 1991.
+PRIMERO.- El Presente decreto entrará en vigor en su totalidad, el día 1° de enero de 1998, para los municipios de Guadalajara y Zapopan. Para Los Municipios de Puerto Vallarta, Tepatitlán de Morelos, Tlaquepaque, Tonalá y Villa Corona, Jalisco, regirán a partir del día 1° de enero de 1998, salvo las disposiciones relativas al impuesto predial que entrarán en vigor el día 1° de enero de 1999. Para los demás municipios de la entidad empezarán a surtir efectos el día 1° de enero de 1998, salvo las disposiciones del impuesto predial que entrarán en vigor el día 1° de enero del año 2000.
 
-**Artículo Primero.**
+SEGUNDO.- Publíquese el texto íntegro de este decreto en el Periódico Oficial El Estado de Jalisco.
 
-Los predios cuyo valor se determine en operaciones translativas de dominio, a partir del 1º. de julio de 1991, pagarán el Impuesto Predial únicamente sobre el valor de tablas de terreno y construcción, vigentes para cada Municipio, y aprobado por las Juntas Tabuladoras correspondientes.
+**ARTÍCULO TRANSITORIO DEL DECRETO 18764**
 
-**Artículo Segundo.**
+UNICO.- Este decreto entrará en vigor a los 60 sesenta días siguientes de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-El presente Decreto entrará en vigor el día 1º. primero de julio de 1991 mil novecientos noventa y uno, previa su publicación en el Periódico Oficial El Estado de Jalisco".
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 19453**
 
-P.O. 16 DE ENERO DE 1992.
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-**Transitorio Unico.**
+SEGUNDO.- Se derogan todas las disposiciones legales que se opongan al presente Decreto.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial El Estado de Jalisco.
+TERCERO.- Para el ejercicio fiscal del 2002, el Comité Técnico de Valoración Salarial del Estado de Jalisco y sus Municipios, será convocado de inmediato, para que a más tardar el 31 de marzo del 2002, evalúe las percepciones aprobadas en los presupuestos respectivos, sin que esta evaluación pueda afectar las prestaciones ya aprobadas.
 
-P.O. 6 DE FEBRERO DE 1993.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 20089**
 
-**Transitorio Unico.**
+PRIMERO.- El presente decreto entrará en vigor el 1 de enero del año 2004, previa su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial El Estado de Jalisco.
+SEGUNDO.- Se derogan todas las disposiciones legales que se opongan al presente Decreto.
 
-P.O. 30 DE DICIEMBRE DE 1993.
+TERCERO.- Los asuntos que se encuentren en trámite en las dependencias o entidades relacionados con la indemnización a los particulares, derivados de las faltas administrativas en que hubieren incurrido los servidores públicos, se atenderán hasta su total terminación de acuerdo a las disposiciones aplicables a la fecha en que inició el procedimiento administrativo correspondiente.
 
-DECRETO NUMERO 15311.
+CUARTO.- El Gobierno del Estado y los ayuntamientos deberán incluir en sus respectivos presupuestos de egresos para el ejercicio fiscal del año 2004, una partida que haga frente a su responsabilidad patrimonial.
 
-*REFORMADO, P.O. 22 DE AGOSTO DE 1996*
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 20566**
 
-**Transitorio PRIMERO.**
+PRIMERO.- Este decreto entrará en vigor al día siguiente a la entrada en vigor del decreto número 20514 que contiene reformas al artículo 111 de la Constitución Política del Estado de Jalisco, previa su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-Las asociaciones religiosas, legalmente constituidas, que hubieren obtenido la declaratoria de procedencia por parte de la Secretaría de Gobernación, a partir del 16 de julio de 1992 a la fecha de publicación del presente decreto, podrán beneficiarse con la exención del pago del Impuesto Sobre Transmisiones Patrimoniales, hasta el 31 de diciembre de 1997.
+SEGUNDO.- El Comité Técnico de Transparencia y Valoración Salarial, deberá reunirse de forma inmediata a fin de aprobar su reglamento interno. El reglamento deberá ser aprobado dentro de los noventa días siguientes a la entrada en vigor del presente decreto.
 
-**Transitorio SEGUNDO.**
+**ARTÍCULO TRANSITORIO DEL DECRETO 20910**
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+ÚNICO.- El presente decreto entrará en vigor a partir de su publicación en el Periódico Oficial “El Estado de Jalisco” y tendrá efectos a partir del 11 de enero de 2005.
 
-P.O. 30 DE DICIEMBRE DE 1993.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 21706**
 
-DECRETO NUMERO 15315.
+PRIMERO. Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-**Transitorio Unico.**
+SEGUNDO. Tratándose de la cuenta pública municipal de los Ayuntamientos del Estado, correspondiente a los meses del ejercicio fiscal del año 2007, ésta deberá presentarse conforme a las disposiciones que estuvieron en vigor antes de la entrada en vigor de este decreto.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+TERCERO. En lo conducente, cuando en las disposiciones legales o administrativas de aplicación municipal; resoluciones, contratos, convenios o actos expedidos o celebrados con anterioridad a la vigencia del presente decreto, en que se haga referencia a ramos, partidas y claves, se entenderán referidos a capítulos, conceptos y partidas.
 
-P.O. 8 DE OCTUBRE DE 1994.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 22221**
 
-**Transitorio UNICO.**
-
-Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 11 DE MAYO DE 1995.
-
-**Transitorio UNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 22 DE AGOSTO DE 1996.
-
-**Transitorio UNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 31 DE OCTUBRE DE 1996.
-
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor ocho días después de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 5 DE DICIEMBRE DE 1996.
-
-**Transitorio ÚNICO.**
-
-Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 9 DE ENERO DE 1997.
-
-**Transitorio Único.**
-
-El presente decreto entrará en vigor el día 1º de enero de 1997, previa su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 25 DE ENERO DE 1997.
-
-**Transitorio ÚNICO.**
-
-Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 28 DE JUNIO DE 1997.
-
-**Transitorio ÚNICO.**
-
-Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 9 DE DICIEMBRE DE 1997.
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 1998*
-
-**Transitorio Primero.**
-
-El presente decreto entrará en vigor en su totalidad el día 1º de enero de 1998, para los municipios de Guadalajara y Zapopan. Para Los Municipios de Puerto Vallarta, Tepatitlán de Morelos, Tlaquepaque, Tonalá y Villa Corona, Jalisco, regirán a partir del día 1º de enero de 1998, salvo las disposiciones relativas al impuesto predial que entrarán en vigor el día 1º de enero de 1999. Para los demás municipios de la entidad empezarán a surtir efectos el día 1º de enero de 1998, salvo las disposiciones del impuesto predial que entrarán en vigor el día 1º de enero del año 2000.
-
-**Transitorio Segundo.**
-
-Se derogan todas aquellas disposiciones que se opongan a (sic) al presente decreto.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 27 DE DICIEMBRE DE 1997*
-
-**Transitorio Tercero.**
-
-Publíquese el texto íntegro de este decreto en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 27 DE DICIEMBRE DE 1997.
-
-**Transitorio ÚNICO.**
-
-Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 19 DE FEBRERO DE 1998.
-
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 29 DE AGOSTO DE 1998.
-
-**Transitorio ÚNICO.**
-
-Este decreto entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 31 DE DICIEMBRE DE 1998.
-
-**Transitorio ÚNICO.**
-
-Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 25 DE FEBRERO DE 1999.
-
-**Transitorio ÚNICO.**
-
-Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 1 DE ABRIL DE 1999.
-
-**Transitorio ÚNICO.**
-
-Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 3 DE JUNIO DE 1999.
-
-**Transitorio ÚNICO.**
-
-Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 7 DE AGOSTO DE 1999.
-
-**Transitorio ÚNICO.**
-
-Este decreto entrará en vigor al día 1°/01/00 previa su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 7 DE DICIEMBRE DE 1999.
-
-**Transitorio ÚNICO.**
-
-El presente Decreto entrará en vigor el día primero de Enero del año 2000, previa su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 25 DE JULIO DE 2000.
-
-**Transitorio Único.**
-
-Este Decreto entrará en vigor el 1 de febrero del 2001, previa publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 23 DE ENERO DE 2001.
-
-**Transitorio ÚNICO.**
-
-Este decreto entrará en vigor a los 60 sesenta días siguientes de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 3 DE FEBRERO DE 2001.
-
-**Transitorio ÚNICO.**
-
-Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 21 DE JULIO DE 2001.
-
-DECRETO NUMERO 19112.
-
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor el mismo día que la Ley del Gobierno y la Administración Pública Municipal del Estado de Jalisco, previa su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 21 DE JULIO DE 2001.
-
-DECRETO NUMERO 19113.
-
-**Transitorio ÚNICO.**
-
-Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 12 DE FEBRERO DE 2002.
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-**Transitorio SEGUNDO.**
-
-Se derogan todas las disposiciones legales que se opongan al presente Decreto.
-
-**Transitorio TERCERO.**
-
-Para el ejercicio fiscal del 2002, el Comité Técnico de Valoración Salarial del Estado de Jalisco y sus Municipios, será convocado de inmediato, para que a más tardar el 31 de marzo del 2002, evalúe las percepciones aprobadas en los presupuestos respectivos, sin que esta evaluación pueda afectar las prestaciones ya aprobadas.
-
-P.O. 21 DE MAYO DE 2002.
-
-**Transitorio ÚNICO.**
-
-Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 11 DE SEPTIEMBRE DE 2003.
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor el 1 de enero del año 2004, previa su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-**Transitorio SEGUNDO.**
-
-Se derogan todas las disposiciones legales que se opongan al presente Decreto.
-
-**Transitorio TERCERO.**
-
-Los asuntos que se encuentren en trámite en las dependencias o entidades relacionados con la indemnización a los particulares, derivados de las faltas administrativas en que hubieren incurrido los servidores públicos, se atenderán hasta su total terminación de acuerdo a las disposiciones aplicables a la fecha en que inició el procedimiento administrativo correspondiente.
-
-**Transitorio CUARTO.**
-
-El Gobierno del Estado y los ayuntamientos deberán incluir en sus respectivos presupuestos de egresos para el ejercicio fiscal del año 2004, una partida que haga frente a su responsabilidad patrimonial.
-
-P.O. 30 DE DICIEMBRE DE 2003.
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor el 1 de enero de 2004, previa su publicación en el Periódico Oficial "El Estado de Jalisco", aplicándose lo dispuesto en los siguientes artículos transitorios.
-
-**Transitorio SEGUNDO.**
-
-Se derogan todas las disposiciones que se opongan al presente decreto.
-
-**Transitorio TERCERO.**
-
-La Auditoría Superior iniciará sus funciones a la entrada en vigor del presente decreto, y su titular será el actual Contador Mayor de Hacienda, hasta el 31 de julio del año 2004.
-
-**Transitorio CUARTO.**
-
-La revisión de la cuenta pública, que incluye el informe de avance de gestión financiera, conforme a las disposiciones de la ley contenida en el artículo primero de este decreto, se efectuará a partir de la cuenta pública del año 2004. Las revisiones de las cuentas públicas de los años 1999, 2000, 2001, 2002 y 2003 se efectuarán conforme a las disposiciones vigentes en dichos ejercicios.
-
-**Transitorio QUINTO.**
-
-En todas las disposiciones legales o administrativas; resoluciones, contratos, convenios o actos expedidos o celebrados con anterioridad a la vigencia del presente decreto, en que se haga referencia a la Contaduría Mayor de Hacienda, se entenderán referidos a la Auditoría Superior del Estado; igualmente, cuando se haga referencia al Contador Mayor, se entenderá referido al Auditor Superior.
-
-**Transitorio SEXTO.**
-
-Todos los inmuebles, equipos, archivos, expedientes, papeles y, en general, los bienes de la Contaduría Mayor de Hacienda, pasarán a la Auditoría Superior del Estado quedando destinados y afectos a su servicio. La Auditoría Superior del Estado igualmente se subroga en todos los derechos y obligaciones de aquella.
-
-Los servidores públicos de la Contaduría Mayor de Hacienda pasarán a formar parte de la Auditoría Superior del Estado, respetándose sus derechos en los términos de ley.
-
-**Transitorio SÉPTIMO.**
-
-Los asuntos que se encuentren en trámite o en proceso en la Contaduría Mayor de Hacienda al entrar en vigor el presente decreto, continuarán tramitándose, por la Auditoría Superior del Estado en los términos de las disposiciones vigentes antes de la entrada en vigor del presente decreto.
-
-**Transitorio OCTAVO.**
-
-Dentro del término de noventa días naturales, contados a partir de la entrada en vigor del presente decreto, deberá expedirse el Reglamento Interno de la Auditoría Superior del Estado de Jalisco.
-
-P.O. 28 DE FEBRERO DE 2004.
-
-DECRETO NUMERO 20439.
-
-**Transitorio Único.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 28 DE FEBRERO DE 2004.
-
-DECRETO NUMERO 20440.
-
-**Transitorio Único.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 4 DE MAYO DE 2004.
-
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 26 DE AGOSTO DE 2004.
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente a la entrada en vigor del decreto número 20514 que contiene reformas al artículo 111 de la Constitución Política del Estado de Jalisco, previa su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-**Transitorio SEGUNDO.**
-
-El Comité Técnico de Transparencia y Valoración Salarial, deberá reunirse de forma inmediata a fin de aprobar su reglamento interno. El reglamento deberá ser aprobado dentro de los noventa días siguientes a la entrada en vigor del presente decreto.
-
-P.O. 23 DE JUNIO DE 2005.
-
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor a partir de su publicación en el Periódico Oficial "El Estado de Jalisco" y tendrá efectos a partir del 11 de enero de 2005.
-
-P.O. 7 DE JULIO DE 2005.
-
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor a los tres días siguientes de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 11 DE NOVIEMBRE DE 2006.
-
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 7 DE DICIEMBRE DE 2006.
-
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 4 DE ENERO DE 2007.
-
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-P.O. 25 DE ENERO DE 2007.
-
-**Transitorio PRIMERO.**
-
-Este Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-**Transitorio SEGUNDO.**
-
-Tratándose de la cuenta pública municipal de los Ayuntamientos del Estado, correspondiente a los meses del ejercicio fiscal del año 2007, ésta deberá presentarse conforme a las disposiciones que estuvieron en vigor antes de la entrada en vigor de este decreto.
-
-**Transitorio TERCERO.**
-
-En lo conducente, cuando en las disposiciones legales o administrativas de aplicación municipal; resoluciones, contratos, convenios o actos expedidos o celebrados con anterioridad a la vigencia del presente decreto, en que se haga referencia a ramos, partidas y claves, se entenderán referidos a capítulos, conceptos y partidas.
-
-P.O. 5 DE JULIO DE 2008.
-
-**Transitorio Primero.**
-
-El presente decreto entrará en vigor al día 1.° de enero de 2009 en lo conducente, salvo lo establecido en el artículo tercero transitorio, mismo que entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+Primero. El presente decreto entrará en vigor al día 1°. de enero de 2009 en lo conducente, salvo lo establecido en el artículo tercero transitorio, mismo que entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
 Envíese la minuta correspondiente al Poder Ejecutivo del Estado, para los efectos del artículo 31 de la Constitución Política del estado de Jalisco, una vez que haya entrado en vigor la reforma constitucional contenida en la minuta de decreto 22222.
 
-**Transitorio Segundo.**
+Segundo. Se abroga la Ley de Fiscalización Superior del Estado de Jalisco publicada en el periódico oficial El Estado de Jalisco, el 30 de diciembre de 2003 y sus respectivas reformas; asimismo, se derogan todas las disposiciones legales que se opongan al presente decreto.
 
-Se abroga la Ley de Fiscalización Superior del Estado de Jalisco publicada en el periódico oficial El Estado de Jalisco, el 30 de diciembre de 2003 y sus respectivas reformas; asimismo, se derogan todas las disposiciones legales que se opongan al presente decreto.
+Tercero. El actual Auditor Superior del Estado, durará en el cargo hasta el 31 de julio de 2008, al término del cual podrá ser nuevamente designado. Para lo cual deberán observarse los requisitos y procedimientos establecidos en los artículos 29, 30 y 31 de la Ley de Fiscalización y Auditoría Pública del Estado de Jalisco y sus Municipios.
 
-**Transitorio Tercero.**
+Cuarto. En caso de no haber designación de Auditor Superior del Estado al día primero de agosto de 2008, el actual titular continuará en el cargo, en tanto no sea electo uno nuevo o no sea aprobado el actual conforme los procedimientos establecidos en la ley.
 
-El actual Auditor Superior del Estado, durará en el cargo hasta el 31 de julio de 2008, al término del cual podrá ser nuevamente designado. Para lo cual deberán observarse los requisitos y procedimientos establecidos en los artículos 29, 30 y 31 de la Ley de Fiscalización y Auditoría Pública del Estado de Jalisco y sus Municipios.
-
-**Transitorio Cuarto.**
-
-En caso de no haber designación de Auditor Superior del Estado al día primero de agosto de 2008, el actual titular continuará en el cargo, en tanto no sea electo uno nuevo o no sea aprobado el actual conforme los procedimientos establecidos en la ley.
-
-**Transitorio Quinto.**
-
-Los sujetos auditables podrán acogerse a los procedimientos y disposiciones que establece la presente ley en la revisión de las cuentas públicas o estados financieros correspondientes a los ejercicios fiscales que no se hubieren dictaminado por la Auditoría Superior del Estado, mediante solicitud dirigida al Auditor Superior del Estado de Jalisco.
+Quinto. Los sujetos auditables podrán acogerse a los procedimientos y disposiciones que establece la presente ley en la revisión de las cuentas públicas o estados financieros correspondientes a los ejercicios fiscales que no se hubieren dictaminado por la Auditoría Superior del Estado, mediante solicitud dirigida al Auditor Superior del Estado de Jalisco.
 
 La Auditoría Superior del Estado, en las revisiones a que se refiere el párrafo anterior, tendrá todas las atribuciones previstas en esta ley y en la reforma constitucional que le da fundamento, debiendo observar los principios rectores de la fiscalización superior de legalidad, certeza, independencia, objetividad, imparcialidad, posterioridad, anualidad y profesionalismo; de la misma forma, los servidores públicos de la Auditoría Superior deberán cumplir con las obligaciones que les impone esta ley.
 
@@ -4088,372 +3176,310 @@ Los sujetos auditables y fiscalizables que soliciten la revisión prevista en el
 
 En caso que los sujetos auditables que no se acojan a este decreto, la revisión de sus cuentas se harán con las disposiciones de la Ley de Fiscalización Superior del Estado de Jalisco, vigente en el ejercicio fiscal de su gestión, es decir, 2006, 2007 y 2008.
 
-**Transitorio Sexto.**
+Sexto. En tanto se establece la infraestructura y el procedimiento necesario para la utilización de la firma electrónica por las entidades auditables y la Auditoría Superior, las entidades auditables que opten en enviar su documentación justificativa y comprobatoria de las cuentas públicas y de los informes de avance de gestión financiera en medios magnéticos o electrónicos las enviarán conforme al procedimiento estipulado por los acuerdos del Auditor Superior relativos a la presentación de las cuentas públicas por estos medios.
 
-En tanto se establece la infraestructura y el procedimiento necesario para la utilización de la firma electrónica por las entidades auditables y la Auditoría Superior, las entidades auditables que opten en enviar su documentación justificativa y comprobatoria de las cuentas públicas y de los informes de avance de gestión financiera en medios magnéticos o electrónicos las enviarán conforme al procedimiento estipulado por los acuerdos del Auditor Superior relativos a la presentación de las cuentas públicas por estos medios.
+Séptimo. Los recursos materiales, técnicos y financieros que actualmente están afectos o destinados a la Auditoría Superior, pasarán a formar parte del patrimonio del órgano dotado con autonomía técnica y de gestión denominado Auditoría Superior.
 
-**Transitorio Séptimo.**
+Octavo. Todos los recursos humanos asignados a la actual Auditoría Superior pasarán a formar parte de la plantilla de personal del órgano dotado con autonomía técnica y de gestión denominado Auditoría Superior. Por lo cual, deberán respetarse los derechos laborales de los servidores públicos de la Auditoría Superior, y las Condiciones Generales para los Trabajadores al Servicio del Poder Legislativo del Estado de Jalisco, incluso ante la reestructuración administrativa.
 
-Los recursos materiales, técnicos y financieros que actualmente están afectos o destinados a la Auditoría Superior, pasarán a formar parte del patrimonio del órgano dotado con autonomía técnica y de gestión denominado Auditoría Superior.
-
-**Transitorio Octavo.**
-
-Todos los recursos humanos asignados a la actual Auditoría Superior pasarán a formar parte de la plantilla de personal del órgano dotado con autonomía técnica y de gestión denominado Auditoría Superior. Por lo cual, deberán respetarse los derechos laborales de los servidores públicos de la Auditoría Superior, y las Condiciones Generales para los Trabajadores al Servicio del Poder Legislativo del Estado de Jalisco, incluso ante la reestructuración administrativa.
-
-**Transitorio Noveno.**
-
-El Poder Legislativo, en conjunto con la Auditoría Superior del Estado de Jalisco y el Poder Ejecutivo, llevarán a cabo las adecuaciones presupuestales necesarias para el debido cumplimiento del presente decreto.
+Noveno. El Poder Legislativo, en conjunto con la Auditoría Superior del Estado de Jalisco y el Poder Ejecutivo, llevarán a cabo las adecuaciones presupuestales necesarias para el debido cumplimiento del presente decreto.
 
 Para tal efecto, una vez designado el Auditor Superior, deberá presentar a la Junta de Coordinación Política, así como a la Comisión de Hacienda y Presupuestos del Congreso del Estado, el anteproyecto de presupuesto de la Auditoría Superior del Estado.
 
-**Transitorio Décimo.**
+Décimo. Dentro del término de sesenta días naturales, contados a partir de la entrada en vigor del presente decreto, el Auditor Superior del Estado deberá expedir el reglamento interno de la Auditoría Superior de Jalisco, conforme a esta ley y las disposiciones aplicables para el Congreso del Estado.
 
-Dentro del término de sesenta días naturales, contados a partir de la entrada en vigor del presente decreto, el Auditor Superior del Estado deberá expedir el reglamento interno de la Auditoría Superior de Jalisco, conforme a esta ley y las disposiciones aplicables para el Congreso del Estado.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 23642/LIV/11**
 
-P.O. 31 DE DICIEMBRE DE 2009.
+PRIMERO. El presente decreto entrará en vigor a los treinta días de su publicación en el periódico oficial El Estado de Jalisco.
 
-**Transitorio ÚNICO.**
+SEGUNDO. Noventa días hábiles después de la publicación del presente decreto, la Secretaría de Medio Ambiente para el Desarrollo Sustentable del Estado de Jalisco, emitirá la norma ambiental que establece las especificaciones técnicas para la instalación de sistemas de naturación.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 23911/LIV/11**
 
-P.O. 30 DE OCTUBRE DE 2010.
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial EI Estado de Jalisco.
 
-**Transitorio ÚNICO.**
+SEGUNDO. Treinta días hábiles después de la publicación del presente decreto, la Secretaría de Medio Ambiente para el Desarrollo Sustentable del Estado de Jalisco emitirá los lineamientos para la expedición de las constancias respectivas a los contribuyentes que acrediten el cumplimiento de los beneficios fiscales implementados en el presente decreto.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 23955/LIX/11**
 
-P.O. 3 DE MARZO DE 2011.
+PRIMERO. Los artículos primero y segundo del presente decreto, relativos (sic) a la Ley de Hacienda Municipal y el Código Urbano para el Estado de Jalisco, entrarán en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
-**Transitorio UNICO.**
+SEGUNDO. El artículo tercero del presente decreto, relativo a la Ley de Ingresos del municipio de Guadalajara, Jalisco, para el ejercicio fiscal de 2012, entrará en vigor el día 1º.de enero de 2012, previa su publicación en el periódico oficial El Estado de Jalisco.
 
-Este decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 24083/LIX/12**
 
-P.O. 11 DE OCTUBRE DE 2011.
+PRIMERO. El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-**Transitorio ÚNICO.**
+SEGUNDO. El Titular del Poder Ejecutivo, los Ayuntamientos y los organismos operadores, en el ámbito de sus respectivas competencias, deberán expedir o promover se emitan o modifiquen los reglamentos necesarios para la aplicación del presente Decreto en un término de noventa días naturales contados a partir del día siguiente a la entrada en vigor del presente Decreto.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+TERCERO. Los Ayuntamientos procederán a emitir los reglamentos municipales para regular la prestación de los servicios de agua potable, alcantarillado, drenaje y tratamiento de sus aguas residuales, conforme a sus atribuciones constitucionales y las disposiciones que se establecen en el presente decreto y en la Ley del Gobierno y la Administración Pública Municipal.
 
-P.O. 29 DE OCTUBRE DE 2011.
-
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
-
-P.O. 15 DE DICIEMBRE DE 2011.
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor a los treinta días de su publicación en el periódico oficial El Estado de Jalisco.
-
-**Transitorio SEGUNDO.**
-
-Noventa días hábiles después de la publicación del presente decreto, la Secretaría de Medio Ambiente para el Desarrollo Sustentable del Estado de Jalisco, emitirá la norma ambiental que establece las especificaciones técnicas para la instalación de sistemas de naturación.
-
-P.O. 27 DE DICIEMBRE DE 2011.
-
-DECRETO NÚMERO 23910/LIX/11, POR EL QUE SE REFORMAN LOS ARTÍCULOS 36, 63, PÁRRAFO TERCERO, 318, PÁRRAFO PRIMERO, 319 Y 320 DE LA LEY DE HACIENDA MUNICIPAL DEL ESTADO DE JALISCO.
-
-**Transitorio UNICO.**
-
-El presente decreto entrará en vigor a partir del día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
-
-P.O. 27 DE DICIEMBRE DE 2011.
-
-DECRETO NÚMERO 23911/LIX/11, POR EL QUE SE ADICIONAN UNA FRACCIÓN XVI AL ARTÍCULO 112, UNA FRACCIÓN VII AL ARTÍCULO 131-BIS, Y UN QUINTO PÁRRAFO AL ARTÍCULO 147, DE LA LEY DE HACIENDA MUNICIPAL DEL ESTADO DE JALISCO.
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
-
-**Transitorio SEGUNDO.**
-
-Treinta días hábiles después de la publicación del presente decreto, la Secretaría de Medio Ambiente para el Desarrollo Sustentable del Estado de Jalisco emitirá los lineamientos para la expedición de las constancias respectivas a los contribuyentes que acrediten el cumplimiento de los beneficios fiscales implementados en el presente decreto.
-
-P.O. 27 DE DICIEMBRE DE 2011.
-
-DECRETO NÚMERO 23955/LIX/11, POR EL QUE SE REFORMA EL ARTÍCULO 147 DE LA LEY DE HACIENDA MUNICIPAL DEL ESTADO DE JALISCO.
-
-**Transitorio PRIMERO.**
-
-Los artículos primero y segundo del presente decreto, relativos (sic) la Ley de Hacienda Municipal y el Código Urbano para el Estado de Jalisco, entrarán en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
-
-**Transitorio SEGUNDO.**
-
-El artículo tercero del presente decreto, relativo a la Ley de Ingresos del municipio de Guadalajara, Jalisco, para el ejercicio fiscal de 2012, entrará en vigor el día 1.° de enero de 2012, previa su publicación en el periódico oficial El Estado de Jalisco.
-
-P.O. 18 DE AGOSTO DE 2012.
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-**Transitorio SEGUNDO.**
-
-El Titular del Poder Ejecutivo, los Ayuntamientos y los organismos operadores, en el ámbito de sus respectivas competencias, deberán expedir o promover se emitan o modifiquen los reglamentos necesarios para la aplicación del presente Decreto en un término de noventa días naturales contados a partir del día siguiente a la entrada en vigor del presente Decreto.
-
-(F. DE E., P.O. 6 DE NOVIEMBRE DE 2012)
-
-**Transitorio TERCERO.**
-
-Los Ayuntamientos procederán a emitir los reglamentos municipales para regular la prestación de los servicios de agua potable, alcantarillado, drenaje y tratamiento de sus aguas residuales, conforme a sus atribuciones constitucionales y las disposiciones que se establecen en el presente decreto y en la Ley del Gobierno y la Administración Pública Municipal.
-
-**Transitorio CUARTO.**
-
-Los Ayuntamientos y los organismos operadores deberán constituir, integrar y operar su respectivo consejo tarifario, en un término no mayor de treinta días naturales contados (sic) partir del día siguiente de la entrada en vigor del presente decreto.
+CUARTO. Los Ayuntamientos y los organismos operadores deberán constituir, integrar y operar su respectivo consejo tarifario, en un término no mayor de treinta días naturales contados (sic) partir del día siguiente de la entrada en vigor del presente decreto.
 
 Los Consejos Tarifarios deberán establecer la tarifa para el ejercicio fiscal 2013 a más tardar el 30 de septiembre de 2012. En caso de que no se haya realizado en dicha fecha, se actualizarán las tarifas vigentes conforme al índice nacional de precios al consumidor al mes de noviembre de 2012, para su vigencia a partir del año 2013.
 
-**Transitorio QUINTO.**
-
-Los Ayuntamientos y sus organismos operadores, para asumir la administración de los servicios públicos de agua potable, drenaje, alcantarillado, tratamiento y disposición de sus aguas residuales, con la atribución de autorizar sus cuotas o tarifas conforme las disposiciones de la presente Ley, será necesario hayan cumplido con:
-
-(F. DE E., P.O. 6 DE NOVIEMBRE DE 2012)
+QUINTO. Los Ayuntamientos y sus organismos operadores, para asumir la administración de los servicios públicos de agua potable, drenaje, alcantarillado, tratamiento y disposición de sus aguas residuales, con la atribución de autorizar sus cuotas o tarifas conforme las disposiciones de la presente Ley, será necesario hayan cumplido con:
 
 I. Constituir el Consejo Tarifario, de conformidad con las disposiciones del presente Decreto; y
 
 II. Formular y aprobar los instrumentos administrativos necesarios para adecuarse a las presentes reformas.
 
-(F. DE E., P.O. 6 DE NOVIEMBRE DE 2012)
+SEXTO. A partir de la fecha cuando el Ayuntamiento y sus dependencias u organismos asuman la administración de los servicios públicos de agua potable y saneamiento en los términos de las reformas y adiciones que se autorizan, se derogarán todas las disposiciones que se opongan a lo establecido en el presente Decreto, en el ámbito de aplicación correspondiente a ese Municipio.
 
-**Transitorio SEXTO.**
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 24952/LX/14**
 
-A partir de la fecha cuando el Ayuntamiento y sus dependencias u organismos asuman la administración de los servicios públicos de agua potable y saneamiento en los términos de las reformas y adiciones que se autorizan, se derogarán todas las disposiciones que se opongan a lo establecido en el presente Decreto, en el ámbito de aplicación correspondiente a ese Municipio.
+PRIMERO. El presente decreto, entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-P.O. 23 DE AGOSTO DE 2012.
+SEGUNDO. Se abroga la Ley de Patrimonio Cultural y Natural del Estado de Jalisco y sus Municipios.
 
-**Transitorio ÚNICO.**
+TERCERO. El Ejecutivo del Estado contará con el término no mayor de ciento ochenta días hábiles, contados a partir de la entrada en vigor del presente decreto, para expedir el Reglamento de la presente Ley.
 
-El presente decreto entrará en vigor el día siguiente al de su publicación en el periódico oficial El Estado de Jalisco.
+CUARTO. La Secretaría contará con un término de ciento ochenta días hábiles para integrar y publicar el inventario del patrimonio Cultural del Estado de Jalisco, sin perjuicio de que se actualice posteriormente.
 
-P.O. 8 DE ABRIL DE 2014.
+QUINTO. La Secretaría de Cultura contará con un término de noventa días para instituir un Centro de Información del Patrimonio Cultural del Estado.
 
-**Transitorio ÚNICO.**
+SEXTO. Los bienes que se encuentren protegidos por la Ley (sic) Patrimonio Cultural y Natural del Estado de Jalisco y sus Municipios o, por cualquier otro instrumento legal o convencional, seguirán contando con la protección de la que gozan actualmente, hasta en tanto sean integrados al inventario del Patrimonio Cultural, en los términos de la presente ley.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+**ARTÍCULO TRANSITORIO DEL DECRETO 24966/LX/14**
 
-P.O. 31 DE JULIO DE 2014.
+ÚNICO. El presente decreto entrará en vigor el 1° de enero de 2015, previa publicación en el periódico oficial El Estado de Jalisco.
 
-**Transitorio ÚNICO.**
+**ARTÍCULOS TRANSITORIOS DEL DECERTO 253143/LX/15**
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
-P.O. 5 DE AGOSTO DE 2014.
-
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
-
-P.O. 26 DE AGOSTO DE 2014.
-
-**Transitorio PRIMERO.**
-
-El presente decreto, entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
-
-**Transitorio SEGUNDO.**
-
-Se abroga la Ley de Patrimonio Cultural y Natural del Estado de Jalisco y sus Municipios.
-
-**Transitorio TERCERO.**
-
-El Ejecutivo del Estado contará con el término no mayor de ciento ochenta días hábiles, contados a partir de la entrada en vigor del presente decreto, para expedir el Reglamento de la presente Ley.
-
-**Transitorio CUARTO.**
-
-La Secretaría contará con un término de ciento ochenta días hábiles para integrar y publicar el inventario del patrimonio Cultural del Estado de Jalisco, sin perjuicio de que se actualice posteriormente.
-
-**Transitorio QUINTO.**
-
-La Secretaría de Cultura contará con un término de noventa días para instituir un Centro de Información del Patrimonio Cultural del Estado.
-
-**Transitorio SEXTO.**
-
-Los bienes que se encuentren protegidos por la Ley (sic) Patrimonio Cultural y Natural del Estado de Jalisco y sus Municipios o, por cualquier otro instrumento legal o convencional, seguirán contando con la protección de la que gozan actualmente, hasta en tanto sean integrados al inventario del Patrimonio Cultural, en los términos de la presente ley.
-
-P.O. 9 DE OCTUBRE DE 2014.
-
-DECRETO NÚMERO 24966/LX/14 POR EL QUE SE REFORMA EL ARTÍCULO 173 FRACCIONES II Y III; Y SE ADICIONA UN ARTÍCULO 170 BIS Y UNA FRACCIÓN IV AL ARTÍCULO 173 DE LA LEY DE HACIENDA MUNICIPAL DEL ESTADO DE JALISCO.
-
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor el 1.° de enero de 2015, previa publicación en el periódico oficial El Estado de Jalisco.
-
-P.O. 9 DE OCTUBRE DE 2014.
-
-DECRETO NÚMERO 24967/LX/14 POR EL QUE SE REFORMAN LOS ARTÍCULOS 20 Y 316 BIS DE LA LEY DE HACIENDA MUNICIPAL DEL ESTADO DE JALISCO.
-
-**Transitorio ÚNICO.**
-
-El presente decreto entrara en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
-
-P.O. 2 DE DICIEMBRE DE 2014.
-
-**Transitorio ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
-
-P.O. 21 DE MARZO DE 2015.
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
-
-**Transitorio SEGUNDO.**
-
-Treinta días hábiles después de la publicación del presente decreto, la dependencia municipal competente en la materia, emitirá los lineamientos para la emisión de las constancias respectivas a los particulares que acrediten el cumplimiento de los lineamientos de la norma estatal de naturación de techo.
+SEGUNDO. Treinta días hábiles después de la publicación del presente decreto, la dependencia municipal competente en la materia, emitirá los lineamientos para la emisión de las constancias respectivas a los particulares que acrediten el cumplimiento de los lineamientos de la norma estatal de naturación de techo.
 
 De igual forma la Tesorería, treinta días hábiles después de la publicación emitirá los lineamientos para aplicar las reducciones a las que se refiere el presente decreto.
 
-P.O. 11 DE OCTUBRE DE 2016.
+**ARTÍCULO TRANSITORIO DEL DECRETO 26212/LXI/17**
 
-*[N. DE E. TRANSITORIO DEL DECRETO 25840/LXI/16 POR EL QUE "SE REFORMAN DIVERSOS ARTÍCULOS DEL CÓDIGO CIVIL DEL ESTADO DE JALISCO; CÓDIGO DE ASISTENCIA SOCIAL DEL ESTADO DE JALISCO; CÓDIGO DE PROCEDIMIENTOS CIVILES DEL ESTADO DE JALISCO; CÓDIGO ELECTORAL Y DE PARTICIPACIÓN SOCIAL DEL ESTADO DE JALISCO; CÓDIGO FISCAL DEL ESTADO DE JALISCO; CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO; CÓDIGO URBANO PARA EL ESTADO DE JALISCO; DECRETO QUE CREA EL CONSEJO ESTATAL PARA EL DESARROLLO TURÍSTICO; LEY CONTRA LA DELINCUENCIA ORGANIZADA DEL ESTADO DE JALISCO; LEY DE ACUACULTURA Y PESCA PARA EL ESTADO DE JALISCO Y SUS MUNICIPIOS; LEY DE ATENCIÓN A VÍCTIMAS DEL ESTADO DE JALISCO; LEY DE AUSTERIDAD Y AHORRO DEL ESTADO DE JALISCO Y SUS MUNICIPIOS; LEY DE CATASTRO MUNICIPAL DEL ESTADO DE JALISCO; LEY DE CIENCIA, DESARROLLO TECNOLÓGICO E INNOVACIÓN DEL ESTADO DE JALISCO; LEY DE CULTURA FÍSICA Y DEPORTE DEL ESTADO DE JALISCO; LEY DE EDUCACIÓN DEL ESTADO DE JALISCO; LEY DE FISCALIZACIÓN SUPERIOR Y AUDITORÍA PÚBLICA DEL ESTADO DE JALISCO Y SUS MUNICIPIOS; LEY DE FOMENTO APÍCOLA Y PROTECCIÓN DE AGENTES POLINIZADORES DEL ESTADO (SIC) JALISCO; LEY DE FOMENTO Y DESARROLLO PECUARIO DEL ESTADO DE JALISCO; LEY DE GESTIÓN INTEGRAL DE LOS RESIDUOS DEL ESTADO DE JALISCO; LEY DE HACIENDA MUNICIPAL DEL ESTADO DE JALISCO; LEY DE JUSTICIA ADMINISTRATIVA DEL ESTADO DE JALISCO; LEY DE JUSTICIA ALTERNATIVA DEL ESTADO DE JALISCO; LEY DE LIBRE CONVIVENCIA DEL ESTADO DE JALISCO; LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES EN EL ESTADO DE JALISCO; LEY DE LOS SÍMBOLOS OFICIALES DEL ESTADO DE JALISCO; LEY DE MOVILIDAD Y TRANSPORTE DEL ESTADO DE JALISCO; LEY DE OBRA PÚBLICA DEL ESTADO DE JALISCO; LEY DE PROTECCIÓN CIVIL DEL ESTADO DE JALISCO; LEY DE PROTECCIÓN CONTRA LA EXPOSICIÓN AL HUMO DE TABACO PARA EL ESTADO DE JALISCO; LEY DE PROTECCIÓN Y CUIDADO DE LOS ANIMALES DEL ESTADO DE JALISCO; LEY DE PROYECTOS DE INVERSIÓN Y DE PRESTACIÓN DE SERVICIOS DEL ESTADO DE JALISCO Y SUS MUNICIPIOS; LEY DE RESPONSABILIDAD PATRIMONIAL DEL ESTADO DE JALISCO Y SUS MUNICIPIOS; LEY DE RESPONSABILIDADES DE LOS SERVIDORES PÚBLICOS DEL ESTADO DE JALISCO; LEY DE SALUD DEL ESTADO DE JALISCO; LEY DE SUJETOS PROTEGIDOS PARA EL ESTADO DE JALISCO; LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL ESTADO DE JALISCO Y SUS MUNICIPIOS; LEY QUE REGULA LOS CENTROS DE ATENCIÓN INFANTIL EN EL ESTADO DE JALISCO; LEY PARA REGULAR LA VENTA Y EL CONSUMO DE BEBIDAS ALCOHÓLICAS DEL ESTADO DE JALISCO; LEY PARA LOS SERVIDORES PÚBLICOS DEL ESTADO DE JALISCO Y SUS MUNICIPIOS; LEY PARA LA PROMOCIÓN DE INVERSIONES EN EL ESTADO DE JALISCO; LEY PARA LA PREVENCIÓN Y ATENCIÓN DE LA VIOLENCIA INTRAFAMILIAR DEL ESTADO DE JALISCO; LEY PARA LA OPERACIÓN DE ALBERGUES DEL ESTADO DE JALISCO; LEY PARA LA INTEGRACIÓN Y DESARROLLO INTEGRAL DE PERSONAS CON DISCAPACIDAD DEL ESTADO DE JALISCO; LEY PARA EL EJERCICIO DE LAS ACTIVIDADES PROFESIONALES DEL ESTADO DE JALISCO; LEY PARA EL DESARROLLO INTEGRAL DEL ADULTO MAYOR DEL ESTADO DE JALISCO; LEY PARA EL DESARROLLO ECONÓMICO DEL ESTADO DE JALISCO; LEY ORGÁNICA DEL PODER JUDICIAL DEL ESTADO DE JALISCO; LEY ORGÁNICA DE LA PROCURADURÍA SOCIAL; LEY ESTATAL DEL EQUILIBRIO ECOLÓGICO Y LA PROTECCIÓN AL AMBIENTE; LEY DEL SISTEMA DE SEGURIDAD PÚBLICA PARA EL ESTADO DE JALISCO; LEY DEL REGISTRO CIVIL DEL ESTADO DE JALISCO; LEY DEL NOTARIADO DEL ESTADO DE JALISCO; LEY DEL GOBIERNO Y LA ADMINISTRACIÓN PÚBLICA MUNICIPAL DEL ESTADO DE JALISCO; LEY DEL AGUA PARA EL ESTADO DE JALISCO Y SUS MUNICIPIOS Y LEY DE VIVIENDA DEL ESTADO DE JALISCO, EN MATERIA DE DESINDEXACIÓN DEL SALARIO MÍNIMO".]*
+ÚNICO. El presente decreto entrará en vigor a los diez días hábiles siguientes al de su publicación en el Periódico Oficial “El Estado de Jalisco.”
 
-(F. DE E., P.O. 11 DE OCTUBRE DE 2016)
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 26305/LXI/17**
 
-**Transitorio ÚNICO.**
+Primero. El presente decreto entrará en vigor el día siguiente al de su publicación en el en el (sic) periódico oficial El Estado de Jalisco.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+Segundo. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-P.O. 26 DE NOVIEMBRE DE 2016.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO 25918/LXI/16 QUE REFORMA LOS ARTÍCULOS 7, 8, 9, 10, 11, 15, 17, 20, 23, 24, 25, 26, 27, 32, 36, 37, 38, 38 BIS, 39 BIS, 41, 44, 47, 48, 50, 51, 51 BIS, 51 TER, 60, 62, 65, 67, 68, 72, 73, 77, 79 BIS, 80, 88, 93, 93 BIS, 94, 95, 98, 102, 103, 104, 107, 119, 121, 123 BIS, 124, 125, 126, 127, 128, 129, 130, 131, 132, 132 BIS, 133 BIS, 134, 136, 142, 144, 145 DE LA LEY DEL GOBIERNO Y LA ADMINISTRACIÓN PÚBLICA MUNICIPAL, LOS ARTÍCULOS 61, 69, Y 76 BIS DE LA LEY DE RESPONSABILIDADES DE LOS SERVIDORES PÚBLICOS Y EL ARTÍCULO 179 DE LA LEY DE HACIENDA PÚBLICA MUNICIPAL TODAS DEL ESTADO DE JALISCO”.]*
-
-**Transitorio UNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
-
-P.O. 21 DE FEBRERO DE 2017.
-
-*[N. DE E. TRANSITORIO DEL "DECRETO 26212/LXI/16 QUE REFORMA LOS ARTÍCULOS 23-BIS, 44, 44 BIS, 112, 114, 197, FRACCIÓN X, 257, 259 A Y 259 B DE LA LEY DE HACIENDA MUNICIPAL DEL ESTADO DE JALISCO".]*
-
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor a los diez días hábiles siguientes al de su publicación en el periódico oficial "El Estado de Jalisco".
-
-P.O. 4 DE ABRIL DE 2017.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO 26305/LXI/17 QUE REFORMA LOS ARTÍCULOS 37 Y 79 DE LA LEY DEL GOBIERNO Y LA ADMINISTRACIÓN PÚBLICA MUNICIPAL Y REFORMA EL TÍTULO SEGUNDO DEL LIBRO CUARTO, JUNTO CON LOS CAPÍTULOS QUE LOS INTEGRAN, ASÍ COMO LOS ARTÍCULOS 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220 y 221 DE LA LEY DE HACIENDA MUNICIPAL, AMBOS ORDENAMIENTOS DEL ESTADO DE JALISCO”.]*
-
-**Transitorio Primero.**
-
-El presente decreto entrará en vigor el día siguiente al de su publicación en el en el (sic) periódico oficial El Estado de Jalisco.
-
-**Transitorio Segundo.**
-
-Se derogan todas las disposiciones que se opongan al presente decreto.
-
-**Transitorio Tercero.**
-
-El artículo 212 de la Ley de Hacienda Municipal del Estado de Jalisco entrará en vigor para efectos del Presupuesto de Egresos correspondiente al ejercicio fiscal 2018.
+Tercero. El artículo 212 de la Ley de Hacienda Municipal del Estado de Jalisco entrará en vigor para efectos del Presupuesto de Egresos correspondiente al ejercicio fiscal 2018.
 
 Adicionalmente, los servicios personales asociados a seguridad pública y al personal médico, paramédico y afín, estarán exentos del cumplimiento de lo dispuesto en el artículo 212 de la Ley de Hacienda Municipal del Estado de Jalisco hasta el año 2020. En ningún caso, la excepción transitoria deberá considerar personal administrativo.
 
-**Transitorio Cuarto.**
-
-Los ingresos excedentes derivados de Ingresos de libre disposición a que hace referencia el artículo 219 de la Ley de Hacienda Municipal del Estado de Jalisco, podrán destinarse a reducir el Balance presupuestario de recursos disponibles negativo de ejercicios anteriores, a partir de la entrada en vigor de esta Ley y hasta el ejercicio fiscal 2022.
+Cuarto. Los ingresos excedentes derivados de Ingresos de libre disposición a que hace referencia el artículo 219 de la Ley de Hacienda Municipal del Estado de Jalisco, podrán destinarse a reducir el Balance presupuestario de recursos disponibles negativo de ejercicios anteriores, a partir de la entrada en vigor de esta Ley y hasta el ejercicio fiscal 2022.
 
 Adicionalmente los ingresos excedentes de libre disposición podrán destinarse a Gasto corriente hasta el ejercicio fiscal 2018, siempre y cuando el ayuntamiento se clasifique en un nivel de endeudamiento sostenible de acuerdo al Sistema de Alertas.
 
-**Transitorio Quinto.**
+Quinto. El porcentaje a que hace referencia el artículo 209 de la Ley de Hacienda Municipal del Estado de Jalisco, relativo a los adeudos del ejercicio fiscal anterior (Adefas) de los Municipios, será del 5.5 por ciento para el año 2018, 4.5 por ciento para el año 2019, 3.5 por ciento para el año 2020 y, a partir del año 2021 se estará al porcentaje establecido en dicho artículo.
 
-El porcentaje a que hace referencia el artículo 209 de la Ley de Hacienda Municipal del Estado de Jalisco, relativo a los adeudos del ejercicio fiscal anterior (Adefas) de los Municipios, será del 5.5 por ciento para el año 2018, 4.5 por ciento para el año 2019, 3.5 por ciento para el año 2020 y, a partir del año 2021 se estará al porcentaje establecido en dicho artículo.
+**ARTÍCULO TRANSITORIO DEL DECRETO 27334/LXII/2019**
 
-P.O. 8 DE AGOSTO DE 2017.
+ÚNICO. El presente decreto entrará en vigor a los 30 días de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 26418/LXI/17, QUE REFORMA EL ARTÍCULO 100 BIS DE LA LEY DE HACIENDA MUNICIPAL DEL ESTADO DE JALISCO.”]*
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27525/LXII/19**
 
-**Transitorio ÚNICO.**
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+SEGUNDO. Los municipios del Estado de Jalisco, deberán adecuar sus Reglamentos y Leyes de Ingresos, para establecer el no cobro de las constancias o certificados de inexistencia para el registro extemporáneo de nacimiento, a partir del ejercicio fiscal 2020.
 
-P.O. 6 DE SEPTIEMBRE DE 2018.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28413/LXII/21**
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 26861/LXI/18 QUE ADICIONA EL ARTÍCULO 117 BIS DE LA LEY DE HACIENDA MUNICIPAL DEL ESTADO DE JALISCO”.]*
+Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-**Transitorio PRIMERO.**
+Segundo. Los ayuntamientos del Estado de Jalisco, antes del 31 de diciembre de 2021, deberán realizarlas adecuaciones reglamentarias, normativas y administrativas necesarias para la implementación del presente decreto.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29242/LXIII/23**
 
-P.O. 22 DE DICIEMBRE DE 2018.
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco.”
 
-*[N. DE E. TRANSITORIO DEL "DECRETO 27221/LXII/18 QUE REFORMA EL ARTÍCULO 106 DE LA LEY DE HACIENDA MUNICIPAL DEL ESTADO DE JALISCO".]*
+SEGUNDO. Los Municipios que opten por otorgar descuentos por la aplicación de un sistema de captación de aguas pluviales o la instalación de un sistema fotovoltaico en sus inmuebles, de forma previa deberán emitir los lineamientos para la emisión de las constancias que acrediten la implementación de dichos sistemas.
 
-**Transitorio ÚNICO.**
+TABLA DE REFORMAS Y ADICIONES
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+*FE DE ERRATAS AL DECRETO 11558. 7 de junio de 1984.*
 
-P.O. 11 DE MAYO DE 2019.
+NÚMERO 13867. Reforma los artículos 223 y 276.-Mar. 31 de 1990.
 
-*[N. DE E. TRANSITORIO DEL "DECRETO 27256/LXII/19 QUE REFORMA EL ARTÍCULO 136 DE LA LEY DE FOMENTO Y DESARROLLO PECUARIO; LOS ARTÍCULOS 36, 63, 318, 319 Y 320 DE LA LEY DE HACIENDA MUNICIPAL; EL ARTÍCULO 70 DE LA LEY DEL REGISTRO PÚBLICO DE LA PROPIEDAD; ARTÍCULOS 3° Y 57 DE LA LEY DE PROYECTOS DE INVERSIÓN Y DE PRESTACIÓN DE SERVICIOS; LOS ARTÍCULOS 7°, 18, 28, 117, 140 BIS, 141 Y 142 DE LA LEY DE PROCEDIMIENTO ADMINISTRATIVO, TODAS DEL ESTADO DE JALISCO".]*
+14131\. Por el que se reforma y adiciona los artículos 94, 112, 114, fracciones I, II y III; 119 y 242, publicado en el Periódico Oficial El Estado de Jalisco, el día 1 de enero de 1991.
 
-**Transitorio ÚNICO.**
+14235\. Por el que se reforman los artículos 114, primer párrafo, fracciones I y II y párrafos segundo, tercero, y quinto y se adiciona con dos párrafos, pasando a ser los actuales segundo, tercero, cuarto y quinto, el cuarto, quinto, sexto y séptimo respectivamente; 116 primer párrafo y 117; y se deroga la fracción XIV del artículo 112 y el 115, publicado en el Periódico Oficial El Estado de Jalisco, el día 29 de junio de 1991.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+*FE DE ERRATAS AL DECRETO 14235. 6 de agosto de 1991.*
 
-P.O. 10 DE SEPTIEMBRE DE 2019.
+14568\. Por el que se reforma el artículo 114 fracción I y los párrafos del segundo al quinto y se adicionan al artículo 99 los incisos f) y g), publicado en el Periódico Oficial El Estado de Jalisco, el día 16 de enero de 1992.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 27334/LXII/19 QUE REFORMA EL ARTÍCULO 114 DE LA LEY DE HACIENDA MUNICIPAL EL ESTADO DE JALISCO”.]*
+*FE DE ERRATAS AL DECRETO 14568. 17 de marzo de 1992.*
 
-**Transitorio ÚNICO.**
+15029\. Por el que se reforma el artículo 114, publicado en el Periódico Oficial El Estado de Jalisco, el día 6 de febrero de 1993.
 
-El presente decreto entrará en vigor a los 30 días de su publicación en el periódico oficial "El Estado de Jalisco".
+15311\. Por el que se reforma el artículo 117, publicado en el Periódico Oficial El Estado de Jalisco, el día 30 de diciembre de 1993.
 
-P.O. 23 DE NOVIEMBRE DE 2019.
+*FE DE ERRATAS AL DECRETO 15311. 3 de febrero de 1994.*
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 27397/LXII/19 QUE REFORMA DIVERSOS ARTÍCULOS DE LA LEY DE HACIENDA MUNICIPAL DEL ESTADO DE JALISCO”.]*
+15315\. Por el que se reforma el artículo 114, publicado en el Periódico Oficial El Estado de Jalisco, el día 30 de diciembre de 1993.
 
-**Transitorio ÚNICO.**
+15463\. Por el que se modifica el art. primero transitorio del diverso número 15311 que reformó el art. 117, publicado en el Periódico Oficial El Estado de Jalisco, el día 8 y 18 de octubre de 1994.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
+15800\. Por el que se adiciona un segundo párrafo al art. 78 frac. II, publicado en el Periódico Oficial El Estado de Jalisco, el día 11 de mayo de 1995.
 
-P.O. 25 DE ENERO DE 2020.
+16138\. Por el que se modifica el art. primero transitorio del diverso número 15311 que adicionó el art.117, publicado en el Periódico Oficial El Estado de Jalisco, el día 22 de agosto de 1996.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO 27525/LXII/19 QUE REFORMA EL ARTÍCULO 57 DE LA LEY DEL REGISTRO CIVIL, ARTÍCULO 69 DE LA LEY DE HACIENDA, Y EL ARTÍCULO 170 BIS DE LA LEY DE HACIENDA MUNICIPAL, TODOS ORDENAMIENTOS DEL ESTADO DE JALISCO".]*
+16193\. Por el que se adiciona un párrafo al art. 139 y un art. 316 bis, publicado en el Periódico Oficial El Estado de Jalisco el día, 31 de octubre de 1996.
 
-**Transitorio PRIMERO.**
+16308\. Por el que se adiciona un párrafo a la frac. XII del art. 23, publicado en el Periódico Oficial El Estado de Jalisco, el día 5 de diciembre de 1996.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+16435\. Por el que se adiciona un párrafo al art. 104, publicado en el Periódico Oficial El Estado de Jalisco, el día 25 de enero de 1997.
 
-**Transitorio SEGUNDO.**
+16466\. Por el que se reforma y adiciona los arts. 104 y 147, publicado en el Periódico Oficial El Estado de Jalisco, el día 9 de enero de 1997. Sec. II.
 
-Los municipios del Estado de Jalisco, deberán adecuar sus Reglamentos y Leyes de Ingresos, para establecer el no cobro de las constancias o certificados de inexistencia para el registro extemporáneo de nacimiento, a partir del ejercicio fiscal 2020.
+16590\. Por el que se reforma el art. 212, publicado en el Periódico Oficial El Estado de Jalisco, el día 28 de junio de 1997.
 
-P.O. 27 DE ABRIL DE 2021.
+16912\. Se reforman los arts. 55, 94, 95, 96, 97, 98, 99, 100, 103, 104, 105, 106, 108, 109, 110, 112, 114, 115, 116, 117, 118, 119, 120, 123, 146 y 147; se adicionan los arts. 47, 54, 92, 103, 109, 121 y 320; se modifica la frac. II del art. 121; y se derogan los arts. 101 y 102, publicado en el Periódico Oficial El Estado de Jalisco, el día 9 de diciembre de 1997. Sec. IV.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 28377/LXII/21 QUE MODIFICA LOS ARTÍCULOS 316 FRACCIONES I Y IX; Y 316 BIS FRACCIONES I, V Y VII DE LA LEY DE HACIENDA MUNICIPAL DEL ESTADO DE JALISCO”.]*
+16975\. Se derogan los arts. 101 y 102 y se modifica la frac. II del art. 114, así como los arts. Primero y tercero transitorio, contemplados en el decreto número 16912, publicado en el Periódico Oficial El Estado de Jalisco, el día 27 de diciembre de 1997.
 
-**Transitorio Único.**
+17193\. Reforma el art. 15, publicado en el Periódico Oficial El Estado de Jalisco, el día 19 de febrero de 1998.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+17545\. Se reforman los artículos 19 y 23 frac. I, y se adicionan al Libro Segundo, el Título Sexto denominado De las Aportaciones Federales para Fines Específicos, mismo que contiene un Capítulo Unico y el art. 194 bis. Asimismo, se adiciona el art. 8 bis, y el Ramo XI al numeral 1 del art. 207, publicado en el Periódico Oficial El Estado de Jalisco, el 29 de agosto de 1998. Sec. IV.
 
-P.O. 6 DE JULIO DE 2021.
+17765\. Se reforma el artículo Primero Transitorio, publicado en el Periódico Oficial El Estado de Jalisco, el día 31 de diciembre de 1998. Sec. XVI.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 28413/LXII/21 QUE MODIFICA LA LEY DEL GOBIERNO Y LA ADMINISTRACIÓN PÚBLICA MUNICIPAL DEL ESTADO DE JALISCO; LA LEY DE CATASTRO MUNICIPAL DEL ESTADO DE JALISCO; LA LEY DE COORDINACIÓN FISCAL DEL ESTADO DE JALISCO Y SUS MUNICIPIOS; LA LEY DE DEUDA PÚBLICA Y DISCIPLINA FINANCIERA DEL ESTADO DE JALISCO Y SUS MUNICIPIOS; LA LEY DE FISCALIZACIÓN SUPERIOR Y RENDICIÓN DE CUENTAS DEL ESTADO DE JALISCO Y SUS MUNICIPIOS Y LA LEY DE HACIENDA MUNICIPAL; ORDENAMIENTOS TODOS DEL ESTADO DE JALISCO”.]*
+17814\. Reforma la fracción XII del artículo 112.-Publicado en el Periódico Oficial El Estado de Jalisco, el 25 de febrero de 1999. Sección II.
 
-**Transitorio Primero.**
+17824\. Reforma los artículos 112, 113 y 117.-Publicado en el Periódico Oficial El Estado de Jalisco, el 1º. de abril de 1999. Sección
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+II.
 
-**Transitorio Segundo.**
+17884\. Reforma el artículo 15, publicado en el Periódico Oficial El Estado de Jalisco, el 3 de junio de 1999.
 
-Los ayuntamientos del Estado de Jalisco, antes del 31 de diciembre de 2021, deberán realizarlas adecuaciones reglamentarias, normativas y administrativas necesarias para la implementación del presente decreto.
+17933\. Se adiciona un Capítulo X denominado Impuesto sobre Negocios Jurídicos, con un artículo 131 bis. Así mismo se reforman los artículos 158 y 189 (entrará en vigor el 1º.de enero del año 2000).-Ago. 7 de 1999. Sec. III.
 
-P.O. 30 DE SEPTIEMBRE DE 2023.
+18041\. Se adiciona el Capítulo XI para denominarlo Impuesto sobre Espectáculos Públicos y un artículo 131 Bis-A (Este decreto entrará en vigor el día 1º. de enero del año 2000, previa su publicación en el Periódico Oficial “El Estado de Jalisco”).- Publicado el 7 de diciembre de 1999.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 29242/LXIII/23 DEL CONGRESO DEL ESTADO, MEDIANTE EL CUAL SE ADICIONA EL ARTÍCULO 100 TER DE LA LEY DE HACIENDA MUNICIPAL DEL ESTADO DE JALISCO”.]*
+18349\. Reforma lo arts. 8 bis, 20, 30, 94, 96, 104, 114, 117, 119 y 131 bis de la Ley de Hacienda Municipal del Estado de Jalisco.-Jul.25 de 2000. Sec. IV.
 
-**Transitorio PRIMERO.**
+18764\. Se reforman y adicionan las fracciones de la VIII a la XII del artículo 210 y se adicionan los párrafos segundo al quinto del artículo 212.-Ene.23 de 2001. Sec. VI.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco."
+18787\. Se adicionan dos últimos párrafos al artículo 207.-Feb. 3 de 2001. Sec. IV.
 
-**Transitorio SEGUNDO.**
+19112\. Se reforman los arts. 179, 180, 183, 206, 208, 210, 211, 212, 218, 221 y 25.-Jul.21 de 2001. Sec. IV.
 
-Los Municipios que opten por otorgar descuentos por la aplicación de un sistema de captación de aguas pluviales o la instalación de un sistema fotovoltaico en sus inmuebles, de forma previa deberán emitir los lineamientos para la emisión de las constancias que acrediten la implementación de dichos sistemas.
+*FE DE ERRATAS AL DECRETO 19112. 28 de septiembre de 2002. Sec. III.*
 
-P.O. 16 DE OCTUBRE DE 2025.
+19113\. Se reforma la frac. I del art. 32.-Jul.21 de 2001. Sec. IV.
 
-*[N. DE E. TRANSITORIO DEL "DECRETO 29857/LXIV/25 DEL CONGRESO DEL ESTADO, QUE AUTORIZA REFORMAR LA LEY DE HACIENDA MUNICIPAL DEL ESTADO DE JALISCO EN SU ARTÍCULO 214 EN SU FRACCIÓN XV, SE ADICIONA LA FRACCIÓN XVI, RECORRIÉNDOSE LA NUMERACIÓN DE LA SIGUIENTE FRACCIÓN".]*
+19453\. Se reforman las fracciones X y XI del art. 210.- Feb. 12 de 2002. Sec. II. (HL)
 
-**Transitorio Único.**
+19474\. Se reforma la frac. V del art. 20.-May. 21 de 2002. Sec. V.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+20089\. Se adiciona la fracción XII al artículo 207.-Sep. 11 de 2003. Sec. II.
+
+20431\. Se reforman los artículos 221, 224 primer párrafo, 228, 229, 235 y 240.-Dic.30 de 2003. Sec. XI.
+
+20439\. Se deroga la frac. XIV bis del art. 112 y se adicionan las fracs. III y IV del art. 117.-Feb.28 de 2004. Sec. IV.
+
+20440\. Se adiciona un art. 236 bis.-Feb.28 de 2004. Sec. IV.
+
+20506\. Reforma el art. 64.- May. 4 de 2004. Sec. II.
+
+*FE DE ERRATAS AL DECRETO 20506. 22 de junio de 2004.*
+
+*FE DE ERRATAS AL DECRETO 20506. 6 de noviembre de 2004. Sec. II.*
+
+20566\. Reforma el art. 212.-Ago.26 de 2004. Sec. II.
+
+*FE DE ERRATAS AL DECRETO 20566.-Dic.16 de 2004. Sec. XII.*
+
+20910\. Adiciona la frac. V al art. 117.- Jun. 23 de 2005. Sec. II.
+
+20912\. Reforma los artículos 61 último párrafo y 63.-Jul. 7 de 2005. Sec. IV.
+
+21404/LVII/06.- Reforma los artículos 30, 93 fracción I inciso p) del artículo 115, fracción III letra f numeral 4, fracción V numeral 38, fracción VIII numeral 25 y fracción XII numeral 17 de la ley de Ingresos de Zapopan, Jalisco, y el art. 115 de la Ley de Hacienda Municipal del Estado de Jalisco.-Dic. 7 de 2006. Sec. II.
+
+21483/LVII/06. Reforma el artículo 20 y adiciona el art. 23 Bis.-Nov.11 de 2006. Sec. XLII.
+
+21692/LVII/06.- Adiciona el artículo 211 de la Ley de Hacienda Municipal del Estado de Jalisco.- Ene. 4 de 2007. Sec. VI.
+
+21706/LVII/06.- Se reforma el art. 79 de la Ley del Gobierno y la Administración Pública Municipal del Estado de Jalisco y los arts. 202, 206, 207 y 210 de la Ley de Hacienda Municipal del Estado de Jalisco.- Ene.25 de 2007. Sec. V.
+
+22221/LVIII/08.- Se reforman los artículos 15, 20, 21, 23 (se derogan los tres párrafos finales), 182, 191, 202, 203, 204, 207, 212, 216, 220, 221, 223, 224, 226, 227, 228, 229, 233, 234, 235, 236-Bis y 240; y que adiciona un artículo 10 bis de la Ley de Hacienda Municipal del Estado de Jalisco.-Jul. 5 de 2008. Sec. IV.
+
+23084/LVIII/09.- Se reforma el artículo 16 párrafos segundo y tercero; deroga el título segundo “del presupuesto de egresos” del libro cuarto y los artículos 206 al 221 que lo comprenden; todos los artículos de la Ley de Hacienda Municipal del Estado de Jalisco; y reforma el artículo 79 de la Ley del Gobierno y la Administración Pública Municipal del Estado de Jalisco. Dic. 31 de 2009. Sec. VII.
+
+23154/LIX/10.- Se reforma el art. 108.- Oct. 30 de 2010. Sec. II.
+
+23505/LIX/11.- Se reforma el art.103.- Mar. 3 de 2011. Sec. VI.
+
+23575/LIX/11.- Se reforman los artículos 20, fracciones VI y VII, 139 y 316-Bis, fracciones I, V y VII de la Ley de Hacienda Municipal del Estado de Jalisco.- Oct. 11 de 2011. Sec. III.
+
+23622/LIX/11.- Se reforma el art. 62 de la Ley de Hacienda Municipal del Estado de Jalisco.- Oct. 29 de 2011. Sec. III.
+
+23642/LIX/11.- Se adiciona el art. 100-Bis a la Ley de Hacienda Municipal del Estado de Jalisco.- Dic. 15 de 2011. Sec. XXXVII.
+
+23910/LIX/11.- Se reforman los artículos 36, 63, 318, 319 y 320 de la Ley de Hacienda Municipal del Estado de Jalisco.- Dic. 27 de 2011. Sec. IV.
+
+23911/LIX/11.- Se adiciona una frac. XVI al art. 112, una frac. VII al art. 131-Bis y un quinto párrafo al art. 147 de la Ley de Hacienda Municipal del Estado de Jalisco.-Dic. 27 de 2011. Sec. IV.
+
+23955/LIX/11.- Reforma el art. 147 de la Ley de Hacienda Municipal.- Dic. 27 de 2011. Sec. V.
+
+24058/LIX/12.- Se reforman los incisos c) y d), frac. VI del art. 131-Bis de la Ley de Hacienda Municipal del Estado de Jalisco.- Ago. 23 de 2012. Sec. VII.
+
+24083/LIX/12.- Se reforma el art. 157 y se derogan los arts. 158 a 161 de la Ley de Hacienda Municipal del Estado de Jalisco.- Ago. 18 de 2012. Sec. VII.
+
+24838/LX14.- Reforma los artículos 88 de la Ley del Gobierno y la Administración Pública Municipal, 179 de la Ley de Hacienda Municipal y 61 de la Ley de Responsabilidades de los Servidores Públicos, todas del Estado de Jalisco.-Abr. 8 de 2014 Sec.
+
+V.
+
+24937/LX/14.- Se reforman los artículos 112, 116, 131 bis y 276 de la Ley de Hacienda Municipal del Estado de Jalisco.- Jul. 31 de 2014 sec. IV.
+
+24938/LX/14.- Se reforma el artículo 16 de la Ley de Hacienda Municipal del Estado de Jalisco.- Ago. 5 de 2014 sec. III
+
+24952/LX/14.- Se reforma el artículo 105 de la Ley de Hacienda Municipal del Estado de Jalisco.- Ago. 26 de 2014 sec. III.
+
+24966/LX/14.- Se reforma el artículo 173 fracciones II y III; y se adiciona un artículo 170 bis y una fracción IV al artículo 173 de la Ley de Hacienda Municipal del Estado de Jalisco.- Oct. 9 de 2014 sec. II
+
+24967/LX/14.- Se reforman los artículos 20 y 316 bis de la Ley de Hacienda Municipal del Estado de Jalisco.- Oct. 9 e 2014. sec. II
+
+25002/LX/14.- Se reforman los artículos 112, 116, 131 bis y 276 de la Ley de Hacienda Municipal del Estado de Jalisco.- Dic. 2 de 2014 sec. XLI
+
+25313/LX/15.- Se Reforma el artículo 100 bis de la ley de Hacienda Municipal del Estado de Jalisco.- Mar. 21 de 2015 sec. IV.
+
+25840/LXI/16.- Artículo vigésimo primero, se reforman los artículos 23, 64, 131 bis, 182, 280 y 287 de la Ley De Hacienda Municipal del Estado de Jalisco.- Oct. 11 de 2016 sec. V.
+
+AL-757-LXI-16 que aprueba la aclaración de error de la minuta de decreto 25840/LXI/16.- Oct. 11 de 2016 sec. VI.
+
+25918/LXI/16.- Se reforman los artículos 7, 8, 9, 10, 11, 15, 17, 20, 23, 24, 25, 26, 27, 32, 36, 37, 38, 38 BIS, 39 BIS, 41, 44, 47, 48, 50, 51, 51 BIS, 51 TER, 60, 62, 65, 67, 68, 72, 73, 77, 79, 79 BIS, 80, 88, 93, 93 BIS, 94, 95, 98, 102, 103, 104, 107, 119, 121, 123 BIS, 124, 125, 126, 127, 128, 129, 130, 131, 132, 132 BIS, 133 BIS, 134, 136, 142, 144, 145 de la Ley del Gobierno y la Administración Pública Municipal, Los artículos 61, 69 y 76 BIS de la Ley de Responsabilidades de los Servidores Públicos y el artículo 179 de la Ley de Hacienda Pública Municipal.- Nov. 26 de 2016 sec. LII.
+
+26212/LXI/16.- Se reforman los artículos 23-bis, 44, 44-bis, 112, 114, 197, fracción X, 257, 259, 259 A y 259 b de la Ley de Hacienda Municipal del Estado de Jalisco.- Feb. 21 de 2017 sec. VI.
+
+26305/LXI/17.- Artículo Segundo. Se reforma el Título Segundo del Libro Cuarto, junto con los capítulos que los integran, así como los artículos 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220 y 221 de la Ley de Hacienda Municipal del Estado de Jalisco.- Abr. 4 de 2017 sec. VI.
+
+26418/LXI/17.- Se reforma el artículo 100 Bis de la Ley de Hacienda Municipal del Estado de Jalisco.- Ago. 8 de 2017 sec. X
+
+26861/LXI/18.- Se adiciona el artículo 117 Bis de la Ley de Hacienda Municipal del Estado de Jalisco.- Sep. 6 de 2018 sec. IV.
+
+27221/LXII/18.- Se reforma el artículo 106 de la Ley de Hacienda Municipal del Estado de Jalisco.- Dic. 22 de 2018 sec. VII.
+
+27256/LXII/19.- Se reforma el artículo 136 de la Ley de Fomento y Desarrollo Pecuario del Estado de Jalisco; Se reforman los artículos 36, 63, 318, 319 y 320 de la Ley de Hacienda Municipal del Estado de Jalisco; Se reforma el artículo 70 de la Ley del Registro Público de la Propiedad del Estado de Jalisco; Se reforman los artículos 3 y 57 de la Ley de los Proyectos de Inversión y de Prestación de Servicios del Estado de Jalisco y sus Municipios; y Se reforman los artículos 7, 18, 28, 117, 140-Bis, 141 y 142 de la Ley del Procedimiento Administrativo del Estado de Jalisco.- May. 11 de 2019 sec. II
+
+27334/LXII/19.- Se reforma el artículo 114 de la Ley de Hacienda Municipal del Estado de Jalisco.- Sep. 10 de 2019 sec. III.
+
+27397/LXII/19.- Se reforman los artículos 15, 92, 94, 95, 109, 114, 116, 184, 203, 214, 228, 235, 240 y 276 de la Ley de Hacienda Municipal del Estado de Jalisco.- Nov. 23 de 2019 sec. III.
+
+27525/LXII/19.- Se reforma el artículo 69 de la Ley de Hacienda del Estado de Jalisco; Se reforma el artículo 57 de la Ley de Registro Civil del Estado de Jalisco y Se reforma el artículo 170 bis de la Ley de Hacienda Municipal del Estado de Jalisco.- Ene. 25 de 2020 sec. VI.
+
+28377/LXII/21.- Se reforman los artículos 316 fracciones I y IX; y, 316 bis fracciones I, V y VII, de la Ley de Hacienda Municipal del Estado de Jalisco.- Abr. 27 de 2021 sec. VI.
+
+28413/LXII/21.- Se reforman los artículos 23, fracción VIII y el inciso g) de la fracción X; el segundo párrafo del artículo 23 bis; artículo 24, fracciones II, III, IV y V, artículo 25, fracción VIII, artículo 30, fracción VIII; artículo 37, fracciones I y IV; artículo 38, párrafo primero; artículo 45, párrafo primero y último; artículo 47, fracción I; artículo 48, párrafo primero; artículo 49, párrafo segundo y tercero; artículo 50, párrafo primero; artículo 57, párrafo primero; artículo 58, fracción I; artículo 59, párrafo segundo; artículo 61, párrafo tercero; artículo 63, párrafo primero y segundo; artículo 64, párrafo primero; artículo 72, párrafo primero y tercero; artículo 77 en su primer y segundo párrafo; artículo 78, incisos a) de la fracción I, a), b) y c) de la facción II, y las fracciones III y VI; artículo 84, párrafo primero; artículos 85, 89 y 91; artículo 94, fracciones X y XI; artículo 97; artículo 100 bis, primer párrafo; artículo 103, párrafo primero; artículo 109, párrafo primero; artículo 111, párrafos 1 y 2; artículo 114, fracciones V y XII; artículo 116, primer párrafo; artículo 117 bis, fracción IV; artículo 127, párrafo primero; artículo 128, párrafo primero; artículo 131 Bis, segundo párrafo del numeral 3 de la fracción I, el segundo párrafo de la fracción IV, y el segundo y tercer párrafo de la fracción V; artículo 131 bis, numeral 3 fracción I, fracción IV, el primer párrafo de la fracción IV, párrafos tres y cuatro de la fracción V; los artículos 134, 135, 137, 138, 141 y 142, el artículo 144, fracción II; artículo 148, párrafo primero y segundo; artículos 155, 156, 162, 163, 172 y 176; artículo 179, fracción I; artículo 182, párrafo primero; artículo 191; artículo 197, fracción X; artículo 200, primer párrafo; artículo 205, primer párrafo; artículo 207, primer párrafo; artículo 208, primer párrafo; artículo 209, primer párrafo; artículo 221, segundo párrafo de la fracción V; artículos 227, 228, 230, 231, fracciones I y II; artículo 255, artículo 258, primer párrafo; artículo 260, último párrafo; artículo 262, párrafo segundo; artículo 265, párrafo primero y párrafo tercero; artículos 266, 268 y 269; artículo 271, párrafo primero y segundo; artículos 272, 273, 274 fracción I, II, III, IV, VI, VII y VIII; artículos 275, 277, 278, 279, 280; artículo 281, primer párrafo; artículo 282, párrafo primero y segundo; artículo 283, párrafo tercero; artículo 285, fracciones I, II y III; artículo 287, párrafo segundo; artículo 288, fracción VI; artículo 289; artículo 292, párrafo primero y tercero; artículo 295, párrafo primero y segundo; artículo 296; artículo 297, párrafo primero; artículo 298, párrafo primero y segundo; artículo 299; artículos 300 y 301; artículo 306, párrafo primero y segundo; artículo 307, párrafo segundo; artículo 309; artículo 313, párrafo primero; artículo 314, fracción I, y último párrafo; y el artículo 320, fracción VII, todos de la Ley de Hacienda Municipal del Estado de Jalisco.- Jul. 6 de 2021, sec. V.
+
+29242/LXIII/23.- Se adiciona el artículo 100 Ter de la Ley de Hacienda Municipal del Estado de Jalisco.- Sep. 30 de 2023, sec. V.
+
+29857/LXIV/25.- Se reforma el artículo 214 en su fracción XV, la adición de la fracción XVI, recorriéndose la numeración de la siguiente fracción de la ley de hacienda municipal del estado de Jalisco.- Oct. 16 de 2025, sec. III.
+
+LEY DE HACIENDA MUNICIPAL DEL ESTADO DE JALISCO
+
+APROBACIÓN: 15 DE MARZO DE 1984.
+
+PUBLICACIÓN: 3 DE ABRIL DE 1984.
+
+VIGENCIA: 6 DE ABRIL DE 1984.

@@ -7,26 +7,25 @@ jurisdiction: Estado de México
 published: '2000-03-20'
 last_reform: '2026-11-24'
 articles: 442
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=16225&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-07'
+source: https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/cod/vig/codvig006.pdf
+publisher: Legislatura del Estado de México
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
+transitory_source: 'Suprema Corte de Justicia de la Nación: el congreso publica menos transitorios'
 ---
 
 # Código Penal del Estado de México
 
-## Libro PRIMERO · Libro PRIMERO
+## LIBRO PRIMERO
 
-### Título PRIMERO · APLICACION DE LA LEY PENAL
+### TITULO PRIMERO · APLICACION DE LA LEY PENAL
 
-#### Capítulo I · VALIDEZ ESPACIAL
+#### CAPITULO I · VALIDEZ ESPACIAL
 
 ###### Artículo 1.
 
 Este código se aplicará en el Estado de México, en los casos que sean de la competencia de sus tribunales:
-
-*REFORMADA, G.G. 1 DE SEPTIEMBRE DE 2000*
 
 I. Por los delitos cuya ejecución se inicie o consume en el territorio del estado;
 
@@ -36,7 +35,7 @@ III. Por los delitos permanentes o continuados, cuando un momento o acto cualqui
 
 En los casos comprendidos en las fracciones II y III de este artículo, se aplicará este código cuando el inculpado se encuentre en el territorio del mismo o no se haya ejercitado en su contra acción penal en otra entidad federativa, cuyos tribunales sean competentes, por disposiciones análogas a las de este código, para conocer del delito.
 
-#### Capítulo II · VALIDEZ TEMPORAL
+#### CAPITULO II · VALIDEZ TEMPORAL
 
 ###### Artículo 2.
 
@@ -44,31 +43,23 @@ La ley penal aplicable es la vigente en el tiempo de realización del delito.
 
 Si después de cometido el delito y antes de que cause ejecutoria la sentencia que deba pronunciarse, entraran en vigor una o más leyes que disminuyan la pena o la substituyan por otra que sea menos grave, se aplicará la nueva ley y, en su caso, el órgano jurisdiccional concederá los substitutivos penales que legalmente procedieren.
 
-*REFORMADO, G.G. 2 DE SEPTIEMBRE DE 2011*
-
 Si pronunciada la sentencia ejecutoria se dictare una ley que dejando subsistente la pena señalada para el delito, disminuya su duración o cambie su naturaleza, se individualizará conforme a la nueva ley.
 
 Sin embargo, la ley abrogada deberá continuar aplicándose por los hechos ejecutados durante su vigencia, a menos que la nueva ley sea más favorable.
 
-#### Capítulo III · VALIDEZ PERSONAL
+#### CAPITULO III · VALIDEZ PERSONAL
 
 ###### Artículo 3.
-
-*REFORMADO, G.G. 2 DE SEPTIEMBRE DE 2011*
 
 Este Código se aplicará a nacionales o extranjeros que hayan cumplido 18 años de edad. Respecto de los segundos, se estará a lo pactado en los tratados internacionales. Los que tengan entre 12 años cumplidos y menos de 18 años de edad quedan sujetos a la legislación especializada.
 
 ###### Artículo 3 Bis.
 
-*ADICIONADO, G.G. 30 DE SEPTIEMBRE DE 2025*
-
 Tratándose de delitos cometidos en contra de niñas, niños y adolescentes se atenderá en todo momento el interés superior de niñas, niños y adolescentes en toda la aplicación de ley.
 
-#### Capítulo IV · LEYES ESPECIALES Y CONCURSO APARENTE DE NORMAS
+#### CAPITULO IV · LEYES ESPECIALES Y CONCURSO APARENTE DE NORMAS
 
 ###### Artículo 4.
-
-*REFORMADO, G.G. 26 DE OCTUBRE DE 2011*
 
 Cuando se comete un delito previsto en una ley general o local especial, se aplicarán éstas y, en lo conducente, las disposiciones del presente Código.
 
@@ -76,9 +67,9 @@ Cuando se comete un delito previsto en una ley general o local especial, se apli
 
 Cuando una misma materia esté regulada por diversas disposiciones penales, la especial prevalecerá sobre la general, la de mayor entidad absorberá a la de menor entidad, la del hecho posterior de agotamiento cederá ante la del hecho anterior, y la subsidiaria se aplicará cuando no sea posible aplicar la principal.
 
-### Título SEGUNDO · DELITO Y RESPONSABILIDAD
+### TITULO SEGUNDO · DELITO Y RESPONSABILIDAD
 
-#### Capítulo I · EL DELITO Y SUS CLASES
+#### CAPITULO I · EL DELITO Y SUS CLASES
 
 ###### Artículo 6.
 
@@ -100,15 +91,11 @@ El delito es doloso cuando se obra conociendo los elementos del tipo penal o pre
 
 II. Culposos;
 
-*REFORMADO, G.G. 2 DE SEPTIEMBRE DE 2011*
-
 El delito es culposo cuando se produce un resultado típico que pudo preverse o proveerse para evitarlo, en virtud de la violación a un deber de cuidado, que debía o podía observarse según las circunstancias y condiciones personales.
 
 III. Instantáneos;
 
 Es instantáneo, cuando la consumación se agota en el mismo momento en que se han realizado todos sus elementos constitutivos.
-
-*REFORMADO, G.G. 20 DE SEPTIEMBRE DE 2018*
 
 Lo será con unidad de evento, cuando la conducta sea ejecutada en varias acciones típicas sucesivas de naturaleza patrimonial, siempre que los ofendidos sean distintos y la forma en que se afecte el bien jurídico tutelado lo permita, se considerará que existe unidad de evento cuando la misma conducta típica sea ejecutada sobre diversos pasivos. La unidad de evento excluye el concurso de delitos.
 
@@ -118,33 +105,25 @@ Es permanente, cuando la consumación se prolonga en el tiempo.
 
 V. Continuados.
 
-*REFORMADO, G.G. 2 DE SEPTIEMBRE DE 2011*
-
 Es continuado, cuando existe unidad de propósito delictivo, pluralidad de conductas e identidad de ofendido y se viola el mismo precepto legal.
 
-#### Capítulo II · LOS DELITOS GRAVES
+#### CAPITULO II · LOS DELITOS GRAVES
 
 ###### Artículo 9.
 
-*REFORMADO, G.G. 4 DE FEBRERO DE 2026*
-
 Se califican como delitos graves para todos los efectos legales: el cometido por conductores de vehículos de motor, indicado en el artículo 61 segundo párrafo, fracciones I, II, III y V, el de rebelión, previsto en los artículos 107 último párrafo, 108 primer y tercer párrafos y 110, el de sedición, señalado en el artículo 113 segundo párrafo; el de cohecho, previsto en los artículos 129 y 130 en términos del párrafo segundo del artículo 131, si es cometido por elementos de cuerpos policíacos o servidores de seguridad pública; el de abuso de autoridad, contenido en los artículos 136 fracciones V y X y 137 fracción II; el de peculado, señalado en el artículo 140 fracción II; el de prestación ilícita del servicio público de transporte de pasajeros, señalado en el artículo 148 párrafo segundo; el de encubrimiento, previsto en el artículo 152 párrafo segundo; el de falso testimonio, contenido en las fracciones III y IV del artículo 156, el de evasión a que se refiere el artículo 160, el delito de falsificación de documentos, previsto en el artículo 170 fracción II, el que se refiere a la falsificación y utilización indebida de títulos al portador, documentos de crédito público y documentos relativos al crédito señalado en el artículo 174, el delito de usurpación de funciones públicas o de profesiones, previsto en el artículo 176 penúltimo párrafo, el de uso indebido de uniformes, insignias, distinciones o condecoraciones previsto en el artículo 177, el de delincuencia organizada; previsto en el artículo 178, los delitos en contra del desarrollo urbano, señalados en el primer y segundo párrafos del artículo 189, el de ataques a las vías de comunicación y transporte, contenido en los artículos 193 tercer párrafo y 195, el que se comete en contra de las personas menores de edad y quienes no tienen la capacidad para comprender el significado del hecho, establecidos en el artículo 204 y 205, los contemplados con la utilización de imágenes y/o voz de personas menores de edad o personas que no tienen la capacidad para comprender el significado del hecho para la pornografía, establecidos en el artículo 206, el de lenocinio, previsto en los artículos 209 y 209 bis, el tráfico de menores, contemplado en el artículo 219, el de cremación de cadáver señalado en el artículo 225, el cometido en contra de los productos de los montes o bosques, señalado en los párrafos segundo, tercero, cuarto y quinto fracciones I, II y III del artículo 229; el deterioro de área natural protegida, previsto en el artículo 230, el de lesiones, que señala el artículo 238, fracción V, el de homicidio, contenido en el artículo 241, el de feminicidio, previsto en el artículo 242 bis, el transfeminicidio, contenido en el artículo 281 Bis, el de privación de la libertad de menor de edad, previsto en el artículo 262 primer párrafo; el asalto a una población a que se refiere el artículo 267, el de trata de personas, contemplado en el artículo 268 bis, el de abuso sexual, señalado en el artículo 270, el de violación, señalado por los artículos 273 y 274, el de robo, contenido en los artículos 290, fracción I en su primer y quinto párrafos, II, III, IV, V, XVI, XVII y XVIII y 292, el de abigeato, señalado en los artículos 297 fracciones II y III, 298 fracción II, y 299 fracciones I y IV, el de despojo, a que se refieren los artículos 308 y 308 Bis, y el de daño en los bienes, señalado en el artículo 311 y; en su caso, su comisión en grado de tentativa como lo establece este código, 314 bis, segundo párrafo, y los previstos en las leyes especiales cuando la pena máxima exceda de diez años de prisión.
 
-#### Capítulo III · TENTATIVA DEL DELITO
+#### CAPITULO III · TENTATIVA DEL DELITO
 
 ###### Artículo 10.
-
-*REFORMADO PRIMER PÁRRAFO, G.G. 2 DE SEPTIEMBRE DE 2011*
 
 Es punible la tentativa del delito y ésta lo es cuando la intención se exterioriza ejecutando la actividad que debería consumar el delito u omitiendo la que debería evitarlo, si por causas ajenas a la voluntad del agente, no hay consumación pero si pone en peligro el bien jurídico.
 
 Si la ejecución del delito quedare interrumpida por desistimiento propio y espontáneo del inculpado, sólo se castigará a éste con la pena señalada a los actos ejecutados que constituyan por sí mismos delitos.
 
-#### Capítulo IV · RESPONSABLES DE LOS DELITOS
+#### CAPITULO IV · RESPONSABLES DE LOS DELITOS
 
 ###### Artículo 11.
-
-*REFORMADO PRIMER PÁRRAFO, G.G. 2 DE SEPTIEMBRE DE 2011*
 
 La responsabilidad penal en el hecho delictuoso se produce bajo las formas de autoría y participación:
 
@@ -160,8 +139,6 @@ b) Los que ordenan su realización;
 
 c) Los que lo ejecuten materialmente;
 
-*REFORMADO, G.G. 2 DE SEPTIEMBRE DE 2011*
-
 d) Los que con dominio del hecho intervengan en su realización; y
 
 e) Los que se aprovechen de otro que actúa sin determinación propia, conciencia o conocimiento del hecho.
@@ -176,25 +153,15 @@ c) Los que auxilien a quienes han intervenido en el hecho delictuoso, después d
 
 ###### Artículo 11 Bis.
 
-*ADICIONADO, G.G. 30 DE MAYO DE 2017*
-
 Las personas jurídicas colectivas serán responsables penalmente de los delitos previstos en este Código, y en las leyes especiales cuando:
-
-*REFORMADA, G.G. 20 DE OCTUBRE DE 2023*
 
 I. Sean cometidos en su nombre, y en su beneficio directo o indirecto, o a través de los medios que ellas proporcionen, cuando se haya determinado que además existió inobservancia del debido control en su organización, por sus representantes, apoderados legales o administradores de hecho o de derecho.
 
-*REFORMADA, G.G. 20 DE OCTUBRE DE 2023*
-
 II. Sean cometidos, por cuenta y en beneficio directo o indirecto de las mismas, por quienes, estando subordinados o sometidos a la autoridad de las personas físicas mencionadas en la fracción anterior, cometan el delito por falta de supervisión, vigilancia y control de la persona jurídica indebidamente organizada, atendidas las concretas circunstancias del caso.
-
-*REFORMADO, G.G. 20 DE OCTUBRE DE 2023*
 
 Lo anterior, con independencia de la responsabilidad penal en que puedan incurrir los representantes, apoderados legales o administradores de hecho o de derecho de las personas jurídicas colectivas.
 
 ###### Artículo 11 Ter.
-
-*ADICIONADO, G.G. 30 DE MAYO DE 2017*
 
 En términos de la fracción V del artículo 422 del Código Nacional de Procedimientos Penales, cuando sea una consecuencia racional y proporcional a la conducta desplegada, se podrán imponer adicionalmente alguna o varias de las siguientes sanciones a las personas jurídicas colectivas:
 
@@ -226,15 +193,11 @@ La sanción impuesta a la persona jurídica colectiva de acuerdo a este Código 
 
 ###### Artículo 11 Quáter.
 
-*ADICIONADO, G.G. 20 DE OCTUBRE DE 2023*
-
 Las disposiciones relativas a la responsabilidad penal de las personas jurídicas no serán aplicables a instituciones públicas.
 
 No obstante, cuando estas sean utilizadas por una persona física para cometer un delito será sancionada por el delito o delitos cometidos. Lo anterior también será aplicable a los fundadores como administradores o representantes que se aprovechen de alguna institución estatal o municipal para eludir alguna responsabilidad penal.
 
 ###### Artículo 11 Quinquies.
-
-*ADICIONADO, G.G. 20 DE OCTUBRE DE 2023*
 
 Para los efectos de lo previsto por este Código y en artículo 421 del Código Nacional de Procedimientos Penales, a las personas jurídicas podrá imponérseles alguna o varias de las penas o medidas de seguridad, cuando hayan sido declaradas responsables penalmente respecto de alguno o algunos de los siguientes delitos:
 
@@ -262,7 +225,7 @@ XI. Delito contra el ambiente, previsto en los artículos 228, 228 Bis, 229, 230
 
 XII. Delitos contra la Flora y la Fauna Silvestre, previsto en el artículo 235;
 
-XIII. (DEROGADA, G.G. 4 DE FEBRERO DE 2026)
+XIII. Derogada.
 
 XIV. Abuso de confianza, previsto en los artículos 302 y 303;
 
@@ -300,15 +263,13 @@ I. Que el nuevo delito sea una consecuencia necesaria del primeramente convenido
 
 II. Que el nuevo delito debiera ser previsto racionalmente por los que convinieron en ejecutar el primero.
 
-#### Capítulo V · CAUSAS EXCLUYENTES DEL DELITO Y DE LA RESPONSABILIDAD
+#### CAPITULO V · CAUSAS EXCLUYENTES DEL DELITO Y DE LA RESPONSABILIDAD
 
 ###### Artículo 15.
 
 Son causas que excluyen el delito y la responsabilidad penal:
 
 I. La ausencia de conducta, cuando el hecho se realice sin la intervención de la voluntad del agente por una fuerza física exterior irresistible;
-
-*REFORMADA, G.G. 2 DE SEPTIEMBRE DE 2011*
 
 II. Cuando falte alguno de los elementos del hecho delictuoso de que se trate;
 
@@ -360,7 +321,7 @@ Estos padecimientos deben tener como consecuencia la ausencia de la capacidad de
 
 Las causas excluyentes del delito y de la responsabilidad se harán valer de oficio por el Ministerio Público o por el órgano jurisdiccional.
 
-#### Capítulo VI · CONCURSO DE DELITOS
+#### CAPITULO VI · CONCURSO DE DELITOS
 
 ###### Artículo 18.
 
@@ -368,15 +329,13 @@ Existe concurso ideal, cuando con una sola acción u omisión se cometen varios 
 
 Existe concurso real, cuando con pluralidad de acciones u omisiones se cometen varios delitos.
 
-#### Capítulo VII · REINCIDENCIA Y HABITUALIDAD
+#### CAPITULO VII · REINCIDENCIA Y HABITUALIDAD
 
 ###### Artículo 19.
 
-*REFORMADO, G.G. 26 DE NOVIEMBRE DE 2004*
-
 Será reincidente quien cometa un nuevo delito después de haber sido condenado por sentencia ejecutoriada. Si esta fue dictada por un órgano jurisdiccional del país o del extranjero, será menester que la condena sea por un delito que tenga ese carácter en este código o leyes especiales. No habrá reincidencia si ha transcurrido desde la fecha de la sentencia ejecutoria o del indulto, un término igual al de la prescripción de la pena.
 
-No se aplicará cuando el agente haya obtenido el reconocimiento judicial de inocencia.
+No se aplicará cuando el agente haya onbtenido el reconocimiento judicial de inocencia.
 
 ###### Artículo 20.
 
@@ -386,7 +345,7 @@ Será considerado delincuente habitual el reincidente que cometa un nuevo delito
 
 Las disposiciones del presente capítulo serán aplicables aún en el caso de tentativa, pero no a los delitos contra el estado cualquiera que sea el grado de su ejecución.
 
-### Título TERCERO · PENAS Y MEDIDAS DE SEGURIDAD
+### TITULO TERCERO · PENAS Y MEDIDAS DE SEGURIDAD
 
 ###### Artículo 22.
 
@@ -398,15 +357,11 @@ I. Prisión;
 
 II. Multa;
 
-*REFORMADA, G.G. 18 DE MARZO DE 2011*
-
 III. Reparación del daño; que comprenderá los rubros citados por el artículo 26 de este ordenamiento.
 
 IV. Trabajo en favor de la comunidad;
 
 V. Suspensión, destitución, inhabilitación o privación del empleo, cargo o comisión.
-
-*REFORMADA, G.G. 2 DE SEPTIEMBRE DE 2011*
 
 VI. Suspensión o privación de derechos vinculados al hecho;
 
@@ -420,43 +375,29 @@ B. Medidas de seguridad:
 
 I. Confinamiento;
 
-*REFORMADA, G.G. 2 DE SEPTIEMBRE DE 2011*
-
 II. Prohibición de residir o ir a lugares determinados;
 
 III. Vigilancia de la autoridad;
 
 IV. Tratamiento de inimputables;
 
-*REFORMADA, G.G. 6 DE MARZO DE 2010*
-
 V. Amonestación;
-
-*REFORMADA, G.G. 6 DE MARZO DE 2010*
 
 VI. Caución de no ofender; y
 
-*ADICIONADA, G.G. 6 DE MARZO DE 2010*
-
 VII. Tratamiento.
 
-#### Capítulo I · PRISION
+#### CAPITULO I · PRISION
 
 ###### Artículo 23.
-
-*REFORMADO, G.G. 28 DE ABRIL DE 2026*
 
 La prisión consiste en la privación de la libertad, la que podrá ser de tres meses a setenta años y se cumplirá en los términos y con las modalidades previstas en las leyes de la materia.
 
 SUBTITULO PRIMERO
 
-#### Capítulo II · MULTA
+#### CAPITULO II · MULTA
 
 ###### Artículo 24.
-
-*[N. DE E. DE CONFORMIDAD CON LO DISPUESTO EN EL TRANSITORIO QUINTO DEL DECRETO NÚMERO 178, PUBLICADO EN LA G.G. 20 DE OCTUBRE DE 2016, LAS REFERENCIAS AL SALARIO MÍNIMO COMO UNIDAD DE CUENTA, ÍNDICE, BASE, MEDIDA O REFERENCIA PARA DETERMINAR LA CUANTÍA DE LAS OBLIGACIONES Y SUPUESTOS PREVISTOS EN LOS REGLAMENTOS, ACUERDOS Y DEMÁS DISPOSICIONES JURÍDICAS SE ENTENDERÁN REFERIDAS A LA UNIDAD DE MEDIDA Y ACTUALIZACIÓN.]*
-
-*REFORMADO PRIMER PÁRRAFO, G.G. 10 DE AGOSTO DE 2004*
 
 La multa consiste en el pago de una suma de dinero al Estado que se fijará por días multa, los cuales podrán ser de treinta a cinco mil.
 
@@ -470,8 +411,6 @@ En caso de insolvencia e incapacidad física del sentenciado, la autoridad judic
 
 ###### Artículo 25.
 
-*[N. DE E. DE CONFORMIDAD CON LO DISPUESTO EN EL TRANSITORIO QUINTO DEL DECRETO NÚMERO 178, PUBLICADO EN LA G.G. 20 DE OCTUBRE DE 2016, LAS REFERENCIAS AL SALARIO MÍNIMO COMO UNIDAD DE CUENTA, ÍNDICE, BASE, MEDIDA O REFERENCIA PARA DETERMINAR LA CUANTÍA DE LAS OBLIGACIONES Y SUPUESTOS PREVISTOS EN LOS REGLAMENTOS, ACUERDOS Y DEMÁS DISPOSICIONES JURÍDICAS SE ENTENDERÁN REFERIDAS A LA UNIDAD DE MEDIDA Y ACTUALIZACIÓN.]*
-
 Para los efectos de este capítulo y a falta de elementos específicos, se tomara como base por día multa, salvo prueba en contrario:
 
 I. Que los empleados, técnicos, profesionistas y similares, obtienen un ingreso diario equivalente a por lo menos dos y medio veces el salario mínimo general vigente;
@@ -482,11 +421,9 @@ III. Que los de mayor jerarquía y capacidad económica que estos últimos, obti
 
 IV. Que las personas que vivan y se desarrollen en los más altos estratos económico-sociales, obtienen ingresos diarios equivalentes a por lo menos veinticinco veces el salario mínimo general vigente.
 
-#### Capítulo III · REPARACION DEL DAÑO
+#### CAPITULO III · REPARACION DEL DAÑO
 
 ###### Artículo 26.
-
-*REFORMADO, G.G. 18 DE MARZO DE 2011*
 
 La reparación del daño deberá ser plena, efectiva, proporcional a la gravedad del daño causado y a la afectación del desarrollo integral de la víctima u ofendido y, según la naturaleza del delito de que se trate, comprenderá:
 
@@ -496,11 +433,7 @@ a) El restablecimiento de las cosas en el estado en que se encontraban antes de 
 
 b) La restitución del bien obtenido por el delito, con sus frutos y accesiones, y el pago en su caso del deterioro y menoscabo, o de los derechos afectados.
 
-*REFORMADO, G.G. 22 DE JUNIO DE 2023*
-
-La restitución se hará aún en el caso de que el bien hubiere pasado a ser propiedad de terceros; a menos que sea irreivindicable o se haya extinguido el derecho de propiedad, los terceros serán escuchados en audiencia en la forma que señala el Código Nacional de Procedimientos Penales.
-
-Si se trata de bienes fungibles, el juez podrá condenar a la entrega de un objeto igual al que fuese materia de delito sin necesidad de recurrir a prueba pericial;
+La restitución se hará aún en el caso de que el bien hubiere pasado a ser propiedad de terceros; a menos que sea irreivindicable o se haya extinguido el derecho de propiedad, los terceros serán escuchados en audiencia en la forma que señala el Código Nacional de Procedimientos Penales. Si se trata de bienes fungibles, el juez podrá condenar a la entrega de un objeto igual al que fuese materia de delito sin necesidad de recurrir a prueba pericial;
 
 c) La indemnización del daño material y moral causado a la víctima o a las personas con derecho a la reparación del daño, incluyendo el pago de los tratamientos que, como consecuencia del delito, sean necesarios para la recuperación de su salud física y psicológica;
 
@@ -508,15 +441,11 @@ El monto de la indemnización será el suficiente para cubrir los gastos a que s
 
 d) El resarcimiento de los perjuicios ocasionados;
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 14 DE MARZO DE 2016*
-
 II. Tratándose de los delitos de violencia familiar, violencia de género y lesiones que se deriven de éstos, así como del feminicidio, la reparación del daño a la víctima u ofendido incluirá:
 
 a) Las hipótesis a que se refiere la fracción anterior;
 
 b) El restablecimiento de su honor, mediante disculpa pública, a través de los mecanismos que señale la autoridad judicial;
-
-*REFORMADO, G.G. 28 DE NOVIEMBRE DE 2014*
 
 c) La reparación por la afectación en su entorno laboral, educativo y psicológico, a fin de lograr su restablecimiento, ante la imposibilidad de este, la indemnización correspondiente, en términos del Código Nacional de Procedimientos Penales.
 
@@ -524,13 +453,9 @@ La indemnización a que se refiere el párrafo anterior se cuantificará en base
 
 d) El pago de los gastos indispensables para su subsistencia y, si los hubiere, de los hijos menores de edad o discapacitados, cuando como consecuencia del delito sufrido, se haya visto imposibilitada para desarrollarse en el ámbito laboral; lo anterior, por el tiempo que determine la autoridad judicial, atendiendo a su grado de estudios, edad y estado de salud.
 
-*ADICIONADA, G.G. 2 DE SEPTIEMBRE DE 2011*
-
 III. La indemnización del daño material y moral causado, incluyendo el pago de los tratamientos que, como consecuencia del delito, sean necesarios para la recuperación de la salud del ofendido.
 
 El monto de la indemnización por el daño moral no podrá ser inferior a treinta ni superior a mil días multa y será fijado considerando las circunstancias objetivas del delito, las subjetivas del delincuente y las repercusiones del delito sobre la víctima u ofendido.
-
-*ADICIONADA, G.G. 9 DE NOVIEMBRE DE 2026*
 
 IV. Tratándose de las lesiones previstas en las fracciones XI y XIII del artículo 238 del presente Código, la reparación integral del daño a la víctima u ofendido incluirá, además de lo previsto en las fracciones anteriores y según corresponda:
 
@@ -548,8 +473,6 @@ f) Cualquier otra medida necesaria para la recuperación integral de la víctima
 
 ###### Artículo 27.
 
-*REFORMADO, G.G. 2 DE SEPTIEMBRE DE 2011*
-
 La reparación del daño se impondrá de oficio al responsable del delito, pero cuando sea exigible a terceros tendrá el carácter de responsabilidad civil.
 
 ###### Artículo 28.
@@ -558,17 +481,11 @@ Los comprendidos en el artículo 16, estarán obligados en todo caso a la repara
 
 ###### Artículo 29.
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 22 DE JUNIO DE 2023*
-
 La reparación del daño proveniente del delito que deba cubrir el sentenciado tiene el carácter de pena pública; el Ministerio Público deberá acreditar su procedencia y monto, estando obligado a solicitarla íntegramente, sin menoscabo de que lo pueda solicitar directamente la víctima o el ofendido, en términos del Código Nacional de Procedimientos Penales y otros ordenamientos legales aplicables.
 
 Quien se considere con derecho a la reparación del daño y no pueda obtenerla ante el órgano jurisdiccional penal en virtud de sobreseimiento o sentencia absolutoria, o del no ejercicio de la acción penal por el Ministerio Público, podrá recurrir a la vía civil en los términos de la legislación correspondiente.
 
 ###### Artículo 30.
-
-*[N. DE E. DE CONFORMIDAD CON LO DISPUESTO EN EL TRANSITORIO QUINTO DEL DECRETO NÚMERO 178, PUBLICADO EN LA G.G. 20 DE OCTUBRE DE 2016, LAS REFERENCIAS AL SALARIO MÍNIMO COMO UNIDAD DE CUENTA, ÍNDICE, BASE, MEDIDA O REFERENCIA PARA DETERMINAR LA CUANTÍA DE LAS OBLIGACIONES Y SUPUESTOS PREVISTOS EN LOS REGLAMENTOS, ACUERDOS Y DEMÁS DISPOSICIONES JURÍDICAS SE ENTENDERÁN REFERIDAS A LA UNIDAD DE MEDIDA Y ACTUALIZACIÓN.]*
-
-*REFORMADO, G.G. 14 DE MAYO DE 2014*
 
 En caso de lesiones, violación y a falta de pruebas específicas respecto al daño causado, los jueces tomarán como base el doble de la tabulación de indemnizaciones que fija la Ley Federal del Trabajo y el salario mínimo general más alto del Estado.
 
@@ -586,8 +503,6 @@ El órgano jurisdiccional tomará en cuenta para la determinación del daño cau
 
 ###### Artículo 31 Bis.
 
-*ADICIONADO, G.G. 16 DE JUNIO DE 2026*
-
 En caso de delitos contra maltrato y crueldad de los seres sintientes, la reparación del daño será integral deberá incluir los gastos generados para el resguardo, manutención, mantenimiento, atención médica veterinaria, medicamentos, tratamientos, intervenciones, rehabilitación conductual o la reparación por la muerte del ser sintiente.
 
 En el caso de animales de compañía en situación de calle, domiciliados, semi domiciliados, abandonados o ferales, cuando se haya cometido el delito de maltrato animal, la reparación del daño se instituye en beneficio de la comunidad y a favor del fondo a que refiere la ley de la materia.
@@ -601,8 +516,6 @@ I. La víctima;
 II. El ofendido;
 
 III. Las personas que dependieran económicamente de él;
-
-(F. DE E., G.G. 3 DE ABRIL DE 2000)
 
 IV. Sus descendientes, cónyuge o concubinario;
 
@@ -648,19 +561,15 @@ Cuando el procesado se sustraiga a la acción de la justicia, los depósitos que
 
 ###### Artículo 38.
 
-*REFORMADO, G.G. 28 DE NOVIEMBRE DE 2014*
-
 Los objetos de uso lícito con que se cometa el delito y sean propiedad del inculpado o de un tercero obligado a la reparación, se asegurarán de oficio por el Ministerio Público o por la autoridad judicial para garantizar el pago de la reparación del daño y solamente se levantará el aseguramiento si los propietarios otorgan garantía en cualquiera de las modalidades que la ley señala para cubrir ese pago. Se exceptúan de lo establecido en este precepto todo tipo de vehículos automotores de uso particular y no podrán ser trasladados al depósito vehicular. Únicamente se asegurarán los vehículos que se encuentren relacionados en delitos graves que ameriten prisión preventiva oficiosa establecida en el Código Nacional de Procedimientos Penales y los destinados al transporte público.
 
-#### Capítulo IV · TRABAJO EN FAVOR DE LA COMUNIDAD
+#### CAPITULO IV · TRABAJO EN FAVOR DE LA COMUNIDAD
 
 ###### Artículo 39.
 
-*REFORMADO, G.G. 1 DE SEPTIEMBRE DE 2000*
-
 El trabajo en favor de la comunidad consiste en la prestación de servicios no remunerados, preferentemente en instituciones públicas educativas y de asistencia social o en instituciones privadas asistenciales y se desarrollará en forma que no resulte denigrante para el sentenciado, en jornadas de trabajo dentro de los períodos distintos al horario normal de sus labores, sin que exceda de la jornada extraordinaria que determine la ley laboral y bajo la orientación y vigilancia de la autoridad ejecutora.
 
-#### Capítulo V · SUSPENSION DE FUNCIONES, DESTITUCION, INHABILITACION O PRIVACION DE EMPLEOS, CARGOS O COMISIONES
+#### CAPITULO V · SUSPENSION DE FUNCIONES, DESTITUCION, INHABILITACION O PRIVACION DE EMPLEOS, CARGOS O COMISIONES
 
 ###### Artículo 40.
 
@@ -682,7 +591,7 @@ La pena de prisión inhabilita para desempeñar toda clase de funciones, empleos
 
 La destitución se impondrá siempre como pena independiente cuando esté señalada expresamente por la ley al delito, o éste fuere cometido por el inculpado haciendo uso de la autoridad, ocasión o medios que le proporcionare la función, empleo o comisión.
 
-#### Capítulo VI · SUSPENSION O PRIVACION DE DERECHOS
+#### CAPITULO VI · SUSPENSION O PRIVACION DE DERECHOS
 
 ###### Artículo 43.
 
@@ -698,8 +607,6 @@ En el segundo caso, si se impone con otra pena privativa de libertad, comenzará
 
 ###### Artículo 44.
 
-(F. DE E., G.G. 3 DE ABRIL DE 2000)
-
 La prisión suspende o interrumpe los derechos políticos y de tutela, curatela, apoderado, defensor, albacea, perito, interventor de quiebra, árbitro y representante de ausentes.
 
 Concluido el tiempo o causa de la suspensión de derechos, la rehabilitación operara sin necesidad de declaratoria judicial.
@@ -708,13 +615,11 @@ Concluido el tiempo o causa de la suspensión de derechos, la rehabilitación op
 
 Quienes concurran con las personas que estuvieran bajo su patria potestad, tutela, curatela, guarda, o de un sujeto a interdicción, a la comisión de un delito o cometa alguno de ellos contra bienes jurídicos de éstos, será privado definitivamente de los derechos inherentes a la patria potestad, tutela, curatela o la guarda.
 
-#### Capítulo VII · PUBLICACION ESPECIAL DE SENTENCIA
+#### CAPITULO VII · PUBLICACION ESPECIAL DE SENTENCIA
 
 ###### Artículo 46.
 
 La publicación especial de sentencia consiste en la inserción total o parcial de ella hasta en dos periódicos de mayor circulación en la localidad. El juez escogerá los periódicos y resolverá la forma en que debe hacerse la publicación.
-
-*REFORMADO, G.G. 1 DE SEPTIEMBRE DE 2000*
 
 La publicación de sentencia se hará a costa del sentenciado, del ofendido o del Estado a petición de cualquiera de ellos, si el órgano jurisdiccional lo estima procedente.
 
@@ -722,31 +627,25 @@ La publicación de sentencia podrá ordenarse igualmente a petición del sentenc
 
 Si el delito por el que se impuso la publicación de sentencia, fue cometido por medio de la prensa, además de la publicación a que se refiere este artículo, se hará también en el periódico empleado para cometer el delito, con el mismo tipo de letra, igual color de tinta, la misma página, lugar y dimensiones.
 
-#### Capítulo VIII · DECOMISO DE BIENES PRODUCTO DEL ENRIQUECIMIENTO ILICITO
+#### CAPITULO VIII · DECOMISO DE BIENES PRODUCTO DEL ENRIQUECIMIENTO ILICITO
 
 ###### Artículo 47.
 
 El decomiso de los bienes producto del enriquecimiento ilícito consiste en la pérdida de su propiedad o posesión, su importe se aplicará en forma equitativa a la procuración y administración de justicia.
 
-#### Capítulo IX · DECOMISO DE LOS INSTRUMENTOS, OBJETOS Y EFECTOS DEL DELITO Y POR VALOR EQUIVALENTE
+#### CAPÍTULO IX · DECOMISO DE LOS INSTRUMENTOS, OBJETOS Y EFECTOS DEL DELITO Y POR VALOR EQUIVALENTE
 
 ###### Artículo 48.
 
 El decomiso consiste en la pérdida de la propiedad o posesión de los instrumentos, objetos y efectos del delito, a favor y en forma equitativa de la procuración y administración de justicia. Los de uso ilícito se decomisarán todos. Los de uso lícito sólo los que deriven de delitos dolosos, salvo determinación de la ley.
 
-*REFORMADO, G.G. 16 DE JUNIO DE 2016*
-
 Los bienes inmuebles decomisados por la comisión de los delitos en contra del desarrollo urbano, pasarán al dominio del organismo público encargado de la regularización de la tenencia de la tierra en el Estado de México, para su regularización o reserva territorial, con el objeto del ordenamiento urbano de los municipios, autorizándose las anotaciones necesarias a través de oficios que envíen los jueces al registro de la propiedad, o en su caso al registro agrario, que corresponda.
-
-*ADICIONADO, G.G. 28 DE NOVIEMBRE DE 2014*
 
 En los casos de los delitos a que se refiere el Título Quinto del Libro Segundo de este Código, también se podrán decomisar bienes del imputado cuyo valor sea equivalente, cuando los instrumentos, objetos y productos del delito se hayan perdido, consumido o extinguido, no sea posible localizarlos o se trate de bienes que constituyan garantías de créditos preferentes. En los casos que así se establezca, se podrá decretar el aseguramiento de bienes propiedad del o los imputados, así como de aquéllos respecto de los cuales se conduzca como dueño.
 
-*REFORMADO, G.G. 16 DE JUNIO DE 2026*
-
 En caso de que el objeto de decomiso sean animales vivos, deberán ser conducidos a lugares especializados, como zoológicos, santuarios o unidades de control que cubran las necesidades del animal durante el procedimiento. En caso de animales domésticos o de compañía, las asociaciones u organizaciones legalmente constituidas podrán solicitar su resguardo.
 
-#### Capítulo X · CONFINAMIENTO
+#### CAPITULO X · CONFINAMIENTO
 
 ###### Artículo 49.
 
@@ -754,13 +653,13 @@ El confinamiento consiste en la obligación de residir en determinado lugar y no
 
 El órgano jurisdiccional hará la designación del lugar y fijará el término de su duración que no excederá de cinco años, conciliando las necesidades de la tranquilidad pública y la del sentenciado.
 
-#### Capítulo XI · PROHIBICION DE IR A LUGAR DETERMINADO
+#### CAPITULO XI · PROHIBICION DE IR A LUGAR DETERMINADO
 
 ###### Artículo 50.
 
 La prohibición de ir a lugar determinado se extenderá únicamente a aquellos lugares en los que el sentenciado haya cometido el delito y residiere el ofendido o sus familiares. Será impuesta por el órgano jurisdiccional quien fijará en su sentencia el término de la duración, que no excederá de cinco años, salvo determinación de la ley.
 
-#### Capítulo XII · VIGILANCIA DE LA AUTORIDAD
+#### CAPITULO XII · VIGILANCIA DE LA AUTORIDAD
 
 ###### Artículo 51.
 
@@ -772,11 +671,9 @@ II. La que se podrá imponer, discrecionalmente, a los responsables de delitos d
 
 En el primer caso, la duración de la vigilancia será señalada en la sentencia.
 
-*REFORMADO, G.G. 1 DE SEPTIEMBRE DE 2000*
-
 En el segundo, la vigilancia comenzará a partir del momento en que el sentenciado extinga la pena de prisión y no podrá exceder de un lapso de cinco años.
 
-#### Capítulo XIII · TRATAMIENTO DE INIMPUTABLES
+#### CAPITULO XIII · TRATAMIENTO DE INIMPUTABLES
 
 ###### Artículo 52.
 
@@ -790,13 +687,13 @@ Si el órgano jurisdiccional lo estima prudente, los trastornados mentales o sor
 
 La medida de tratamiento no podrá exceder en su duración del máximo de la punibilidad privativa de la libertad que se aplicaría por ese mismo delito, a los sujetos imputables. Si concluido ese tiempo, la autoridad ejecutora considera que el internado continúa necesitando tratamiento o no tiene familiares o éstos se niegan a recibirlo, será puesto a disposición de las autoridades de salud para que procedan conforme a las leyes correspondientes.
 
-#### Capítulo XIV · AMONESTACION
+#### CAPITULO XIV · AMONESTACION
 
 ###### Artículo 55.
 
 La amonestación consiste en la advertencia que el órgano jurisdiccional hace al inculpado, explicándole las consecuencias del delito que cometió, excitándole a la enmienda y previniéndole de las penas que se imponen a los reincidentes. La amonestación se hará en privado o públicamente a juicio del juez, y se impondrá en toda sentencia condenatoria.
 
-#### Capítulo XV · CAUCION DE NO OFENDER
+#### CAPITULO XV · CAUCION DE NO OFENDER
 
 ###### Artículo 56.
 
@@ -806,11 +703,9 @@ Si desde que causa ejecutoria la sentencia que impuso la caución transcurre un 
 
 Si el sentenciado no puede otorgar la garantía, ésta será substituida por vigilancia de la autoridad durante un lapso que no excederá de tres años.
 
-#### Capítulo XVI · TRATAMIENTO
+#### CAPÍTULO XVI · TRATAMIENTO
 
-###### Artículo 56 BIS.
-
-*ADICIONADO, G.G. 6 DE MARZO DE 2010*
+###### Artículo 56 Bis.
 
 El tratamiento consiste en la aplicación de medidas de naturaleza psicoterapéutica, psicológica, psiquiátrica o reeducativa, con perspectiva de género.
 
@@ -822,9 +717,9 @@ b) El que se imponga discrecionalmente, a los responsables de los delitos de les
 
 La medida de tratamiento no podrá exceder del máximo de la pena privativa de libertad impuesta.
 
-### Título CUARTO · APLICACION DE PENAS
+### TITULO CUARTO · APLICACION DE PENAS
 
-#### Capítulo I · REGLAS GENERALES
+#### CAPITULO I · REGLAS GENERALES
 
 ###### Artículo 57.
 
@@ -832,13 +727,9 @@ El órgano jurisdiccional, al dictar sentencia, fijará la pena que estime justa
 
 I. La naturaleza de la acción u omisión y de los medios empleados para ejecutarla;
 
-(F. DE E., G.G. 3 DE ABRIL DE 2000)
-
 II. La magnitud del daño causado al bien jurídico y del peligro a que hubiere sido expuesto el ofendido;
 
 III. Las circunstancias de tiempo, lugar, modo u ocasión del hecho realizado;
-
-*REFORMADA, G.G. 14 DE MARZO DE 2016*
 
 IV. La forma y grado de intervención del agente en la comisión del delito, así como su calidad y la de la víctima u ofendido y en su caso, su carácter de servidores públicos, para tal efecto, se considerará la circunstancia de que se haya cometido el delito en razón del origen étnico o nacional, género, edad, discapacidades, condición social, condiciones de salud, religión, opiniones, preferencias o estado civil de la víctima, así como los antecedentes de cualquier tipo de violencia de género ejercida por el sujeto activo en contra de la mujer, en razones de género, con motivo del ejercicio de las funciones del servicio público.
 
@@ -866,77 +757,51 @@ XIV. El estado del medio ambiente en el que actuaba.
 
 ###### Artículo 58.
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 29 DE AGOSTO DE 2007*
-
 Si se trata de un delincuente primario, de escaso desarrollo intelectual, de indigente situación económica y de mínima peligrosidad, podrá el órgano jurisdiccional, en el momento de dictar sentencia, reducir hasta la mitad de la pena que le correspondería conforme a este Código.
 
-*DEROGADO SEGUNDO PÁRRAFO, G.G. 1 DE SEPTIEMBRE DE 2017*
+Derogado
 
-*DEROGADO TERCER PÁRRAFO, G.G. 1 DE SEPTIEMBRE DE 2017*
+Derogado
 
-*REFORMADO, G.G. 4 DE FEBRERO DE 2026*
+La reducción a que se refiere este artículo no se concederá en delitos de lesiones que se infieran a persona menores de edad, o pupilos por quien ejerza la patria potestad, tutela o custodia, o por un integrante de su núcleo familiar, homicidio doloso con modificativas que lo califiquen o lo agraven, violación y robo que ocasione la muerte.
 
-La reducción a que se refiere este artículo no se concederá en delitos de lesiones que se infieran a persona (sic) menores de edad, o pupilos por quien ejerza la patria potestad, tutela o custodia, o por un integrante de su núcleo familiar, homicidio doloso con modificativas que lo califiquen o lo agraven, violación y robo que ocasione la muerte.
-
-#### Capítulo II · CASOS DE TENTATIVA
+#### CAPITULO II · CASOS DE TENTATIVA
 
 ###### Artículo 59.
 
 A los inculpados del delito en grado de tentativa, se les aplicarán de uno a dos tercios de la pena prevista para el delito consumado.
 
-#### Capítulo III · CULPA Y ERROR
+#### CAPITULO III · CULPA Y ERROR
 
 ###### Artículo 60.
 
 Los delitos culposos serán castigados con prisión de seis meses a diez años, de treinta a noventa días multa y suspensión hasta por cinco años, o privación definitiva de derechos para ejercer profesión u oficio, cuando el delito se haya cometido por infracción de las reglas aconsejadas por la ciencia, arte o disposiciones legales que norman su ejercicio.
 
-*ADICIONADO, G.G. 2 DE SEPTIEMBRE DE 2011*
-
 Cuando el delito se cometa con motivo de la conducción de vehículos automotores y el imputado se encuentre en estado de ebriedad o bajo el influjo de drogas, enervantes y otras análogas que produzcan efectos similares, además de la pena señalada, se le impondrán de seis meses a un año de prisión, de treinta a cien días multa, y suspensión por un año o privación del derecho de manejar.
-
-*ADICIONADO, G.G. 2 DE SEPTIEMBRE DE 2011*
 
 Si el delito se comete por conductores de vehículos de transporte público de pasajeros, de personal o escolar en servicio, y el imputado se encuentre en estado de ebriedad o bajo el influjo de drogas enervantes y otras análogas que produzcan efectos similares, siempre que no se cause homicidio, además de la pena señalada, se le impondrán de dos a cuatro años de prisión y de treinta a doscientos días multa y suspensión por un año o privación definitiva del derecho de manejar en caso de reincidencia.
 
 ###### Artículo 61.
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 2 DE SEPTIEMBRE DE 2011*
-
 Si el delito culposo se comete con motivo de la conducción de vehículo de motor de transporte público de pasajeros, de personal o escolar en servicio y se cause el homicidio de una ó más personas, la pena será de tres a doce años de prisión y de cincuenta a doscientos días multa y suspensión del derecho para conducir vehículos de motor de tres a doce años o privación definitiva de este derecho. En caso de reincidencia se le privará definitivamente de este derecho.
-
-*REFORMADO, G.G. 1 DE SEPTIEMBRE DE 2000*
 
 Se considerará como grave cuando en la comisión de este delito el conductor incurra en cualquiera de las siguientes circunstancias:
 
-*REFORMADA, G.G. 26 DE MAYO DE 2006*
-
 I. Se encuentre en estado de ebriedad;
-
-*REFORMADA, G.G. 1 DE SEPTIEMBRE DE 2000*
 
 II. Se encuentre bajo el influjo de drogas, enervantes o psicotrópicos;
 
-*REFORMADA, G.G. 1 DE SEPTIEMBRE DE 2000*
-
 III. Abandone a la víctima o no le preste auxilio;
 
-IV. (DEROGADA, G.G. 29 DE AGOSTO DE 2007)
-
-*REFORMADA, G.G. 29 DE AGOSTO DE 2007*
+IV. Derogada
 
 V. Cause lesiones a más de tres personas, de las que pongan en peligro la vida o se cause la muerte de dos o más personas.
-
-*REFORMADO, G.G. 2 DE SEPTIEMBRE DE 2011*
 
 Cuando por manejar en estado de ebriedad o bajo el influjo de drogas, enervantes y otras análogas que produzcan efectos similares se maneje un vehículo de motor, además de la pena por el delito cometido, se le impondrán de seis meses a un año de prisión, de treinta a cien días multa, y suspensión por un año o privación del derecho de manejar. Si el delito se comete por conductores de vehículos de transporte público de pasajeros, de personal o escolar en servicio, siempre que no se cause homicidio, además de la pena por el delito cometido, se le impondrán de dos a cuatro años de prisión y de treinta a doscientos días multa y suspensión por un año o privación definitiva del derecho de manejar en caso de reincidencia.
 
 ###### Artículo 62.
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 2 DE SEPTIEMBRE DE 2011*
-
 El delito se castigará únicamente con la multa señalada en el párrafo primero del artículo 60, independientemente de la reparación del daño y se perseguirá a petición del ofendido, siempre y cuando el inculpado no se hubiere encontrado en estado de ebriedad o bajo el influjo de drogas u otras substancias que produzcan efectos análogos, cuando la acción culposa origine lesiones de las previstas en los artículos 237 fracción II o 238 fracción II, de este Código.
-
-*REFORMADO, G.G. 1 DE DICIEMBRE DE 2010*
 
 Tratándose de delitos culposos ocasionados con motivo del tránsito de vehículos, el Ministerio Público podrá aplicar los criterios de oportunidad que establezcan las disposiciones jurídicas.
 
@@ -952,11 +817,9 @@ Si el error vencible es el previsto en el inciso b) apartado 2, de dicho precept
 
 ###### Artículo 65.
 
-(F. DE E., G.G. 3 DE ABRIL DE 2000)
-
 En el caso del primer párrafo del artículo anterior, se sancionarán como delitos culposos: el homicidio simple previsto en el artículo 242 fracción I; homicidio en razón del parentesco contenido en el artículo 242 fracción III; las lesiones contempladas en los artículos 236, 237 y 238; el abandono de incapaz señalado en el artículo 254; el allanamiento de morada previsto en el artículo 268; la revelación de secreto contenida en el artículo 186; el abigeato contemplado en los artículos 296, 297, 298, 299 y 301; daño en los bienes señalado en los artículos 310 y 311; el ejercicio indebido de función pública contenida en el artículo 133 fracciones I, II y III; la evasión referida en los artículos 158 y 161; los ataques a vías de comunicación contemplado en el artículo 192; el delito cometido en el ejercicio de actividades profesionales o técnicas regulado en el artículo 185.
 
-#### Capítulo IV · CASOS DE EXCESO EN LA LEGITIMA DEFENSA, DE ESTADO DE NECESIDAD Y DE IMPUTABILIDAD DISMINUIDA
+#### CAPITULO IV · CASOS DE EXCESO EN LA LEGITIMA DEFENSA, DE ESTADO DE NECESIDAD Y DE IMPUTABILIDAD DISMINUIDA
 
 ###### Artículo 66.
 
@@ -966,33 +829,27 @@ A quien se excediere en los límites señalados para la defensa o la necesidad, 
 
 Cuando la capacidad de comprender el carácter ilícito del hecho típico no puede ser considerado como causa de inculpabilidad del activo por estar solo considerablemente disminuida, se le impondrá de una a dos terceras partes de la pena prevista para el delito cometido.
 
-#### Capítulo V · CASOS DE CONCURSO
+#### CAPITULO V · CASOS DE CONCURSO
 
 ###### Artículo 68.
 
-*REFORMADO, G.G. 28 DE ABRIL DE 2026*
-
 En caso de concurso se impondrá la pena correspondiente al delito que merezca la mayor, la que deberá aumentarse inclusive hasta la suma de las penas de los demás delitos sin que el total exceda de setenta años de prisión.
 
-#### Capítulo VI · CASOS DE REINCIDENCIA Y HABITUALIDAD
+#### CAPITULO VI · CASOS DE REINCIDENCIA Y HABITUALIDAD
 
 ###### Artículo 69.
-
-*REFORMADO, G.G. 21 DE DICIEMBRE DE 2015*
 
 La reincidencia y habitualidad referida en los artículos 19 y 20 será tomada en cuenta para la individualización de la pena y para el otorgamiento o no de los beneficios o de los sustitutivos penales que la Ley prevé.
 
 No se otorgarán beneficios, sustitutivos ni la suspensión de la pena de prisión, aún en el caso de delincuentes primarios, cuando se trate de delitos de:
 
-I. (DEROGADA, G.G. 4 DE FEBRERO DE 2026)
+I. Derogada.
 
 II. Robo con violencia, a excepción de los casos permitidos en el artículo 83 bis de este Código;
 
 III. Robo de vehículo;
 
 IV. Robo a casa habitación;
-
-*REFORMADA [N. DE. ADICIONADA], G.G. 20 DE OCTUBRE DE 2023*
 
 V. Abuso sexual;
 
@@ -1012,25 +869,17 @@ XII. Utilización de imágenes y/o voz de personas menores de edad o personas qu
 
 Tratándose de delitos cometidos con violencia de género, no procederán sustitutivos penales, independientemente de la reincidencia o habitualidad del responsable.
 
-#### Capítulo VII · SUSTITUCION DE PENA
+#### CAPÍTULO VII · SUSTITUCIÓN DE PENA
 
 ###### Artículo 70.
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 29 DE AGOSTO DE 2007*
-
-La pena de prisión impuesta podrá ser sustituida, a juicio del Juzgador, en los siguientes términos:
-
-*REFORMADA, G.G. 26 DE SEPTIEMBRE DE 2007*
+La pena de prisión impuesta podrá ser sustituida, a juicio del juzgador en los siguientes términos:
 
 I. Por multa, de cincuenta a trescientos días, cuando la pena de prisión no exceda de cuatro años;
-
-*REFORMADA, G.G. 2 DE SEPTIEMBRE DE 2011*
 
 II. Por tratamiento en libertad o semilibertad, cuando no exceda de cinco años. En ambos casos, su duración no podrá exceder de la correspondiente a la pena de prisión sustituida, en los siguientes términos:
 
 El tratamiento en libertad consiste en la aplicación de medidas médicas, psicoterapéuticas, psicológicas, psiquiátricas o reeducativas.
-
-*REFORMADO, G.G. 22 DE ENERO DE 2014*
 
 La semilibertad implica alternación de períodos de privación de libertad y de tratamiento en libertad. Se aplicarán según las circunstancias del caso del siguiente modo: externamiento durante la semana de trabajo o educativa, con reclusión el fin de semana; salida el fin de semana, con reclusión durante el resto de ésta o salida diurna con reclusión nocturna. El cumplimiento de estas modalidades de semilibertad deberá de llevarse a cabo en instituciones abiertas del sistema penitenciario.
 
@@ -1038,29 +887,21 @@ El tratamiento en libertad y el de semilibertad, quedarán bajo la orientación 
 
 La modalidad de la semilibertad la determinará el juez, la que podrá ser modificada por razones de tratamiento, sin alterar su esencia.
 
-*REFORMADA, G.G. 26 DE SEPTIEMBRE DE 2007*
-
 III. Por cincuenta a quinientas jornadas de trabajo a favor de la comunidad, cuando la pena de prisión no exceda de cinco años.
 
-IV. (DEROGADA, G.G. 26 DE SEPTIEMBRE DE 2007)
+IV. Derogada
 
-V. (DEROGADA, G.G. 26 DE SEPTIEMBRE DE 2007)
+V. Derogada
 
-VI. (DEROGADA, G.G. 26 DE SEPTIEMBRE DE 2007)
+VI. Derogada
 
-VII. (DEROGADA, G.G. 26 DE SEPTIEMBRE DE 2007)
-
-*REFORMADA, G.G. 22 DE JUNIO DE 2023*
+VII. Derogada
 
 VIII. Cuando se ordene sustituir la pena o la multa por jornadas de trabajo, éstas podrán realizarse a favor de la comunidad en actividades organizadas por instituciones públicas, previo convenio de colaboración y coordinación entre el Tribunal Superior de Justicia del Estado de México y la Subsecretaría de Control Penitenciario a través de la Dirección General de Prevención y Reinserción Social del Estado de México.
 
-*ADICIONADA, G.G. 16 DE JUNIO DE 2016*
-
 IX. Por libertad condicionada al sistema de localización y rastreo cuando la pena no exceda de seis años de prisión.
 
-###### Artículo 70 Bis.
-
-*ADICIONADO, G.G. 29 DE AGOSTO DE 2007*
+###### Artículo 70 bis.
 
 La sustitución de la sanción privativa de libertad procederá cuando se cubran los siguientes requisitos:
 
@@ -1070,21 +911,13 @@ II. Que haya demostrado buena conducta con anterioridad al delito;
 
 III. Que no se haya sustraído de la acción judicial durante el procedimiento;
 
-*REFORMADA, G.G. 26 DE SEPTIEMBRE DE 2007*
-
 IV. Que haya pagado la reparación del daño y la multa;
-
-*REFORMADA, G.G. 26 DE SEPTIEMBRE DE 2007*
 
 V. En el caso de las fracciones II y III del artículo 70, que cuente con una persona conocida que se comprometa y garantice a la autoridad ejecutora, el cumplimiento de las obligaciones contraídas por el sustitutivo; y
 
 VI. Que el sentenciado se adhiera al beneficio dentro de los treinta días siguientes a los que cause ejecutoria la sentencia, salvo que se encuentre privado de la libertad, en cuyo caso podrá hacerlo hasta antes de compurgar la pena de prisión impuesta. El Órgano Jurisdiccional, discrecionalmente, a petición del sentenciado que se encuentre en libertad y atendiendo sus condiciones personales, podrá prorrogar este término hasta por treinta días más.
 
-*ADICIONADA, G.G. 16 DE JUNIO DE 2016*
-
 VII. Tratándose de la fracción IX del artículo 70, además de los requisitos anteriores deberá observarse lo siguiente:
-
-*REFORMADO, G.G. 20 DE DICIEMBRE DE 2016*
 
 a) Tratándose del delito de robo con violencia solo cuando el monto de lo robado sea de hasta noventa veces el valor diario de la Unidad de Medida y Actualización vigente y no se hayan causado lesiones de las comprendidas en las fracciones II o III del artículo 237 o del 238, de este Código.
 
@@ -1102,17 +935,13 @@ g) Que cuente con domicilio laboral y de reinserción, que garantice la finalida
 
 El juez dejará sin efectos la sustitución y ordenará que se ejecute la pena de prisión impuesta cuando al sentenciado se le condene en otro proceso por delito doloso que cause ejecutoria, o cuando el sentenciado no cumpla con las condiciones que le fueren señaladas para tal efecto por la Autoridad Ejecutora, salvo que el juzgador estime conveniente en este último caso, apercibirlo de que si incurre en una nueva falta, se hará efectiva la sanción sustituida.
 
-#### Capítulo VIII · SUSPENSION CONDICIONAL DE LA CONDENA
+#### CAPITULO VIII · SUSPENSION CONDICIONAL DE LA CONDENA
 
 ###### Artículo 71.
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 14 DE MARZO DE 2016*
-
 La pena de prisión impuesta podrá ser suspendida motivadamente por el órgano jurisdiccional, a petición de parte o de oficio, cuando no exceda de cinco años y además se reúnan los requisitos siguientes:
 
-I. (DEROGADA, G.G. 29 DE AGOSTO DE 2007)
-
-*REFORMADA, G.G. 29 DE AGOSTO DE 2007*
+I. Derogada.
 
 II. Que el sentenciado no haya sido condenado con anterioridad por delito doloso que se persiga de oficio;
 
@@ -1126,17 +955,11 @@ VI. Que haya pagado la reparación del daño y la multa.
 
 El sentenciado se podrá adherir al beneficio hasta antes de compurgar la pena de prisión impuesta.
 
-*ADICIONADO, G.G. 14 DE MARZO DE 2016*
-
 No procederá este beneficio en los delitos de violencia de género.
 
 ###### Artículo 72.
 
-*REFORMADO, G.G. 29 DE AGOSTO DE 2007*
-
 Para gozar del beneficio a que se refiere el artículo anterior, el sentenciado estará obligado a:
-
-*REFORMADA, G.G. 26 DE SEPTIEMBRE DE 2007*
 
 I. Sujetarse a las medidas que le fijen para asegurar su presentación ante la autoridad siempre que fuere requerido;
 
@@ -1152,15 +975,11 @@ VI. Obligarse a residir en determinado lugar del que no podrá ausentarse sin pe
 
 VII. Abstenerse de causar molestias al ofendido o a sus familiares;
 
-*REFORMADA, G.G. 26 DE SEPTIEMBRE DE 2007*
-
 VIII. Acreditar que se ha cubierto la reparación del daño y la multa; y
 
-IX. Cuente con una persona conocida, que se comprometa y garantice a la Autoridad Ejecutora el cumplimiento de las obligaciones contraídas por el beneficio.
+IX. Cuente con una persona conocida, que se comprometa y garantice a la Autoridad Ejecutora, el cumplimiento de las obligaciones contraídas por el beneficio.
 
 ###### Artículo 73.
-
-*REFORMADO, G.G. 26 DE SEPTIEMBRE DE 2007*
 
 La suspensión tendrá una duración igual a la de la pena suspendida. Una vez transcurrida ésta, se considerará extinguida la pena impuesta, siempre que durante este término el sentenciado no diere lugar a nuevo proceso por delito doloso que concluya con sentencia condenatoria, en cuyo caso el juez revocará la suspensión concedida y ordenará la ejecución de la sentencia.
 
@@ -1169,8 +988,6 @@ Si el sentenciado falta al cumplimiento de las obligaciones contraídas, el juez
 Al sentenciado que se le haya suspendido la pena se le harán saber las obligaciones a las que queda sujeto, así como los efectos del incumplimiento de las mismas, lo que se asentará en diligencia formal, sin que la falta de ésta impida en su caso la aplicación de lo previsto en este artículo.
 
 ###### Artículo 73 bis.
-
-*REFORMADO, G.G. 2 DE SEPTIEMBRE DE 2011*
 
 El sentenciado que considere que al dictarse sentencia, en la que no hubo pronunciamiento sobre la sustitución o suspensión de la pena, reunía las condiciones fijadas para su obtención y que está en aptitud de cumplir con los requisitos para su otorgamiento, podrá promover ante el juez de la causa, una vez que la sentencia haya causado ejecutoria.
 
@@ -1182,43 +999,29 @@ La infracción a cualquiera de estas obligaciones será motivo de revocación de
 
 ###### Artículo 75.
 
-*REFORMADO, G.G. 1 DE SEPTIEMBRE DE 2000*
-
 Para lograr el cumplimiento de todas estas obligaciones, el beneficiado con la suspensión condicional otorgará ante el órgano jurisdiccional una fianza que éste señalará tomando en consideración las posibilidades económicas del inculpado, la pena impuesta, la naturaleza del delito y las circunstancias de su comisión. La fianza podrá ser sustituida parcial o totalmente por trabajo en favor de la comunidad.
 
 ###### Artículo 76.
-
-*REFORMADO, G.G. 1 DE SEPTIEMBRE DE 2000*
 
 A los sentenciados a quienes se conceda el beneficio de la suspensión condicional, se les harán saber las obligaciones que adquieren en los términos del artículo 73, lo que se asentará en diligencia formal, sin que la falta de ésta impida en su caso, la aplicación de lo previsto en el artículo 74.
 
 ###### Artículo 77.
 
-*REFORMADO, G.G. 22 DE JUNIO DE 2023*
-
 El beneficiado debe cumplir durante el término de suspensión con las demás condiciones que la Ley Nacional de Ejecución Penal señale.
 
 ###### Artículo 78.
 
-*REFORMADO, G.G. 1 DE SEPTIEMBRE DE 2000*
-
 Si transcurrido el término de suspensión el sentenciado no ha cometido un nuevo delito se extinguirá la pena suspendida y, en caso contrario, se ejecutará.
 
-#### Capítulo IX · REMISION JUDICIAL DE LA PENA
+#### CAPITULO IX · REMISION JUDICIAL DE LA PENA
 
 ###### Artículo 79.
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 2 DE SEPTIEMBRE DE 2011*
-
 El órgano jurisdiccional, al pronunciar sentencia, podrá recomendar al juez ejecutor de sentencias, la remisión de la pena, si concurren las siguientes circunstancias:
-
-*REFORMADA, G.G. 1 DE SEPTIEMBRE DE 2000*
 
 I. Que el sentenciado haya obrado por motivos excepcionales, o que considere el órgano jurisdiccional que no es necesaria la pena por las circunstancias particulares del caso;
 
 II. Que no revele peligrosidad; y
-
-III. (DEROGADA, G.G. 1 DE SEPTIEMBRE DE 2000)
 
 La remisión de la pena no exime de la obligación de reparar el daño.
 
@@ -1226,11 +1029,9 @@ La remisión de la pena no exime de la obligación de reparar el daño.
 
 La recomendación deberá ser confirmada por el tribunal de alzada correspondiente.
 
-#### Capítulo X · EJECUCION DE PENAS
+#### CAPITULO X · EJECUCION DE PENAS
 
 ###### Artículo 81.
-
-*REFORMADO, G.G. 28 DE NOVIEMBRE DE 2014*
 
 La ejecución de penas privativas y restrictivas de la libertad corresponde al Poder Ejecutivo y al Poder Judicial del Estado en la forma expresada en el Código Nacional de Procedimientos Penales y en la legislación en materia de ejecución de penas. Estos no podrán ejecutar pena alguna en otra forma que la expresada en la Legislación aplicable.
 
@@ -1240,21 +1041,15 @@ La imposición de una pena de inhabilitación para ejercer funciones, empleos, y
 
 ###### Artículo 83.
 
-*REFORMADO, G.G. 22 DE JUNIO DE 2023*
-
 La multa y la reparación del daño en el caso del artículo 36 se ejecutarán mediante el ejercicio del procedimiento fiscal respectivo. En los demás casos la reparación del daño se hará efectiva a instancia de parte y conforme al Código Nacional de Procedimientos Penales.
 
-#### Capítulo XI · BENEFICIO DE LIBERTAD CONDICIONADA AL SISTEMA DE LOCALIZACIÓN Y RASTREO
+#### CAPÍTULO XI · BENEFICIO DE LIBERTAD CONDICIONADA AL SISTEMA DE LOCALIZACIÓN Y RASTREO
 
 ###### Artículo 83 bis.
-
-*ADICIONADO, G.G. 21 DE DICIEMBRE DE 2015*
 
 El beneficio de la libertad condicionada al sistema de localización y rastreo podrá ser otorgado, siempre y cuando se cubran los siguientes requisitos:
 
 I. Que sea delincuente primario;
-
-*REFORMADA, G.G. 20 DE DICIEMBRE DE 2016*
 
 II. Tratándose del delito de robo con violencia solo cuando el monto de lo robado sea de hasta noventa veces el valor diario de la Unidad de Medida y Actualización vigente y no se hayan causado lesiones de las comprendidas en la fracción III del artículo 237 o del 238, de este Código;
 
@@ -1263,8 +1058,6 @@ III. Que la pena privativa de libertad sea desde tres años hasta quince años;
 IV. Que sea solicitado dentro de los dos años antes de tener derecho a la libertad condicional;
 
 V. Que pague la reparación del daño y la multa impuesta;
-
-*REFORMADA, G.G. 22 DE JUNIO DE 2023*
 
 VI. Que alguna persona con reconocida solvencia moral y arraigo se obligue a supervisar y cuidar que el beneficiado cumpla con las condiciones impuestas al momento de su liberación, la cual deberá residir en la misma localidad a la que se integrará el beneficiado;
 
@@ -1284,13 +1077,9 @@ A quien se le revoque este beneficio, no volverá a gozar del mismo por cualquie
 
 El beneficio de libertad condicionada al sistema de localización y rastreo es un medio de ejecutar la sanción penal hasta en tanto se alcance la prelibertad, o libertad condicional.
 
-*ADICIONADO, G.G. 14 DE MARZO DE 2016*
-
 Tratándose delitos cometidos con violencia de género no se aplicará este beneficio.
 
 ###### Artículo 83 ter.
-
-*ADICIONADO, G.G. 21 DE DICIEMBRE DE 2015*
 
 El beneficio de libertad condicionada al sistema de localización y rastreo, será revocado por el Juez Ejecutor de Sentencias en los siguientes casos:
 
@@ -1300,45 +1089,45 @@ II. Cuando incumpla las condiciones con que le fue otorgada, sin causa justifica
 
 III. Cuando el sentenciado presente conductas no acordes al tratamiento preliberacional instaurado.
 
-### Título QUINTO · EXTINCION DE LA PRETENSION PUNITIVA
+### TITULO QUINTO · EXTINCION DE LA PRETENSION PUNITIVA
 
-#### Capítulo I · CUMPLIMIENTO DE LA PENA O MEDIDA DE SEGURIDAD
+#### CAPITULO I · CUMPLIMIENTO DE LA PENA O MEDIDA DE SEGURIDAD
 
 ###### Artículo 84.
 
 Las penas y medidas de seguridad se extinguen con todos sus efectos, en el momento en que se agota su cumplimiento o por las que hayan sido sustituidas o conmutadas. Asimismo, la que se hubiese suspendido se extinguirá por el cumplimiento de los requisitos establecidos al otorgarla, en los términos y dentro de los plazos legalmente aplicables.
 
-#### Capítulo II · SENTENCIA O PROCEDIMIENTO PENAL ANTERIOR
+#### CAPITULO II · SENTENCIA O PROCEDIMIENTO PENAL ANTERIOR
 
 ###### Artículo 85.
 
 Nadie puede ser juzgado dos veces por el mismo delito, ya sea que en el juicio se le absuelva o se le condene. Cuando se hubiese dictado sentencia en un proceso y aparezca que exista otro en relación con la misma persona o por los mismos hechos considerados en aquél, concluirá el segundo proceso mediante resolución que dictará de oficio la autoridad que esté conociendo. Si existen dos sentencias sobre los mismos hechos, se extinguirán los efectos de la dictada en segundo término.
 
-#### Capítulo III · Capítulo III
+#### CAPITULO III · LEY MÁS FAVORABLE
 
 ###### Artículo 86.
 
 Cuando por virtud de una nueva ley se suprima un tipo penal, se extinguirá la potestad punitiva correspondiente y se pondrá en absoluta e inmediata libertad al inculpado o sentenciado y cesarán todos los efectos del procedimiento penal o de la condena misma. El Ministerio Público, el juez o en su caso el órgano ejecutor, aplicará de oficio la nueva ley más favorable.
 
-#### Capítulo IV · EXTINCION DE LAS MEDIDAS DE TRATAMIENTO DE INIMPUTABLES
+#### CAPITULO IV · EXTINCION DE LAS MEDIDAS DE TRATAMIENTO DE INIMPUTABLES
 
 ###### Artículo 87.
 
 La ejecución de la medida de tratamiento se considerará extinguida si se acredita que las condiciones personales del sujeto no corresponden a las que hubieran dado origen a su imposición.
 
-#### Capítulo V · MUERTE DEL INCULPADO
+#### CAPITULO V · MUERTE DEL INCULPADO
 
 ###### Artículo 88.
 
 La muerte del inculpado extingue la pretensión punitiva, incluso la pena impuesta, con excepción del decomiso de los instrumentos y efectos del delito.
 
-#### Capítulo VI · AMNISTIA
+#### CAPITULO VI · AMNISTIA
 
 ###### Artículo 89.
 
 La amnistía extingue la pretensión punitiva y todas las consecuencias jurídicas del delito, como si éste no se hubiere cometido, sin perjuicio de la reparación del daño.
 
-#### Capítulo VII · INDULTO
+#### CAPITULO VII · INDULTO
 
 ###### Artículo 90.
 
@@ -1346,57 +1135,41 @@ El indulto por gracia de la pena impuesta en la sentencia irrevocable, la exting
 
 El indultado no podrá habitar en el mismo lugar que el ofendido, su cónyuge, ascendientes o descendientes por el tiempo que, a no mediar indulto, debería durar la condena, quedando en caso contrario, sin efecto el indulto concedido.
 
-*ADICIONADO, G.G. 14 DE MARZO DE 2016*
-
 En delitos de violencia de género no procederá el indulto.
 
-#### Capítulo VIII · PERDON DEL OFENDIDO
+#### CAPITULO VIII · PERDON DEL OFENDIDO
 
 ###### Artículo 91.
 
-*REFORMADO, G.G. 1 DE ABRIL DE 2004*
-
 El perdón del ofendido extingue la pretensión punitiva y la pena en su caso, respecto de los delitos que se persiguen por querella necesaria. Otorgado el perdón y no habiendo oposición a él, no podrá revocarse.
 
-*REFORMADO, G.G. 14 DE MARZO DE 2016*
-
 Tratándose de delitos cometidos con violencia de género no se admitirá el perdón.
-
-*REFORMADO, G.G. 30 DE SEPTIEMBRE DE 2025*
 
 El perdón puede ser otorgado por la persona ofendida o por su representante legal. Si la persona ofendida cuenta con la designación de apoyos extraordinarios el órgano jurisdiccional o el Ministerio Público, deberán a su prudente arbitrio, determinar si conceden o no eficacia al otorgado por la persona designada como apoyo extraordinario y en caso de no aceptarlo, seguir el procedimiento. Cuando la persona ofendida sea menor de edad, el órgano jurisdiccional o el Ministerio Público, deberán valorar si conceden o no eficacia al perdón tomando en cuenta la opinión de la Procuraduría de Protección de Niñas, Niños y Adolescentes, y en caso de no aceptarse se continuará con el procedimiento.
 
 El perdón concedido a uno de los inculpados se extenderá a todos los demás. Igualmente se extenderá al encubridor.
 
-*REFORMADO, G.G. 28 DE NOVIEMBRE DE 2014*
-
-El perdón podrá ser otorgado en cualquiera de las etapas del procedimiento penal. Si la sentencia ha causado ejecutoria, la víctima u ofendido podrán otorgarlo ante el tribunal de alzada.
-
-*ADICIONADO, G.G. 2 DE SEPTIEMBRE DE 2011*
+El perdón podrá ser otorgado en cualquiera de las etapas del procedimiento penal. Si la sentencia ha causado ejecutoria, la victima u ofendido podrán otorgarlo ante el tribunal de alzada.
 
 Si se trata de delito que amerite prisión preventiva oficiosa o si el inculpado se sustrae a la acción de la justicia, el delito prescribirá en un término igual a la pena máxima del ilícito de que se trate.
 
-#### Capítulo IX · REVISION EXTRAORDINARIA
+#### CAPITULO IX · REVISION EXTRAORDINARIA
 
 ###### Artículo 92.
 
 La sentencia dictada en recurso de revisión extraordinaria, sólo en el caso de que declare la inocencia del inculpado, extingue las penas impuestas si el reo está cumpliéndolas. Si las ha cumplido, viva o no, da derecho a él o a sus herederos, en sus respectivos casos, a obtener la declaratoria de su inocencia.
 
-#### Capítulo X · REHABILITACION
+#### CAPITULO X · REHABILITACION
 
 ###### Artículo 93.
 
-*REFORMADO, G.G. 1 DE SEPTIEMBRE DE 2000*
+La rehabilitación tiene por objeto reintegrar al sentenciado en el ejercicio de los derechos políticos, civiles o de familia que hubiere perdido o estuvieron en suspenso.
 
-La rehabilitación tiene por objeto reintegrar al sentenciado en el ejercicio de los derechos políticos, civiles o de familia que hubiere perdido o estuvieren en suspenso.
-
-#### Capítulo XI · REGLAS GENERALES DE LA PRESCRIPCION
+#### CAPITULO XI · REGLAS GENERALES DE LA PRESCRIPCION
 
 ###### Artículo 94.
 
 La prescripción extingue la pretensión punitiva y las penas.
-
-*REFORMADO, G.G. 28 DE ABRIL DE 2026*
 
 Serán imprescriptibles los delitos que establezcan como pena máxima setenta años y aquellos que sean en perjuicio de niñas, niños, adolescentes y mujeres víctimas de violencia de género.
 
@@ -1406,31 +1179,21 @@ La prescripción es personal y para ella bastará el simple transcurso del tiemp
 
 La prescripción producirá su efecto, aunque no la alegue en su defensa el inculpado. El Ministerio Público y el órgano jurisdiccional la harán valer de oficio, sea cual fuere el estado del proceso.
 
-#### Capítulo XII · PRESCRIPCION DE LA PRETENSION PUNITIVA
+#### CAPITULO XII · PRESCRIPCION DE LA PRETENSION PUNITIVA
 
 ###### Artículo 96.
 
 El término para la prescripción de la pretensión punitiva será continuo y se contará a partir del día en que se cometió el delito, si fuere instantáneo; desde que cesó, si fuere permanente; desde el día en que se hubiere realizado el último acto de ejecución, si fuere continuado o en caso de tentativa.
 
-*ADICIONADO, G.G. 24 DE ABRIL DE 2012*
-
 En los casos de delitos cometidos en contra de menores de edad, el plazo para la prescripción comenzará a contar a partir de que la víctima sea mayor de edad.
 
 ###### Artículo 97.
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 1 DE DICIEMBRE DE 2010*
-
 La pretensión punitiva del delito que se persigue de oficio, prescribirá en un lapso igual al término medio aritmético de la pena privativa de la libertad que le corresponde, pero en ningún caso será menor de tres años, siempre que no se haya ejercitado acción penal pues en caso contrario se atenderá al delito señalado en el auto de vinculación a proceso.
-
-*REFORMADO, G.G. 1 DE DICIEMBRE DE 2010*
 
 Si la pena asignada al delito no fue la de prisión, la pretensión punitiva prescribirá en un año.
 
-*REFORMADO, G.G. 1 DE SEPTIEMBRE DE 2000*
-
 Si se trata de delito grave o si el inculpado se sustrae de la justicia, el delito prescribirá en un término igual a la pena máxima del ilícito de que se trate.
-
-*ADICIONADO, G.G. 1 DE DICIEMBRE DE 2010*
 
 El delito que se persigue de querella o el acto equivalente, prescribirá en un año, contado a partir de que quien pueda formularla tenga conocimiento del delito. En ningún caso podrá exceder de tres años contados a partir de su consumación.
 
@@ -1444,21 +1207,15 @@ Cuando para deducir una acción penal sea necesaria la terminación de un juicio
 
 ###### Artículo 100.
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 2 DE SEPTIEMBRE DE 2011*
-
 La prescripción de la acción penal se interrumpirá por las actuaciones del Ministerio Público que se practiquen en la investigación del delito.
 
 Si se dejare de actuar, la prescripción comenzará a contarse de nuevo desde el día siguiente a la última actuación.
 
-*ADICIONADO, G.G. 2 DE SEPTIEMBRE DE 2011*
-
 Durante la suspensión condicional del proceso a prueba, se interrumpe la prescripción de la acción penal.
-
-*ADICIONADO, G.G. 2 DE SEPTIEMBRE DE 2011*
 
 El plazo fijado para el cumplimiento de las obligaciones pactadas en un acuerdo reparatorio, interrumpe la prescripción de la acción penal.
 
-#### Capítulo XIII · PRESCRIPCION DE LAS PENAS
+#### CAPITULO XIII · PRESCRIPCION DE LAS PENAS
 
 ###### Artículo 101.
 
@@ -1484,47 +1241,41 @@ La reparación del daño prescribe en diez años contados a partir de la fecha e
 
 La prescripción de las penas de multa y reparación del daño a favor de la procuración y administración de justicia se interrumpirá, en el caso del artículo 36 por el inicio del procedimiento fiscal respectivo y, en cualquier otro por la presentación de la demanda para hacerla efectiva.
 
-#### Capítulo XIV · CRITERIO DE OPORTUNIDAD
+#### CAPÍTULO XIV · CRITERIO DE OPORTUNIDAD
 
-###### Artículo 106 Bis.
-
-*ADICIONADO, G.G. 2 DE SEPTIEMBRE DE 2011*
+###### Artículo 106 bis.
 
 La aplicación de un criterio de oportunidad, extingue la acción penal, con respecto del autor o partícipe en cuyo beneficio se dispuso.
 
 Si la decisión se funda en la insignificancia del hecho, sus efectos se entenderán a todos los que reúnan las mismas condiciones.
 
-*ADICIONADO, G.G. 14 DE MARZO DE 2016*
-
 Tratándose de delitos cometidos con violencia de género no aplicarán los criterios de oportunidad.
 
-#### Capítulo XV · ACUERDO REPARATORIO
+#### CAPÍTULO XV · ACUERDO REPARATORIO
 
-###### Artículo 106 Ter.
-
-*ADICIONADO, G.G. 2 DE SEPTIEMBRE DE 2011*
+###### Artículo 106 ter.
 
 El cumplimiento de lo acordado a través de un mecanismo alternativo de solución de controversias, extingue la acción penal.
 
-#### Capítulo XVI · SUSPENSIÓN CONDICIONAL DEL PROCESO A PRUEBA
+#### CAPÍTULO XVI · SUSPENSIÓN CONDICIONAL DEL PROCESO A PRUEBA
 
-###### Artículo 106 Quater.
-
-*ADICIONADO, G.G. 2 DE SEPTIEMBRE DE 2011*
+###### Artículo 106 quater.
 
 La suspensión condicional del proceso a prueba no revocada, extingue la acción penal.
 
-#### Capítulo XVII · NO EJERCICIO DE LA ACCIÓN PENAL
+#### CAPÍTULO XVII · NO EJERCICIO DE LA ACCIÓN PENAL Derogado
 
 ###### Artículo 106 quintus.
 
-(DEROGADO, G.G. 3 DE FEBRERO DE 2017)
+Derogado
 
-## Libro SEGUNDO · Libro SEGUNDO
+## LIBRO SEGUNDO
 
-### Título PRIMERO · DELITOS CONTRA EL ESTADO SUBTITULO PRIMERO DELITOS CONTRA LA SEGURIDAD DEL ESTADO
+### TITULO PRIMERO · DELITOS CONTRA EL ESTADO
 
-#### Capítulo I · REBELION
+SUBTITULO PRIMERO DELITOS CONTRA LA SEGURIDAD DEL ESTADO
+
+#### CAPITULO I · REBELION
 
 ###### Artículo 107.
 
@@ -1574,7 +1325,7 @@ Los rebeldes no serán responsables de las muertes ni lesiones inferidas en el a
 
 No se impondrá pena a los que depongan las armas antes de ser tomados prisioneros si no hubiesen cometido algún otro delito además del de rebelión.
 
-#### Capítulo II · SEDICION
+#### CAPITULO II · SEDICION
 
 ###### Artículo 113.
 
@@ -1582,7 +1333,7 @@ Cometen el delito de sedición los que, reunidos tumultuariamente, sin uso de ar
 
 A los autores intelectuales, a quienes dirijan, organicen, inciten, compelan o patrocinen económicamente a otros, para cometer el delito de sedición, se les impondrán de dos a doce años de prisión y de cincuenta a trescientos días multa.
 
-#### Capítulo III · MOTIN
+#### CAPITULO III · MOTIN
 
 ###### Artículo 114.
 
@@ -1590,7 +1341,7 @@ Cometen el delito de motín quienes para hacer uso de un derecho o pretextando s
 
 A los autores intelectuales, a quienes dirijan, organicen, inciten, compelan o patrocinen económicamente a otros, para cometer el delito de motín, se les impondrán de uno a tres años de prisión y de cincuenta a doscientos días multa.
 
-#### Capítulo IV · DISPOSICIONES GENERALES
+#### CAPITULO IV · DISPOSICIONES GENERALES
 
 ###### Artículo 115.
 
@@ -1600,33 +1351,25 @@ Para todos los efectos legales se considerarán como delitos contra el Estado lo
 
 Además de las penas señaladas en los delitos de rebelión, sedición o motín, se impondrá a los inculpados la suspensión o la privación de sus derechos políticos.
 
-#### Capítulo V · USO INDEBIDO DE LOS SISTEMAS DE EMERGENCIA
+#### CAPÍTULO V · USO INDEBIDO DE LOS SISTEMAS DE EMERGENCIA
 
 ###### Artículo 116 Bis.
 
-*ADICIONADO, G.G. 10 DE DICIEMBRE DE 2013*
-
 Comete el delito de uso indebido de los sistemas de emergencia el que dolosamente por cualquier medio reporte hechos falsos a instituciones públicas o privadas que presten servicios de emergencia, protección civil, bomberos o seguridad pública, que haga necesaria la movilización y presencia de elementos de dichas instituciones.
 
-Al responsable de esta conducta se le se (sic) impondrá de tres meses a un año de prisión y de diez a cincuenta días multa.
+Al responsable de esta conducta se le se impondrá de tres meses a un año de prisión y de diez a cincuenta días multa.
 
 En caso de reincidencia se impondrá de dos a tres años de prisión y de doscientos a quinientos días multa.
 
-SUBTITULO SEGUNDO
+SUBTITULO SEGUNDO DELITOS CONTRA LA ADMINISTRACION PÚBLICA
 
-DELITOS CONTRA LA ADMINISTRACION PUBLICA
-
-#### Capítulo I · DESOBEDIENCIA
+#### CAPITULO I · DESOBEDIENCIA
 
 ###### Artículo 117.
-
-*REFORMADO, G.G. 18 DE MARZO DE 2011*
 
 Comete el delito de desobediencia el que sin causa legítima rehusare prestar un servicio de interés público a que la ley lo obligue.
 
 También comete este delito, quien desobedezca una medida cautelar, providencia precautoria o medida de protección dictada por el Ministerio Público o por una autoridad judicial o cualquier mandato legítimo de una autoridad competente.
-
-*ADICIONADO, G.G. 21 DE DICIEMBRE DE 2015*
 
 También incurre en este delito, quien sujeto a la libertad condicionada al sistema de localización y rastreo intente abandonar el perímetro permitido o lo abandone. De igual forma, el servidor público que propicie o auxilie el abandono del sentenciado del perímetro permitido o que le ayude en su intento de abandonarlo. En esta última hipótesis, la pena se incrementará hasta en un tercio, con independencia de las sanciones administrativas que correspondan al servidor público.
 
@@ -1636,29 +1379,25 @@ Al responsable de este delito, se le impondrán de uno a cinco años de prisión
 
 También comete este delito el que debiendo ser examinado por la autoridad, sin que le aprovechen las excepciones constitucionales ni las establecidas por este código o el de procedimientos penales, se niegue a otorgar la protesta de ley o a declarar y se le impondrán de treinta a cien días multa. En caso de reincidencia se le impondrá prisión de seis meses a un año y de cuarenta a doscientos días multa.
 
-*ADICIONADO, G.G. 16 DE DICIEMBRE DE 2014*
-
 Cuando el conductor de cualquier vehículo de transporte público de pasajeros que, al ser requerido por la autoridad competente, no comparezca o se niegue a acudir a formular su denuncia ante el Ministerio Público por la comisión de una conducta presuntamente constitutiva de delito en su agravio o de los usuarios durante la prestación del servicio correspondiente, se impondrá una pena de seis meses a tres años de prisión y suspensión del derecho para conducir vehículo automotor por un término igual al de la pena impuesta, sin perjuicio de las penas que le correspondan por cualquier otra conducta.
 
 ###### Artículo 119.
 
-*REFORMADO, G.G. 31 DE JULIO DE 2015*
-
 Cuando la ley autorice el empleo de medios de apremio para hacer efectivas las determinaciones de la autoridad, el delito se comete cuando se haya agotado el medio idóneo impuesto, previo apercibimiento por parte de la autoridad.
 
-#### Capítulo II · RESISTENCIA
+#### CAPITULO II · RESISTENCIA
 
 ###### Artículo 120.
 
 Comete el delito de resistencia el que empleando la fuerza, el amago o la amenaza, se oponga a que la autoridad o sus agentes ejerzan alguna de sus funciones o se niegue al cumplimiento de un mandato dictado en forma legal, y se le impondrán de uno a dos años de prisión y de treinta a cien días multa.
 
-#### Capítulo III · COACCION
+#### CAPITULO III · COACCION
 
 ###### Artículo 121.
 
 Comete este delito quien coaccione a la autoridad por medio de la violencia física o moral, para obligarla a que ejecute un acto oficial, sin los requisitos legales, u otro que no esté en sus atribuciones, y se le impondrán de seis meses a un año de prisión y de treinta a cien días multa.
 
-#### Capítulo IV · OPOSICION A LA EJECUCION DE OBRAS O TRABAJOS PUBLICOS
+#### CAPITULO IV · OPOSICION A LA EJECUCION DE OBRAS O TRABAJOS PUBLICOS
 
 ###### Artículo 122.
 
@@ -1668,25 +1407,17 @@ Comete este delito el que impida en forma material la ejecución de una obra, tr
 
 Cuando el delito se cometa por varias personas de común acuerdo, si no hubiere violencia a las personas, la pena será de seis meses a dos años de prisión y de treinta a ciento cincuenta días multa. Habiéndola, podrá extenderse la pena de uno a cuatro años de prisión y de cincuenta a doscientos días multa. Se impondrán de dos a seis años de prisión y de cincuenta a quinientos días multa, a los autores intelectuales, a quienes dirijan, organicen, inicien, compelan o patrocinen económicamente a otros, para cometer el delito de oposición a la ejecución de obras o trabajos públicos.
 
-#### Capítulo V · QUEBRANTAMIENTO DE SELLOS
+#### CAPITULO V · QUEBRANTAMIENTO DE SELLOS
 
 ###### Artículo 124.
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 8 DE MAYO DE 2015*
-
 Comete este delito el que quebrante los sellos puestos por orden de la autoridad competente o quebrante la restricción impuesta por la autoridad aun sin afectar los sellos y se le impondrán de uno a siete años de prisión y de cien a quinientos días multa.
 
-*ADICIONADO, G.G. 18 DE DICIEMBRE DE 2014*
-
 Cuando el quebrantamiento se haga en sellos colocados en unidades económicas con venta de bebidas alcohólicas, las penas se aumentarán hasta en una mitad.
-
-*ADICIONADO, G.G. 8 DE MAYO DE 2015*
 
 Se equipara al delito de quebrantamiento de sellos y se sancionará con una pena de cuatro a ocho años de prisión y de quinientos a mil días multa al titular, propietario o responsable en unidades económicas con venta de bebidas alcohólicas y en las unidades económicas dedicadas al aprovechamiento de vehículos usados, en estado de clausura o suspensión de actividades, que use, realice, promueva o tolere actos de comercio, o prestación de un servicio en el inmueble, aun cuando los sellos permanezcan incólumes.
 
 ###### Artículo 124 Bis.
-
-*ADICIONADO, G.G. 8 DE MAYO DE 2015*
 
 Incurre en igual delito y se le impondrá de tres a ocho años y seis meses de prisión y de quinientos a mil días multa, al que obligado por una resolución de autoridad competente a mantener el estado de clausura o de suspensión de actividades, no la acate.
 
@@ -1694,123 +1425,121 @@ Incurre en igual delito y se le impondrá de tres a ocho años y seis meses de p
 
 Incurren en igual delito las partes en un juicio civil, cuando de común acuerdo alteren, destruyan o quiten, los sellos puestos por la autoridad y se les impondrán de treinta a doscientos días multa.
 
-#### Capítulo VI · ULTRAJES
+#### CAPÍTULO VI · ULTRAJES (Derogado)
 
 ###### Artículo 126.
 
-(DEROGADO, G.G. 14 DE FEBRERO DE 2025)
+Derogado.
 
 ###### Artículo 127.
 
-(DEROGADO, G.G. 14 DE FEBRERO DE 2025)
+Derogado.
 
-#### Capítulo VII · COHECHO
+#### CAPÍTULO VII · COHECHO (Derogado)
 
 ###### Artículo 128.
 
-(DEROGADO, G.G. 30 DE MAYO DE 2017)
+Derogado.
 
 ###### Artículo 129.
 
-(DEROGADO, G.G. 30 DE MAYO DE 2017)
+Derogado.
 
 ###### Artículo 130.
 
-(DEROGADO, G.G. 30 DE MAYO DE 2017)
+Derogado.
 
 ###### Artículo 131.
 
-(DEROGADO, G.G. 30 DE MAYO DE 2017)
+Derogado.
 
-#### Capítulo VIII · INCUMPLIMIENTO, EJERCICIO INDEBIDO Y ABANDONO DE FUNCIONES PUBLICAS
+#### CAPÍTULO VIII · INCUMPLIMIENTO, EJERCICIO INDEBIDO Y ABANDONO DE FUNCIONES PÚBLICAS (Derogado)
 
 ###### Artículo 132.
 
-(DEROGADO, G.G. 30 DE MAYO DE 2017)
+Derogado.
 
 ###### Artículo 133.
 
-(DEROGADO, G.G. 30 DE MAYO DE 2017)
+Derogado.
 
 ###### Artículo 134.
 
-(DEROGADO, G.G. 30 DE MAYO DE 2017)
+Derogado.
 
-#### Capítulo IX · COALICION
+#### CAPÍTULO IX · COALICIÓN (Derogado)
 
 ###### Artículo 135.
 
-(DEROGADO, G.G. 30 DE MAYO DE 2017)
+Derogado.
 
-#### Capítulo X · ABUSO DE AUTORIDAD
+#### CAPÍTULO X · ABUSO DE AUTORIDAD (Derogado)
 
 ###### Artículo 136.
 
-(DEROGADO, G.G. 30 DE MAYO DE 2017)
+Derogado.
 
 ###### Artículo 136 Bis.
 
-(DEROGADO, G.G. 30 DE MAYO DE 2017)
+Derogado.
 
 ###### Artículo 136 Ter.
 
-(DEROGADO, G.G. 30 DE MAYO DE 2017)
+Derogado.
 
 ###### Artículo 137.
 
-(DEROGADO, G.G. 30 DE MAYO DE 2017)
+Derogado.
 
-###### Artículo 137 Bis.
+###### Artículo 137 bis.
 
-(DEROGADO, G.G. 30 DE MAYO DE 2017)
+Derogado.
 
-#### Capítulo XI · TRAFICO DE INFLUENCIA
+#### CAPÍTULO XI · TRÁFICO DE INFLUENCIA (Derogado)
 
 ###### Artículo 138.
 
-(DEROGADO, G.G. 30 DE MAYO DE 2017)
+Derogado.
 
-#### Capítulo XII · CONCUSION
+#### CAPÍTULO XII · CONCUSIÓN (Derogado)
 
 ###### Artículo 139.
 
-(DEROGADO, G.G. 30 DE MAYO DE 2017)
+Derogado.
 
-#### Capítulo XIII · PECULADO
+#### CAPÍTULO XIII · PECULADO (Derogado)
 
 ###### Artículo 140.
 
-(DEROGADO, G.G. 30 DE MAYO DE 2017)
+Derogado.
 
-#### Capítulo XIV · ENRIQUECIMIENTO ILICITO
+#### CAPÍTULO XIV · ENRIQUECIMIENTO ILÍCITO (Derogado)
 
 ###### Artículo 141.
 
-(DEROGADO, G.G. 30 DE MAYO DE 2017)
+Derogado.
 
 ###### Artículo 142.
 
-(DEROGADO, G.G. 30 DE MAYO DE 2017)
+Derogado.
 
 ###### Artículo 143.
 
-(DEROGADO, G.G. 30 DE MAYO DE 2017)
+Derogado.
 
-#### Capítulo XV · DISPOSICIONES COMUNES
+#### CAPÍTULO XV · DISPOSICIONES COMUNES (Derogado)
 
 ###### Artículo 144.
 
-(DEROGADO, G.G. 30 DE MAYO DE 2017)
+Derogado.
 
 ###### Artículo 145.
 
-(DEROGADO, G.G. 30 DE MAYO DE 2017)
+Derogado.
 
-#### Capítulo XV BIS · DE LOS DELITOS CONTRA EL SERVICIO PUBLICO Y DISTRIBUCION DEL AGUA
+#### CAPÍTULO XV BIS · DE LOS DELITOS CONTRA EL SERVICIO PÚBLICO Y DISTRIBUCIÓN DEL AGUA
 
 ###### Artículo 145 Bis.
-
-*ADICIONADO, G.G. 12 DE NOVIEMBRE DE 2013*
 
 A quien teniendo la obligación legal, no supervise o ejecute el proceso de desinfección del agua potable que se encuentre bajo su responsabilidad, se le impondrán de dos a seis años de prisión y de cincuenta a doscientos días multa.
 
@@ -1818,33 +1547,23 @@ Si el responsable es servidor público, además de las penas señaladas en el p�
 
 ###### Artículo 145 Ter.
 
-*REFORMADO, G.G. 10 DE JUNIO DE 2022*
-
 A quien distribuya o suministre agua potable a través de pipa u otro medio de almacenamiento, sin contar con el permiso de distribución o la evaluación correspondiente, expedidos por la autoridad competente, con la finalidad de obtener un beneficio económico, se le impondrán de dos a seis años de prisión y de cincuenta a doscientas unidades de medida y actualización.
 
 ###### Artículo 145 Quáter.
-
-*REFORMADO, G.G. 10 DE JUNIO DE 2022*
 
 A quien distribuya agua potable a través de pipa, y la extraiga u obtenga de una fuente de abastecimiento diversa a la autorizada, se le impondrá de uno a tres años de prisión y de veinticinco a cien unidades de medida y actualización.
 
 ###### Artículo 145 Quinquies.
 
-*REFORMADO, G.G. 10 DE JUNIO DE 2022*
-
-Al que sin causa justificada altere, impida o restrinja de cualquier forma el flujo de agua destinado al suministro de los usuarios de dicho servicio, se (sic) impondrá de dos a seis años de prisión y de cincuenta a doscientas unidades de medida y actualización.
+Al que sin causa justificada altere, impida o restrinja de cualquier forma el flujo de agua destinado al suministro de los usuarios de dicho servicio, se impondrá de dos a seis años de prisión y de cincuenta a doscientas unidades de medida y actualización.
 
 ###### Artículo 145 Sexies.
 
-*ADICIONADO, G.G. 10 DE JUNIO DE 2022*
-
 Al que, sin autorización, concesión, licencia o permiso expedido por la autoridad competente, sustraiga o se apropie del agua potable de la infraestructura hidráulica, independientemente del uso que se le destine, se le impondrá de dos a seis años de prisión y de cien a quinientas unidades de medida y actualización.
 
-Si la persona es servidora pública (sic), que disponga, supervise, controle, maneje, o por su encargo o comisión, puedan abastecer o facilitar la sustracción de agua potable de la infraestructura hidráulica estatal, además de las penas señaladas en el párrafo anterior, se incrementará con una mitad adicional; lo anterior, sin perjuicio de las sanciones que procedan por la responsabilidad administrativa en la que incurran.
+Si la persona es servidora pública, que disponga, supervise, controle, maneje, o por su encargo o comisión, puedan abastecer o facilitar la sustracción de agua potable de la infraestructura hidráulica estatal, además de las penas señaladas en el párrafo anterior, se incrementará con una mitad adicional; lo anterior, sin perjuicio de las sanciones que procedan por la responsabilidad administrativa en la que incurran.
 
 ###### Artículo 145 Septies.
-
-*ADICIONADO, G.G. 10 DE JUNIO DE 2022*
 
 Se equiparán al delito de sustracción o apropiación de agua potable las siguientes conductas:
 
@@ -1864,11 +1583,9 @@ c) Cuando la cantidad sea mayor a cinco mil litros, se le impondrá de cuatro a 
 
 ###### Artículo 145 Octies.
 
-*ADICIONADO, G.G. 10 DE JUNIO DE 2022*
-
 Al propietario, arrendatario, poseedor, detentador o a quien se ostente como tal de algún predio donde exista una toma que sustraiga o se apropie del agua potable de la infraestructura hidráulica, se le impondrá de dos a cuatro años de prisión y de ciento cincuenta a trescientas unidades de medida y actualización.
 
-#### Capítulo XVI · DE LOS DELITOS COMETIDOS POR SERVIDORES PUBLICOS EN AGRAVIO DE LA HACIENDA PUBLICA ESTATAL O MUNICIPAL Y DE ORGANISMOS DEL SECTOR AUXILIAR
+#### CAPITULO XVI · DE LOS DELITOS COMETIDOS POR SERVIDORES PUBLICOS EN AGRAVIO DE LA HACIENDA PÚBLICA ESTATAL O MUNICIPAL Y DE ORGANISMOS DEL SECTOR AUXILIAR
 
 ###### Artículo 146.
 
@@ -1894,7 +1611,7 @@ Se sancionará con la pena que para los delitos de fraude establece este código
 
 Se equipara este delito a aquellas personas jurídicas colectivas o físicas que realicen funciones de auditoría al sector público.
 
-#### Capítulo XVII · OCUPACION ILEGAL DE EDIFICIOS E INMUEBLES DESTINADOS A UN SERVICIO PUBLICO
+#### CAPITULO XVII · OCUPACION ILEGAL DE EDIFICIOS E INMUEBLES DESTINADOS A UN SERVICIO PUBLICO
 
 ###### Artículo 147.
 
@@ -1902,11 +1619,9 @@ A quienes ocupen o impidan el acceso, transitoriamente, a edificios o inmuebles 
 
 A los autores intelectuales, a quienes dirijan la comisión de este delito y a quienes la instiguen, se les impondrán de uno a cinco años de prisión y de treinta a ciento cincuenta días multa.
 
-#### Capítulo XVIII · PRESTACION ILICITA DEL SERVICIO PUBLICO DE TRANSPORTE DE PASAJEROS
+#### CAPITULO XVIII · PRESTACION ILICITA DEL SERVICIO PUBLICO DE TRANSPORTE DE PASAJEROS
 
 ###### Artículo 148.
-
-*REFORMADO PRIMER PÁRRAFO, G.G. 25 DE JUNIO DE 2014*
 
 A quien preste el servicio público de transporte de pasajeros sin concesión, permiso o autorización correspondiente se le impondrá de uno a cinco años de prisión y de treinta a ciento cincuenta días multa, y suspensión por un año del derecho de manejar.
 
@@ -1916,17 +1631,15 @@ Las sanciones previstas en este artículo se impondrán sin perjuicio de las med
 
 Este delito se perseguirá por querella de la dependencia u órgano estatal del ramo.
 
-#### Capítulo XIX · VENTA ILICITA DE BEBIDAS ALCOHOLICAS
+#### CAPÍTULO XIX · VENTA ILÍCITA DE BEBIDAS ALCOHÓLICAS
 
 ###### Artículo 148 Bis.
 
-(DEROGADO, G.G. 8 DE SEPTIEMBRE DE 2017)
+Derogado.
 
-#### Capítulo XX · IMPARTICION ILICITA DE EDUCACION
+#### CAPÍTULO XX · IMPARTICIÓN ILÍCITA DE EDUCACIÓN
 
 ###### Artículo 148 Ter.
-
-*ADICIONADO, G.G. 17 DE JULIO DE 2013*
 
 Al que preste servicios educativos que conforme a la ley requieren autorización o reconocimiento de validez oficial de estudios y no los haya obtenido, se le impondrá de cinco a diez años de prisión y una multa de mil a mil quinientos días. En caso de reincidencia la pena se incrementará de una a dos terceras partes. La situación de trámite de la incorporación no libera de la responsabilidad.
 
@@ -1936,19 +1649,15 @@ Las sanciones previstas en este artículo se impondrán sin perjuicio de las med
 
 Este delito se perseguirá de oficio.
 
-#### Capítulo XXI · AUTORIZACIÓN DE BAILE CON CONTENIDO SEXUAL EN UNIDADES ECONÓMICAS
+#### CAPÍTULO XXI · AUTORIZACIÓN DE BAILE CON CONTENIDO SEXUAL EN UNIDADES ECONÓMICAS
 
 ###### Artículo 148 Quáter.
 
-*REFORMADO, G.G. 20 DE DICIEMBRE DE 2016*
-
 A la autoridad, al propietario, al titular, al responsable o al encargado de una unidad económica que autorice o permita el baile de hombres y/o mujeres desnudos y/o semidesnudos con mensaje explícito de carácter erótico y/o sexual para el público asistente, se le impondrá de cinco a diez años de prisión y de mil a mil quinientos días multa.
 
-SUBTITULO TERCERO
+SUBTITULO TERCERO DELITOS CONTRA LA ADMINISTRACION DE JUSTICIA
 
-DELITOS CONTRA LA ADMINISTRACION DE JUSTICIA
-
-#### Capítulo I · ENCUBRIMIENTO
+#### CAPITULO I · ENCUBRIMIENTO
 
 ###### Artículo 149.
 
@@ -1962,11 +1671,7 @@ III. Sin haber participado en el hecho delictuoso altere, destruya o sustraiga l
 
 A los responsables de este delito se les impondrán de uno a tres años de prisión y de treinta a ciento cincuenta días multa.
 
-*REFORMADO, G.G. 14 DE MARZO DE 2016*
-
 Cuando las conductas establecidas en este artículo se refieran a procedimientos penales por los delitos previstos en los artículos 241, 268 Bis, 274 y 281 de este Código, se impondrá por el encubrimiento de cuatro a ocho años de prisión y de cien a trescientos días multa.
-
-*ADICIONADO, G.G. 20 DE DICIEMBRE DE 2011*
 
 Si el delito fuera cometido por servidores públicos de las Instituciones de Seguridad Pública o de administración de justicia, la pena se aumentará hasta en una mitad más de la que le corresponda, y será destituido e inhabilitado por un plazo igual a la pena privativa de libertad impuesta.
 
@@ -1976,15 +1681,11 @@ Al médico cirujano, enfermero o cualquier otro profesional, técnico o auxiliar
 
 ###### Artículo 151.
 
-*REFORMADO, G.G. 2 DE SEPTIEMBRE DE 2011*
-
 Al servidor público a quien se le haya hecho ofrecimiento o promesa de dinero o de cualquier otra dádiva con el propósito de realizar cohecho, y que no lo haga del conocimiento del Ministerio Público, se le impondrán de uno a tres años de prisión y de treinta a ciento cincuenta días multa y destitución de su empleo, cargo o comisión.
 
 Si el delito fuera cometido por servidores públicos de la administración y procuración de justicia, así como de la policía pública o privada, se aumentará la pena hasta en una mitad más de la que le corresponda.
 
 ###### Artículo 152.
-
-*REFORMADO, G.G. 20 DE AGOSTO DE 2013*
 
 Comete el delito de encubrimiento por receptación, el que sin haber participado en la comisión de un hecho delictivo:
 
@@ -2006,15 +1707,11 @@ Lo anterior, sin perjuicio de que durante la investigación se acredite que la d
 
 Estarán exentos de las penas impuestas a los encubridores, los que lo sean de su cónyuge, concubino, ascendientes y descendientes consanguíneos o afines, parientes colaterales, por consanguinidad hasta el cuarto grado o por afinidad hasta el segundo, o que estén ligados con el responsable por respeto, gratitud o estrecha amistad, siempre que no lo hiciere por un interés ilegítimo ni empleare algún medio delictuoso. Esto no se aplicará en el caso del artículo anterior.
 
-*ADICIONADO, G.G. 31 DE OCTUBRE DE 2025*
-
 Las excusas absolutorias previstas en el párrafo anterior no serán aplicables cuando la persona imputada a quien se está encubriendo sea responsable del delito de feminicidio u homicidio.
 
-#### Capítulo II · ACUSACION O DENUNCIAS FALSAS
+#### CAPITULO II · ACUSACION O DENUNCIAS FALSAS
 
 ###### Artículo 154.
-
-*REFORMADO PRIMER PÁRRAFO, G.G. 28 DE NOVIEMBRE DE 2014*
 
 Al que impute falsamente a otro un hecho considerado como delito, si esta imputación se hiciera ante un servidor público, que por razón de su cargo, empleo o comisión deba proceder a la investigación del mismo, se impondrán de dos a seis años de prisión de cincuenta a quinientos días multa y hasta un mil días multa por concepto de reparación del daño.
 
@@ -2026,25 +1723,17 @@ La reparación del daño comprenderá una indemnización por concepto de daño m
 
 Se impondrá igual pena a la señalada en el artículo anterior al que para hacer que un inocente aparezca como culpable ponga sobre la persona o en cualquier lugar adecuado para ese propósito un bien que pueda dar indicios o presunciones de responsabilidad. A la pena señalada se le agregará la de publicación de sentencia.
 
-*REFORMADO, G.G. 2 DE SEPTIEMBRE DE 2011*
-
 Si se tratare de un servidor público de la administración o procuración de justicia se aumentarán las penas hasta con una mitad de la que le corresponde, destitución e inhabilitación de cuatro a doce años, para desempeñar empleo, cargo o comisión públicos.
 
-#### Capítulo III · FALSO TESTIMONIO
+#### CAPITULO III · FALSO TESTIMONIO
 
 ###### Artículo 156.
 
 Comete el delito de falso testimonio, el que:
 
-*REFORMADA, G.G. 28 DE NOVIEMBRE DE 2014*
-
 I. Entrevistado o interrogado por alguna autoridad pública o fedatario en ejercicio de sus funciones o con motivo de ellas faltare a la verdad;
 
-*REFORMADA, G.G. 28 DE NOVIEMBRE DE 2014*
-
 II. Al rendir su entrevista o declaración como testigo, faltare a la verdad en relación con el hecho, que se trata de investigar ya sea afirmando, negando u ocultando la existencia de alguna circunstancia que pueda servir de prueba sobre la verdad o falsedad del hecho principal o que aumente o disminuya la gravedad;
-
-*DEROGADO SEGUNDO PÁRRAFO, G.G. 6 DE SEPTIEMBRE DE 2011*
 
 III. Soborne a un testigo, a un perito o a un intérprete para que se produzca con falsedad en juicio; o los obligue o comprometa a ella en cualquier forma; y
 
@@ -2052,11 +1741,7 @@ IV. Siendo perito o intérprete, afirmare una falsedad, negare o callare la verd
 
 Al responsable de este delito se le impondrán de dos a seis años de prisión y de treinta a setecientos cincuenta días multa.
 
-*ADICIONADO, G.G. 6 DE SEPTIEMBRE DE 2011*
-
 Cuando la falsedad o el ocultamiento de la verdad a que se refiere la fracción I de este artículo, se hagan en procedimientos que versen sobre alimentos se le impondrán de tres a siete años de prisión y de cincuenta a mil días multa.
-
-*REFORMADO, G.G. 28 DE NOVIEMBRE DE 2014*
 
 En el caso de la fracción II, la pena será de tres a quince años de prisión y de cien a quinientos días multa, para el testigo que fuere examinado en un procedimiento penal, cuando al imputado se le haya impuesto una pena mayor de tres años de prisión y el testimonio falso haya servido de base para la condena.
 
@@ -2064,13 +1749,11 @@ En el caso de la fracción II, la pena será de tres a quince años de prisión 
 
 Al testigo, perito o intérprete que se retracte espontáneamente de sus falsas declaraciones rendidas ante cualquier autoridad antes de que se pronuncie sentencia ejecutoriada, se le impondrán de treinta a sesenta días multa. Pero si en la retractación faltare a la verdad, se le impondrá la pena que corresponda con arreglo a lo prevenido en el artículo anterior, considerándolo como reincidente.
 
-#### Capítulo IV · EVASION
+#### CAPITULO IV · EVASION
 
 ###### Artículo 158.
 
 Al que auxilie o favorezca la evasión de algún detenido, procesado o condenado, se le impondrán de uno a siete años de prisión y de treinta a doscientos cincuenta días multa. Si fuere el encargado de conducir o custodiar al evadido será además destituido de su empleo.
-
-*REFORMADO, G.G. 2 DE SEPTIEMBRE DE 2011*
 
 Si el detenido, procesado o sentenciado lo fuera por delito que amerite prisión preventiva oficiosa, se impondrá una pena de siete a quince años de prisión.
 
@@ -2079,8 +1762,6 @@ Si el detenido, procesado o sentenciado lo fuera por delito que amerite prisión
 No se aplicará pena alguna a los ascendientes, descendientes, cónyuge, concubino o hermanos del evadido, sus parientes por afinidad hasta el segundo grado, excepto en el caso de que hayan proporcionado la fuga por medio de violencia en las personas o fuerza en las cosas, o fueran los encargados de conducir o custodiar al prófugo.
 
 ###### Artículo 160.
-
-*REFORMADO, G.G. 2 DE SEPTIEMBRE DE 2011*
 
 Al que propicie al mismo tiempo y en un sólo acto la evasión de varias personas privadas de la libertad por la autoridad competente, se le impondrán de cuatro a doce años de prisión y de cincuenta a trescientos cincuenta días multa. Si el inculpado prestara sus servicios en el establecimiento o fuera custodio de los evadidos, quedará además destituido de su empleo y se le inhabilitará de ocho a veinte años.
 
@@ -2092,13 +1773,11 @@ Si la reaprehensión del evadido se lograre por gestiones del responsable de la 
 
 Al detenido, procesado o condenado que se evada, se le impondrá de uno a dos años de prisión y de cincuenta a trescientos días multa, independientemente de los delitos que cometa en su evasión.
 
-#### Capítulo V · QUEBRANTAMIENTO DE PENAS NO PRIVATIVAS DE LA LIBERTAD Y MEDIDAS DE SEGURIDAD
+#### CAPITULO V · QUEBRANTAMIENTO DE PENAS NO PRIVATIVAS DE LA LIBERTAD Y MEDIDAS DE SEGURIDAD
 
 ###### Artículo 163.
 
 Al sentenciado a confinamiento que salga del lugar que se haya fijado para su residencia antes de extinguirla, se le impondrá prisión por el tiempo que le falte para extinguir el confinamiento.
-
-*REFORMADO, G.G. 2 DE SEPTIEMBRE DE 2011*
 
 Al que favorezca el quebrantamiento de la pena o medida de seguridad, se impondrá de seis meses a un año de prisión. Si se trata de un servidor público que tenga a su cargo el cumplimiento de la pena o medida, la pena de prisión será de uno a tres años y privación definitiva del cargo o comisión e inhabilitación para ocupar otro de igual naturaleza durante un período de dos a seis años.
 
@@ -2108,47 +1787,35 @@ Se impondrán de tres a seis meses de prisión:
 
 I. Al inculpado sometido a la vigilancia de la autoridad que no ministre a ésta los informes que se le pidan sobre su conducta; y
 
-(F. DE E., G.G. 3 DE ABRIL DE 2000)
-
 II. A aquél a quién se hubiere prohibido ir a determinado lugar o residir en él, si violare la prohibición.
 
 ###### Artículo 165.
 
 Al reo suspendido o inhabilitado en su profesión u oficio o suspendido o inhabilitado para ejercer, que quebrante su condena, se le impondrán de treinta a doscientos cincuenta días multa. En caso de reincidencia, se impondrán de uno a seis años de prisión y se duplicará la multa.
 
-#### Capítulo V BIS · FRAUDE PROCESAL
+#### CAPÍTULO V BIS · FRAUDE PROCESAL
 
 ###### Artículo 165 bis.
 
-*ADICIONADO, G.G. 24 DE ENERO DE 2014*
-
 Comete el delito de fraude procesal quien simule actos jurídicos, un acto o escrito judicial, altere condiciones de trabajo, altere elementos de prueba o escritos oficiales y los presente o exhiba en los procedimientos jurisdiccionales, con el propósito de provocar o inducir una resolución judicial o administrativa de la que derive un beneficio o un perjuicio indebido para sí o para otro, con independencia de la obtención del resultado. Se le impondrán de uno a seis años de prisión, y de cincuenta a doscientos cincuenta días multa.
 
-De concretarse el perjuicio o los beneficios referidos en el párrafo anterior, las penas se incrementaran hasta en dos tercios
+De concretarse el perjuicio o los beneficios referidos en el párrafo anterior, las penas se incrementaran hasta en dos tercios.
 
 Cuando en la comisión de este delito participe un profesional del derecho, perito o litigante legalmente autorizado, además de las penas anteriores, se le suspenderá el derecho de ejercer la actividad indicada por un término igual al de la prisión impuesta.
 
-*REFORMADO, G.G. 20 DE DICIEMBRE DE 2016*
-
 Este delito se perseguirá por querella, salvo que la cuantía o monto del litigio exceda de cinco mil veces el valor diario de la Unidad de Medida y Actualización vigente, al momento de realizarse el hecho.
 
-#### Capítulo VI · DELITOS COMETIDOS POR SERVIDORES PÚBLICOS DE LA PROCURACIÓN Y ADMINISTRACIÓN DE JUSTICIA
+#### CAPÍTULO VI · DELITOS COMETIDOS POR SERVIDORES PÚBLICOS DE LA PROCURACIÓN Y ADMINISTRACIÓN DE JUSTICIA (Derogado)
 
 ###### Artículo 166.
 
-(DEROGADO, G.G. 30 DE MAYO DE 2017)
+Derogado.
 
-#### Capítulo VII · DELITOS CONTRA EL CORRECTO FUNCIONAMIENTO DE LAS INSTITUCIONES DE SEGURIDAD PUBLICA Y ORGANOS JURISDICCIONALES, Y DE LA SEGURIDAD DE LOS SERVIDORES PUBLICOS Y PARTICULARES
+#### CAPÍTULO VII · DELITOS CONTRA EL CORRECTO FUNCIONAMIENTO DE LAS INSTITUCIONES DE SEGURIDAD PÚBLICA Y ÓRGANOS JURISDICCIONALES, Y DE LA SEGURIDAD DE LOS SERVIDORES PÚBLICOS Y PARTICULARES
 
 ###### Artículo 166 Bis.
 
-*[N. DE E. DE CONFORMIDAD CON LO DISPUESTO EN EL TRANSITORIO QUINTO DEL DECRETO NÚMERO 178, PUBLICADO EN LA G.G. 20 DE OCTUBRE DE 2016, LAS REFERENCIAS AL SALARIO MÍNIMO COMO UNIDAD DE CUENTA, ÍNDICE, BASE, MEDIDA O REFERENCIA PARA DETERMINAR LA CUANTÍA DE LAS OBLIGACIONES Y SUPUESTOS PREVISTOS EN LOS REGLAMENTOS, ACUERDOS Y DEMÁS DISPOSICIONES JURÍDICAS SE ENTENDERÁN REFERIDAS A LA UNIDAD DE MEDIDA Y ACTUALIZACIÓN.]*
-
-*ADICIONADO, G.G. 6 DE ENERO DE 2012*
-
 Comete este delito quien:
-
-*REFORMADA, G.G. 16 DE OCTUBRE DE 2014*
 
 I. Aceche, vigile, espíe, rastree, proporcione información, o realice actos tendientes a obtener información sobre las actividades oficiales o personales, ubicación, operativos o, en general, relacionadas con sus funciones, que realicen o pretendan realizar los servidores públicos de las Instituciones de Seguridad Pública, los integrantes del ejército, marina armada o fuerza aérea nacional, cuando actúen en auxilio de las autoridades u Órganos Jurisdiccionales del Estado, con la finalidad de que, por sí o por tercera persona, se entorpezca o evite el cumplimiento de sus funciones o se ocasione un daño a dichas instituciones, órganos o servidores públicos;
 
@@ -2156,77 +1823,47 @@ II. Ingrese, altere o acceda a información de las instituciones de seguridad p�
 
 III. Aceche, vigile, espíe o proporcione información, sobre las actividades que realice o pretenda realizar cualquier persona con la finalidad de ocasionarle un daño; y
 
-*REFORMADA, G.G. 16 DE OCTUBRE DE 2014*
-
 IV. Para la realización de alguna de las conductas y fines descritos en la fracción I de este artículo, porte o posea teléfono celular, sistemas de telecomunicaciones o de radiocomunicación;
 
-*REFORMADA, G.G. 22 DE JUNIO DE 2023*
-
 V. Permita, tolere o facilite la introducción de teléfonos celulares, sistemas de comunicación electrónica o radiocomunicación, dinero, drogas o enervantes, armas, o cualquier objeto o substancia prohibida al interior de los Centros Penitenciarios del Estado de México, con excepción de los casos previstos en las disposiciones jurídicas aplicables;
-
-*REFORMADA, G.G. 22 DE JUNIO DE 2023*
 
 VI. Trafique o introduzca teléfonos celulares, sistemas de comunicación electrónica o de radiocomunicación, dinero, drogas o enervantes, armas o cualquier otro objeto o substancia prohibida al interior de los Centros Penitenciarios del Estado de México, con excepción de los casos previstos en las disposiciones jurídicas aplicables.
 
 Las conductas establecidas en este artículo se sancionarán con pena de 6 a 10 años de prisión y de cien a doscientos días multa, sin perjuicio de las penas que les correspondan por los delitos que cometan.
 
-*REFORMADO, G.G. 22 DE JUNIO DE 2023*
-
 No se actualizará el delito en el caso de los visitantes que ingresen y salgan de los Centros Penitenciarios del Estado de México portando dinero de su propiedad, hasta por un monto de 17 días de salario mínimo, el cual deberá ser declarado al ingreso.
-
-*ADICIONADO, G.G. 16 DE OCTUBRE DE 2014*
 
 Si derivado de la realización de alguna de las conductas del delito previstas en este artículo se cometiere otro delito, se sancionará al partícipe por ambos delitos, de conformidad con las reglas del concurso de delitos.
 
 ###### Artículo 166 Ter.
 
-*ADICIONADO, G.G. 6 DE ENERO DE 2012*
-
 La pena señalada en el artículo anterior se agravará en los siguientes términos:
 
 I. Si el delito es cometido por servidores públicos de Instituciones de Seguridad Pública u Órganos Jurisdiccionales del Estado de México, se aumentará la pena hasta una mitad más de la que corresponda. Además, se impondrá la destitución definitiva del empleo, cargo o comisión públicos e inhabilitación para desempeñar otro de 5 a 15 años;
 
-II. Tratándose de miembros de Instituciones Policiales de la Federación, del Distrito Federal o de otros (sic) Entidades Federativas, se aumentará la pena hasta una mitad más de la que corresponda. Además se impondrá inhabilitación para desempeñar igual o similar empleo, cargo o comisión de 5 a 15 años; y
+II. Tratándose de miembros de Instituciones Policiales de la Federación, del Distrito Federal o de otros Entidades Federativas, se aumentará la pena hasta una mitad más de la que corresponda. Además se impondrá inhabilitación para desempeñar igual o similar empleo, cargo o comisión de 5 a 15 años; y
 
 III. Si el delito fuera cometido por ex servidores públicos de Instituciones de Seguridad Pública u Órganos Jurisdiccionales de la Federación, del Distrito Federal, de los Estados o los Municipios, o de ex integrantes de las fuerzas armadas se aumentará la pena hasta una tercera parte más de la que corresponda.
 
-*REFORMADA, G.G. 24 DE NOVIEMBRE DE 2026*
-
 IV. Cuando el delito se cometa utilizando cualquier dispositivo de geolocalización, aeronave pilotada a distancia, sistemas de videovigilancia o medio de comunicación, mediante el cual se pueda realizar la captación, emisión, transmisión o recepción de: signos, señales, escritos, imágenes, voz, sonidos o información de cualquier naturaleza que se efectúe a través de hilos, medios de transmisión inalámbrica de ondas o señales electromagnéticas, medios ópticos, o cualquier medio físico, se le aumentará la pena hasta una tercera parte más de la que corresponda.
 
-SUBTITULO CUARTO
+SUBTITULO CUARTO DELITOS CONTRA LA FE PÚBLICA
 
-DELITOS CONTRA LA FE PUBLICA
-
-#### Capítulo I · FALSIFICACION DE DOCUMENTOS
+#### CAPITULO I · FALSIFICACION DE DOCUMENTOS
 
 ###### Artículo 167.
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 1 DE SEPTIEMBRE DE 2017*
-
 A quien falsifique documentos públicos o privados, ya sean físicos o electrónicos, se le impondrán de dos a ocho años de prisión y de cien a mil días multa.
-
-*REFORMADO, G.G. 1 DE SEPTIEMBRE DE 2017*
 
 La penalidad será de tres a siete años de prisión y de trescientos a mil quinientos días multa, si el documento es una credencial o medio de identificación de los autorizados oficialmente para los miembros del Ministerio Público o de las corporaciones policiacas, así como de los integrantes del Poder Judicial.
 
-*ADICIONADO, G.G. 1 DE SEPTIEMBRE DE 2017*
-
 La pena a que se refiere el párrafo anterior se adicionará de un tercio a una mitad, a los particulares que falsifiquen documentos para obtener de un notario público la certificación de hechos, alguna escritura, acta notarial, testimonio, copia certificada o certificación notarial.
-
-*ADICIONADO, G.G. 1 DE SEPTIEMBRE DE 2017*
 
 Si en esta conducta participare algún empleado o gestor de una notaría pública o quien hubiese trabajado para alguna notaría pública, la pena señalada en el párrafo anterior se incrementará de un tercio a una mitad más.
 
-*REFORMADO, G.G. 6 DE ENERO DE 2016*
-
 Al que para eludir responsabilidades fiscales o administrativas de cualquier índole, proporcione a la autoridad documentos físicos o electrónicos, informes o declaraciones falsas que ocasionen perjuicio directo o indirecto al fisco estatal o municipal, se le impondrán de seis meses a siete años de prisión.
 
-*REFORMADO, G.G. 2 DE SEPTIEMBRE DE 2011*
-
 Si quien realiza la falsificación es un servidor público, las penas de que se trate aumentarán hasta en una mitad y se inhabilitará de uno a diez años para desempeñar empleo, cargo o comisión públicos.
-
-*ADICIONADO, G.G. 1 DE SEPTIEMBRE DE 2017*
 
 Este delito se perseguirá de oficio.
 
@@ -2236,19 +1873,13 @@ El delito de falsificación de documentos se comete por alguno de los medios sig
 
 I. Estampando una firma o rúbrica falsa, aunque sea imaginaria, o alterando una verdadera;
 
-*REFORMADA, G.G. 6 DE ENERO DE 2016*
+II. Aprovechando indebidamente una firma o rúbrica en blanco ajena, la firma electrónica avanzada o el sello electrónico en su caso, extendiendo una obligación o liberación o cualquier otro documento que pueda comprometer los bienes, la honra, la persona o la reputación de otra, o causar un perjuicio a la sociedad, al Estado, al municipio o a un tercero.
 
-II. Aprovechando indebidamente una firma o rúbrica en blanco ajena, la firma electrónica avanzada o el sello electrónico en su caso, extendiendo una obligación o liberación o cualquier otro documento que pueda comprometer los bienes, la honra, la persona o la reputación de otra, o causar un perjuicio a la sociedad, al Estado, al municipio o a un tercero;
-
-*REFORMADA, G.G. 6 DE ENERO DE 2016*
-
-III. Alterando el contexto de un documento físico o electrónico verdadero, después de concluido y firmado o sellado, si esto cambiare su sentido sobre alguna circunstancia o punto substancial, ya sea que se haga añadiendo, enmendando o borrando, en todo o en parte, una o más palabras, cifras o cláusulas o variando la puntuación;
+III. Alterando el contexto de un documento físico o electrónico verdadero, después de concluido y firmado o sellado, si esto cambiare su sentido sobre alguna circunstancia o punto substancial, ya sea que se haga añadiendo, enmendando o borrando, en todo o en parte, una o más palabras, cifras o cláusulas o variando la puntuación.
 
 IV. Variando la fecha o cualquier otra circunstancia relativa al tiempo de la ejecución del acto que se exprese en el documento;
 
-*REFORMADA, G.G. 6 DE ENERO DE 2016*
-
-V. Atribuyéndose el que extienda el documento físico o electrónico o a la persona en cuyo nombre lo hace, un nombre o una investidura, calidad o circunstancia que no tenga y que sea necesaria para la validez del acto;
+V. Atribuyéndose el que extienda el documento físico o electrónico o a la persona en cuyo nombre lo hace, un nombre o una investidura, calidad o circunstancia que no tenga y que sea necesaria para la validez del acto.
 
 VI. Redactando un documento en términos que cambien el convenio celebrado, en otra diversa, en que varíen las declaraciones o disposiciones del otorgante, las obligaciones que se propuso contraer a los derechos que debió adquirir;
 
@@ -2259,8 +1890,6 @@ VIII. Expidiendo un testimonio supuesto de documentos que no existen; dándolo d
 IX. Alterando un perito traductor o paleógrafo el contenido de un documento, al traducirlo o descifrarlo; y
 
 X. Reproduciendo credenciales, medios de identificación, o formas oficiales, sin autorización y si éstas fueran empleadas para cometer un ilícito.
-
-*ADICIONADA, G.G. 6 DE ENERO DE 2016*
 
 XI. Entregando documentación falsa en formatos electrónicos a los sujetos de la Ley de Gobierno Digital del Estado de México y Municipios, para llevar a cabo la sustanciación de trámites, servicios, procesos administrativos y jurisdiccionales, actos, comunicaciones y procedimientos, realizados a través de los portales que se creen para tal efecto.
 
@@ -2278,43 +1907,29 @@ III. Que el falsario haga la falsificación sin consentimiento de la persona a q
 
 También se impondrá la pena señalada en el artículo 167, al que:
 
-*REFORMADA, G.G. 6 DE ENERO DE 2016*
+I. Por engaño o sorpresa, hiciere que alguien firme un documento público físico o electrónico, que no habría firmado o sellado de saber su contenido.
 
-I. Por engaño o sorpresa, hiciere que alguien firme un documento público físico o electrónico, que no habría firmado o sellado de saber su contenido;
-
-*REFORMADA, G.G. 6 DE ENERO DE 2016*
-
-II. En ejercicio de funciones notariales, expida una certificación de hechos que no sean ciertos o de fe de lo que no conste en asuntos, registros, protocolos o documentos físicos o electrónicos;
+II. En ejercicio de funciones notariales, expida una certificación de hechos que no sean ciertos o de fe de lo que no conste en asuntos, registros, protocolos o documentos físicos o electrónicos.
 
 III. Para eximirse de un servicio debido legalmente o de una obligación impuesta por la ley, exhiba una certificación de enfermedad o impedimento que no tiene, como expedida por un médico o cirujano, sea que exista realmente la persona a quien la atribuya, o sea imaginaria; y
 
-*ADICIONADA, G.G. 1 DE SEPTIEMBRE DE 2017*
-
 III. Bis. Permita por acción u omisión la prestación de servicios exclusivos de la función notarial a través de la utilización de sellos, marcas, protocolos o cualquier otro instrumento exclusivo de la función notarial que esté a su cargo, en oficina o establecimiento diverso al registrado ante la autoridad competente en materia notarial.
 
-Las sanciones previstas en la presente fracción se impondrán sin perjuicio de las demás responsabilidades administrativas, civiles o penales que se configuren.
+Las sanciones previstas en la presente fracción se impondrán sin perjuicio de las demás responsabilidades administrativas, civiles o penales que se configuren
 
 IV. Certifique falsamente que una persona tiene una enfermedad u otro impedimento bastante para dispensarla de prestar un servicio que exija la ley o de cumplir una obligación que ésta impone para adquirir algún derecho.
 
-*ADICIONADA, G.G. 1 DE SEPTIEMBRE DE 2017*
-
 V. A quien falsifique documentos o instrumentos propios de la Función Notarial.
-
-*ADICIONADO, G.G. 1 DE SEPTIEMBRE DE 2017*
 
 Si quien realiza la falsificación es empleado o gestor de alguna notaria publica o servidor público las penas se incrementarán de un tercio hasta una mitad más.
 
 ###### Artículo 170 Bis.
 
-*REFORMADO, G.G. 1 DE SEPTIEMBRE DE 2017*
-
 A quien por medio de la violencia física o moral obligue a un fedatario público a asentar en sus protocolos, actos o hechos que no correspondan a la realidad, con el propósito de obtener para sí o para otro, un provecho, beneficio o lucro indebido, se impondrá una pena de ocho a quince años de prisión y de dos mil a cinco mil días multa.
 
-#### Capítulo II · FALSIFICACION DE SELLOS, LLAVES O MARCAS
+#### CAPITULO II · FALSIFICACION DE SELLOS, LLAVES O MARCAS
 
 ###### Artículo 171.
-
-*REFORMADO PRIMER PÁRRAFO, G.G. 1 DE SEPTIEMBRE DE 2017*
 
 Se impondrán de tres a ocho años de prisión y de trescientos a mil días multa, al que con el propósito de obtener un provecho o causar un daño:
 
@@ -2326,33 +1941,23 @@ II. Falsifique la marca o contraseña que alguna autoridad usare para identifica
 
 Al que falsifique llaves, el sello de un particular, o un sello, marca, estampilla, o contraseña de establecimientos comerciales, industriales, de servicio y otras similares, o un boleto o ficha de un espectáculo público, se le impondrán de tres meses a tres años de prisión y de treinta a doscientos cincuenta días multa.
 
-#### Capítulo III · USO DE OBJETO O DOCUMENTO FALSO O ALTERADO
+#### CAPITULO III · USO DE OBJETO O DOCUMENTO FALSO O ALTERADO
 
 ###### Artículo 173.
-
-*REFORMADO PRIMER PÁRRAFO, G.G. 1 DE SEPTIEMBRE DE 2017*
 
 Al que dolosamente haga uso de un objeto o documento falso o alterado, pretendiendo que produzca efectos legales, se le impondrá prisión de dos a siete años y de cien a quinientos días multa.
 
 Se impondrá la misma pena al que dolosamente haga uso de un documento verdadero expedido a favor de otro como si fuera expedido para sí.
 
-*REFORMADO, G.G. 1 DE SEPTIEMBRE DE 2017*
-
 Se impondrán de tres a siete años de prisión y de trescientos a mil días multa, si los objetos o documentos fueren oficiales.
-
-*ADICIONADO, G.G. 1 DE SEPTIEMBRE DE 2017*
 
 Al que para obtener de un notario público la certificación de hechos, alguna escritura, acta notarial, testimonio, copia certificada o certificación notarial, haga uso de un objeto o documento falso o alterado, pretendiendo que produzca efectos legales, se le aumentará la pena de un tercio hasta una mitad más.
 
-*ADICIONADO, G.G. 1 DE SEPTIEMBRE DE 2017*
-
 Si en esta conducta participare algún empleado o gestor de una notaría pública o quien hubiese trabajado para alguna notaría pública, la pena señalada en el párrafo anterior se incrementará de un tercio a una mitad más.
 
-#### Capítulo IV · FALSIFICACION Y UTILIZACION INDEBIDA DE TITULOS AL PORTADOR, DOCUMENTOS DE CREDITO PUBLICO Y DOCUMENTOS RELATIVOS AL CREDITO
+#### CAPITULO IV · FALSIFICACION Y UTILIZACION INDEBIDA DE TITULOS AL PORTADOR, DOCUMENTOS DE CREDITO PÚBLICO Y DOCUMENTOS RELATIVOS AL CREDITO
 
 ###### Artículo 174.
-
-*REFORMADO PRIMER PÁRRAFO, G.G. 20 DE DICIEMBRE DE 2016*
 
 Se impondrán de cuatro a diez años de prisión y de ciento cincuenta a quinientos días multa al que:
 
@@ -2362,19 +1967,11 @@ II. Adquiera, utilice, posea o detente indebidamente, tarjetas, títulos o docum
 
 III. Adquiera, utilice, posea o detente indebidamente, tarjetas, títulos o documentos auténticos para el pago de bienes y servicios, sin consentimiento de quien esté facultado para ello;
 
-*REFORMADA, G.G. 12 DE OCTUBRE DE 2010*
-
 IV. Altere los medios de identificación electrónica de tarjetas, títulos o documentos para el pago de bienes y servicios;
-
-*REFORMADA, G.G. 12 DE OCTUBRE DE 2010*
 
 V. Acceda indebidamente a los equipos de electromagnéticos de las instituciones emisoras de tarjetas, títulos o documentos para el pago de bienes y servicios o para disposición de efectivo; y
 
-*ADICIONADA, G.G. 12 DE OCTUBRE DE 2010*
-
 VI. Sin consentimiento de quien esté facultado para ello, produzca, imprima, enajene, distribuya, altere o falsifique vales en papel o impresos o cualquier dispositivo en forma de tarjeta plástica, asociado a un sistema de pagos y prestaciones emitido por personas morales, utilizados para canjear bienes y servicios.
-
-*REFORMADO, G.G. 12 DE OCTUBRE DE 2010*
 
 Las mismas penas se impondrán a quien utilice indebidamente información confidencial o reservada de la institución o persona que legalmente esté facultada para emitir tarjetas, títulos, documentos, vales o dispositivos en forma de tarjeta plástica utilizados para el pago de bienes y servicios.
 
@@ -2382,7 +1979,7 @@ Si el sujeto activo es empleado o dependiente del ofendido, las penas aumentará
 
 En el caso de que se actualicen otros delitos con motivo de las conductas a que se refiere este artículo se aplicarán las reglas del concurso.
 
-#### Capítulo V · VARIACION DE NOMBRE, DOMICILIO O NACIONALIDAD
+#### CAPITULO V · VARIACION DE NOMBRE, DOMICILIO O NACIONALIDAD
 
 ###### Artículo 175.
 
@@ -2398,7 +1995,7 @@ IV. Ante la autoridad diere una nacionalidad falsa o que sin derecho para ello s
 
 Al que incurra en este delito, se le impondrá prisión de uno a tres años y de treinta a sesenta días multa.
 
-#### Capítulo VI · USURPACION DE FUNCIONES PUBLICAS O DE PROFESIONES
+#### CAPITULO VI · USURPACION DE FUNCIONES PUBLICAS O DE PROFESIONES
 
 ###### Artículo 176.
 
@@ -2406,89 +2003,69 @@ Comete este delito el que:
 
 I. Sin ser funcionario público se atribuya ese carácter o ejerza alguna función pública sin derecho; y
 
-*REFORMADA, G.G. 14 DE JULIO DE 2015*
-
 II. Se atribuya o acepte por cualquier medio el carácter de profesionista o grado académico sin tener título legal o ejerza los actos propios de una profesión sin título o sin autorización legal;
-
-*ADICIONADO, G.G. 1 DE SEPTIEMBRE DE 2017*
 
 Por las conductas contenidas en las fracciones I y II del presente artículo, se impondrán de dos a siete años de prisión y de quinientos a dos mil días multa.
 
-*ADICIONADA, G.G. 10 DE AGOSTO DE 2004*
-
 III. Se equipara a la usurpación de funciones públicas la prestación u ostentación de servicios de seguridad privada, por parte de persona física, miembros o representantes legales de una persona jurídica o de una sociedad, corporación o empresa, sin la autorización otorgada por la autoridad estatal. Al responsable de este delito, se le impondrán de tres a ocho años de prisión y de cien a mil días multa.
 
-*DEROGADO SEGUNDO PÁRRAFO, G.G. 1 DE SEPTIEMBRE DE 2017*
+Derogado
 
-Cuando el usurpador se atribuya en vías de hecho la condición de miembro de una corporación policíaca pública o privada sin serlo, la penalidad será de tres a ocho años de prisión y de cincuenta a trescientos cincuenta días multa.
+Cuando el usurpador se atribuya en vías de hecho la condición de miembro de una corporación policiaca pública o privada sin serlo, la penalidad será de tres a ocho años de prisión y de cincuenta a trescientos cincuenta días multa.
 
-*DEROGADO CUARTO PÁRRAFO, G.G. 1 DE SEPTIEMBRE DE 2017*
-
-*ADICIONADA, G.G. 17 DE JULIO DE 2013*
+Derogado
 
 IV. Se equipara a la usurpación de funciones públicas la prestación de servicios educativos por parte de persona física, miembros o representantes legales de una persona jurídica o de una sociedad, corporación, empresa o grupo, con la promesa de entregar un certificado, título o grado académico o de que se obtendrá o se encuentra en trámite la incorporación correspondiente. Lo anterior, sin autorización o reconocimiento de validez oficial de estudios, expedido por autoridad educativa competente. Al responsable de este delito se le impondrán de cinco a diez años de prisión y de mil a cinco mil días de multa. En caso de reincidencia la pena se incrementará de una a dos terceras partes.
 
 Si en este delito tuviere intervención cualquier servidor público del ámbito educativo, la pena aplicable se aumentará de una a dos terceras partes de las que correspondan por el delito cometido y se le impondrá además la destitución e inhabilitación para desempeñar empleo, cargo o comisión públicos.
 
-*ADICIONADA, G.G. 27 DE OCTUBRE DE 2023*
-
 V. Al servidor público que, en ejercicio de sus funciones, coadyuve, a un tercero para que éste simule ser parte de la institución pública que representa.
 
 La conducta antes descrita se sancionará de conformidad con lo establecido por el párrafo segundo, de la fracción II, del presente artículo; y aumentará en una mitad cuando los servidores públicos sean los encargados de la seguridad pública.
 
-*REFORMADO, G.G. 1 DE SEPTIEMBRE DE 2017*
-
 El delito contenido en el presente artículo se perseguirá de oficio.
 
-#### Capítulo VII · USO INDEBIDO DE UNIFORMES, INSIGNIAS, DISTINTIVOS O CONDECORACIONES
+#### CAPITULO VII · USO INDEBIDO DE UNIFORMES, INSIGNIAS, DISTINTIVOS O CONDECORACIONES
 
 ###### Artículo 177.
 
 Comete este delito el que usare credenciales o cualquier medio de identificación, uniforme, insignias, distintivos o condecoraciones oficiales a que no tenga derecho, y se le impondrán de uno a cinco años de prisión y de treinta a ciento cincuenta días multa. Si son utilizados para cometer algún ilícito, la pena aumentará hasta en una mitad.
 
-#### Capítulo VIII · SIMULACION DE VEHICULO OFICIAL PERTENECIENTE A INSTITUCIONES DE SEGURIDAD PUBLICA O AL SERVICIO PUBLICO DE EMERGENCIA
+#### CAPÍTULO VIII · SIMULACIÓN DE VEHÍCULO OFICIAL PERTENECIENTE A INSTITUCIONES DE SEGURIDAD PÚBLICA O AL SERVICIO PÚBLICO DE EMERGENCIA
 
 ###### Artículo 177 Bis.
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 20 DE DICIEMBRE DE 2016*
-
 A quien utilice un vehículo automotor no oficial con balizaje, colores o equipamiento originales, falsificados o con apariencia tal que se asemeje a los de uso exclusivo para vehículos de instituciones de seguridad pública o del servicio público de emergencia; se le impondrá una pena de dos a seis años de prisión y de doscientos a cuatrocientos días multa.
-
-*ADICIONADO, G.G. 8 DE MAYO DE 2015*
 
 La pena prevista en este artículo se incrementará hasta una mitad de la que corresponda si el vehículo se utilizó para cometer algún delito, sin perjuicio de las penas que correspondan por la comisión del delito diverso.
 
-*REFORMADO, G.G. 20 DE DICIEMBRE DE 2016*
-
 Cuando en el delito cometido esté implicado un servidor público se impondrá de cuatro a ocho años de prisión y de trescientos a seiscientos días multa, así como inhabilitación para desempeñar algún empleo, cargo o comisión en el servicio público por un plazo igual a la pena privativa de libertad impuesta.
 
-### Título SEGUNDO · DELITOS CONTRA LA COLECTIVIDAD (F. DE E., G.G. 6 DE SEPTIEMBRE DE 2019 ) SUBTITULO PRIMERO DELITOS CONTRA LA SEGURIDAD PUBLICA
+### TITULO SEGUNDO · DELITOS CONTRA LA COLECTIVIDAD
 
-#### Capítulo I · DELINCUENCIA ORGANIZADA
+SUBTITULO PRIMERO
+
+DELITOS CONTRA LA SEGURIDAD PÚBLICA
+
+#### CAPITULO I · DELINCUENCIA ORGANIZADA
 
 ###### Artículo 178.
 
 A quienes participen habitual u ocasionalmente en una agrupación de tres o más personas, de cualquier manera organizada con la finalidad de cometer delitos graves, se les impondrán de dos a diez años de prisión y de cincuenta a doscientos cincuenta días multa, sin perjuicio de las penas que les correspondan por los delitos que cometan.
 
-#### Capítulo I BIS · ASOCIACION DELICTUOSA
+#### CAPÍTULO I BIS · ASOCIACIÓN DELICTUOSA
 
 ###### Artículo 178 Bis.
-
-*ADICIONADO, G.G. 20 DE SEPTIEMBRE DE 2018*
 
 Se impondrá prisión de dos a seis años y de cien a quinientos días multa, al que forme parte de una asociación o banda de tres o más personas para delinquir en la comisión de delitos del fuero común, independientemente de la sanción que le corresponda por el delito que cometa.
 
 ###### Artículo 178 Ter.
 
-*ADICIONADO, G.G. 20 DE SEPTIEMBRE DE 2018*
-
 Si el miembro de la asociación delictuosa es o ha sido servidor público o autoridad encargada de la función de seguridad pública o miembro de una empresa de seguridad privada y por virtud del ejercicio de las funciones a él encomendadas, se facilitó la comisión del o los ilícitos relacionados con el artículo anterior, las penas se aumentarán hasta en una mitad y se impondrá además, en su caso, la destitución del empleo, cargo o comisión e inhabilitación por un tiempo igual al señalado como prisión para desempeñar otro empleo, cargo o comisión públicos, en cuyo caso se computará a partir de que se haya cumplido con la pena de prisión.
 
-#### Capítulo I TER · PANDILLA
+#### CAPÍTULO I TER · PANDILLA
 
 ###### Artículo 178 Quáter.
-
-*ADICIONADO, G.G. 20 DE SEPTIEMBRE DE 2018*
 
 Cuando se cometa algún delito por pandilla, se impondrá hasta una mitad más de las penas que le correspondan por el o los delitos cometidos, a los que intervengan en su comisión.
 
@@ -2496,7 +2073,7 @@ Se entiende por pandilla, para los efectos de este artículo, la reunión habitu
 
 Cuando el miembro de la pandilla sea o haya sido servidor público de alguna institución de seguridad pública o miembro de una empresa de seguridad privada o que, siendo mayor de edad utilice a menores o incapaces, se aumentará en dos terceras partes la pena que le corresponda por el o los delitos cometidos y se impondrá, además, destitución del empleo, cargo o comisión e inhabilitación de uno a cinco años para desempeñar otro empleo, cargo o comisión públicos, según corresponda.
 
-#### Capítulo II · PORTACION, TRAFICO Y ACOPIO DE ARMAS PROHIBIDAS
+#### CAPITULO II · PORTACION, TRÁFICO Y ACOPIO DE ARMAS PROHIBIDAS
 
 ###### Artículo 179.
 
@@ -2516,15 +2093,13 @@ A quien porte, fabrique, importe, regale, trafique, o acopie sin un fin lícito 
 
 Se entiende por acopio la reunión de tres o más armas de las mencionadas en el artículo anterior.
 
-*ADICIONADO, G.G. 3 DE MAYO DE 2013*
-
 Se aumentará la pena de prisión de uno a dos años y la multa de sesenta a cien días, cuando la portación ocurra en:
 
 I. Medios de transporte público de pasajeros; y
 
 II. Actos deportivos, artísticos, culturales, religiosos o de culto, mítines políticos, ceremonias cívicas y desfiles.
 
-#### Capítulo III · DELITOS COMETIDOS EN EL EJERCICIO DE ACTIVIDADES PROFESIONALES O TECNICAS
+#### CAPITULO III · DELITOS COMETIDOS EN EL EJERCICIO DE ACTIVIDADES PROFESIONALES O TECNICAS
 
 ###### Artículo 181.
 
@@ -2544,17 +2119,11 @@ A los responsables de este delito se les impondrán de uno a tres años de prisi
 
 Se impondrán las penas señaladas en el artículo anterior a:
 
-*REFORMADA, G.G. 28 DE NOVIEMBRE DE 2014*
-
 I. Los médicos, que habiendo otorgado responsiva para hacerse cargo de la curación de algún lesionado o enfermo lo abandonen en su tratamiento sin causa justificada o no cumplan con los deberes que les impone el Código Nacional de Procedimientos Penales;
-
-*REFORMADA, G.G. 14 DE MARZO DE 2016*
 
 II. Los médicos, cirujanos, parteros, enfermeros y demás profesionales y similares y auxiliares que se nieguen a prestar sus servicios a un lesionado o enfermo, en caso de notoria urgencia, por exigir el pago anticipado de sus servicios, sin dar inmediato aviso a las autoridades correspondientes u organismos de asistencia pública para que procedan a su atención.
 
-III. Los médicos, cirujanos, parteros, enfermeros y demás profesionales y similares y auxiliares o cualquier persona, los propietarios de clínicas u hospitales que participen o faciliten por cualquier medio el tráfico, comercialización o cirugía de un transplante (sic) de órgano o tejido humano, sin la autorización necesaria de la secretaría del ramo, se le impondrá de tres a ocho años de prisión y de cincuenta a quinientos días multa, así como la suspensión del derecho del ejercicio de la profesión por veinte años y la cancelación de la licencia de funcionamiento por veinte años. Independientemente de los delitos que se cometan.
-
-*REFORMADO, G.G. 2 DE SEPTIEMBRE DE 2011*
+III. Los médicos, cirujanos, parteros, enfermeros y demás profesionales y similares y auxiliares o cualquier persona, los propietarios de clínicas u hospitales que participen o faciliten por cualquier medio el tráfico, comercialización o cirugía de un transplante de órgano o tejido humano, sin la autorización necesaria de la secretaría del ramo, se le impondrá de tres a ocho años de prisión y de cincuenta a quinientos días multa, así como la suspensión del derecho del ejercicio de la profesión por veinte años y la cancelación de la licencia de funcionamiento por veinte años. Independientemente de los delitos que se cometan.
 
 Si se trata de servidores públicos del sector salud, se les destituirá e inhabilitará de seis a dieciséis años del empleo, cargo o comisión públicos
 
@@ -2568,8 +2137,6 @@ Las penas señaladas en los artículos anteriores se impondrán sin perjuicio de
 
 ###### Artículo 185.
 
-*REFORMADO, G.G. 1 DE SEPTIEMBRE DE 2000*
-
 A los propietarios, responsables, encargados, empleados o dependientes de una botica o farmacia, que al surtir una receta sustituyan por otra la medicina específicamente recetada, se les impondrán de seis meses a dos años de prisión y de cincuenta a setecientos días multa, salvo que se trate de los medicamentos genéricos intercambiables.
 
 ###### Artículo 186.
@@ -2578,7 +2145,7 @@ Al que sin justa causa, con perjuicio de alguien y sin consentimiento de quien p
 
 Se impondrán de dos a siete años de prisión, de cien a quinientos días multa y la suspensión del derecho de ejercer la profesión, la actividad técnica o desempeñar el cargo de dos a siete años, cuando la revelación punible sea hecha por persona que preste sus servicios profesionales o técnicos o por servidor público.
 
-#### Capítulo IV · ESTORBO DEL APROVECHAMIENTO DE BIENES DE USO COMUN
+#### CAPITULO IV · ESTORBO DEL APROVECHAMIENTO DE BIENES DE USO COMUN
 
 ###### Artículo 187.
 
@@ -2588,7 +2155,7 @@ Al que sin derecho estorbare de cualquier forma el aprovechamiento de bienes de 
 
 Comete el delito de utilización indebida de la vía pública:
 
-I. El que utilice la vía pública para consumir, distribuir o vender substancia (sic) ilícitas o para inhalar sustancia (sic) lícitas no destinadas para ese fin y que produzcan efectos psicotrópicos, sin perjuicio de lo dispuesto por otros ordenamientos jurídicos; para los efectos de este artículo, son substancias ilícitas las así calificadas por la Ley General de Salud; y
+I. El que utilice la vía pública para consumir, distribuir o vender substancia ilícitas o para inhalar sustancia lícitas no destinadas para ese fin y que produzcan efectos psicotrópicos, sin perjuicio de lo dispuesto por otros ordenamientos jurídicos; para los efectos de este artículo, son substancias ilícitas las así calificadas por la Ley General de Salud; y
 
 II. El que dirija a otros a ejercer el comercio en la vía pública sin permiso de la autoridad competente.
 
@@ -2596,11 +2163,9 @@ Al que incurra en la comisión de alguna de las conductas señaladas en la fracc
 
 Al que incurra en la comisión de alguna de las conductas señaladas en la fracción II de este artículo se le impondrán de uno a tres años de prisión y multa de cien a trescientos días multa.
 
-#### Capítulo V · DELITOS EN CONTRA DEL DESARROLLO URBANO
+#### CAPÍTULO V · DELITOS EN CONTRA DEL DESARROLLO URBANO
 
 ###### Artículo 189.
-
-*REFORMADO, G.G. 16 DE JUNIO DE 2016*
 
 Se impondrán de cuatro a diez años de prisión y de trescientos a mil días multa a quien fraccione o divida un inmueble en lotes y los comercialice, transfiera o prometa transferir la propiedad, la posesión o cualquier otro derecho, careciendo del previo permiso, licencia o autorización de la autoridad administrativa correspondiente.
 
@@ -2636,19 +2201,13 @@ El incumplimiento de las medidas de protección impuestas por el ministerio púb
 
 No se sancionará este delito:
 
-*REFORMADA, G.G. 16 DE JUNIO DE 2016*
-
 I. Si el objeto de fraccionar o dividir un lote se hace en consecuencia de adjudicación por herencia, juicio de prescripción o usucapión, división de copropiedad que no simulen fraccionamiento o por la constitución del minifundio.
 
 II. Cuando se trata de donaciones y compraventas realizadas entre parientes, en línea ascendente hasta el segundo grado, descendente hasta el tercer grado, cónyuges, concubinos y entre hermanos.
 
-*ADICIONADA, G.G. 16 DE JUNIO DE 2016*
-
 III. Cuando se incurra en lo previsto en los párrafos tercero y cuarto del artículo que antecede y antes de que el ministerio público formule imputación, se regularice su incumplimiento ante la autoridad competente y se repare el daño causado.
 
 ###### Artículo 190 Bis.
-
-*ADICIONADO, G.G. 27 DE OCTUBRE DE 2023*
 
 A quien realice la ilegítima sustracción, apoderamiento, comercialización, detentación o posesión del equipamiento o mobiliario urbano, se le impondrá una pena de dos a cuatro años de prisión y hasta mil veces la Unidad de Medida y Actualización.
 
@@ -2656,21 +2215,15 @@ Para efectos del presente artículo se entenderá por mobiliario urbano los elem
 
 En el caso de tapas de registro o rejillas de alcantarillado propiedad gubernamental se aumentará la pena hasta en una mitad.
 
-SUBTITULO SEGUNDO
+SUBTITULO SEGUNDO DELITOS CONTRA LA SEGURIDAD DE LAS VIAS DE COMUNICACIÓN Y MEDIOS DE TRANSPORTE
 
-DELITOS CONTRA LA SEGURIDAD DE LAS VIAS DE COMUNICACION Y MEDIOS DE TRANSPORTE
-
-#### Capítulo I · ATAQUES A LAS VIAS DE COMUNICACION Y MEDIOS DE TRANSPORTE
+#### CAPITULO I · ATAQUES A LAS VIAS DE COMUNICACION Y MEDIOS DE TRANSPORTE
 
 ###### Artículo 191.
-
-*REFORMADO, G.G. 31 DE MARZO DE 2011*
 
 Para los efectos de este capítulo se entiende por vía de comunicación los bienes de uso común con su correspondiente derecho de vía, que por razón del servicio se destine al libre tránsito de vehículos, comprendiéndose también en aquellos las vías de comunicación objeto de concesión estatal.
 
 ###### Artículo 192.
-
-*REFORMADO PRIMER PÁRRAFO, G.G. 31 DE MARZO DE 2011*
 
 Incurre en este delito quien por cualquier medio altere, destruya, construya o invada alguna vía de comunicación o medio de transporte público local de pasajeros o de carga, modifique o inutilice las señales correspondientes interrumpiendo o dificultando los servicios. Al responsable de este delito se le impondrán de uno a cuatro años de prisión y de treinta a ciento cincuenta días multa.
 
@@ -2678,15 +2231,11 @@ Si el medio de transporte a que se refiere el párrafo anterior estuviere ocupad
 
 ###### Artículo 193.
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 26 DE ENERO DE 2015*
-
 Al que en la comisión de un delito, conduzca o utilice un vehículo de motor sin las placas de circulación, se encuentren ocultas o no sean visibles o la tarjeta que autorice su debida circulación, o con documentación que no corresponda a la autorizada oficialmente para circular, se le impondrán de dos a cuatro años de prisión y de cien a trescientos días multa. Si el delito que se comete es grave, se duplicará la pena. Esta agravante no se aplicará a los delitos culposos.
 
 Al que maneje o utilice un vehículo de motor con placas o tarjeta o documentación que no correspondan al vehículo o a la autorizada oficialmente para circular, se le impondrá de uno a tres años de prisión y de cincuenta a doscientos días multa.
 
-*DEROGADO TERCER PÁRRAFO, G.G. 10 DE ABRIL DE 2015*
-
-*ADICIONADO [N. DE E. REFORMADO], G.G. 26 DE ENERO DE 2015*
+Derogado.
 
 Si se trata de un elemento de cualquier corporación policíaca se le impondrán de cuatro a doce años de prisión, destitución e inhabilitación de ocho a veinte años para desempeñar empleo, cargo o comisión públicos.
 
@@ -2698,13 +2247,13 @@ Al que dolosamente obstaculice una vía de comunicación o la prestación de un 
 
 Al que, para la ejecución de los hechos a que se refieren los artículos anteriores de este capítulo, se valga de explosivos, se le impondrán de quince a cuarenta años de prisión.
 
-#### Capítulo II · DELITOS COMETIDOS POR CONDUCTORES DE VEHICULOS DE MOTOR
+#### CAPITULO II · DELITOS COMETIDOS POR CONDUCTORES DE VEHICULOS DE MOTOR
 
 ###### Artículo 196.
 
-(DEROGADO, G.G. 26 DE MAYO DE 2006)
+Derogado
 
-#### Capítulo III · VIOLACION DE CORRESPONDENCIA
+#### CAPITULO III · VIOLACION DE CORRESPONDENCIA
 
 ###### Artículo 197.
 
@@ -2716,11 +2265,9 @@ Esta disposición no comprende la correspondencia que circule por estafeta, los 
 
 No se impondrá pena a los que obren ejerciendo la patria potestad, la tutela o la custodia, abran o intercepten las comunicaciones escritas dirigidas a los menores, o a las personas que se hallen bajo su tutela o guarda; los cónyuges o concubinos entre sí.
 
-SUBTITULO TERCERO
+SUBTITULO TERCERO DELITOS CONTRA LA ECONOMIA
 
-DELITOS CONTRA LA ECONOMIA
-
-#### Capítulo I · DELITOS CONTRA EL CONSUMO
+#### CAPITULO I · DELITOS CONTRA EL CONSUMO
 
 ###### Artículo 199.
 
@@ -2728,11 +2275,11 @@ A los comerciantes o industriales que, por cualquier medio, alteren en su cantid
 
 ###### Artículo 199 Bis.
 
-(DEROGADO, G.G. 4 DE FEBRERO DE 2026)
+Derogado.
 
 ###### Artículo 200.
 
-Al que dolosamente venda, adquiera, posea o trafique con semillas, fertilizantes, plaguicidas, implementos u otros materiales destinados a la producción agropecuaria, que se hayan entregado a los productores por alguna entidad o dependencia pública a precio subsidiado, se le impondrán de dos a nueve años de prisión y de cien a mil días multa.
+Al que dolosamente venda, adquiera, posea o trafique con semillas, fertilizantes, plaguicidas, implementos u otros materiales destinados a la producción agropecuaria, que se hayan entregado a los productores por alguna entidad o dependencia pública a precio subsidiado, se le impondrán de dos a nueve años de prisión y de cien a mil días multa,
 
 Se impondrán de tres meses a tres años de prisión, si el que entregue los insumos o materiales referidos fuere el productor que los recibió de las instituciones oficiales. Se harán acreedores a la misma sanción, los servidores públicos de alguna entidad o dependencia estatal que entreguen estos insumos a quienes no tengan derecho a recibirlos.
 
@@ -2748,39 +2295,29 @@ III. Oculte, sustraiga, venda o compre efectos que la autoridad competente haya 
 
 Al responsable de este delito se le impondrán de tres meses a tres años de prisión y de treinta a cien días multa.
 
-#### Capítulo I BIS · DELITOS CONTRA LA ECONOMIA PECUARIA
+#### CAPÍTULO I BIS · DELITOS CONTRA LA ECONOMÍA PECUARIA
 
 ###### Artículo 201 Bis.
-
-*ADICIONADO, G.G. 19 DE SEPTIEMBRE DE 2018*
 
 Comete este delito, quien introduzca ganado bovino al Estado o zona de baja prevalencia y acreditada en la Entidad, sin serlo o lo movilice sin cumplir con la normatividad aplicable, al responsable, se le impondrán de seis meses a dos años de prisión y de cincuenta a cien días multa.
 
 ###### Artículo 201 Ter.
 
-*ADICIONADO, G.G. 19 DE SEPTIEMBRE DE 2018*
-
 A quien movilice ganado bovino declarado en cuarentena por autoridad agropecuaria competente o a quien utilice cualquier contaminante de los referidos en la Ley Federal de Sanidad Animal en el ganado, se le impondrán de uno a dos años de prisión y de ciento cincuenta a doscientos días multa.
 
 ###### Artículo 201 Quáter.
-
-*ADICIONADO, G.G. 19 DE SEPTIEMBRE DE 2018*
 
 Si la movilización a que se refiere el artículo anterior se realiza con fines de comercialización, se le impondrán al sujeto activo, de dos a cinco años de prisión y de trescientos a cuatrocientos días multa.
 
 ###### Artículo 201 Quinquies.
 
-*ADICIONADO, G.G. 19 DE SEPTIEMBRE DE 2018*
-
 A quien presente o pretenda documentar ganado bovino como nacido en una zona de baja prevalencia y acreditada en la Entidad, sin serlo, se le impondrán de dos a ocho años de prisión y de quinientos a mil días multa.
 
 En los casos de reincidencia en la comisión de las conductas descritas en los artículos anteriores o si se afecta el estatus zoosanitario del Estado, las penas se incrementarán hasta en un tercio.
 
-#### Capítulo II · DELITOS CONTRA EL TRABAJO Y LA PREVISION SOCIAL
+#### CAPITULO II · DELITOS CONTRA EL TRABAJO Y LA PREVISION SOCIAL
 
 ###### Artículo 202.
-
-*[N. DE E. DE CONFORMIDAD CON LO DISPUESTO EN EL TRANSITORIO QUINTO DEL DECRETO NÚMERO 178, PUBLICADO EN LA G.G. 20 DE OCTUBRE DE 2016, LAS REFERENCIAS AL SALARIO MÍNIMO COMO UNIDAD DE CUENTA, ÍNDICE, BASE, MEDIDA O REFERENCIA PARA DETERMINAR LA CUANTÍA DE LAS OBLIGACIONES Y SUPUESTOS PREVISTOS EN LOS REGLAMENTOS, ACUERDOS Y DEMÁS DISPOSICIONES JURÍDICAS SE ENTENDERÁN REFERIDAS A LA UNIDAD DE MEDIDA Y ACTUALIZACIÓN.]*
 
 Comete este delito el patrón que habitualmente y violando la Ley Federal del Trabajo:
 
@@ -2790,17 +2327,11 @@ II. Retenga, en todo o en parte, los salarios de los trabajadores por concepto d
 
 III. Pague los salarios de los trabajadores en tabernas, cantinas, prostíbulos o en cualquier otro lugar de vicio, excepto que se trate de empleados de esos lugares;
 
-(F. DE E., G.G. 3 DE ABRIL DE 2000)
-
 IV. Obligue a sus trabajadores a realizar jornadas sin descanso, que excedan de ocho horas en las labores diurnas y de siete en las nocturnas;
-
-*REFORMADA, G.G. 14 DE MARZO DE 2016*
 
 V. Imponga labores insalubres o peligrosas y trabajos nocturnos injustificados a un adulto mayor o a menores de dieciocho años.
 
 VI. No pague a sus trabajadores el salario mínimo que les corresponda.
-
-*ADICIONADA, G.G. 24 DE AGOSTO DE 2015*
 
 VII. Despida a los trabajadores por contar con una orden judicial de descuento de alimentos o un incidente de pensión alimenticia.
 
@@ -2810,121 +2341,71 @@ Al responsable de este delito se le impondrán de tres meses a un año de prisi�
 
 Al patrón que con el sólo propósito de eludir el cumplimiento de las obligaciones que le impone la Ley Federal del Trabajo, impute indebidamente a uno o más de sus trabajadores, la comisión de un delito o falta, se le impondrán de dos a cinco años de prisión y de treinta a trescientos cincuenta días multa.
 
-#### Capítulo III · OBSTRUCCION A LA INVERSION
+#### CAPÍTULO III · OBSTRUCCIÓN A LA INVERSIÓN
 
 ###### Artículo 203 Bis.
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 17 DE SEPTIEMBRE DE 2018*
-
 Incurre en el delito de obstrucción a la inversión el servidor público que desempeñe un empleo, cargo o comisión en alguno de los poderes del Estado, municipios u organismos auxiliares estatales o municipales, que en la tramitación, apertura, instalación, operación, ampliación o funcionamiento de obras, unidades económicas, inversiones o proyectos en el Estado de México, dolosamente:
-
-*REFORMADA, G.G. 5 DE ENERO DE 2021*
 
 I. Retrase notoriamente la substanciación de trámites, servicios, actos, procesos o procedimientos que la Ley de Competitividad y Ordenamiento Comercial del Estado de México, la Ley de Fomento Económico para el Estado de México, el Código Administrativo del Estado de México, la Ley de la Comisión de Impacto Estatal, los reglamentos respectivos, así como otras leyes de la materia le obligan a realizar en términos de las disposiciones jurídicas aplicables;
 
-*ADICIONADA, G.G. 7 DE SEPTIEMBRE DE 2016*
-
 II. Exija o solicite más requisitos de los señalados en las leyes u ordenamientos de la materia, para la substanciación del trámite, servicio, acto, proceso o procedimientos para autorizar una inversión económica.
-
-*ADICIONADA, G.G. 7 DE SEPTIEMBRE DE 2016*
 
 III. Solicite pagos no contemplados en la ley u ordenamientos en la materia para continuar los trámites, servicios, actos, procesos o Procedimientos que la ley le obliga a realizar, que obstruya una inversión económica.
 
-*REFORMADO, G.G. 17 DE SEPTIEMBRE DE 2018*
-
 También comete este delito la persona que dolosamente obstruya por cualquier medio ilícito, el desarrollo de proyectos de obras, unidades económicas o inversiones que hayan cumplido con los requisitos y trámites legales correspondientes para su ejecución.
-
-*REFORMADO, G.G. 17 DE SEPTIEMBRE DE 2018*
 
 Al responsable de este delito se le impondrá una pena de cinco a diez años de prisión y de mil a mil quinientos días multa, la destitución del cargo e inhabilitación de cinco a diez años para desempeñar empleo, cargo o comisión públicos.
 
-SUBTITULO CUARTO
+SUBTITULO CUARTO DELITOS CONTRA EL PLENO DESARROLLO Y LA DIGNIDAD DE LA PERSONA
 
-DELITOS CONTRA EL PLENO DESARROLLO Y LA DIGNIDAD DE LAS PERSONAS
-
-(F. DE E., G.G. 6 DE SEPTIEMBRE DE 2019)
-
-#### Capítulo I · DE LAS PERSONAS MENORES DE EDAD Y QUIENES NO TIENEN LA CAPACIDAD PARA COMPRENDER EL SIGNIFICADO DEL HECHO
+#### CAPITULO I · De las personas menores de edad y quienes no tienen la capacidad para comprender el significado del hecho.
 
 ###### Artículo 204.
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 25 DE NOVIEMBRE DE 2025*
-
 Comete el delito contra las personas menores de edad y quienes no tienen la capacidad para comprender el significado del hecho al que por cualquier medio, obligue, procure, induzca, coaccione, solicite, gestione, oferte, ofrezca o facilite a una persona menor de edad o quien no tenga la capacidad para comprender el significado del hecho o la capacidad de resistirlo, a realizar las siguientes conductas:
-
-*REFORMADO [N. DE E. ESTE PÁRRAFO], G.G. 27 DE AGOSTO DE 2021*
 
 I. Al consumo de bebidas alcohólicas, narcóticos o sustancias toxicas, se le impondrá pena de cuatro a ocho años de prisión y de quinientos a cuatro mil días multa.
 
-*DEROGADO SEGUNDO PÁRRAFO, G.G. 8 DE SEPTIEMBRE DE 2017*
-
-*REFORMADO, G.G. 8 DE SEPTIEMBRE DE 2017*
+Derogado.
 
 Se impondrá la pena señalada en el párrafo primero, al que organice o realice eventos, reuniones, fiestas o convivios al interior de inmuebles particulares, vendiendo o facilitando para el consumo de alcohol, drogas, estupefacientes a menores de 18 años o personas que no tengan la capacidad de comprender el significado del hecho, o personas que no tienen capacidad de resistir la conducta.
 
-*REFORMADA, G.G. 20 DE SEPTIEMBRE DE 2018*
-
 II. A formar parte de una asociación delictuosa o pandilla, se le impondrá pena de cinco a diez años de prisión y de quinientos a dos mil días multa.
-
-*ADICIONADO, G.G. 21 DE ENERO DE 2022*
 
 Si la finalidad de la asociación delictuosa o la pandilla es cometer delitos graves, se incrementará la pena en una tercera parte.
 
-*REFORMADA [N. DE E. ADICIONADA], G.G. 21 DE ENERO DE 2022*
-
 III. A fabricar, portar, usar o traficar armas prohibidas sin un fin licito, se le impondrá la pena de cinco a diez años de prisión y de trescientos a mil quinientos días multa.
-
-*ADICIONADA [N. DE E. REFORMADA], G.G. 21 DE ENERO DE 2022*
 
 IV. A realizar a través de cualquier medio y sin fines de lucro actos eróticos o sexuales, así como exhibiciones corporales, lascivas o sexuales, públicas o privadas, será castigado con pena de prisión de cinco a diez años de prisión y de mil a cuatro mil días multa.
 
-*REFORMADA, G.G. 25 DE NOVIEMBRE DE 2025*
-
 V. A establecer matrimonio, concubinato, cohabitación forzada o cualquier relación de hecho para vivir en conjunto y hacer una vida en común sin fines de lucro o a cambio de un pago en efectivo o en especie, a una persona menor de edad con alguien también menor de edad o con persona mayor de dieciocho años de edad, aun cuando sean los padres, quienes realicen las conductas antes descritas, se impondrá la pena de cinco a diez años de prisión y de mil a cuatro mil días multa. Las penas señaladas podrán incrementarse hasta en una mitad cuando se comenta con violencia o en contra de personas menores de edad que padezcan alguna discapacidad, o pertenezcan a algún pueblo o comunidad indígena o afromexicana.
 
-*REFORMADO, G.G. 21 DE ENERO DE 2022*
-
-A quien emplee, aun gratuitamente, a personas menores de dieciocho años o que no tengan la capacidad de comprender el significado del hecho o de resistirlo, utilizando sus servicios en lugares o establecimientos donde preponderantemente se expendan bebidas alcohólicas o sustancias tóxicas para su consumo inmediato o en lugares que por su naturaleza sean nocivos para el libre desarrollo de su personalidad o para su salud, se le aplicará prisión de dos a cuatro años y de mil a cinco mil días multa así como el cierre definitivo del establecimiento.
-
-*REFORMADO, G.G. 28 DE DICIEMBRE DE 2007*
+A quien emplee, aun gratuitamente, a personas menores de dieciocho años o que no tengan la capacidad de comprender el significado del hecho o de resistirlo, utilizando sus servicios en lugares o establecimientos donde preponderantemente se expendan bebidas alcohólicas o sustancias tóxicas para su consumo inmediato o en lugares que por su naturaleza sean nocivos para el libre desarrollo de su personalidad o para su salud, se le aplicará prisión dos a cuatro años y de mil a cinco mil días multa así como el cierre definitivo del establecimiento.
 
 A quien permita directa o indirectamente el acceso a personas menores de edad a escenas, espectáculos, obras gráficas o audiovisuales de carácter pornográfico, incluyendo la información generada o comunicada por medios electrónicos o cualquier otra tecnología se le aplicará prisión de seis meses a dos años y multa de cincuenta a trescientos días multa.
 
-*REFORMADO, G.G. 28 DE DICIEMBRE DE 2007*
-
 Al que ejecutare o hiciere ejecutar a otra persona actos de exhibicionismo corporal, eróticos o sexuales ante personas menores de edad o que no tengan la capacidad para comprender el significado del hecho o de resistirlo, se le impondrá pena de tres a seis años de prisión y de doscientos a mil días multa.
-
-*REFORMADO, G.G. 28 DE DICIEMBRE DE 2007*
 
 El que, por cualquier medio, venda, difunda o exhiba material pornográfico entre personas menores de edad o personas que no tengan la capacidad para comprender el significado del hecho o de resistirlo, será castigado con pena de prisión de seis meses a un año y de doscientos a quinientos días multa.
 
-*ADICIONADO, G.G. 14 DE MAYO DE 2021*
-
 La pena se aumentará hasta el doble, cuando una persona mayor de edad por medio del engaño, simule ser una niña, niño o adolescente, con el propósito de solicitar u obtener de esta, imágenes, audios, videos, o grabaciones de voz con contenido sexual explicito u actos de connotación sexual en las que participe, o con la finalidad de concertar un encuentro o acercamiento físico.
-
-*REFORMADO, G.G. 28 DE DICIEMBRE DE 2007*
 
 No se actualizará el delito tratándose de programas preventivos, educativos o informativos que diseñen e impartan las instituciones públicas, privadas o sociales, que tengan por objeto la educación sexual, educación sobre la función reproductiva, prevención de infecciones de transmisión sexual y embarazo de adolescentes.
 
-*ADICIONADO, G.G. 6 DE ENERO DE 2012*
-
 Las penas a que se refiere este artículo se incrementarán hasta en una mitad, cuando la conducta se realice en un radio menor o igual a quinientos metros de alguna estancia infantil, institución educativa, parques públicos o centros deportivos.
 
-*DEROGADO OCTAVO PÁRRAFO, G.G. 8 DE SEPTIEMBRE DE 2017*
+Derogado.
 
 ###### Artículo 205.
 
-*REFORMADO Y REUBICADO, G.G. 28 DE DICIEMBRE DE 2007*
-
 A quien pague o prometa pagar con dinero u otra ventaja de cualquier naturaleza a una persona menor de dieciocho años con la intención de tener cópula o sostener actos eróticos sexuales con ella, se le impondrá una pena de tres a seis años de prisión y de mil quinientos a dos mil días multa, sin perjuicio de las penas que correspondan por la comisión de otros delitos.
 
-Esta conducta se actualizará incluso cuando el pago o promesa de pago con dinero u otra ventaja de cualquier naturaleza sea para una tercera persona.
+Esta conducta se actualizará incluso cuando el pago o promesa de pago con dinero u otra ventaja de cualquier naturaleza sea para una tercera persona
 
-#### Capítulo I BIS · PEDERASTIA
+#### CAPÍTULO I BIS · Pederastia
 
 ###### Artículo 205 Bis.
-
-*REFORMADO [N. DE E. ADICIONADO], G.G. 27 DE AGOSTO DE 2021*
 
 Se aplicarán de nueve a dieciocho años de prisión y de setecientos cincuenta a dos mil doscientos cincuenta días multa, a quien se aproveche de la confianza, subordinación o superioridad que tiene sobre un menor de dieciocho años, derivada de su parentesco en cualquier grado, tutela, curatela, guarda o custodia, relación docente, religiosa, laboral, médica, cultural, doméstica o de cualquier índole y ejecute, obligue, induzca o convenza a ejecutar cualquier acto sexual, con o sin su consentimiento.
 
@@ -2938,11 +2419,9 @@ Además de las anteriores penas, el autor del delito perderá, en su caso, la pa
 
 Cuando el delito fuere cometido por un servidor público o un profesionista en ejercicio de sus funciones o con motivo de ellas, además de la pena de prisión antes señalada, será inhabilitado, destituido o suspendido, de su empleo público o profesión por un término igual a la pena impuesta.
 
-#### Capítulo II · UTILIZACION DE IMAGENES Y/O VOZ DE PERSONAS MENORES DE EDAD O PERSONAS QUE NO TIENEN LA CAPACIDAD PARA COMPRENDER EL SIGNIFICADO DEL HECHO PARA LA PORNOGRAFIA
+#### CAPITULO II · Utilización de imágenes y/o voz de personas menores de edad o personas que no tienen la capacidad para comprender el significado del hecho para la pornografía
 
 ###### Artículo 206.
-
-*REFORMADO, G.G. 28 DE DICIEMBRE DE 2007*
 
 Comete el delito de utilización de imágenes y/o voz de personas menores de edad o personas que no tienen la capacidad para comprender el significado del hecho para la pornografía, el que realice las siguientes conductas:
 
@@ -2954,17 +2433,13 @@ III. Posea intencionalmente para cualquier fin, imágenes, sonidos o la voz de p
 
 IV. Financie, dirija, administre o supervise cualquiera de las actividades anteriores con la finalidad de que se realicen las conductas previstas en las fracciones anteriores.
 
-Al autor de los delitos previstos en las fracciones I y II se le impondrá pena (sic) siete a doce años de prisión y de quinientos a tres mil días multa. Al autor de los delitos previstos en la fracción III se le impondrá la pena de seis a diez años de prisión y de quinientos a mil días multa. A quien cometa el delito previsto en la fracción IV, se le impondrá pena de prisión de diez a catorce años y de mil a dos mil días multa.
+Al autor de los delitos previstos en las fracciones I y II se le impondrá pena siete a doce años de prisión y de quinientos a tres mil días multa. Al autor de los delitos previstos en la fracción III se le impondrá la pena de seis a diez años de prisión y de quinientos a mil días multa. A quien cometa el delito previsto en la fracción IV, se le impondrá pena de prisión de diez a catorce años y de mil a dos mil días multa.
 
-Las anteriores sanciones se impondrán sin perjuicio de las penas que correspondan por la comisión de los delitos contemplados en el capítulo noveno del subtítulo tercero "delitos contra la libertad y la seguridad", del título tercero "delitos contra las personas", del libro segundo del Código Penal del Estado de México.
+Las anteriores sanciones se impondrán sin perjuicio de las penas que correspondan por la comisión de los delitos contemplados en el capítulo noveno del subtítulo tercero “delitos contra la libertad y la seguridad”, del título tercero “delitos contra las personas”, del libro segundo del Código Penal del Estado de México.
 
 ###### Artículo 207.
 
-*REFORMADO, G.G. 28 DE DICIEMBRE DE 2007*
-
 Las penas que resulten aplicables por los delitos previstos en los capítulos I y II de este título se aumentarán hasta en una mitad más de acuerdo con lo siguiente:
-
-*REFORMADA, G.G. 2 DE SEPTIEMBRE DE 2011*
 
 I. Si el sujeto activo se valiese de la función pública, la profesión u oficio que desempeña, aprovechándose de los medios o circunstancias que ellos le proporcionan. En este caso, además, se le destituirá del empleo, cargo o comisión públicos e inhabilitará de ocho a veinte años para desempeñar otro, o se le suspenderá del ejercicio de la profesión u oficio por un tiempo igual al de la pena de prisión impuesta; y
 
@@ -2972,91 +2447,57 @@ II. Si el sujeto activo del delito tiene parentesco por consanguinidad, afinidad
 
 ###### Artículo 208.
 
-*REFORMADO, G.G. 28 DE DICIEMBRE DE 2007*
-
 Los sujetos activos de los delitos a que se refiere este capítulo quedarán inhabilitados para ser tutores o curadores.
 
-#### Capítulo III · LENOCINIO
+#### CAPÍTULO III · LENOCINIO
 
 ###### Artículo 209.
 
-*REFORMADO, G.G. 28 DE DICIEMBRE DE 2007*
-
 Comete el delito de lenocinio quien habitual o reiteradamente obtenga una ventaja económica u otro beneficio procedente de los servicios sexuales de otra persona mayor de edad. A quien cometa este delito se le aplicará prisión de dos a seis años y de quinientos a mil días multa.
 
-###### Artículo 209 BIS.
-
-*ADICIONADO, G.G. 28 DE DICIEMBRE DE 2007*
+###### Artículo 209 bis.
 
 A quien administre, sostenga, supervise o financie directa o indirectamente prostíbulos, casas de citas o lugares donde se lleven a cabo las conductas señaladas en el artículo anterior se le sancionará con una pena de dos a cinco años de prisión y de mil a dos mil días multas.
 
 ###### Artículo 210.
 
-*REFORMADO, G.G. 28 DE DICIEMBRE DE 2007*
-
 Si los delitos de que hablan los artículos anteriores fueran cometidos al amparo de una persona jurídica colectiva o con medios que ésta proporcione para tal fin a los delincuentes, el juez ordenará la disolución la empresa.
 
-#### Capítulo IV · DISCRIMINACION
+#### CAPÍTULO IV · DISCRIMINACIÓN
 
 ###### Artículo 211.
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 20 DE DICIEMBRE DE 2016*
-
 Se impondrán de uno a tres años de prisión o de veinticinco a cien días de trabajo en favor de la comunidad y de cincuenta a doscientos días multa al que, por razón de origen étnico o nacional, género, edad, discapacidades, condición social, trabajo o profesión, condiciones de salud, religión, opiniones, preferencias sexuales, estado civil o alguna otra que atente contra la dignidad humana y tenga por efecto impedir, menoscabar o anular el reconocimiento o el ejercicio de los derechos fundamentales en condiciones de equidad e igualdad de oportunidades y de trato a las personas:
-
-*REFORMADA [N. DE E. ADICIONADA], G.G. 24 DE AGOSTO DE 2012*
 
 I. Provoque o incite al odio o a la violencia;
 
-*REFORMADA [N. DE E. ADICIONADA], G.G. 24 DE AGOSTO DE 2012*
-
 II. Niegue o retarde a una persona un trámite, servicio o una prestación a la que tenga derecho;
-
-*REFORMADA [N. DE E. ADICIONADA], G.G. 24 DE AGOSTO DE 2012*
 
 III. Repudie, desprecie, veje o excluya a alguna persona o grupo de personas; o
 
-*REFORMADA [N. DE E. ADICIONADA], G.G. 24 DE AGOSTO DE 2012*
-
 IV. Niegue o restrinja derechos laborales.
-
-*REFORMADO [N. DE E. ADICIONADO], G.G. 24 DE AGOSTO DE 2012*
 
 Si las conductas descritas en este artículo las realiza un servidor público, se aumentará en una mitad la pena prevista en el primer párrafo del presente artículo y, además, se le destituirá e inhabilitara para el desempeño de cualquier cargo, empleo o comisión públicos, por el mismo tiempo de la privación de la libertad impuesta.
 
-*REFORMADO [N. DE E. ADICIONADO], G.G. 24 DE AGOSTO DE 2012*
-
 No serán consideradas discriminatorias todas aquellas medidas tendientes a la protección de los grupos socialmente desfavorecidos.
-
-*REFORMADO [N. DE E. ADICIONADO], G.G. 24 DE AGOSTO DE 2012*
 
 Este delito se perseguirá por querella.
 
-#### Capítulo V · PROVOCACION DE UN DELITO Y APOLOGIA DE ESTE O DE ALGUN VICIO
+#### CAPÍTULO V · PROVOCACIÓN DE UN DELITO Y APOLOGÍA DE ESTE O DE ALGÚN VICIO
 
 ###### Artículo 211 Bis.
 
-*REFORMADO [N. DE E. REUBICADO, ANTES ARTÍCULO 211], G.G. 24 DE AGOSTO DE 2012*
-
 Al que provoque públicamente a cometer un delito, o haga la apología de éste o de algún vicio, si el delito no se ejecutare, se le impondrán de tres a seis meses de prisión y de treinta a sesenta días multa. En caso contrario, se impondrá la pena que le corresponda como instigador del delito cometido.
-
-*REFORMADO, G.G. 28 DE NOVIEMBRE DE 2014*
 
 Se excluye de este delito, al servidor público que en cumplimiento de su deber realice alguno de los actos de investigación reconocidos en el Código Nacional de Procedimientos Penales, siempre y cuando ejerza su función en términos de las disposiciones jurídicas aplicables.
 
-#### Capítulo VI · VIOLENCIA EJERCIDA A TRAVÉS DE LAS TECNOLOGÍAS DE LA INFORMACIÓN Y LA COMUNICACIÓN
+#### CAPÍTULO VI · VIOLENCIA EJERCIDA A TRAVÉS DE LAS TECNOLOGÍAS DE LA INFORMACIÓN Y LA COMUNICACIÓN
 
 ###### Artículo 211 Ter.
 
-*ADICIONADO, G.G. 5 DE SEPTIEMBRE DE 2019*
-
 A quien con la anuencia del sujeto pasivo, haya obtenido imágenes, audios, textos, grabaciones de voz o contenidos audiovisuales de naturaleza erótico, sexual o pornográfico; y las revele, publique, difunda o exhiba sin consentimiento de la víctima, a través de cualquier tecnología de la información y la comunicación, se le impondrá de uno a cinco años de prisión y multa de doscientas a quinientas unidades de medida y actualización.
 
-*ADICIONADO, G.G. 14 DE MAYO DE 2021*
-
 La misma pena se aplicará a la persona que le sea entregada por parte de la o el receptor original, a través de cualquiera de los medios previstos en el párrafo anterior, o bien encuentre en algún medio físico o cualquier tecnología de la información, comunicación o transmisión de datos, el material señalado y publique, difunda, adquiera, intercambie o comparta por cualquier medio sin el consentimiento de la persona que aparece en el mismo.
-
-*REFORMADO, G.G. 14 DE MAYO DE 2021*
 
 Las penas y sanciones referidas en los párrafos anteriores, se aumentarán hasta una mitad cuando el sujeto activo sea o haya sido la o el cónyuge, concubina o concubinario o haya tenido alguna relación sentimental, afectiva, de confianza, laboral o análoga con la víctima, o haya cometido la conducta con fines lucrativos o haciendo uso de su calidad de servidor público y cuando sin el consentimiento expreso de las personas involucradas, por cualquier medio obtenga grabaciones, fotografías, filmaciones o capte la imagen o audio con contenido erótico, sexual, de actos íntimos, interpersonales, efectuados en lugar privado, y las publique, difunda, exhiba o propague sin el consentimiento de las personas involucradas.
 
@@ -3064,21 +2505,13 @@ Este delito se perseguirá por querella de la parte de la ofendida.
 
 ###### Artículo 211 Quater.
 
-*REFORMADO, G.G. 14 DE MAYO DE 2021*
-
 A quien coaccione, intimide, hostigue, exija o engañe a otra persona, para la elaboración o remisión de imágenes o grabaciones de voz o contenidos audiovisuales de naturaleza erótico, sexual o pornográfico bajo la amenaza de revelar, publicar, difundir o exhibir sin su consentimiento el material de la misma naturaleza que previamente la víctima le haya compartido directamente o que haya obtenido por cualquier otro medio, o bien, con la finalidad de concertar un encuentro o acercamiento físico, se le impondrá de tres a siete años de prisión y multa de doscientas a cuatrocientas unidades de medida y actualización.
 
-*REFORMADO, G.G. 30 DE SEPTIEMBRE DE 2025*
-
 Asimismo, a quien mediante amenazas y engaños, haciendo uso de las tecnologías de la información y la comunicación o cualquier otro medio escrito, electrónico o de mensajería, pretenda o logre concertar un encuentro o acercamiento físico con una persona para obtener concesiones de índole sexual o material audiovisual con contenido explícito, se le impondrá de cuatro a ocho años de prisión y multa de doscientas a cuatrocientas unidades de medida y actualización.
-
-*REFORMADO, G.G. 30 DE SEPTIEMBRE DE 2025*
 
 La pena se aumentará hasta el doble, independientemente de que exista coacción, intimidación, hostigamiento, amenazas y engaños, cuando la víctima sea menor de edad, requiera apoyos para comprender el significado de los hechos o requiera apoyos extraordinarios; así también, cuando para la obtención de imágenes o grabaciones de voz o contenidos audiovisuales de naturaleza erótico, sexual o pornográfico, la víctima se encuentre en estado de ebriedad o bajo el influjo de drogas, enervantes y otras análogas que produzcan efectos similares y que les hagan perder el control de su persona.
 
 ###### Artículo 211 Quinquies.
-
-*ADICIONADO, G.G. 5 DE SEPTIEMBRE DE 2019) (F. DE E., G.G. 6 DE SEPTIEMBRE DE 2019*
 
 Las penas a que se refieren los dos artículos anteriores, se aumentarán hasta el doble cuando el delito se cometa en contra de una persona menor de dieciocho años o que no tenga la capacidad de comprender el significado del hecho o que por cualquier causa no pueda resistirlo, aun y cuando mediare su consentimiento.
 
@@ -3086,17 +2519,13 @@ Esta conducta será perseguida de oficio.
 
 ###### Artículo 211 Quinquies 1.
 
-*ADICIONADO, G.G. 17 DE DICIEMBRE DE 2025*
-
 Se impondrán las mismas penas previstas en el primer párrafo del artículo 211 Ter, a quien haciendo uso de la inteligencia artificial, manipule imágenes, audios o videos de contenido íntimo sexual, para crear hechos falsos con apariencia real, con el propósito de almacenar, exponer, distribuir, difundir, exhibir, reproducir, transmitir, comercializar, ofertar, intercambiar y/o compartirlos a través de materiales impresos, correo electrónico, mensajes telefónicos, redes sociales o cualquier otro medio tecnológico, sin consentimiento expreso, voluntario, genuino y deseado de las personas que en ellos aparecen.
 
 Para efectos del párrafo anterior, se entenderá por inteligencia artificial cualquier aplicación, programa o tecnología que tenga la capacidad de analizar fotografías, audios, videos o cualquier otro material gráfico, y efectúe ajustes automáticos para hacerles cualquier tipo de alteración o modificación.
 
-#### Capítulo VII · DELITOS CONTRA EL LIBRE DESARROLLO DE LA PERSONALIDAD Y LA IDENTIDAD SEXUAL
+#### CAPÍTULO VII · DELITOS CONTRA EL LIBRE DESARROLLO DE LA PERSONALIDAD Y LA IDENTIDAD SEXUAL
 
 ###### Artículo 211 Sexies.
-
-*ADICIONADO, G.G. 5 DE MARZO DE 2021*
 
 A quien someta, coaccione u obligue a otro, a recibir o realizar procedimientos o métodos con la finalidad de cambiar su orientación sexual, y derivado de éstos se afecte su integridad física o psicológica, se le impondrá de uno a tres años de prisión o de veinticinco a cien días de trabajo en favor de la comunidad y de cincuenta a doscientos días multa.
 
@@ -3110,23 +2539,21 @@ En el caso de los dos párrafos anteriores, el delito se perseguirá de oficio.
 
 Las sanciones previstas en este artículo se impondrán con independencia de las que correspondan por la comisión de otro u otros delitos.
 
-SUBTITULO QUINTO
+SUBTITULO QUINTO DELITOS CONTRA LA FAMILIA
 
-DELITOS CONTRA LA FAMILIA
-
-#### Capítulo I · DELITOS CONTRA EL ESTADO CIVIL DE LAS PERSONAS
+#### CAPITULO I · DELITOS CONTRA EL ESTADO CIVIL DE LAS PERSONAS
 
 ###### Artículo 212.
 
-A quien con el fin de alterar el estado civil, suprima, altere o usurpe el estado civil de otro, registre un nacimiento inexistente o substituya a un niño por otro, se le impondrán de seis meses a seis años de prisión y de cincuenta a cuatrocientos días multa.
+A quien con el fin de alterar el estado civil, suprima, altere o usurpe el estado civil de otro, registre un nacimiento inexistente o substituya a un niño por otro, se le impondrán de seis meses a seis años de prisión y de cincuenta a cuatrocientos días multa
 
-#### Capítulo II · MATRIMONIOS ILEGALES
+#### CAPITULO II · MATRIMONIOS ILEGALES
 
 ###### Artículo 213.
 
 Al que contraiga o autorice matrimonio con conocimiento de la existencia de un impedimento, o sin que hayan transcurrido los términos suspensivos que para contraerlo señala la ley civil, se le impondrán de seis meses a dos años de prisión y de treinta a doscientos cincuenta días multa.
 
-#### Capítulo III · BIGAMIA
+#### CAPITULO III · BIGAMIA
 
 ###### Artículo 214.
 
@@ -3142,11 +2569,9 @@ A los testigos y a las personas que intervengan en la celebración del nuevo mat
 
 El término para la prescripción de la bigamia, empezará a correr desde que uno de los dos matrimonios haya quedado disuelto por la muerte de uno de los cónyuges, o que el segundo haya sido declarado nulo. El término de la prescripción del matrimonio ilegal empieza a correr desde la disolución del matrimonio o por la muerte de uno de los cónyuges.
 
-#### Capítulo IV · INCUMPLIMIENTO DE OBLIGACIONES
+#### CAPÍTULO IV · INCUMPLIMIENTO DE OBLIGACIONES
 
 ###### Artículo 217.
-
-*REFORMADO, G.G. 12 DE AGOSTO DE 2011*
 
 Comete el delito de incumplimiento de obligaciones, quien incurra en las siguientes conductas:
 
@@ -3154,13 +2579,9 @@ I. El que estando obligado por la ley, sin motivo justificado abandone a sus des
 
 II. El que intencionalmente se coloque en estado de insolvencia, con el objeto de eludir el cumplimiento de las obligaciones alimentarias que la ley determina, se le impondrán de dos a siete años de prisión y de treinta a trescientos días multa. El órgano jurisdiccional determinará la aplicación del producto del trabajo que realice el inculpado, para satisfacer las obligaciones alimentarias a su cargo; y
 
-*REFORMADA, G.G. 15 DE DICIEMBRE DE 2014*
-
 III. El padre, madre, tutor o quien tenga legalmente la custodia de un menor de edad, que por incurrir en negligencia u omisión en más de una ocasión en las obligaciones que le impone la ley, ponga en riesgo la salud mental o física del menor, se le impondrán de tres a ocho años de prisión y de cincuenta a trescientos cincuenta días multa.
 
-*REFORMADO, G.G. 21 DE AGOSTO DE 2020*
-
-El Ministerio Público solicitará al Sistema Estatal para el Desarrollo Integral de la Familia, información sobre (sic) antecedentes a que se refiere este artículo; asimismo podrá solicitar a la Dirección del Registro Civil del Estado de México información relacionada con quienes tengan la calidad de acreedor alimentario, en los términos de las disposiciones jurídicas aplicables.
+El Ministerio Público solicitará al Sistema Estatal para el Desarrollo Integral de la Familia, información sobre antecedentes a que se refiere este artículo; asimismo podrá solicitar a la Dirección del Registro Civil del Estado de México información relacionada con quienes tengan la calidad de acreedor alimentario, en los términos de las disposiciones jurídicas aplicables.
 
 Este delito se perseguirá por querella, salvo cuando los ofendidos sean menores de edad o incapaces; en cuyo caso, se perseguirá de oficio. En el caso de las fracciones I y II, para que el perdón concedido por el ofendido pueda extinguir la pretensión punitiva, deberá el inculpado pagar todas las cantidades que hubiere dejado de ministrar por concepto de alimentos y garantizará el pago futuro de los mismos, por un término no menor a un año.
 
@@ -3168,47 +2589,31 @@ Al inculpado de este delito, además de las sanciones señaladas, se le impondr�
 
 El inculpado de este delito, durante la investigación del mismo y al rendir su declaración, será apercibido por el Ministerio Público para que se abstenga de realizar cualquier conducta que pudiere causar daño a los pasivos.
 
-*ADICIONADO, G.G. 6 DE SEPTIEMBRE DE 2011*
-
 En los casos de reincidencia del delito de incumplimiento de obligaciones alimentarias, las penas a que se refiere este artículo se incrementarán hasta en una mitad.
 
-#### Capítulo V · VIOLENCIA FAMILIAR
+#### CAPÍTULO V · VIOLENCIA FAMILIAR
 
 ###### Artículo 218.
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 15 DE DICIEMBRE DE 2014*
-
 Al integrante de un núcleo familiar que haga uso de la violencia física o moral en contra de otro integrante de ese núcleo que afecte o ponga en peligro su integridad física, psíquica o ambas, o cause menoscabo en sus derechos, bienes o valores de algún integrante del núcleo familiar, se le impondrán de tres a siete años de prisión y de doscientos a seiscientos días multa y tratamiento psicoterapéutico, psicológico, psiquiátrico o reeducativo, sin perjuicio de las penas que correspondan por otros delitos que se consumen.
-
-*ADICIONADO, G.G. 13 DE SEPTIEMBRE DE 2016*
 
 En caso de que existan datos que establezcan que se han cometido amenazas o advertencias de causar algún daño, en contra de la víctima, denunciante o terceros, derivado de la noticia criminal que se haya hecho del conocimiento de la autoridad, la pena se incrementará hasta en una mitad.
 
 Por núcleo familiar debe entenderse el lugar en donde habitan o concurran familiares o personas con relaciones de familiaridad en intimidad, o el vínculo de mutua consideración y apoyo que existe entre las personas con base en la filiación o convivencia fraterna.
 
-*REFORMADO, G.G. 13 DE SEPTIEMBRE DE 2016*
-
 Este delito se perseguirá por querella, salvo cuando los ofendidos sean menores de edad, incapaces, mujeres o adultos mayores; en cuyo caso, se perseguirá de oficio.
 
 El inculpado de este delito, durante la investigación del mismo y al rendir su declaración, será apercibido por el Ministerio Público para que se abstenga de realizar cualquier conducta que pudiere causar daño a los pasivos.
 
-*REFORMADO, G.G. 27 DE JUNIO DE 2014*
-
 Si el inculpado de este delito lo cometiese de manera reiterada, o en contra de una persona mayor de sesenta años, se le impondrá la perdida de los derechos hereditarios, los inherentes a la patria potestad, tutela o guarda y cuidado del menor o incapaz agraviado, a quien tenga el ejercicio de ésta, por resolución judicial.
 
-*ADICIONADO, G.G. 27 DE JUNIO DE 2014*
-
 Las penas previstas en el presente artículo se elevarán hasta en un tercio, si se comete en agravio de una persona mayor de sesenta años.
-
-*ADICIONADO, G.G. 18 DE DICIEMBRE DE 2014*
 
 A quien condicione a un adulto mayor el acceso y permanencia a su propio domicilio, o cualquiera de sus bienes inmuebles, le restrinja o condicione el uso de sus bienes muebles; presione por medio de la violencia física o moral para que teste o cambie su testamento a favor de un tercero, disponga sin la autorización correspondiente de los recursos económicos del pasivo; o sustraiga, despoje, retenga o condicione la entrega de los documentos de identidad o de acceso a los servicios de salud y de asistencia social, en perjuicio de una persona adulta mayor, la pena aumentará hasta en una mitad.
 
 ###### Artículo 218 Bis.
 
-*ADICIONADO, G.G. 20 DE MARZO DE 2026*
-
-Comete el delito de violencia vicaria, el hombre que realice cualquier acto u omisión con el objetivo de causar perjuicio o daño a las mujeres, se dirige contra las hijas y/o hijos, familiares o personas allegadas, ya sea que se tenga o se haya tenido relación de matrimonio o concubinato; o mantenga o se haya mantenido una relación de hecho con la persona agresora; lo anterior aplica incluso cuando no se cohabite en el mismo domicilio, se configurará el delito de (sic) cuando el sujeto activo:
+Comete el delito de violencia vicaria, el hombre que realice cualquier acto u omisión con el objetivo de causar perjuicio o daño a las mujeres, se dirige contra las hijas y/o hijos, familiares o personas allegadas, ya sea que se tenga o se haya tenido relación de matrimonio o concubinato; o mantenga o se haya mantenido una relación de hecho con la persona agresora; lo anterior aplica incluso cuando no se cohabite en el mismo domicilio, se configurará el delito de cuando el sujeto activo:
 
 I. Amenace con causar daño a las hijas e hijos;
 
@@ -3230,15 +2635,11 @@ A quien cometa este delito se le impondrá una pena de cuatro a ocho años de pr
 
 ###### Artículo 218 Ter.
 
-*ADICIONADO, G.G. 20 DE MARZO DE 2026*
-
 En los casos de violencia familiar y/o violencia vicaria el Ministerio Público exhortará a la persona imputada para que se abstenga de cualquier conducta que pudiere resultar ofensiva para la víctima, acordará las medidas preventivas y solicitará las medidas precautorias que considere pertinentes para salvaguardar la integridad física o psíquica de la misma y, solicitará las órdenes de protección que establece la Ley de Acceso de las Mujeres a una Vida Libre de Violencia del Estado de México.
 
-#### Capítulo VI · TRAFICO DE MENORES
+#### CAPITULO VI · TRAFICO DE MENORES
 
 ###### Artículo 219.
-
-(F. DE E., G.G. 3 DE ABRIL DE 2000)
 
 Al que con el consentimiento de un ascendiente que ejerza la patria potestad o de quien tenga a su cargo la custodia de un menor, aunque ésta no haya sido declarada, o sin el consentimiento de aquél, lo entregue ilegítimamente a un tercero para su custodia definitiva, a cambio de un beneficio económico, se le impondrán de tres a diez años de prisión y de cincuenta a cuatrocientos días multa.
 
@@ -3248,13 +2649,13 @@ Si la entrega definitiva del menor se hace sin la finalidad de obtener un benefi
 
 Además de las sanciones señaladas, se privará de los derechos de la patria potestad, tutela o custodia, en su caso, a quienes teniendo el ejercicio de éstas, cometan el delito a que se refiere este artículo.
 
-#### Capítulo VII · EXPLOTACION DE PERSONAS
+#### CAPITULO VII · EXPLOTACION DE PERSONAS
 
 ###### Artículo 220.
 
-(DEROGADO, G.G. 28 DE DICIEMBRE DE 2007)
+Derogado
 
-#### Capítulo VIII · INCESTO
+#### CAPITULO VIII · INCESTO
 
 ###### Artículo 221.
 
@@ -3262,21 +2663,19 @@ A los ascendientes que tengan cópula con sus descendientes, teniendo conocimien
 
 Se impondrá esta última sanción en caso de incesto entre hermanos.
 
-#### Capítulo IX · ADULTERIO
+#### CAPITULO IX · Derogado
 
 ###### Artículo 222.
 
-(DEROGADO, G.G. 12 DE NOVIEMBRE DE 2013)
+Derogado.
 
 ###### Artículo 223.
 
-(DEROGADO, G.G. 12 DE NOVIEMBRE DE 2013)
+Derogado.
 
-SUBTITULO SEXTO
+SUBTITULO SEXTO DELITOS CONTRA EL RESPETO A LOS MUERTOS Y VIOLACIONES A LAS LEYES DE INHUMACION Y EXHUMACION
 
-DELITOS CONTRA EL RESPETO A LOS MUERTOS Y VIOLACIONES A LAS LEYES DE INHUMACION Y EXHUMACION
-
-#### Capítulo UNICO · Capítulo UNICO
+#### CAPITULO UNICO
 
 ###### Artículo 224.
 
@@ -3306,87 +2705,49 @@ Se impondrán de cuatro a ocho años de prisión y de cuarenta a doscientos día
 
 ###### Artículo 227 Bis.
 
-*REFORMADO, G.G. 24 DE NOVIEMBRE DE 2023*
-
-A la persona que sin tratarse de programas preventivos, educativos o informativos que diseñen e impartan las instituciones públicas, privadas o sociales, que tengan por objeto la educación; que realice actos de difusión, entrega, publicación, transmisión, distribución, videograbación, reproducción, exposición, filmación, fotografía o compartan, oferten e intercambien imágenes relacionadas con cadáveres de personas, causando menoscabo en la dignidad, el honor y la intimidad de la víctima o la seguridad, paz y privacidad de sus familiares, se le impondrá de cuatro a ocho años de prisión y multa de quinientas a mil veces el valor diario de la Unidad de Medida y Actualización, así como la reparación integral del daño.
-
-Cuando en la comisión de este delito participen servidores públicos de Salud, Protección Civil, Seguridad Pública, Procuración y Administración de Justicia, o cualquier otro inherente a la cadena de justicia, que por su empleo, cargo o comisión tengan acceso a la información y documentos relacionados con objetos, indicios, evidencias, hallazgos o instrumentos vinculados a un procedimiento penal o a una investigación relacionada con un hecho delictivo, se le impondrá de tres a siete años de prisión y multa de trescientas a ochocientas veces el valor diario de la Unidad de Medida y Actualización en el momento de cometerse el delito.
+A la persona que sin tratarse de programas preventivos, educativos o informativos que diseñen e impartan las instituciones públicas, privadas o sociales, que tengan por objeto la educación; que realice actos de difusión, entrega, publicación, transmisión, distribución, videograbación, reproducción, exposición, filmación, fotografía o compartan, oferten e intercambien imágenes relacionadas con cadáveres de personas, causando menoscabo en la dignidad, el honor y la intimidad de la víctima o la seguridad, paz y privacidad de sus familiares, se le impondrá de cuatro a ocho años de prisión y multa de quinientas a mil veces el valor diario de la Unidad de Medida y Actualización, así como la reparación integral del daño. Cuando en la comisión de este delito participen servidores públicos de Salud, Protección Civil, Seguridad Pública, Procuración y Administración de Justicia, o cualquier otro inherente a la cadena de justicia, que por su empleo, cargo o comisión tengan acceso a la información y documentos relacionados con objetos, indicios, evidencias, hallazgos o instrumentos vinculados a un procedimiento penal o a una investigación relacionada con un hecho delictivo, se le impondrá de tres a siete años de prisión y multa de trescientas a ochocientas veces el valor diario de la Unidad de Medida y Actualización en el momento de cometerse el delito.
 
 Cuando el sujeto pasivo de este delito sean mujeres, niñas, niños, adolescentes o persona en situación de vulnerabilidad, la pena se incrementará hasta en una mitad más de la que le corresponda.
 
-SUBTITULO SEPTIMO
+SUBTITULO SEPTIMO DELITOS CONTRA EL AMBIENTE
 
-DELITOS CONTRA EL AMBIENTE
-
-#### Capítulo I · Capítulo I
+#### CAPITULO I
 
 ###### Artículo 228.
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 18 DE JULIO DE 2013*
-
 Al que en contravención a las disposiciones legales en materia de protección al ambiente o normas técnicas ambientales:
-
-*REFORMADA, G.G. 17 DE MARZO DE 2026*
 
 I. Derribe, queme, destruya o trasplante un árbol en la vía pública o afecte dolosamente áreas verdes o jardineras públicas, sin autorización correspondiente;
 
-*REFORMADA, G.G. 17 DE MARZO DE 2026*
-
 II. Provoque por cualquier medio enfermedades, o la dispersión de plagas, en plantas, cultivos agrícolas o bosques, generando daño a la salud pública o desequilibrio ecológico;
-
-*REFORMADA, G.G. 17 DE MARZO DE 2026*
 
 III. Provoque o inicie intencionalmente un incendio forestal, o contribuya a su propagación;
 
-*REFORMADA, G.G. 17 DE MARZO DE 2026*
-
 IV. Descargue, deposite, infiltre o derrame aguas residuales de carácter industrial, comercial, de servicios o agropecuarios, lixiviados, microplásticos, sustancias químicas peligrosas, desechos o cualquier otra sustancia contaminante, en aguas, suelos, subsuelos, cuerpos de agua o acuíferos de jurisdicción estatal o municipal, causando daño o generando un riesgo a la salud pública, la flora, la fauna o los ecosistemas;
-
-*REFORMADA, G.G. 17 DE MARZO DE 2026*
 
 V. Emita a la atmósfera gases, humos, polvos, líquidos, partículas, olores, ruidos, energía térmica, compuestos orgánicos volátiles, contaminantes climáticos de corta vida o cualquier otra sustancia contaminante, en contravención a las disposiciones ambientales correspondientes y sin aplicar las medidas de mitigación o control necesarias, que causen o puedan causar daños a la salud o al medio ambiente;
 
-*REFORMADA, G.G. 17 DE MARZO DE 2026*
-
 VI. Genere emisiones de ruido, vibraciones, energía lumínica o térmica, contaminación visual u olores perjudiciales, en zonas de jurisdicción estatal o municipal que excedan los límites máximos permisibles establecidos en las Normas Oficiales Mexicanas y que causen o puedan causar daños al ambiente, a la fauna silvestre, a los ecosistemas o a la salud pública;
-
-*REFORMADA, G.G. 17 DE MARZO DE 2026*
 
 VII. Realice obras o actividades, sujetas a Evaluación Técnica de Impacto en materia Ambiental sin contar con la autorización correspondiente o sin implementar las medidas preventivas y correctivas impuestas por la autoridad competente, causando con ello desequilibrios ecológicos o daños a los ecosistemas;
 
-*REFORMADA, G.G. 17 DE MARZO DE 2026*
-
 VIII. Rebase el doble los parámetros y límites permisibles establecidos en las normas oficiales mexicanas o normas técnicas estatales aplicables;
-
-*REFORMADA, G.G. 17 DE MARZO DE 2026*
 
 IX. Preste servicios de guarda, custodia, reparación o depósito de vehículos, maquinaria o residuos peligrosos sin contar con autorización de impacto y riesgo ambiental, y
 
-*REFORMADA, G.G. 17 DE MARZO DE 2026*
-
 X. Guarde, comercialice, deposite o almacene vehículos de desecho, autopartes usadas u otros residuos sujetos a responsabilidad extendida del productor, sin contar con autorización de impacto ambiental.
-
-*REFORMADO, G.G. 17 DE MARZO DE 2026*
 
 A los responsables de este delito se les impondrá prisión de tres a diez años y multa de treinta a ciento cincuenta Unidades de Medida y Actualización.
 
-*ADICIONADO, G.G. 17 DE MARZO DE 2026*
-
 Se podrá incrementar la pena de uno a dos años de prisión y de quinientas a mil Unidades de Medida y Actualización, cuando las conductas previstas en el presente artículo sean realizadas por personas servidoras públicas con el propósito de obtener un lucro o beneficio económico, directamente o a través de terceros, o cuando exista participación o colaboración para la comisión del delito.
-
-*ADICIONADO, G.G. 17 DE MARZO DE 2026*
 
 Cuando la conducta prevista en la fracción III se realice dentro de un Área Natural Protegida, la pena será de cinco a doce años de prisión y de ciento cincuenta a trescientas Unidades de Medida y Actualización.
 
 ###### Artículo 228 Bis.
 
-*REFORMADO, G.G. 17 DE MARZO DE 2026*
-
 Al que ilícitamente posea, adquiera, venda, reciba, transporte o almacene materiales o residuos peligrosos cuya regulación corresponda al ámbito de competencia estatal, conforme a la legislación aplicable, se le impondrán de dos a seis años de prisión y multa de doscientas a cuatrocientas Unidades de Medida y Actualización.
 
 ###### Artículo 229.
-
-*REFORMADO, G.G. 17 DE MARZO DE 2026*
 
 Se impondrán de diez a veinte años de prisión y de mil a mil quinientas Unidades de Medida y Actualización a quien, sin autorización de la autoridad competente realice, auxilie, coopere, consienta o participe en la transportación, almacenamiento, distribución, procesamiento, comercialización o destrucción de productos forestales, incluidos maderas, leñas, resinas, cortezas u otros bienes provenientes de los montes o bosques, cualquiera que sea el régimen de propiedad, tenencia o posesión de la tierra.
 
@@ -3412,8 +2773,6 @@ Los instrumentos, vehículos y efectos del delito serán asegurados de oficio po
 
 ###### Artículo 229 Bis.
 
-*ADICIONADO, G.G. 17 DE MARZO DE 2026*
-
 No serán punibles las siguientes actividades, siempre que se realicen sin fines de lucro, con fines culturales, domésticos o comunitarios, y en volúmenes no mayores a medio metro cúbico mensual por hogar o unidad comunitaria:
 
 a) El uso de leña o material leñoso de origen forestal no industrializado para consumo doméstico, elaboración de artesanías, realización de rituales tradicionales o actividades culturales propias de comunidades indígenas o rurales;
@@ -3424,15 +2783,11 @@ c) La comercialización, distribución o transporte de árboles de Navidad prove
 
 ###### Artículo 230.
 
-*REFORMADO, G.G. 17 DE MARZO DE 2026*
-
 Quien deteriore dolosamente un inmueble declarado Área Natural Protegida, en cualquiera de sus modalidades, será sancionado con cinco a quince años de prisión y de cien a quinientas Unidades de Medida y Actualización.
 
 La pena aumentará hasta en una mitad si el daño compromete especies endémicas en riesgo o cuerpos de agua.
 
 ###### Artículo 231.
-
-*REFORMADO, G.G. 17 DE MARZO DE 2026*
 
 Quien circule un vehículo automotor retirado de circulación por ser ostensiblemente contaminante, será sancionado con tres a seis meses de prisión y de cincuenta a cien Unidades de Medida y Actualización.
 
@@ -3441,8 +2796,6 @@ Quien circule un vehículo automotor retirado de circulación por ser ostensible
 Comete también el delito a que se refiere el artículo anterior, el que incurra en cualquiera de las conductas siguientes:
 
 I. Altere en cualquier forma, sustituya, destruya, trafique o haga uso indebido de documentos oficiales relativos al programa de verificación de vehículos automotores;
-
-*REFORMADA, G.G. 26 DE ENERO DE 2015*
 
 II. Destine sus establecimientos a actividades diferentes a la verificación de emisiones contaminantes, realice en éstos reparaciones mecánicas, venta de refacciones automotrices o cualquier otra actividad comercial o de servicio distinta a la verificación, sin contar con la autorización emitida por la autoridad competente;
 
@@ -3456,21 +2809,15 @@ Al responsable de este delito se le impondrán de uno a cuatro años de prisión
 
 ###### Artículo 233.
 
-*REFORMADO, G.G. 17 DE MARZO DE 2026*
-
 Los prestadores de servicios ambientales autorizados que proporcionen información falsa u omitan datos para obtener permisos, autorizaciones o registros, serán sancionados con uno a ocho años de prisión y de treinta a ciento cincuenta Unidades de Medida y Actualización.
 
 ###### Artículo 234.
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 17 DE MARZO DE 2026*
-
 Para la persecución penal de los delitos previstos en este capítulo, la denuncia correspondiente podrá ser formulada por la Secretaría del ramo o por cualquier ciudadano.
-
-*ADICIONADO, G.G. 18 DE JULIO DE 2013*
 
 Se perseguirán de oficio las conductas establecidas en el artículo 228, fracciones IX y X del presente Código.
 
-#### Capítulo II · DELITOS CONTRA LA FLORA Y LA FAUNA SILVESTRE
+#### CAPITULO II · DELITOS CONTRA LA FLORA Y LA FAUNA SILVESTRE
 
 ###### Artículo 235.
 
@@ -3504,11 +2851,9 @@ Será necesario que la secretaria del ramo formule la denuncia correspondiente p
 
 La reparación del daño respecto de los delitos contenidos en este subtítulo, se aplicará en favor de la colectividad a través de la autoridad correspondiente.
 
-#### Capítulo III · MALTRATO Y CRUELDAD A LOS SERES SINTIENTES
+#### CAPÍTULO III · MALTRATO Y CRUELDAD A LOS SERES SINTIENTES
 
 ###### Artículo 235 Bis.
-
-*REFORMADO, G.G. 16 DE JUNIO DE 2026*
 
 Comete el delito de maltrato del ser sintiente a quien intencionalmente realice un acto u omisión en contra de cualquier animal que no constituya plaga con el propósito o no, de causarle la muerte, por alguna de las siguientes circunstancias:
 
@@ -3530,9 +2875,7 @@ En los casos a que se refiere este artículo, la penalidad será de tres a cinco
 
 ###### Artículo 235 Ter.
 
-*REFORMADO, G.G. 16 DE JUNIO DE 2026*
-
-Para los efectos de (sic) presente Código se entenderá por crueldad hacia los seres sintientes a todo acto doloso de brutalidad, sádico o zoofílico, cometido en contra de cualquier animal que no sea considerado como plaga.
+Para los efectos de presente Código se entenderá por crueldad hacia los seres sintientes a todo acto doloso de brutalidad, sádico o zoofílico, cometido en contra de cualquier animal que no sea considerado como plaga.
 
 Comete el delito de crueldad del ser sintiente, al que intencionalmente realice un acto en contra de cualquier animal de compañía domiciliado o abandonado, semi domiciliado, en situación de calle o feral, por alguna de las siguientes circunstancias:
 
@@ -3556,8 +2899,6 @@ De igual forma, incurre en responsabilidad penal, quien participe o sea copartic
 
 ###### Artículo 235 Quáter.
 
-*REFORMADO, G.G. 16 DE JUNIO DE 2026*
-
 Para los efectos de este capítulo, no se considerarán como actos de maltrato y crueldad de los seres sintientes:
 
 I. Las charreadas, jaripeos, rodeos, lidia de toros, novillos o becerros; peleas de gallos, el adiestramiento de animales; las actividades con fines cinegéticos, de pesca o de rescate, siempre y cuando estas actividades se realicen en términos de las disposiciones jurídicas aplicables;
@@ -3569,8 +2910,6 @@ III. La muerte o mutilación resultado de actividades lícitas; y
 IV. La muerte o mutilación por causa justificada y cuidado de un especialista o persona debidamente autorizada y que cuente con conocimientos técnicos de la materia.
 
 ###### Artículo 235 Quinquies.
-
-*ADICIONADO, G.G. 16 DE JUNIO DE 2026*
 
 Las personas que resulten responsables por los delitos previstos en el presente capítulo perderán todo derecho sobre los animales que hayan tenido bajo su custodia o resguardo. También quedarán inhabilitadas para desempeñar encargos o laborar en centros de trabajo cuyo giro involucre el trato o manejo de animales, hasta por un periodo igual al de la pena de prisión impuesta o hasta haber concluido el tratamiento psicológico o trabajo en favor de la comunidad decretado por la autoridad.
 
@@ -3584,9 +2923,11 @@ Las penas previstas en este Capítulo se incrementarán hasta en una mitad cuand
 
 Para efectos del presente Capítulo serán aplicables las definiciones previstas en la Ley de Protección, Cuidado y Bienestar Animal del Estado de México.
 
-### Título TERCERO · DELITOS CONTRA LAS PERSONAS SUBTITULO PRIMERO DELITOS CONTRA LA VIDA Y LA INTEGRIDAD CORPORAL
+### TITULO TERCERO · DELITOS CONTRA LAS PERSONAS
 
-#### Capítulo I · LESIONES
+SUBTITULO PRIMERO DELITOS CONTRA LA VIDA Y LA INTEGRIDAD CORPORAL
+
+#### CAPITULO I · LESIONES
 
 ###### Artículo 236.
 
@@ -3604,19 +2945,11 @@ III. Cuando ponga en peligro la vida, se impondrán de dos a seis años de prisi
 
 Para efectos de este capítulo, se entiende que una lesión amerita hospitalización, cuando el ofendido con motivo de la lesión o lesiones sufridas, quede impedido para dedicarse a sus ocupaciones habituales, aun cuando materialmente no sea internado en una casa de salud, sanatorio u hospital.
 
-*ADICIONADO, G.G. 1 DE DICIEMBRE DE 2010*
-
 El Ministerio Público se abstendrá de ejercer acción penal, tratándose de lesiones culposas de las que según la clasificación médica tarden en sanar menos de quince días, causadas con motivo de accidentes ocasionados por el tránsito de vehículos. En estos casos, la autoridad que conozca de los hechos remitirá el asunto a la instancia conciliadora establecida en la Ley Orgánica Municipal del Estado de México, siempre y cuando el conductor que ocasione el hecho de tránsito no se encuentre en estado de ebriedad o bajo el influjo de estupefacientes o sustancias psicotrópicas.
-
-*REFORMADO, G.G. 28 DE NOVIEMBRE DE 2014*
 
 En los casos de lesiones causadas con motivo de accidentes ocasionados por el tránsito de vehículos, distintas a las señaladas en el párrafo anterior, el Ministerio Público podrá aplicar los criterios de oportunidad, dependiendo de las particularidades de cada caso, en términos de lo dispuesto por el Código Nacional de Procedimientos Penales.
 
-*ADICIONADO, G.G. 1 DE DICIEMBRE DE 2010*
-
 Las diligencias practicadas por la autoridad que conozca de los hechos en primer orden, serán turnadas a la autoridad que le corresponda, para que siga conociendo de los hechos.
-
-*ADICIONADO, G.G. 18 DE MARZO DE 2011*
 
 Las lesiones a que se refieren las fracciones I y II, se perseguirán por querella.
 
@@ -3636,43 +2969,25 @@ V. Cuando las lesiones produzcan enfermedad incurable, enajenación mental, pér
 
 VI. Cuando las lesiones sean calificadas, se aumentará la pena de prisión de seis meses a tres años;
 
-*REFORMADA, G.G. 15 DE DICIEMBRE DE 2014*
-
 VII. Cuando la víctima u ofendido sea ascendiente, descendiente, hermano, pupilo, tutor, cónyuge, concubina o concubinario, o mantenga una relación sentimental o afectiva con el inculpado, se aumentarán de seis meses a dos años de prisión, salvo lo señalado por la siguiente fracción;
-
-*REFORMADO [N. DE E. ESTE PÁRRAFO], G.G. 11 DE NOVIEMBRE DE 2020*
 
 VIII. Cuando las lesiones se infieran a menores, personas adultas mayores, incapaces o pupilos por quien ejerza la patria potestad, tutela o custodia, o por un integrante de su núcleo familiar, se aplicarán de diez a quince años de prisión y de doscientos a cuatrocientos días multa, además la suspensión o privación de esos derechos.
 
-*REFORMADO, G.G. 15 DE DICIEMBRE DE 2014*
-
 A quien ejerza la patria potestad, tutela o custodia del menor víctima de las lesiones que haya consentido la conducta, se le aplicará la misma pena, además de la suspensión o privación de esos derechos. Se entenderá que hubo consentimiento cuando haya omitido realizar la denuncia correspondiente;
-
-*REFORMADA, G.G. 31 DE MAYO DE 2021*
 
 IX. Cuando las lesiones se produzcan contra una persona en ejercicio de la actividad periodística o persona defensora de derechos humanos, se aplicarán de uno a tres años de prisión y de cien a doscientos días multa;
 
-*ADICIONADA, G.G. 12 DE JUNIO DE 2019*
-
 X. Cuando las lesiones se produzcan por discriminación, aversión o rechazo en contra de la víctima, condición social o económica, por su origen étnico, raza, religión, discapacidad, orientación sexual o identidad de género, se aplicarán de seis meses a dos años de prisión, y de cincuenta a ciento cincuenta días multa.
-
-*REFORMADA, G.G. 9 DE NOVIEMBRE DE 2026*
 
 XI. Cuando las lesiones se produzcan dolosamente mediante el uso de ácidos, sustancias corrosivas, cáusticas, irritantes, tóxicas o inflamables, compuestos químicos, líquidos a altas temperaturas, álcalis, gases, explosivos, reactivos o cualquier otra sustancia análoga, se aplicarán de cinco a diez años de prisión y de cien a doscientos días multa.
 
-*ADICIONADA, G.G. 23 DE OCTUBRE DE 2020*
-
-XII. Cuando las lesiones sean cometidas en contra de (sic) personal del sector salud público o privado, en el ejercicio lícito de sus funciones o con motivo de ellas, se aplicarán de seis meses a dos años de prisión, y de cincuenta a ciento cincuenta días multa.
-
-*ADICIONADA, G.G. 9 DE NOVIEMBRE DE 2026*
+XII. Cuando las lesiones sean cometidas en contra de personal del sector salud público o privado, en el ejercicio lícito de sus funciones o con motivo de ellas, se aplicarán de seis meses a dos años de prisión, y de cincuenta a ciento cincuenta días multa.
 
 XIII. Cuando las lesiones se produzcan dolosamente hacia una mujer, niña o adolescente mediante el uso de ácidos, sustancias corrosivas, cáusticas, irritantes, tóxicas o inflamables, compuestos químicos, líquidos a altas temperaturas, álcalis, gases, explosivos, reactivos o cualquier otra sustancia análoga se impondrán de ocho a quince años de prisión y de doscientos a quinientos días multa.
 
 Si el ataque causa desfiguración permanente en cara, cabeza, cuello, mamas o genitales, o pérdida o disminución definitiva de función de órgano o sentido, la pena será de doce a veinte años de prisión y de trescientos a setecientos días multa.
 
 Cuando el delito se cometa por una persona servidora pública en ejercicio de sus funciones, o haya existido entre el sujeto activo y la víctima una relación de parentesco, convivencia, sentimental, afectiva, laboral, docente, de subordinación, de confianza o tenga responsabilidad de cuidado sobre ella, la pena prevista para el supuesto que corresponda en los párrafos anteriores se incrementará hasta en una mitad.
-
-*[N. DE E. PERTENECE A LA FRACCIÓN XIII, G.G. 9 DE NOVIEMBRE DE 2026]*
 
 En los supuestos de los párrafos anteriores, la persecución del delito será de oficio.
 
@@ -3684,8 +2999,6 @@ I. Cuando las lesiones sean inferidas en riña o duelo, la pena que corresponda 
 
 II. Cuando las lesiones sean inferidas:
 
-*REFORMADO, G.G. 18 DE MARZO DE 2011*
-
 a) En estado de emoción violenta; en los casos de este delito cometido con violencia de género, no se aplicará esta atenuante.
 
 b) En vindicación próxima de una ofensa grave, causada al autor de la lesión, su cónyuge, concubina, concubinario, ascendientes, descendientes, pupilo, tutor o hermanos.
@@ -3696,11 +3009,7 @@ III. Cuando dos o más personas realicen sobre otra u otras, actos idóneos para
 
 ###### Artículo 240.
 
-*REFORMADO, G.G. 18 DE MARZO DE 2011*
-
 Las penas a que se refiere el artículo 237 se incrementarán hasta en una mitad, sin perjuicio de las agravantes a que se refiere el artículo 238, en los siguientes casos:
-
-*REFORMADO, G.G. 22 DE ENERO DE 2014*
 
 a) Cuando las lesiones sean cometidas por un hombre en agravio de una mujer, por razones de género.
 
@@ -3712,13 +3021,11 @@ c) Cuando las lesiones se cometan por un hombre en agravio de una mujer, con qui
 
 d) Cuando exista la intención de realizar un delito sexual, independientemente que se consume o no.
 
-#### Capítulo II · HOMICIDIO
+#### CAPITULO II · HOMICIDIO
 
 ###### Artículo 241.
 
 Comete el delito de homicidio el que priva de la vida a otro.
-
-*ADICIONADO, G.G. 1 DE SEPTIEMBRE DE 2000*
 
 Se sancionará como homicidio a quien a sabiendas de que padece una enfermedad grave, incurable y mortal, contagie a otro o le cause la muerte.
 
@@ -3728,31 +3035,21 @@ El delito de homicidio, se sancionará en los siguientes términos:
 
 I. Al responsable de homicidio simple, se le impondrán de diez a quince años de prisión y de doscientos cincuenta a trescientos setenta y cinco días multa;
 
-*REFORMADO, G.G. 31 DE MAYO DE 2021*
-
-Cuando el homicidio se cometa contra una persona en ejercicio de la actividad periodística o persona defensora de derechos humanos, se le impondrán de quince a veinticinco años de prisión y de cuatrocientos a seiscientos cincuenta días multa;
-
-*REFORMADA, G.G. 28 DE ABRIL DE 2026*
+Cuando el homicidio se cometa contra una persona en ejercicio de la actividad periodística o persona defensora de derechos humanos, se le impondrán de quince a veinticinco años de prisión y de cuatrocientos a seiscientos cincuenta días multa.
 
 II. Al responsable de homicidio calificado, se le impondrán de veinticinco a setenta años de prisión y de setecientos a cinco mil días multa;
 
-*REFORMADA, G.G. 28 DE ABRIL DE 2026*
-
 III. Al responsable de homicidio cometido en contra de su cónyuge, concubina, concubinario, ascendientes, descendientes consanguíneos en línea recta o hermanos, teniendo conocimiento el inculpado del parentesco, se le impondrán de cuarenta a setenta años de prisión y de setecientos a cinco mil días multa;
-
-*REFORMADA, G.G. 28 DE ABRIL DE 2026*
 
 IV. Al responsable del homicidio de dos o más personas, en el mismo o en distintos hechos, se le impondrán de veinticinco a setenta años de prisión y de setecientos a cinco mil días multa; y
 
-*REFORMADA, G.G. 28 DE ABRIL DE 2026*
-
 V. Al responsable del delito de homicidio con ensañamiento, crueldad o de odio manifiesto motivado por discriminación, aversión o rechazo a la víctima por su condición social o económica, religión, origen étnico, raza, discapacidad, orientación sexual o identidad de género de la víctima, se le impondrán de cuarenta a sesenta años de prisión y de setecientos a cinco mil días multa.
 
-#### Capítulo II BIS · FEMINICIDIO
+#### CAPÍTULO II BIS · FEMINICIDIO Derogado
 
-###### Artículo 242 bis.
+###### Artículo 242. Bis.
 
-(DEROGADO, G.G. 14 DE MARZO DE 2016)
+Derogado.
 
 ###### Artículo 243.
 
@@ -3760,11 +3057,7 @@ Son circunstancias que atenúan la penalidad en el delito de homicidio y se sanc
 
 I. Cuando el delito se cometa en riña o duelo se impondrán de tres a diez años de prisión y de cincuenta a doscientos cincuenta días multa, tomando en cuenta quien fue el provocado, quien el provocador y el grado de provocación;
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 10 DE AGOSTO DE 2004*
-
-II. Cuando el delito se cometa bajo alguna de las siguientes circunstancias, se impondrá de cinco a veinte años de prisión y de cincuenta a trescientos días multa.
-
-*REFORMADO, G.G. 14 DE MARZO DE 2016*
+II. Cuando el delito se cometa bajo alguna de las siguientes circunstancias, se impondrán de cinco a veinte años de prisión y de cincuenta a trescientos días multa.
 
 a) En estado de emoción violenta, en los casos a que se refiere el artículo 281, no se aplicará esta atenuante.
 
@@ -3786,7 +3079,7 @@ d) Que el infante no sea legítimo.
 
 Si en este delito tuviere participación un médico cirujano, comadrona o partera, además de la pena privativa que corresponda, se le suspenderá de uno a tres años en el ejercicio de su profesión.
 
-#### Capítulo III · REGLAS COMUNES PARA LESIONES Y HOMICIDIO
+#### CAPITULO III · REGLAS COMUNES PARA LESIONES Y HOMICIDIO
 
 ###### Artículo 244.
 
@@ -3802,9 +3095,7 @@ II. Ventaja: cuando el inculpado no corra riesgo alguno de ser muerto o lesionad
 
 III. Alevosía: cuando se sorprende intencionalmente a alguien de improviso o empleando asechanza; y
 
-IV. Traición: cuando se emplea la perfidia, violando la fe o la seguridad que expresamente se había prometido a la víctima, o la tácita que ésta debía esperar en razón del parentesco, gratitud, amistad o cualquier otra que inspire confianza.
-
-*ADICIONADA, G.G. 20 DE AGOSTO DE 2013*
+IV. Traición: cuando se emplea la perfidia, violando la fe o la seguridad que expresamente se había prometido a la víctima, o la tácita que ésta debía esperar en razón del parentesco , gratitud, amistad o cualquier otra que inspire confianza.
 
 V. Tratándose del delito de homicidio, también se considerará calificado cuando:
 
@@ -3818,15 +3109,11 @@ d) Se cometa en contra de una mujer o de un menor de edad.
 
 ###### Artículo 245 Bis.
 
-*ADICIONADO, G.G. 28 DE OCTUBRE DE 2010*
-
 Se impondrá la pena establecida en la fracción II del artículo 242 de este Código, cuando el delito de homicidio sea cometido en contra de servidores públicos de las instituciones de Seguridad Pública, procuración o administración de justicia, al ejercer lícitamente sus funciones o con motivo de ellas. Tratándose de lesiones se aplicará la pena prevista en la fracción VI del artículo 238 de este Código.
 
-#### Capítulo IV · AUXILIO O INDUCCION AL SUICIDIO
+#### CAPITULO IV · AUXILIO O INDUCCION AL SUICIDIO
 
 ###### Artículo 246.
-
-*REFORMADO, G.G. 20 DE DICIEMBRE DE 2016*
 
 Al que preste auxilio o instigue a otro al suicidio, sin que este se produzca, se le impondrán de uno a cinco años de prisión y de veinte a cien días multa; y si se produce, se le impondrán de tres a diez años de prisión y de cincuenta a doscientos cincuenta días multa.
 
@@ -3834,11 +3121,9 @@ Al que preste auxilio o instigue a otro al suicidio, sin que este se produzca, s
 
 Si el suicida fuere menor de edad o enajenado mental, se impondrá además de uno a tres años de prisión y de treinta a cincuenta días multa.
 
-#### Capítulo V · INTERRUPCION DEL EMBARAZO
+#### CAPÍTULO V · INTERRUPCIÓN DEL EMBARAZO
 
 ###### Artículo 248.
-
-*REFORMADO, G.G. 6 DE DICIEMBRE DE 2024*
 
 No se considerará delito la interrupción del embarazo, siempre que esté dentro de las primeras doce semanas de gestación.
 
@@ -3858,15 +3143,13 @@ Para los efectos de este Código se entiende por persona gestante a cualquier pe
 
 ###### Artículo 249.
 
-(DEROGADO, G.G. 6 DE DICIEMBRE DE 2024)
+Derogado.
 
 ###### Artículo 250.
 
-(DEROGADO, G.G. 6 DE DICIEMBRE DE 2024)
+Derogado.
 
 ###### Artículo 251.
-
-*REFORMADO, G.G. 6 DE DICIEMBRE DE 2024*
 
 No se considerará delito la interrupción del embarazo, aun cuando se realice después de las doce semanas completas de gestación cuando:
 
@@ -3884,31 +3167,21 @@ VI. Exista un trastorno ginecológico que, a juicio de médico especialista, hay
 
 En el caso de las fracciones II, III, IV, V y VI se deberá contar con el consentimiento informado por parte de la mujer embarazada o persona gestante. El personal médico y de salud deberá proporcionar a la mujer embarazada o persona gestante, información objetiva, veraz, suficiente y oportuna sobre los procedimientos, riesgos, consecuencias y efectos; así como de los apoyos y alternativas existentes.
 
-#### Capítulo VI · MANIPULACION GENETICA
+#### CAPÍTULO VI · MANIPULACIÓN GENÉTICA
 
 ###### Artículo 251 Bis.
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 20 DE DICIEMBRE DE 2016*
-
 Se impondrán de dos a seis años de prisión, inhabilitación hasta por el mismo tiempo para desempeñar empleo, cargo o comisión públicos, profesión u oficio y hasta de trescientos días multa, a quien:
-
-*ADICIONADA, G.G. 27 DE DICIEMBRE DE 2007*
 
 I. Con finalidad distinta a la eliminación o disminución de enfermedades graves o taras, manipule genes humanos de manera que se altere el genotipo;
 
-*ADICIONADA, G.G. 27 DE DICIEMBRE DE 2007*
-
 II. Fecunde óvulos humanos con cualquier fin distinto a la procreación humana; o
-
-*ADICIONADA, G.G. 27 DE DICIEMBRE DE 2007*
 
 III. Mediante la clonación u otros procedimientos, pretendan la creación de seres humanos.
 
-#### Capítulo VII · DISPOSICION DE CELULAS Y PROCREACION ASISTIDA
+#### CAPÍTULO VII · DISPOSICIÓN DE CÉLULAS Y PROCREACIÓN ASISTIDA
 
-###### Artículo 251 TER.
-
-*ADICIONADO, G.G. 27 DE DICIEMBRE DE 2007*
+###### Artículo 251 Ter.
 
 Se impondrán de dos a siete años de prisión y quinientos días de multa a quien:
 
@@ -3916,97 +3189,69 @@ I. Disponga de óvulos o esperma para fines distintos a los autorizados por sus 
 
 II. Implante a una mujer un óvulo fecundado, sin su consentimiento o sin el de los donantes o depositarios, aún con el consentimiento de una menor de edad o de un incapaz para comprender el hecho o para resistirlo.
 
-*REFORMADO, G.G. 20 DE DICIEMBRE DE 2016*
-
 Este delito se perseguirá por querella. Si el delito se realiza con violencia o del mismo resultare un embarazo, la pena aplicable será de cinco a catorce años de prisión y hasta de quinientos días multa.
 
 Además de las penas previstas, se impondrá privación del derecho para ejercer la profesión por un tiempo igual al de la pena de prisión impuesta. Si se trata de servidores públicos, se impondrán también, en los mismos términos, la destitución e inhabilitación de catorce a diecinueve años para el desempeño de empleo, cargo o comisión públicos.
 
-SUBTITULO SEGUNDO
+SUBTITULO SEGUNDO DELITOS DE PELIGRO CONTRA LAS PERSONAS
 
-DELITOS DE PELIGRO CONTRA LAS PERSONAS
-
-#### Capítulo I · PELIGRO DE CONTAGIO
+#### CAPITULO I · PELIGRO DE CONTAGIO
 
 ###### Artículo 252.
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 1 DE SEPTIEMBRE DE 2000*
-
 A quien sabiendo que padece una enfermedad grave en período infectante, ponga en peligro de contagio a otro, por cualquier medio de transmisión, se le aplicará una pena de seis meses a dos años de prisión y de treinta a sesenta días multa.
-
-*REFORMADO, G.G. 1 DE SEPTIEMBRE DE 2000*
 
 En este delito sólo se procederá por querella del ofendido.
 
-*DEROGADO TERCER PÁRRAFO, G.G. 1 DE SEPTIEMBRE DE 2000*
-
-#### Capítulo II · DISPARO DE ARMA DE FUEGO Y ATAQUE PELIGROSO
+#### CAPITULO II · DISPARO DE ARMA DE FUEGO Y ATAQUE PELIGROSO
 
 ###### Artículo 253.
 
 Comete este delito quien:
 
-*REFORMADA, G.G. 25 DE JUNIO DE 2015*
-
-I. Dispare un arma de fuego sobre una persona o grupo de personas, o en domicilio particular, en la vía pública, en un establecimiento comercial, de servicios, o fuera de un campo de tiro debidamente autorizado, o en algún lugar concurrido;
+I. Dispare un arma de fuego sobre una persona o grupo de personas, o en domicilio particular, en la vía pública, en un establecimiento comercial, de servicios, o fuera de un campo de tiro debidamente autorizado, o en algún lugar concurrido.
 
 II. Ataque a alguien de tal manera que, en razón del arma empleada, de la fuerza o destreza del agresor o de cualquier otra circunstancia semejante, pueda producir como resultado lesiones o la muerte.
 
-*ADICIONADA, G.G. 10 DE AGOSTO DE 2012*
-
 III. El que haga uso de armas de municiones, ballestas o cualquier objeto que dispare o proyecte objetos, con el propósito de causar daño o atacar a alguna persona.
 
-*REFORMADO, G.G. 6 DE ENERO DE 2012*
-
 Al responsable se le impondrán de dos a cinco años de prisión y de sesenta a cien días multa.
-
-*ADICIONADO, G.G. 10 DE AGOSTO DE 2012*
 
 La misma pena se aplicará al que amenace o intimide a una persona haciendo uso de armas falsas, de juguete, utilería o réplicas, aun cuando no sean aptas para causar un daño físico, y cause temor efectivo e inminente en la víctima u ofendido.
 
 Este artículo sólo se aplicará cuando no causare daño, o los hechos no constituyan tentativa de homicidio, en caso contrario, se impondrán las penas del delito consumado o en grado de tentativa que resultare.
 
-#### Capítulo III · ABANDONO DE INCAPAZ
+#### CAPITULO III · ABANDONO DE INCAPAZ
 
 ###### Artículo 254.
 
-*REFORMADO, G.G. 26 DE NOVIEMBRE DE 2004*
-
 Al que abandone a una persona incapaz de valerse por si misma teniendo la obligación de cuidarla, se le impondrán de seis meses a dos años de prisión y treinta a trescientos días multa, o trabajo a favor de la comunidad, perdiendo además los derechos inherentes a la patria potestad, custodia o tutela, si fuere ascendiente o tutor del ofendido, así como del derecho a heredar si estuviere en aptitud legal para ello.
-
-*ADICIONADO, G.G. 14 DE MAYO DE 2014*
 
 No incurre en este delito la mujer que haya solicitado mantener en secreto su identidad en el momento del parto y la reserva sobre el nacimiento, conforme a lo establecido en la ley que regula la materia.
 
-*ADICIONADO, G.G. 14 DE MAYO DE 2014*
-
 No incurre en este delito la mujer que dé en adopción, en los términos de las leyes y tratados en la materia, y haya solicitado mantener en secreto su identidad en el momento del parto y la reserva sobre el nacimiento.
 
-#### Capítulo IV · OMISION DE AUXILIO A LESIONADOS
+#### CAPITULO IV · OMISION DE AUXILIO A LESIONADOS
 
 ###### Artículo 255.
 
 Al conductor de un vehículo cualquiera o jinete que deje en estado de abandono, sin prestarle ni facilitarle asistencia a la persona a quien lesionó sin dolo, o dejare de avisar inmediatamente a la autoridad, se le impondrán de seis meses a dos años de prisión y de treinta a sesenta días multa.
 
-#### Capítulo V · OMISION DE AUXILIO
+#### CAPITULO V · OMISION DE AUXILIO
 
 ###### Artículo 256.
 
 Al que omita auxiliar a una persona que por cualquier circunstancia, estuviese amenazada de un peligro, cuando pudiera hacerlo sin riesgo alguno, o al que no estando en condiciones de llevarlo a cabo, no diere inmediato aviso a la autoridad, se le impondrán de tres a seis meses de prisión y de treinta a sesenta días multa.
 
-#### Capítulo VI · DISPOSICIONES GENERALES
+#### CAPITULO VI · DISPOSICIONES GENERALES
 
 ###### Artículo 257.
 
 Si de las omisiones a que se refieren los tres artículos anteriores, resultare la muerte, se impondrán de dos a ocho años de prisión y de cincuenta a trescientos cincuenta días multa. Si resultaren lesiones se impondrán hasta las dos terceras partes de la pena que correspondería a éstas.
 
-SUBTITULO TERCERO
+SUBTÍTULO TERCERO DELITOS CONTRA LA LIBERTAD, SEGURIDAD Y TRANQUILIDAD DE LAS PERSONAS
 
-DELITOS CONTRA LA LIBERTAD, SEGURIDAD Y TRANQUILIDAD DE LAS PERSONAS
-
-*REFORMADA SU DENOMINACIÓN, G.G. 15 DE MARZO DE 2011*
-
-#### Capítulo I · PRIVACION DE LIBERTAD
+#### CAPITULO I · PRIVACION DE LIBERTAD
 
 ###### Artículo 258.
 
@@ -4020,25 +3265,23 @@ III. Por medio de la violencia o la coacción impida a una persona ejecutar un a
 
 A quien incurra en este delito se le impondrán de uno a cuatro años de prisión y de treinta a cien días multa.
 
-#### Capítulo II · SECUESTRO
+#### CAPITULO II · SECUESTRO Derogado
 
 ###### Artículo 259.
 
-(DEROGADO, G.G. 3 DE FEBRERO DE 2017)
+Derogado
 
 ###### Artículo 260.
 
-(DEROGADO, G.G. 3 DE FEBRERO DE 2017)
+Derogado
 
 ###### Artículo 261.
 
-(DEROGADO, G.G. 3 DE FEBRERO DE 2017)
+Derogado
 
-#### Capítulo III · PRIVACIÓN DE LA LIBERTAD DE MENORES DE EDAD
+#### CAPÍTULO III · PRIVACIÓN DE LA LIBERTAD DE MENORES DE EDAD
 
 ###### Artículo 262.
-
-*REFORMADO PRIMER PÁRRAFO, G.G. 22 DE OCTUBRE DE 2010*
 
 A quien siendo un extraño a su familia se apodere de un menor de dieciocho años de edad, se le impondrán de diez a cuarenta años de prisión y de quinientos a mil días multa.
 
@@ -4046,25 +3289,19 @@ Cuando el delito lo cometa un familiar, que no sea el padre o la madre, y obre c
 
 Si el menor es restituido espontáneamente a su familia o a la autoridad dentro de tres días y sin causar daño, se le impondrán de tres meses a cuatro años de prisión y de treinta a cien días multa. Si se causare daño, se impondrán de seis meses a seis años de prisión y de treinta a ciento cincuenta días multa.
 
-#### Capítulo IV · SUSTRACCION DE HIJO
+#### CAPITULO IV · SUSTRACCION DE HIJO
 
 ###### Artículo 263.
-
-*REFORMADO PRIMER PÁRRAFO, G.G. 20 DE DICIEMBRE DE 2016*
 
 Al padre o la madre que se apodere de su hijo menor de edad o familiares que participen en el apoderamiento, respecto del cual no ejerza la patria potestad o la custodia, privando de este derecho a quien legítimamente lo tenga, o a quién aún sin saber la determinación de un Juez sobre el ejercicio la patria potestad o la custodia, impida al otro progenitor ver y convivir con el menor, se le impondrán de uno a cinco años de prisión y de cuarenta a ciento veinticinco días multa.
 
 Este delito se perseguirá por querella.
 
-#### Capítulo V · USURPACION DE IDENTIDAD
+#### Capítulo V · Usurpación de Identidad
 
 ###### Artículo 264.
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 28 DE DICIEMBRE DE 2023*
-
 Se le impondrán de uno a cuatro años de prisión y de cien a quinientos días multa, a quien ejerza con fines ilícitos un derecho o use cualquier tipo de datos, informaciones o documentos que legítimamente pertenezcan a otra persona física o jurídico colectiva, que la individualiza ante la sociedad y que le permite a una persona física o jurídica colectiva ser identificada o identificable, para hacerse pasar por ella.
-
-*REFORMADO, G.G. 9 DE DICIEMBRE DE 2010*
 
 Se equiparan a la usurpación de identidad y se impondrán las mismas penas previstas en el párrafo que precede prevista en el presente artículo a quienes:
 
@@ -4076,29 +3313,23 @@ III. Otorguen el consentimiento para llevar a cabo la usurpación de su identida
 
 IV. Se valgan de la homonimia para cometer algún ilícito.
 
-*REFORMADO, G.G. 9 DE DICIEMBRE DE 2010*
-
 Las sanciones previstas en este artículo se impondrán con independencia de las que correspondan por la comisión de otro u otros delitos.
 
 ###### Artículo 265.
-
-*REFORMADO, G.G. 9 DE DICIEMBRE DE 2010*
 
 Las penas señaladas en el artículo anterior se incrementarán hasta en una mitad, cuando el ilícito sea cometido por un servidor público aprovechándose de sus funciones, o por quien sin serlo, se valga de su profesión o empleo para ello.
 
 ###### Artículo 265 bis.
 
-*ADICIONADO, G.G. 28 DE DICIEMBRE DE 2023*
-
 Se aumentará la penalidad hasta en una tercera parte cuando se cometa mediante manipulación de medios electrónicos, telemáticos, informáticos, redes sociales, o intercepción de datos de envío.
 
-#### Capítulo VI · EXTORSIÓN
+#### CAPITULO VI · EXTORSIÓN Derogado
 
 ###### Artículo 266.
 
-(DEROGADO, G.G. 4 DE FEBRERO DE 2026)
+Derogado.
 
-#### Capítulo VII · ASALTO
+#### CAPITULO VII · ASALTO
 
 ###### Artículo 267.
 
@@ -4108,7 +3339,7 @@ Si el asalto lo realizan dos o más personas, se impondrán de cinco a doce año
 
 Si los asaltantes atacaren una población, se les impondrán de veinte a treinta y cinco años de prisión a los jefes y de quince a treinta años a los demás participantes.
 
-#### Capítulo VIII · ALLANAMIENTO DE MORADA
+#### CAPITULO VIII · ALLANAMIENTO DE MORADA
 
 ###### Artículo 268.
 
@@ -4116,21 +3347,15 @@ Al que sin causa justificada, sin mandamiento de autoridad competente, o sin el 
 
 Este delito sólo se perseguirá por querella.
 
-#### Capítulo IX · TRATA DE PERSONAS
+#### CAPÍTULO IX · TRATA DE PERSONAS
 
 ###### Artículo 268 BIS.
-
-*ADICIONADO, G.G. 28 DE DICIEMBRE DE 2007*
 
 Comete el delito de trata de personas quien para sí o para un tercero induzca, procure, promueva, capte, reclute, facilite, traslade, consiga, solicite, ofrezca, mantenga, entregue o reciba a una persona recurriendo a la coacción física o moral, a la privación de la libertad, al engaño, al abuso de poder, al aprovechamiento de una situación de vulnerabilidad o a la entrega de pagos o beneficios para someterla a cualquier forma de explotación o para extraer sus órganos, tejidos o sus componentes.
 
 Para efectos de este artículo se entenderá por explotación el obtener provecho económico o cualquier otro beneficio para sí o para otra persona, mediante la prostitución ajena u otras formas de explotación sexual, los trabajos o servicios forzados, la esclavitud, la servidumbre o la mendicidad ajena.
 
-*ADICIONADO, G.G. 3 DE MAYO DE 2012*
-
 Se aplicarán las mismas penas a que se refiere el artículo 268 bis-1, a quien solicite o contrate la publicación o anuncio en medios de comunicación impresos o electrónicos, que ofrezcan servicios que tengan por objeto alguna de las formas de explotación a que se refiere este artículo.
-
-*ADICIONADO, G.G. 3 DE MAYO DE 2012*
 
 Igualmente se aplicarán, a quien teniendo facultades para autorizar la publicación de anuncios en medios de comunicación impresos o electrónicos, realice o contrate o permita la contratación de anuncios que tengan por objeto cualquier forma de explotación que establece este artículo.
 
@@ -4138,15 +3363,11 @@ Cuando las conductas anteriores recaigan en una persona menor de dieciocho años
 
 El consentimiento otorgado por la víctima en cualquier modalidad del delito de trata de personas no constituirá causa excluyente del delito.
 
-###### Artículo 268 BIS 1.
-
-*ADICIONADO, G.G. 28 DE DICIEMBRE DE 2007*
+###### Artículo 268 bis 1.
 
 A quien cometa el delito de trata de personas se le impondrá:
 
 I. De seis a doce años de prisión y de quinientos a mil quinientos días multa;
-
-*REFORMADA, G.G. 2 DE SEPTIEMBRE DE 2011*
 
 II. De nueve a dieciocho años de prisión y de quinientos a dos mil días multa, si el sujeto activo se valiese de la función pública que tuviere o hubiese ostentado sin tener. Además, se impondrá la destitución del empleo, cargo o comisión públicos e inhabilitación para desempeñar otro de doce a veinte años; y
 
@@ -4158,25 +3379,19 @@ b) Si el delito es cometido en contra de una persona mayor de sesenta años de e
 
 c) Si el delito es cometido en contra de quien no tenga capacidad para comprender el significado del hecho o de resistirlo;
 
-d) Cuando el sujeto activo del delito tenga parentesco por consaguinidad (sic), afinidad o civil, habite en el mismo domicilio con la víctima, tenga una relación similar al parentesco o una relación sentimental o de confianza con el sujeto pasivo; además, en los casos que proceda, perderá la patria potestad, guarda y custodia o régimen de visitas y convivencias, el derecho de alimentos que le correspondiera por su relación con la víctima y el derecho que pudiere tener respecto de los bienes de ésta.
-
-*ADICIONADO, G.G. 10 DE JUNIO DE 2022*
+d) Cuando el sujeto activo del delito tenga parentesco por consaguinidad, afinidad o civil, habite en el mismo domicilio con la víctima, tenga una relación similar al parentesco o una relación sentimental o de confianza con el sujeto pasivo; además, en los casos que proceda, perderá la patria potestad, guarda y custodia o régimen de visitas y convivencias, el derecho de alimentos que le correspondiera por su relación con la víctima y el derecho que pudiere tener respecto de los bienes de ésta.
 
 e) Si el delito es cometido en contra de una persona perteneciente a un grupo indígena o persona en condición de marginalidad o vulnerabilidad social.
 
-#### Capítulo X · REQUERIMIENTO ILICITO DE PAGO
+#### CAPÍTULO X · REQUERIMIENTO ILÍCITO DE PAGO
 
 ###### Artículo 268 Ter.
 
-*REFORMADO, G.G. 15 DE DICIEMBRE DE 2014*
-
 A quien con la intención de requerir el pago de una deuda, se valga del engaño o lo pretenda, amenace, hostigue al deudor, o cometa actos de violencia en su contra, o de su aval, fiador, referencia, o a cualquier otra persona ligada con éstos, se le sancionará con una pena de seis meses a tres años de prisión y de ciento ochenta a trescientos sesenta días multa.
 
-#### Capítulo XI · IRRUPCION DE EVENTO PUBLICO
+#### CAPÍTULO XI · IRRUPCIÓN DE EVENTO PÚBLICO
 
 ###### Artículo 268 Quater.
-
-*ADICIONADO, G.G. 6 DE ENERO DE 2012*
 
 Comete este delito quien sin derecho interrumpa de manera intempestiva o violenta un evento público, provocando la suspensión temporal o definitiva de éste, ya sea ingresando al lugar donde se desarrolla o provocando desorden entre la multitud que haya acudido a presenciarlo.
 
@@ -4194,11 +3409,9 @@ Al responsable se le impondrán de seis meses a dos años de prisión y de trein
 
 Este artículo sólo se aplicará cuando no causare daño, o los hechos no constituyan tentativa punible, en caso contrario, se impondrán las penas del delito consumado o en grado de tentativa que resultare.
 
-#### Capítulo XII · ACECHO
+#### CAPÍTULO XII · ACECHO
 
 ###### Artículo 268 Quinquies.
-
-*ADICIONADO, G.G. 14 DE JULIO DE 2025*
 
 Se le impondrán de seis meses a dos años de prisión y de cien a trescientos días multa a quien, de manera directa o por interpósita persona, aceche o intimide a una persona con la finalidad de generarle un daño, amenaza o temor fundado por su seguridad o integridad personal o de su familia, llevando a cabo de manera reiterada una o varias de las conductas siguientes:
 
@@ -4214,8 +3427,6 @@ No se considerarán constitutivas de este delito las conductas descritas en el p
 
 ###### Artículo 268 Sexis.
 
-*ADICIONADO, G.G. 14 DE JULIO DE 2025*
-
 Las penas establecidas en el artículo anterior se agravarán desde una mitad hasta dos tercios cuando concurran las circunstancias siguientes:
 
 I. Cuando cometiere la conducta haciendo uso de cualquier arma u objeto punzocortante, aun cuando no provoque daño físico;
@@ -4227,8 +3438,6 @@ III. Cuando los actos se cometan para ejercer presión a la víctima para obliga
 IV. Cuando se utilicen directamente por el agente activo o por interpósita persona, dispositivos tecnológicos para la vigilancia, persecución, rastreo o contacto no deseado.
 
 ###### Artículo 268 Septies.
-
-*ADICIONADO, G.G. 14 DE JULIO DE 2025*
 
 Las penas previstas en este Capítulo se incrementarán hasta el doble cuando concurran una o varias de las circunstancias siguientes:
 
@@ -4252,15 +3461,11 @@ VIII. Cuando se cometa por razón de género o existan antecedentes de violencia
 
 IX. Cuando quien comete el delito haya sido condenado por el mismo con anterioridad.
 
-SUBTITULO CUARTO
+SUBTITULO CUARTO DELITOS CONTRA LA LIBERTAD SEXUAL
 
-DELITOS CONTRA LA LIBERTAD SEXUAL
-
-#### Capítulo I · HOSTIGAMIENTO Y ACOSO SEXUAL
+#### CAPITULO I · HOSTIGAMIENTO Y ACOSO SEXUAL
 
 ###### Artículo 269.
-
-*REFORMADO, G.G. 17 DE DICIEMBRE DE 2025*
 
 Comete el delito de hostigamiento sexual, quien realice una conducta de naturaleza sexual no consentida a persona de cualquier sexo que le sea subordinada, que lesione su dignidad o que sea indeseable para quien la recibe, valiéndose de su posición derivada de sus relaciones laborales, docentes, domésticas o cualquiera otra que implique jerarquía; y se le impondrán de dos a seis años de prisión o de cien a ochocientas veces el valor diario de la Unidad de Medida y Actualización.
 
@@ -4276,53 +3481,31 @@ Este delito se perseguirá de oficio.
 
 En la interpretación y aplicación de este delito deberá considerarse la perspectiva de género y los contextos de vulnerabilidad de la víctima.
 
-###### Artículo 269 BIS.
-
-*REFORMADO PRIMER PÁRRAFO, G.G. 25 DE NOVIEMBRE DE 2025*
+###### Artículo 269 Bis.
 
 Comete el delito de acoso sexual, quien realice una conducta de naturaleza sexual no consentida a persona de cualquier sexo, que lesione su dignidad o que sea indeseable para quien la recibe.
 
-*REFORMADO, G.G. 14 DE MAYO DE 2014*
-
 De igual forma incurre en acoso sexual quien, sin consentimiento del sujeto pasivo y con propósitos de lujuria o erótico sexual, grabe, reproduzca, fije, publique, ofrezca, almacene, exponga, envíe, transmita, importe o exporte de cualquier forma, imágenes, texto, sonidos o la voz, de una persona, sea en forma directa, informática, audiovisual, virtual o por cualquier otro medio.
-
-*REFORMADO, G.G. 14 DE MAYO DE 2014*
 
 Si la imagen obtenida, sin consentimiento, muestra al sujeto pasivo desnudo o semidesnudo, se acredita por ese sólo hecho, los propósitos señalados en el párrafo anterior.
 
-*REFORMADO, G.G. 25 DE NOVIEMBRE DE 2025*
-
 Comete también el delito de acoso sexual quien realice una conducta de naturaleza sexual a cualquier persona, sin su consentimiento, en lugares públicos, en instalaciones o vehículos destinados al transporte público de pasajeros.
-
-*ADICIONADO, G.G. 14 DE MAYO DE 2014*
 
 En estos casos se impondrán penas de un año a cuatro años de prisión y de cien a trescientos días de multa. Si el pasivo del delito fuera menor de edad o persona que no tenga la capacidad para comprender el significado del hecho o de resistirlo, la pena se incrementará en un tercio.
 
-*ADICIONADO, G.G. 25 DE NOVIEMBRE DE 2025*
-
-Cuando la conducta prevista en este artículo sea realizada de manera reiterada, o aprovechándose de cualquier circunstancia que produzca desventaja, indefensión o riesgo inminente para la victima la pena se incrementará en una mitad.
-
-*ADICIONADO, G.G. 5 DE SEPTIEMBRE DE 2017*
+Cuando la conducta prevista en este artículo sea realizada de manera reiterada, o aprovechándose de cualquier circunstancia que produzca desventaja, indefensión o riesgo inminente para la víctima la pena se incrementará en una mitad.
 
 Si el sujeto activo del delito es servidor público, además de las penas previstas se le inhabilitará para desempeñar empleos, cargos o comisiones en el servicio público de uno a tres años.
 
-*ADICIONADO, G.G. 5 DE ABRIL DE 2024*
-
 Tratándose de una persona servidora pública de institución educativa pública o personal que se desempeñe en institución educativa privada y utilizare los medios o circunstancias que el cargo le proporciona, la pena señalada en el primer párrafo se incrementará en una mitad, será destituido del cargo y se le inhabilitará para desempeñar empleos, cargos o comisiones en el servicio público de uno a diez años.
-
-*ADICIONADO, G.G. 25 DE NOVIEMBRE DE 2025*
 
 La persona servidora pública integrante de instituciones policiales, de procuración o administración de justicia que se niegue a recibir la denuncia de la víctima del delito previsto en este artículo, siempre que corresponda al ámbito de su competencia, o la persuada, disuada o intimide para no interponerla, se le impondrán de dos a seis años de prisión y de doscientos a quinientos días multa, además de la destitución e inhabilitación por un plazo igual al de la pena de prisión impuesta, para ejercer empleo, cargo o comisión públicos.
 
-*ADICIONADO, G.G. 25 DE NOVIEMBRE DE 2025*
-
 En la interpretación y aplicación de este delito deberá considerarse la perspectiva de género y los contextos de vulnerabilidad de la víctima.
 
-#### Capítulo II · ABUSO SEXUAL
+#### CAPÍTULO II · ABUSO SEXUAL
 
 ###### Artículo 270.
-
-*REFORMADO, G.G. 17 DE DICIEMBRE DE 2025*
 
 Comete el delito de abuso sexual quien realice, en el ámbito público o privado, cualquier acto sexual sin el consentimiento de la víctima y sin el propósito de llegar a la cópula, o a quien lo realice en su presencia, la obligue a observarlo o la haga ejecutarlo sobre sí, en otra persona o para el propio sujeto activo. También se considera abuso sexual cuando se obligue a la víctima a exhibir su cuerpo. A quien cometa este delito, se le impondrá pena de tres a siete años de prisión y de doscientas a quinientas veces el valor diario de la Unidad de Medida y Actualización.
 
@@ -4345,8 +3528,6 @@ La persona servidora pública integrante de instituciones policiales, de procura
 En la interpretación y aplicación de este delito deberá considerarse la perspectiva de género y los contextos de vulnerabilidad de la víctima.
 
 ###### Artículo 270 Bis.
-
-*REFORMADO, G.G. 17 DE DICIEMBRE DE 2025*
 
 Las penas previstas para el abuso sexual se aumentarán hasta en una tercera parte en su mínimo y máximo, cuando el delito se cometa en cualquiera de las siguientes circunstancias:
 
@@ -4376,107 +3557,65 @@ XII. Cuando se cometa contra personas por su orientación sexual, identidad de g
 
 XIII. Cuando la víctima se encuentre en estado de indefensión.
 
-#### Capítulo III · ESTUPRO
+#### CAPITULO III · ESTUPRO
 
 ###### Artículo 271.
-
-*REFORMADO, G.G. 16 DE DICIEMBRE DE 2014*
 
 Comete delito de estupro quien tenga cópula con una persona mayor de quince años y menor de dieciocho obteniendo su consentimiento por medio de cualquier tipo de seducción. A quien cometa este delito se le impondrán de uno a cinco años de prisión.
 
 ###### Artículo 272.
 
-*REFORMADO, G.G. 16 DE DICIEMBRE DE 2014*
-
 No se procederá contra el inculpado del estupro, si no es por querella de la parte ofendida, de sus padres o, a falta de éstos, de sus representantes legítimos.
 
-#### Capítulo IV · VIOLACION
+#### CAPITULO IV · VIOLACION
 
 ###### Artículo 273.
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 20 DE AGOSTO DE 2013*
-
 Al que por medio de la violencia física o moral tenga cópula con una persona sin la voluntad de ésta, se le impondrán de diez a veinte años de prisión, y de doscientos a dos mil días multa.
-
-*REFORMADO, G.G. 29 DE AGOSTO DE 2007*
 
 Comete también el delito de violación y se sancionará como tal, el que introduzca por vía vaginal o anal cualquier parte del cuerpo, objeto o instrumento diferente al miembro viril, por medio de la violencia física o moral, sea cual fuere el sexo del ofendido.
 
-*REFORMADO, G.G. 29 DE AGOSTO DE 2007*
-
 Se equipara a la violación la cópula o introducción por vía vaginal o anal cualquier parte del cuerpo, objeto o instrumento diferente al miembro viril, con persona privada de razón, de sentido o cuando por cualquier enfermedad o cualquier otra causa no pudiere resistir o cuando la víctima fuera menor de quince años. En estos casos, se aplicará la pena establecida en el párrafo primero de este artículo.
 
-*REFORMADO, G.G. 6 DE MARZO DE 2010*
-
 Cuando el ofendido sea menor de quince años y mayor de trece, haya dado su consentimiento para la cópula y no concurra modificativa, exista una relación afectiva con el inculpado y la diferencia de edad no sea mayor a cinco años entre ellos, se extinguirá la acción penal o la pena en su caso.
-
-*REFORMADO, G.G. 29 DE AGOSTO DE 2007*
 
 Para los efectos de este artículo, se entiende por cópula la introducción del miembro viril en el cuerpo de la víctima por vía vaginal, anal u oral, independientemente de su sexo, exista eyaculación o no.
 
 ###### Artículo 273 BIS.
 
-(DEROGADO, G.G. 29 DE AGOSTO DE 2007)
+Derogado.
 
 ###### Artículo 274.
 
-*REFORMADO, G.G. 29 DE AGOSTO DE 2007*
-
 Son circunstancias que modifican el delito de violación:
-
-*REFORMADA, G.G. 28 DE ABRIL DE 2026*
 
 I. Cuando en la comisión del delito de violación participen dos o más personas se impondrán de cuarenta a setenta años de prisión y de seiscientos a cuatro mil días multa;
 
-*REFORMADA, G.G. 6 DE MARZO DE 2010*
-
 II. Si el delito fuere cometido por uno de los cónyuges, por un ascendiente contra su descendiente, por éste contra aquél, por un hermano contra otro, por el tutor en contra de su pupilo o por el padrastro, madrastra, concubina, concubinario, amasio o amasia en contra del hijastro o hijastra, además de las sanciones previstas en el artículo 273 se impondrán de tres a nueve años de prisión y de treinta a setenta y cinco días multa, así como la pérdida de la patria potestad o la tutela en aquellos casos en que la ejerciere sobre la víctima;
-
-*REFORMADA, G.G. 22 DE ENERO DE 2014*
 
 III. Cuando el delito de violación sea cometido por quien desempeña un empleo, cargo o comisión públicos o ejerza una profesión utilizando los vehículos oficiales, circunstancias o cualquier medio que éstos le proporcionen, además de las sanciones previstas en el artículo 273, se aumentará la pena hasta en una mitad, también será destituido del cargo o empleo o suspendido hasta por el término de diez años en el ejercicio de su profesión, independientemente de las sanciones a que se haga acreedor;
 
-*REFORMADA, G.G. 28 DE ABRIL DE 2026*
-
 IV. Cuando por razón del delito de violación se causare la muerte, se impondrán de cuarenta a setenta años de prisión y de setecientos a cinco mil días multa;
-
-*REFORMADA, G.G. 1 DE OCTUBRE DE 2010*
 
 V. Cuando el ofendido sea menor de quince años o mayor de sesenta, se le impondrá de quince a treinta años de prisión y de trescientos a dos mil quinientos días multa. Sin perjuicio, en su caso, de la agravante contenida en la fracción II de este artículo; y
 
-*ADICIONADA, G.G. 1 DE OCTUBRE DE 2010*
-
 VI. Cuando el ofendido tenga alguna discapacidad, que limite las actividades de su vida diaria e impida su desarrollo individual y social, se impondrán de quince a treinta años de prisión y de trescientos a dos mil quinientos días multa.
-
-*ADICIONADA, G.G. 22 DE ENERO DE 2014*
 
 VII. Cuando se cometa en un vehículo de transporte público de pasajeros, de personal o escolar, vehículo oficial u otro que sin contar con la autorización oficial preste un servicio equivalente, se aumentará la pena que corresponda hasta en una mitad.
 
-*ADICIONADA, G.G. 16 DE DICIEMBRE DE 2014*
-
 VIII. Cuando el delito sea cometido por quienes tengan o hayan tenido relación con la víctima por motivos laborales, docentes, médicos, domésticos, religiosos o cualquier otro que implique confianza o subordinación, se aumentará la pena que corresponda hasta en un tercio.
 
-SUBTITULO QUINTO
+SUBTITULO QUINTO DELITOS DE VIOLENCIA DE GÉNERO
 
-DELITOS DE VIOLENCIA DE GÉNERO
-
-*[N. DE E. EL DECRETO NÚMERO 69, EXPEDIDO POR LA QUINCUAGÉSIMA NOVENA LEGISLATURA, PUBLICADO EN EL G.G. DE 14 DE MARZO DE 2016, MODIFICÓ DE FORMA SUSTANCIAL LA ESTRUCTURA Y CONTENIDO DEL PRESENTE SUBTÍTULO.]*
-
-*REFORMADA SU DENOMINACIÓN, G.G. 14 DE MARZO DE 2016*
-
-#### Capítulo I · VIOLENCIA INSTITUCIONAL
+#### CAPITULO I · VIOLENCIA INSTITUCIONAL
 
 ###### Artículo 275.
 
-*REFORMADO, G.G. 14 DE MARZO DE 2016*
-
 A quien en el ejercicio de la función pública dilate, obstaculice, niegue la debida atención o impida el goce y ejercicio de los derechos humanos de las mujeres, así como su acceso a programas, acciones, recursos públicos y al disfrute de políticas públicas, se le impondrán de seis meses a dos años de prisión y de cincuenta a trescientos días multa.
 
-#### Capítulo II · VIOLENCIA OBSTÉTRICA
+#### CAPITULO II · VIOLENCIA OBSTÉTRICA
 
 ###### Artículo 276.
-
-*REFORMADO [N. DE E. ADICIONADO], G.G. 14 DE MARZO DE 2016*
 
 La violencia obstétrica se configura por parte del personal médico, paramédico, de enfermería y administrativo de las instituciones de salud públicas o privadas, cuando se dañe o denigre a la mujer durante el embarazo, el parto, puerperio o en emergencias obstétricas, vulnerando sus derechos por medio de tratos crueles, inhumanos o degradantes.
 
@@ -4498,13 +3637,9 @@ A quien ejecute las conductas señaladas en las fracciones I, II, III y VI, se l
 
 ###### Artículo 277.
 
-*REFORMADO [N. DE E. ADICIONADO], G.G. 14 DE MARZO DE 2016*
-
 Cuando por motivo del supuesto establecido en la fracción I del artículo anterior se cause la muerte del producto de la concepción, con independencia de las penas que se señalan, además se aplicarán las establecidas para el delito de homicidio.
 
 ###### Artículo 278.
-
-*REFORMADO [N. DE E. ADICIONADO], G.G. 14 DE MARZO DE 2016*
 
 Comete el delito de esterilidad provocada quien, sin el consentimiento de la mujer, practique en ella procedimientos quirúrgicos, químicos o de cualquier otra índole para hacerla estéril.
 
@@ -4512,11 +3647,9 @@ Al responsable de esterilidad provocada se le impondrán de cuatro a siete años
 
 Además de las penas señaladas en el párrafo anterior, se impondrá al responsable la suspensión del empleo o profesión por un plazo igual al de la pena de prisión impuesta hasta la inhabilitación definitiva, siempre que en virtud de su ejercicio haya resultado un daño para la mujer.
 
-#### Capítulo III · VIOLENCIA LABORAL
+#### CAPITULO III · VIOLENCIA LABORAL
 
 ###### Artículo 279.
-
-*REFORMADO [N. DE E. ADICIONADO], G.G. 14 DE MARZO DE 2016*
 
 A quien obstaculice o condicione el acceso de una mujer a un empleo, por el establecimiento de requisitos referidos a su sexo, edad, apariencia física, estado civil, condición de madre, se le impondrán de seis meses a dos años de prisión y de cincuenta a trescientos días multa.
 
@@ -4536,11 +3669,9 @@ VI. Impida a una mujer ejercer su periodo de lactancia o a quien no le otorgue l
 
 VII. Permita o tolere actos de hostigamiento y/o acoso sexual en contra de alguna mujer en el centro de trabajo.
 
-#### Capítulo IV · VIOLENCIA POR PARENTESCO
+#### CAPÍTULO IV · VIOLENCIA POR PARENTESCO
 
 ###### Artículo 280.
-
-*REFORMADO [N. DE E. ADICIONADO], G.G. 14 DE MARZO DE 2016*
 
 A quien en contra de una mujer por razón de parentesco realice las conductas siguientes:
 
@@ -4560,19 +3691,15 @@ VII. Controle el ingreso de sus percepciones económicas.
 
 Se impondrán de seis meses a dos años de prisión y de cincuenta a doscientos días multa.
 
-#### Capítulo IV BIS · VIOLENCIA POLÍTICA
+#### CAPÍTULO IV BIS · VIOLENCIA POLÍTICA
 
 ###### Artículo 280 Bis.
 
-*ADICIONADO, G.G. 5 DE SEPTIEMBRE DE 2017*
+A quien por cualquier medio impida u obstaculice a una mujer el acceso a los cargos de elección popular, su debido desempeño o la induzca a la toma de decisiones en contra de su voluntad, se le impondrá de seis meses a dos años de prisión y de cincuenta a trescientos días multa.
 
-A quien por cualquier medio impida u obstaculice a una mujer el acceso a los cargos de elección popular su debido desempeño o la induzca a la toma de decisiones en contra de su voluntad, se le impondrá de seis meses a dos años de prisión y de cincuenta a trescientos días multa.
-
-#### Capítulo V · FEMINICIDIO
+#### CAPITULO V · FEMINICIDIO
 
 ###### Artículo 281.
-
-*REFORMADO [N. DE E. ADICIONADO], G.G. 14 DE MARZO DE 2016*
 
 Comete el delito de feminicidio quien prive de la vida a una mujer por razones de género. Se considera que existen razones de género cuando concurra alguna de las siguientes circunstancias:
 
@@ -4584,8 +3711,6 @@ III. Existan antecedentes, datos o medios de prueba de cualquier tipo de violenc
 
 IV. Haya existido entre el activo y la víctima una relación sentimental, afectiva o de confianza.
 
-*REFORMADA, G.G. 14 DE JULIO DE 2025*
-
 V. Existan datos o medios de prueba que establezcan que hubo amenazas relacionadas con el hecho delictuoso, acecho, acoso o lesiones del sujeto activo en contra de la víctima.
 
 VI. La víctima haya sido incomunicada, cualquiera que sea el tiempo previo a la privación de la vida.
@@ -4594,11 +3719,7 @@ VII. El cuerpo de la víctima sea expuesto o exhibido en un lugar público.
 
 VIII. Como resultado de violencia de género, pudiendo ser el sujeto activo persona conocida o desconocida y sin ningún tipo de relación.
 
-*REFORMADO, G.G. 28 DE ABRIL DE 2026*
-
 En los casos a que se refiere este artículo, la penalidad será de cuarenta a setenta años de prisión y de setecientos a cinco mil días multa, misma pena se aplicará, cuando se cometa frente a las hijas o hijos de la víctima directa.
-
-*REFORMADO, G.G. 12 DE DICIEMBRE DE 2023*
 
 Además de las sanciones descritas en el presente artículo, el sujeto activo perderá todos los derechos con relación a la víctima, incluidos los de carácter sucesorio, así como los inherentes a la patria potestad, tutela o curatela, guarda y custodia sobre las y los hijos.
 
@@ -4612,15 +3733,11 @@ Se entenderá como homicidio doloso, la privación de la vida de una mujer por r
 
 2\) La remisión parcial de la pena, tratamiento preliberacional, libertad condicionada al sistema de localización y rastreo y libertad condicional.
 
-*ADICIONADO, G.G. 12 DE DICIEMBRE DE 2023*
-
 3\) La suspensión provisional de la patria potestad o tutela y del régimen de convivencia con los descendientes o ascendientes de la víctima en los casos en los que las hijas e hijos menores de edad sean testigos presenciales del hecho.
 
-#### Capítulo V BIS · TRANSFEMINICIDIO
+#### CAPÍTULO V BIS · TRANSFEMINICIDIO
 
 ###### Artículo 281 Bis.
-
-*ADICIONADO, G.G. 25 DE NOVIEMBRE DE 2025*
 
 Comete el delito de transfeminicidio quien, por razones de identidad o expresión de género, prive de la vida a una mujer trans, o a una persona cuya identidad o expresión de género se identifique como mujer, en un contexto de discriminación.
 
@@ -4656,11 +3773,9 @@ Tratándose de las fracciones IV y V el sujeto activo perderá todos los derecho
 
 La pena se agravará hasta en un tercio cuando la víctima sea menor de edad, así como cuando el sujeto activo sea servidor público y haya cometido la conducta valiéndose de esta condición.
 
-#### Capítulo VI · DISPOSICIONES GENERALES
+#### CAPITULO VI · DISPOSICIONES GENERALES
 
 ###### Artículo 282.
-
-*REFORMADO [N. DE E. ADICIONADO], G.G. 14 DE MARZO DE 2016*
 
 Cuando en los delitos de este Subtítulo se ejerza violencia, se sancionarán además de las penas señaladas para cada caso con las siguientes:
 
@@ -4682,31 +3797,21 @@ IV. Cuando se ejerzan actos individuales o colectivos que trasgredan los derecho
 
 ###### Artículo 283.
 
-*REFORMADO [N. DE E. ADICIONADO], G.G. 14 DE MARZO DE 2016*
-
 Tratándose de los delitos señalados en los artículos 262, 263, 270 y 307 Bis además de las penas señaladas para cada caso se entenderá lo señalado en el artículo anterior.
 
 ###### Artículo 284.
-
-*REFORMADO [N. DE E. ADICIONADO], G.G. 14 DE MARZO DE 2016*
 
 Si el sujeto activo del delito fuere servidor público las penas señaladas para cada caso se incrementarán hasta en una mitad, además se le impondrá destitución e inhabilitación por un plazo igual al de la pena de prisión impuesta, para ejercer empleo, cargo o comisión públicos.
 
 ###### Artículo 285.
 
-*REFORMADO [N. DE E. ADICIONADO], G.G. 14 DE MARZO DE 2016*
-
 Al servidor público que no proceda bajo los protocolos de actuación establecidos para estos delitos se le impondrán de dos a seis años de prisión y de doscientos a quinientos días multa, además se le impondrá destitución e inhabilitación por un plazo igual al de la pena de prisión impuesta, para ejercer empleo, cargo o comisión públicos.
 
 ###### Artículo 286.
 
-*REFORMADO [N. DE E. ADICIONADO], G.G. 14 DE MARZO DE 2016*
-
 Los delitos señalados en el presente Subtítulo serán perseguibles de oficio, e incluirán la reparación del daño en los términos a que se refiere el presente Código.
 
 ###### Artículo 286 Bis.
-
-*REFORMADO [N. DE E. ADICIONADO], G.G. 14 DE MARZO DE 2016*
 
 Para efectos de lo dispuesto en el presente Subtítulo se entenderá por:
 
@@ -4714,9 +3819,9 @@ I. Perspectiva de Género: Es una visión científica, analítica y política so
 
 II. Violencia de Género: Al conjunto de amenazas, agravios, maltrato, lesiones y daños asociados a la exclusión, la subordinación, la discriminación y la explotación de las mujeres y las niñas y que es consubstancial a la opresión de género en todas sus modalidades. La violencia de género contra las mujeres y las niñas involucra tanto a las personas como a la sociedad en sus distintas formas y organizaciones, comunidades, relaciones, prácticas e instituciones sociales y al Estado que la reproduce al no garantizar la igualdad, al perpetuar formas legales, jurídicas, judiciales, políticas androcéntricas y de jerarquía de género y al no dar garantías de seguridad a las mujeres. La violencia de género se ejerce tanto en el ámbito privado como en el ámbito público manifestándose en diversos tipos y modalidades como la familiar, en la comunidad, institucional, laboral, docente y feminicida de manera enunciativa y no limitativa.
 
-### Título CUARTO · DELITOS CONTRA EL PATRIMONIO
+### TITULO CUARTO · DELITOS CONTRA EL PATRIMONIO
 
-#### Capítulo I · ROBO
+#### CAPITULO I · ROBO
 
 ###### Artículo 287.
 
@@ -4726,11 +3831,7 @@ El robo estará consumado desde el momento en que el ladrón tiene en su poder e
 
 Para estimar la cuantía del robo, se atenderá únicamente al valor intrínseco del objeto de apoderamiento.
 
-*ADICIONADO, G.G. 16 DE DICIEMBRE DE 2014*
-
 El delito de robo podrá acreditarse cuando se detenga al sujeto en posesión de la cosa ajena mueble desapoderada sin consentimiento y sin derecho de quien legítimamente pueda disponer de él, y el imputado no acredite la adquisición lícita del mismo.
-
-*REFORMADO, G.G. 20 DE DICIEMBRE DE 2016*
 
 Para efectos de este capítulo, se entiende por Unidad de Medida y Actualización, a la unidad de cuenta, índice, base, medida o referencia para determinar la cuantía del pago de las obligaciones y supuestos previstos vigente al momento de cometerse el delito.
 
@@ -4740,15 +3841,9 @@ También comete el delito de robo el que:
 
 I. Se apodere o disponga de un bien mueble propio, que se encuentre en poder de otra por cualquier título legítimo o por disposición de la autoridad;
 
-*REFORMADA, G.G. 16 DE JUNIO DE 2026*
-
 II. Aproveche la energía eléctrica o cualquier otro fluido, sin derecho y sin el consentimiento de la persona que legalmente pueda disponer de ellos;
 
-*REFORMADA, G.G. 16 DE JUNIO DE 2026*
-
 III. Se encuentre un bien perdido y no lo devuelva a su dueño, sabiendo quién es; y
-
-*ADICIONADA, G.G. 16 DE JUNIO DE 2026*
 
 IV. Se apodere de cualquier especie animal que se encuentre bajo el cuidado o guarda de alguna persona, con el propósito de apropiarse del mismo, obtener un lucro en beneficio propio o de un tercero, o causar daño o perjuicio económico al propietario o poseedor.
 
@@ -4756,23 +3851,13 @@ IV. Se apodere de cualquier especie animal que se encuentre bajo el cuidado o gu
 
 El delito de robo se sancionará en los siguientes términos:
 
-*REFORMADA, G.G. 20 DE DICIEMBRE DE 2016*
-
 I. Cuando el valor de lo robado no exceda de treinta veces el valor diario de la Unidad de Medida y Actualización vigente, se impondrán de seis meses a dos años de prisión y de cincuenta a cien días multa.
-
-*REFORMADA, G.G. 20 DE DICIEMBRE DE 2016*
 
 II. Cuando el valor de lo robado exceda de treinta pero no de noventa veces el valor diario de la Unidad de Medida y Actualización vigente, se impondrán de uno a tres años de prisión y de cien a ciento cincuenta días multa.
 
-*REFORMADA, G.G. 20 DE DICIEMBRE DE 2016*
-
 III. Cuando el valor de lo robado exceda de noventa pero no de cuatrocientas veces el valor diario de la Unidad de Medida y Actualización vigente, se impondrán de dos a cuatro años de prisión y de ciento cincuenta a doscientos días multa.
 
-*REFORMADA, G.G. 20 DE DICIEMBRE DE 2016*
-
 IV. Cuando el valor de lo robado exceda de cuatrocientas pero no de dos mil veces el valor diario de la Unidad de Medida y Actualización vigente, se impondrán de cuatro a ocho años de prisión y de doscientos a doscientos cincuenta días multa.
-
-*REFORMADA, G.G. 20 DE DICIEMBRE DE 2016*
 
 V. Cuando el valor de lo robado exceda de dos mil veces el valor diario de la Unidad de Medida y Actualización vigente, se impondrán de seis a doce años de prisión y de doscientos cincuenta a trescientos días multa.
 
@@ -4781,8 +3866,6 @@ VI. Si por alguna circunstancia la cuantía del robo no fuere estimable en diner
 ###### Artículo 290.
 
 Son circunstancias que agravan la penalidad en el delito de robo y se sancionarán además de las penas señaladas en el artículo anterior con las siguientes:
-
-*REFORMADA, G.G. 16 DE JUNIO DE 2016*
 
 I. Cuando se cometa con violencia sobre persona o personas se impondrán de ocho a doce años de prisión y de uno a tres veces el valor de lo robado sin exceder mil quinientos días multa.
 
@@ -4794,21 +3877,13 @@ a) Física: utilización de la fuerza material por el sujeto activo sobre el suj
 
 b) Moral: utilización de amagos, amenazas o cualquier tipo de intimidación que el sujeto activo realice sobre el sujeto pasivo o personas vinculadas a éste, para causarle en su persona o en la de las personas vinculadas a éste o en sus bienes, males o se realice en desventaja numérica sobre el sujeto pasivo o haciendo uso de armas de juguete, utilería o réplicas, aun cuando no sean aptas para causar un daño físico; y
 
-*REFORMADO, G.G. 14 DE ABRIL DE 2020*
-
 c) Sobre los bienes: cuando para perpetrar el delito se rompa una o varias paredes, cristales, techos o pisos, se horade o excave interiores o exteriores, se fracturen puertas, ventanas, cerraduras, aldabas o cierres, se use llave falsa, o la verdadera que haya sido sustraída o hallada, ganzúa u otro instrumento análogo; se violenten los mecanismos de seguridad o de antirrobo de algún vehículo automotor.
-
-*REFORMADO [N. DE E. ADICIONADO], G.G. 14 DE ABRIL DE 2020*
 
 Cuando se trate de vehículos automotores y de transporte en todas sus modalidades, para el caso de las autopartes que lo integran, de la mercancía transportada o de la mercancía que se encuentre a bordo de aquel.
 
 Igualmente, se considera violencia la que utiliza el sujeto activo sobre persona o personas distintas del sujeto pasivo o sobre sus bienes, con el propósito de consumar el delito o lo que se realice después de ejecutado este, para propiciarse la fuga o quedarse con lo robado.
 
-*REFORMADO, G.G. 20 DE DICIEMBRE DE 2016*
-
 Esta conducta se considerará como delito grave, cuando el monto de lo robado exceda de ciento cincuenta veces el valor diario de la Unidad de Medida y Actualización vigente o que se causen lesiones de las previstas en los artículos 237, fracciones II y III y 238, fracciones III, IV y V de este Código.
-
-*REFORMADA, G.G. 16 DE JUNIO DE 2016*
 
 II. Cuando se cometa en el interior de casa habitación, se impondrán de doce a dieciséis años de prisión y de uno a tres veces el valor de lo robado, sin que exceda de mil quinientos días multa.
 
@@ -4816,37 +3891,23 @@ Si en su ejecución participan dos o más personas la pena se incrementará de d
 
 Se comprende dentro de la denominación de casa habitación, el aposento, cualquier dependencia de ella y las movibles cualquiera que sea el material con el que estén construidas;
 
-*REFORMADA, G.G. 16 DE JUNIO DE 2016*
-
 III. Cuando se cometa en el interior de casa habitación y se utilice en su ejecución:
 
 A) Violencia sobre los bienes, se impondrán de 15 a 22 años de prisión y multa de uno a tres veces el valor de lo robado sin que exceda de dos mil días de multa, o,
 
 B) Violencia sobre las personas, se impondrán de 20 a 30 años de prisión y multa de uno a tres veces el valor de lo robado sin que exceda de dos mil días de multa.
 
-*REFORMADA, G.G. 28 DE ABRIL DE 2026*
-
 IV. Cuando por motivo del delito de robo se causare la muerte, se impondrán de veinticinco a setenta años de prisión y de setecientos a cinco mil días multa;
-
-*REFORMADA, G.G. 20 DE SEPTIEMBRE DE 2018*
 
 V. Cuando se cometa el robo de un vehículo automotor, de la mercancía transportada o de la mercancía que se encuentre a bordo de aquel, se impondrán de nueve a quince años de prisión y de uno a tres veces el valor de lo robado, sin que exceda de mil quinientos días multa, sin perjuicio en su caso, de la agravante a que se refiere la fracción I de este artículo.
 
-*REFORMADO [N. DE E. ADICIONADO], G.G. 14 DE ABRIL DE 2020*
-
 Cuando el robo se cometa estando el vehículo estacionado con o sin ocupante u ocupantes a bordo, la penalidad aumentará en una mitad.
 
-*REFORMADO, G.G. 14 DE ABRIL DE 2020*
-
 Además de las penas señaladas, cuando en la ejecución de este delito existan dos o más sujetos pasivos se impondrán a los sujetos activos, por cada pasivo de uno a dos años de prisión.
-
-*ADICIONADO, G.G. 14 DE ABRIL DE 2020*
 
 Si en alguno de los supuestos del artículo 292 del presente Código, el vehículo de que se trate es una motocicleta, además de las sanciones a que se refiere este artículo, se aumentará la pena de prisión en un tercio más.
 
 VI. Cuando se cometa aprovechando la falta de vigilancia o la confusión ocasionado por un siniestro o un desorden de cualquier tipo, se impondrán de dos a siete años de prisión y de uno a tres veces el valor de lo robado, sin que exceda de mil días multa.
-
-*REFORMADO, G.G. 2 DE SEPTIEMBRE DE 2011*
 
 Si se comete por elementos pertenecientes a una corporación de auxilio, socorro u organismos similares o por miembros de alguna corporación policíaca, además de la pena anterior, se agregarán de dos a cuatro años de prisión y destitución del cargo e inhabilitación de cuatro a ocho años para desempeñar empleo, cargo o comisión públicos;
 
@@ -4862,39 +3923,23 @@ X. Cuando lo cometan los trabajadores encargados de empresas o establecimientos 
 
 XI. Cuando se cometa por los obreros, artesanos o discípulos, en la casa, taller o escuela en que habitualmente trabajen, estudien o en la habitación, oficina, bodega u otros sitios a los que tengan libre entrada por el carácter indicado, se impondrán de seis meses a tres años de prisión;
 
-*REFORMADA, G.G. 2 DE SEPTIEMBRE DE 2011*
-
 XII. Cuando el robo recaiga en expedientes o documentos de protocolo, oficina o archivos públicos o en documentos que contengan obligación, liberación o transmisión de deberes que obren en expediente judicial, se impondrán de uno a cinco años de prisión. Si el delito lo comete el servidor público de la dependencia en que se encuentre el expediente o documento, se le impondrán además destitución e inhabilitación de dos a diez años para desempeñar otro empleo, cargo o comisión públicos;
 
 XIII. Cuando el robo se cometa en lugar cerrado, la pena será de tres a nueve años. Se entenderá por lugar cerrado, cualquier recinto notoriamente aislado del espacio circundante al que el activo no tenga libre acceso, independientemente de que se encuentren abiertas la puertas o rotos los muros.
 
 Si en los actos mencionados participa algún servidor público que tenga a su cargo funciones de prevención, persecución, sanción del delito o de ejecución de penas, además de las sanciones a que se refiere este artículo, se le aumentará la pena de prisión en una mitad más, destitución definitiva e inhabilitación por veinte años para desempeñar cualquier empleo, cargo o comisión públicos.
 
-*ADICIONADO, G.G. 20 DE SEPTIEMBRE DE 2018*
-
 Además de la pena señalada, cuando en la ejecución de este delito existan dos o más sujetos pasivos se impondrán, a los sujetos activos, por cada pasivo de uno a dos años de prisión.
-
-*REFORMADA, G.G. 26 DE SEPTIEMBRE DE 2007*
 
 XIV. Cuando el robo se cometa al interior de un vehículo automotor particular o recaiga sobre una o más de las partes que lo conforman o sobre objetos meramente ornamentales o de aquellos que transitoriamente se encuentran en su interior, se impondrán de seis meses a seis años de prisión y de uno a tres veces el valor de lo robado, sin que exceda de quinientos días multa, sin perjuicio en su caso, del agravante a que se refiere la fracción I de este artículo.
 
-*REFORMADA, G.G. 20 DE SEPTIEMBRE DE 2018*
-
 XV. Salvo los casos previstos en las fracciones VI y XII de este artículo, si en las conductas descritas en las demás, participa algún servidor público que tenga a su cargo funciones de prevención, persecución, sanción del delito o de ejecución de penas o alguna persona que pertenezca o haya pertenecido a empresa o corporación de seguridad privada, además de las sanciones a que se refiere este artículo, se le aumentará la pena de prisión de un medio a dos tercios y se le destituirá e inhabilitará de dos a veinte años para desempeñar cualquier empleo, cargo o comisión públicos o se determinará en los mismos términos, la suspensión de derechos de prestar el servicio de seguridad privada, los cuales se computarán a partir del cumplimiento de la pena privativa de libertad.
 
-*ADICIONADA, G.G. 12 DE OCTUBRE DE 2010*
-
-XVI. Si en los actos mencionados en las fracciones anteriores, participa, en ejercicio de sus funciones o con motivo de ellas, algún servidor público, además de las sanciones a que se refiere este artículo, se le aumentará la pena de prisión en una mitad más, destitución definitiva e inhabilitación hasta por veinte años para desempeñar cualquier empleo, cargo o comisión públicos.
-
-*ADICIONADA, G.G. 3 DE NOVIEMBRE DE 2010*
+XVI. Si en los actos mencionados en las fracciones anteriores, participa, en ejercicio de sus funciones o con motivo de ellas, algún servidor público, además de las sanciones a que se refiere este artículo se le aumentará la pena de prisión en una mitad más, destitución definitiva e inhabilitación hasta por veinte años para desempeñar cualquier empleo, cargo o comisión públicos.
 
 XVII. Cuando se cometa a escuelas e inmuebles destinados a actividades educativas, se impondrán de tres a doce años de prisión y de uno a tres veces el valor de lo robado, sin que exceda de mil días multa.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], G.G. 23 DE DICIEMBRE DE 2019*
-
 XVIII. Cuando se cometa en medios de transporte público de pasajeros en sus diversas clases y modalidades, transporte de personal, de turismo o escolar, se impondrán de doce a dieciocho años de prisión y multa de uno a tres veces el valor de lo robado, sin que exceda de mil días multa, sin perjuicio en su caso, de la agravante a que se refiere la fracción I de este artículo.
-
-*REFORMADO [N. DE E. CON SUS INCISOS], G.G. 20 DE SEPTIEMBRE DE 2018*
 
 Además de la pena señalada en el párrafo anterior, se impondrán las penas siguientes:
 
@@ -4902,43 +3947,25 @@ a) Cuando en la ejecución de este delito existan dos o más sujetos pasivos se 
 
 b) Cuando en este delito los sujetos pasivos sean mujeres, niñas, niños, adolescentes o adultos mayores se impondrá una pena de cuatro a seis años de prisión al sujeto activo.
 
-*REFORMADO [N. DE E. ADICIONADO], G.G. 14 DE ABRIL DE 2020*
-
 c) Cuando se trate únicamente de equipaje o valores de turistas o pasajeros, en cualquier lugar durante el trayecto del viaje, se impondrá una pena de cuatro a seis años de prisión al sujeto activo, con independencia del valor de lo robado.
 
-*ADICIONADA, G.G. 16 DE JUNIO DE 2016*
-
-XIX. Cuando una vez retirado dinero en efectivo de una institución financiera o de sus equipos, el robo se cometa en contra de la persona que lo porta, custodie o transporte dentro del lugar de retiro o en el camino de este último a su destino inmediato, se impondrán de uno a tres años de prisión y de cien a trescientos días multa.
+XIX. Cuando una vez retirado dinero en efectivo de una institución financiera o de sus equipos, el robo se cometa en contra de la persona que lo porta, custodie o transporte dentro del lugar de retiro o en el camino de este último a su des tino inmediato, se impondrán de uno a tres años de prisión y de cien a trescientos días multa.
 
 Si en la ejecución de este delito se utiliza algún tipo de violencia, además de lo previsto en el párrafo anterior, se impondrá la pena prevista en la fracción I de este artículo.
 
-*REFORMADO [N. DE E. PERTENECE A LA FRACCIÓN XIX], G.G. 29 DE NOVIEMBRE DE 2017*
-
 Al que siendo empleado de una institución financiera participe en la comisión de este delito, se le impondrá además de la pena por el robo y de la agravante señalada en el primer párrafo de la presente fracción, de tres a cinco años de prisión y de cien a trescientos días multa.
-
-*ADICIONADA, G.G. 20 DE SEPTIEMBRE DE 2018*
 
 XX. Cuando se cometa en contra de transeúnte, que se encuentre en la vía pública o en espacios abiertos que permitan el acceso público, se impondrán de uno a tres años de prisión.
 
-*REFORMADA [N. DE E. ADICIONADA], G.G. 14 DE ABRIL DE 2020*
-
 XXI. Además de las anteriores, cuando se violen los mecanismos de seguridad de la unidad, haciendo uso de tecnologías o dispositivos electrónicos que inhiben la señal del Sistema de Geolocalización o de cualquier herramienta u objeto.
-
-*ADICIONADA, G.G. 14 DE ABRIL DE 2020*
 
 XXII. Cuando se cometa contra una unidad económica, se impondrán de cinco a diez años de prisión y de uno a tres veces el valor de lo robado sin exceder mil quinientos días multa, sin perjuicio de las penas que correspondan por la comisión de otros delitos.
 
-*ADICIONADA, G.G. 22 DE JUNIO DE 2023*
-
 XXIII. Tratándose de robo de un vehículo automotor, cuando se alteren sus medios físicos de identificación, como son el número de identificación vehicular, las placas metálicas, la factura o carta factura del automóvil, las calcomanías, los hologramas, la tarjeta de circulación, los formatos de permisos y el certificado de verificación vehicular.
-
-*ADICIONADA, G.G. 16 DE JUNIO DE 2026*
 
 XXIV. Cuando el apoderamiento de cualquier especie animal se realice con violencia, se incrementarán las penas señaladas hasta en una tercera parte si se le causan lesiones al animal o, en su caso, la muerte.
 
 Se aumentarán hasta en una mitad las penas previstas en el artículo anterior, cuando la conducta se cometa aprovechando la confianza depositada en él o los autores; cuando se realice por los dueños, dependientes, encargados o empleados de unidades económicas o asociaciones protectoras de animales, en los lugares que presten sus servicios al público sobre los animales domésticos de huéspedes, clientes o usuarios; cuando se realice por quien haya recibido el animal doméstico en tenencia; o cuando se realice en perjuicio de una persona con discapacidad, menor de edad o adulta mayor.
-
-*ADICIONADO, G.G. 20 DE SEPTIEMBRE DE 2018*
 
 En caso de reincidencia en las conductas previstas en el presente artículo, se impondrán, además de la que corresponda a la conducta realizada por el sujeto activo, de cuatro a ocho años de prisión y de cuatrocientos a mil días multa.
 
@@ -4947,8 +3974,6 @@ En caso de reincidencia en las conductas previstas en el presente artículo, se 
 Al que se apodere de un bien ajeno mueble, sin consentimiento del dueño o legítimo poseedor, con carácter temporal y no para apropiárselo o venderlo y lo restituya espontáneamente antes de que la autoridad tome conocimiento, se le impondrán de seis meses a dos años de prisión.
 
 ###### Artículo 292.
-
-*REFORMADO PRIMER PÁRRAFO, G.G. 3 DE MAYO DE 2012*
 
 Se equipara al delito de robo y se sancionará en los siguientes términos, al que:
 
@@ -4964,15 +3989,9 @@ V. Utilice el o los vehículos robados en la comisión de otro u otros delitos; 
 
 VI. Utilice el o los vehículos robados en la prestación de un servicio público o actividad oficial.
 
-*REFORMADO, G.G. 14 DE ABRIL DE 2020*
-
 En estos casos, se impondrán de ocho a veinte años de prisión y de uno a tres veces el valor del vehículo robado; tratándose de una motocicleta, además de las sanciones señaladas, se aumentará la pena de prisión hasta por cinco años más.
 
-*REFORMADO, G.G. 2 DE SEPTIEMBRE DE 2011*
-
 Si en los actos mencionados participa algún servidor público que tenga a su cargo funciones de prevención, persecución, sanción del delito o de ejecución de penas, además de las sanciones a que se refiere este artículo, se le aumentará la pena de prisión en una mitad más y se le inhabilitará de dos a veinte años para desempeñar cualquier empleo, cargo o comisión públicos.
-
-*REFORMADO, G.G. 20 DE AGOSTO DE 2013*
 
 Quienes compren o vendan un vehículo automotor, deberán obtener la constancia o certificación electrónica de que el vehículo no aparece en la base de datos de autos robados del Registro Público Vehicular al momento de la compra-venta.
 
@@ -4982,13 +4001,11 @@ No será punible el delito de robo:
 
 I. Cuando sin emplear la violencia, alguien se apodera por una sola vez de los objetos estrictamente indispensables para satisfacer sus necesidades personales o familiares del momento;
 
-*REFORMADA, G.G. 20 DE DICIEMBRE DE 2016*
-
 II. Cuando el valor de lo robado no exceda de veinte veces el valor diario de la Unidad de Medida y Actualización vigente, se restituya el bien espontáneamente por el sujeto activo, se paguen los daños y perjuicios ocasionados, no se ejecute con alguna de las circunstancias a que se refieren las fracciones II a V del artículo 290 de este código y aún no tome conocimiento del delito la autoridad.
 
-III. (DEROGADA, G.G. 27 DE OCTUBRE DE 2023)
+III. Derogada.
 
-IV. (DEROGADA, G.G. 20 DE AGOSTO DE 2013)
+IV. Derogada.
 
 ###### Artículo 294.
 
@@ -4998,23 +4015,17 @@ En todo caso de robo, el juez podrá suspender al inculpado, de un mes a seis a�
 
 El delito de robo es perseguible por querella del ofendido en los siguientes casos:
 
-*REFORMADA, G.G. 1 DE ABRIL DE 2004*
-
-I. El robo a que se refieren los artículos 288 fracciones I, II y III y 291, siempre que no concurra alguna de las circunstancias a que se refieren las fracciones I, II, III, IV, V y VI del artículo 290;
-
-*REFORMADA, G.G. 3 DE MAYO DE 2013*
+I El robo a que se refieren los artículos 288 fracciones I, II y III y 291, siempre que no concurra alguna de las circunstancias a que se refieren las fracciones I, II, III, IV, V y VI del artículo 290;
 
 II. El robo a que se refieren los artículos 289 fracciones I, II, III y VI; 290 fracciones VII, VIII, IX, X y XI, siempre que no concurra alguna de las circunstancias a que se refieren las fracciones I, II, III, IV, V, VI y XVIII de este último artículo y que el sujeto activo sea primodelincuente; circunstancias que deberán verificarse fehacientemente, con los elementos necesarios, entre otros, los antecedentes penales que obren en los archivos correspondientes, por el Ministerio Público Investigador o por la autoridad judicial, en su caso;
-
-*REFORMADA, G.G. 27 DE OCTUBRE DE 2023*
 
 III. Cuando sean cometidos por un ascendiente, descendiente, cónyuge, parientes por consanguinidad hasta el segundo grado, adoptante o adoptado, concubina o concubinario, parientes, por afinidad, hasta el segundo grado.
 
 Respecto a la persona que intervenga en la comisión del delito con los sujetos a que se refiere esta fracción.
 
-IV. (DEROGADA, G.G. 27 DE OCTUBRE DE 2023)
+IV. Derogada.
 
-#### Capítulo II · ABIGEATO
+#### CAPITULO II · ABIGEATO
 
 ###### Artículo 296.
 
@@ -5052,23 +4063,19 @@ III. Marcar o señalar animales ajenos, aunque sea en campo propio; y
 
 IV. Expedir certificados falsos para obtener guías simulando ventas o hacer conducir animales que no sean de su propiedad, sin estar debidamente autorizado para ello o hacer uso de certificados o guías falsificados, para cualquier negociación sobre ganado o pieles.
 
-*ADICIONADA, G.G. 1 DE DICIEMBRE DE 2010*
-
 V. Extraer sin consentimiento de quien legalmente pueda realizarlo, los dispositivos electrónicos de identificación del ganado, así como duplicar, alterar o modificar los componentes de dichos dispositivos.
 
 Al que cometa cualquiera de las conductas señaladas en las fracciones anteriores se le impondrán de uno a ocho años de prisión y de treinta a doscientos días multa.
 
 ###### Artículo 300.
 
-(DEROGADO, G.G. 27 DE OCTUBRE DE 2023)
+Derogado.
 
 ###### Artículo 301.
 
-*REFORMADO, G.G. 27 DE OCTUBRE DE 2023*
-
 Es aplicable al delito de abigeato, en lo conducente, lo dispuesto en la fracción III del artículo 295.
 
-#### Capítulo III · ABUSO DE CONFIANZA
+#### CAPITULO III · ABUSO DE CONFIANZA
 
 ###### Artículo 302.
 
@@ -5090,23 +4097,13 @@ IV. Quien no siendo servidor público disponga o distraiga de los bienes públic
 
 El delito de abuso de confianza se sancionará en los siguientes términos:
 
-*REFORMADA, G.G. 20 DE DICIEMBRE DE 2016*
-
 I. Cuando no exceda de treinta veces el valor diario de la Unidad de Medida y Actualización vigente, se impondrán de seis meses a dos años de prisión o de treinta a sesenta días multa.
-
-*REFORMADA, G.G. 20 DE DICIEMBRE DE 2016*
 
 II. Cuando exceda de treinta pero no de noventa veces el valor diario de la Unidad de Medida y Actualización vigente, se impondrán de uno a tres años de prisión o de cuarenta a setenta y cinco días multa.
 
-*REFORMADA, G.G. 20 DE DICIEMBRE DE 2016*
-
 III. Cuando exceda de noventa pero no de cuatrocientas veces el valor diario de la Unidad de Medida y Actualización vigente, se impondrán de dos a cuatro años de prisión y de cincuenta a cien días multa.
 
-*REFORMADA, G.G. 20 DE DICIEMBRE DE 2016*
-
 IV. Cuando exceda de cuatrocientas pero no de dos mil veces el valor diario de la Unidad de Medida y Actualización vigente, se impondrán de cuatro a ocho años de prisión y de cien a doscientos días multa.
-
-*REFORMADA, G.G. 20 DE DICIEMBRE DE 2016*
 
 V. Cuando exceda de dos mil veces el valor diario de la Unidad de Medida y Actualización vigente, se impondrán de seis a doce años de prisión y de ciento cincuenta a trescientos días multa.
 
@@ -5114,15 +4111,13 @@ VI. Si por alguna circunstancia la cuantía del abuso de confianza no pudiere se
 
 El delito de abuso de confianza sólo se perseguirá por querella de la parte ofendida.
 
-#### Capítulo IV · FRAUDE
+#### CAPÍTULO IV · FRAUDE
 
 ###### Artículo 305.
 
 Comete el delito de fraude el que engañando a otro o aprovechándose del error en que éste se halla, se haga ilícitamente de una cosa o alcance un lucro indebido para si o para otro.
 
 ###### Artículo 306.
-
-*REFORMADO PRIMER PÁRRAFO, G.G. 6 DE MARZO DE 2010*
 
 Igualmente comete el delito de fraude:
 
@@ -5142,7 +4137,7 @@ VII. El que hubiere vendido un bien mueble y recibido su precio, si no lo entreg
 
 VIII. El que venda a dos o más personas un mismo bien, sea mueble o inmueble y reciba el precio de una u otra venta o ambas o parte de él, con perjuicio del primer o siguientes compradores;
 
-IX. (DEROGADA, G.G. 21 DE NOVIEMBRE DE 2025)
+IX. Derogada.
 
 X. El que para obtener un lucro indebido, ponga en circulación fichas, tarjetas u otros objetos de cualquier materia, como signos convencionales en sustitución de la moneda legal;
 
@@ -5154,25 +4149,15 @@ XIII. El fabricante, empresario, contratista o constructor de una obra o instala
 
 XIV. El que para obtener un lucro indebido explote las preocupaciones, las supersticiones o la ignorancia de las personas, por medio de supuestas evocaciones de espíritus, adivinaciones o curaciones u otros procedimientos carentes de validez técnica o científica;
 
-*REFORMADA, G.G. 6 DE MARZO DE 2010*
-
 XV. El que altere por cualquier medio los medidores de algún fluido o las indicaciones registradas en esos aparatos para aprovecharse indebidamente de ellos en perjuicio del proveedor o consumidor;
-
-*REFORMADA, G.G. 12 DE OCTUBRE DE 2010*
 
 XVI. El que por cualquier razón tuviere a su cargo la administración o el cuidado de bienes ajenos y perjudique al titular de éstos, alterando las cuentas o condiciones de los contratos, simulando operaciones o gastos o exagerando los que hubiere hecho, ocultando o reteniendo valores o empleándolos indebidamente;
 
-XVII. (DEROGADA, G.G. 14 DE MARZO DE 2016)
-
-*ADICIONADA, G.G. 12 DE OCTUBRE DE 2010*
+XVII. Derogado
 
 XVIII. El que venda o intercambie por algún otro bien, vales de papel o impresos o cualquier dispositivo en forma de tarjeta plástica que sean falsos, asociado a un sistema de pagos y prestaciones emitido por personas morales utilizados para canjear bienes y servicios;
 
-*ADICIONADA, G.G. 12 DE OCTUBRE DE 2010*
-
 XIX. El que haga efectivos vales de papel o impresos o cualquier dispositivo en forma de tarjeta plástica que sean falsos, asociado a un sistema de pagos y prestaciones emitido por personas morales utilizados para canjear bienes y servicios; y
-
-*ADICIONADA, G.G. 12 DE OCTUBRE DE 2010*
 
 XX. El que posea vales de papel o impresos o cualquier dispositivo en forma de tarjeta plástica que sean falsos, con fines de enajenarlos, distribuirlos, intercambiarlos o hacerlos efectivos.
 
@@ -5180,23 +4165,13 @@ XX. El que posea vales de papel o impresos o cualquier dispositivo en forma de t
 
 El delito de fraude se sanciona con las penas siguientes:
 
-*REFORMADA, G.G. 20 DE DICIEMBRE DE 2016*
-
 I. De seis meses a dos años de prisión o de treinta a sesenta días multa, cuando el valor de lo defraudado no exceda de quince veces el valor diario de la Unidad de Medida y Actualización vigente.
-
-*REFORMADA, G.G. 20 DE DICIEMBRE DE 2016*
 
 II. De uno a cuatro años de prisión o de cuarenta a cien días multa, cuando el valor de lo defraudado exceda de quince, pero no de noventa veces el valor diario de la Unidad de Medida y Actualización vigente.
 
-*REFORMADA, G.G. 20 DE DICIEMBRE DE 2016*
-
 III. De dos a seis años de prisión y de cincuenta a ciento cincuenta días multa, cuando el valor de lo defraudado exceda de noventa pero no de seiscientas veces el valor diario de la Unidad de Medida y Actualización vigente.
 
-*REFORMADA, G.G. 20 DE DICIEMBRE DE 2016*
-
 IV. De cuatro a ocho años de prisión y de cien a doscientos días multa, cuando el valor de lo defraudado exceda de seiscientas pero no de tres mil quinientas veces el valor diario de la Unidad de Medida y Actualización vigente.
-
-*REFORMADA, G.G. 20 DE DICIEMBRE DE 2016*
 
 V. De seis a doce años de prisión y de ciento cincuenta a trescientos días multa cuando el valor de lo defraudado exceda de tres mil quinientas veces el valor diario de la Unidad de Medida y Actualización vigente.
 
@@ -5204,71 +4179,45 @@ VI. Si por alguna circunstancia la cuantía de lo defraudado no pudiere ser dete
 
 Este delito se perseguirá por querella de la parte ofendida.
 
-#### Capítulo IV BIS · FRAUDE FAMILIAR
+#### CAPITULO IV BIS · FRAUDE FAMILIAR
 
 ###### Artículo 307 Bis.
 
-*ADICIONADO, G.G. 14 DE MARZO DE 2016*
-
 A la o el cónyuge o concubino, que sin causa justificada y en detrimento de la sociedad conyugal o del patrimonio común, generado durante el matrimonio o concubinato, oculte o transfiera por cualquier medio, o adquiera a nombre de terceros, los bienes de éstos, se le aplicará sanción de uno a cinco años de prisión, hasta trescientos días de multa y la reparación de daño.
 
-#### Capítulo IV TER · USURA
+#### CAPÍTULO IV TER · USURA
 
 ###### Artículo 307 Ter.
 
-*ADICIONADO, G.G. 21 DE NOVIEMBRE DE 2025*
-
 Comete el delito de usura quien, aprovechándose de la necesidad económica apremiante, ignorancia o inexperiencia de otro, mediante contratos, convenios o documentos mercantiles o civiles, formales o informales, incluidos aquellos simulados, otorgue préstamos de dinero, bienes o servicios, obteniendo intereses superiores al doble de las tasas fijadas por el Banco de México a intermediarios financieros para operaciones similares; éste delito se sancionará con pena de uno a quince años de prisión, y multa de cien a tres mil quinientas veces el valor diario de la Unidad de Medida y Actualización vigente.
 
-#### Capítulo V · DESPOJO
+#### CAPITULO V · DESPOJO
 
 ###### Artículo 308.
 
 Comete el delito de despojo:
 
-*REFORMADA, G.G. 14 DE JULIO DE 2025*
-
 I. La persona que dé propia autoridad ocupe un inmueble ajeno o haga uso de él o de un derecho real que no le pertenezca o impida materialmente el disfrute de uno o de otro;
-
-*REFORMADA, G.G. 14 DE JULIO DE 2025*
 
 II. La persona que dé propia autoridad ocupe un inmueble de su propiedad, en los casos que la ley no le permita, por hallarse en poder de otras personas, o ejerza actos de dominio que lesionen derechos legítimos del ocupante;
 
-*REFORMADA, G.G. 14 DE JULIO DE 2025*
-
 III. La persona que desvíe o utilice aguas, propias o ajenas, en contravención a lo dispuesto por la ley de la materia, o ejerza un derecho real sobre aguas que no le pertenezcan; o
-
-*ADICIONADA, G.G. 14 DE JULIO DE 2025*
 
 IV. La persona que realice actos de dominio que afecten o lesionen los derechos legítimos de uso, disfrute o aprovechamiento de aguas por parte de su titular.
 
-*REFORMADO, G.G. 14 DE JULIO DE 2025*
-
 Al responsable de este delito se le impondrán de cinco a diez años de prisión y de setecientos a mil días multa.
-
-*REFORMADO, G.G. 14 DE JULIO DE 2025*
 
 Cuando se trate de un predio que por decreto del Ejecutivo del Estado haya sido declarado área natural protegida en sus diferentes modalidades de parques estatales, parques municipales, zonas sujetas a conservación ambiental y las demás que determinen las leyes, se impondrán de siete a doce años de prisión y de setecientos a mil días multa.
 
-*REFORMADO, G.G. 14 DE JULIO DE 2025*
-
 A los autores intelectuales; a las personas servidoras públicas que tengan autoría o participación; a quienes dirijan la invasión; a quienes instiguen a la ocupación del inmueble; o cuando el despojo se realice por dos o más personas, se les impondrán como sanción individualmente de diez a diecisiete años de prisión y de setecientos a mil días multa.
-
-*REFORMADO, G.G. 14 DE JULIO DE 2025*
 
 Si al realizarse el despojo se cometen otros delitos, aún sin la participación física de los autores intelectuales, personas servidoras públicas o, de quienes dirijan la invasión e instigadores, se considerará a todos éstos como inculpados de los delitos cometidos.
 
-*ADICIONADO, G. G. 24 DE AGOSTO DE 2020*
-
 Este delito tendrá la calidad de permanente, mientras subsista la detentación material del inmueble objeto del ilícito por el activo.
-
-*REFORMADO, G.G. 14 DE JULIO DE 2025*
 
 Este delito se sancionará sin importar si el derecho a la posesión sea dudoso o esté en disputa.
 
 ###### Artículo 308 Bis.
-
-*ADICIONADO, G.G. 14 DE JULIO DE 2025*
 
 La sanción prevista en el artículo anterior se incrementará hasta en una mitad cuando el delito se cometa en cualquiera de los siguientes supuestos:
 
@@ -5302,21 +4251,15 @@ La persona facilitadora o abogada colaborativa ante la que se realicen los mecan
 
 X. Cuando el bien inmueble objeto del despojo sea propiedad o esté bajo la administración de cualquier ente público estatal o municipal, independientemente de su naturaleza jurídica.
 
-#### Capítulo VI · DAÑO EN LOS BIENES
+#### CAPITULO VI · DAÑO EN LOS BIENES
 
 ###### Artículo 309.
 
 Comete este delito el que por cualquier medio dañe, destruya o deteriore un bien ajeno o propio en perjuicio de otro.
 
-*ADICIONADO, G.G. 1 DE DICIEMBRE DE 2010*
-
 El Ministerio Público se abstendrá de ejercer acción penal tratándose de daño en bienes muebles o inmuebles de propiedad privada, causado por accidentes ocasionados con motivo del tránsito de vehículos. En estos casos, la autoridad que conozca de los hechos remitirá el asunto a la instancia conciliadora establecida en la Ley Orgánica Municipal del Estado de México, siempre y cuando el conductor que ocasione el hecho de tránsito no se encuentre en estado de ebriedad o bajo el influjo de estupefacientes o sustancias psicotrópicas.
 
-*REFORMADO, G.G. 28 DE NOVIEMBRE DE 2014*
-
 Si como resultado de un accidente de tránsito se ocasionan daños en bienes de la administración pública municipal o estatal, el Ministerio Público podrá aplicar los criterios de oportunidad en términos de lo dispuesto por el Código Nacional de Procedimientos Penales.
-
-*ADICIONADO, G.G. 1 DE DICIEMBRE DE 2010*
 
 Las diligencias practicadas por la autoridad que conozca de los hechos en primer orden, serán turnadas a la autoridad que le corresponda, para que siga conociendo de los hechos.
 
@@ -5324,23 +4267,13 @@ Las diligencias practicadas por la autoridad que conozca de los hechos en primer
 
 A los responsables de este delito se les sancionará en los siguientes términos:
 
-*REFORMADA, G.G. 20 DE DICIEMBRE DE 2016*
-
 I. Cuando no exceda de quince veces el valor diario de la Unidad de Medida y Actualización vigente, se impondrán de seis meses a dos años de prisión o de treinta a sesenta días multa.
-
-*REFORMADA, G.G. 20 DE DICIEMBRE DE 2016*
 
 II. Cuando exceda de quince pero no de noventa veces el valor diario de la Unidad de Medida y Actualización vigente, se impondrán de uno a tres años de prisión o de cuarenta a ochenta días multa.
 
-*REFORMADA, G.G. 20 DE DICIEMBRE DE 2016*
-
 III. Cuando exceda de noventa pero no de cuatrocientas veces el valor diario de la Unidad de Medida y Actualización vigente, se impondrán de dos a cuatro años de prisión y de cincuenta a cien días multa.
 
-*REFORMADA, G.G. 20 DE DICIEMBRE DE 2016*
-
 IV. Cuando exceda de cuatrocientas pero no de dos mil veces el valor diario de la Unidad de Medida y Actualización vigente, se impondrán de cuatro a ocho años de prisión y de cien a doscientos días multa.
-
-*REFORMADA, G.G. 20 DE DICIEMBRE DE 2016*
 
 V. Cuando exceda de dos mil veces el valor diario de la Unidad de Medida y Actualización vigente, se impondrán de seis a doce años de prisión y de ciento cincuenta a trescientos días multa.
 
@@ -5358,7 +4291,7 @@ II. De dos a siete años de prisión y de cincuenta a ciento setenta y cinco dí
 
 III. De tres a ocho años de prisión y de setenta y cinco a doscientos días multa, cuando se ocasione a bienes muebles o inmuebles, o documentos afectos a él, de manera que interrumpa el servicio público.
 
-#### Capítulo VII · DELITOS CONTRA LA SEGURIDAD DE LA PROPIEDAD Y LA POSESION DE INMUEBLES Y LIMITES DE CRECIMIENTO DE LOS CENTROS DE POBLACION
+#### CAPITULO VII · DELITOS CONTRA LA SEGURIDAD DE LA PROPIEDAD Y LA POSESION DE INMUEBLES Y LIMITES DE CRECIMIENTO DE LOS CENTROS DE POBLACION
 
 ###### Artículo 312.
 
@@ -5374,25 +4307,21 @@ Al que sin permiso y fuera de los casos en que la ley lo permita, se introduzca 
 
 ###### Artículo 314 Bis.
 
-*ADICIONADO, G.G. 16 DE JUNIO DE 2016*
-
 Al que sin permiso y fuera de los casos en que la ley lo permita, invada con ánimo de dominio un inmueble destinado a casa habitación o al comercio que se encuentre en construcción o desocupado o consignado para su venta, se le impondrán de cuatro a diez años de prisión y de trescientos a mil días multa.
 
 A los autores intelectuales, a quienes dirijan la invasión, y a quienes instiguen a la ocupación del inmueble, cuando la invasión se realice por dos o más personas se les impondrá de seis a doce años de prisión y de trescientos a mil días multa.
 
-#### Capítulo VIII · TRANSFERENCIA ILEGAL DE BIENES SUJETOS A REGIMEN EJIDAL O COMUNAL
+#### CAPITULO VIII · TRANSFERENCIA ILEGAL DE BIENES SUJETOS A REGIMEN EJIDAL O COMUNAL
 
 ###### Artículo 315.
 
 A quienes compren, vendan o en cualquier forma transfieran o adquieran ilegalmente la tenencia de bienes sujetos a régimen ejidal o comunal, con propósito de lucro o para obtener un beneficio para sí o para otros, se les impondrán de dos a diez años de prisión y de cien a mil días multa.
 
-### Título QUINTO · OPERACIONES CON RECURSOS DE PROCEDENCIA ILÍCITA
+### TÍTULO QUINTO · OPERACIONES CON RECURSOS DE PROCEDENCIA ILÍCITA
 
-#### Capítulo ÚNICO · OPERACIONES CON RECURSOS DE PROCEDENCIA ILÍCITA
+#### CAPÍTULO ÚNICO · OPERACIONES CON RECURSOS DE PROCEDENCIA ILÍCITA
 
 ###### Artículo 316.
-
-*REFORMADO [N. DE E. ADICIONADO], G.G. 28 DE NOVIEMBRE DE 2014*
 
 Se impondrá de cinco a quince años de prisión y de mil a cinco mil días multa al que, por sí o por interpósita persona, realice cualquiera de las siguientes conductas:
 
@@ -5412,19 +4341,13 @@ Cuando la Secretaría de Finanzas, en ejercicio de sus facultades de fiscalizaci
 
 ###### Artículo 317.
 
-*REFORMADO [N. DE E. ADICIONADO], G.G. 28 DE NOVIEMBRE DE 2014*
-
 Para efectos de este Capítulo, se entenderá que son producto de una actividad ilícita, los recursos, derechos, valores o bienes de cualquier naturaleza, cuando existan indicios fundados o certeza de que provienen directa o indirectamente, o representan las ganancias derivadas de la comisión de algún delito.
 
 ###### Artículo 318.
 
-*REFORMADO [N. DE E. ADICIONADO], G.G. 28 DE NOVIEMBRE DE 2014*
-
 Se impondrán de tres a diez años de prisión y de ochocientos a dos mil seiscientos días multa a quien haga uso de recursos, derechos, valores o bienes de procedencia ilícita para alentar alguna actividad que la Ley prevea como hecho ilícito a través de la realización de cualquiera de las conductas señaladas en las fracciones I y II del artículo 316, siempre que no se incurra en el delito de operaciones con recursos de procedencia ilícita.
 
 ###### Artículo 319.
-
-*REFORMADO [N. DE E. ADICIONADO], G.G. 28 DE NOVIEMBRE DE 2014*
 
 Se impondrá de tres a diez años de prisión y de ochocientos a dos mil seiscientos días multa, a quien ponga a nombre de terceros recursos, derechos, valores o bienes de procedencia ilícita para llevar a cabo la ocultación de éstos; aun cuando los terceros no tengan conocimiento de la procedencia ilícita de los recursos, derechos, valores o bienes.
 
@@ -5432,17 +4355,11 @@ La misma sanción prevista en el párrafo anterior se impondrá a quien permita 
 
 ###### Artículo 320.
 
-*REFORMADO [N. DE E. ADICIONADO], G.G. 28 DE NOVIEMBRE DE 2014*
-
 Se sancionará con prisión de tres a diez años y de mil a cinco mil días multa a quien auxilie, colabore o asesore profesional o técnicamente a otros para la realización de cualquiera de las conductas previstas en los artículos 316, 318 y 319 de este Código.
 
 ###### Artículo 321.
 
-*REFORMADO [N. DE E. ADICIONADO], G.G. 28 DE NOVIEMBRE DE 2014*
-
-Las penas previstas en este Capítulo se aumentarán de la siguiente manera:
-
-Desde un tercio hasta en una mitad, cuando quien cometa el delito, tenga el carácter de consejero, administrador, funcionario, empleado, apoderado o prestador de servicios de cualquier persona sujeta al régimen de prevención de operaciones con recursos de procedencia ilícita, o las realice dentro de los dos años siguientes de haberse separado de alguno de dichos cargos.
+Las penas previstas en este Capítulo se aumentarán de la siguiente manera: Desde un tercio hasta en una mitad, cuando quien cometa el delito, tenga el carácter de consejero, administrador, funcionario, empleado, apoderado o prestador de servicios de cualquier persona sujeta al régimen de prevención de operaciones con recursos de procedencia ilícita, o las realice dentro de los dos años siguientes de haberse separado de alguno de dichos cargos.
 
 Desde una mitad hasta el doble, si la conducta es cometida por servidores públicos encargados de prevenir, detectar, denunciar, investigar o juzgar la comisión de delitos o ejecutar las sanciones penales, o sea cometida por ex servidores públicos encargados de tales funciones, cuando dicha conducta ilícita sea cometida en los dos años posteriores a la terminación del servicio público desempeñado.
 
@@ -5452,39 +4369,33 @@ Asimismo, las penas previstas en este Capítulo se aumentarán hasta en una mita
 
 ###### Artículo 322.
 
-*REFORMADO [N. DE E. ADICIONADO], G.G. 28 DE NOVIEMBRE DE 2014*
-
 Tratándose de la comisión culposa del delito previsto en el presente Capítulo se impondrá una pena de tres a doce años de prisión y de quinientos a tres mil días multa.
 
 ###### Artículo 323.
-
-*REFORMADO [N. DE E. ADICIONADO], G.G. 28 DE NOVIEMBRE DE 2014*
 
 Cuando la persona que realiza los actos jurídicos descritos en este delito, revele a la autoridad competente la identidad de quien haya aportado los recursos o de quien se conduzca como dueño, la pena podrá ser reducida hasta en una tercera parte de la misma.
 
 ###### Artículo 324.
 
-(DEROGADO, G.G. 28 DE JUNIO DE 2014)
+Derogado
 
 ###### Artículo 325.
 
-(DEROGADO, G.G. 28 DE JUNIO DE 2014)
+Derogado
 
 ###### Artículo 326.
 
-(DEROGADO, G.G. 28 DE JUNIO DE 2014)
+Derogado
 
 ###### Artículo 327.
 
-(DEROGADO, G.G. 28 DE JUNIO DE 2014)
+Derogado
 
-### Título SEXTO · DELITOS POR HECHOS DE CORRUPCION
+### TÍTULO SEXTO · DELITOS POR HECHOS DE CORRUPCIÓN
 
-#### Capítulo I · DISPOSICIONES GENERALES
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 328.
-
-*ADICIONADO, G.G. 30 DE MAYO DE 2017*
 
 Para los efectos de este Título, es servidor público toda persona que desempeñe un empleo, cargo o comisión en alguno de los poderes del Estado, órganos constitucionales autónomos, en los municipios y organismos auxiliares, así como los titulares o quienes hagan sus veces en empresas de participación estatal o municipal, sociedades o asociaciones asimiladas a éstas y en los fideicomisos públicos. Por lo que toca a los demás trabajadores del sector auxiliar, su calidad de servidores públicos estará determinada por los ordenamientos legales respectivos. Las disposiciones contenidas en el presente Título, son aplicables al Titular del Poder Ejecutivo Estatal, a los Diputados Locales, a los Jueces y Magistrados de los Tribunales de Justicia del Estado de México.
 
@@ -5512,23 +4423,17 @@ Sin perjuicio de lo anterior, la categoría de servidor público de confianza se
 
 ###### Artículo 329.
 
-*ADICIONADO, G.G. 30 DE MAYO DE 2017*
-
 Para la individualización de las sanciones previstas en este Título, el juez tomará en cuenta, en su caso, el nivel jerárquico del servidor público y el grado de responsabilidad del encargo, su antigüedad en el empleo, sus antecedentes de servicio, sus percepciones, su grado de instrucción, la necesidad de reparar los daños y perjuicios causados por la conducta ilícita, y las circunstancias especiales de los hechos constitutivos del delito.
 
 ###### Artículo 330.
-
-*ADICIONADO, G.G. 30 DE MAYO DE 2017*
 
 Cuando los delitos a que se refieren los artículos 335, 336, 337, 338, 339, 343, 346, 347, 348, 349 y 350 del presente Código, sean cometidos por servidores públicos miembros de alguna institución de seguridad pública, aduanera o migratoria, las penas previstas serán aumentadas hasta en una mitad.
 
 Cuando los delitos a que se refieren los artículos 332, 340, 341, 345, 346, 347, 348, 349, 350, 351 y 352 del presente Código sean cometidos por servidores públicos electos popularmente o cuyo nombramiento esté sujeto a ratificación de la Legislatura del Estado, las penas previstas serán aumentadas hasta en un tercio.
 
-#### Capítulo II · INCUMPLIMIENTO, EJERCICIO INDEBIDO Y ABANDONO DE FUNCIONES PUBLICAS
+#### CAPÍTULO II · INCUMPLIMIENTO, EJERCICIO INDEBIDO Y ABANDONO DE FUNCIONES PÚBLICAS
 
 ###### Artículo 331.
-
-*ADICIONADO, G.G. 30 DE MAYO DE 2017*
 
 Comete el delito de incumplimiento de funciones públicas, el servidor público que incurra en alguna de las conductas siguientes:
 
@@ -5545,8 +4450,6 @@ V. Omitir la denuncia o querella de algún ilícito del que tenga conocimiento, 
 Al responsable de los delitos previstos en este artículo, se le impondrá de uno a cinco años de prisión, de treinta a doscientos días multa y la destitución e inhabilitación correspondiente, para desempeñar empleo, cargo o comisión públicos.
 
 ###### Artículo 332.
-
-*ADICIONADO, G.G. 30 DE MAYO DE 2017*
 
 Comete el delito de ejercicio indebido de función pública, el servidor público que:
 
@@ -5566,25 +4469,19 @@ A quien cometa el delito previsto en las fracciones IV y V, se le impondrán de 
 
 ###### Artículo 333.
 
-*ADICIONADO, G.G. 30 DE MAYO DE 2017*
-
 Al servidor público, que sin causa justificada abandone sus funciones sin haber presentado licencia o renuncia, o sin que se le haya autorizado o aceptado, o al que habiéndole sido autorizada o aceptada, o concluido el periodo constitucional para el que fuera electo o designado, no cumpla con la entrega de índole administrativo del despacho, de toda aquella documentación inherente al cargo, o no entregue todo aquello que haya sido objeto de su responsabilidad a la persona autorizada para recibirlo; se le impondrán de uno a cuatro años de prisión, multa de treinta a ciento cincuenta días multa, destitución e inhabilitación correspondiente, para desempeñar empleo, cargo o comisión públicos.
 
-#### Capítulo III · COALICION
+#### CAPÍTULO III · COALICIÓN
 
 ###### Artículo 334.
-
-*ADICIONADO, G.G. 30 DE MAYO DE 2017*
 
 Cometen el delito de coalición los servidores públicos, que se coaliguen para tomar medidas contrarias a una ley, reglamento u otras disposiciones de carácter general, impedir su ejecución o para hacer dimisión de sus puestos con el fin de impedir o suspender la administración pública en cualquiera de sus ramas. No cometen este delito los trabajadores que se coaliguen en ejercicio de sus derechos constitucionales o que hagan uso del derecho de huelga.
 
 Al que cometa el delito de coalición de servidores públicos se le impondrán de dos a siete años de prisión, y multa de cien a trescientos días multa, así como la destitución e inhabilitación que corresponda.
 
-#### Capítulo IV · ABUSO DE AUTORIDAD
+#### CAPÍTULO IV · ABUSO DE AUTORIDAD
 
 ###### Artículo 335.
-
-*ADICIONADO, G.G. 30 DE MAYO DE 2017*
 
 Comete el delito de abuso de autoridad, el servidor público que incurra en alguna de las conductas siguientes:
 
@@ -5628,23 +4525,17 @@ Al responsable de las conductas señaladas de las fracciones I a la XIV se le im
 
 ###### Artículo 336.
 
-*ADICIONADO, G.G. 30 DE MAYO DE 2017*
-
 De la misma forma comete el delito de abuso de autoridad, el servidor público que, sin causa justificada, remita a algún corralón o depósito de vehículos para su resguardo, uno o más vehículos.
 
 Al responsable de este delito se le impondrán de uno a cinco años de prisión y de treinta a ciento cincuenta días multa, asimismo la destitución e inhabilitación correspondiente, para desempeñar empleo, cargo o comisión públicos.
 
 ###### Artículo 337.
 
-*ADICIONADO, G.G. 30 DE MAYO DE 2017*
-
 También comete el delito de abuso de autoridad, el servidor público que autorice o expida licencia de funcionamiento, que permita la venta de bebidas alcohólicas, sin que se hayan cumplido las disposiciones legales y reglamentarias correspondientes.
 
 Al responsable de este delito, se le impondrán de tres a cinco años de prisión y de quinientos a dos mil días multa, la destitución e inhabilitación correspondiente, para desempeñar empleo, cargo o comisión públicos.
 
 ###### Artículo 338.
-
-*ADICIONADO, G.G. 30 DE MAYO DE 2017*
 
 Comete el delito de abuso de autoridad con contenido patrimonial, el servidor público que utilice su empleo, cargo o comisión para obtener la entrega de fondos, valores o cualquiera otra cosa que no le haya sido confiada, para aprovecharse o disponer de ella en su favor o de un tercero.
 
@@ -5655,8 +4546,6 @@ I. De uno a tres años de prisión y de treinta a trescientos días multa, desti
 II. De tres a ocho años de prisión, de quinientos a mil días multa, destitución e inhabilitación correspondiente para desempeñar empleo, cargo o comisión públicos cuando la cantidad o el valor de lo obtenido exceda de noventa veces el valor diario de la Unidad de Medida y Actualización vigente.
 
 ###### Artículo 339.
-
-*ADICIONADO, G.G. 30 DE MAYO DE 2017*
 
 Comete el delito de abuso de autoridad contra subalterno, el servidor público que haciendo uso de su empleo, cargo o comisión:
 
@@ -5670,11 +4559,9 @@ I. De uno a cinco años de prisión y de treinta a quinientos días multa, desti
 
 II. De ocho a doce años de prisión y de mil a mil quinientos días multa, destitución e inhabilitación correspondiente para desempeñar empleo, cargo o comisión en el servicio público, cuando la cantidad o el valor de lo obtenido exceda de noventa veces el valor diario de la Unidad de Medida y Actualización vigente.
 
-#### Capítulo V · USO ILICITO DE ATRIBUCIONES Y FACULTADES
+#### CAPÍTULO V · USO ILÍCITO DE ATRIBUCIONES Y FACULTADES
 
 ###### Artículo 340.
-
-*ADICIONADO, G.G. 30 DE MAYO DE 2017*
 
 Comete el delito de uso ilícito de atribuciones y facultades:
 
@@ -5696,7 +4583,7 @@ a) Niegue el otorgamiento o contratación de las operaciones a que hacen referen
 
 b) Siendo responsable de administrar y verificar directamente el cumplimiento de los términos de una concesión, permiso, asignación o contrato, se haya abstenido de cumplir con dicha obligación.
 
-III. Toda persona que solicite o promueva la realización, el otorgamiento o la contratación indebidos de las operaciones a que hacen (sic) referencia la fracción I del presente artículo, o sea parte en las mismas.
+III. Toda persona que solicite o promueva la realización, el otorgamiento o la contratación indebidos de las operaciones a que hacen referencia la fracción I del presente artículo, o sea parte en las mismas.
 
 IV. El servidor público, que teniendo a su cargo fondos públicos, les dé una aplicación distinta de aquélla a que estuvieren destinados o haga un pago ilegal.
 
@@ -5706,8 +4593,6 @@ Al que cometa el delito a que se refiere el presente artículo, se le impondrán
 
 ###### Artículo 341.
 
-*ADICIONADO, G.G. 30 DE MAYO DE 2017*
-
 Al particular que, en su carácter de contratista, permisionario, asignatario, titular de una concesión de prestación de un servicio público de explotación, aprovechamiento, o uso de bienes del dominio del Estado o Municipio, con la finalidad de obtener un beneficio para sí o para un tercero:
 
 I. Genere y utilice información falsa o alterada, respecto de los rendimientos o beneficios que obtenga.
@@ -5716,11 +4601,9 @@ II. Cuando estando legalmente obligado a entregar a una autoridad información s
 
 Al que cometa el delito a que se refiere el presente artículo, se le impondrán de tres meses a nueve años de prisión, y de treinta a cien días multa, así como la destitución e inhabilitación que corresponda.
 
-#### Capítulo VI · CONCUSION
+#### CAPÍTULO VI · CONCUSIÓN
 
 ###### Artículo 342.
-
-*ADICIONADO, G.G. 30 DE MAYO DE 2017*
 
 Comete el delito de concusión el servidor público que, a título de impuesto, contribución, derecho, recargo, cooperación, renta, rédito, salario o emolumento, exija en beneficio propio, por sí o por interpósita persona, dinero, valores, servicios o cualquier cosa no debida o en mayor cantidad de la que señala la ley.
 
@@ -5730,11 +4613,9 @@ I. De uno a tres años de prisión y de treinta a quinientos días multa y la de
 
 II. De tres a nueve años de prisión, de quinientos a un mil días multa y la destitución e inhabilitación correspondiente, cuando la cantidad o el valor de lo exigido, exceda de noventa veces el valor diario de la Unidad de Medida y Actualización vigente.
 
-#### Capítulo VII · INTIMIDACION
+#### CAPÍTULO VII · INTIMIDACIÓN
 
 ###### Artículo 343.
-
-*ADICIONADO, G.G. 30 DE MAYO DE 2017*
 
 Comete el delito de intimidación:
 
@@ -5744,11 +4625,9 @@ II. El servidor público que con motivo de la querella, denuncia o información 
 
 Al que cometa el delito de intimidación, se le impondrán de dos a nueve años de prisión, y de treinta a cien días multa y la destitución e inhabilitación que corresponda.
 
-#### Capítulo VIII · EJERCICIO ABUSIVO DE FUNCIONES
+#### CAPÍTULO VIII · EJERCICIO ABUSIVO DE FUNCIONES
 
 ###### Artículo 344.
-
-*ADICIONADO, G.G. 30 DE MAYO DE 2017*
 
 Comete el delito de ejercicio abusivo de funciones:
 
@@ -5760,11 +4639,9 @@ Cuando la cuantía a que asciendan las operaciones a que hace referencia este ar
 
 Cuando la cuantía a que asciendan las operaciones a que hace referencia este artículo, exceda de quinientas veces el valor diario de la Unidad de Medida y Actualización en el momento de cometerse el delito, se impondrán de dos años a doce años de prisión y de cien a ciento cincuenta días multa, así como la destitución e inhabilitación que corresponda.
 
-#### Capítulo IX · TRAFICO DE INFLUENCIA
+#### CAPÍTULO IX · TRÁFICO DE INFLUENCIA
 
 ###### Artículo 345.
-
-*ADICIONADO, G.G. 30 DE MAYO DE 2017*
 
 Incurre en el delito de tráfico de influencia, el servidor público que por sí o por interpósita persona promueva, gestione o se preste a la tramitación o resolución lícita o ilícita de negocios públicos de particulares, ajenos a las responsabilidades inherentes a su empleo, cargo o comisión.
 
@@ -5776,11 +4653,9 @@ I. De uno a tres años de prisión y de treinta a trescientos días multa, desti
 
 II. De tres a ocho años de prisión, de quinientos a mil días multa y destitución e inhabilitación correspondiente, cuando el beneficio económico exceda de noventa veces el valor diario de la Unidad de Medida y Actualización vigente.
 
-#### Capítulo X · COHECHO
+#### CAPÍTULO X · COHECHO
 
 ###### Artículo 346.
-
-*ADICIONADO, G.G. 30 DE MAYO DE 2017*
 
 Comete el delito de cohecho, el particular que ofrezca, prometa o entregue dinero o cualquier dádiva, a algún servidor público, para que realice u omita un acto, o actos lícitos o ilícitos relacionados con sus funciones.
 
@@ -5792,8 +4667,6 @@ II. De tres a ocho años de prisión y de quinientos a mil días multa, cuando e
 
 ###### Artículo 347.
 
-*ADICIONADO, G.G. 30 DE MAYO DE 2017*
-
 Incurre en el delito de cohecho, el servidor público que solicite u obtenga para sí o para otro u otros, de los particulares o de otros servidores públicos, por sí o por interpósita persona, dádivas de cualquier tipo, en numerario o en especie para permitir, realizar u omitir un acto o actos lícitos o ilícitos, relacionados con sus funciones.
 
 Al servidor público que cometa este delito, se le impondrán las sanciones siguientes:
@@ -5803,8 +4676,6 @@ I. De uno a tres años de prisión, y de treinta a trescientos días multa, dest
 II. De cuatro a diez años de prisión, de quinientos a mil días multa, destitución e inhabilitación correspondiente para desempeñar empleo, cargo o comisión públicos, cuando el beneficio obtenido o la cantidad o el valor de la dádiva exceda de noventa veces el valor diario de la Unidad de Medida y Actualización vigente.
 
 ###### Artículo 348.
-
-*ADICIONADO, G.G. 30 DE MAYO DE 2017*
 
 También incurre en cohecho, el servidor público que con el propósito de obtener dádivas de cualquier tipo, realice dolosamente alguna de las conductas siguientes:
 
@@ -5816,15 +4687,11 @@ A quien cometa este delito, se le impondrá pena de prisión de uno a tres años
 
 ###### Artículo 349.
 
-*ADICIONADO, G.G. 30 DE MAYO DE 2017*
-
 En ningún caso se devolverá a los responsables del delito de cohecho, el dinero o dádiva entregadas. Las mismas se aplicarán en beneficio de la procuración y administración de justicia.
 
 Cuando el delito de cohecho sea cometido por algún elemento de los cuerpos policíacos o servidor de seguridad pública o servidor de la administración o procuración de justicia, se aumentarán las penas hasta en una mitad.
 
 ###### Artículo 350.
-
-*ADICIONADO, G.G. 30 DE MAYO DE 2017*
 
 Además, incurre en cohecho:
 
@@ -5842,11 +4709,9 @@ Cuando la cantidad o el valor de la dádiva, de los bienes o la promesa no exced
 
 Cuando la cantidad o el valor de la dádiva, los bienes, promesa o prestación exceda de quinientas veces el valor diario de la Unidad de Medida y Actualización en el momento de cometerse el delito, se impondrán de dos a catorce años de prisión y de cien a ciento cincuenta días multa, así como la destitución e inhabilitación que corresponda.
 
-#### Capítulo XI · PECULADO
+#### CAPÍTULO XI · PECULADO
 
 ###### Artículo 351.
-
-*ADICIONADO, G.G. 30 DE MAYO DE 2017*
 
 Comete el delito de peculado:
 
@@ -5868,11 +4733,9 @@ III. Cuando los recursos materia del peculado sean aportaciones del Estado para 
 
 La disposición de bienes para asegurar su conservación y evitar su destrucción, siempre que se destinen a la función pública, no será sancionada.
 
-#### Capítulo XII · ENRIQUECIMIENTO ILICITO
+#### CAPÍTULO XII · ENRIQUECIMIENTO ILÍCITO
 
 ###### Artículo 352.
-
-*ADICIONADO, G.G. 30 DE MAYO DE 2017*
 
 Se sancionará a quien, con motivo de su empleo, cargo o comisión en el servicio público, haya incurrido en enriquecimiento ilícito. Existe enriquecimiento ilícito cuando el servidor público no pudiere acreditar el legítimo aumento de su patrimonio, o la legítima procedencia de los bienes a su nombre, o de aquéllos respecto de los cuales se conduzca como dueño.
 
@@ -5888,11 +4751,9 @@ II. Cuando el monto a que ascienda el enriquecimiento ilícito no exceda del equ
 
 III. Cuando el monto a que ascienda el enriquecimiento ilícito exceda del equivalente de cinco mil veces el valor diario de la Unidad de Medida y Actualización, se impondrán de dos años a catorce años de prisión y multa de cien a ciento cincuenta días multa, así como la destitución e inhabilitación que corresponda.
 
-#### Capítulo XIII · DELITOS COMETIDOS POR SERVIDORES PUBLICOS DE LA PROCURACION Y ADMINISTRACION DE JUSTICIA
+#### CAPÍTULO XIII · DELITOS COMETIDOS POR SERVIDORES PÚBLICOS DE LA PROCURACIÓN Y ADMINISTRACIÓN DE JUSTICIA
 
 ###### Artículo 353.
-
-*ADICIONADO, G.G. 30 DE MAYO DE 2017*
 
 Son delitos cometidos por los servidores de la procuración y administración de justicia:
 
@@ -5962,8 +4823,6 @@ XXXII. A quien ejerciendo funciones de supervisor de libertad indebidamente requ
 
 XXXIII. A quien ejerciendo funciones de supervisor de libertad, falseé informes o reportes al Juez de Ejecución.
 
-*ADICIONADA, G.G. 25 DE SEPTIEMBRE DE 2026*
-
 XXXIV. Estando obligado a investigar y/o sancionar un delito cometido contra una mujer por razones de género, incurra en actos de corrupción, omisiones, negligencias u obstruya la investigación o la administración de justicia, en perjuicio del derecho de la víctima u ofendido a la verdad, la justicia y/o la reparación del daño.
 
 A quien cometa los delitos previstos en las fracciones I, II y III, se le impondrán de uno a tres años de prisión, de diez a trescientos días multa y la destitución e inhabilitación correspondiente.
@@ -5972,17 +4831,13 @@ A quien cometa el delito previsto en la fracción IV, se le impondrán de dos a 
 
 A quien cometa los delitos previstos en las fracciones VII, VIII, IX, XVII, XXI, XXII y XXIII, se le impondrán de tres a ocho años de prisión, de treinta a cien días multa y la destitución e inhabilitación que corresponda.
 
-*REFORMADO, G.G. 25 DE SEPTIEMBRE DE 2026*
-
 A quien cometa los delitos previstos en las fracciones V, VI, X, XI, XII, XIII, XIV, XV, XVI, XVIII, XIX, XX, XXIV, XXV, XXVI, XXVII, XXVIII, XXIX, XXX, XXXI, XXXII, XXXIII y XXXIV, se le impondrán de cuatro a diez años de prisión, de cien a ciento cincuenta días multa y la destitución e inhabilitación que corresponda.
 
 En caso de tratarse de particulares realizando funciones propias del supervisor de libertad y con independencia de la responsabilidad penal individual de trabajadores o administradores, la organización podrá ser acreedora a las penas y medidas en materia de responsabilidad penal de las personas jurídicas estipuladas en este Código.
 
-#### Capítulo XIV · DISPOSICIONES COMUNES
+#### CAPÍTULO XIV · DISPOSICIONES COMUNES
 
 ###### Artículo 354.
-
-*ADICIONADO, G.G. 30 DE MAYO DE 2017*
 
 A quien en nombre de un servidor público solicite dinero, valores, servicios o cualquier otra dádiva, en los casos a que se refieren los delitos de cohecho, concusión y tráfico de influencia, se le impondrán de tres a ocho años de prisión, y de setenta y cinco a doscientos días multa.
 
@@ -5990,29 +4845,21 @@ En ningún caso, se devolverá a los inculpados de los delitos mencionados en el
 
 ###### Artículo 355.
 
-*ADICIONADO, G.G. 30 DE MAYO DE 2017*
-
 Además de las penas señaladas a los delitos de cohecho cometido por servidores públicos, abuso de autoridad con o sin contenido patrimonial, tráfico de influencia, concusión, peculado y enriquecimiento ilícito, en todos los casos el responsable de los delitos anteriores será sancionado con pago de la reparación del daño.
 
-### Título SEPTIMO · DE LOS DELITOS CONTRA LA LIBERTAD DE EXPRESION
+### TÍTULO SÉPTIMO · DE LOS DELITOS CONTRA LA LIBERTAD DE EXPRESIÓN
 
-#### Capítulo UNICO · DISPOSICIONES GENERALES
+#### CAPÍTULO ÚNICO · DISPOSICIONES GENERALES
 
 ###### Artículo 356.
-
-*ADICIONADO, G.G. 31 DE MAYO DE 2021*
 
 Se considerarán delitos cometidos contra las personas defensoras de derechos humanos o periodistas, cualquier conducta tendente a impedir, interferir, limitar o que atenten en contra de la actividad periodística y vulneren la libertad de expresión de periodistas y medios de comunicación.
 
 ###### Artículo 357.
 
-*ADICIONADO, G.G. 31 DE MAYO DE 2021*
-
 Cuando se cometa un delito doloso en contra de alguna persona defensora de derechos humanos o periodista o instalación periodística con la intención de afectar, limitar o menoscabar el derecho a la información o las libertades de expresión o de imprenta, se aumentará hasta en una cuarta parte la pena establecida para tal efecto.
 
 ###### Artículo 358.
-
-*ADICIONADO, G.G. 31 DE MAYO DE 2021*
 
 Cuando cualquiera de los delitos cometidos contra personas defensoras de derechos humanos o periodistas, sea realizado por un servidor público en ejercicio de sus funciones o la víctima sea mujer y concurran razones de género en la comisión del delito, se aumentará la pena hasta en una mitad.
 

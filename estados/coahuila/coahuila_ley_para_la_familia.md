@@ -7,11 +7,11 @@ jurisdiction: Coahuila
 published: '2015-12-15'
 last_reform: '2024-01-30'
 articles: 655
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=110810&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://congresocoahuila.gob.mx/transparencia/03/Leyes_Coahuila/coa233.docx
+publisher: H. Congreso del Estado de Coahuila de Zaragoza
+captured: '2026-12-23'
 audit: atrasado
-audit_date: '2026-12-22'
+audit_date: '2026-12-23'
 pending_reforms:
 - published: '2026-12-04'
   gazette: Periódico Oficial del Estado de Coahuila
@@ -30,13 +30,7 @@ pending_reforms:
 
 # Ley para la Familia de Coahuila de Zaragoza
 
-### Título PRIMERO · PRINCIPIOS Y DIRECTRICES
-
-#### Capítulo ÚNICO · Disposiciones Generales.
-
 ###### Artículo 1.
-
-*REFORMADO, P.O. 26 DE JUNIO DE 2020*
 
 La presente ley es de orden público e interés social, tiene por objeto proteger las diversas formas de organización familiar existentes en la sociedad, así como establecer los mecanismos a través de los cuales se garantizan los derechos de las personas que la integren, para hacerlos efectivos y reales.
 
@@ -70,9 +64,9 @@ En la interpretación y aplicación de normas relativas a los derechos de niñas
 
 Las controversias del orden familiar deberán resolverse conforme a la ley, a los principios y derechos humanos que se reconocen en la Constitución Política de los Estados Unidos Mexicanos, en los Tratados Internacionales que contengan derechos humanos de los que el Estado Mexicano sea parte y en la Constitución Política del Estado de Coahuila de Zaragoza, favoreciendo en todo tiempo a las personas la protección más amplia.
 
-### Título SEGUNDO · DE LOS DERECHOS DE LAS PERSONAS
+### TÍTULO SEGUNDO · DE LOS DERECHOS DE LAS PERSONAS
 
-#### Capítulo PRIMERO · De la emancipación.
+#### CAPÍTULO PRIMERO · De la emancipación.
 
 ###### Artículo 8.
 
@@ -94,7 +88,7 @@ II. De asistencia para los negocios judiciales.
 
 Son nulos los negocios jurídicos celebrados en infracción del presente artículo; pero sólo la o el emancipado puede demandar esa nulidad y la acción correspondiente prescribe en un año a partir del inicio de su mayoridad. En caso de que la niña o niño fallezca antes de llegar a la mayoridad podrán hacer valer la nulidad sus herederos en el mismo plazo, a partir del fallecimiento.
 
-#### Capítulo SEGUNDO · De la asistencia y representación para el ejercicio de la capacidad jurídica.
+#### CAPÍTULO SEGUNDO · De la asistencia y representación para el ejercicio de la capacidad jurídica.
 
 ###### Artículo 11.
 
@@ -148,7 +142,7 @@ Las peticiones a que se refiere la fracción III y IV no necesitan ser por escri
 
 Niñas y niños mayores de dieciséis años se consideran emancipados para los actos de administración de los bienes que obtenga con su trabajo.
 
-#### Capítulo TERCERO · Del nombre.
+#### CAPÍTULO TERCERO · Del nombre.
 
 ###### Artículo 17.
 
@@ -232,7 +226,7 @@ La enmienda, modificación y cambio de nombre de una persona, se sujetará a las
 
 El derecho a usar nombre o seudónimo, es imprescriptible.
 
-#### Capítulo CUARTO · Del estado civil.
+#### CAPÍTULO CUARTO · Del estado civil.
 
 ###### Artículo 33.
 
@@ -268,9 +262,9 @@ El estado civil de las personas sólo se comprueba por las actas relativas al Re
 
 Cuando el estado civil se establezca por resolución judicial, y se haya omitido enviar al o la oficial del Registro Civil la constancia correspondiente para el levantamiento del acta, será bastante la prueba de dicha resolución para justificarlo.
 
-### Título TERCERO · DEL REGISTRO CIVIL
+### TÍTULO TERCERO · DEL REGISTRO CIVIL
 
-#### Capítulo PRIMERO · Disposiciones generales.
+#### CAPÍTULO PRIMERO · Disposiciones generales.
 
 ###### Artículo 39.
 
@@ -348,7 +342,7 @@ Las y los oficiales del Registro Civil se suplirán unos a otros en sus faltas t
 
 La o el titular de la Dirección Estatal del Registro Civil velará por el buen funcionamiento de la institución y tendrá las atribuciones y obligaciones que determinen las disposiciones legales aplicables. Su titular estará facultado o facultada, además, para dar fe pública de los hechos y actos jurídicos vinculados al estado civil de las personas.
 
-#### Capítulo SEGUNDO · De las actas de nacimiento.
+#### CAPÍTULO SEGUNDO · De las actas de nacimiento.
 
 ###### Artículo 56.
 
@@ -362,7 +356,7 @@ Los padres deberán declarar el nacimiento, dentro de los sesenta días de ocurr
 
 Las personas que estando obligadas a declarar el nacimiento, lo hagan fuera del término fijado en este artículo, deberán obtener previamente de la Dirección Estatal del Registro Civil un certificado de inexistencia de registro.
 
-Los médicos o matronas que hubieren asistido al parto, tienen obligación de dar aviso del nacimiento (sic) el o la oficial del Registro Civil, dentro de los tres días siguientes.
+Los médicos o matronas que hubieren asistido al parto, tienen obligación de dar aviso del nacimiento el o la oficial del Registro Civil, dentro de los tres días siguientes.
 
 La misma obligación tiene la persona en cuyo hogar haya tenido lugar el alumbramiento, si éste ocurrió fuera de la casa materna o paterna.
 
@@ -464,7 +458,7 @@ Si al dar aviso de un nacimiento se comunicare también la muerte del recién na
 
 Tratándose del registro de personas que hayan nacido en un parto múltiple, el o la oficial del Registro Civil asentará una acta para cada una de ellas, en la que hará constar las particularidades que la distingan y el orden de su nacimiento, según las noticias que le comunique el médico, la partera, o las personas que hayan asistido el parto.
 
-#### Capítulo TERCERO · De las actas de reconocimiento de hijos.
+#### CAPÍTULO TERCERO · De las actas de reconocimiento de hijos.
 
 ###### Artículo 73.
 
@@ -494,7 +488,7 @@ En el acta de reconocimiento hecha con posterioridad al acta de nacimiento, se h
 
 Si el reconocimiento se hiciere en oficina distinta de aquella en que se levantó el acta de nacimiento, el o la oficial del Registro que autorice el acta de reconocimiento, remitirá copia de ésta al encargado de la oficina que haya registrado el nacimiento y a la Dirección Estatal del Registro Civil, para que efectúen la anotación marginal en el acta respectiva.
 
-#### Capítulo CUARTO · De las actas de adopción.
+#### CAPÍTULO CUARTO · De las actas de adopción.
 
 ###### Artículo 79.
 
@@ -516,7 +510,7 @@ II. Cuando la o el adoptado desee conocer sus antecedentes familiares, deberá c
 
 III. En los demás casos previstos por la ley.
 
-#### Capítulo QUINTO · De las actas de tutela.
+#### CAPÍTULO QUINTO · De las actas de tutela.
 
 ###### Artículo 82.
 
@@ -546,7 +540,7 @@ VI. El nombre de la autoridad judicial que pronunció el auto de discernimiento 
 
 Extendida el acta de tutela, se hará la anotación marginal en el acta de nacimiento de la persona sujeta a ella, observándose para el caso de que no exista en la misma oficina del Registro, lo dispuesto en el artículo 78 de esta ley.
 
-#### Capítulo SEXTO · De las actas de matrimonio.
+#### CAPÍTULO SEXTO · De las actas de matrimonio.
 
 ###### Artículo 86.
 
@@ -662,7 +656,7 @@ También podrá exigir declaración bajo protesta a los testigos que los interes
 
 La celebración conjunta de matrimonios, no exime al o la oficial del Registro Civil del cumplimiento de las normas establecidas en este título.
 
-#### Capítulo SÉPTIMO · De las actas de divorcio.
+#### CAPÍTULO SÉPTIMO · De las actas de divorcio.
 
 ###### Artículo 103.
 
@@ -678,7 +672,7 @@ El acta de divorcio expresará el nombre apellidos, edad, domicilio y nacionalid
 
 En el divorcio, la falta de registro, no quita a éste sus efectos legales; pero si el registro no se efectúa dentro de los sesenta días siguientes a la fecha en que causó ejecutoria la sentencia, sujeta a las personas que se divorciaron a una sanción de diez a veinte unidades de cuenta en el Estado que impondrá el o la oficial del Registro Civil y se enterará en la Recaudación de Rentas del Estado del domicilio del Registro.
 
-#### Capítulo OCTAVO · De las actas de defunción.
+#### CAPÍTULO OCTAVO · De las actas de defunción.
 
 ###### Artículo 106.
 
@@ -752,7 +746,7 @@ En los registros de nacimiento y matrimonio se hará referencia al acta de defun
 
 La exhumación de un cadáver para trasladarlo a otra fosa o cementerio, sólo procederá con la autorización del o la oficial del Registro Civil que haya levantado el acta, quien hará la anotación marginal correspondiente en ésta.
 
-#### Capítulo NOVENO · De las Actas del Pacto Civil de Solidaridad.
+#### CAPÍTULO NOVENO · De las Actas del Pacto Civil de Solidaridad.
 
 ###### Artículo 120.
 
@@ -820,11 +814,11 @@ VIII. El acta será firmada por el o la oficial del Registro Civil, los contrata
 
 Resultan aplicables, en lo conducente, para el otorgamiento de las actas del Registro Civil, en las que se haga constar el pacto civil de solidaridad, el capítulo primero de “Disposiciones Generales” del Título Tercero “Del Registro Civil” de esta ley, así como en lo conducente en la Ley del Registro Civil para el Estado de Coahuila de Zaragoza.
 
-#### Capítulo DÉCIMO · De las Actas de Terminación del Pacto Civil de Solidaridad.
+#### CAPÍTULO DÉCIMO · De las Actas de Terminación del Pacto Civil de Solidaridad.
 
 ###### Artículo 126.
 
-El o la oficial del Registro Civil que conozca de una terminación de pacto civil de solidaridad, deberá requerir a las partes interesadas para que presenten copia certificada de sus actas de nacimiento, a efecto de que, decretado el mismo, se envíe al o la oficial del Registro Civil que corresponda y a la Dirección Estatal del Registro Civil copia certificada de los datos de identificación de las actas de nacimiento y pacto civil (sic) solidaridad, para que se proceda a levantar el acta de terminación del pacto civil de solidaridad y a realizar las anotaciones marginales en las actas correspondientes de quienes fueron compañeros civiles.
+El o la oficial del Registro Civil que conozca de una terminación de pacto civil de solidaridad, deberá requerir a las partes interesadas para que presenten copia certificada de sus actas de nacimiento, a efecto de que, decretado el mismo, se envíe al o la oficial del Registro Civil que corresponda y a la Dirección Estatal del Registro Civil copia certificada de los datos de identificación de las actas de nacimiento y pacto civil solidaridad, para que se proceda a levantar el acta de terminación del pacto civil de solidaridad y a realizar las anotaciones marginales en las actas correspondientes de quienes fueron compañeros civiles.
 
 Si las actas de nacimiento o la de pacto civil de solidaridad o figura similar se encuentran en otra oficina del Registro Civil dentro de la República, pero fuera del Estado de Coahuila de Zaragoza, deberá enviarse a esa oficina por conducto del Ejecutivo de la entidad federativa correspondiente, copia del acta de terminación de pacto civil de solidaridad para que haga las anotaciones marginales que procedan.
 
@@ -832,7 +826,7 @@ Si las actas de nacimiento o la de pacto civil de solidaridad o figura similar s
 
 El acta de terminación de pacto civil de solidaridad expresará el nombre, apellidos, edad, sexo, domicilio y nacionalidad, así como, si la tuvieren, la Clave Única del Registro de Población de las o los compañeros civiles que terminaron el pacto civil de solidaridad, los nombres de dos testigos de asistencia; la fecha y lugar en que se celebró el pacto civil de solidaridad y los demás datos que especifique la forma respectiva de su terminación.
 
-#### Capítulo DÉCIMO PRIMERO · Inscripciones de las ejecutorias que declaren la ausencia, la presunción de muerte y la necesidad de asistencia o representación para administrar bienes.
+#### CAPÍTULO DÉCIMO PRIMERO · Inscripciones de las ejecutorias que declaren la ausencia, la presunción de muerte y la necesidad de asistencia o representación para administrar bienes.
 
 ###### Artículo 128.
 
@@ -848,7 +842,7 @@ El o la oficial del Registro Civil levantará el acta correspondiente en la que 
 
 Cuando se modifiquen los efectos de la tutela o se recobre plenamente la capacidad jurídica, se presente la persona declarada ausente o cuya muerte se presumía, se dará aviso al o la oficial del Registro Civil por el mismo interesado o por la autoridad que corresponda, para que asiente en el acta los puntos resolutivos de la sentencia judicial modificatoria en el acta o cancele el acta a que se refiere el artículo anterior, según corresponda.
 
-#### Capítulo DÉCIMO SEGUNDO · De la rectificación y de la aclaración de las actas del Registro Civil.
+#### CAPÍTULO DÉCIMO SEGUNDO · De la rectificación y de la aclaración de las actas del Registro Civil.
 
 ###### Artículo 131.
 
@@ -910,9 +904,9 @@ La tramitación o rectificación de las actas del Registro Civil, realizadas de 
 
 Cualquier persona que tenga interés legítimo o, en su caso, el Ministerio Público, podrá interponer la acción de nulidad a que se refiere este artículo.
 
-### Título CUARTO · DE LAS RELACIONES DE FAMILIA
+### TÍTULO CUARTO · DE LAS RELACIONES DE FAMILIA
 
-#### Capítulo PRIMERO · Del matrimonio.
+#### CAPÍTULO PRIMERO · Del matrimonio.
 
 ###### Artículo 139.
 
@@ -988,7 +982,7 @@ VI. La embriaguez habitual, excepto cuando esta circunstancia sea conocida por e
 
 VII. El uso no terapéutico de enervantes, estupefacientes o psicotrópicos o de cualquiera otra sustancia que altere la conducta y produzca dependencia.
 
-VIII. La impotencia incurable para la cópula, o cualquiera otra enfermedad o conformación especial, que impida las funciones relativas, o que científicamente hagan prever algún perjuicio grave o degeneración para los descendientes de ese matrimonio, salvo cuando cualquiera de estos padecimientos sea conocida (sic) por el otro contrayente.
+VIII. La impotencia incurable para la cópula, o cualquiera otra enfermedad o conformación especial, que impida las funciones relativas, o que científicamente hagan prever algún perjuicio grave o degeneración para los descendientes de ese matrimonio, salvo cuando cualquiera de estos padecimientos sea conocida por el otro contrayente.
 
 IX. Padecer alguna deficiencia en las funciones o estructuras corporales de tal grado que impida que el supuesto contrayente pueda tomar decisiones por sí mismo.
 
@@ -1014,7 +1008,7 @@ Si el matrimonio se celebrare en contravención de lo dispuesto en este artícul
 
 El matrimonio celebrado en el extranjero y que sea válido con arreglo a las leyes del lugar en que se contrajo, surtirá sus efectos de manera retroactiva a la fecha de la celebración, cuando se registre en la entidad, en los términos que señala esta ley.
 
-#### Capítulo SEGUNDO · De los efectos del matrimonio con relación a las personas de los cónyuges y sus hijas o hijos.
+#### CAPÍTULO SEGUNDO · De los efectos del matrimonio con relación a las personas de los cónyuges y sus hijas o hijos.
 
 ###### Artículo 147.
 
@@ -1074,7 +1068,7 @@ Los cónyuges, durante el matrimonio, podrán ejercitar los derechos y acciones 
 
 Cualquier desacuerdo que surja entre los cónyuges con motivo del ejercicio de los derechos a que se refieren los artículos 153 y 154 de esta ley, o en cualquiera otra situación análoga, será dirimida por la autoridad judicial competente del lugar del domicilio conyugal, la que en todo caso, y previamente, procurará avenir a los disidentes y si no lo consigue, resolverá, sin forma de juicio, dictando la resolución en la misma acta que se levante para hacer constar la comparecencia de los interesados y lo que al respecto exponga cada uno de ellos. Si la autoridad judicial consigue el avenimiento no se procederá al levantamiento del acta.
 
-#### Capítulo TERCERO · De los regímenes patrimoniales del matrimonio.
+#### CAPÍTULO TERCERO · De los regímenes patrimoniales del matrimonio.
 
 ###### Artículo 160.
 
@@ -1126,7 +1120,7 @@ Los actos y negocios jurídicos a que se refiere el artículo anterior, sólo es
 
 La casa a que se refiere el artículo 163 de esta ley, siempre que su valor según avalúo catastral no exceda del equivalente a veinticinco salarios mínimos general diario vigente en el Estado, y los muebles que integren su menaje, son inembargables, salvo que el crédito que se cobre se origine en el precio de adquisición de la propia casa o de los referidos muebles, o en los supuestos mencionados en el artículo 164 de esta ley.
 
-#### Capítulo CUARTO · De la separación de bienes.
+#### CAPÍTULO CUARTO · De la separación de bienes.
 
 ###### Artículo 169.
 
@@ -1148,7 +1142,7 @@ Los cónyuges no podrán cobrarse entre sí, retribución u honorario alguno por
 
 Los cónyuges responden entre sí, de los daños y perjuicios que le cause uno al otro por su dolo, culpa o negligencia.
 
-#### Capítulo QUINTO · De la sociedad conyugal.
+#### CAPÍTULO QUINTO · De la sociedad conyugal.
 
 ###### Artículo 174.
 
@@ -1156,7 +1150,7 @@ El régimen de sociedad conyugal consiste en la integración y administración d
 
 El dominio de los bienes comunes reside en ambos cónyuges mientras subsista la sociedad.
 
-*ADICIONADO, P.O. 1 DE JULIO DE 2016*
+*ADICIONADO, P.O. 01 DE JULIO DE 2016*
 
 Los bienes adquiridos por herencia, legado, donación y don de la fortuna no formarán parte de la sociedad conyugal y pertenecerán de manera exclusiva al cónyuge que los adquiera, por lo tanto, toda convención en contra de este principio se tendrá por no puesta.
 
@@ -1280,7 +1274,7 @@ Muerto uno de los cónyuges, continuará el que sobreviva en la posesión y admi
 
 Todo lo relativo a la formación de inventarios y formalidades de la partición y adjudicación de los bienes, se regirá por lo que disponga el Código Procesal Civil para el Estado de Coahuila de Zaragoza.
 
-#### Capítulo SEXTO · De las donaciones antenupciales.
+#### CAPÍTULO SEXTO · De las donaciones antenupciales.
 
 ###### Artículo 197.
 
@@ -1322,7 +1316,7 @@ Las donaciones antenupciales, quedarán sin efecto si el matrimonio dejare de ef
 
 Son aplicables a las donaciones antenupciales las reglas de las donaciones comunes, en todo lo que no fueren contrarias a este Capítulo.
 
-#### Capítulo SÉPTIMO · De las donaciones entre cónyuges.
+#### CAPÍTULO SÉPTIMO · De las donaciones entre cónyuges.
 
 ###### Artículo 207.
 
@@ -1334,7 +1328,7 @@ Las donaciones entre cónyuges pueden ser revocadas por los donantes, mientras s
 
 Estas donaciones no se revocarán por la superveniencia de hijas o hijos; pero se reducirán cuando sean inoficiosas, en los mismos términos que las comunes.
 
-#### Capítulo OCTAVO · De los matrimonios nulos e inexistentes.
+#### CAPÍTULO OCTAVO · De los matrimonios nulos e inexistentes.
 
 ###### Artículo 209.
 
@@ -1462,7 +1456,7 @@ IV. Si los dos cónyuges procedieron de mala fe, las donaciones que se hayan hec
 
 Si al declararse la nulidad del matrimonio la mujer estuviere embarazada, se tomarán las precauciones a que se refiere el Capítulo Primero del Título Quinto del Libro Tercero del Código Civil para el Estado de Coahuila de Zaragoza.
 
-#### Capítulo NOVENO · De los matrimonios ilícitos.
+#### CAPÍTULO NOVENO · De los matrimonios ilícitos.
 
 ###### Artículo 232.
 
@@ -1476,7 +1470,7 @@ II. Cuando no se ha otorgado la previa dispensa que señala el artículo 145 de 
 
 Los que infrinjan el artículo anterior, así como los que siendo mayores de edad contraigan matrimonio con una niña o niño y los que autoricen esos matrimonios, incurrirán en los delitos y se harán acreedores a las sanciones que establezca el Código Penal.
 
-#### Capítulo DÉCIMO · Del divorcio.
+#### CAPÍTULO DÉCIMO · Del divorcio.
 
 ###### Artículo 234.
 
@@ -1520,11 +1514,9 @@ Las acciones y pretensiones derivadas del matrimonio relativas a la situación d
 
 ###### Artículo 238.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE AGOSTO DE 2020*
+*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE AGOSTO DE 2020) (REFORMADO PRIMER PÁRRAFO, P.O. 23 DE ENERO DE 2018*
 
 La autoridad judicial competente que decrete el divorcio resolverá sobre el pago de alimentos a favor del cónyuge que, teniendo la necesidad de recibirlos durante el matrimonio, se haya dedicado preponderantemente a las labores del hogar no obstante que hubiera trabajado u obtenido algún tipo de ingreso producto de su esfuerzo, al cuidado de las hijas o hijos o esté imposibilitado para trabajar y carezca de bienes que produzcan frutos, o se encuentre en una situación de vulnerabilidad por razón de su edad, condición de salud o discapacidad, sin perjuicio de la acción compensatoria prevista en la disposición siguiente. Quien demande el pago de los alimentos con el argumento anterior, tiene a su favor la presunción de necesitarlos y tendrá derecho a una pensión compensatoria hasta en tanto se encuentre en posibilidades de proporcionarse a sí mismo los medios necesarios para su subsistencia.
-
-*REFORMADO, P.O. 31 DE MAYO DE 2016*
 
 La autoridad judicial tomando en cuenta las circunstancias del caso podrá aumentar, disminuir o cancelar la obligación de dar alimentos; empero, esta obligación a favor del cónyuge que se haya divorciado se extingue cuando haya transcurrido un término igual a la duración del matrimonio.
 
@@ -1540,7 +1532,7 @@ La autoridad judicial que conozca de la reclamación resolverá atendiendo a las
 
 Las personas unidas en matrimonio o concubinato que estimen haber sufrido daño moral o afectación en los derechos de la personalidad con motivo y por el tiempo que estuvieron unidas, podrán ejercer la acción prevista en el artículo 1895 del Código Civil para el Estado de Coahuila de Zaragoza, en contra de quien fue su cónyuge o concubino.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE MAYO DE 2016*
+*REFORMADO, P.O. 31 DE MAYO DE 2016*
 
 Se presumirá el daño moral y, por tanto, habrá lugar a la indemnización, además de los casos previstos en el párrafo segundo del artículo de referencia, cuando un cónyuge o concubino:
 
@@ -1596,7 +1588,7 @@ IV. Para el caso de las hijas o hijos mayores de edad cuya tutela sea desempeña
 
 V. Las demás que sean necesarias para garantizar el bienestar, el desarrollo, la protección y el interés de las hijas o hijos menores de edad.
 
-*ADICIONADO, P.O. 7 DE AGOSTO DE 2020*
+*ADICIONADO, P.O. 07 DE AGOSTO DE 2020*
 
 En caso de que exista violencia familiar por parte de uno de los cónyuges en contra del otro o de las o los hijos menores de edad o adolescentes, la terapia psicológica será obligatoria con el fin de erradicar cualquier comportamiento violento, esto sin perjuicio de lo que dispongan las normas en materia penal, civil y procedimental referentes a la materia.
 
@@ -1648,7 +1640,7 @@ Tanto la disolución del vínculo matrimonial como las demás cuestiones inheren
 
 En caso de que el divorcio se pida posteriormente a la resolución que declare la ausencia, se tramitará incidentalmente con notificación al o a la representante legal definitiva, salvo que sea el o la cónyuge, pues en tal supuesto deberá nombrarse distinta representación al ausente.
 
-#### Capítulo DÉCIMO PRIMERO · Del concubinato.
+#### CAPÍTULO DÉCIMO PRIMERO · Del concubinato.
 
 ###### Artículo 248.
 
@@ -1678,7 +1670,7 @@ Al cesar el concubinato, el concubino que carezca de ingresos o bienes suficient
 
 El derecho que otorga este artículo podrá ejercitarse solo durante el año siguiente a la cesación del concubinato.
 
-#### Capítulo DÉCIMO SEGUNDO · Del Pacto Civil de Solidaridad.
+#### CAPÍTULO DÉCIMO SEGUNDO · Del Pacto Civil de Solidaridad.
 
 ###### Artículo 252.
 
@@ -1686,7 +1678,7 @@ El pacto civil de solidaridad es un contrato celebrado por dos personas físicas
 
 Los compañeros civiles, se deben ayuda y asistencia mutua, consideración y respeto, así como deber de gratitud recíprocos y tendrán obligación de actuar en interés común; de igual manera tendrán derecho a alimentos entre sí.
 
-#### Capítulo DÉCIMO TERCERO · De los Requisitos para la Celebración del Pacto Civil de Solidaridad.
+#### CAPÍTULO DÉCIMO TERCERO · De los Requisitos para la Celebración del Pacto Civil de Solidaridad.
 
 ###### Artículo 253.
 
@@ -1704,7 +1696,7 @@ Estos requisitos no podrán, bajo ningún caso, ser dispensados. No es impedimen
 
 El pacto civil de solidaridad deberá suscribirse ante el o la oficial del Registro Civil, con las formalidades y requisitos previstos en el Capítulo Noveno “De las Actas del Pacto Civil de Solidaridad” del Título Tercero “Del Registro Civil” de esta ley.
 
-#### Capítulo DÉCIMO CUARTO · De los Efectos del Pacto Civil de Solidaridad.
+#### CAPÍTULO DÉCIMO CUARTO · De los Efectos del Pacto Civil de Solidaridad.
 
 ###### Artículo 255.
 
@@ -1758,7 +1750,7 @@ Es responsable solidario por el pago de estas prestaciones quien, a sabiendas o 
 
 En caso de muerte de uno de los compañeros civiles causada por la acción de un tercero, el supérstite estará legitimado activamente para exigir la reparación de los perjuicios patrimoniales y morales sufridos, según las reglas generales de la responsabilidad extracontractual, ya en la vía civil o penal.
 
-#### Capítulo DÉCIMO QUINTO · Del Régimen Patrimonial del Pacto Civil de Solidaridad.
+#### CAPÍTULO DÉCIMO QUINTO · Del Régimen Patrimonial del Pacto Civil de Solidaridad.
 
 ###### Artículo 260.
 
@@ -1772,7 +1764,7 @@ Los compañeros civiles, después de celebrado el pacto civil de solidaridad pue
 
 Para la constitución del régimen patrimonial dentro del pacto civil de solidaridad en sus modalidades, capitulaciones, requisitos de éste, formalidades, administración, terminación y demás, serán aplicables, en lo conducente, los artículos 162, 163, 164, 165, 168 y el Capítulo Tercero del Título Cuarto de esta ley.
 
-#### Capítulo DÉCIMO SEXTO · De la Terminación del Pacto Civil de Solidaridad.
+#### CAPÍTULO DÉCIMO SEXTO · De la Terminación del Pacto Civil de Solidaridad.
 
 ###### Artículo 262.
 
@@ -1824,9 +1816,9 @@ La acción para exigir la responsabilidad prevista en este artículo durará un 
 
 Será competente para conocer todas las cuestiones relativas al pacto civil de solidaridad, la autoridad judicial del domicilio de cualquiera de los compañeros civiles o del lugar en que se celebró el pacto o aquel en que se haya establecido el domicilio común.
 
-### Título QUINTO · DEL PARENTESCO Y DE LOS ALIMENTOS
+### TÍTULO QUINTO · DEL PARENTESCO Y DE LOS ALIMENTOS
 
-#### Capítulo PRIMERO · Del parentesco.
+#### CAPÍTULO PRIMERO · Del parentesco.
 
 ###### Artículo 267.
 
@@ -1870,11 +1862,11 @@ En la línea recta los grados se cuentan por el número de generaciones o por el
 
 En la línea transversal los grados se cuentan por el número de generaciones, subiendo por una de las líneas y descendiendo por la otra; o por el número de personas que hay de uno a otro de los extremos que se consideran, excluyendo la del padre o tronco común.
 
-#### Capítulo SEGUNDO · De los alimentos.
+#### CAPÍTULO SEGUNDO · De los alimentos.
 
 ###### Artículo 276.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE ENERO DE 2020*
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE ENERO DE 2020) (REFORMADO, P.O. 31 DE MAYO DE 2016*
 
 Para los efectos legales se entiende por alimentos: la alimentación nutritiva, el vestido, la habitación, la atención médica y psicológica preventiva integrada a la salud, la asistencia médica y terapéutica en casos de enfermedad, los gastos relativos al embarazo y el parto, la recreación, así como los cuidados y asistencia que requiera el acreedor alimentario en lo particular. Respecto de las niñas y niños los alimentos comprenden los gastos necesarios para la educación preescolar, primaria, secundaria y media superior del alimentista, su recreación y para proporcionarle algún oficio, arte o profesión adecuados a sus circunstancias personales.
 
@@ -1882,11 +1874,7 @@ Para los efectos legales se entiende por alimentos: la alimentación nutritiva, 
 
 En Relación al trabajo de cuidado y asistencia en favor del acreedor alimentario, deberá ser considerado como un aporte económico a quien lo realiza en el debido cumplimiento de las obligaciones alimenticias, lo cual deberá ser tomado en cuenta por el juez de la causa al momento de fijar la pensión alimenticia.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2016*
-
 Para personas con algún tipo de discapacidad o que requieran de asistencia o representación para el ejercicio de sus derechos se deberá proporcionar en la medida de lo posible su rehabilitación y los elementos para una vida digna.
-
-*REFORMADO, P.O. 31 DE MAYO DE 2016*
 
 En el caso de las personas adultas mayores que carezcan de capacidad económica, la persona a la que le corresponda proporcionarle alimentos deberá además proveer atención geriátrica que redunde en una buena calidad de vida, debiéndose en la medida de lo posible integrarse a la familia.
 
@@ -1945,8 +1933,6 @@ III. Que se acredite que existe dependencia económica.
 *REFORMADO, P.O. 31 DE MAYO DE 2016*
 
 Al cesar la relación a que se refiere este artículo y alguno de sus integrantes carece de ingresos o bienes que produzcan frutos suficientes para su sostenimiento, tiene derecho a una pensión alimenticia por un tiempo igual al que haya durado aquella relación.
-
-*REFORMADO, P.O. 31 DE MAYO DE 2016*
 
 La autoridad judicial tomando en cuenta las circunstancias del caso podrá aumentar, disminuir o cancelar la obligación de dar alimentos; empero, esta obligación a favor de la pareja necesitada se extingue cuando haya transcurrido un término igual a la duración de la relación.
 
@@ -2096,7 +2082,7 @@ Cesa la obligación de dar alimentos a los mayores de dieciocho años, en caso d
 
 En materia de alimentos, las resoluciones judiciales, provisionales o no, pueden modificarse cuando cambien las circunstancias de la situación de hecho que las determinaron.
 
-#### Capítulo TERCERO · Del Registro Estatal de Deudores Alimentarios Morosos.
+#### CAPÍTULO TERCERO · Del Registro Estatal de Deudores Alimentarios Morosos.
 
 ###### Artículo 308.
 
@@ -2140,7 +2126,7 @@ IV. Órgano jurisdiccional o administrativo que ordenó el registro.
 
 V. Datos del expediente, causa jurisdiccional o convenio de mediación o conciliación del que deriva su inscripción.
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2020*
+*REFORMADA, P.O. 26 DE JUNIO DE 2020*
 
 Las constancias a que hace referencia este artículo no podrán ser denegadas y deberán expedirse en un plazo máximo de tres días hábiles contados a partir de la fecha de solicitud respectiva y deberán entregarse a cualquier persona que las solicite, acredite o no interés.
 
@@ -2148,9 +2134,9 @@ Las constancias a que hace referencia este artículo no podrán ser denegadas y 
 
 Las sociedades de información crediticia, a que se refiere la ley de la materia, podrán solicitar la información contenida en el Registro Estatal de Deudores Alimentarios Morosos.
 
-### Título SEXTO · DE LA FILIACIÓN
+### TÍTULO SEXTO · DE LA FILIACIÓN
 
-#### Capítulo PRIMERO · Disposiciones generales.
+#### CAPÍTULO PRIMERO · Disposiciones generales.
 
 ###### Artículo 313.
 
@@ -2184,7 +2170,7 @@ IV. De la adopción.
 
 V. De una sentencia que la declare.
 
-#### Capítulo SEGUNDO · De la filiación que resulta del nacimiento.
+#### CAPÍTULO SEGUNDO · De la filiación que resulta del nacimiento.
 
 ###### Artículo 318.
 
@@ -2196,7 +2182,7 @@ II. Los nacidos de la esposa dentro de los trescientos días siguientes a la dis
 
 ###### Artículo 319.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE MAYO DE 2016*
+*REFORMADO PRIMER PARRAFO, P.O. 31 DE MAYO DE 2016*
 
 Contra las presunciones establecidas por el artículo 318 de esta ley, se puede ejercer la acción de desconocimiento de la paternidad, sí al marido se le ocultó el nacimiento, si es estéril, salvo el caso de fecundación asistida, si le fue físicamente imposible o que no tuvo relaciones sexuales con su esposa en los primeros ciento veinte días de los trescientos que han precedido al nacimiento o si considera que ésta mantuvo alguna relación con otra persona en la que se presuma que hubo contacto sexual.
 
@@ -2206,7 +2192,7 @@ Esto se acreditará con toda clase de pruebas, considerándose como idóneas las
 
 ###### Artículo 320.
 
-El marido podrá desconocer a la (sic) hijo nacido después de trescientos días contados desde que, judicialmente y de hecho, tuvo lugar la separación provisional prescrita para los casos de divorcio y nulidad, así como en el caso de separación de cuerpos ordenada judicialmente, conforme lo establecido en el artículo 244 de esta ley; pero la mujer, el hijo, la hija o el tutor o tutriz de estos pueden sostener en tales casos que el marido es el padre.
+El marido podrá desconocer a la hijo nacido después de trescientos días contados desde que, judicialmente y de hecho, tuvo lugar la separación provisional prescrita para los casos de divorcio y nulidad, así como en el caso de separación de cuerpos ordenada judicialmente, conforme lo establecido en el artículo 244 de esta ley; pero la mujer, el hijo, la hija o el tutor o tutriz de estos pueden sostener en tales casos que el marido es el padre.
 
 ###### Artículo 321.
 
@@ -2498,7 +2484,7 @@ La hija o hijo concebido y nacido fuera de matrimonio cuya filiación haya sido 
 
 Si la filiación solo se ha determinado en relación con uno de los padres, la o el hijo tiene derecho a llevar los apellidos de éste. Si el padre tuviera un solo apellido, la o el hijo tendrá derecho a repetirlo.
 
-#### Capítulo TERCERO · De la filiación resultante de la reproducción humana asistida.
+#### CAPÍTULO TERCERO · De la filiación resultante de la reproducción humana asistida.
 
 ###### Artículo 366.
 
@@ -2552,9 +2538,9 @@ La identificación de una persona por medio de sus improntas genéticas, está p
 
 También está permitido a la persona la investigación de su origen biológico, pero tratándose de fecundación asistida heteróloga no se establecerá ningún lazo filiatorio entre la hija o hijo y el donante de los gametos.
 
-### Título SÉPTIMO · DE LA ADOPCIÓN
+### TÍTULO SÉPTIMO · DE LA ADOPCIÓN
 
-#### Capítulo PRIMERO · Disposiciones generales.
+#### CAPÍTULO PRIMERO · Disposiciones generales.
 
 ###### Artículo 375.
 
@@ -2632,7 +2618,7 @@ El Consejo Técnico de Adopciones, conocerá de las solicitudes de adopción que
 
 La Procuraduría para Niños, Niñas y la Familia realizará las valoraciones psicológicas, económicas, de trabajo social y todas aquéllas que sean necesarias para determinar la idoneidad de quienes soliciten la adopción para lo cual emitirá el certificado de idoneidad respectivo.
 
-#### Capítulo SEGUNDO · De la adopción.
+#### CAPÍTULO SEGUNDO · De la adopción.
 
 ###### Artículo 386.
 
@@ -2678,7 +2664,7 @@ La resolución judicial que apruebe la adopción, contendrá la orden al o la of
 
 Las personas que ejerzan profesiones en trabajo social y psicología de las instituciones públicas y privadas que intervengan en procedimientos de adopción deberán contar con la autorización y registro del Sistema Nacional para el Desarrollo Integral de la Familia.
 
-#### Capítulo TERCERO · De la adopción internacional.
+#### CAPÍTULO TERCERO · De la adopción internacional.
 
 ###### Artículo 393.
 
@@ -2696,7 +2682,9 @@ En igualdad de circunstancias se dará preferencia en la adopción a los mexican
 
 La autoridad judicial competente que conozca del caso, antes de otorgar una adopción internacional y tomando en consideración el interés superior de la niñez, requerirá al Sistema para el Desarrollo Integral de la Familia y Protección de Derechos, el informe que contenga la información sobre la identidad, medio social, evolución personal y familiar que determina la adoptabilidad de niñas y niños. Asimismo, le concederá un plazo de treinta días naturales, como autoridad central en materia de adopciones, para que presente propuesta de adopción en su estado o país de origen.
 
-#### Capítulo CUARTO · De la protección de niñas y niños bajo cuidado alternativo, expósitos y en situación de abandono.
+#### CAPÍTULO CUARTO · De la protección de niñas y niños bajo cuidado alternativo, expósitos
+
+y en situación de abandono.
 
 ###### Artículo 396.
 
@@ -2714,13 +2702,13 @@ La permanencia de esta niña o niño en esta modalidad es de carácter temporal 
 
 Para los efectos de este ordenamiento, se considera expósita o expósito a aquella niña o niño cuyo origen se desconoce y se coloque en una situación de desamparo por quienes conforme a esta ley estén obligados a protegerlo; y en situación de abandono a la niña o niño que conociendo su origen, los que desempeñan la patria potestad o tutela, dejan de cumplir con sus deberes de protección y cuidado, sin importar la posibilidad de que alguna persona o institución se haga cargo del mismo.
 
-En los casos en los que las personas que desempeñen la patria potestad por extrema pobreza o por necesidad de ganarse el sustento lejos del lugar de residencia, tengan dificultades para atender a niñas y niños, de manera permanente, no será (sic) considerados como supuestos de expósitos o en situación de abandono, siempre que los mantengan al cuidado de otras personas libres de violencia y provean su subsistencia.
+En los casos en los que las personas que desempeñen la patria potestad por extrema pobreza o por necesidad de ganarse el sustento lejos del lugar de residencia, tengan dificultades para atender a niñas y niños, de manera permanente, no será considerados como supuestos de expósitos o en situación de abandono, siempre que los mantengan al cuidado de otras personas libres de violencia y provean su subsistencia.
 
 El Estado, por conducto del Sistema para el Desarrollo Integral de la Familia y Protección de Derechos o de la Procuraduría para Niños, Niñas y la Familia, debe hacerse cargo de las niñas o niños expósitos o en situación de abandono, cuando éstos carezcan del tutor a que se refiere el artículo 490 de esta ley.
 
-### Título OCTAVO · DE LA PATRIA POTESTAD
+### TÍTULO OCTAVO · DE LA PATRIA POTESTAD
 
-#### Capítulo PRIMERO · Disposiciones generales.
+#### CAPÍTULO PRIMERO · Disposiciones generales.
 
 ###### Artículo 399.
 
@@ -2780,7 +2768,7 @@ IV. No será obstáculo para conferir la patria potestad el hecho de que alguno 
 
 V. Si los efectos de la patria potestad se atribuyen por convenio o por resolución judicial a los abuelos por una línea, a falta o por impedimento de éstos, corresponderá desempeñarla a los de la otra línea.
 
-#### Capítulo SEGUNDO · De los efectos de la patria potestad.
+#### CAPÍTULO SEGUNDO · De los efectos de la patria potestad.
 
 ###### Artículo 410.
 
@@ -2890,7 +2878,7 @@ Las medidas establecidas por las disposiciones anteriores se dictarán como lo d
 
 Las personas que desempeñan la patria potestad deben entregar a sus niñas o niños, al llegar éstos a la mayoría de edad, o en su caso, al emanciparse, los bienes que les pertenecen y rendirles cuenta de su administración.
 
-#### Capítulo TERCERO · De los modos de acabarse, de perderse y suspenderse la patria potestad.
+#### CAPÍTULO TERCERO · De los modos de acabarse, de perderse y suspenderse la patria potestad.
 
 ###### Artículo 431.
 
@@ -3014,7 +3002,7 @@ La suspensión a la que se refiere el párrafo anterior durará el tiempo que se
 
 Si el Consejo de Familia determina luego de la evaluación, que no es viable restituir al ascendiente suspendido por causas que le sean imputables, los derechos que la patria potestad supone, la autoridad judicial competente atendiendo a las circunstancias especiales del caso, podrá determinar la pérdida de ésta.
 
-A fin de asegurar el bienestar de la niña o la (sic) niño, y en caso de que, por alguna circunstancia, resulte imposible que viva con el ascendiente al que correspondería la guarda y custodia, en ausencia del primero, la autoridad judicial competente, evaluando a los parientes más cercanos, determinará qué persona quedará encargada de su cuidado mientras recibe el tratamiento que haga posible la convivencia con el ascendiente suspendido en sus derechos.
+A fin de asegurar el bienestar de la niña o la niño, y en caso de que, por alguna circunstancia, resulte imposible que viva con el ascendiente al que correspondería la guarda y custodia, en ausencia del primero, la autoridad judicial competente, evaluando a los parientes más cercanos, determinará qué persona quedará encargada de su cuidado mientras recibe el tratamiento que haga posible la convivencia con el ascendiente suspendido en sus derechos.
 
 Si la imposibilidad de habitar con el ascendiente no suspendido en sus derechos desaparece, será éste a quien corresponda el cuidado y protección de la niña o niño, previa determinación judicial.
 
@@ -3026,9 +3014,9 @@ I. Cuando tengan setenta años cumplidos.
 
 II. Cuando por su mal estado habitual de salud, no puedan atender debidamente a su desempeño.
 
-### Título NOVENO · DE LA TUTELA
+### TÍTULO NOVENO · DE LA TUTELA
 
-#### Capítulo PRIMERO · Disposiciones generales.
+#### CAPÍTULO PRIMERO · Disposiciones generales.
 
 ###### Artículo 443.
 
@@ -3172,7 +3160,7 @@ La autoridad judicial que discierna una tutela, el Ministerio Público o la Proc
 
 Se concede acción pública para denunciar a las autoridades todo acto de mala conducta del tutor, tutriz o de cualquiera otra persona, con relación al pupilo y a sus bienes.
 
-#### Capítulo SEGUNDO · De la tutela testamentaria.
+#### CAPÍTULO SEGUNDO · De la tutela testamentaria.
 
 ###### Artículo 472.
 
@@ -3234,7 +3222,7 @@ Las reglas, limitaciones y condiciones puestas por el testador para la administr
 
 Si por un nombramiento condicional de tutor o tutriz, o por cualquier otro motivo, faltare temporalmente el tutor testamentario, la autoridad judicial proveerá de tutor o tutriz interina a la niña o niño, conforme a las reglas generales sobre nombramiento de tutores.
 
-#### Capítulo TERCERO · De la tutela legítima de niñas y niños.
+#### CAPÍTULO TERCERO · De la tutela legítima de niñas y niños.
 
 ###### Artículo 487.
 
@@ -3272,7 +3260,7 @@ III. En estos casos, la tutela se desempeñará por ministerio de la ley y no se
 
 IV. Si la niña o niño que se encuentre en el caso previsto por este artículo, adquiere bienes, se le nombrará tutor o tutriz dativo de acuerdo con lo dispuesto en el Capítulo Quinto de este Título.
 
-#### Capítulo CUARTO · De la tutela legítima de los mayores de edad que requieren de asistencia o representación.
+#### CAPÍTULO CUARTO · De la tutela legítima de los mayores de edad que requieren de asistencia o representación.
 
 ###### Artículo 491.
 
@@ -3302,7 +3290,7 @@ A falta de tutor o tutriz testamentaria y de persona que, con arreglo a los art�
 
 Debe el Estado encargarse del mayor de edad que requiere de asistencia o representación y no tenga parientes y carezca de bienes.
 
-#### Capítulo QUINTO · Tutela dativa.
+#### CAPÍTULO QUINTO · Tutela dativa.
 
 ###### Artículo 498.
 
@@ -3332,7 +3320,7 @@ VI. Si la autoridad judicial no hace oportunamente el nombramiento de tutor o tu
 
 Siempre será dativa la tutela para asuntos judiciales de la niña o el niño emancipado. El tutor dativo tendrá la obligación de asistir a la niña o al niño conforme a sus intereses.
 
-#### Capítulo SEXTO · De la tutela auto designada.
+#### CAPÍTULO SEXTO · De la tutela auto designada.
 
 ###### Artículo 501.
 
@@ -3346,7 +3334,7 @@ La designación de tutor o tutriz debe hacerse ante notario público y es revoca
 
 En lo que no se opongan, son aplicables al tutor o tutriz auto designada las disposiciones de la tutela en general, salvo lo dispuesto expresamente por quien lo nombre.
 
-#### Capítulo SÉPTIMO · De los impedimentos, remoción y excusas de la tutela.
+#### CAPÍTULO SÉPTIMO · De los impedimentos, remoción y excusas de la tutela.
 
 ###### Artículo 502.
 
@@ -3466,7 +3454,7 @@ I. El tutor o tutriz de cualquier clase que, sin excusa, o desechada la que hubi
 
 II. La persona a quien corresponda la tutela legítima, si legalmente citada no se presenta a la autoridad judicial, manifestando su parentesco con la persona tutelada.
 
-#### Capítulo OCTAVO · De la garantía que deben prestar los tutores para asegurar su manejo.
+#### CAPÍTULO OCTAVO · De la garantía que deben prestar los tutores para asegurar su manejo.
 
 ###### Artículo 515.
 
@@ -3550,7 +3538,7 @@ El Ministerio Público debe exigir que el tutor o tutriz garantice el manejo de 
 
 La autoridad judicial y el Ministerio Público responden subsidiariamente con el tutor o la tutriz, de los daños y perjuicios que sufra la persona tutelada por no haber exigido que se caucione el manejo de la tutela, o por no haber exigido la información y la actualización de las garantías.
 
-#### Capítulo NOVENO · Del desempeño de la tutela.
+#### CAPÍTULO NOVENO · Del desempeño de la tutela.
 
 ###### Artículo 528.
 
@@ -3596,7 +3584,7 @@ Si la persona tutelada se encontrara en condición de indigencia o careciese de 
 
 Si la persona tutelada en condición de indigencia no tiene personas que estén obligadas a alimentarlo o si teniéndolas no pudieren hacerlo, el tutor o tutriz, con autorización de la autoridad judicial quien oirá el parecer del Ministerio Público, pondrá a la persona tutelada en un establecimiento de beneficencia pública o privada en donde pueda educarse. Si esto no fuere posible, el tutor o tutriz procurará que obtenga trabajo remunerado, compatible con sus circunstancias personales, siempre que tenga la edad exigida en las disposiciones en la materia y bajo las condiciones que las mismas establecen.
 
-No por eso el tutor o tutriz queda eximido de su cargo, continuará vigilando que la niña o niño, tenga las condiciones adecuadas de trabajo, cuente con suficiente alimentación y adecuada la (sic) educación.
+No por eso el tutor o tutriz queda eximido de su cargo, continuará vigilando que la niña o niño, tenga las condiciones adecuadas de trabajo, cuente con suficiente alimentación y adecuada la educación.
 
 ###### Artículo 534.
 
@@ -3744,7 +3732,7 @@ En caso de maltrato, de negligencia en los cuidados debidos al tutelado o de mal
 
 ###### Artículo 568.
 
-El tutor o la tutriz tiene derecho a una retribución sobre los bienes del tutelado, que podrá fijar el testador que lo nombre en su testamento y la persona que lo designó conforme al artículo 501 de esta ley. En el supuesto de que no se hubiera fijado y (sic) retribución para los tutores legítimos y dativos, la fijará la autoridad judicial, la que en ningún caso bajará de cinco ni excederá del diez por ciento de las rentas líquidas de dichos bienes
+El tutor o la tutriz tiene derecho a una retribución sobre los bienes del tutelado, que podrá fijar el testador que lo nombre en su testamento y la persona que lo designó conforme al artículo 501 de esta ley. En el supuesto de que no se hubiera fijado y retribución para los tutores legítimos y dativos, la fijará la autoridad judicial, la que en ningún caso bajará de cinco ni excederá del diez por ciento de las rentas líquidas de dichos bienes
 
 El tutor o tutriz testamentaria y el nombrado conforme al artículo 501 de esta ley, tiene derecho de escoger entre la retribución fijada por la autoridad judicial y la retribución señalada por quien lo nombró.
 
@@ -3760,7 +3748,7 @@ Para que pueda hacerse, en la retribución de los tutores, el aumento extraordin
 
 El tutor o tutriz no tendrá derecho a remuneración alguna, y restituirá lo que por este título hubiese recibido, si él o sus descendientes contraen matrimonio o celebran pacto civil de solidaridad con el tutelado sin que hayan sido aprobadas las cuentas de la tutela.
 
-#### Capítulo DÉCIMO · De las cuentas de la tutela.
+#### CAPÍTULO DÉCIMO · De las cuentas de la tutela.
 
 ###### Artículo 572.
 
@@ -3822,7 +3810,7 @@ La garantía dada por el tutor o tutriz no se cancelará sino cuando las cuentas
 
 Hasta pasado un mes de la rendición de cuentas, es nulo todo convenio entre el tutor o la tutriz y la o el pupilo, relativo a la administración de la tutela o a las cuentas mismas.
 
-#### Capítulo DÉCIMO PRIMERO · De la extinción de la tutela.
+#### CAPÍTULO DÉCIMO PRIMERO · De la extinción de la tutela.
 
 ###### Artículo 586.
 
@@ -3832,7 +3820,7 @@ I. Por la muerte de la persona tutelada o porque desaparezca la causa que le dio
 
 II. Cuando la persona tutelada entre a la patria potestad, por el reconocimiento o por adopción.
 
-#### Capítulo DÉCIMO SEGUNDO · De la entrega de los bienes.
+#### CAPÍTULO DÉCIMO SEGUNDO · De la entrega de los bienes.
 
 ###### Artículo 587.
 
@@ -3882,11 +3870,11 @@ Todas las acciones por hechos relativos a la administración de la tutela que el
 
 Si la tutela hubiere fenecido durante la menor edad del tutelado, podrá ejercitar las acciones correspondientes contra el primer tutor y los que le hubieren sucedido en el cargo, computándose entonces los términos desde el día en que llegue a la mayor edad; y tratándose de la tutela de mayores de edad, los términos se computarán desde que cese la causa que dio origen a la tutela.
 
-#### Capítulo DÉCIMO TERCERO · De las Obligaciones de Crianza.
-
-###### Artículo 598 Bis.
+#### CAPÍTULO DÉCIMO TERCERO · De las Obligaciones de Crianza.
 
 *ADICIONADO, P.O. 26 DE JUNIO DE 2020*
+
+###### Artículo 598 Bis.
 
 Quienes desempeñan la patria potestad, tutela o la guarda y custodia de una niña o niño, independientemente de que habiten o no en el mismo domicilio, deben dar cumplimiento a las siguientes obligaciones de crianza:
 
@@ -3900,15 +3888,15 @@ IV. Desarrollar vínculos afectivos con la niña o niño.
 
 V. Establecer límites y normas de conducta atendiendo al interés superior de la niña o niño.
 
+Se considerará incumplimiento de las obligaciones de crianza, el que sin justificación y de manera permanente y sistemática, no realicen las actividades señaladas, lo que el juez valorará en los casos de suspensión de la patria potestad, de la determinación de la tutela, guarda y custodia provisional y definitiva, así como del régimen de convivencia.
+
 *ADICIONADO, P.O. 30 DE ENERO DE 2024*
 
 Queda prohibido que la madre, padre o cualquier persona que ejerza la patria potestad, tutela o guarda, custodia y crianza de niñas, niños y adolescentes, utilice el castigo corporal o humillante como forma de corrección o disciplina de niñas, niños o adolescentes.
 
-Se considerará incumplimiento de las obligaciones de crianza, el que sin justificación y de manera permanente y sistemática, no realicen las actividades señaladas, lo que el juez valorará en los casos de suspensión de la patria potestad, de la determinación de la tutela, guarda y custodia provisional y definitiva, así como del régimen de convivencia.
+### TÍTULO DÉCIMO · DEL PATRIMONIO DE LA FAMILIA
 
-### Título DÉCIMO · DEL PATRIMONIO DE LA FAMILIA
-
-#### Capítulo ÚNICO · Constitución y efectos jurídicos del Patrimonio de Familia.
+#### CAPÍTULO ÚNICO · Constitución y efectos jurídicos del Patrimonio de Familia.
 
 ###### Artículo 599.
 
@@ -3916,13 +3904,13 @@ Toda familia tiene derecho a disfrutar de una vivienda digna y decorosa.
 
 Para los efectos de este título se entiende por familia a las personas que se encuentran unidas por lazos de solidaridad, respeto, ayuda mutua y afectividad libremente aceptados con la finalidad de llevar una comunidad de vida, contribuyendo a la satisfacción de las necesidades de subsistencia de sus integrantes. Por lo tanto, pueden constituir el patrimonio familiar con el objeto de proteger jurídica y económicamente a su familia, cualquier persona que la integre.
 
-*ADICIONADO, P.O. 1 DE JULIO DE 2016*
+*ADICIONADO, P.O. 01 DE JULIO DE 2016*
 
 También podrán constituir patrimonio familiar las personas que conformen un hogar unipersonal, entendiéndose por estos los integrados por una sola persona, en cuyo caso los beneficios serán para quien lo constituye siendo aplicables las disposiciones de este capítulo en lo conducente.
 
 ###### Artículo 600.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JULIO DE 2016*
+*REFORMADO PRIMER PÁRRAFO, P.O. 01 DE JULIO DE 2016*
 
 El patrimonio de la familia está compuesto por todos aquellos bienes constituidos para la satisfacción de las necesidades mínimas de subsistencia y desarrollo de los miembros del núcleo familiar, o en su caso, de la persona que constituya un hogar unipersonal, en los términos de esta ley.
 
@@ -3948,7 +3936,7 @@ El derecho establecido en el artículo 601 de este ordenamiento es intransmisibl
 
 En caso de muerte del constituyente del patrimonio de la familia, si le sobreviven personas que tengan los derechos que concede el artículo 601 de esta ley, continuará existiendo el citado patrimonio sin dividirse, mientras subsista el derecho de éstas o de una de ellas sobre dicho patrimonio.
 
-*ADICIONADO, P.O. 1 DE JULIO DE 2016*
+*ADICIONADO, P.O. 01 DE JULIO DE 2016*
 
 Tratándose de patrimonio de familia constituido por persona que conforma un hogar unipersonal, en caso de muerte del constituyente se extingue dicho patrimonio, sin perjuicio de los derechos que tengan sus acreedores alimentarios sobre los bienes.
 
@@ -3982,13 +3970,13 @@ Sólo puede constituirse el patrimonio de la familia, con bienes sitos en el mun
 
 El patrimonio de la familia podrá establecerse por cualquiera de las personas a que se refiere el artículo 599 de esta ley y por el tutor o tutriz, cuando administre bienes pertenecientes a niñas o niños.
 
-*REFORMADO, P.O. 1 DE JULIO DE 2016*
+*REFORMADO, P.O. 01 DE JULIO DE 2016*
 
 Por cada familia o persona que constituya un hogar unipersonal, sólo puede constituirse un patrimonio de la clase reglamentada en este capítulo, y serán inexistentes los que se constituyan subsistiendo el primero.
 
 ###### Artículo 612.
 
-*REFORMADO, P.O. 1 DE JULIO DE 2016*
+*REFORMADO, P.O. 01 DE JULIO DE 2016*
 
 Son objeto del patrimonio de familia:
 
@@ -4002,7 +3990,7 @@ IV. Los libros, biblioteca, escritorios, útiles, instrumentos computacionales y
 
 ###### Artículo 613.
 
-*REFORMADO, P.O. 1 DE JULIO DE 2016*
+*REFORMADO, P.O. 01 DE JULIO DE 2016*
 
 Para constituir el patrimonio de la familia, el interesado presentará por escrito una solicitud ante la autoridad judicial de su domicilio, manifestando su voluntad para la constitución, designando con toda precisión los bienes que se pretende afectar, a fin de poder acordarse oportunamente la inscripción del patrimonio en el Registro Público, y ofrecerá pruebas sobre los hechos a que se refiere el artículo siguiente.
 
@@ -4016,7 +4004,7 @@ I. Que es mayor de edad o que está emancipado.
 
 II. Que está domiciliado en el lugar donde se quiere constituir el patrimonio.
 
-*REFORMADA, P.O. 1 DE JULIO DE 2016*
+*REFORMADA, P.O. 01 DE JULIO DE 2016*
 
 III. La existencia de la familia a cuyo favor se va a constituir el patrimonio y que es miembro de la misma, o que se trate de persona que conforma un hogar unipersonal a que se refiere el artículo 599.
 
@@ -4036,7 +4024,7 @@ Si el inmueble destinado al patrimonio de la familia reporta gravámenes, podrá
 
 ###### Artículo 617.
 
-La autoridad judicial instruirá a los interesados de los requisitos necesarios para la constitución del patrimonio de la familia y en caso de que advirtiere deficiencias en la solicitud a que se refieren los artículos 613 y 614 de esta ley, y el promovente lo pidiere o la autoridad judicial advirtiere que es necesario, deberá redactarla la autoridad judicial mismo (sic), haciéndola constar en acta y supliendo las mencionadas deficiencias.
+La autoridad judicial instruirá a los interesados de los requisitos necesarios para la constitución del patrimonio de la familia y en caso de que advirtiere deficiencias en la solicitud a que se refieren los artículos 613 y 614 de esta ley, y el promovente lo pidiere o la autoridad judicial advirtiere que es necesario, deberá redactarla la autoridad judicial mismo, haciéndola constar en acta y supliendo las mencionadas deficiencias.
 
 ###### Artículo 618.
 
@@ -4112,11 +4100,11 @@ Del cumplimiento de habitar la casa, según lo dispuesto en el artículo anterio
 
 El patrimonio de la familia se extingue, en cualquiera de los casos siguientes:
 
-*REFORMADA, P.O. 1 DE JULIO DE 2016*
+*REFORMADA, P.O. 01 DE JULIO DE 2016*
 
 I. Cuando todos los beneficiarios cesen de tener derecho de percibir alimentos, salvo que se trate de persona que conforme un hogar unipersonal a que se refiere el artículo 599.
 
-*REFORMADA, P.O. 1 DE JULIO DE 2016*
+*REFORMADA, P.O. 01 DE JULIO DE 2016*
 
 II. Cuando sin causa justificada, la familia o la persona que constituya un hogar unipersonal deje de habitar, por un año, la casa que debe servirle de morada, o de cultivar por su cuenta y por dos años consecutivos, la parcela que forma parte de ese patrimonio.
 
@@ -4160,15 +4148,15 @@ Extinguido el patrimonio de la familia, los bienes que lo formaban vuelven al pl
 
 ###### Artículo 640.
 
-*REFORMADO, P.O. 1 DE JULIO DE 2016*
+*REFORMADO, P.O. 01 DE JULIO DE 2016*
 
 La constitución, ampliación, reducción y extinción del patrimonio de la familia voluntario también podrá llevarse a cabo por el interesado ante Notario Público del lugar donde se encuentren los bienes, quien hará constar su intervención en escritura pública cumpliendo con las disposiciones de este capítulo y de la Ley del Notariado para el Estado de Coahuila de Zaragoza.
 
 Cuando exista oposición del Ministerio Público o de la Procuraduría para Niños, Niñas y la Familia, el Notario Público suspenderá su actuación y remitirá lo actuado ante su fe a la autoridad judicial competente para que resuelva lo conducente.
 
-### Título DÉCIMO PRIMERO · DE LOS CONSEJOS DE FAMILIA
+### TÍTULO DÉCIMO PRIMERO · DE LOS CONSEJOS DE FAMILIA
 
-#### Capítulo ÚNICO · Integración y obligaciones de los Consejos de Familia.
+#### CAPÍTULO ÚNICO · Integración y obligaciones de los Consejos de Familia.
 
 ###### Artículo 641.
 
@@ -4220,13 +4208,13 @@ Los Consejos de Familia desempeñarán sus funciones garantizando que sus accion
 
 Cuando un cónyuge abandone a otro y a sus hijas o hijos sin recursos económicos para satisfacer sus necesidades, el Consejo de Familia tendrá la personalidad jurídica de mandatario judicial del acreedor alimentario para los efectos legales que procedan.
 
-### Título DÉCIMO SEGUNDO · DE LA VIOLENCIA FAMILIAR
+### TÍTULO DÉCIMO SEGUNDO · DE LA VIOLENCIA FAMILIAR
 
-#### Capítulo PRIMERO · Disposiciones Generales
+*ADICIONADO CON SUS ARTÍCULADOS, P.O. 31 DE MAYO DE 2016*
+
+#### CAPITULO PRIMERO · Disposiciones Generales
 
 ###### Artículo 646.
-
-*ADICIONADO, P.O. 31 DE MAYO DE 2016*
 
 Por Violencia Familiar se entiende:
 
@@ -4234,25 +4222,21 @@ Todo acto abusivo de poder u omisión intencional, dirigido a dominar, someter, 
 
 ###### Artículo 647.
 
-*ADICIONADO, P.O. 31 DE MAYO DE 2016*
-
 La violencia familiar se puede presentar mediante los siguientes tipos de violencias:
 
 I. La violencia psicológica. Es cualquier acto u omisión que dañe la estabilidad psicológica, que puede consistir en: negligencia, abandono, descuido reiterado, celotipia, insultos, humillaciones, devaluación, marginación, indiferencia, infidelidad, comparaciones destructivas, rechazo, restricción a la autodeterminación y amenazas, las cuales conllevan a la víctima a la depresión, al aislamiento, a la devaluación de su autoestima e incluso al suicidio;
 
-II. La violencia física.- Es cualquier acto que inflige daño no accidental, usando la fuerza física o algún tipo de arma u objeto que pueda provocar o no lesiones ya sean internas, externas, o ambas;
+II. La violencia física.-Es cualquier acto que inflige daño no accidental, usando la fuerza física o algún tipo de arma u objeto que pueda provocar o no lesiones ya sean internas, externas, o ambas;
 
-III. La violencia patrimonial.- Es cualquier acto u omisión que afecta la supervivencia de la víctima. Se manifiesta en: la transformación, sustracción, destrucción, retención o distracción de objetos, documentos personales, bienes y valores, derechos patrimoniales o recursos económicos destinados a satisfacer sus necesidades y puede abarcar los daños a los bienes comunes o propios de la víctima;
+III. La violencia patrimonial.-Es cualquier acto u omisión que afecta la supervivencia de la víctima. Se manifiesta en: la transformación, sustracción, destrucción, retención o distracción de objetos, documentos personales, bienes y valores, derechos patrimoniales o recursos económicos destinados a satisfacer sus necesidades y puede abarcar los daños a los bienes comunes o propios de la víctima;
 
-IV. La violencia económica.- Es toda acción u omisión del Agresor que afecta la supervivencia económica de la víctima. Se manifiesta a través de limitaciones encaminadas a controlar el ingreso de sus percepciones económicas, así como la percepción de un salario menor por igual trabajo, dentro de un mismo centro laboral;
+IV. La violencia económica.-Es toda acción u omisión del Agresor que afecta la supervivencia económica de la víctima. Se manifiesta a través de limitaciones encaminadas a controlar el ingreso de sus percepciones económicas, así como la percepción de un salario menor por igual trabajo, dentro de un mismo centro laboral;
 
-V. La violencia sexual.- Es cualquier acto que degrada o daña el cuerpo y/o la sexualidad de la Víctima y que por tanto atenta contra su libertad, dignidad e integridad física. Es una expresión de abuso de poder que implica la supremacía masculina sobre la mujer, al denigrarla y concebirla como objeto, y
+V. La violencia sexual.-Es cualquier acto que degrada o daña el cuerpo y/o la sexualidad de la Víctima y que por tanto atenta contra su libertad, dignidad e integridad física. Es una expresión de abuso de poder que implica la supremacía masculina sobre la mujer, al denigrarla y concebirla como objeto, y
 
 VI. Cualesquiera otras formas análogas que lesionen o sean susceptibles de dañar la dignidad, integridad o libertad de las personas que integran la familia.
 
 ###### Artículo 648.
-
-*ADICIONADO, P.O. 31 DE MAYO DE 2016*
 
 Los integrantes de la familia tienen derecho a desarrollarse en un ambiente de respeto a su dignidad e integridad física, psicológica, económica y sexual y tienen la obligación de evitar conductas que generen violencia familiar.
 
@@ -4260,35 +4244,27 @@ Se entiende por integrante de la familia a la persona que se encuentre unida a o
 
 No se justifica en ningún caso como forma de educación o formación el ejercicio de la violencia hacia las niñas y niños.
 
-*REFORMADO, P.O. 30 DE ENERO DE 2024*
+*REFORMADO, P.O. 30 DE ENERO DE 2024) (ADICIONADO, P.O. 31 DE ENERO DE 2020*
 
 Las personas que ejerzan la patria potestad, guarda y custodia, o tutela, de niñas, niños o adolescentes, no les podrán infligir castigo corporal y/o castigo humillante alguno que atente contra la dignidad humana, como forma de corrección disciplinaria, en los términos de lo dispuesto por la fracción XVIII del artículo 4 y demás relativos de la Ley del Sistema Estatal para la Garantía de los Derechos Humanos de Niños y Niñas del Estado de Coahuila de Zaragoza.
 
 ###### Artículo 649.
 
-*ADICIONADO, P.O. 31 DE MAYO DE 2016*
-
 También se considera violencia familiar las conductas llevadas a cabo contra la persona que esté sujeta a su custodia, guarda, protección, educación, instrucción o cuidado, siempre y cuando el agresor y el ofendido convivan o hayan convivido en el ámbito familiar.
 
 ###### Artículo 650.
-
-*ADICIONADO, P.O. 31 DE MAYO DE 2016*
 
 Los integrantes de la familia que incurran en violencia familiar, deberán reparar los daños y perjuicios que se ocasionen con dicha conducta, con autonomía de otro tipo de sanciones que éste y otros ordenamientos legales establezcan.
 
 En todas las controversias derivadas de violencia familiar, el Juez dictará órdenes de protección que sean necesarias para salvaguardar la integridad de las personas afectadas.
 
-#### Capítulo SEGUNDO · De Las Ordenes De Protección En Caso De Violencia Familiar
+#### CAPITULO SEGUNDO · De Las Ordenes De Protección En Caso De Violencia Familiar
 
 ###### Artículo 651.
 
-*ADICIONADO, P.O. 31 DE MAYO DE 2016*
-
-Las órdenes de protección: Son actos de protección y de urgente aplicación en función del interés superior de la víctima y son fundamentalmente precautorias y cautelares. Deberán otorgarse por el (sic) la autoridad judicial competente, inmediatamente que conozcan de hechos probablemente constitutivos de infracciones o delitos que impliquen violencia familiar de cualquier tipo.
+Las órdenes de protección: Son actos de protección y de urgente aplicación en función del interés superior de la víctima y son fundamentalmente precautorias y cautelares. Deberán otorgarse por el la autoridad judicial competente, inmediatamente que conozcan de hechos probablemente constitutivos de infracciones o delitos que impliquen violencia familiar de cualquier tipo.
 
 ###### Artículo 652.
-
-*ADICIONADO, P.O. 31 DE MAYO DE 2016*
 
 Las Ordenes de Protección en materia familiar además de las establecidas en la Ley de Acceso de la Mujeres a una Vida Libre de Violencia para el Estado de Coahuila de Zaragoza, en el Código de Procedimientos Familiares para el Estado de Coahuila de Zaragoza y demás ordenamientos aplicables pueden ser:
 
@@ -4308,45 +4284,29 @@ Corresponde a las autoridades jurisdiccionales competentes valorar las órdenes 
 
 ## TRANSITORIOS
 
-**Transitorio PRIMERO.**
+*REFORMADO, P.O. 10 DE JUNIO DE 2016*
 
-El presente decreto entrará en vigor a los 180 días siguientes a su publicación en el Periódico Oficial del Gobierno del Estado en el distrito judicial que determine el Consejo de la Judicatura del Poder Judicial del Estado, conforme al acuerdo que emita para tales efectos.
+ARTÍCULO PRIMERO.- El presente decreto entrará en vigor a los 180 días siguientes a su publicación en el Periódico Oficial del Gobierno del Estado en el distrito judicial que determine el Consejo de la Judicatura del Poder Judicial del Estado, conforme al acuerdo que emita para tales efectos.
 
 Del mismo modo, corresponde al Consejo de la Judicatura determinar la gradualidad en la que entrará en vigor en el resto de los distritos judiciales, considerando las necesidades del servicio y la factibilidad presupuestal asignada para esos efectos. En todo caso, el proceso de gradualidad deberá considerar como fecha de conclusión el 31 de diciembre de 2016.
 
-**Transitorio SEGUNDO.**
+SEGUNDO.- Las disposiciones de la Ley para la Familia de Coahuila de Zaragoza, regirán a los efectos jurídicos de los actos anteriores a su vigencia, si con su aplicación no se violan derechos adquiridos.
 
-Las disposiciones de la Ley para la Familia de Coahuila de Zaragoza, regirán a los efectos jurídicos de los actos anteriores a su vigencia, si con su aplicación no se violan derechos adquiridos.
+TERCERO.- La capacidad jurídica de las personas se rige por lo dispuesto en la Ley para la Familia de Coahuila de Zaragoza y el Código Civil para el Estado de Coahuila de Zaragoza. Las personas sujetas a tutela conforme a las normas derogadas del Código Civil para el Estado de Coahuila de Zaragoza, podrán solicitar a la autoridad judicial competente que modifique sus efectos a fin de establecer el modelo social de asistencia en el ejercicio de su capacidad jurídica conforme al diagnóstico de especialistas, así como la determinación de los actos en los que gozará de plena autonomía. Entre tanto no se solicite esta modificación, la tutela se regirá por lo dispuesto en las normas derogadas.
 
-**Transitorio TERCERO.**
+CUARTO.- El Congreso del Estado, tendrá un plazo de 150 días contados a partir de la publicación del presente decreto, para realizar las modificaciones a la legislación correspondiente, a fin de dar cumplimiento al mismo.
 
-La capacidad jurídica de las personas se rige por lo dispuesto en la Ley para la Familia de Coahuila de Zaragoza y el Código Civil para el Estado de Coahuila de Zaragoza. Las personas sujetas a tutela conforme a las normas derogadas del Código Civil para el Estado de Coahuila de Zaragoza, podrán solicitar a la autoridad judicial competente que modifique sus efectos a fin de establecer el modelo social de asistencia en el ejercicio de su capacidad jurídica conforme al diagnóstico de especialistas, así como la determinación de los actos en los que gozará de plena autonomía. Entre tanto no se solicite esta modificación, la tutela se regirá por lo dispuesto en las normas derogadas.
+QUINTO.- En un plazo no mayor a 180 días a partir de la publicación del presente decreto, se deberán de realizar las adecuaciones necesarias a las disposiciones administrativas correspondientes.
 
-**Transitorio CUARTO.**
+SEXTO.- Cuando una ley o código haga referencia a personas “incapaces” jurídicamente o con “incapacidad” legal, se entenderán que alude a las personas a que se refiere el artículo 12 de la Ley para la Familia de Coahuila de Zaragoza.
 
-El Congreso del Estado, tendrá un plazo de 150 días contados a partir de la publicación del presente decreto, para realizar las modificaciones a la legislación correspondiente, a fin de dar cumplimiento al mismo.
+SÉPTIMO.- El Centro de Evaluación Psicosocial del Poder Judicial, en asuntos de materia familiar, se constituirá en Consejo de Familia en los términos del acuerdo que al efecto emita el Poder Judicial del Estado.
 
-**Transitorio QUINTO.**
-
-En un plazo no mayor a 180 días a partir de la publicación del presente decreto, se deberán de realizar las adecuaciones necesarias a las disposiciones administrativas correspondientes.
-
-**Transitorio SEXTO.**
-
-Cuando una ley o código haga referencia a personas “incapaces” jurídicamente o con “incapacidad” legal, se entenderán que alude a las personas a que se refiere el artículo 12 de la Ley para la Familia de Coahuila de Zaragoza.
-
-**Transitorio SÉPTIMO.**
-
-El Centro de Evaluación Psicosocial del Poder Judicial, en asuntos de materia familiar, se constituirá en Consejo de Familia en los términos del acuerdo que al efecto emita el Poder Judicial del Estado.
-
-**Transitorio OCTAVO.**
-
-El Poder Judicial, contará con un plazo de 60 días a partir de la entrada en vigor del presente decreto para crear y operar el Registro Estatal de Deudores Alimentarios Morosos a su cargo hasta en tanto seguirá funcionando el Registro Estatal de Deudores Alimentarios Morosos a cargo del Registro Civil.
+OCTAVO.- El Poder Judicial, contará con un plazo de 60 días a partir de la entrada en vigor del presente decreto para crear y operar el Registro Estatal de Deudores Alimentarios Morosos a su cargo hasta en tanto seguirá funcionando el Registro Estatal de Deudores Alimentarios Morosos a cargo del Registro Civil.
 
 El Registro Civil deberá de transferir las inscripciones de los deudores alimentarios morosos al Poder Judicial, una vez que entre en funcionamiento el registro a cargo de este último.
 
-**Transitorio NOVENO.**
-
-Se derogan las disposiciones que se opongan al presente decreto.
+NOVENO.- Se derogan las disposiciones que se opongan al presente decreto.
 
 DADO en el Salón de Sesiones del Congreso del Estado, en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veinticuatro días del mes de noviembre del año dos mil quince.
 
@@ -4356,17 +4316,7 @@ GEORGINA CANO TORRALVA
 
 (RÚBRICA)
 
-DIPUTADO SECRETARIO
-
-JAVIER DÍAZ GONZÁLEZ
-
-(RÚBRICA)
-
-DIPUTADA SECRETARIA
-
-LARIZA MONTIEL LUIS
-
-(RÚBRICA)
+DIPUTADO SECRETARIO JAVIER DÍAZ GONZÁLEZ (RÚBRICA) | DIPUTADA SECRETARIA LARIZA MONTIEL LUIS (RÚBRICA)
 
 IMPRÍMASE, COMUNÍQUESE Y OBSÉRVESE
 
@@ -4384,282 +4334,198 @@ VÍCTOR MANUEL ZAMORA RODRÍGUEZ
 
 (RÚBRICA)
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+*N. DE E. A CONTINUACION SE TRANSCRIBEN LOS ARTICULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS A LA PRESENTE LEY.*
 
-P.O. 31 DE MAYO DE 2016.
+P.O. 44 / 31 DE MAYO DE 2016 / DECRETO 468
 
-*[N. DE E. TRANSITORIO DEL "DECRETO NO. 468.- SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY PARA LA FAMILIA DE COAHUILA DE ZARAGOZA; ASÍ MISMO, SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL DEL ESTADO DE COAHUILA DE ZARAGOZA".]*
+ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Transitorio ÚNICO.**
+DADO en el Salón de Sesiones del Congreso del Estado, en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veintiséis días del mes de mayo del año dos mil dieciséis.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+P.O. 47 / 10 DE JUNIO DE 2016 / DECRETO 477
 
-P.O. 10 DE JUNIO DE 2016.
+PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NO. 477. SE REFORMA EL ARTÍCULO PRIMERO TRANSITORIO DE LA LEY PARA LA FAMILIA DE COAHUILA DE ZARAGOZA".]*
+SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio PRIMERO.**
+DADO en el Salón de Sesiones del Congreso del Estado, en la Ciudad de Saltillo, Coahuila de Zaragoza, a los ocho días del mes de junio del año dos mil dieciséis.
 
-El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Gobierno del Estado.
+P.O. 53 / 01 DE JULIO DE 2016 / DECRETO 494
 
-**Transitorio SEGUNDO.**
+ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+DADO en el Salón de Sesiones del Congreso del Estado, en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veintiocho días del mes de junio del año dos mil dieciséis.
 
-P.O. 1 DE JULIO DE 2016.
+P.O. 53 / 01 DE JULIO DE 2016 / DECRETO 495
 
-*[N. DE E. TRANSITORIO DEL "DECRETO No. 494.- SE REFORMAN LOS ARTÍCULOS 613 Y 640 DE LA LEY PARA LA FAMILIA DE COAHUILA DE ZARAGOZA; ASÍ MISMO, SE REFORMAN LOS ARTÍCULOS 728, 735 Y 755 DEL CÓDIGO CIVIL PARA EL ESTADO DE COAHUILA DE ZARAGOZA".]*
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Transitorio ÚNICO.**
+SEGUNDO.- En los distritos judiciales en los cuales no haya iniciado su vigencia la Ley para la Familia de Coahuila de Zaragoza y el Código de Procedimientos Familiares para el Estado de Coahuila de Zaragoza, la vigencia de las disposiciones de la presente reforma relativas a estos ordenamientos, entrarán en vigor conforme a la gradualidad determinada por el Consejo de la Judicatura del Poder Judicial del Estado prevista en los artículos primero y segundo transitorios del decreto 477 publicado en el Periódico Oficial del Gobierno del Estado el día 10 de junio de 2016.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-P.O. 1 DE JULIO DE 2016.
-
-*[N. DE E. TRANSITORIOS DEL "DECRETO NO. 495.- SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY PARA LA FAMILIA DE COAHUILA DE ZARAGOZA; SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO DE PROCEDIMIENTOS FAMILIARES PARA EL ESTADO DE COAHUILA DE ZARAGOZA; ASÍ MISMO, SE REFORMA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 715 Y 727 DEL CÓDIGO CIVIL PARA EL ESTADO DE COAHUILA DE ZARAGOZA".]*
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Transitorio SEGUNDO.**
-
-En los distritos judiciales en los cuales no haya iniciado su vigencia la Ley para la Familia de Coahuila de Zaragoza y el Código de Procedimientos Familiares para el Estado de Coahuila de Zaragoza, la vigencia de las disposiciones de la presente reforma relativas a estos ordenamientos, entrarán en vigor conforme a la gradualidad determinada por el Consejo de la Judicatura del Poder Judicial del Estado prevista en los artículos primero y segundo transitorios del decreto 477 publicado en el Periódico Oficial del Gobierno del Estado el día 10 de junio de 2016.
-
-**Transitorio TERCERO.**
-
-Las reformas del Código Civil para el Estado de Coahuila de Zaragoza contenidas en el presente decreto entrarán en vigor al día siguiente de su publicación en los distritos judiciales o municipios en los que no haya iniciado su vigencia la Ley para la Familia de Coahuila de Zaragoza.
+TERCERO.- Las reformas del Código Civil para el Estado de Coahuila de Zaragoza contenidas en el presente decreto entrarán en vigor al día siguiente de su publicación en los distritos judiciales o municipios en los que no haya iniciado su vigencia la Ley para la Familia de Coahuila de Zaragoza.
 
 Una vez que entre en vigor la Ley para la Familia conforme al primero y segundo transitorios del decreto 477, quedarán derogados los artículos del Código Civil para el Estado de Coahuila de Zaragoza incluidos en el presente decreto.
 
-P.O. 13 DE DICIEMBRE DE 2016.
+DADO en el Salón de Sesiones del Congreso del Estado, en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veintiocho días del mes de junio del año dos mil dieciséis.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO NO. 619.- REFORMA LA FRACCIÓN III DEL ARTÍCULO 132 DE LA LEY PARA LA FAMILIA DE COAHUILA DE ZARAGOZA”.]*
+P.O. 100 / 13 DE DICIEMBRE DE 2016 / DECRETO 619
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+Gobierno del Estado.
 
-**Artículo SEGUNDO.**
+ARTÍCULO SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los siete días del mes de diciembre del año dos mil dieciséis.
 
-P.O. 23 DE JUNIO DE 2017.
+P.O. 50 / 23 DE JUNIO DE 2017 / DECRETO 876
 
-*[N. DE E. TRANSITORIO DEL "DECRETO 876.- SE REFORMAN LOS ARTÍCULOS 18, 20 Y 23, DE LA LEY PARA LA FAMILIA DE COAHUILA DE ZARAGOZA".]*
+ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Transitorio ÚNICO.**
+DADO en el Salón de Sesiones del Congreso del Estado, en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veintinueve días del mes de mayo del año dos mil diecisiete.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+P.O. 76 / 22 DE SEPTIEMBRE DE 2017 / DECRETO 932
 
-P.O. 22 DE SEPTIEMBRE DE 2017.
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Gobierno del
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 932.- SE REFORMAN EL PENÚLTIMO Y ÚLTIMO PÁRRAFO DEL ARTÍCULO 380, EL ARTÍCULO 388 Y LOS INCISOS A Y C DEL ARTÍCULO 439, TODOS DE LA LEY PARA LA FAMILIA DE COAHUILA DE ZARAGOZA; SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO DE PROCEDIMIENTOS FAMILIARES PARA EL ESTADO DE COAHUILA DE ZARAGOZA; SE DEROGAN, REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO PROCESAL CIVIL DEL ESTADO DE COAHUILA DE ZARAGOZA; SE MODIFICAN Y SE REFORMAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL DEL ESTADO DE COAHUILA DE ZARAGOZA”.]*
+Estado.
 
-**Artículo PRIMERO.**
+ARTÍCULO SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente decreto.
 
-El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Gobierno del Estado.
+DADO en el Salón de Sesiones del Congreso del Estado, en la Ciudad de Saltillo, Coahuila de Zaragoza, a los seis días del mes de septiembre del año dos mil diecisiete.
 
-**Artículo SEGUNDO.**
+P.O. 104 / 29 DE DICIEMBRE DE 2017 / DECRETO 1192
 
-Se derogan todas las disposiciones que se opongan al presente decreto.
+PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-P.O. 29 DE DICIEMBRE DE 2017.
+SEGUNDO.- Se derogan todas las disposiciones que se opongan a lo previsto en el presente Decreto.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 1192.- SE MODIFICAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DEL NOTARIADO DEL ESTADO DE COAHUILA; SE ADICIONA EL ARTÍCULO 241 BIS DE LA LEY PARA LA FAMILIA DE COAHUILA DE ZARAGOZA; Y SE MODIFICA EL ARTÍCULO 152 DEL CÓDIGO DE PROCEDIMIENTOS FAMILIARES DEL ESTADO DE COAHUILA DE ZARAGOZA”.]*
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veintisiete días del mes de diciembre del año dos mil diecisiete.
 
-**Transitorio PRIMERO.**
+P.O. 007 / 23 DE ENERO DE 2018 / DECRETO 1162
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Transitorio SEGUNDO.**
+SEGUNDO.- Publíquese el presente decreto en el Periódico Oficial del Gobierno del Estado.
 
-Se derogan todas las disposiciones que se opongan a lo previsto en el presente Decreto.
+DADO en el Salón de Sesiones del Congreso del Estado, en la Ciudad de Saltillo, Coahuila de Zaragoza, a los dieciocho días del mes de diciembre del año dos mil diecisiete.
 
-P.O. 23 DE ENERO DE 2018.
+P.O. 95 / 27 DE NOVIEMBRE DE 2018 / DECRETO 91
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 1162.- SE REFORMA EL PRIMER PÁRRAFO DE (SIC) ARTÍCULO 238 Y EL PRIMER PÁRRAFO DEL ARTÍCULO 251 DE LA LEY PARA LA FAMILIA DE COAHUILA DE ZARAGOZA”.]*
+PRIMERO. Esta ley entrará en vigor a los 60 días hábiles siguientes al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Transitorio PRIMERO.**
+SEGUNDO. Se abroga la Ley del Registro Civil para el Estado de Coahuila, publicada en el Periódico Oficial del Gobierno del Estado número 59, de fecha 25 de julio de 2003; y se derogan todas las disposiciones que se opongan al presente Decreto.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+TERCERO. La Persona titular del Ejecutivo dentro del plazo de 90 días hábiles siguientes a la entrada en vigor de esta ley, expedirá las adecuaciones que resulten necesarias al Reglamento Interior del Registro Civil, publicado en el Periódico Oficial del Gobierno del Estado número 59, de fecha 23 de julio de 2002, a efecto de que las disposiciones de éste se ajusten al presente Decreto.
 
-**Transitorio SEGUNDO.**
+CUARTO. Dentro del plazo de 30 días hábiles siguientes a la entrada en vigor de esta ley, deberán realizarse las adecuaciones a los formatos, medios electrónicos, e información publicada en el portal del Registro Civil para adecuarlas a los términos del presente Decreto.
 
-Publíquese el presente decreto en el Periódico Oficial del Gobierno del Estado.
+QUINTO. Todos los asuntos que se encuentren en trámite seguirán tramitándose de conformidad con las disposiciones vigentes al momento que fueron iniciados.
 
-P.O. 27 DE NOVIEMBRE DE 2018.
+SEXTO. Dentro del plazo de 60 días hábiles siguientes a la entrada en vigor de este Decreto, se deberán de realizar las adecuaciones necesarias a las leyes y reglamentos, demás disposiciones que resulten procedentes.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 91.- SE CREA LA LEY DEL REGISTRO CIVIL PARA EL ESTADO DE COAHUILA DE ZARAGOZA”.]*
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los trece días del mes de noviembre del año dos mil dieciocho.
 
-**Transitorio PRIMERO.**
+P.O. 29 / 9 DE ABRIL DE 2019 / DECRETO 223
 
-Esta ley entrará en vigor a los 60 días hábiles siguientes al de su publicación en el Periódico Oficial del Gobierno del Estado.
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Transitorio SEGUNDO.**
+SEGUNDO.- Una vez entrado en vigor el presente decreto, la Secretaría del Trabajo del Estado de Coahuila, emitirá una circular dirigida a todas las entidades públicas y empresas radicadas en la Entidad, en el cual conste el presente decreto y se comunique a los trabajadores, las obligaciones que se derivan del mismo.
 
-Se abroga la Ley del Registro Civil para el Estado de Coahuila, publicada en el Periódico Oficial del Gobierno del Estado número 59, de fecha 25 de julio de 2003; y se derogan todas las disposiciones que se opongan al presente Decreto.
+TERCERO.- El Juez de lo familiar que determine la pensión alimentaria, deberá incluir en su resolución la obligación establecida en esta reforma a la ley para la familia.
 
-**Transitorio TERCERO.**
+CUARTO.- Se derogan las disposiciones que se opongan al presente decreto.
 
-La Persona titular del Ejecutivo dentro del plazo de 90 días hábiles siguientes a la entrada en vigor de esta ley, expedirá las adecuaciones que resulten necesarias al Reglamento Interior del Registro Civil, publicado en el Periódico Oficial del Gobierno del Estado número 59, de fecha 23 de julio de 2002, a efecto de que las disposiciones de éste se ajusten al presente Decreto.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los doce días del mes de marzo del año dos mil diecinueve.
 
-**Transitorio CUARTO.**
+P.O. 84 / 18 DE OCTUBRE DE 2019 / DECRETO 355
 
-Dentro del plazo de 30 días hábiles siguientes a la entrada en vigor de esta ley, deberán realizarse las adecuaciones a los formatos, medios electrónicos, e información publicada en el portal del Registro Civil para adecuarlas a los términos del presente Decreto.
+PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Transitorio QUINTO.**
+SEGUNDO.- El Poder Judicial del Estado de Coahuila de Zaragoza, a través del Instituto de Especialización Judicial, llevará a cabo programas de capacitación para los integrantes del poder judicial que estarán involucrados con la aplicación de la Ley de Declaración Especial de Ausencia para Personas Desaparecidas del Estado de Coahuila de Zaragoza y conversatorios con los familiares de personas desaparecidas.
 
-Todos los asuntos que se encuentren en trámite seguirán tramitándose de conformidad con las disposiciones vigentes al momento que fueron iniciados.
+TERCERO.- Se derogan todas las disposiciones que se opongan al presente decreto.
 
-**Transitorio SEXTO.**
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los once días del mes de septiembre del año dos mil diecinueve.
 
-Dentro del plazo de 60 días hábiles siguientes a la entrada en vigor de este Decreto, se deberán de realizar las adecuaciones necesarias a las leyes y reglamentos, (sic) demás disposiciones que resulten procedentes.
+P.O. 003 / 10 DE ENERO DE 2020 / DECRETO 435
 
-P.O. 9 DE ABRIL DE 2019.
+ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 223.- SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 297 DE LA LEY PARA LA FAMILIA DE COAHUILA DE ZARAGOZA”.]*
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los once días del mes de diciembre del año dos mil diecinueve.
 
-**Transitorio PRIMERO.**
+P.O. 009 / 31 DE ENERO DE 2020 / DECRETO 464
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Coahuila de Zaragoza.
 
-**Transitorio SEGUNDO.**
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los dieciocho días del mes de diciembre del año dos mil diecinueve.
 
-Una vez entrado en vigor el presente decreto, la Secretaría del Trabajo del Estado de Coahuila, emitirá una circular dirigida a todas las entidades públicas y empresas radicadas en la Entidad, en el cual conste el presente decreto y se comunique a los trabajadores, las obligaciones que se derivan del mismo.
+P.O. 009 / 31 DE ENERO DE 2020 / DECRETO 496
 
-**Transitorio TERCERO.**
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El Juez de lo familiar que determine la pensión alimentaria, deberá incluir en su resolución la obligación establecida en esta reforma a la ley para la familia.
+SEGUNDO.- Se derogan las disposiciones que se opongan al presente decreto.
 
-**Transitorio CUARTO.**
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los diecinueve días del mes de diciembre del año dos mil diecinueve.
 
-Se derogan las disposiciones que se opongan al presente decreto.
+P.O. 051 / 26 DE JUNIO DE 2020 / DECRETO 609
 
-P.O. 18 DE OCTUBRE DE 2019.
+ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 355.- SE REFORMA EL ARTÍCULO 114, Y SE ADICIONA UN SEGUNDO PÁRRAFO DEL ARTÍCULO 113 DEL CÓDIGO CIVIL PARA EL ESTADO DE COAHUILA DE ZARAGOZA; SE REFORMAN LOS ARTÍCULOS 90 Y 336 DEL CÓDIGO PROCESAL CIVIL PARA EL ESTADO DE COAHUILA DE ZARAGOZA; SE REFORMAN LOS ARTÍCULOS 41, 128, 177, 187, LA FRACCIÓN II DEL ARTÍCULO 437; SE ADICIONA EL ARTÍCULO 247 BIS DE LA LEY PARA LA FAMILIA DE COAHUILA DE ZARAGOZA; SE REFORMA LA FRACCIÓN IX DEL ARTÍCULO 30 DEL CÓDIGO DE PROCEDIMIENTOS FAMILIARES PARA EL ESTADO DE COAHUILA DE ZARAGOZA; SE ADICIONA LA FRACCIÓN X DEL ARTÍCULO 30 Y LA FRACCIÓN XI DEL ARTÍCULO 31 DEL CÓDIGO DE PROCEDIMIENTOS FAMILIARES PARA EL ESTADO DE COAHUILA DE ZARAGOZA; SE REFORMAN EL PÁRRAFO PRIMERO DEL ARTÍCULO 25, EL PÁRRAFO PRIMERO DEL ARTÍCULO 84 Y EL ARTÍCULO 85 DE LA LEY DEL REGISTRO CIVIL PARA EL ESTADO DE COAHUILA DE ZARAGOZA”.]*
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veintisiete días del mes de mayo del año dos mil veinte.
 
-**Transitorio PRIMERO.**
+P.O. 055 / 10 DE JULIO DE 2020 / DECRETO 639
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+ÚNICO.- El presente decreto, entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Coahuila de Zaragoza.
 
-**Transitorio SEGUNDO.**
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veinticuatro días del mes de junio del año dos mil veinte.
 
-El Poder Judicial del Estado de Coahuila de Zaragoza, a través del Instituto de Especialización Judicial, llevará a cabo programas de capacitación para los integrantes del poder judicial que estarán involucrados con la aplicación de la Ley de Declaración Especial de Ausencia para Personas Desaparecidas del Estado de Coahuila de Zaragoza y conversatorios con los familiares de personas desaparecidas.
+P.O. 063 / 07 DE AGOSTO DE 2020 / DECRETO 654
 
-**Transitorio TERCERO.**
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial del Gobierno del Estado; y
 
-Se derogan todas las disposiciones que se opongan al presente decreto.
+SEGUNDO.- Se derogan todas las disposiciones legales que se opongan al presente decreto.
 
-P.O. 10 DE ENERO DE 2020.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los treinta días del mes de junio del año dos mil veinte.
 
-*[N. DE E. TRANSITORIO DEL "DECRETO 435.- SE REFORMA EL ARTÍCULO 231, LA FRACCIÓN III DEL ARTÍCULO 235, Y EL ÚLTIMO PÁRRAFO DE LA FRACCIÓN III DEL ARTÍCULO 244 DE LA LEY PARA LA FAMILIA DE COAHUILA DE ZARAGOZA".]*
+P.O. 065 / 14 DE AGOSTO DE 2020 / DECRETO 655
 
-**Transitorio ÚNICO.**
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-P.O. 31 DE ENERO DE 2020.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los treinta días del mes de junio del año dos mil veinte.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 464.- SE ADICIONA UN CUARTO PÁRRAFO AL ARTÍCULO 648 DE LA LEY PARA LA FAMILIA DE COAHUILA DE ZARAGOZA”.]*
+P.O. 65 / 14 DE AGOSTO DE 2020 / DECRETO 661
 
-**Artículo ÚNICO.**
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Coahuila de Zaragoza.
+SEGUNDO.- Los planes de desarrollo estatal y municipales, a partir de la entrada en vigor del presente decreto deberán incluir la perspectiva de familia.
 
-P.O. 31 DE ENERO DE 2020.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los treinta días del mes de junio del año dos mil veinte.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO 496.- SE MODIFICA EL PRIMER PÁRRAFO Y SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 276 DE LA LEY PARA LA FAMILIA DE COAHUILA DE ZARAGOZA".]*
+P.O. 84 / 20 DE OCTUBRE DE 2020 / DECRETO 732
 
-**Transitorio PRIMERO.**
+ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veintitrés días del mes de septiembre del año dos mil veinte.
 
-**Transitorio SEGUNDO.**
+P.O. 95 / 27 DE NOVIEMBRE DE 2020 / DECRETO 784
 
-Se derogan las disposiciones que se opongan al presente decreto.
+PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-P.O. 26 DE JUNIO DE 2020.
+SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-*[N. DE E. TRANSITORIO DEL "DECRETO 609.- SE REFORMA EL ARTÍCULO 1, EL PÁRRAFO PRIMERO DEL ARTÍCULO 139, EL PÁRRAFO TERCERO DEL ARTÍCULO 311; Y SE ADICIONA UN PÁRRAFO QUINTO AL ARTÍCULO 139, LA FRACCIÓN XI AL PÁRRAFO PRIMERO DEL ARTÍCULO 143, Y UN CAPÍTULO DÉCIMO TERCERO, DENOMINADO "DE LAS OBLIGACIONES DE CRIANZA", AL TÍTULO NOVENO, CON EL ARTÍCULO 598 BIS, DE LA LEY PARA LA FAMILIA DE COAHUILA DE ZARAGOZA".]*
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veintiocho días del mes de octubre del año dos mil veinte.
 
-**Transitorio ÚNICO.**
+P.O. 09 / 30 DE ENERO DE 2024 / DECRETO 694
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTÍCULO SEGUNDO.- Se reforma el artículo 413, así como el cuarto párrafo del artículo 648 y se adiciona un segundo párrafo al artículo 598 BIS, recorriendo el ulterior, todos de la Ley para la Familia del Estado de Coahuila de Zaragoza, para quedar como sigue:
 
-P.O. 10 DE JULIO DE 2020.
+…………………………
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 639.- SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 279 DE LA LEY PARA LA FAMILIA DE COAHUILA DE ZARAGOZA”.]*
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Transitorio ÚNICO.**
+SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente decreto.
 
-El presente decreto, entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Coahuila de Zaragoza.
-
-P.O. 7 DE AGOSTO DE 2020.
-
-*[N. DE E. TRANSITORIOS DEL "DECRETO 654.- SE ADICIONA UN ÚLTIMO PÁRRAFO AL ARTÍCULO 244 DE LA LEY PARA LA FAMILIA DE COAHUILA DE ZARAGOZA".]*
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial del Gobierno del Estado; y
-
-**Transitorio SEGUNDO.**
-
-Se derogan todas las disposiciones legales que se opongan al presente decreto.
-
-P.O. 14 DE AGOSTO DE 2020.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO 655.- SE REFORMA EL PRIMER PÁRRAFO DEL ARTÍCULO 238 DE LA LEY PARA LA FAMILIA DE COAHUILA DE ZARAGOZA”.]*
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Transitorio SEGUNDO.**
-
-Se derogan todas las disposiciones que se opongan al presente Decreto.
-
-P.O. 14 DE AGOSTO DE 2020.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO 661.- SE REFORMA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 3, Y SE ADICIONA LA FRACCIÓN XIV AL ARTÍCULO 2, DE LA LEY DE PLANEACIÓN PARA EL DESARROLLO DEL ESTADO DE COAHUILA DE ZARAGOZA; SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 644, DE LA LEY PARA LA FAMILIA DE COAHUILA DE ZARAGOZA”.]*
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Transitorio SEGUNDO.**
-
-Los planes de desarrollo estatal y municipales, a partir de la entrada en vigor del presente decreto deberán incluir la perspectiva de familia.
-
-P.O. 20 DE OCTUBRE DE 2020.
-
-*[N. DE E. TRANSITORIO DEL "DECRETO 732.- SE AGREGA UNA PORCIÓN NORMATIVA AL ARTÍCULO 375 Y SE MODIFICA LA FRACCIÓN III DEL ARTÍCULO 376 DE LA LEY PARA LA FAMILIA DE COAHUILA DE ZARAGOZA".]*
-
-**Transitorio ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-P.O. 27 DE NOVIEMBRE DE 2020.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO 784.- SE REFORMA LA FRACCIÓN XVI Y XVIII DEL ARTÍCULO 3 Y SE REFORMAN LOS ARTÍCULOS 15 FRACCIÓN III Y 17 FRACCIÓN VI DE LA LEY PARA PROMOVER LA IGUALDAD Y PREVENIR LA DISCRIMINACIÓN EN EL ESTADO DE COAHUILA DE ZARAGOZA; SE REFORMAN LOS ARTÍCULOS 93 PÁRRAFO SEGUNDO APARTADO B FRACCIÓN V Y 94 APARTADO B FRACCIÓN VII DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA; SE REFORMAN LOS ARTÍCULO (SIC) 20 PÁRRAFO SEGUNDO Y 169 FRACCIÓN III NUMERAL 7 DE LA LEY DE ACCESO A LA INFORMACIÓN PÚBLICA PARA EL ESTADO DE COAHUILA DE ZARAGOZA; SE REFORMAN LOS ARTÍCULOS 9 FRACCIÓN V Y 48 FRACCIÓN VI DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA PARA EL ESTADO DE COAHUILA DE ZARAGOZA; SE REFORMAN LOS ARTÍCULOS 5 FRACCIÓN VIII, 18 FRACCIÓN IV Y 35 FRACCIÓN X DE LA LEY DE ASENTAMIENTOS HUMANOS, ORDENAMIENTO TERRITORIAL Y DESARROLLO URBANO DEL ESTADO DE COAHUILA DE ZARAGOZA; SE REFORMA EL ARTÍCULO 6 FRACCIÓN IV DE LA LEY DE ASISTENCIA SOCIAL Y PROTECCIÓN DE DERECHOS DEL ESTADO DE COAHUILA DE ZARAGOZA; SE REFORMA EL ARTÍCULO 15 BIS PÁRRAFO PRIMERO FRACCIÓN VI DE LA LEY DE PLANEACIÓN PARA EL DESARROLLO DEL ESTADO DE COAHUILA DE ZARAGOZA; SE REFORMAN LOS ARTÍCULOS 144 PÁRRAFO TERCERO Y 147 FRACCIÓN V DE LA LEY DE PROTECCIÓN DE DATOS PERSONALES EN POSESIÓN DE SUJETOS OBLIGADOS DEL ESTADO DE COAHUILA DE ZARAGOZA; SE REFORMAN LOS ARTÍCULOS 7 PÁRRAFO SEXTO, 12 PÁRRAFO TERCERO, 82 PÁRRAFO PRIMERO, 85 PÁRRAFO SEGUNDO Y 145 PÁRRAFO TERCERO FRACCIÓN IV DE LA LEY DE VÍCTIMAS PARA EL ESTADO DE COAHUILA DE ZARAGOZA; SE REFORMA EL ARTÍCULO 82 BIS PÁRRAFO TERCERO FRACCIÓN IV DE LA LEY DEL EQUILIBRIO ECOLÓGICO Y LA PROTECCIÓN AL AMBIENTE DEL ESTADO DE COAHUILA DE ZARAGOZA; SE REFORMAN LOS ARTÍCULOS 41 PÁRRAFO PRIMERO, 45 PÁRRAFO SEGUNDO, 53 FRACCIÓN XIII Y 258 PÁRRAFO CUARTO DE LA LEY DEL SISTEMA INTEGRAL DE JUSTICIA PARA ADOLESCENTES DEL ESTADO DE COAHUILA DE ZARAGOZA; SE REFORMA EL ARTÍCULO 19 PÁRRAFO SEGUNDO DE LA LEY PARA LA FAMILIA DE COAHUILA DE ZARAGOZA; SE REFORMA EL ARTÍCULO 5 PÁRRAFO PRIMERO FRACCIÓN IV DE LA LEY PARA PREVENIR Y SANCIONAR LA TORTURA EN EL ESTADO DE COAHUILA DE ZARAGOZA; SE REFORMA EL ARTICULO 68 PÁRRAFO SEGUNDO DE LA LEY ESTATAL DE EDUCACIÓN; SE REFORMA EL ARTÍCULO 53 DE LA LEY ESTATAL DE SALUD”.]*
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Transitorio SEGUNDO.**
-
-Se derogan todas las disposiciones que se opongan al presente Decreto.
-
-P.O. 30 DE ENERO DE 2024.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO 694.- SE REFORMA LA FRACCIÓN XVIII DEL ARTÍCULO 4 Y LA FRACCIÓN II DEL ARTÍCULO 27 DE LA LEY DEL SISTEMA ESTATAL PARA LA GARANTÍA DE LOS DERECHOS HUMANOS DE NIÑOS Y NIÑAS DEL ESTADO DE COAHUILA DE ZARAGOZA; SE REFORMA EL ARTÍCULO, 413, ASÍ COMO EL CUARTO PÁRRAFO DEL ARTÍCULO 648 Y SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 598 BIS, RECORRIENDO EL ULTERIOR, TODOS DE LA LEY PARA LA FAMILIA DEL ESTADO DE COAHUILA DE ZARAGOZA”.]*
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Transitorio SEGUNDO.**
-
-Se derogan todas las disposiciones que se opongan al presente decreto.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veintidós días del mes de diciembre del año dos mil veintitrés.

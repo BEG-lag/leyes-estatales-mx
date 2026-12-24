@@ -7,18 +7,19 @@ jurisdiction: Estado de México
 published: '2024-05-21'
 last_reform: '2026-11-24'
 articles: 110
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=173140&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/ley/doc/leyvig222.doc
+publisher: Legislatura del Estado de México
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
+transitory_source: 'Suprema Corte de Justicia de la Nación: el congreso publica menos transitorios'
 ---
 
 # Ley de Movilidad y Seguridad Vial del Estado de México y Sus Municipios
 
-### Título PRIMERO · DE LAS DISPOSICIONES GENERALES
+### TÍTULO PRIMERO · DE LAS DISPOSICIONES GENERALES
 
-#### Capítulo I · NATURALEZA Y OBJETO
+#### CAPÍTULO I · NATURALEZA Y OBJETO
 
 ###### Artículo 1.
 
@@ -132,7 +133,7 @@ XLIV. Especificaciones técnicas: Parámetros a los que se encuentra sujeto el d
 
 XLV. Estacionamiento: Espacio o lugar utilizado para ocupar, dejar o guardar un vehículo por un tiempo determinado, ya sea en la vía pública, propiedad privada o pública;
 
-XLVI. Estudio de impacto de Movilidad: Mecanismo de evaluación que realizan las autoridades en coordinación con los tres ámbitos de gobierno en el (sic) esfera de sus funciones, con el fin de analizar las vías públicas, su funcionamiento y las dinámicas de movilidad que se dan en ellas, determinando el impacto potencial de algún proyecto, infraestructura, obra pública o privada de edificación o urbanización, determinando las necesidades de cualquier mejora a la seguridad vial y accesibilidad universal del sistema de movilidad que permitan solucionar, evitar o reducir los efectos negativos de los desplazamientos de las personas y sus bienes, favoreciendo la calidad de vida de la ciudadanía y el cuidado al medio ambiente;
+XLVI. Estudio de impacto de Movilidad: Mecanismo de evaluación que realizan las autoridades en coordinación con los tres ámbitos de gobierno en el esfera de sus funciones, con el fin de analizar las vías públicas, su funcionamiento y las dinámicas de movilidad que se dan en ellas, determinando el impacto potencial de algún proyecto, infraestructura, obra pública o privada de edificación o urbanización, determinando las necesidades de cualquier mejora a la seguridad vial y accesibilidad universal del sistema de movilidad que permitan solucionar, evitar o reducir los efectos negativos de los desplazamientos de las personas y sus bienes, favoreciendo la calidad de vida de la ciudadanía y el cuidado al medio ambiente;
 
 XLVII. Examen de valoración integral: Conjunto de valoraciones físicas, médicas y evaluación de conocimientos en materia de reglamentos de tránsito, que las autoridades de los tres órdenes de gobierno en el ámbito de sus funciones practican a las personas aspirantes para obtener o renovar una licencia de conducir;
 
@@ -306,7 +307,7 @@ CXXXI. Zona prohibida: Los espacios donde se encuentren señalamientos restricti
 
 CXXXII. Zonas peatonales: Son las que sirven exclusivamente para el tránsito, disfrute, permanencia o resguardo de personas peatonas, debiendo quedar cerradas al acceso de vehículos motorizados o que por su velocidad pueda ocasionar riesgo a las personas peatonas. En algunos casos, los vehículos no motorizados tampoco serán permitidos.
 
-#### Capítulo II · DE LA MOVILIDAD
+#### CAPÍTULO II · DE LA MOVILIDAD
 
 ###### Artículo 3.
 
@@ -354,7 +355,7 @@ X. Igualdad: Eliminación de todas formas de discriminación con motivo de la mo
 
 XI. Jerarquía de movilidad: El Estado deberá favorecer en todo momento a la persona, los grupos vulnerables y sus necesidades, garantizando la prioridad en el uso y disposición de las vías, de acuerdo al siguiente orden:
 
-a). Personas peatonas, en especial a personas en condición de grupo (sic) vulnerables;
+a). Personas peatonas, en especial a personas en condición de grupo vulnerables;
 
 b). Ciclistas y personas usuarias de vehículos no motorizados;
 
@@ -372,7 +373,7 @@ XIII. Sostenibilidad. Satisfacer las necesidades de movilidad procurando los men
 
 XIV. Uso prioritario de la vía o del servicio. Concientizar a personas usuarias de la vía y transporte público sobre la necesidad que tienen las personas con discapacidad, las personas con movilidad reducida y quien los acompaña, de usar en determinadas circunstancias, las vías de manera preferencial con el fin de garantizar su seguridad.
 
-#### Capítulo III · DE LOS INSTRUMENTOS DE MOVILIDAD Y SEGURIDAD VIAL
+#### CAPÍTULO III · DE LOS INSTRUMENTOS DE MOVILIDAD Y SEGURIDAD VIAL
 
 ###### Artículo 6.
 
@@ -508,7 +509,7 @@ VII. Presentar solicitud por escrito conforme al reglamento de esta Ley, y
 
 VIII. Acreditar haber cumplido con el programa de verificación vehicular que emita la Secretaría de Medio Ambiente y Desarrollo Sostenible de acuerdo con el calendario oficial de verificación vigente en el Estado, en caso de ser de estancia permanente y contar con registro en las áreas metropolitanas, zonas metropolitanas o municipios obligados, así como ser de uso oficial de los entes públicos en el Estado, conforme al calendario oficial de verificación vigente en el Estado.
 
-#### Capítulo IV · DE LOS DERECHOS DE LAS VÍCTIMAS
+#### CAPÍTULO IV · DE LOS DERECHOS DE LAS VÍCTIMAS
 
 ###### Artículo 12.
 
@@ -570,9 +571,9 @@ Las autoridades competentes, proporcionarán ayuda, asistencia o reparación int
 
 La reparación integral para las víctimas de siniestros de tránsito, comprende las medidas de restitución, rehabilitación, compensación, satisfacción y garantías de no repetición, en sus dimensiones individual, colectiva, material, moral y simbólica, dichas medidas serán implementadas a favor de la víctima teniendo en cuenta la gravedad y magnitud del hecho victimizante cometido o la gravedad y magnitud de la violación de sus derechos, así como las circunstancias y características del hecho.
 
-### Título SEGUNDO · DE LAS AUTORIDADES EN MATERIA DE MOVILIDAD
+### TÍTULO SEGUNDO · DE LAS AUTORIDADES EN MATERIA DE MOVILIDAD
 
-#### Capítulo I · DE LAS DISPOSICIONES GENERALES
+#### CAPÍTULO I · DE LAS DISPOSICIONES GENERALES
 
 ###### Artículo 16.
 
@@ -722,7 +723,7 @@ XXVII. A través de sus áreas administrativas competentes, expedir el Certifica
 
 XXVIII. Expedir a las personas mayores de 18 años, las licencias de conducir de tipo Automovilista y para Chofer del servicio de transporte público, quienes cumplan con los requisitos establecidos en la normatividad aplicable;
 
-XXIX. Para la obtención de las Licencias de conducir, para cualquiera de sus tipos o modalidades de servicio que expida la Secretaría, además, de cumplir con los requisitos establecidos en la normatividad aplicable, deberá aprobar el examen de conocimientos del Reglamento de Tránsito del Estado de México y el examen práctico de conducción bajo los estándares establecido (sic) en las disposiciones aplicables;
+XXIX. Para la obtención de las Licencias de conducir, para cualquiera de sus tipos o modalidades de servicio que expida la Secretaría, además, de cumplir con los requisitos establecidos en la normatividad aplicable, deberá aprobar el examen de conocimientos del Reglamento de Tránsito del Estado de México y el examen práctico de conducción bajo los estándares establecido en las disposiciones aplicables;
 
 XXX. Coordinar la supervisión externa del cumplimiento de las operaciones de los concesionarios a favor de particulares o de empresas, para proporcionar servicios de transporte público;
 
@@ -878,19 +879,13 @@ IV. Determinar el uso restringido de la infraestructura vial en el ámbito de su
 
 V. Proporcionar la información necesaria para integrar las bases de datos del Registro Estatal que corresponda dentro del ámbito de sus atribuciones;
 
-*REFORMADA, G.G. 24 DE NOVIEMBRE DE 2026*
-
 VI. Promover e impulsar en coordinación con la Secretaría y las demás autoridades competentes el uso del transporte escolar, así como el transporte empresarial;
-
-*REFORMADA [N. DE E. ADICIONADA], G.G. 24 DE NOVIEMBRE DE 2026*
 
 VII. Coadyuvar con la Secretaría para implementar sistemas de reciclaje, preferentemente en estaciones del transporte público masivo, y
 
-*ADICIONADA [N. DE E. REUBICADA], G.G. 24 DE NOVIEMBRE DE 2026*
-
 VIII. Las demás previstas para el cumplimiento de la presente Ley.
 
-#### Capítulo II · DE LAS ATRIBUCIONES Y COMPETENCIA DE LOS MUNICIPIOS
+#### CAPÍTULO II · DE LAS ATRIBUCIONES Y COMPETENCIA DE LOS MUNICIPIOS
 
 ###### Artículo 28.
 
@@ -964,7 +959,7 @@ Tratándose de concesiones únicas que afecten su territorio, los municipios pod
 
 Los municipios ejercerán sus atribuciones técnicas y administrativas en materia de movilidad, seguridad vial, tránsito y regulación de estacionamientos, y participarán en la formulación y aplicación de los programas de transporte de pasajeros, en términos de la legislación aplicable.
 
-#### Capítulo III · DE LA COORDINACIÓN INTERINSTITUCIONAL
+#### CAPÍTULO III · DE LA COORDINACIÓN INTERINSTITUCIONAL
 
 ###### Artículo 29.
 
@@ -994,9 +989,9 @@ En la programación de proyectos de Sistemas de Movilidad Metropolitanos, cuando
 
 De los ingresos totales que el Gobierno del Estado y los municipios obtengan de multas por infracciones de tránsito señaladas en la presente Ley y demás normatividad aplicable, las autoridades competentes deberán generar los procesos e instrumentos necesarios para asegurar que al menos el cuarenta y cinco por ciento de lo recaudado, se destine para generar infraestructura y equipamiento para la movilidad activa y el transporte público masivo.
 
-### Título TERCERO · DEL SISTEMA ESTATAL DE MOVILIDAD, SEGURIDAD VIAL Y TRANSPORTE
+### TÍTULO TERCERO · DEL SISTEMA ESTATAL DE MOVILIDAD, SEGURIDAD VIAL Y TRANSPORTE
 
-#### Capítulo I · DE LA INTEGRACIÓN
+#### CAPÍTULO I · DE LA INTEGRACIÓN
 
 ###### Artículo 32.
 
@@ -1100,7 +1095,7 @@ III. A petición de la presidencia del Sistema Estatal se convocará a través d
 
 IV. La presidencia del Sistema Estatal podrá convocar de forma extraordinaria cuando la naturaleza de algún asunto de su competencia lo exija o a petición fundada de alguna persona integrante del Sistema.
 
-#### Capítulo II · DE LOS ELEMENTOS
+#### CAPÍTULO II · DE LOS ELEMENTOS
 
 ###### Artículo 36.
 
@@ -1208,7 +1203,7 @@ Son aquellos servicios, bienes muebles e inmuebles que forman parte del Sistema 
 
 La Secretaría estará encargada de programar, formular, dirigir, coordinar, ejecutar, evaluar y controlar las políticas y programas necesarios para la implementación o regulación de los servicios complementarios, incluyendo los de transporte masivo y teleférico.
 
-#### Capítulo III · DEL DISEÑO VIAL
+#### CAPÍTULO III · DEL DISEÑO VIAL
 
 ###### Artículo 43.
 
@@ -1398,7 +1393,9 @@ Con la finalidad de promover en las personas la actividad física, la Secretarí
 
 Con la finalidad de dar cumplimiento a lo establecido en el presente ordenamiento, la Secretaría de Educación, Ciencia, Tecnología e Innovación, la Secretaría de Cultura y Turismo, el Sistema para el Desarrollo Integral de la Familia del Estado de México, el Instituto Mexiquense de la Juventud, el Instituto Mexiquense para la Discapacidad, se podrán coordinar con la Secretaría y la Secretaría de Desarrollo Urbano e Infraestructura, para la implementación de los programas de vías recreativas.
 
-#### Capítulo IV · DE LAS PERSONAS USUARIAS DEL TRANSPORTE PÚBLICO, CONDUCTORAS Y OPERADORAS DE LA MOVILIDAD MOTORIZADA
+#### CAPÍTULO IV · DE LAS PERSONAS USUARIAS DEL TRANSPORTE PÚBLICO, CONDUCTORAS
+
+Y OPERADORAS DE LA MOVILIDAD MOTORIZADA
 
 ###### Artículo 56.
 
@@ -1522,7 +1519,7 @@ Cuando se trate de personas hablantes de lenguas indígenas o de lenguaje de se�
 
 En dichas unidades se establecerán módulos de atención ciudadana para combatir los actos irregulares de las personas servidoras públicas y los sistemas de comunicación y enlace con la ciudadanía a través de los cuales se captarán y canalizarán las quejas, denuncias, recomendaciones y programas; para coordinar y unificar esfuerzos con las áreas internas de la Secretaría, así como con la Secretaría de Seguridad y los órganos de control gubernamental.
 
-#### Capítulo V · DE LAS PERSONAS USUARIAS DE VEHÍCULOS NO MOTORIZADOS
+#### CAPÍTULO V · DE LAS PERSONAS USUARIAS DE VEHÍCULOS NO MOTORIZADOS
 
 ###### Artículo 62.
 
@@ -1578,7 +1575,7 @@ El Fideicomiso de Movilidad para modos no motorizados de transporte del Estado d
 
 Infraestructura vial ciclo inclusiva
 
-Las calles deben ser incluyentes y seguras para las personas con movilidad no motorizada, por lo que la Secretaría, la Secretaría (sic) Desarrollo Urbano e Infraestructura y los Ayuntamientos, deberán cumplir en sus proyectos de diseño, rediseño, operación y mantenimiento con los siguientes criterios:
+Las calles deben ser incluyentes y seguras para las personas con movilidad no motorizada, por lo que la Secretaría, la Secretaría Desarrollo Urbano e Infraestructura y los Ayuntamientos, deberán cumplir en sus proyectos de diseño, rediseño, operación y mantenimiento con los siguientes criterios:
 
 a). Seguridad;
 
@@ -1592,7 +1589,7 @@ e). Atractivo, y
 
 f). Adaptabilidad.
 
-#### Capítulo VI · DE LA MOVILIDAD CON PERSPECTIVA DE GÉNERO
+#### CAPÍTULO VI · DE LA MOVILIDAD CON PERSPECTIVA DE GÉNERO
 
 ###### Artículo 67.
 
@@ -1608,9 +1605,11 @@ III. Considerar en la planeación de la movilidad y la seguridad vial los criter
 
 IV. Las demás que establezcan las autoridades competentes.
 
-### Título CUARTO · DEL PROGRAMA ESTATAL DE MOVILIDAD, SEGURIDAD VIAL Y TRANSPORTE
+### TÍTULO CUARTO · DEL PROGRAMA ESTATAL DE MOVILIDAD,
 
-#### Capítulo I · DE LAS DISPOSICIONES GENERALES
+SEGURIDAD VIAL Y TRANSPORTE
+
+#### CAPÍTULO I · DE LAS DISPOSICIONES GENERALES
 
 ###### Artículo 68.
 
@@ -1736,7 +1735,7 @@ III. Resultados de la aplicación de sanciones conforme a lo establecido en esta
 
 IV. La información adicional que se establezca en los lineamientos de operación del Sistema Estatal o aquella que considere pertinente para demostrar el avance o cumplimiento de las metas y objetivos establecidos en el Programa Estatal y en instrumentos que deriven del mismo.
 
-#### Capítulo II · DE LAS CONCESIONES
+#### CAPÍTULO II · DE LAS CONCESIONES
 
 ###### Artículo 74.
 
@@ -1744,13 +1743,13 @@ Disposiciones para el otorgamiento de concesiones y proyectos de asociación con
 
 Las autoridades en materia de movilidad bajo el principio de simplificación administrativa, en el ámbito de su competencia, podrán otorgar concesiones e implementar proyectos de asociación con particulares constituidos en sociedades anónimas de capital variable, para el cumplimiento de las atribuciones que les corresponden en materia de movilidad, de conformidad con lo siguiente:
 
-I. Las autoridades en materia de movilidad, podrá (sic) otorgar concesiones o implementar proyectos de asociación con particulares para el cumplimiento de las atribuciones previstas en esta Ley;
+I. Las autoridades en materia de movilidad, podrá otorgar concesiones o implementar proyectos de asociación con particulares para el cumplimiento de las atribuciones previstas en esta Ley;
 
 II. Los instrumentos mediante los cuales se formalice el otorgamiento de la concesión o la implementación del proyecto de asociación con particulares, deberán ser suscritos por el titular de la autoridad en materia de movilidad de que se trate;
 
 III. Las concesiones y proyectos de asociación con particulares sólo podrán otorgarse a sociedades mercantiles de nacionalidad mexicana constituidas como sociedades anónimas de capital variable, y
 
-IV. Dichas sociedades anónimas, por ningún motivo podrá (sic) operar bajo el esquema de informalidad de operadores del servicio, por lo que deberán garantizar una operación de ruta empresa, brindando prestaciones laborales a operadores. Las rutas que son complementarias de las concesiones son propiedad del Estado, las cuales mediante la autorización correspondiente son explotadas por el concesionario, por ello, pueden ser modificadas, suprimidas, revocadas o rescatadas por la autoridad estatal en cualquier momento y por las condiciones que estime pertinentes.
+IV. Dichas sociedades anónimas, por ningún motivo podrá operar bajo el esquema de informalidad de operadores del servicio, por lo que deberán garantizar una operación de ruta empresa, brindando prestaciones laborales a operadores. Las rutas que son complementarias de las concesiones son propiedad del Estado, las cuales mediante la autorización correspondiente son explotadas por el concesionario, por ello, pueden ser modificadas, suprimidas, revocadas o rescatadas por la autoridad estatal en cualquier momento y por las condiciones que estime pertinentes.
 
 No se podrá otorgar o renovar concesión alguna si el concesionario no acredita la capacitación de las y los operadores en temas relacionados con la prevención de las violencias contra las niñas, niños, adolescentes y mujeres, personas con discapacidad y de movilidad reducida, así como en materia de desaparición de personas que para tal efecto se determinen.
 
@@ -1792,7 +1791,7 @@ V. Las pólizas de seguro no serán cancelables e incluirán la leyenda “NO CA
 
 VI. Las demás que establezca la autoridad competente.
 
-#### Capítulo III · DEL OTORGAMIENTO DE CONCESIONES
+#### CAPÍTULO III · DEL OTORGAMIENTO DE CONCESIONES
 
 ###### Artículo 78.
 
@@ -1862,7 +1861,7 @@ El servicio masivo son las rutas con mayor demanda, que requieren infraestructur
 
 Las características específicas del servicio masivo y colectivo serán establecidas en el reglamento y la norma técnica correspondientes; estará sujeto a itinerario, horario, frecuencia y paradas preestablecidos; su precio se determinará en la tarifa autorizada, su pago correlativo se hará mediante los diversos medios de prepago, sea electrónico, con alcancía o sin dinero en efectivo, en las áreas metropolitanas del Estado de México y preferentemente en el resto de los municipios.
 
-#### Capítulo IV · DE LOS ELEMENTOS DEL SERVICIO DE TRANSPORTE
+#### CAPÍTULO IV · DE LOS ELEMENTOS DEL SERVICIO DE TRANSPORTE
 
 ###### Artículo 86.
 
@@ -1946,7 +1945,9 @@ Las unidades destinadas a la prestación del Servicio Público de Transporte, se
 
 La Secretaría deberá supervisar la adecuada utilización de recursos en la prestación de servicios, mediante la potencialización al máximo de sus servicios, en la forma y disposiciones jurídicas aplicables. En estos, se deberá de incluir la posibilidad para que la Secretaría haga efectivo el cumplimiento de lo establecido en este artículo, mediante la imposición de las sanciones que corresponda.
 
-#### Capítulo V · DE LOS PRESTADORES DE SERVICIOS ELECTRÓNICOS DE TRANSPORTE PRIVADO DE PERSONAS
+#### CAPÍTULO V · DE LOS PRESTADORES DE SERVICIOS ELECTRÓNICOS
+
+DE TRANSPORTE PRIVADO DE PERSONAS
 
 ###### Artículo 89.
 
@@ -2032,7 +2033,7 @@ B. Identificación oficial vigente del representante o apoderado legal;
 
 C. Del Padrón de Unidades Vehiculares y Proveedores Privados de Transporte;
 
-1\. El archivo debe estar en formato de texto, denotado por la extensión.txt;
+1\. El archivo debe estar en formato de texto, denotado por la extensión .txt;
 
 2\. En el contenido del archivo no deben existir líneas vacías o caracteres especiales (#, \$, ",%, &), y
 
@@ -2142,9 +2143,9 @@ b). Que la autoridad conozca sobre alguna simulación de actos jurídicos en per
 
 El prestador de servicios electrónicos al que se le cancele la licencia por alguna de las circunstancias referidas, podrá solicitar un nuevo Registro de Operación Estatal, una vez que sean subsanadas las causales que originaron la cancelación de la licencia anterior, solicitando una nueva conforme al procedimiento señalado.
 
-### Título QUINTO · DE LAS DISPOSICIONES COMPLEMENTARIAS
+### TÍTULO QUINTO · DE LAS DISPOSICIONES COMPLEMENTARIAS
 
-#### Capítulo I · DE LOS ORGANISMOS DE PARTICIPACIÓN SOCIAL Y CONSULTA
+#### CAPÍTULO I · DE LOS ORGANISMOS DE PARTICIPACIÓN SOCIAL Y CONSULTA
 
 ###### Artículo 99.
 
@@ -2162,7 +2163,7 @@ Se considera como organismos de participación social y de consulta:
 
 I. El Observatorio Ciudadano de Movilidad, Seguridad Vial y Transporte.
 
-##### Sección ÚNICA · DEL OBSERVATORIO
+##### SECCIÓN ÚNICA · DEL OBSERVATORIO
 
 ###### Artículo 101.
 
@@ -2218,7 +2219,7 @@ VI. Rendir informes respecto de los trabajos realizados por el Observatorio, y
 
 VII. Proponer los programas de seguridad en el servicio público de transporte.
 
-#### Capítulo II · DEL FIDEICOMISO PARA LA INFRAESTRUCTURA DEL BIENESTAR
+#### CAPÍTULO II · DEL FIDEICOMISO PARA LA INFRAESTRUCTURA DEL BIENESTAR
 
 ###### Artículo 104.
 
@@ -2242,7 +2243,9 @@ Distribución de recursos.
 
 De acuerdo con las políticas públicas y proyectos estratégicos en materia de movilidad, el monto total de participaciones que integren el Fidecomiso para la Infraestructura del Bienestar (FIB), se deberá distribuir los recursos que integren dicho vehículo financiero de tal manera que los avances e implementación sean establecidos con orientación a resultados y respetando los principios de eficacia y transparencia.
 
-#### Capítulo III · DE LAS QUEJAS, MEDIDAS DE SEGURIDAD, INFRACCIONES Y SANCIONES
+#### CAPÍTULO III · DE LAS QUEJAS, MEDIDAS DE SEGURIDAD,
+
+INFRACCIONES Y SANCIONES
 
 ###### Artículo 106.
 

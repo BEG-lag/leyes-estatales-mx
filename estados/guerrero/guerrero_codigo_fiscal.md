@@ -7,18 +7,18 @@ jurisdiction: Guerrero
 published: '2022-12-27'
 last_reform: '2025-12-23'
 articles: 237
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=162710&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-10-15'
+source: https://congresogro.gob.mx/legislacion/codigos/ARCHI/codigo-fiscal-del-estado-de-guerrero-numero-420.pdf
+publisher: H. Congreso del Estado de Guerrero
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Código Fiscal del Estado de Guerrero Número 420
 
-### Título PRIMERO · DISPOSICIONES GENERALES
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-#### Capítulo ÚNICO · GENERALIDADES
+#### CAPÍTULO ÚNICO · GENERALIDADES
 
 ###### Artículo 1.
 
@@ -72,7 +72,7 @@ La aplicación de las disposiciones a que se refiere este artículo le correspon
 
 ###### Artículo 5.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA VIERNES 29 DE DICIEMBRE DE 2023*
 
 Las disposiciones fiscales que establezcan cargas a los particulares y las que señalan excepciones a las mismas, así como las que fijan las infracciones y sanciones, serán de aplicación estricta. Se considera que establecen cargas a los particulares las normas que se refieren al sujeto, objeto, base, tasa, tarifa o época de pago.
 
@@ -124,7 +124,7 @@ VIII. La transmisión de derechos de crédito relacionados a proveeduría de bie
 
 Se considera que la enajenación se efectúa en el Estado, entre otros casos, si el bien se encuentra en dicho Estado al efectuarse el envío al adquirente y cuando no habiendo envió, en el Estado se realiza la entrega material del bien por el enajenante.
 
-Cuando de conformidad con este artículo se entienda que ha (sic) enajenación, el adquirente se considerara propietario de los bienes para efectos fiscales.
+Cuando de conformidad con este artículo se entienda que ha enajenación, el adquirente se considerara propietario de los bienes para efectos fiscales.
 
 ###### Artículo 9.
 
@@ -134,7 +134,7 @@ Son ingresos derivados de la coordinación hacendaria los que perciba el Estado 
 
 ###### Artículo 10.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 Cuando en las leyes fiscales se haga referencia a la Unidad de Medida y Actualización, será la que determine el Instituto Nacional de Estadística y Geografía en los términos que establece la Constitución Política de los Estados Unidos Mexicanos y las demás disposiciones jurídicas aplicables.
 
@@ -164,7 +164,7 @@ X. Los Titulares de las Oficinas Regionales de Cobro Coactivo y Vigilancia.
 
 ###### Artículo 12.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 Las autoridades fiscales del estado ejercerán su competencia en el territorio del mismo, conforme a este Código, los artículos 24, 25, 26 y 27 de la Constitución Política del Estado Libre y Soberano de Guerrero y demás leyes y ordenamientos aplicables. Para el cumplimiento de sus funciones y en ejercicio de sus facultades, podrán delegarlas, siempre que no se contravengan las disposiciones establecidas en la Ley Orgánica de la Administración Pública del Estado de Guerrero, y en el Reglamento Interior de la Secretaría de Finanzas y Administración del Gobierno del Estado de Guerrero, cumpliendo con los requisitos que para tal efecto se señalen.
 
@@ -182,9 +182,9 @@ Las leyes y demás disposiciones de carácter general que se refieran a la Hacie
 
 ###### Artículo 15.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
-En los plazos fijados en días no se contarán los sábados, los domingos, el 1o. de enero; el primer lunes de febrero en conmemoración del 5 de febrero; el tercer lunes de marzo en conmemoración del 21 de marzo; el 1o de mayo; el 5 de mayo, el 16 de septiembre; el 15 de octubre de cada seis años cuando corresponda a la transmisión del Poder Ejecutivo Estatal; el tercer lunes de noviembre en conmemoración del 20 de noviembre; el 1o. de octubre de cada 6 años cuando corresponda la transmisión del Poder Ejecutivo Federal y el 25 de diciembre.
+.En los plazos fijados en días no se contarán los sábados, los domingos, el 1o. de enero; el primer lunes de febrero en conmemoración del 5 de febrero; el tercer lunes de marzo en conmemoración del 21 de marzo; el 1o de mayo; el 5 de mayo, el 16 de septiembre; el 15 de octubre de cada seis años cuando corresponda a la transmisión del Poder Ejecutivo Estatal; el tercer lunes de noviembre en conmemoración del 20 de noviembre; el 1o. de Viernes 29 de Diciembre de 2023 10 Edición No. 104 Alcance V octubre de cada 6 años cuando corresponda la transmisión del Poder Ejecutivo Federal y el 25 de diciembre.
 
 Tampoco se contarán en dichos plazos, los días en que tengan vacaciones generales las autoridades fiscales estatales, excepto cuando se trate de plazos para la presentación de declaraciones y pago de contribuciones, exclusivamente, en cuyos casos esos días se consideran hábiles. No son vacaciones generales las que se otorguen en forma escalonada.
 
@@ -194,7 +194,7 @@ Cuando los plazos se fijen por mes o por año, sin especificar que sean de calen
 
 No obstante, lo dispuesto en los párrafos anteriores, si el último día del plazo o en la fecha determinada, las oficinas ante las que se vaya a hacer el trámite permanecen cerradas durante el horario normal de labores o se trate de un día inhábil, se prorrogará el plazo hasta el siguiente día hábil. Lo dispuesto en este artículo es aplicable, inclusive cuando se autoricen a las instituciones de crédito para recibir declaraciones. También se prorrogará el plazo hasta el siguiente día hábil, cuando sea viernes el último día del plazo en que se deba presentar la declaración respectiva, ante las instituciones de crédito autorizadas.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO PENÚLTIMO PÁRRAFO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 Las autoridades fiscales podrán habilitar los días inhábiles. Esta circunstancia deberá comunicarse a las personas contribuyentes y no alterará el cálculo de plazos.
 
@@ -208,13 +208,13 @@ Tratándose de la verificación de bienes y de mercancías en transporte, se con
 
 Las autoridades fiscales para la práctica de visitas domiciliarias, del procedimiento administrativo de ejecución, de notificaciones y de embargos precautorios, podrán habilitar los días y horas inhábiles, cuando la persona con quien se va a practicar la diligencia realice las actividades por las que deba pagar contribuciones en días u horas inhábiles. También se podrá continuar en días y horas inhábiles, una diligencia iniciada en días y horas hábiles, cuando la continuación tenga por objeto el aseguramiento de contabilidad o de bienes del particular.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2025*
+*REFORMADO ÚLTIMO PÁRRAFO, P.O. EDICIÓN No. 102, DE FECHA MARTES 23 DE DICIEMBRE DE 2025*
 
 El buzón tributario se regirá conforme al horario de la Zona Centro de México, de conformidad con la Ley de los Husos Horarios en los Estados Unidos Mexicanos y demás normatividad aplicable.
 
 ###### Artículo 17.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2025*
+*REFORMADO, P.O. EDICIÓN No. 102, DE FECHA MARTES 23 DE DICIEMBRE DE 2025*
 
 Para los efectos de los artículos 153, 163, 164, 165 y 173 del presente Código, cuando se notifiquen resoluciones administrativas que consten en documentos impresos o digitales firmados con la Firma Electrónica Avanzada, de las personas funcionarias competentes o tratándose del acuse de recibo con sello digital que se emite en la notificación electrónica, las personas contribuyentes podrán comprobar la integridad y autoría de acuerdo con lo siguiente:
 
@@ -230,13 +230,13 @@ No surtirán efectos legales las circulares, acuerdos, convenios, contratos y de
 
 ###### Artículo 19.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 Para la validez de los convenios, contratos, concesiones, estímulos fiscales, acuerdos y cualquier otro acto en los que se afecte un ingreso del estado, deberán someterse a consideración de la Secretaría de Finanzas y Administración.
 
 ###### Artículo 20.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 La facultad reglamentaria en materia fiscal corresponde a la persona titular del Poder Ejecutivo del estado y le compete la interpretación de las leyes en los casos dudosos que se sometan a su consideración, siempre que se planteen situaciones reales y concretas.
 
@@ -302,7 +302,7 @@ III. Para que un tercero asuma la obligación de garantizar el interés fiscal, 
 
 a) Manifestará su aceptación mediante escrito, firmado ante la autoridad fiscal que tenga encomendado el cobro del crédito fiscal, identificándose a satisfacción de la misma, ante la presencia de dos testigos, y
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 b) Cuando sea persona moral la que garantice el interés fiscal, el monto de la garantía no podrá exceder del 13% del capital social mínimo fijo.
 
@@ -360,17 +360,17 @@ III. Si ante ambos acreedores se han constituido garantías reales, la preferenc
 
 Para determinar la preferencia de los créditos fiscales se estará a lo siguiente:
 
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADA, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
-I. Los créditos del gobierno del estado provenientes de impuestos, derechos, productos o aprovechamientos, son preferentes a cualquier otro, con excepción de los créditos con garantía hipotecaria o prendaría, de alimentación, de salarios o sueldos devengados durante el último año, o de indemnizaciones laborales, de conformidad con lo que dispone la Ley Federal del Trabajo.
+I. Los créditos del gobierno del estado provenientes de impuestos, derechos, productos o aprovechamientos, son preferentes a cualquier otro, con excepción de los créditos con garantía hipotecaria o prendaría, de alimentación, de salarios o sueldos devengados durante el último año, o de indemnizaciones laborales, de conformidad con lo que dispone la Ley Federal del Trabajo
 
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADA, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 II. Para que sea aplicable la excepción señalada en la fracción anterior, será requisito indispensable que antes que se notifique a la persona deudora el crédito fiscal, se haya presentado la demanda ante la autoridad competente, y ésta haya dictado el auto que lo admite y los créditos hipotecarios con garantía prendaria se encuentren debidamente inscritos en el Registro Público de la Propiedad, del Comercio y Crédito Agrícola que corresponda, y
 
 III. La vigencia y exigibilidad en cantidad líquida del derecho de crédito cuya preferencia se invoque, deberá comprobarse en forma fehaciente al hacerse valer el recurso administrativo correspondiente.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO PÁRRAFO, P.O. EDICIÓN No. 104 ALCANCE V, 29 DE DICIEMBRE DE 2023*
 
 En ningún caso el fisco estatal entrará en los juicios universales. Cuando se inicie el juicio de quiebra, suspensión de pago o de concurso, la persona juzgadora que conozca del asunto deberá dar aviso a las autoridades fiscales estatales, para que, en su caso, hagan exigibles los créditos fiscales a su favor, a través del procedimiento administrativo de ejecución.
 
@@ -386,11 +386,11 @@ I. Tenga a su cargo créditos fiscales firmes.
 
 II. Tenga a su cargo créditos fiscales determinados, firmes o no, que no se encuentren pagados o garantizados en alguna de las formas permitidas por este Código.
 
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADA, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 III. No se encuentren inscritos en el Registro Estatal y Federal de Contribuyentes.
 
-IV. Habiendo vencido el plazo para presentar alguna declaración provisional o no, y con independencia de que en la misma resulte o no cantidad (sic) pagar, ésta no haya sido presentada. Lo dispuesto en esta fracción no es aplicable tratándose de omisión en la presentación de declaraciones que sean exclusivamente informativas.
+IV. Habiendo vencido el plazo para presentar alguna declaración provisional o no, y con independencia de que en la misma resulte o no cantidad pagar, ésta no haya sido presentada. Lo dispuesto en esta fracción no es aplicable tratándose de omisión en la presentación de declaraciones que sean exclusivamente informativas.
 
 V. Estando inscritos en el registro federal de contribuyentes, se encuentren como no localizados.
 
@@ -410,17 +410,17 @@ Los particulares que tengan derecho al otorgamiento de subsidio o estímulos y q
 
 Los proveedores a quienes se adjudique el contrato, para poder subcontratar, deberán solicitar y entregar a la contratante la constancia de cumplimiento de las obligaciones fiscales del subcontratante, que se obtiene a través de la página de Internet del Servicio de Administración Tributaria.
 
-*REFORMADO [N. DE E. PERTENECE A LA FRACCIÓN VII], P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO ANTEPENÚLTIMO PÁRRAFO de la fracción VII, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 Para participar como personas proveedoras, las personas contribuyentes estarán obligadas a autorizar a la Secretaría de Finanzas y Administración, para que haga público el resultado de la opinión del cumplimiento, a través del procedimiento que establezca mediante reglas de carácter general, además de cumplir con lo establecido en las fracciones anteriores.
 
-*REFORMADO [N. DE E. PERTENECE A LA FRACCIÓN VII], P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO ÚLTIMO PÁRRAFO de la fracción VII, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 Las personas contribuyentes que requieran obtener la constancia de cumplimiento de obligaciones fiscales para realizar alguna operación comercial o de servicios, para obtener subsidios y estímulos, para realizar algún trámite fiscal u obtener alguna autorización en materia de impuestos internos, así como para la contratación de adquisición de bienes, arrendamiento, prestación de servicios y obra pública que vayan a realizar con las secretarías, dependencias y organismos señalados en el primer párrafo de este artículo, deberán hacerlo conforme al procedimiento que se determine en las Reglas de Carácter General que se publiquen en el Periódico Oficial del Gobierno del Estado de Guerrero.
 
-### Título SEGUNDO · DE LOS SUJETOS PASIVOS Y DEL CRÉDITO FISCAL
+### TÍTULO SEGUNDO · DE LOS SUJETOS PASIVOS Y DEL CRÉDITO FISCAL
 
-#### Capítulo I · DE LOS SUJETOS Y DEL DOMICILIO
+#### CAPÍTULO I · DE LOS SUJETOS Y DEL DOMICILIO
 
 ###### Artículo 32.
 
@@ -500,7 +500,7 @@ II. En el pago de derechos, el Estado cuando su actividad corresponda a sus func
 
 III. Las instituciones de asistencia sin fines de lucro, de conformidad a las limitaciones que señala la Ley de Instituciones Privadas.
 
-Las exenciones previstas en las fracciones I y II serán aplicables salvo lo que disponga (sic) las leyes que establecen los impuestos y derechos respectivos.
+Las exenciones previstas en las fracciones I y II serán aplicables salvo lo que disponga las leyes que establecen los impuestos y derechos respectivos.
 
 La exención de pago de impuestos y derechos que se otorgan a las personas morales indicadas en las fracciones I y II de este artículo, no las libera del cumplimiento de otras obligaciones fiscales de carácter formal.
 
@@ -536,13 +536,11 @@ Cuando se realicen actividades en el mismo domicilio a través de sus representa
 
 Si no se pudiera determinar el domicilio conforme a las fracciones e incisos anteriores, lo determinará la Secretaría de Finanzas y Administración mediante reglas de carácter general y/o, de manera supletoria, ésta podrá aplicar el Código Fiscal de la Federación y las reglas de carácter general que el Servicio de Administración Tributaria emita al respecto.
 
-#### Capítulo II · DEL NACIMIENTO Y DETERMINACIÓN DE LOS CRÉDITOS FISCALES
+#### CAPÍTULO II · DEL NACIMIENTO Y DETERMINACIÓN DE LOS CRÉDITOS FISCALES
 
 ###### Artículo 38.
 
-Las contribuciones se causarán conforme se realizan las situaciones jurídicas o, de hecho, previstas en las leyes fiscales vigentes durante el lapso que ocurran.
-
-Las contribuciones y sus accesorios se determinarán y liquidarán conforme a las disposiciones vigentes en el momento de su causación, pero le serán aplicables las normas sobre procedimientos que se expidan con posterioridad.
+Las contribuciones se causarán conforme se realizan las situaciones jurídicas o, de hecho, previstas en las leyes fiscales vigentes durante el lapso que ocurran. Las contribuciones y sus accesorios se determinarán y liquidarán conforme a las disposiciones vigentes en el momento de su causación, pero le serán aplicables las normas sobre procedimientos que se expidan con posterioridad.
 
 Las contribuciones y sus accesorios se causarán y se pagarán en moneda nacional, tarjeta de crédito o débito del contribuyente, en especie vía dación en pago, cheque de caja o certificado a favor de la Secretaría de Finanzas y Administración en la Administración o Agencia Fiscal, Instituciones Bancarias o mediante transferencia electrónica de fondos vía Internet.
 
@@ -558,7 +556,7 @@ También se considerará como crédito fiscal las cuotas obrero patronales a fav
 
 Así mismo tendrán la naturaleza de crédito fiscal, los montos que se deriven del incumplimiento de los contratos de obras públicas, asignados por el Estado a particulares, a fin de resarcir el perjuicio que por dicho incumplimiento se le ocasione; a tales montos para su recuperación, les serán aplicadas las disposiciones que regulan el procedimiento administrativo de ejecución.
 
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+*ADICIONADO CUARTO PÁRRAFO, P.O. EDICIÓN No. 105 ALCANCE IV, MARTES 31 DE DICIEMBRE DE 2024*
 
 Las autoridades administrativas o judiciales, que soliciten el cobro coactivo de créditos y multas de carácter no fiscal, deberán cumplir los requisitos que señalen las autoridades fiscales, con la finalidad de contar con la información necesaria para realizar el requerimiento de cumplimiento del pago respectivo.
 
@@ -592,13 +590,13 @@ Cuando el resultado de la operación a que se refiere el primer párrafo de este
 
 Pago o entero es el cumplimiento de una obligación fiscal determinada en cantidad líquida y deberá efectuarse, en los términos siguientes:
 
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADA, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
-I. Tratándose de los créditos fiscales determinados por las autoridades fiscales en el ejercicio de sus facultades de comprobación, determinación y sancionadoras, deberán pagarse o garantizarse junto con sus accesorios dentro de los 30 (treinta) días hábiles siguientes a aquél en que surta efectos su notificación.
+I. Tratándose de los créditos fiscales determinados por las autoridades fiscales en el ejercicio de sus facultades de comprobación, determinación y sancionadoras, deberán pagarse o garantizarse junto con sus accesorios dentro de los 30 (treinta) días hábiles siguientes a aquél en que surta efectos su notificación
 
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADA, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
-II. Tratándose de contribuciones determinadas por la persona contribuyente dentro del plazo señalado en las disposiciones respectivas. A falta de disposición expresa el pago deberá hacerse a más tardar el día 17 (diecisiete) del mes del calendario inmediato posterior al que corresponda el pago.
+II. Tratándose de contribuciones determinadas por la persona contribuyente dentro del plazo señalado en las disposiciones respectivas. A falta de disposición expresa el pago deberá hacerse a más tardar el día 17 (diecisiete) del mes del calendario inmediato posterior al que corresponda el pago
 
 III. El pago de derechos deberá hacerse previamente a la prestación de los servicios, salvo los casos en que expresamente se señale otro plazo.
 
@@ -608,9 +606,9 @@ IV. Cuando el crédito se determine mediante un convenio, en el término que és
 
 Cuando las personas obligadas a presentar declaraciones, avisos y demás documentos, no lo hagan dentro de los plazos señalados en las disposiciones fiscales, la Secretaría de Finanzas y Administración exigirá la presentación del documento respectivo, procediendo en forma simultánea o sucesiva, a realizar uno o varios de los actos siguientes:
 
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADA, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
-I. Tratándose de la omisión en la presentación de una o más declaraciones periódicas para el pago de contribuciones, podrán hacer efectiva al contribuyente o responsable solidario que haya incurrido en la omisión una cantidad igual a la contribución que hubiere determinado en la última o cualquiera de las seis últimas declaraciones de que se trate. Esta cantidad a pagar tendrá el carácter de pago provisional y no liberará a los obligados a presentar la declaración o declaraciones omitidas, y
+I. Tratándose de la omisión en la presentación de una o más declaraciones periódicas para el pago de contribuciones, podrán hacer efectiva al contribuyente o responsable solidario que haya incurrido en la omisión una cantidad igual a la contribución que hubiere determinado en la última o cualquiera de las seis últimas declaraciones de que se trate. Esta cantidad a pagar tendrá el carácter de pago provisional y no liberará a los obligados a presentar la declaración o declaraciones omitidas, y;
 
 II. Imponer las multas que correspondan en los términos de este Código.
 
@@ -658,7 +656,7 @@ La autorización de la prórroga no exime al contribuyente del pago de los recar
 
 La Secretaría de Finanzas y Administración podrá autorizar prórrogas y pago en parcialidades de créditos fiscales, previa solicitud del contribuyente para cubrir las contribuciones omitidas y sus accesorios y cumpla con las disposiciones establecidas en el presente Código. En la autorización se señalará el número de pagos, los cuales no podrán exceder de 36 parcialidades, así como el monto de los mismos, que comprenderán las contribuciones omitidas y sus accesorios, debiéndose señalar que se sujetarán a la actualización y recargos correspondientes, calculados a partir de la fecha en que dejaron de cubrirse, hasta el momento del entero en el tiempo fijado para cada uno de ellos.
 
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2023*
+*ADICIONADO SEGUNDO PÁRRAFO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 Cuando el Contribuyente reconozca su adeudo, la Secretaría de Finanzas y Administración podrá autorizar prórroga para el pago en mensualidades de impuestos, siempre que el importe del adeudo y sus adicionales no excedan de dos mil cuatrocientas diez Unidades de Medidas y Actualización y sin que esta no sea mayor a seis mensualidades, no provengan del procedimiento administrativo de ejecución o como resultado del inicio de facultades de comprobación, siendo aplicable las formalidades y obligaciones previstas para el pago en parcialidades, excepto el de la garantía del interés fiscal.
 
@@ -858,9 +856,9 @@ Los recargos deberán considerarse, en todo caso, como indemnización a la Hacie
 
 Las multas cuya imposición hubiere quedado firme, deberán ser condonadas totalmente si por pruebas diversas de las presentadas ante las Autoridades Administrativas o Jurisdiccionales en su caso, se demuestra que no se cometió la infracción o que la persona a la que se atribuyó no es la responsable directa o solidaria.
 
-#### Capítulo III · DE LOS DERECHOS Y OBLIGACIONES FISCALES
+#### CAPÍTULO III · DE LOS DERECHOS Y OBLIGACIONES FISCALES
 
-##### Sección PRIMERA · DE LOS SUJETOS
+##### SECCIÓN PRIMERA · DE LOS SUJETOS
 
 ###### Artículo 79.
 
@@ -868,11 +866,9 @@ En ningún trámite administrativo se admitirá la gestión de negocios. La repr
 
 El otorgante de la representación podrá solicitar a las autoridades fiscales la inscripción de dicha representación en el registro de representantes legales de las autoridades fiscales y éstas expedirán la constancia de inscripción correspondiente. Con dicha constancia, se podrá acreditar la representación en los trámites que se realicen ante dichas autoridades. Para estos efectos, la Secretaría de Finanzas y Administración podrá simplificar los requisitos para acreditar la representación de las personas físicas o morales en el registro de representantes legales, mediante reglas de carácter general.
 
-La solicitud de inscripción se hará mediante escrito libre debidamente firmado por quien otorga el poder y por el aceptante del mismo, acompañando el documento en el que conste la representación correspondiente, así como los demás documentos que mediante reglas de carácter general establezca la Secretaría de Finanzas y Administración. Es responsabilidad del contribuyente que hubiese otorgado la representación y la hubiese inscrito, el solicitar la cancelación de la misma en el registro citado en los casos en que se revoque el poder correspondiente. Para estos efectos, se deberá dar aviso a las autoridades fiscales dentro de los 5 días siguientes a aquél en que se presente tal circunstancia; de no hacerlo, los actos que realice la persona a la que se le revocó la citada representación surtirán plenos efectos jurídicos.
+La solicitud de inscripción se hará mediante escrito libre debidamente firmado por quien otorga el poder y por el aceptante del mismo, acompañando el documento en el que conste la representación correspondiente, así como los demás documentos que mediante reglas de carácter general establezca la Secretaría de Finanzas y Administración. Es responsabilidad del contribuyente que hubiese otorgado la representación y la hubiese inscrito, el solicitar la cancelación de la misma en el registro citado en los casos en que se revoque el poder correspondiente. Para estos efectos, se deberá dar aviso a las autoridades fiscales dentro de los 5 días siguientes a aquél en que se presente tal circunstancia; de no hacerlo, los actos que realice la persona a la que se le revocó la citada representación surtirán plenos efectos jurídicos. Los particulares o sus representantes podrán autorizar por escrito a personas que a su nombre reciban notificaciones. La persona así autorizada podrá ofrecer y rendir pruebas y presentar promociones relacionadas con estos propósitos.
 
-Los particulares o sus representantes podrán autorizar por escrito a personas que a su nombre reciban notificaciones. La persona así autorizada podrá ofrecer y rendir pruebas y presentar promociones relacionadas con estos propósitos.
-
-Quien promueve a nombre de otro deberá acreditar que la representación le fue otorgada a más tardar en (sic) fecha en que se presenta la promoción.
+Quien promueve a nombre de otro deberá acreditar que la representación le fue otorgada a más tardar en fecha en que se presenta la promoción.
 
 Los incapacitados, los concursados, los ausentes y las sucesiones comparecerán por conducto de sus representantes legítimos.
 
@@ -896,11 +892,11 @@ III. A que durante la sustanciación de los procedimientos administrativos en qu
 
 IV. A conocer la identidad de las autoridades fiscales bajo cuya responsabilidad se tramiten los procedimientos en los que tengan condición de interesados.
 
-V. A ser tratados con el debido respeto y consideración por los servidores públicos de la administración tributarla (sic).
+V. A ser tratados con el debido respeto y consideración por los servidores públicos de la administración tributarla (SIC).
 
 VI. A que las actuaciones de las autoridades fiscales que requieran su intervención se lleven a cabo en la forma que les resulte menos onerosa; y
 
-VII. A corregir en cualquier momento su situación fiscal, incluso cuando se ejerzan por parte de las autoridades fiscales las facultades de comprobación que la ley les conceden (sic).
+VII. A corregir en cualquier momento su situación fiscal, incluso cuando se ejerzan por parte de las autoridades fiscales las facultades de comprobación que la ley les conceden (SIC).
 
 VIII. Derecho a conocer el estado de tramitación de los procedimientos en los que sea parte.
 
@@ -940,23 +936,21 @@ Lo dispuesto en este artículo no es aplicable a las declaraciones, solicitudes 
 
 ###### Artículo 82.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2023*
-
-Las personas físicas y morales que conforme a las disposiciones fiscales tengan obligación de presentar solicitudes en materia de inscripción, declaraciones o avisos, ante las autoridades fiscales, así como expedir constancias o documentos, lo harán en las formas que al efecto apruebe la Secretaría de Finanzas y Administración, debiendo proporcionar el número de ejemplares, los datos e informes y adjuntar los documentos que dichas formas requieran, o bien, deberán hacerlo mediante documento digital cuando así establezca la Secretaría de Finanzas y Administración mediante reglas de carácter general.
+Las personas físicas y morales que conforme a las disposiciones fiscales tengan obligación de presentar solicitudes en materia de inscripción, declaraciones o avisos, ante las autoridades fiscales, así como expedir constancias o documentos, lo harán en las formas que al efecto apruebe la Secretaría de Finanzas y Administración, debiendo proporcionar el número de ejemplares, los datos e informes y adjuntar los documentos que dichas formas requieran, o bien, deberán hacerlo mediante documento digital cuando así establezca la Secretaría mediante reglas de carácter general.
 
 En los casos en que las formas para la presentación de las declaraciones o avisos y expedición de constancias, que prevengan las disposiciones fiscales, no hubieran sido aprobadas por la Secretaría de Finanzas y Administración, los obligados a presentarlas las formularán en escrito libre por triplicado que contengan su nombre, denominación o razón social, domicilio y clave de Registro Estatal de Contribuyentes y en su caso el Registro Federal de Contribuyentes, así como el período y los datos relativos a la obligación que pretendan cumplir; en caso de que se trate de la obligación de pago, se deberá señalar además el período y el monto del mismo.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO TERCER PÁRRAFO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 Las personas contribuyentes que tengan obligación de presentar declaraciones periódicas de conformidad con las leyes fiscales respectivas continuarán haciéndolo en tanto no presenten los avisos de suspensión, disminución o cancelación en el Registro Estatal de Contribuyentes, según corresponda. Tratándose de las declaraciones de pago, las personas contribuyentes deberán presentar dichas declaraciones, aun cuando no exista cantidad a pagar, sin que estas últimas excedan de seis declaraciones mensuales sucesivas, de lo contrario deberán presentar el aviso de suspensión, disminución o cancelación en el Registro Estatal.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO CUARTO PÁRRAFO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 Las personas representantes, sea cual fuera el nombre con que se les designe, de personas no residentes en el estado, con cuya intervención éstas efectúen actividades por las que deban pagarse contribuciones, están obligados a formular y presentar a nombre de sus representados en omisión de estos, las declaraciones, avisos y demás documentos que señalen las disposiciones fiscales. Esta disposición, no releva a los obligados principales de presentar el aviso correspondiente cuando no sea presentado por sus representantes.
 
 Las declaraciones, avisos, solicitud de inscripción y demás documentos que exijan las disposiciones fiscales, se presentarán en las administraciones o agencias fiscales estatales de su jurisdicción. También podrán enviarse por medio del servicio postal en pieza certificada, cuando no exista administración o agencia fiscal estatal en su jurisdicción; en este último caso, se tendrá como fecha de presentación la del día en que se haga la entrega a las oficinas de correos.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO SEXTO PÁRRAFO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 Las oficinas a que se refiere el párrafo anterior recibirán las declaraciones, avisos, solicitudes y demás documentos tal y como se exhiban, sin hacer observaciones ni objeciones y devolverán copia sellada a quien los presente. Únicamente se podrá rechazar la presentación cuando no contengan el nombre, denominación o razón social de la persona contribuyente, su clave de Registro Estatal de Contribuyentes y en su caso, el Registro Federal de Contribuyentes, su domicilio fiscal o no aparezcan debidamente firmados por la persona contribuyente o por su representante legal, no se acompañen los anexos o tratándose de declaraciones en donde éstas contengan errores aritméticos. En este último caso, las oficinas podrán cobrar las contribuciones que resulten de corregir los errores aritméticos y sus accesorios.
 
@@ -1028,7 +1022,7 @@ VIII. Indicar si el contribuyente se encuentra sujeto al ejercicio de las facult
 
 Asimismo, deberá mencionar si se encuentra dentro del plazo para que las autoridades fiscales del Estado emitan la resolución derivada del ejercicio de facultades de comprobación.
 
-Si el promovente no se encuentra en los supuestos a que se refieren las fracciones II, VII y VIII anteriores, deberá manifestarlo así expresamente.
+Si el promovente no se encuentra en los supuestos a que se refieren las fracciones ll, VII y VIII anteriores, deberá manifestarlo así expresamente.
 
 Cuando las consultas se realicen en contravención a lo establecido en este artículo, las autoridades fiscales lo comunicarán al interesado, para que éste en el plazo de 10 días hábiles, corrija mediante la presentación de otra promoción las irregularidades que le hubieren sido comunicadas. Si dentro del plazo señalado no se presenta una nueva promoción, las autoridades competentes, previa comunicación al interesado, podrán abstenerse de emitir una respuesta sobre los asuntos planteados, y no se actualizará el supuesto referente a la negativa ficta.
 
@@ -1104,19 +1098,19 @@ Los sujetos que tengan obligación de presentar declaraciones, manifestaciones y
 
 Si se tiene que declarar más de una obligación, pero en alguna de ellas no hay cantidad a pagar, se deberá anotar “0” en el renglón de la obligación en que se dé dicho supuesto.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2025*
+*REFORMADO PÁRRAFO TERCERO, P.O. EDICIÓN No. 102, DE FECHA MARTES 23 DE DICIEMBRE DE 2025*
 
 Las declaraciones, manifestaciones o avisos, se presentarán en las oficinas fiscales, en las instituciones bancarias o por los medios electrónicos autorizados en el estado de Guerrero, según corresponda, y en todos los casos se devolverá a la persona interesada una copia sellada.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2025*
+*REFORMADO PÁRRAFO CUARTO, P.O. EDICIÓN No. 102, DE FECHA MARTES 23 DE DICIEMBRE DE 2025*
 
 Las personas contribuyentes podrán presentar declaraciones complementarias para corregir, y en su caso, pagar los impuestos omitidos y sus accesorios, los cuales se considerarán espontáneos siempre que no medie requerimiento y no se hayan iniciado las facultades de comprobación. Para lo dispuesto en este párrafo, se entiende que media requerimiento o se han iniciado las facultades de comprobación, incluso cuando se haya dejado citatorio para entender la diligencia al día hábil siguiente al de la realización de la cita.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2025*
+*ADICIONADO PÁRRAFO QUINTO, P.O. EDICIÓN No. 102, DE FECHA MARTES 23 DE DICIEMBRE DE 2025*
 
 Las declaraciones que presenten las personas contribuyentes solo se podrán modificar hasta en tres ocasiones, mismas que se considerarán complementarias, siempre que no se haya iniciado el ejercicio de las facultades de comprobación.
 
-*ADICIONADO [N. DE E. CON SUS FRACCIONES], P.O. 23 DE DICIEMBRE DE 2025*
+*ADICIONADO PÁRRAFO SEXTO, P.O. EDICIÓN No. 102, DE FECHA MARTES 23 DE DICIEMBRE DE 2025*
 
 No obstante, lo dispuesto en el párrafo anterior, la persona contribuyente podrá modificar en más de tres ocasiones las declaraciones correspondientes, en los siguientes casos:
 
@@ -1126,9 +1120,11 @@ II. Se hayan iniciado las facultades de comprobación y corrija su situación a 
 
 III. Cuando la presentación de la declaración que modifica a la original se establezca como obligación por disposición expresa de ley.
 
+*ADICIONADO PÁRRAFO SÉPTIMO, P.O. EDICIÓN No. 102, DE FECHA MARTES 23 DE DICIEMBRE DE 2025*
+
 Lo dispuesto en los párrafos anteriores no limita las facultades de comprobación de la autoridad fiscal.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2025*
+*ADICIONADO PÁRRAFO OCTAVO, P.O. EDICIÓN No. 102, DE FECHA MARTES 23 DE DICIEMBRE DE 2025*
 
 La modificación de las declaraciones se efectuará mediante la presentación de la declaración que sustituya la anterior, debiendo contener todos los datos que se requieran aun cuando se modifique solo alguno de ellos, señalando que se trata de una declaración complementaria, indicando número de referencia, fecha y en su caso el importe pagado de la declaración que se corrige.
 
@@ -1154,17 +1150,13 @@ El Secretario de Finanzas y Administración podrá expedir circulares en forma i
 
 ###### Artículo 91.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 Las autoridades fiscales del estado a fin de comprobar que las personas contribuyentes, responsables solidarios o terceros con ellos relacionados, han cumplido con las disposiciones fiscales estatales y, en su caso, determinar las contribuciones omitidas o los créditos fiscales, así como para comprobar la comisión de delitos fiscales y para proporcionar información a otras autoridades fiscales, estarán facultadas para:
 
 I. Ordenar y practicar visitas en el domicilio o dependencia de los sujetos pasivos, de los responsables solidarios o de los terceros y revisar sus libros, documentos y correspondencia, que tenga relación con las obligaciones fiscales y; en su caso, asegurarlos dejando en calidad de depositario al visitado, previo inventario que al efecto se formule.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
-
-Practicar visitas domiciliarlas (sic) a las personas contribuyentes, a fin de verificar la presentación de solicitudes o avisos en materia del Registro Estatal de Contribuyentes.
-
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+Practicar visitas domiciliarlas a las personas contribuyentes, a fin de verificar la presentación de solicitudes o avisos en materia del Registro Estatal de Contribuyentes.
 
 Requerir a las personas contribuyentes, responsables solidarios o terceros con ellos relacionados, para que exhiban en las oficinas de las propias autoridades, la contabilidad, proporcionen los datos, otros documentos o informes que se requieran, así como revisar los dictámenes en materia del Impuesto Sobre Remuneraciones al Trabajo Personal e Impuesto Sobre la Prestación de Servicios de Hospedaje y cualquier otro dictamen que tenga repercusión para efectos fiscales formulado por las contadoras o contadores públicos y su relación con el cumplimiento de disposiciones fiscales estatales.
 
@@ -1173,8 +1165,6 @@ II. Rectificar los errores aritméticos, omisiones u otros que aparezcan en las 
 III. Proceder a la verificación física, clasificación, valuación o comprobación de toda clase de bienes.
 
 IV. Solicitar de sujetos pasivos, responsables solidarios o terceros, datos o informes relacionados con el cumplimiento de las disposiciones fiscales. Cuando se conozcan éstos de terceros, en ejercicio de las facultades de comprobación, hechos de omisiones que puedan entrañar incumplimiento de las obligaciones fiscales de un contribuyente o responsable solidario, al que le estén practicando una visita domiciliaria, darán a conocer a éste el resultado de aquella actuación, en el acta final de la citada visita domiciliaria.
-
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
 
 V. Recabar de las personas servidoras públicas y de las personas fedatarias, los informes y datos que posean con motivo de sus funciones.
 
@@ -1186,43 +1176,25 @@ VIII. Las actuaciones que practique la Secretaría de Finanzas y Administración
 
 Las autoridades fiscales podrán ejercer estas facultades conjunta, indistinta o sucesivamente, entendiéndose que se inician con el primer acto que se notifique al contribuyente.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 29 DE DICIEMBRE DE 2023*
-
 IX. Para la comprobación de la base de los gravámenes a que se encuentren afectos las personas contribuyentes, se presumirá, salvo pruebas en contrario:
-
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
 
 a) Que la información contenida en libros, registros, sistemas de contabilidad, documentación comprobatoria y correspondencia que se encuentre en poder de la persona contribuyente, corresponde a operaciones celebradas por ella, aunque aparezcan sin su nombre o a nombre de otra persona.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
-
 b) Que la información contenida en libros, registros y sistemas de contabilidad a nombre de la persona contribuyente, localizados en poder de personas a su servicio, o de acciones propiedad de la empresa, corresponde a operaciones de la persona contribuyente.
-
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 29 DE DICIEMBRE DE 2023*
 
 c) Que la información contenida en documentos de terceros, relacionados con la persona contribuyente, correspondan a operaciones realizadas por ésta, en cualquiera de los casos siguientes:
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
-
 1\. Cuando se refiera a la persona contribuyente designándola por su nombre, denominación o razón social.
-
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
 
 2\. Cuando se señale como lugar para la entrega o recibo de bienes o prestaciones de servicios, a cualquiera de los establecimientos de la persona contribuyente aun cuando exprese el nombre, denominación o razón social de un tercero real o ficticio.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
-
 3\. Cuando se refiere a cobros o pagos efectuados por la persona contribuyente por su cuenta, por persona interpósita o ficticia.
-
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
 
 4\. Que los depósitos en la cuenta bancaria de la persona contribuyente que no correspondan a registros de contabilidad son ingresos gravables.
 
 5\. Que son ingresos gravables de las empresas los depósitos hechos en cuenta de cheques, personal de los gerentes, administradores, o terceros, cuando efectúen el pago de deudas de la empresa con cheques de dicha cuenta o depositen en la misma, cantidades que corresponden a la empresa y ésta no los registre en contabilidad.
 
 6\. Que las diferencias entre los activos registrados en contabilidad y las existencias reales corresponden a ingresos favorables del último ejercicio que se revise.
-
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 29 DE DICIEMBRE DE 2023*
 
 X. Determinar presuntivamente la base de las contribuciones a cargo de las personas contribuyentes, responsables solidarios o terceros, en cualquiera de los casos siguientes:
 
@@ -1232,37 +1204,21 @@ b) Cuando no proporcionen libros, documentos, informes y datos que le soliciten.
 
 c) Cuando presenten libros, documentos, informes o datos del erario falsificados, o existan vicios o irregularidades en su contabilidad.
 
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 29 DE DICIEMBRE DE 2023*
-
 d) Cuando no lleven los libros o registros a que estén obligados, o no los conserven en domicilio ubicado en el Estado.
-
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 29 DE DICIEMBRE DE 2023*
 
 e) Cuando la información que obtengan de los terceros, o que les sea proporcionada por otras autoridades, ponga de manifiesto la percepción de ingresos superior al declarado.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 29 DE DICIEMBRE DE 2023*
-
 XI. Siempre que las personas contribuyentes se coloquen en alguna de las causales de determinación presuntiva a que se refiere la fracción anterior, y no comprueben por el período objeto de revisión sus ingresos o erogaciones por los que deban pagar contribuciones, se presumirá que son iguales al resultado de algunas, de las operaciones siguientes:
-
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
 
 a) Si con la base de contabilidad y la documentación de la persona contribuyente, información de los terceros y cualquier otro medio pudieran reconstruirse las operaciones correspondientes cuando menos treinta días, el ingreso se determinará con base en el promedio diario de período reconstruido, el que se multiplicará por el número de días que correspondan al período objeto de la revisión.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
-
 b) Si la contabilidad y la documentación de la persona contribuyente no permiten reconstruir las operaciones de treinta días, la Secretaría de Finanzas y Administración tomará como base los ingresos que observe durante siete días cuando menos, de operaciones normales y el promedio diario resultante, se multiplicará por el número de días que comprenda el período objeto de la revisión.
-
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 29 DE DICIEMBRE DE 2023*
 
 c) Las autoridades fiscales podrán estimar las erogaciones de los sujetos del Impuesto sobre Remuneraciones al Trabajo Personal en los casos siguientes:
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
-
 1\. Cuando no presenten sus declaraciones o no lleven los libros o registros a que legalmente estén obligados, un diez por ciento sobre el total de ingresos obtenidos en el ejercicio.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
-
-2\. Cuando por los informes que se obtengan se pongan de manifiesto que se han efectuado erogaciones gravadas que exceden del 3% de las declaradas por la persona contribuyente, un diez por ciento sobre el total de ingresos obtenidos en el ejercicio.
+2\. Cuando por los informes que se obtengan se pongan de manifiesto que se han efectuado erogaciones gravadas que exceden del 3% de las declaradas por la persona contribuyente, un diez por ciento sobre el total de ingresos obtenidos en el ejercicio
 
 3\. Cuando se adviertan o detecten irregularidades en sus registros que imposibiliten el conocimiento de sus erogaciones que sirven de base para el cálculo del impuesto sobre Remuneraciones al Trabajo Personal.
 
@@ -1272,37 +1228,25 @@ a) Las erogaciones realizadas, declaradas en los últimos doce meses para efecto
 
 b) Los pagos a que se refiere el Capítulo I del Título IV de la Ley del Impuesto sobre la Renta en los últimos doce meses.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
-
 c) La información contenida en los dictámenes que para efectos fiscales hayan presentado las personas contribuyentes conforme a las disposiciones fiscales estatales o federales, en su caso.
 
 d) Los hechos que conozcan las autoridades fiscales con motivo del ejercicio de sus facultades de comprobación previstas en este Código, o bien que consten en los expedientes o documentos que lleven o tengan en su poder, así como aquellos proporcionados por otras autoridades del nivel federal, estatal o municipal, y
-
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
 
 e) Las actividades realizadas por la persona contribuyente y otros datos que puedan utilizarse; obtenidos a través de las facultades de comprobación de la autoridad fiscal, un diez por ciento sobre el total de ingresos obtenidos en el ejercicio.
 
 XII. Cuando las autoridades fiscales en el ejercicio de sus facultades de comprobación adviertan la existencia de contribuyentes que no se encuentran inscritos en el registro estatal de contribuyentes, y se cuente con los datos necesarios para hacerlo, procederán a realizar de oficio la inscripción correspondiente.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
-
 Asimismo, podrán solicitar a las personas contribuyentes la información necesaria para su inscripción y actualización de sus datos en el citado registro e inscribir a quienes de conformidad con las disposiciones fiscales deban estarlo y no cumplan con este requisito.
 
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
-
 XIII. Practicar revisiones electrónicas a las personas contribuyentes, responsables solidarios o terceros con ellos relacionados, basándose en el análisis de la información y documentación que obre en poder de la autoridad, sobre uno o más rubros o conceptos específicos de una o varias contribuciones.
-
-*REFORMADO [N. DE E. REPUBLICADO ESTE PÁRRAFO], P.O. 29 DE DICIEMBRE DE 2023*
 
 XIV. Asignar un buzón tributario a las personas físicas y morales inscritas en el padrón de contribuyentes del Estado, consistente en un sistema de comunicación electrónico ubicado en la página de Internet de la Secretaría de Finanzas y Administración, a través del cual:
 
 a) La autoridad fiscal realizará la notificación de cualquier acto o resolución administrativa que emita, en documentos digitales, incluyendo cualquiera que pueda ser recurrido.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
-
 b) Las personas contribuyentes presentarán promociones, solicitudes, avisos, o darán cumplimiento a requerimientos de la autoridad, a través de documentos digitales, y podrán realizar consultas sobre su situación fiscal.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2025*
+*REFORMADO, P.O. EDICIÓN No. 102, DE FECHA MARTES 23 DE DICIEMBRE DE 2025*
 
 c) La Secretaría de Finanzas y Administración podrá utilizar como un medio de identificación, registro y clasificación de las personas contribuyentes, la Constancia de la Clave Única de Registro de Población, el Registro Federal de Contribuyentes y la Firma Electrónica Avanzada emitida por la autoridad competente en materia de transformación digital.
 
@@ -1310,7 +1254,7 @@ d) El dictamen fiscal a que se refiere el artículo 106 del presente Código, de
 
 Las personas físicas y morales que tengan asignado un buzón tributario deberán consultarlo dentro de los tres días siguientes a aquél en que reciban un aviso electrónico enviado por la Secretaría de Finanzas y Administración mediante los mecanismos de comunicación que el contribuyente elija de entre los que se den a conocer mediante reglas de carácter general. La autoridad enviará por única ocasión, mediante el mecanismo elegido, un aviso de confirmación que servirá para corroborar la autenticidad y correcto funcionamiento de éste.
 
-*ADICIONADA, P.O. 29 DE DICIEMBRE DE 2023*
+*ADICIONADA, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 XV. Llevar a cabo verificaciones conforme al procedimiento establecido en el artículo 100 de este Código, sin que por ello se considere que inician sus facultades de comprobación, para constatar los datos relacionados con su identidad, domicilio y demás que se hayan manifestado para su registro y de la actualización al Registro Estatal de Contribuyentes.
 
@@ -1350,7 +1294,7 @@ b) Cuando las autoridades fiscales practiquen visitas a contribuyentes con local
 
 c) Cuando una vez iniciadas las facultades de comprobación, exista riesgo inminente de que los contribuyentes o los responsables solidarios oculten, enajenen o dilapiden sus bienes.
 
-II. La autoridad practicará el aseguramiento precautorio hasta por el monto de la determinación provisional de adeudos fiscales presuntos que ella misma realice, únicamente para estos efectos. Para lo anterior, se podrá utilizar cualquiera de los procedimientos establecidos (sic) las fracciones XII y XIII del artículo 91 de este Código.
+II. La autoridad practicará el aseguramiento precautorio hasta por el monto de la determinación provisional de adeudos fiscales presuntos que ella misma realice, únicamente para estos efectos. Para lo anterior, se podrá utilizar cualquiera de los procedimientos establecidos las fracciones XII y XIII del artículo 91 de este Código.
 
 La autoridad fiscal que practique el aseguramiento precautorio levantará acta circunstanciada en la que precise las razones por las cuales realiza dicho aseguramiento, misma que se notificará al contribuyente en ese acto.
 
@@ -1374,11 +1318,9 @@ h) La negociación del contribuyente.
 
 Los contribuyentes, responsables solidarios o terceros relacionados con ellos, deberán acreditar la propiedad de los bienes sobre los que se practique el aseguramiento precautorio.
 
-Cuando los contribuyentes, responsables solidarlos (sic) o terceros relacionados con ellos no cuenten o, bajo protesta de decir verdad, manifiesten no contar con alguno de los bienes a asegurar conforme al orden establecido, se asentará en el acta circunstanciada referida en el segundo párrafo de la fracción II de este artículo.
+Cuando los contribuyentes, responsables solidarlos o terceros relacionados con ellos no cuenten o, bajo protesta de decir verdad, manifiesten no contar con alguno de los bienes a asegurar conforme al orden establecido, se asentará en el acta circunstanciada referida en el segundo párrafo de la fracción II de este artículo.
 
-En el supuesto de que el valor del bien a asegurar conforme al orden establecido exceda del monto de la determinación provisional de adeudos fiscales presuntos efectuada por la autoridad, se podrá practicar el aseguramiento sobre el siguiente bien en el orden de prelación.
-
-Cuando no puedan iniciarse o desarrollarse las facultades de las autoridades fiscales derivado de que los contribuyentes, los responsables solidarios o terceros relacionados con ellos no sean localizables en su domicilio fiscal, desocupen o abandonen el mismo sin presentar el aviso correspondiente, hayan desaparecido o se ignore su domicilio, el aseguramiento se practicará sobre los bienes a que se refiere el inciso f) de esta fracción.
+En el supuesto de que el valor del bien a asegurar conforme al orden establecido exceda del monto de la determinación provisional de adeudos fiscales presuntos efectuada por la autoridad, se podrá practicar el aseguramiento sobre el siguiente bien en el orden de prelación. Cuando no puedan iniciarse o desarrollarse las facultades de las autoridades fiscales derivado de que los contribuyentes, los responsables solidarios o terceros relacionados con ellos no sean localizables en su domicilio fiscal, desocupen o abandonen el mismo sin presentar el aviso correspondiente, hayan desaparecido o se ignore su domicilio, el aseguramiento se practicará sobre los bienes a que se refiere el inciso f) de esta fracción.
 
 Tratándose de las visitas a contribuyentes con locales, puestos fijos o semifijos en la vía pública a que se refiere el inciso b) de la fracción I de este artículo, el aseguramiento se practicará sobre las mercancías que se enajenen en dichos lugares, sin que sea necesario establecer un monto de la determinación provisional de adeudos fiscales presuntos.
 
@@ -1394,7 +1336,7 @@ La entidad financiera o sociedad cooperativa de ahorro y préstamo que correspon
 
 Una vez practicado el aseguramiento precautorio, la entidad financiera o sociedad cooperativa de ahorro y préstamo de que se trate, deberá informar a la autoridad fiscal que ordenó la medida a más tardar al tercer día siguiente a aquél en que lo haya realizado, las cantidades aseguradas en una o más cuentas o contratos del contribuyente, responsable solidario o tercero relacionado con ellos.
 
-En ningún caso procederá el aseguramiento precautorio de los depósitos bancarlos (sic), otros depósitos o seguros del contribuyente por un monto mayor al de la determinación provisional de adeudos fiscales presuntos que la autoridad fiscal realice para efectos del aseguramiento, ya sea que se practique sobre una sola cuenta o contrato o más de uno. Lo anterior, siempre y cuando previo al aseguramiento, la autoridad fiscal cuente con información de las cuentas o contratos y los saldos que existan en los mismos.
+En ningún caso procederá el aseguramiento precautorio de los depósitos bancarlos, otros depósitos o seguros del contribuyente por un monto mayor al de la determinación provisional de adeudos fiscales presuntos que la autoridad fiscal realice para efectos del aseguramiento, ya sea que se practique sobre una sola cuenta o contrato o más de uno. Lo anterior, siempre y cuando previo al aseguramiento, la autoridad fiscal cuente con información de las cuentas o contratos y los saldos que existan en los mismos.
 
 ###### Artículo 95.
 
@@ -1430,7 +1372,7 @@ Para la práctica del aseguramiento precautorio se observarán las disposiciones
 
 ###### Artículo 98.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 Las copias o reproducciones que deriven del microfilm o disco óptico, medios magnéticos, digitales, electrónicos o magneto ópticos y de documentos que tengan en su poder las autoridades fiscales, tienen el mismo valor probatorio que tendrían los originales, siempre que dichas copias o reproducciones sean certificadas por la persona competente para ello, de acuerdo con la legislación fiscal estatal.
 
@@ -1518,7 +1460,7 @@ VIII. Si con motivo de la visita domiciliaria a que se refiere este artículo, l
 
 Quedan incluidos en la contabilidad los registros y cuentas especiales a que obliguen las disposiciones fiscales, los que lleven los contribuyentes aun cuando no sean obligatorios y los libros y registros sociales que obliguen otras leyes.
 
-En los casos en que las demás disposiciones de este Código hagan referencia a la contabilidad se entenderá que la misma se integra por los sistemas y registros contables, por los papeles de trabajo, registros, cuentas especiales, libros y registros sociales señalados en el párrafo precedente por los equipos y sistemas electrónicos de registro fiscal y sus registros por las máquinas registradoras de comprobación fiscal y sus registros, cuando se esté obligado a llevar dichas maquinas así como la documentación comprobatorios (sic) de los asientos respectivos y los comprobantes de haber cumplido con las disposiciones fiscales.
+En los casos en que las demás disposiciones de este Código hagan referencia a la contabilidad se entenderá que la misma se integra por los sistemas y registros contables, por los papeles de trabajo, registros, cuentas especiales, libros y registros sociales señalados en el párrafo precedente por los equipos y sistemas electrónicos de registro fiscal y sus registros por las máquinas registradoras de comprobación fiscal y sus registros, cuando se esté obligado a llevar dichas maquinas así como la documentación comprobatorios de los asientos respectivos y los comprobantes de haber cumplido con las disposiciones fiscales.
 
 ###### Artículo 102.
 
@@ -1566,17 +1508,15 @@ Se levantará acta indicando el número de sellos y su localización ya sea en m
 
 ###### Artículo 106.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
-Las personas físicas con actividades empresariales y las personas morales que se encuentren en alguno de los supuestos previstos en este artículo, podrán optar por dictaminar sus obligaciones fiscales estatales, por la persona profesional de la contaduría pública autorizada, en los términos de lo que establece el presente Código; así como de las reglas de carácter general que al efecto expida la Secretaría de Finanzas y Administración.
+Las personas físicas con actividades empresariales y las personas morales que se encuentren en alguno de los supuestos previstos en este artículo, podrán optar por dictaminar sus obligaciones fiscales estatales, por contador público autorizado, en los términos de lo que establece el presente Código Fiscal; así como de las reglas de carácter general que al efecto expida la Secretaría de Finanzas y Administración.
 
 I. Las que en el ejercicio anterior hayan obtenido ingresos acumulables superiores a \$25’000,000.00 para efecto del impuesto sobre la renta.
 
 II. O que por lo menos cien de sus trabajadores en promedio mensual les hayan prestado servicio en el ejercicio inmediato anterior.
 
 Las personas físicas y las personas morales que no se encuentren en alguno de los supuestos señalados en las fracciones de este artículo, tendrán la opción de hacer dictaminar el cumplimiento de sus obligaciones fiscales.
-
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
 
 Las personas contribuyentes que estén obligadas a dictaminarse, así como las que opten por dictaminar el cumplimiento de sus obligaciones fiscales, deben hacerlo por los conceptos de Impuesto Sobre Remuneraciones al Trabajo Personal, por el Impuesto Sobre la Prestación de Servicios de Hospedaje, Impuesto Sobre Diversiones, Espectáculos Públicos y juegos permitidos, así como el Impuesto Sobre Loterías, Rifas, Sorteos, concurso de toda clase y Apuestas sobre juegos permitidos.
 
@@ -1592,17 +1532,11 @@ b) Cuando una misma persona física o moral ejerza control efectivo de ellas, au
 
 3\. Cuando la controladora o las controladas tengan una inversión en la sociedad de que se trate, de tal magnitud que de hecho les permita ejercer una influencia preponderante en las operaciones de la empresa.
 
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
-
 IV. El registro para formular dictámenes del cumplimiento de obligaciones fiscales, lo pueden obtener las personas que se encuentren registradas ante la Administración General de Auditoría Fiscal Federal, que sean miembros de un Colegio Profesional reconocido por la Secretaría de Educación Pública, además deberán contar con la Constancia de certificación expedida por los organismos certificadores que obtengan el Reconocimiento de Idoneidad que otorgue la Secretaría de Educación Pública. Para tal efecto, deberán presentar ante la Subsecretaría de Ingresos de la Secretaría de Finanzas y Administración del Gobierno del Estado de Guerrero, solicitud de registro en el formato oficial autorizado por la Secretaría de Finanzas y Administración, acompañando original y copia de su constancia de registro ante la Administración General de Auditoría Fiscal Federal del Servicio de Administración Tributaria, constancia emitida por un Colegio Profesional reconocido, que acredite su calidad de miembro activo, expedida a más tardar en la fecha de la solicitud, así como la Constancia de certificación expedida por los organismos certificadores que obtengan el Reconocimiento de Idoneidad que otorgue la Secretaría de Educación Pública, original y copia de una identificación oficial y comprobante de domicilio el correspondiente al ubicado en el Estado de Guerrero.
 
-Por lo que respecta a la recepción de avisos, documentos e informes relacionados con el dictamen estatal, las personas contribuyentes cuya circunscripción territorial corresponda a los municipios de Acatepec, Ahuacuotzingo, Ajuchitlán del Progreso, Alcozauca de Guerrero, Alpoyeca, Apaxtla, Arcelia, Atenango del Río, Atlamajalcingo del Monte, Atlixtac, Buenavista de Cuéllar, Chilapa de Álvarez, Chilpancingo de los Bravo, Cochoapa el Grande, Cocula, Copalillo, Copanatoyac, Coyuca de Catalán, Cualác, Cuetzala del Progreso, Cutzamala de Pinzón, Eduardo Neri, General Canuto A. Neri, General Heliodoro Castillo, Huamuxtitlán, Huitzuco de los Figueroa, Iguala de la Independencia, Ixcateopan de Cuauhtémoc, Iliatenco, José Joaquín de Herrera, Juan R. Escudero, Leonardo Bravo, Malinaltepec, Mártir de Cuilapan, Metlatónoc, Mochitlán, Olinalá, Pedro Ascencio Alquisiras, Pilcaya, Pungarabato, Quechultenango, San Miguel Totolapan, Taxco de Alarcón, Teloloapan, Tepecoacuilco de Trujano, Tetipac, Tixtla de Guerrero, Tlacoapa, Tlalchapa, Tlalixtaquilla de Maldonado, Tlapa de Comonfort, Tlapehuala, Xalpatláhuac, Xochihuehuetlán, Santa Cruz del Rincón, Ñuu Savi, Zapotitlán Tablas, Zirándaro y Zitlala, realizarán sus trámites correspondientes en la Subsecretaría de Ingresos de la Secretaría de Finanzas y Administración del Gobierno del Estado de Guerrero cuyo domicilio se encuentra ubicado en la calle de Zaragoza esquina 16 de septiembre, Edificio Juan Álvarez 1er. Piso colonia centro C.P. 39000, Chilpancingo, Guerrero.
+Por lo que respecta a la recepción de avisos, documentos e informes relacionados con el dictamen estatal, las personas contribuyentes cuya circunscripción territorial corresponda a los municipios de Acatepec, Ahuacuotzingo, Ajuchitlán del Progreso, Alcozauca de Guerrero, Alpoyeca, Apaxtla, Arcelia, Atenango del Río, Atlamajalcingo del Monte, Atlixtac, Buenavista de Cuéllar, Chilapa de Álvarez, Chilpancingo de los Bravo, Cochoapa el Grande, Cocula, Copalillo, Copanatoyac, Coyuca de Catalán, Cualác, Cuetzala del Progreso, Cutzamala de Pinzón, Eduardo Neri, General Canuto A. Neri, General Heliodoro Castillo, Huamuxtitlán, Huitzuco de los Figueroa, Iguala de la Independencia, Ixcateopan de Cuauhtémoc, Iliatenco, José Joaquín de Herrera, Juan R. Escudero, Leonardo Bravo, Malinaltepec, Mártir de Cuilapan, Metlatónoc, Mochitlán, Olinalá, Pedro Ascencio Alquisiras, Pilcaya, Pungarabato, Quechultenango, San Miguel Totolapan, Taxco de Alarcón, Teloloapan, Tepecoacuilco de Trujano, Tetipac, Tixtla de Guerrero, Tlacoapa, Tlalchapa, Tlalixtaquilla de Maldonado, Tlapa de Comonfort, Tlapehuala, Xalpatláhuac, Xochihuehuetlán, Santa Cruz del Rincón, Ñuu Savi, Zapotitlán Tablas, Zirándaro y Zitlala, realizarán sus trámites correspondientes en la Subsecretaría de Ingresos de la Secretaría de Finanzas y Administración del Gobierno del Estado de Guerrero cuyo domicilio se encuentra ubicado en la calle de Zaragoza esquina 16 de septiembre, Edificio Juan Álvarez 1er. Piso colonia centro C.P. 39000, Chilpancingo, Guerrero. Para efectos de la recepción de avisos, documentos e informes relacionados con el dictamen estatal, las personas contribuyentes cuya circunscripción territorial corresponda a los municipios de Acapulco de Juárez, Atoyac de Álvarez, Ayutla de los Libres, Azoyú, Benito Juárez, Coahuayutla de José María Izazaga, Copala, Coyuca de Benítez, Cuajinicuilapa, Cuautepec, Florencio Villarreal, Igualapa, José Azueta, Juchitán, La Unión, Marquelia, Ometepec, Petatlán, San Luis Acatlán, San Marcos, Tecoanapa, Tecpan de Galeana, Tlacoachistlahuaca, Xochistlahuaca, Las Vigas y San Nicolás, realizarán sus trámites correspondientes, en la oficina de Revisión de Dictámenes en Acapulco dependiente de la Subsecretaría de Ingresos de la Secretaría de Finanzas y Administración del Gobierno del Estado de Guerrero cuyo domicilio se encuentra ubicado en la calle Quebrada número 30 Planta Alta, colonia centro C.P. 39300, Acapulco, Guerrero.
 
-Para efectos de la recepción de avisos, documentos e informes relacionados con el dictamen estatal, las personas contribuyentes cuya circunscripción territorial corresponda a los municipios de Acapulco de Juárez, Atoyac de Álvarez, Ayutla de los Libres, Azoyú, Benito Juárez, Coahuayutla de José María Izazaga, Copala, Coyuca de Benítez, Cuajinicuilapa, Cuautepec, Florencio Villarreal, Igualapa, José Azueta, Juchitán, La Unión, Marquelia, Ometepec, Petatlán, San Luis Acatlán, San Marcos, Tecoanapa, Tecpan de Galeana, Tlacoachistlahuaca, Xochistlahuaca, Las Vigas y San Nicolás, realizarán sus trámites correspondientes, en la oficina de Revisión de Dictámenes en Acapulco dependiente de la Subsecretaría de Ingresos de la Secretaría de Finanzas y Administración del Gobierno del Estado de Guerrero cuyo domicilio se encuentra ubicado en la calle Quebrada número 30 Planta Alta, colonia centro C.P. 39300, Acapulco, Guerrero.
-
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 29 DE DICIEMBRE DE 2023*
-
-Además de los anteriores requisitos la persona solicitante deberá:
+Además de los anteriores requisitos el solicitante deberá:
 
 1\. Estar inscrito en el registro federal de contribuyentes, con cualquiera de las claves y regímenes de tributación que a continuación se señalan:
 
@@ -1626,11 +1560,7 @@ c) Servicios profesionales para los efectos del Régimen de las Personas Física
 
 8\. Manifestar, bajo protesta de decir verdad, que no ha participado en la comisión de un delito de carácter fiscal.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 29 DE DICIEMBRE DE 2023*
-
 V. La Secretaría de Finanzas y Administración del gobierno del estado proporcionará a la persona profesional de la contaduría pública que haya cumplido con los requisitos mencionados en la fracción IV de este artículo, su registro correspondiente en un plazo no mayor de 15 días hábiles contados a partir de la fecha en que se integró debidamente la solicitud, debiendo recoger su oficio de constancia de registro, según lo estipulado en los párrafos segundo y tercero de la fracción IV del citado artículo.
-
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 29 DE DICIEMBRE DE 2023*
 
 Anualmente, la contadora o contador público inscrito deberá obtener las constancias siguientes:
 
@@ -1680,7 +1610,7 @@ VIII. Son impedimentos para que el Contador Público dictamine el cumplimiento d
 
 1\. Ser cónyuge, pariente por consanguinidad o civil en línea recta sin limitación de grado, transversal dentro del cuarto grado y por afinidad dentro del segundo, del propietario o socio principal de la empresa o de algún director, administrador, o empleado que tenga intervención importante en la administración.
 
-2\. Ser o haber sido en el ejercicio fiscal que dictamina, director, miembro del consejo administrativo, administrador o empleado del contribuyente o de una empresa afiliada, subsidiaria o que está vinculada económica o administrativamente a él, cualquiera que se a (sic) la forma como se le designe y se le retribuyan sus servicios.
+2\. Ser o haber sido en el ejercicio fiscal que dictamina, director, miembro del consejo administrativo, administrador o empleado del contribuyente o de una empresa afiliada, subsidiaria o que está vinculada económica o administrativamente a él, cualquiera que se a la forma como se le designe y se le retribuyan sus servicios.
 
 3\. El comisario de la sociedad no se considerará impedido para dictaminar, salvo que concurra otra causal de las mencionadas en esta fracción.
 
@@ -1736,9 +1666,7 @@ XV. Para los efectos del cumplimiento de las normas de auditoría, se considerar
 
 a) La planeación del trabajo y la supervisión de sus auxiliares les permitan allegarse de elementos de juicio suficientes para fundar su dictamen.
 
-b) El estudio y evaluación del sistema de control interno del contribuyente, le permita determinar el alcance y naturaleza de los procedimientos de auditoría que habrán de emplearse.
-
-En caso de excepciones a lo anterior, el Contador Público deberá mencionar claramente en qué consisten y su efecto sobre el dictamen, emitiendo, en consecuencia, un dictamen con salvedades, un dictamen negativo o una abstención de opinión, según sea el caso.
+b) El estudio y evaluación del sistema de control interno del contribuyente, le permita determinar el alcance y naturaleza de los procedimientos de auditoría que habrán de emplearse. En caso de excepciones a lo anterior, el Contador Público deberá mencionar claramente en qué consisten y su efecto sobre el dictamen, emitiendo, en consecuencia, un dictamen con salvedades, un dictamen negativo o una abstención de opinión, según sea el caso.
 
 3\. El informe que se emitirá conjuntamente con el dictamen se integrará en la forma siguiente:
 
@@ -1792,7 +1720,7 @@ La sanción a que se refiere este inciso se aplicará por cada dictamen formulad
 
 b) No cumpla con lo señalado en el artículo 107 fracción III, inciso a) numerales 1 y 3 de este código.
 
-c) No cumpla con lo establecido en los artículo (sic) 106 fracción V último párrafo, excepto cuando se trate de cambio de domicilio fiscal y artículo 106 fracción V segundo párrafo de este Código; y
+c) No cumpla con lo establecido en los artículo 106 fracción V último párrafo, excepto cuando se trate de cambio de domicilio fiscal y artículo 106 fracción V segundo párrafo de este Código; y
 
 2\. Suspender los efectos de su registro para emitir dictámenes, de uno a tres años cuando el contador público inscrito:
 
@@ -1926,11 +1854,11 @@ Los actos y resoluciones de las autoridades fiscales se presumirán legales. Sin
 
 El personal fiscal que intervenga en los diversos trámites relativos a la aplicación de las disposiciones tributarias, estará obligado a guardar absoluta reserva en lo concerniente a las declaraciones y datos suministrados por los contribuyentes o por terceros con ellos relacionados. Dicha reserva no comprenderá los casos que señalan las leyes fiscales y aquellos en que deban suministrarse datos a los funcionarios encargados de la administración y de la defensa de los intereses fiscales municipales, a las Autoridades Judiciales en proceso de orden penal y a los tribunales competentes que conozcan de pensiones alimenticias.
 
-### Título TERCERO · DE LAS INFRACCIONES Y DELITOS FISCALES
+### TÍTULO TERCERO · DE LAS INFRACCIONES Y DELITOS FISCALES
 
-#### Capítulo I · DE LAS INFRACCIONES
+#### CAPÍTULO I · DE LAS INFRACCIONES
 
-##### Sección PRIMERA · DISPOSICIONES GENERALES
+##### SECCIÓN PRIMERA · DISPOSICIONES GENERALES
 
 ###### Artículo 111.
 
@@ -1954,7 +1882,7 @@ La aplicación de las sanciones administrativas que procedan, se hará sin perju
 
 Los funcionarios o empleados públicos ante quienes con motivo de sus funciones se exhiba algún libro, objeto o documento que implique el incumplimiento a las leyes fiscales, harán la denuncia respectiva a las autoridades hacendarias para no incurrir en responsabilidad.
 
-##### Sección SEGUNDA · DE LAS INFRACCIONES Y SANCIONES FISCALES
+##### SECCIÓN SEGUNDA · DE LAS INFRACCIONES Y SANCIONES FISCALES
 
 ###### Artículo 115.
 
@@ -2034,7 +1962,7 @@ d) Que se destruya, ordene o permita la destrucción total o parcial de la conta
 
 e) Que se microfilmen o graven en discos ópticos o en cualquier otro medio que autorice la Secretaría de Finanzas y Administración mediante reglas de carácter general, documentación o información para efectos fiscales sin cumplir con los requisitos que establecen las disposiciones relativas. El agravante procederá sin perjuicio de que los documentos microfilmados o gravados en discos ópticos o en cualquier otro medio de los autorizados, en contravención de las disposiciones fiscales, carezcan de valor probatorio.
 
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2023*
+*ADICIONADO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 f) Que no se inscriba en el Registro Estatal de Contribuyentes en el plazo establecido en este Código.
 
@@ -2060,13 +1988,13 @@ Tratándose de los casos comprendidos en los incisos a) y b) de la fracción XVI
 
 II. Se disminuirán en un 20% el monto de las contribuciones omitidas o del beneficio indebido; en caso del inciso b) de la fracción XVII del artículo 122 de este Código, y siempre que el infractor pague o devuelva los mismos con sus accesorios, dentro de los quince días siguientes a la fecha en que surta efectos la notificación de la resolución respectiva. Para aplicar la reducción contenida en esta fracción no se requiere modificar la resolución que impuso la multa.
 
-##### Sección TERCERA · DE LAS INFRACCIONES Y SANCIONES RELACIONADAS CON EL REGISTRO DE CONTRIBUYENTES
+##### SECCIÓN TERCERA · DE LAS INFRACCIONES Y SANCIONES RELACIONADAS CON EL REGISTRO DE CONTRIBUYENTES
 
 ###### Artículo 121.
 
 La Secretaría de Finanzas y Administración y sus dependencias impondrán las sanciones administrativas a las infracciones cuya responsabilidad recae sobre los sujetos pasivos o responsables solidarios a una prestación fiscal, en los términos siguientes:
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADA, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 I. No cumplir con las obligaciones que señalen las disposiciones fiscales de inscribirse o registrarse en el Registro Estatal de Contribuyentes de la Secretaría de Finanzas y Administración, o hacerlo fuera de los plazos legales; no incluir en las manifestaciones para su inscripción en el registro de contribuyentes que corresponda las actividades por las que sea causante habitual; de doce hasta treinta y dos Unidades de Medida y Actualización.
 
@@ -2082,7 +2010,7 @@ IV. No exhibir los documentos que acrediten su registro en los lugares que seña
 
 V. Emprender cualquier explotación sin reunir los requisitos exigidos por los ordenamientos fiscales, alterarlos o falsificarlos; de diez hasta treinta Unidades de Medida y Actualización.
 
-##### Sección CUARTA · DE LAS INFRACCIONES Y SANCIONES RELACIONADAS CON LA CONTABILIDAD
+##### SECCIÓN CUARTA · DE LAS INFRACCIONES Y SANCIONES RELACIONADAS CON LA CONTABILIDAD
 
 ###### Artículo 122.
 
@@ -2098,7 +2026,7 @@ IV. Destruir o inutilizar los libros cuando no haya transcurrido el plazo durant
 
 V. No devolver oportunamente a las autoridades los comprobantes de pago de las prestaciones fiscales cuando lo exijan las disposiciones relativas; de \$2,000 a \$6,000 pesos.
 
-VI. Faltar a la obligación de extender comprobantes, facturas o cualesquiera otros documentos que señalen las leyes fiscales. No exigirlos cuando tengan obligación de hacerlo, no consignar por escrito los actos, convenios o contratos que de acuerde (sic) con las disposiciones fiscales deban constar en esa forma; de \$2,000 a \$6,000 pesos.
+VI. Faltar a la obligación de extender comprobantes, facturas o cualesquiera otros documentos que señalen las leyes fiscales. No exigirlos cuando tengan obligación de hacerlo, no consignar por escrito los actos, convenios o contratos que de acuerde con las disposiciones fiscales deban constar en esa forma; de \$2,000 a \$6,000 pesos.
 
 VII. No presentar, no proporcionar o hacerlo extemporáneamente los avisos, declaraciones, datos: informes, copias, libros y documentos que exijan las disposiciones fiscales, no comprobarlos o aclararlos, cuando las autoridades fiscales lo requieran; no cumplir los requerimientos o cumplirlos fuera de los plazos señalados en los mismos, de \$5,000 a \$12,000 pesos, y, en caso de reincidencia hasta el doble del monto de la última sanción impuesta, la cual no podrá exceder \$24,000 pesos.
 
@@ -2118,7 +2046,7 @@ XII. Eludir el pago de las prestaciones fiscales como consecuencia de inexactitu
 
 XIII. Traficar con los documentos o comprobantes de pago de prestaciones fiscales, o hacer uso ilegal de ellos; de \$2,000 a \$6,000 pesos.
 
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADA, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 XIV. Resistirse por cualquier medio, a la visita o verificación, no suministrar los datos e informes que legalmente puedan solicitar las personas visitadoras, notificadoras o auditoras, no mostrar los sistemas de contabilidad, documentos, registros o impedir el acceso a los almacenes, depósitos, bodegas o cualquiera otra dependencia y en general negar el acceso a las personas visitadoras y a proporcionar los elementos que se requieran para comprobar la situación fiscal del visitado, en relación con el objeto de la visita domiciliaria o inspección; \$2,500.00 a \$7,500.00 pesos.
 
@@ -2138,7 +2066,7 @@ Las multas a que se refiere esta fracción se aumentarán en un 50% de las contr
 
 XVIII. Omitir dictaminar sus contribuciones fiscales estatales en el caso que haya optado por dictaminarse de conformidad con lo previsto en el artículo 106 de este Código, o abstenerse de presentar dicho dictamen dentro del término previsto por las leyes fiscales; de \$10,000 a \$50,000 pesos.
 
-##### Sección QUINTA · DE LAS INFRACCIONES Y SANCIONES RELACIONADAS CON LAS RESPONSABILIDADES DE LOS FUNCIONARIOS REVESTIDOS DE FE PÚBLICA
+##### SECCIÓN QUINTA · DE LAS INFRACCIONES Y SANCIONES RELACIONADAS CON LAS RESPONSABILIDADES DE LOS FUNCIONARIOS REVESTIDOS DE FE PÚBLICA
 
 ###### Artículo 123.
 
@@ -2170,7 +2098,7 @@ XII. Traficar ilegalmente con los documentos o comprobantes de pago de prestacio
 
 XIII. Infringir otras disposiciones fiscales en forma no prevista en las precedentes; multas de cincuenta a ciento sesenta Unidades de Medida y Actualización.
 
-##### Sección SEXTA · DE LAS INFRACCIONES Y SANCIONES RELACIONADAS CON LAS DE LOS FUNCIONARIOS Y EMPLEADOS PUBLICOS
+##### SECCIÓN SEXTA · DE LAS INFRACCIONES Y SANCIONES RELACIONADAS CON LAS DE LOS FUNCIONARIOS Y EMPLEADOS PUBLICOS
 
 ###### Artículo 124.
 
@@ -2190,7 +2118,7 @@ VI. Presentar los informes, avisos, datos o documentos a que se refiere la fracc
 
 VII. Alterar los documentos Fiscales que tengan en su poder; de uno hasta ciento sesenta Unidades de Medida y Actualización.
 
-VIII. Asentar falsamente en el acta de visita correspondiente, que se ha dado cumplimiento a las disposiciones o incluir en las relativas dates (sic) falsos; de uno hasta ciento sesenta Unidades de Medida y Actualizasen (sic).
+VIII. Asentar falsamente en el acta de visita correspondiente, que se ha dado cumplimiento a las disposiciones o incluir en las relativas dates falsos; de uno hasta ciento sesenta Unidades de Medida y Actualizasen.
 
 IX. No practicar las visitas de inspección cuando tengan obligación de hacerlo; de uno hasta treinta Unidades de Medida y Actualización.
 
@@ -2214,13 +2142,13 @@ XVIII. Omitir la comprobación de la exactitud de los cálculos de Impuestos som
 
 XIX. Infringir disposiciones fiscales en forma distinta de las previstas en las fracciones anteriores; de uno a cien Unidades de Medida y Actualización.
 
-XX. Cuando no se deje citatorio, no se realice la diligencia a la hora exacta, llenar parcialmente los campos del acta de notificación, alterar los datos del acta de notificación, asentar datas (sic) falsos en el acta de notificación, no recabar la firma del contribuyente o del propio notificador, no circunstanciar los hechos cuando se niegue el contribuyente a recibir u oponer resistencia, realizar la diligencia fuera del horario normal, en general todos los actos dolosos que tengan el fin (sic) no hacer efectivo el crédito fiscal, a los notificadores, visitadores y ejecutores se les impondrá una multa de cinco a hasta diez Unidades de Medida y Actualización.
+XX. Cuando no se deje citatorio, no se realice la diligencia a la hora exacta, llenar parcialmente los campos del acta de notificación, alterar los datos del acta de notificación, asentar datas falsos en el acta de notificación, no recabar la firma del contribuyente o del propio notificador, no circunstanciar los hechos cuando se niegue el contribuyente a recibir u oponer resistencia, realizar la diligencia fuera del horario normal, en general todos los actos dolosos que tengan el fin no hacer efectivo el crédito fiscal, a los notificadores, visitadores y ejecutores se les impondrá una multa de cinco a hasta diez Unidades de Medida y Actualización.
 
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2023*
+*ADICIONADA, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 XXI. Dar de alta en el Registro Estatal de Contribuyentes, los vehículos de procedencia extranjera al amparo de documentos que no acrediten su legal estancia en el País y la propiedad del mismo, conforme lo establece el artículo 73 de la Ley de Hacienda del Estado de Guerrero, de 150 a 200 Unidades de Medida y Actualización.
 
-##### Sección SÉPTIMA · DE LAS INFRACCIONES Y SANCIONES CUYA RESPONSABILIDAD RECAE SOBRE TERCEROS
+##### SECCIÓN SÉPTIMA · DE LAS INFRACCIONES Y SANCIONES CUYA RESPONSABILIDAD RECAE SOBRE TERCEROS
 
 ###### Artículo 125.
 
@@ -2234,7 +2162,7 @@ III. Presentar los avisos, informes, datos y documentos de que habla en la fracc
 
 IV. Proporcionar los avisos, informes, datos o documentos a que se refieren las fracciones anteriores, alterados o falsificados; de \$100 hasta \$8,000 pesos el costo de la infracción.
 
-V. Autorizar o hacer constar documentos, inventarios, balances, asientos o dates (sic) falsos cuando actúen como contadores, peritos o testigos; de \$100 hasta \$8,000 pesos el costo de la infracción.
+V. Autorizar o hacer constar documentos, inventarios, balances, asientos o dates falsos cuando actúen como contadores, peritos o testigos; de \$100 hasta \$8,000 pesos el costo de la infracción.
 
 VI. Asesorar o aconsejar a los contribuyentes para evadir el pago de una prestación fiscal o para infringir las disposiciones fiscales, contribuir a la alteración, inscripción de cuentas, asientos o datos falsos en los libros de contabilidad o en los documentos que se expidan; de \$100 hasta \$5,000 pesos el costo de la infracción.
 
@@ -2264,11 +2192,13 @@ XVIII. No conservar los libros, documentos, correspondencia que les sean dejados
 
 XIX. Infringir disposiciones fiscales en formas distintas de las previstas en las fracciones precedentes; de \$100 hasta \$8,000 pesos el costo de la infracción.
 
-##### Sección OCTAVA · DE LAS INFRACCIONES Y SANCIONES CUYA RESPONSABILIDAD RECAE SOBRE PERSONAS PERITAS VALUADORAS DE BIENES INMUEBLES
+##### SECCIÓN OCTAVA · DE LAS INFRACCIONES Y SANCIONES CUYA RESPONSABILIDAD RECAE SOBRE PERSONAS PERITAS VALUADORAS DE BIENES INMUEBLES
+
+*REFORMADA, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 ###### Artículo 126.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 Son infracciones y sanciones cuya responsabilidad recae en las personas peritas valuadoras inscritas en el Registro de Peritos Valuadores con Fines Fiscales del Estado de Guerrero, cuando de las supervisiones realizadas a sus trabajos de valuación inmobiliaria, se detecten deficiencias por la incorrecta aplicación de los criterios de dicha valuación que afecten las bases de tributación, al efecto las autoridades fiscales les aplicarán las sanciones siguientes:
 
@@ -2278,11 +2208,11 @@ a) Cuando en la revisión de los avalúos se determine que los datos no correspo
 
 b) Por cambiar de domicilio fiscal sin dar el aviso correspondiente a la Secretaría de Finanzas y Administración.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 c) Por cualquier otro incumplimiento a las disposiciones normativas que establecen las Leyes de Hacienda del Estado, Reglamento de Valuación Inmobiliaria y del Registro de Peritos Valuadores con Fines Fiscales del Estado de Guerrero y al presente Código.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 d) Por la incorrecta aplicación de los valores unitarios de suelo y construcción y deficiente empleo de los factores de eficiencia por abajo de lo establecido en el Reglamento de Valuación Inmobiliaria y del Registro de Peritos Valuadores con Fines Fiscales del Estado de Guerrero.
 
@@ -2300,49 +2230,47 @@ III. Cancelación del registro por:
 
 a) Haber obtenido el registro con información y/o documentación falsa.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 b) Por violaciones graves y reiteradas a las disposiciones contenidas en la Ley de Hacienda del Estado, Reglamento de Valuación Inmobiliaria y del Registro de Peritos Valuadores con Fines Fiscales del Estado de Guerrero y al presente Código, relativos a la práctica y formulación de avalúos, y
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 c) Ser condenada o condenado mediante sentencia que cause ejecutoria y que amerite privación de la libertad.
 
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2023*
-
-d) Por haber utilizado información falsa o altere un avalúo ya autorizado, se aplicará lo previsto en el artículo 347 del Código Penal del Estado Libre y Soberano de Guerrero.
-
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO SEGUNDO PÁRRAFO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 A la persona perita valuadora que se le suspenda temporalmente, no podrá realizar avalúos con fines fiscales durante ese período, sujetándose su reinscripción a los requisitos establecidos en el Reglamento de Valuación Inmobiliaria y del Registro de Peritos Valuadores con Fines Fiscales del Estado de Guerrero. En el momento de la suspensión la persona perita valuadora, reportará los avalúos hechos hasta esta fecha, así como los pendientes, quedando apercibido de que los no reportados carecerán de validez.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO TERCER PÁRRAFO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
-El nombre y el número que les corresponderá a las personas peritas valuadoras registradas, así como de los que se les aplique la suspensión o cancelación del registro se hará del conocimiento a las instituciones siguientes:
+El nombre y el número que les corresponderá a los peritos valuadores registrados, así como de los que se les aplique la suspensión o cancelación del registro se hará del conocimiento de las siguientes instituciones:
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+a) Colegio de Valuadores Posgraduados del Estado de Guerrero A.C.
 
-a) Colegio de Valuadores Posgraduados del Estado de Guerrero A.C.;
-
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 b) Las personas titulares de las Notarías Públicas;
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+c) Dirección de Registro Público de la Propiedad, del Comercio y Crédito Agrícola.
 
-c) Dirección de Registro Público de la Propiedad, del Comercio y Crédito Agrícola;
+*DEROGADO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
-d) (DEROGADO, P.O. 29 DE DICIEMBRE DE 2023)
+d) Se deroga
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 e) Direcciones de Catastro Municipales.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO CUARTO PÁRRAFO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 Cuando las personas peritas valuadoras cometan alguna infracción distinta a las previstas en el presente capítulo, se hará del conocimiento de la autoridad competente, independientemente de la imposición de las sanciones previstas en este Código.
 
-*ADICIONADA, P.O. 29 DE DICIEMBRE DE 2023*
+*ADICIONADO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
+
+d) Por haber utilizado información falsa o altere un avalúo ya autorizado, se aplicará lo previsto en el artículo 347 del Código Penal del Estado Libre y Soberano de Guerrero.
+
+*ADICIONADA, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 IV. Multas.
 
@@ -2358,7 +2286,7 @@ d) Reportar fotografías no correspondientes al inmueble del avaluó;
 
 e) Modificación o alteración del avaluó certificado, y
 
-f) Deslindes catastrales no firmados o alterados.
+f) Deslindes catastrales no firmados o alterados
 
 2\. Se sancionará con una multa equivalente de 10 a 30 UMAS en General cuando exista omisión de cualquier información solicitada en el avaluó.
 
@@ -2366,7 +2294,7 @@ f) Deslindes catastrales no firmados o alterados.
 
 4\. En caso de la segunda reincidencia o persistencia de falsedad u omisión de la información, se procederá a aplicar una sanción de 500 a 1000 UMAS.
 
-#### Capítulo II · DE LOS DELITOS FISCALES
+#### CAPÍTULO II · DE LOS DELITOS FISCALES
 
 ###### Artículo 127.
 
@@ -2376,7 +2304,7 @@ Para proceder penalmente por los delitos previstos en este Código será necesar
 
 Para la procedencia de los delitos tipificados en los artículos 137 y 143 se requerirá querella de la Secretaría de Finanzas y Administración.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2024*
+*REFORMADO SEGUNDO PÁRRAFO, P.O. EDICIÓN No. 105 ALCANCE IV, DE FECHA MARTES 31 DE DICIEMBRE DE 2024*
 
 En los procesos por los delitos fiscales, la Secretaría de Finanzas y Administración, podrá solicitar la aplicación de soluciones alternas antes de que el Ministerio Público presente escrito de acusación ante la Jueza o Juez de Control competente, cuando las personas imputadas paguen las contribuciones originadas por los hechos imputados, las sanciones y los recargos respectivos, o bien estos créditos fiscales queden garantizados a satisfacción de la propia Secretaría. El acuerdo surtirá efectos respecto de las personas a que lo suscriban.
 
@@ -2432,7 +2360,7 @@ Para los efectos de este Código, el delito es continuado cuando se ejecuta con 
 
 ###### Artículo 135.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2024*
+*REFORMADO, P.O. EDICIÓN No. 105 ALCANCE IV, MARTES 31 DE DICIEMBRE DE 2024*
 
 En todo lo previsto en el presente Capítulo serán aplicables las reglas señaladas en el Código Nacional de Procedimientos Penales.
 
@@ -2478,9 +2406,9 @@ Cuando un particular o un servidor público, coopere o participe en cualquier fo
 
 ###### Artículo 142.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2024*
+*REFORMADO, P.O. EDICIÓN No. 105 ALCANCE IV, MARTES 31 DE DICIEMBRE DE 2024*
 
-Para la comprobación de los delitos previstos en los artículos 139 y 140, se deberá integrar a la Carpeta de Investigación, un dictamen de personas peritas en la materia, para en su caso, ser presentado como elemento de prueba en los términos que señala el Código Nacional de Procedimientos Penales, pudiéndose escuchar al afecto, la opinión de la Secretaría de Finanzas y Administración.
+Para la comprobación de los delitos previstos en los artículos 139 y 140, se deberá integrar a la Carpeta de Investigación, un dictamen de personas peritas en la materia, para en su caso, ser presentado como elemento de prueba en los términos que señala el Código Nacional de Procedimientos Penales, pudiéndose escuchar al afecto, la opinión de la Secretaría de Finanzas y Administración
 
 ###### Artículo 143.
 
@@ -2538,13 +2466,13 @@ La acción administrativa del Fisco del Estado, para la pena de los infractores 
 
 ###### Artículo 150 Bis.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2025*
+*ADICIONADO, P.O. EDICIÓN No. 102, DE FECHA MARTES 23 DE DICIEMBRE DE 2025*
 
 Se impondrá sanción de cuatro meses a dos años de prisión, a la persona y/o tercero que en perjuicio al Fisco del estado realice por acción u omisión y sin autorización de su superior, modifique, destruya, altere, copie o provoque perdida de información contenida en sistemas o equipos de informática pertenecientes a la autoridad fiscal, que estén protegidos por algún sistema de seguridad.
 
 ###### Artículo 150 Bis 1.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2025*
+*ADICIONADO, P.O. EDICIÓN No. 102, DE FECHA MARTES 23 DE DICIEMBRE DE 2025*
 
 Son responsables las personas servidoras públicas y se considerará falta administrativa grave, cuando:
 
@@ -2560,9 +2488,9 @@ V. Apruebe un pago, suscriba el comprobante u orden de pago por servicios presta
 
 La sanción se aplicará de acuerdo con el valor de los bienes y del perjuicio cometido.
 
-### Título CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO
+### TÍTULO CUARTO · DEL PROCEDIMIENTO ADMINISTRATIVO
 
-#### Capítulo I · DE LAS NOTIFICACIONES
+#### CAPÍTULO I · DE LAS NOTIFICACIONES
 
 ###### Artículo 151.
 
@@ -2576,17 +2504,17 @@ a) Personalmente o por correo certificado con acuse de recibo cuando se trate de
 
 Las notificaciones también se podrán efectuar en el último domicilio que el interesado haya señalado ante las autoridades fiscales. Asimismo, podrán realizarse en el domicilio que hubiere designado para recibir notificaciones al iniciar alguna instancia o en el curso de un procedimiento administrativo, tratándose de las actuaciones relacionadas con el trámite o la resolución de los mismos. A falta de señalamientos, se estará a lo establecido en el inciso b) fracción II de este artículo y los demás relativos del propio Código.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO TERCER PÁRRAFO DEL INCISO a), P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA VIERNES 29 DE DICIEMBRE DE 2023*
 
 Cuando la notificación se efectúe personalmente y la persona notificadora no encuentre a quien deba notificar, le dejará citatorio en el domicilio, señalando el día y la hora en que se actúa, y que el objeto del mismo es para que la persona destinataria de la notificación espere en dicho lugar a una hora fija del día hábil siguiente que se señale en el mismo; en caso de que en el domicilio no se encuentre alguna persona con quien pueda llevarse a cabo la diligencia o quien se encuentre se niegue a recibir el citatorio, éste se fijará en el acceso principal de dicho lugar y de ello, la persona notificadora levantará una acta circunstanciada.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO CUARTO PÁRRAFO DEL INCISO a), P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA VIERNES 29 DE DICIEMBRE DE 2023*
 
 El día y hora de la cita, la persona notificadora deberá constituirse en el domicilio de la persona interesada, y deberá requerir nuevamente la presencia de la persona destinataria y notificarle, pero si la persona citada o su representante legal no acudiera a la cita, se practicará la diligencia con quien se encuentre en el domicilio o en su defecto con una persona vecina o vecino. En caso de que estos últimos se negasen a recibir la notificación, ésta se hará por cualquiera de los medios previstos en esta fracción.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO QUINTO PÁRRAFO DEL INCISO a), P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA VIERNES 29 DE DICIEMBRE DE 2023*
 
-En el momento de la notificación se entregará a la persona que se notifica o a la persona con quien se entienda la diligencia, copia del documento a que se refiere la notificación, asentándose razón por la persona notificadora.
+En el momento de la notificación se entregará al notificado o, a la persona con quien se entienda la diligencia, copia del documento a que se refiere la notificación, asentándose razón por el notificador.
 
 Las notificaciones practicadas en los términos de los párrafos anteriores se tendrán por hechas en forma legal.
 
@@ -2594,7 +2522,7 @@ b) Por edicto que se publique una sola vez en el Periódico Oficial del Estado y
 
 c) Por estrados, cuando la persona a quien deba notificarse desaparezca después de haberse iniciado tanto el procedimiento administrativo de ejecución, como después de haberse iniciado las facultades de comprobación, se opongan a la diligencia de notificación o no haya notificado su cambio de domicilio, después de que la autoridad le haya notificado la orden de visita o un crédito fiscal y antes que este se haya garantizado, pagado o quedado sin efecto y en los demás casos que señalen las leyes fiscales. Esta notificación se hará fijando durante 10 días hábiles el documento que se pretenda notificar en un sitio abierto al público de la oficina de la autoridad que efectúe la notificación y publicando el documento citado, durante el mismo plazo, en la página electrónica que al efecto establezcan las autoridades fiscales, dicho plazo se contará a partir del día siguiente a aquél en que el documento fue publicado. La autoridad deberá dejar constancia de ello en el expediente respectivo. En estos casos, se tendrá como fecha de notificación la del decimoprimer día hábil contado a partir del día siguiente a aquél en el que se hubiera fijado o publicado el documento.
 
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2023*
+*ADICIONADO PÁRRAFO AL INCISO c), P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA VIERNES 29 DE DICIEMBRE DE 2023*
 
 Aunado al párrafo que antecede, la autoridad dejará constancia en acta debidamente circunstanciada del inicio de la publicación electrónica y también deberá circunstanciar claramente el día del vencimiento de la publicación donde se levantó por el término transcurrido.
 
@@ -2606,95 +2534,91 @@ f) Por buzón tributario.
 
 Si las notificaciones se refieren a requerimientos para el cumplimiento de obligaciones no satisfechas dentro de los plazos legales, se causarán a cargo de quien incurrió en el incumplimiento, honorarios por la cantidad de 5.29 unidades de medidas y actualización.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2025*
+*ADICIONADO PÁRRAFO TERCERO, P.O. EDICIÓN No. 102, DE FECHA MARTES 23 DE DICIEMBRE DE 2025*
 
 La notificación electrónica de documentos digitales se realizará en el buzón tributario conforme a los lineamientos que para tales efectos establezca la Secretaría de Finanzas y Administración. La facultad mencionada podrá también ser ejercida por los organismos fiscales autónomos.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2025*
+*ADICIONADO PÁRRAFO CUARTO, P.O. EDICIÓN No. 102, DE FECHA MARTES 23 DE DICIEMBRE DE 2025*
 
 El acuse de recibo consistirá en el documento digital con firma electrónica avanzada que transmita la persona destinataria al abrir el documento digital que le haya sido enviado.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2025*
+*ADICIONADO PÁRRAFO QUINTO, P.O. EDICIÓN No. 102, DE FECHA MARTES 23 DE DICIEMBRE DE 2025*
 
 Las notificaciones electrónicas, se tendrán por realizadas cuando se genere el acuse de recibo electrónico en el que conste la fecha y hora en que la persona contribuyente se autenticó para abrir el documento a notificar.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2025*
+*ADICIONADO PÁRRAFO SEXTO, P.O. EDICIÓN No. 102, DE FECHA MARTES 23 DE DICIEMBRE DE 2025*
 
 Previo a la realización de la notificación electrónica, a la persona contribuyente le será enviado un aviso mediante el mecanismo designado por éste, en términos del segundo párrafo del inciso d) de la fracción XIV del artículo 91 de este Código.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2025*
+*ADICIONADO PÁRRAFO SÉPTIMO, P.O. EDICIÓN No. 102, DE FECHA MARTES 23 DE DICIEMBRE DE 2025*
 
 Las personas contribuyentes contarán con tres días para abrir los documentos digitales pendientes de notificar. Dicho plazo se contará a partir del día siguiente a aquél en que le sea enviado el aviso al que se refiere el párrafo anterior.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2025*
+*ADICIONADO PÁRRAFO OCTAVO, P.O. EDICIÓN No. 102, DE FECHA MARTES 23 DE DICIEMBRE DE 2025*
 
 En caso de que la persona contribuyente no abra el documento digital en el plazo señalado, la notificación electrónica se tendrá por realizada al cuarto día, contado a partir del día siguiente a aquél en que le fue enviado el referido aviso.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2025*
+*ADICIONADO PÁRRAFO NOVENO, P.O. EDICIÓN No. 102, DE FECHA MARTES 23 DE DICIEMBRE DE 2025*
 
 La clave de seguridad será personal, intransferible y de uso confidencial, por lo que la persona contribuyente será responsable del uso que dé a la misma para abrir el documento digital que le haya sido enviado.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2025*
+*ADICIONADO PÁRRAFO DÉCIMO, P.O. EDICIÓN No. 102, DE FECHA MARTES 23 DE DICIEMBRE DE 2025*
 
 El acuse de recibo también podrá consistir en el documento digital con firma electrónica avanzada que genere la persona destinataria del documento remitido al autenticarse en el medio por el cual le haya sido enviado el citado documento.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2025*
+*ADICIONADO PÁRRAFO DÉCIMO PRIMERO, P.O. EDICIÓN No. 102, DE FECHA MARTES 23 DE DICIEMBRE DE 2025*
 
 Las notificaciones electrónicas estarán disponibles en el portal de Internet establecido al efecto por las autoridades fiscales y podrán imprimirse para la persona interesada, dicha impresión contendrá un sello digital que lo autentifique.
 
-*ADICIONADO, P.O. 23 DE DICIEMBRE DE 2025*
+*ADICIONADO PÁRRAFO DÉCIMO SEGUNDO, P.O. EDICIÓN No. 102, DE FECHA MARTES 23 DE DICIEMBRE DE 2025*
 
 Las notificaciones en el buzón tributario serán emitidas anexando el sello digital correspondiente, conforme a lo señalado en el artículo 153, fracción VI de este Código.
 
 ###### Artículo 152.
 
-Las notificaciones también podrán hacerse en las oficinas de las autoridades fiscales, si las personas a quienes se tiene que notificar se presentaren en las mismas. Gozarán de plena validez y legalidad, la notificación realizada con quien deba entenderse, aun cuando no se efectúe en el domicilio respectivo o en las oficinas de las autoridades fiscales, siempre y cuando se apegue a lo dispuesto por (sic) artículo 16 del presente ordenamiento.
+Las notificaciones también podrán hacerse en las oficinas de las autoridades fiscales, si las personas a quienes se tiene que notificar se presentaren en las mismas. Gozarán de plena validez y legalidad, la notificación realizada con quien deba entenderse, aun cuando no se efectúe en el domicilio respectivo o en las oficinas de las autoridades fiscales, siempre y cuando se apegue a lo dispuesto por artículo 16 del presente ordenamiento.
 
 ###### Artículo 153.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 Los actos administrativos que se deban notificar contarán con los elementos siguientes:
 
 I. Constar por escrito en documento impreso o digital.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2025*
+*REFORMADO PÁRRAFO SEGUNDO, P.O. EDICIÓN No. 102, DE FECHA MARTES 23 DE DICIEMBRE DE 2025*
 
 Tratándose de actos administrativos que consten en documentos digitales y deban ser notificados personalmente o por medio del buzón tributario, deberán transmitirse codificados a las personas destinatarias signadas con la firma electrónica avanzada avalada por la autoridad competente en materia de transformación digital.
 
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADA, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 II. Señalar nombre, razón social o domicilio de la persona contribuyente a quien va dirigido, o en su caso a la persona que la represente legalmente o sea su apoderada legal; cuando se ignore el nombre de la persona a la que va dirigido se señalarán los datos suficientes que permitan su identificación.
 
 III. Señalar la autoridad que lo emite, así como el lugar y fecha de emisión.
 
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADA, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
-IV. Estar fundado, motivado y expresar la resolución determinante del objeto o propósito de que se trate.
+IV. Estar fundado, motivado y expresar la resolución determinante del objeto o propósito de que se trate
 
 V. Puntos resolutivos.
 
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADA, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 VI. Ostentar, de puño y letra, la firma de la persona servidora pública competente y, en el caso de resoluciones administrativas que consten en documentos digitales, deberán contener la firma electrónica avanzada de la persona servidora pública competente, la que tendrá el mismo valor que la firma autógrafa.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO SEGUNDO PÁRRAFO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 En caso de resoluciones administrativas que consten en documentos impresos, la persona servidora pública competente podrá emitir la resolución plasmando en el documento impreso un sello expresado en caracteres, generado mediante el uso de su firma electrónica avanzada y amparada por un certificado vigente a la fecha de la resolución.
 
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 29 DE DICIEMBRE DE 2023*
+Para dichos efectos, la impresión de caracteres consistente en el sello resultado del acto de firmar con la firma electrónica avanzada amparada por un certificado vigente a la fecha de la resolución, que se encuentre contenida en el documento impreso, producirá los mismos efectos que las Leyes otorgan a los documentos con firma autógrafa, teniendo el mismo valor probatorio.
 
-Para dichos efectos, la impresión de caracteres consistente en el sello resultado del acto de firmar con la firma electrónica avanzada amparada por un certificado vigente a la fecha de la resolución, que se encuentre contenida en el documento impreso, producirá los mismos efectos que las leyes otorgan a los documentos con firma autógrafa, teniendo el mismo valor probatorio.
-
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO CUARTO PÁRRAFO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 Asimismo, la integridad y autoría del documento impreso que contenga la impresión del sello resultado de la firma electrónica avanzada y amparada por un certificado vigente a la fecha de la resolución, será verificable mediante el método de remisión al documento original con la clave pública de la persona autora.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO QUINTO PÁRRAFO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
-Cuando se ignore el nombre de la persona a la que vaya dirigida el acto administrativo que se pretenda notificar, se señalarán los datos suficientes que permitan su identificación.
-
-Si se trata de resoluciones administrativas que determinen la responsabilidad solidaria se señalará, además, la causa legal de la responsabilidad.
+Cuando se ignore el nombre de la persona a la que vaya dirigida el acto administrativo que se pretenda notificar, se señalarán los datos suficientes que permitan su identificación. Si se trata de resoluciones administrativas que determinen la responsabilidad solidaria se señalará, además, la causa legal de la responsabilidad.
 
 ###### Artículo 154.
 
@@ -2706,23 +2630,23 @@ II. Las que se hagan por telegrama desde el día siguiente al de la fecha en que
 
 III. Las que se practiquen por oficio:
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 a) Desde el día hábil siguiente en que lo reciba el destinatario o quien lo represente.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 b) Desde el día hábil siguiente a aquél en que se entregue a través de una persona servidora pública de una dependencia fiscal, o se trate de notificaciones por correo certificado con acuse de recibo.
 
 IV. Las que se hagan por edicto desde el día siguiente hábil al de la última publicación.
 
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADA, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 V. Desde la fecha en que la persona interesada o la persona que la represente manifieste que conoce la resolución o acuerdo respectivo si lo hacen con anterioridad a la fecha en que la notificación deba surtir efectos, de acuerdo con las fracciones anteriores.
 
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADA, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
-VI. Las que se hagan por estrados, se tendrá como fecha de notificación, la del décimo primer día hábil contado a partir del día siguiente a aquel en que se haya fijado y publicado el documento.
+VI. Las que se hagan por estrados, se tendrá como fecha de notificación, la del décimo sexto día hábil contado a partir del día siguiente a aquel en que se hubiera fijado y publicado el documento.
 
 ###### Artículo 155.
 
@@ -2746,9 +2670,9 @@ Sólo cuando estén abiertas al público las oficinas fiscales se efectuarán ac
 
 Queda prohibido por habilitación que produzca o pueda producir el efecto de que se otorgue un nuevo plazo para interponer el recurso que concede este Código.
 
-#### Capítulo II · DEL PROCEDIMIENTO ADMINISTRATIVO DE EJECUCIÓN
+#### CAPÍTULO II · DEL PROCEDIMIENTO ADMINISTRATIVO DE EJECUCIÓN
 
-##### Sección PRIMERA · DEL REQUERIMIENTO DE PAGO
+##### SECCIÓN PRIMERA · DEL REQUERIMIENTO DE PAGO
 
 ###### Artículo 159.
 
@@ -2758,7 +2682,7 @@ En ningún caso se aplicará el procedimiento administrativo de ejecución, para
 
 ###### Artículo 159 Bis.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2024*
+*REFORMADO, P.O. EDICIÓN No. 105 ALCANCE IV, MARTES 31 DE DICIEMBRE DE 2024*
 
 Las autoridades de Cobro Coactivo señaladas en las fracciones VI, VII y X del artículo 11 de este Código, en el ejercicio de sus facultades implementarán el procedimiento administrativo de ejecución para hacer efectivo los créditos y multas de carácter no fiscal, a las autoridades administrativas federales y estatales, así como infractores domiciliados dentro de la circunscripción territorial del estado de Guerrero.
 
@@ -2776,11 +2700,11 @@ I. Si la exigibilidad se origina por situaciones previstas en el artículo 53 de
 
 II. Al día siguiente de vencido el plazo para el pago del crédito fiscal respectivo, la dependencia recaudadora donde radique el cobro, formulará la liquidación del adeudo e iniciará el procedimiento administrativo de ejecución, con mandamiento debidamente motivado y fundado, ordenando que se notifique al deudor el crédito determinado a su cargo, para que efectúe el pago en la caja de la propia dependencia, dentro de los cinco días siguientes a aquel en que surta efectos la notificación, precisando que el cumplimiento del pago dentro del plazo antes mencionado, no exime al contribuyente de cubrir la sanción a que se ha hecho acreedor conforme a lo dispuesto por el artículo 122 de este Código.
 
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADA, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 III. Para el caso de que se haya celebrado convenio con la persona deudora para el pago a plazos de un crédito vencido y uno de ellos no sea cubierto oportunamente, se dará por terminado el convenio, procediéndose a cobrar la totalidad del crédito determinado, como lo señalan las fracciones precedentes.
 
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADA, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 IV. Transcurrido el término que señala la fracción anterior, se ordenará requerir a la persona deudora para que se efectúe el pago y en caso de no hacerlo en la misma diligencia se le embargarán bienes de su propiedad suficientes para cubrir el crédito fiscal y sus accesorios.
 
@@ -2792,29 +2716,29 @@ I. Por el requerimiento señalado en el primer párrafo del artículo 173 de est
 
 II. Por la de remate, enajenación fuera de remate o adjudicación al Fisco estatal.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2024*
+*REFORMADO SEGUNDO PÁRRAFO, P.O. EDICIÓN No. 105 ALCANCE IV, MARTES 31 DE DICIEMBRE DE 2024*
 
-Cuando en los casos de las fracciones anteriores el 2% del crédito sea inferior a \$560.00 (Quinientos sesenta pesos 00/100 M.N.), se cobrará esta cantidad en vez del 2% del crédito.
+Cuando en los casos de las fracciones anteriores el 2% del crédito sea inferior a \$560.00 (Quinientos sesenta pesos 00/100 M.N.), se cobrará esta cantidad en vez del 2% del crédito
 
 En ningún caso los gastos de ejecución, por cada una de las diligencias a que se refiere este artículo, excluyendo las erogaciones extraordinarias, podrán excederse de la cantidad equivalente a dos Unidades de Medida y Actualización elevadas al año.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO CUARTO PÁRRAFO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 Asimismo, se pagarán por concepto de gastos de ejecución las erogaciones extraordinarias en que se incurra con motivo del procedimiento administrativo de ejecución, las que únicamente comprenderán los gastos de transporte de los bienes embargados, de avalúo, de impresión y publicación de convocatorias y edictos, de inscripción o cancelación de gravámenes en el Registro Público de la propiedad, del Comercio y Crédito Agrícola que corresponda, a los erogados por la obtención del certificado de libertad de gravámenes, los honorarios de las personas depositarias y de las personas peritas valuadoras, así como los honorarios de las personas que contraten las personas interventoras.
 
 Los gastos de ejecución se determinarán por la autoridad ejecutora debiendo pagarse junto con los demás créditos fiscales, salvo que se interponga el recurso de oposición al procedimiento administrativo de ejecución.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO ANTEPENÚLTIMO PÁRRAFO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 Los ingresos recaudados por concepto de gastos de ejecución, se destinarán al establecimiento de un fondo revolvente para gastos de cobranza, para programas de fomento con el público en general del cumplimiento de las obligaciones fiscales, para financiar los programas de formación de personas servidoras públicas fiscales, salvo que por Ley estén destinados a otros fines. El destino de estos ingresos será con independencia del presupuesto que tengan asignado las autoridades fiscales estatales.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO ÚLTIMO PÁRRAFO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 No se ejecutarán los actos administrativos cuando se garantice el interés fiscal, satisfaciendo los requisitos legales. Tampoco se ejecutará el acto que determine un crédito fiscal hasta que venza el plazo de treinta días hábiles. Si dentro de dicho plazo se acredita la impugnación que se haya intentado y se garantiza el interés fiscal satisfaciendo los requisitos legales, se suspenderá el Procedimiento Administrativo de Ejecución.
 
 ###### Artículo 163.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 El requerimiento se hará personalmente, pero cuando la persona deudora no se encuentre en la primera búsqueda, se procederá en los términos del artículo 151 fracción II inciso a), de esté Código.
 
@@ -2826,37 +2750,33 @@ Cuando la autoridad fiscal por cualquier motivo no haya localizado al deudor o a
 
 Para iniciar un procedimiento de cobro en contra de un responsable solidario de crédito fiscal, será necesario hacerle notificación en la que se expresará:
 
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADA, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 I. Nombre de la persona contribuyente;
 
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
+II. La resolución de la que se derive el crédito fiscal y el monto de éste.
 
-II. La resolución de la que se derive el crédito fiscal y el monto de éste;
+III. Los motivos y fundamentos por los que se considere responsable del crédito; y
 
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
-
-III. Los motivos y fundamentos por los que se considere responsable del crédito, y
-
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADA, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 IV. El plazo para el pago, el cual será de seis días hábiles salvo que la Ley señale otro.
 
-##### Sección SEGUNDA · DEL EMBARGO
+##### SECCIÓN SEGUNDA · DEL EMBARGO
 
 ###### Artículo 166.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 Se podrá practicar embargo precautorio, sobre los bienes o la negociación de la persona contribuyente conforme a lo establecido en el presente Código.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO SEGUNDO PÁRRAFO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 Procederá el embargo precautorio cuando la persona contribuyente:
 
-a) Haya desocupado el domicilio fiscal sin haber presentado el aviso de cambio de domicilio, después de haberse envido (sic) la determinación respectiva.
+a) Haya desocupado el domicilio fiscal sin haber presentado el aviso de cambio de domicilio, después de haberse envido la determinación respectiva.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 b) Se oponga a la práctica de la notificación de la determinación de los créditos fiscales correspondientes.
 
@@ -2920,47 +2840,35 @@ Para los efectos de este Código, se entenderá como entidad financiera a las in
 
 ###### Artículo 170.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 La persona ejecutora trabará embargo sobre los bienes bastantes para garantizar los créditos fiscales pendientes de pago y los gastos de ejecución, poniendo todo lo embargado, previa identificación, bajo la guarda de los depositarios que sean necesarios y que los haya designado anticipadamente la Secretaría de Finanzas y Administración, cuando no haya tal designación, la persona ejecutora podrá designarlo en el mismo acto de la diligencia.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
-
 Con excepción de los bienes a que se refiere el inciso f) del artículo 168 de este Código, los bienes embargados precautoriamente podrán, desde el momento en que se notifique el mismo y hasta que se levante, dejarse en posesión de la persona contribuyente, siempre que para estos efectos actúe como depositario en los términos establecidos en el artículo 189, del presente Código.
-
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
 
 La persona contribuyente que actúe como depositario, deberá rendir cuentas a la autoridad fiscal competente respecto de la existencia física de los bienes que se encuentren bajo su custodia, dentro de los tres días hábiles siguientes a la fecha en que les sea solicitado.
 
 Salvo tratándose de los bienes a que se refiere el artículo 174 de este Código, la autoridad fiscal deberá ordenar el levantamiento del embargo precautorio a más tardar al tercer día hábil siguiente a aquél en que se acredite que cesó la conducta que dio origen al embargo precautorio, o bien, que existe orden de suspensión emitida por autoridad competente.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
-
 La autoridad requerirá a la persona obligada para que dentro del término de diez días hábiles desvirtúe el monto por el que se realizó el embargo. El embargo quedará sin efecto cuando la persona contribuyente cumpla con el requerimiento de pago.
 
 ###### Artículo 171.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 Las autoridades fiscales, una vez que haya transcurrido el término de treinta días hábiles de la notificación del crédito fiscal, a que se refiere la fracción I del artículo 42 del presente Código, sin que se haya realizado el pago del mismo procederán a requerir a la persona contribuyente deudora, y en caso de no efectuar el pago en el acto procederán como sigue:
-
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
 
 I. A embargar bienes suficientes para en su caso rematarlos, enajenarlos fuera de subasta o adjudicarlos a favor del fisco estatal.
 
 II. A embargar negociaciones con todo lo que de hecho y por derecho les corresponda, a fin de obtener, mediante la intervención de ellos, los ingresos necesarios que permitan satisfacer el crédito fiscal y los accesorios legales.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
-
 El embargo de bienes raíces, de derechos reales o negociaciones de cualquier género se inscribirá en el Registro Público de la Propiedad, del Comercio y Crédito Agrícola que le pertenezca, de acuerdo a la ubicación del bien, derechos reales o en el domicilio fiscal de la persona contribuyente, según corresponda, en atención a la naturaleza de los bienes o derechos de que se trate.
-
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
 
 El aseguramiento de bienes podrá realizarse a petición de la persona interesada para garantizar un crédito fiscal.
 
 ###### Artículo 172.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE DICIEMBRE DE 2025*
+*REFORMADO PÁRRAFO PRIMERO, P.O. EDICIÓN No. 102, DE FECHA MARTES 23 DE DICIEMBRE DE 2025*
 
 La autoridad fiscal, tratándose de créditos firmes y exigibles, podrá llevar a cabo el embargo de bienes, por buzón tributario, estrados o edictos, siempre que se trate de los siguientes:
 
@@ -3006,7 +2914,7 @@ VII. Negociaciones comerciales, industriales y agrícolas.
 
 VIII. Créditos o derechos no comprendidos en la fracción III de este artículo.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO SEGUNDO PÁRRAFO DE LA FRACC.VIII, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 La persona con quien se entienda la diligencia de embargo podrá designar dos personas que atestigüen, y si no lo hiciera o al terminar la diligencia las personas designadas para atestiguar se nieguen a firmar, así lo hará constar la persona ejecutora en el acta, debiendo la persona ejecutora nombrar las personas que atestigüen de entre las personas que se encuentren presentes en el momento del acto del embargo, sin que tales circunstancias afecten la legalidad de éste.
 
@@ -3050,7 +2958,7 @@ IV. La autoridad realice visitas a contribuyentes con locales, puestos fijos o s
 
 De las fracciones anteriores, la autoridad que practique el aseguramiento deberá levantar acta circunstanciada en la que precise las razones para hacerlo.
 
-El aseguramiento precautorio quedará sin efectos si la autoridad no emite, dentro de los plazos a que se refieren los artículos 99 fracción IX y 102 de este Código en el caso de las fracciones II y III, y de 18 meses en el de las fracciones I y IV, contados desde la fecha en que fue practicado (sic) resolución en la que se determinen créditos fiscales. Si dentro de los plazos señalados la autoridad determina algún crédito, dejará de surtir efectos el aseguramiento precautorio y se proseguirá el procedimiento administrativo de ejecución conforme a las disposiciones de este capítulo, debiendo dejar constancia de la resolución y de la notificación de la misma en el expediente de ejecución.
+El aseguramiento precautorio quedará sin efectos si la autoridad no emite, dentro de los plazos a que se refieren los artículos 99 fracción IX y 102 de este Código en el caso de las fracciones II y III, y de 18 meses en el de las fracciones I y IV, contados desde la fecha en que fue practicado resolución en la que se determinen créditos fiscales. Si dentro de los plazos señalados la autoridad determina algún crédito, dejará de surtir efectos el aseguramiento precautorio y se proseguirá el procedimiento administrativo de ejecución conforme a las disposiciones de este capítulo, debiendo dejar constancia de la resolución y de la notificación de la misma en el expediente de ejecución.
 
 ###### Artículo 179.
 
@@ -3064,7 +2972,7 @@ No obstante que los bienes señalados para la traba de ejecución estén ya emba
 
 Si los bienes señalados para la ejecución hubieren sido ya embargados por parte de autoridades fiscales, federales o estatales se practicará el embargo entregándose los bienes a depositarios que designe la autoridad superior y se dará aviso a la autoridad federal o estatal.
 
-En caso de inconformidad, la controversia resultante será resuelta por los tribunales competentes, en tanto se resuelve el procedimiento respectivo, se hará (sic) aplicación del producto del remate, salvo que se garantice el interés fiscal a satisfacción de la Secretaría de Finanzas y Administración.
+En caso de inconformidad, la controversia resultante será resuelta por los tribunales competentes, en tanto se resuelve el procedimiento respectivo, se hará aplicación del producto del remate, salvo que se garantice el interés fiscal a satisfacción de la Secretaría de Finanzas y Administración.
 
 ###### Artículo 181.
 
@@ -3098,13 +3006,13 @@ XIII. Las tierras ejidales, no se incluyen en esta excepción las edificaciones 
 
 ###### Artículo 182.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 La persona ejecutora trabará embargo sobre los bienes bastantes para garantizar los créditos pendientes de pago y los gastos de ejecución, poniendo todo lo embargado, previa identificación de cada bien, bajo la guarda de los depositarios que sean necesarios y que los haya designado anticipadamente la Secretaría de Finanzas y Administración. Cuando no existiera tal designación, la persona ejecutora podrá designarla en el mismo acto de la diligencia, pudiendo recaer el nombramiento en la persona contribuyente deudora.
 
 ###### Artículo 183.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 El embargo de bienes será notificado personalmente por la persona ejecutora a las personas deudoras de créditos para que hagan el pago de las cantidades respectivas en las cajas de la Secretaría de Finanzas y Administración.
 
@@ -3158,13 +3066,13 @@ V. Ejercitar ante las autoridades competentes las acciones y actos necesarios pa
 
 VI. Erogar los gastos de administración, mediante aprobación de la oficina ejecutora, cuando sean depositarios administradores o ministrar el importe de tales gastos previa la comprobación procedente, si sólo fueron depositarios interventores.
 
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADA, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
-VII. La persona depositaria, deberá rendir cuentas a la autoridad fiscal competente respecto de la existencia física de los bienes que se encuentren bajo su custodia, dentro de los tres días hábiles siguientes a la fecha en que les sea solicitado.
+VII. La persona depositaria, deberá rendir cuentas a la autoridad fiscal competente respecto de la existencia física de los bienes que se encuentren bajo su custodia, dentro de los tres días hábiles siguientes a la fecha en que les sea solicitado
 
 VIII. El depositario interventor que tuviere conocimiento de irregularidades en el manejo de las negociaciones sujetas a embargo o de operaciones que pongan en peligro los intereses del Fisco estatal, dictará las medidas provisionales urgentes que estime necesarias para proteger intereses y dará cuenta a la oficina ejecutora, la que podrá ratificarlas o modificarlas.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO SEGUNDO PÁRRAFO DE LA FRACC. VIII, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 Cuando las medidas a que se refiere esta fracción no sean acatadas, la oficina ejecutora ordenará que cese la intervención con cargo a la caja y se convierta en administración.
 
@@ -3186,7 +3094,7 @@ El interventor administrador recibirá por concepto de honorarios como pago por 
 
 ###### Artículo 192.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 El embargo de bienes raíces, de derechos reales o de negociaciones de cualquier género, se inscribirá en el Registro Público de la Propiedad, del Comercio y Crédito Agrícola correspondiente.
 
@@ -3196,7 +3104,7 @@ Cuando los bienes raíces, derechos reales o negociaciones queden comprendidos e
 
 Los embargos administrativos podrán ampliarse en cualquier momento mediante el Procedimiento de Ejecución, cuando la Secretaría de Finanzas y Administración estime, además, que los bienes embargados son insuficientes para cubrir las prestaciones fiscales omitidas y los vencimientos inmediatos.
 
-##### Sección TERCERA · DE LOS REMATES
+##### SECCIÓN TERCERA · DE LOS REMATES
 
 ###### Artículo 194.
 
@@ -3206,7 +3114,7 @@ I. A partir del día siguiente a aquél en que se hubiese fijado la base para el
 
 II. Cuando el embargado no proponga comprador dentro de los plazos a que se refiere el artículo 215 de este Código.
 
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADA, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 III. Al quedar firme la resolución confirmatoria del acto impugnado, recaída en los medios de defensa que se hayan interpuesto.
 
@@ -3214,7 +3122,7 @@ III. Al quedar firme la resolución confirmatoria del acto impugnado, recaída e
 
 Salvo los casos en que este Código autoriza, toda enajenación se hará en subasta pública que se celebrará en el local de la oficina ejecutora.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO SEGUNDO PÁRRAFO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 La Secretaría de Finanzas y Administración con objeto de un mayor rendimiento, podrá designar otro lugar para la enajenación y ordenar que los bienes embargados se vendan en lote, fracciones o piezas separadas.
 
@@ -3238,11 +3146,11 @@ La publicación de la convocatoria se hará cuando menos diez días antes de la 
 
 La convocatoria se fijará en un sitio visible y usual de la oficina ejecutora y en los lugares públicos que se juzgue conveniente.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO CUARTO PÁRRAFO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
-Cuando el valor de los muebles exceda cinco Unidades de Medida y Actualización elevadas al año, la convocatoria se publicará en el Periódico Oficial del Gobierno del Estado de Guerrero y en uno de los periódicos de mayor circulación sí existiera, dentro de la circunscripción territorial de la oficina ejecutora, dos veces de siete en siete días.
+Cuando el valor de los muebles exceda cinco Unidades de Medida y Actualización elevadas al año. La convocatoria se publicará en el Periódico Oficial del Gobierno del Estado y en uno de los periódicos de mayor circulación sí lo hubiere dentro de la circunscripción de la oficina ejecutora, dos veces de siete en siete días.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO QUINTO PÁRRAFO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 En todo caso a petición de la persona deudora y previo pago del costo, la oficina ejecutora puede ordenar una publicidad más amplia, dentro del plazo señalado en el 1er. párrafo de este artículo.
 
@@ -3318,7 +3226,7 @@ Tan pronto como el postor hubiere cumplido con los requisitos a que se refiere e
 
 ###### Artículo 208.
 
-Si los bienes rematados fueran muebles o inmuebles, cuyo valor exceda de dos mil Unidades de Medida y Actualización, la oficina ejecutora, dentro de un plazo de cinco días, enviará el expediente al Secretario de Finanzas y Administración para que previa revisión apruebe el remate, si se encuentra ajustado a las normas que lo rigen; si la resolución es negativa, el remate que haya hecho la oficina ejecutora quedará sin efecto y e! (sic) postor sólo tendrá derecho a que se le devuelva el depósito que hubiere constituido.
+Si los bienes rematados fueran muebles o inmuebles, cuyo valor exceda de dos mil Unidades de Medida y Actualización, la oficina ejecutora, dentro de un plazo de cinco días, enviará el expediente al Secretario de Finanzas y Administración para que previa revisión apruebe el remate, si se encuentra ajustado a las normas que lo rigen; si la resolución es negativa, el remate que haya hecho la oficina ejecutora quedará sin efecto y e! postor sólo tendrá derecho a que se le devuelva el depósito que hubiere constituido.
 
 Aprobado el remate de bienes raíces se le comunicará el postor para que, dentro del plazo de cinco días, entere a la caja de la oficina ejecutora la cantidad de contado ofrecida en su postura aceptada.
 
@@ -3328,7 +3236,7 @@ La propia escritura consignará garantía hipotecaria a favor del Gobierno del E
 
 ###### Artículo 209.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO PRIMER PÁRRAFO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 Los bienes inmuebles pasarán a ser propiedad del postor libres de todo gravamen y a fin de que se cancele los que reportaran, la persona jefa de la oficina ejecutora que finque el remate deberá comunicar al Registro Público de la Propiedad, del Comercio y Crédito Agrícola que corresponda, la tramitación correspondiente de dominio de los inmuebles.
 
@@ -3368,7 +3276,7 @@ Cuando hubiere varios créditos, la aplicación se hará por orden de antigüeda
 
 ###### Artículo 213.
 
-Si hubiere otros acreedores, los derechos del fisco estatal se determinarán de acuerdo con la relación que establece (sic) las reglas que señalan los artículos 28 y 29 del presente ordenamiento.
+Si hubiere otros acreedores, los derechos del fisco estatal se determinarán de acuerdo con la relación que establece las reglas que señalan los artículos 28 y 29 del presente ordenamiento.
 
 ###### Artículo 214.
 
@@ -3398,7 +3306,7 @@ Las cantidades excedentes después de haber hecho la aplicación del producto de
 
 En caso de conflicto, el remanente permanecerá en depósito en la oficina exactora. En tanto resuelvan los tribunales judiciales competentes.
 
-##### Sección CUARTA · LAS TERCERÍAS
+##### SECCIÓN CUARTA · LAS TERCERÍAS
 
 ###### Artículo 217.
 
@@ -3446,7 +3354,7 @@ XI. Vencido el plazo para la rendición de las pruebas, la autoridad dictará re
 
 ###### Artículo 221.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 Para determinar la preferencia de los créditos fiscales en las tercerías, se estará a lo establecido en el artículo 214 de este Código.
 
@@ -3466,13 +3374,13 @@ III. En caso de conflicto, las cantidades de dinero o valores que contribuyan al
 
 ###### Artículo 224.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*REFORMADO, P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA 29 DE DICIEMBRE DE 2023*
 
 Si la persona recurrente tiene su domicilio en población distinta del lugar en que reside la autoridad citada, podrá enviar su escrito dentro del mismo término, por correo certificado con acuse de recibo, o bien presentarlo ante la autoridad que le haya notificado la resolución o por buzón tributario mediante el uso de su firma electrónica avanzada. En estos casos se tendrá como fecha de presentación del escrito respectivo, la del día en que se entregue en la oficina de correos, o ante la autoridad que efectuó la notificación o en la fecha que certifique la plataforma del buzón tributario.
 
-### Título QUINTO · DE LOS RECURSOS ADMINISTRATIVOS
+### TÍTULO QUINTO · DE LOS RECURSOS ADMINISTRATIVOS
 
-#### Capítulo PRIMERO · DISPOSICIONES GENERALES
+#### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 ###### Artículo 225.
 
@@ -3486,11 +3394,11 @@ I. Se interpondrá por el recurrente, el cual deberá satisfacer los requisitos 
 
 Cuando no se haga alguno de los señalamientos anteriores, la autoridad fiscal requerirá al promovente para que en el plazo de diez días lo indique; en caso de incumplimiento, se tendrá por no presentado el recurso.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2025*
+*REFORMADO PÁRRAFO TERCERO, P.O. EDICIÓN No. 102, DE FECHA MARTES 23 DE DICIEMBRE DE 2025*
 
-El recurrente podrá presentar su Recurso Administrativo de Revocación por escrito ante la autoridad que emitió el acto, por Buzón Tributario o de forma directa ante la Procuraduría Fiscal dependiente de la Subsecretaría de Ingresos de la Secretaría de Finanzas y Administración; mediante los lineamientos que al efecto expida la Secretaría de Finanzas y Administración.
+El recurrente podrá presentar su Recurso Administrativo de Revocación por escrito ante la autoridad que emitió el acto, por Buzón Tributario o de forma directa ante la Procuraduría Fiscal dependiente de la Subsecretaría de Ingresos de la Secretaría de Finanzas y Administración; mediante las reglas de carácter general que al efecto expida la Secretaría de Finanzas y Administración.
 
-*REFORMADO, P.O. 23 DE DICIEMBRE DE 2025*
+*REFORMADO PÁRRAFO CUARTO, P.O. EDICIÓN No. 102, DE FECHA MARTES 23 DE DICIEMBRE DE 2025*
 
 Para el Buzón Tributario, su presentación se sujetará a la verificación de la firma electrónica avanzada, expresando el recurrente su opción al momento de presentar su recurso.
 
@@ -3518,7 +3426,7 @@ VI. Las autoridades fiscales podrán pedir que se le rindan los informes que est
 
 VII. La autoridad encargada de resolver el recurso, acordará lo que proceda sobre admisión y la de las pruebas que el recurrente hubiera ofrecido, que fueren pertinentes e idóneas para dilucidar las cuestiones controvertidas, ordenando su desahogo dentro del improrrogable plazo de quince días; y
 
-VIII. Una vez admitido el recurso la autoridad deberá dictar resolución y notificarla en un término que no excederá de tres meses contados a partir de la fecha de interposición de (sic) recurso. El silencio de la autoridad significará que se ha confirmado el acto impugnado.
+VIII. Una vez admitido el recurso la autoridad deberá dictar resolución y notificarla en un término que no excederá de tres meses contados a partir de la fecha de interposición de recurso. El silencio de la autoridad significará que se ha confirmado el acto impugnado.
 
 ###### Artículo 227.
 
@@ -3538,13 +3446,13 @@ V. Modificar el acto impugnado o dictar uno nuevo que lo sustituya cuando el rec
 
 Es procedente el Sobreseimiento del Recursos de Revocación en los siguientes casos:
 
-I. Cuando el promoverte (sic) se desista expresamente de su Recurso.
+I. Cuando el promoverte se desista expresamente de su Recurso.
 
 II. Cuando durante el procedimiento en que se substancie el recurso administrativo, sobrevenga alguna de las causales de improcedencia a que se refiere el artículo 229 de este ordenamiento.
 
 III. Cuando de las constancias que obran en el expediente administrativo correspondiente, se demuestre que no existe el acto o resolución impugnada.
 
-IV. Cuando hayan cesado los efectos de (sic) acto o resolución recurrida.
+IV. Cuando hayan cesado los efectos de acto o resolución recurrida.
 
 ###### Artículo 229.
 
@@ -3580,19 +3488,19 @@ II. Los actos de Autoridades Fiscales Estatales que:
 
 a) Exijan el pago de créditos fiscales, cuando los afectados afirmen que el crédito en cuestión se ha extinguido que el monto real del crédito es inferior del que se demanda, siempre y cuando el acto de que se derive la diferencia sea imputable a la oficina ejecutora que cobra el crédito o se refiera a recargos y gastos de ejecución; y
 
-b) Se dicten en el Procedimiento Administrativo de Ejecución, cuando se alegue que este no se ha ajustado a la ley. En este último caso procederá el recurso de revocación cuando se formule en contra de la resolución que apruebe el remate, salvo que se trate de resoluciones cuya ejecución material sea de imposible reparación; de actos (sic) ejecución sobre los bienes legalmente embargables en los casos en los cuales el remate no quede sujeto a aprobación por parte de la Secretaría de Finanzas y Administración.
+b) Se dicten en el Procedimiento Administrativo de Ejecución, cuando se alegue que este no se ha ajustado a la ley. En este último caso procederá el recurso de revocación cuando se formule en contra de la resolución que apruebe el remate, salvo que se trate de resoluciones cuya ejecución material sea de imposible reparación; de actos ejecución sobre los bienes legalmente embargables en los casos en los cuales el remate no quede sujeto a aprobación por parte de la Secretaría de Finanzas y Administración.
 
 c) Afecten el interés jurídico de terceros, en los casos en que no siendo la persona contra la que se despachó ejecución, afirme ser propietario de los bienes o titular de los derechos embargados.
 
-d) Determinen en (sic) valor de los bienes embargados.
+d) Determinen en valor de los bienes embargados.
 
 ###### Artículo 231.
 
 El interesado podrá optar por impugnar un acto mediante el Recurso de Revocación o promover directamente contra dicho acto, juicio de nulidad ante el Tribunal de Justicia Administrativa del Estado de Guerrero, debiendo intentar la misma vía si pretende impugnar un acto administrativo que sea antecedente o consecuente de otro.
 
-### Título SEXTO · DE LA SUSPENSION DEL PROCEDIMIENTO ADMINISTRATIVO DE EJECUCIÓN
+### TÍTULO SEXTO · DE LA SUSPENSION DEL PROCEDIMIENTO ADMINISTRATIVO DE EJECUCIÓN
 
-#### Capítulo ÚNICO · DE LA SUSPENSIÓN
+#### CAPÍTULO ÚNICO · DE LA SUSPENSIÓN
 
 ###### Artículo 232.
 
@@ -3616,53 +3524,27 @@ La Secretaría de Finanzas y Administración tendrá a su alcance el mismo recur
 
 ## TRANSITORIOS
 
-**Transitorio PRIMERO.**
+PRIMERO. El presente Código entrará en vigor al día de su publicación en el Periódico Oficial del Gobierno del Estado de Guerrero.
 
-El presente Código entrará en vigor al día de su publicación en el Periódico Oficial del Gobierno del Estado de Guerrero.
+SEGUNDO. Comuníquese el presente Código a la titular del Poder Ejecutivo del Estado, para su conocimiento y efectos legales procedentes.
 
-**Transitorio SEGUNDO.**
+TERCERO. Publíquese en el Periódico Oficial del Gobierno del Estado Libre y Soberano de Guerrero, para su conocimiento general.
 
-Comuníquese el presente Código a la titular del Poder Ejecutivo del Estado, para su conocimiento y efectos legales procedentes.
+CUARTO. A partir de la entrada en vigor de este Código, se abroga el Código Fiscal del Estado de Guerrero Número 429, publicado en el Periódico Oficial del Gobierno del Estado Número 104 Alcance I, de fecha viernes 28 de diciembre de 2001.
 
-**Transitorio TERCERO.**
+QUINTO. Los asuntos en trámite y los recursos de revocación que se encuentren pendientes por resolver a la entrada en vigor del presente Código Fiscal continuarán su trámite hasta su resolución conforme a las disposiciones del Código Fiscal del Estado de Guerrero número 429, publicado en el Periódico Oficial del Gobierno del Estado Número 104 Alcance I, de fecha viernes 28 de diciembre de 2001.
 
-Publíquese en el Periódico Oficial del Gobierno del Estado Libre y Soberano de Guerrero, para su conocimiento general.
+SEXTO. Los créditos fiscales generados antes de la vigencia de este Código, pero que aún no se hayan notificado se sujetarán a las disposiciones y ordenamientos legales aplicables en el momento en que se generaron.
 
-**Transitorio CUARTO.**
-
-A partir de la entrada en vigor de este Código, se abroga el Código Fiscal del Estado de Guerrero Número 429, publicado en el Periódico Oficial del Gobierno del Estado Número 104 Alcance I, de fecha viernes 28 de diciembre de 2001.
-
-**Transitorio QUINTO.**
-
-Los asuntos en trámite y los recursos de revocación que se encuentren pendientes por resolver a la entrada en vigor del presente Código Fiscal continuarán su trámite hasta su resolución conforme a las disposiciones del Código Fiscal del Estado de Guerrero número 429, publicado en el Periódico Oficial del Gobierno del Estado Número 104 Alcance I, de fecha viernes 28 de diciembre de 2001.
-
-**Transitorio SEXTO.**
-
-Los créditos fiscales generados antes de la vigencia de este Código, pero que aún no se hayan notificado se sujetarán a las disposiciones y ordenamientos legales aplicables en el momento en que se generaron.
-
-**Transitorio SÉPTIMO.**
-
-Se abrogan todas las disposiciones y ordenamientos fiscales en lo que se opongan al presente Código Fiscal del Estado de Guerrero.
+SÉPTIMO. Se abrogan todas las disposiciones y ordenamientos fiscales en lo que se opongan al presente Código Fiscal del Estado de Guerrero.
 
 Dado en el Salón de Sesiones del Honorable Poder Legislativo, a los quince días del mes de diciembre del año dos mil veintidós.
 
-DIPUTADA PRIMERA VICEPRESIDENTA EN FUNCIONES DE PRESIDENTA.
+DIPUTADA PRIMERA VICEPRESIDENTA EN FUNCIONES DE PRESIDENTA LETICIA CASTRO ORTIZ Rúbrica
 
-LETICIA CASTRO ORTIZ.
+DIPUTADO SECRETARIO MASEDONIO MENDOZA BASURTO Rúbrica
 
-Rúbrica.
-
-DIPUTADO SECRETARIO.
-
-MASEDONIO MENDOZA BASURTO.
-
-Rúbrica.
-
-DIPUTADO SECRETARIO.
-
-RICARDO ASTUDILLO CALVO.
-
-Rúbrica.
+DIPUTADO SECRETARIO RICARDO ASTUDILLO CALVO Rúbrica
 
 En cumplimiento a lo dispuesto en los artículos 90 numeral 1 y 91 fracción II de la Constitución Política del Estado Libre y Soberano de Guerrero, promulgo y ordeno la publicación, para su debida observancia, del CÓDIGO FISCAL DEL ESTADO DE GUERRERO NÚMERO 420, en el Recinto de las Oficinas del Poder Ejecutivo del Estado, en la ciudad de Chilpancingo de los Bravo, Guerrero, a los veintitrés días del mes de diciembre del año dos mil veintidós.
 
@@ -3678,80 +3560,44 @@ MTRO. LUDWIG MARCIAL REYNOSO NÚÑEZ.
 
 Rúbrica.
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+*N. DE E. A CONTINUACION SE TRANSCRIBEN LOS ARTICULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE CÓDIGO.*
 
-P.O. 29 DE DICIEMBRE DE 2023.
+2.-DECRETO NÚMERO 666 POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO FISCAL DEL ESTADO DE GUERRERO NÚMERO 420. (ARTÍCULO PRIMERO. Se reforman el primer párrafo del artículo 5; artículo 10; artículo 12; primero y penúltimo párrafo del artículo 15; artículo 19; artículo 20; el inciso b) de la fracción III articulo 24; la fracciones I, II y segundo párrafo de la fracción III del artículo 29; fracción III y antepenúltimo y último párrafo de la fracción VII del artículo 31; fracciones I y II del artículo 42; fracción I del artículo 43; párrafos tercero, cuarto y sexto del artículo 82; artículo 91; artículo 98; artículo 106; fracción I del artículo 121; la fracción XIV del artículo 122; primer párrafo, inciso c) y d) de la fracción I, incisos b y c) de la fracción III, segundo párrafo, tercer párrafo con sus incisos b) y e) y cuarto párrafo del artículo 126; párrafos tercero, cuarto y quinto del inciso a) de la fracción II del artículo 151; primer párrafo, segundo párrafo fracción I, fracciones II, IV y VI del artículo 153; inciso a) y b) de la fracción III, fracciones V y VI del Artículo 154; fracción III y IV del artículo 161; cuarto, antepenúltimo y último párrafos de la fracción II del artículo 162; artículo 163; artículo 165; párrafo primero y segundo e inciso b) del artículo 166; artículo 170; artículo 171; segundo párrafo de la fracción VIII del artículo 174; artículo 182; artículo 183; fracción VII y segundo párrafo de la fracción VIII del artículo 190; artículo 192; fracción III del artículo 194; segundo párrafo del artículo 195; cuarto y quinto párrafos del artículo 197; primer párrafo del artículo 209; artículo 221; artículo 224 del Código Fiscal del Estado de Guerrero número 420, ARTÍCULO SEGUNDO. Se adicionan; segundo párrafo al artículo 52, la fracción XV al artículo 91; el inciso f) a la fracción II del artículo 119; la fracción XXI al artículo 124; el inciso d) a la fracción III, la fracción IV al artículo 126; un párrafo al inciso c) del artículo 151; el artículo 159 BIS y ARTÍCULO TERCERO. Se deroga el inciso d) del párrafo tercero, del artículo 126)
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 666 POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO FISCAL DEL ESTADO DE GUERRERO NÚMERO 420”.]*
+P.O. EDICIÓN No. 104 ALCANCE V, DE FECHA VIERNES 29 DE DICIEMBRE DE 2023. PRIMERO. El presente Decreto entrará en vigor el 1 de enero del año 2024.
 
-**Transitorio PRIMERO.**
+SEGUNDO. Comuníquese el presente Decreto a la titular del Poder Ejecutivo del Estado, para su conocimiento y efectos legales procedentes.
 
-El presente Decreto entrará en vigor el 1 de enero del año 2024.
+TERCERO. Publíquese en el Periódico Oficial del Gobierno del Estado Libre y Soberano de Guerrero, para su conocimiento general.
 
-**Transitorio SEGUNDO.**
+CUARTO. Los asuntos en trámite y los recursos de revocación que se encuentren pendientes por resolver a la entrada en vigor del presente Decreto continuarán su trámite hasta su conclusión conforme a las disposiciones con que se iniciaron.
 
-Comuníquese el presente Decreto a la titular del Poder Ejecutivo del Estado, para su conocimiento y efectos legales procedentes.
+QUINTO. Los créditos fiscales generados antes de la vigencia del presente Decreto pero que aún no se hayan notificado se sujetarán a las disposiciones y ordenamientos legales aplicables en el momento en que se generaron.
 
-**Transitorio TERCERO.**
+3.- DECRETO NÚMERO 201 POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO FISCAL DEL ESTADO DE GUERRERO NÚMERO 420. (ARTÍCULO PRIMERO. Se reforman el segundo párrafo del artículo 128; artículo 135; artículo 142; 159 Bis y el párrafo segundo del artículo 162. ARTÍCULO SEGUNDO. Se adiciona el párrafo cuarto al artículo 39).
 
-Publíquese en el Periódico Oficial del Gobierno del Estado Libre y Soberano de Guerrero, para su conocimiento general.
+P.O. EDICIÓN No. 105 ALCANCE IV, DE FECHA MARTES 31 DE DICIEMBRE DE 2024. PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado Libre y Soberano de Guerrero.
 
-**Transitorio CUARTO.**
+SEGUNDO. Remítase a la Titular del Poder Ejecutivo del Estado, para su conocimiento y efectos legales conducentes.
 
-Los asuntos en trámite y los recursos de revocación que se encuentren pendientes por resolver a la entrada en vigor del presente Decreto continuarán su trámite hasta su conclusión conforme a las disposiciones con que se iniciaron.
+TERCERO. Publíquese en el Periódico Oficial del Gobierno del Estado de Guerrero para su conocimiento general.
 
-**Transitorio QUINTO.**
+CUARTO. Los asuntos en trámite y los recursos de revocación que se encuentren pendientes por resolver a la entrada en vigor del presente Decreto continuarán su trámite hasta su conclusión conforme a las disposiciones con que se iniciaron.
 
-Los créditos fiscales generados antes de la vigencia del presente Decreto pero que aún no se hayan notificado se sujetarán a las disposiciones y ordenamientos legales aplicables en el momento en que se generaron.
+QUINTO. Los créditos fiscales generados antes de la vigencia del Código Fiscal del Estado de Guerrero Número 420, publicado en el Periódico Oficial del Gobierno del Estado de Guerrero, de fecha 27 de diciembre del 2022, pero que aún no se hayan notificado se sujetarán a las disposiciones y ordenamientos legales aplicables en el momento en que se generaron.
 
-P.O. 31 DE DICIEMBRE DE 2024.
+4.- DECRETO NÚMERO 296 POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO FISCAL DEL ESTADO DE GUERRERO NÚMERO 420. (ARTÍCULO PRIMERO. Se reforman el último párrafo del artículo 16; el artículo 17; los párrafos tercero y cuarto del artículo 88; el inciso c) de la fracción XIV del artículo 91; el párrafo segundo de la fracción I del artículo 153; el párrafo primero del artículo 172; los párrafos tercero y cuarto de la fracción I del artículo 226 y ARTÍCULO SEGUNDO. Se adicionan los párrafos quinto, sexto, séptimo y octavo al artículo 88; los artículos 150 Bis y 150 Bis 1; los párrafos tercero, cuarto, quinto, sexto, séptimo, octavo, noveno, décimo, décimo primero y décimo segundo al inciso f) de la fracción II del artículo 151)
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 201 POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO FISCAL DEL ESTADO DE GUERRERO NÚMERO 420".]*
+P.O. EDICIÓN No. 102, DE FECHA MARTES 23 DE DICIEMBRE DE 2025.
 
-**Transitorio PRIMERO.**
+PRIMERO. El presente Decreto entrará en vigor el primero de enero del año 2026.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado Libre y Soberano de Guerrero.
+SEGUNDO. Los asuntos en trámite y los recursos de revocación que se encuentren pendientes por resolver a la entrada en vigor del presente Decreto continuarán su trámite hasta su conclusión conforme a las disposiciones con que se iniciaron.
 
-**Transitorio SEGUNDO.**
+TERCERO. Los créditos fiscales generados antes de la vigencia del Código Fiscal del Estado de Guerrero Número 420, publicado en el Periódico Oficial del Gobierno del Estado de Guerrero, de fecha 27 de diciembre del 2022, pero que aún no se hayan notificado se sujetarán a las disposiciones y ordenamientos legales aplicables en el momento en que se generaron.
 
-Remítase a la Titular del Poder Ejecutivo del Estado, para su conocimiento y efectos legales conducentes.
+CUARTO. La Secretaría de Finanzas y Administración deberá emitir los lineamientos previstos en el presente Decreto dentro de los treinta días posteriores a su entrada en vigor.
 
-**Transitorio TERCERO.**
+QUINTO. Se derogan todas las disposiciones y ordenamientos fiscales que se opongan al presente Decreto.
 
-Publíquese en el Periódico Oficial del Gobierno del Estado de Guerrero para su conocimiento general.
-
-**Transitorio CUARTO.**
-
-Los asuntos en trámite y los recursos de revocación que se encuentren pendientes por resolver a la entrada en vigor del presente Decreto continuarán su trámite hasta su conclusión conforme a las disposiciones con que se iniciaron.
-
-**Transitorio QUINTO.**
-
-Los créditos fiscales generados antes de la vigencia del Código Fiscal del Estado de Guerrero Número 420, publicado en el Periódico Oficial del Gobierno del Estado de Guerrero, de fecha 27 de diciembre del 2022, pero que aún no se hayan notificado se sujetarán a las disposiciones y ordenamientos legales aplicables en el momento en que se generaron.
-
-P.O. 23 DE DICIEMBRE DE 2025.
-
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 296 POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO FISCAL DEL ESTADO DE GUERRERO NÚMERO 420".]*
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor el primero de enero del año 2026.
-
-**Transitorio SEGUNDO.**
-
-Los asuntos en trámite y los recursos de revocación que se encuentren pendientes por resolver a la entrada en vigor del presente Decreto continuarán su trámite hasta su conclusión conforme a las disposiciones con que se iniciaron.
-
-**Transitorio TERCERO.**
-
-Los créditos fiscales generados antes de la vigencia del Código Fiscal del Estado de Guerrero Número 420, publicado en el Periódico Oficial del Gobierno del Estado de Guerrero, de fecha 27 de diciembre del 2022, pero que aún no se hayan notificado se sujetarán a las disposiciones y ordenamientos legales aplicables en el momento en que se generaron.
-
-**Transitorio CUARTO.**
-
-La Secretaría de Finanzas y Administración deberá emitir los lineamientos previstos en el presente Decreto dentro de los treinta días posteriores a su entrada en vigor.
-
-**Transitorio QUINTO.**
-
-Se derogan todas las disposiciones y ordenamientos fiscales que se opongan al presente Decreto.
-
-**Transitorio SEXTO.**
-
-Remítase a la Titular del Poder Ejecutivo del Estado, para los efectos legales conducentes y su publicación en el Periódico Oficial del Gobierno del Estado de Guerrero.
+SEXTO. Remítase a la Titular del Poder Ejecutivo del Estado, para los efectos legales conducentes y su publicación en el Periódico Oficial del Gobierno del Estado de Guerrero.

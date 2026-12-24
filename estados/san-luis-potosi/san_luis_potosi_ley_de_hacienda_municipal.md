@@ -7,22 +7,23 @@ jurisdiction: San Luis Potosí
 published: '2001-11-06'
 last_reform: '2026-11-19'
 articles: 106
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=26384&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/11/Ley%20de%20Hacienda%20para%20los%20Municipios%20del%20Estado%20%28al%2019%20de%20noviembre%20de%202026%29.pdf
+publisher: H. Congreso del Estado de San Luis Potosí
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
+transitory_source: 'Suprema Corte de Justicia de la Nación: el congreso publica menos transitorios'
 ---
 
 # Ley de Hacienda para los Municipios de San Luis Potosí
 
-### Título PRIMERO · Título PRIMERO
+### TITULO PRIMERO
 
-#### Capítulo UNICO · DISPOSICIONES GENERALES
+#### CAPITULO UNICO · DISPOSICIONES GENERALES
 
 ###### Artículo 1°.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2019*
+*REFORMADO, P.O. 03 DE OCTUBRE DE 2019*
 
 Las disposiciones de esta Ley son de orden público e interés social, y tienen por objeto determinar la integración del patrimonio y la hacienda pública de los municipios; señalar los ingresos que pueden percibir éstos y sus características, así como fijar el sujeto, el objeto, la base, la forma y época de pago y exenciones de las contribuciones municipales y de sus accesorios.
 
@@ -52,7 +53,7 @@ VI. Los ingresos derivados de financiamiento, y
 
 VII. Los bienes y derechos que formen su patrimonio.
 
-###### Artículo 5º.
+###### Artículo 5°.
 
 *REFORMADO, P.O. 20 DE AGOSTO DE 2019*
 
@@ -60,7 +61,9 @@ Además de esta Ley, la hacienda municipal se regirá por la Constitución Polí
 
 ###### Artículo 6º.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE OCTUBRE DE 2019*
+*REFORMADO, P.O. 28 DE OCTUBRE DE 2014*
+
+*REFORMADO, P.O. 03 DE OCTUBRE DE 2019*
 
 Los municipios, por conducto de sus ayuntamientos, someterán anualmente ante el Congreso del Estado su correspondiente iniciativa de Ley de Ingresos, en la que se especificarán las fuentes de sus ingresos, sean ordinarios o extraordinarios, desagregando el monto de cada una, incluyendo los recursos federales que se estime serán transferidos por la Federación, a través de los fondos de participaciones y aportaciones federales, subsidios y convenios de reasignación; así como los ingresos recaudados con base en las disposiciones locales. Asimismo, se establecerán las tasas, costos y cuotas que deben aplicarse a las contribuciones respectivas, sin modificar los demás elementos de las contribuciones, como sujetos, objeto, bases y períodos de pago.
 
@@ -86,9 +89,9 @@ Los municipios podrán celebrar convenios con el Ejecutivo Estatal para la admin
 
 Las autoridades municipales no podrán otorgar exenciones, descuentos o reducciones de impuestos o derechos, con excepción de los señalados en los artículos 16 en su segundo párrafo, 18, 20 en su segundo y tercer párrafos, 27, 29 y 43 en su segundo, tercero y cuarto párrafos de esta Ley.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2019*
+*REFORMADO, P.O. 03 DE OCTUBRE DE 2019*
 
-Solamente previo acuerdo de cabildo podrá (sic) otorgarse reducciones y subsidios en gastos de ejecución, recargos y multas, en forma general, cuando las circunstancias económicas lo justifiquen.
+Solamente previo acuerdo de cabildo podrá otorgarse reducciones y subsidios en gastos de ejecución, recargos y multas, en forma general, cuando las circunstancias económicas lo justifiquen.
 
 ###### Artículo 10.
 
@@ -106,13 +109,13 @@ Las contribuciones municipales podrán dar lugar a su actualización y a la gene
 
 Ningún giro industrial, comercial, agrícola, ganadero, artesanal y de prestación de servicios, podrán iniciar operaciones sin autorización previa de las autoridades municipales.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2019*
+*REFORMADO, P.O. 03 DE OCTUBRE DE 2019*
 
 Para efectos de control, las autoridades municipales podrán expedir licencias para la realización de las actividades señaladas en el párrafo anterior, sin efectuar cobro alguno por la expedición de las mismas, de acuerdo a lo previsto por el artículo 10 A, de la Ley de Coordinación Fiscal Federal.
 
 ###### Artículo 14.
 
-*REFORMADO, P.O. 3 DE OCTUBRE DE 2019*
+*REFORMADO, P.O. 03 DE OCTUBRE DE 2019*
 
 Las tesorerías municipales, dentro de los diez días hábiles siguientes a la fecha de presentación de las solicitudes del contribuyente, expedirán las cédulas de empadronamiento y las placas respectivas.
 
@@ -120,15 +123,15 @@ Las licencias, permisos, autorizaciones, registros o placas que se expidan por l
 
 ###### Artículo 15.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE OCTUBRE DE 2019*
+*REFORMADO, P.O. 03 DE OCTUBRE DE 2019*
 
 Los propietarios o poseedores de las actividades a que se refiere el primer párrafo del artículo 13 de esta Ley, tienen la obligación de refrendar cada año su empadronamiento a efecto de obtener su cédula y autorización respectivas, dentro de los primeros quince días hábiles de cada año.
 
 Las cédulas de empadronamiento no serán transferidas.
 
-### Título SEGUNDO · DE LOS IMPUESTOS
+### TITULO SEGUNDO · DE LOS IMPUESTOS
 
-#### Capítulo I · DEL IMPUESTO PREDIAL
+#### CAPITULO I · DEL IMPUESTO PREDIAL
 
 ###### Artículo 16.
 
@@ -174,7 +177,7 @@ Están exentos de este impuesto los predios propiedad de la Federación, el Esta
 
 ###### Artículo 19.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE AGOSTO DE 2019*
+*REFORMADO, P.O. 20 DE AGOSTO DE 2019*
 
 El impuesto se causará sobre el valor catastral del inmueble determinado de acuerdo a lo establecido en la Ley del Registro Público de la Propiedad y del Catastro para el Estado y Municipios de San Luis Potosí; y la tasa del impuesto será la que se determine anualmente en la Ley de Ingresos de cada Municipio para cada tipo de predio, a saber:
 
@@ -188,7 +191,7 @@ d). Rústicos.
 
 ###### Artículo 20.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE OCTUBRE DE 2018*
+*REFORMADO, P.O. 02 DE OCTUBRE DE 2018*
 
 El impuesto predial será anual y su pago deberá hacerse por bimestres adelantados, dentro de los primeros quince días de cada bimestre, en el lugar que al efecto señalen las autoridades fiscales. El impuesto anual nunca será inferior al equivalente a cuatro unidades de medida y actualización; el pago deberá hacerse en una sola exhibición dentro de los tres primeros meses del año.
 
@@ -196,25 +199,31 @@ El impuesto predial será anual y su pago deberá hacerse por bimestres adelanta
 
 Cuando se trate de incentivos y estímulos fiscales a la inversión y a la generación de empleos, los ayuntamientos podrán incluir en su iniciativa de Ley de Ingresos, los descuentos e incentivos que consideren convenientes para el impulso y fortalecimiento del desarrollo económico del municipio.
 
+*REFORMADO, P.O. 03 DE JULIO DE 2007*
+
+*REFORMADO, P.O. 25 DE MAYO DE 2013*
+
 *REFORMADO, P.O. 14 DE MARZO DE 2023*
 
 Tratándose de personas mayores de 60 años; jubilados; pensionados; personas con discapacidad; e indígenas, los ayuntamientos podrán someter a la consideración de la Legislatura Estatal, en su Iniciativa de Ley de Ingresos, una reducción en el pago de este impuesto hasta por un 70% del mismo.
 
+*ADICIONADO, P.O. 03 DE JULIO DE 2007*
+
 *REFORMADO, P.O. 25 DE MAYO DE 2013*
 
-En el caso de los indígenas, la reducción de hasta un 70% se hará sobre los predios cuyo valor catastral se indique en la ley de ingresos correspondiente.
+En el caso de los indígenas, la reducción de hasta un 70% se hará sobre los predios cuyo valor catastral se indique en la Ley de Ingresos correspondiente
 
-*ADICIONADO, P.O. 3 DE JULIO DE 2007*
+*ADICIONADO, P.O. 03 DE JULIO DE 2007*
 
 Los contribuyentes que soliciten este beneficio deberán acreditar su situación o condición referida, de acuerdo al mecanismo que establezca el municipio respectivo, y solamente podrá ser aplicable para el predio en que habitan.
 
-*ADICIONADO, P.O. 3 DE JULIO DE 2007*
+*ADICIONADO, P.O. 03 DE JULIO DE 2007*
 
-Para el acreditamiento de la condición de indígena, las autoridades fiscales municipales tomarán en cuenta los padrones correspondientes.
+Para el acreditamiento de la condición de indígena, las autoridades fiscales municipales tomaran en cuenta los padrones correspondientes.
 
-*ADICIONADO, P.O. 3 DE JULIO DE 2007*
+*ADICIONADO, P.O. 03 DE JULIO DE 2007*
 
-Los ayuntamientos podrán plantear en su Iniciativa de Ley de Ingresos, la reducción que refiere este artículo, para otros sectores vulnerables de su municipio, cuando las condiciones socioeconómicas lo justifiquen; la cual estaría sujeta al valor catastral que se señale en la Ley de Ingresos respectiva.
+Los ayuntamientos podrán plantear en su Iniciativa de Ley de Ingresos, la reducción que refiere este artículo, para otros sectores vulnerables de su municipio, cuando las condiciones socioeconómicas lo justifiquen; la cual estaría sujeta al valor catastral que se señale en la Ley de Ingresos respectiva
 
 ###### Artículo 21.
 
@@ -222,21 +231,19 @@ Las modificaciones que se hagan a los valores catastrales base del impuesto, sur
 
 ###### Artículo 22.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE JULIO DE 2013*
+*REFORMADO, P.O. 20 DE JULIO DE 2013*
 
-Los predios que nunca hayan sido manifestados, ni estén registrados en los padrones respectivos, deberán pagar el impuesto correspondiente a los cinco años anteriores a la fecha en que fuere descubierta la omisión; excepto los inmuebles que se titulen mediante programas de regularización llevados a cabo por instituciones, municipales, estatales, o federales, en cuyo caso se cubrirá el importe de dos años y seis meses del impuesto predial que corresponda.
-
-Respecto a las construcciones que se hubieren omitido manifestar, si no se pudiere fijar con precisión la fecha de éstas, el causante deberá pagar el impuesto correspondiente a cinco años anteriores a la fecha en que fuere descubierta la omisión, salvo que el interesado pruebe que la construcción data de fecha posterior.
+Los predios que nunca hayan sido manifestados, ni estén registrados en los padrones respectivos, deberán pagar el impuesto correspondiente a los cinco años anteriores a la fecha en que fuere descubierta la omisión; excepto los inmuebles que se titulen mediante programas de regularización llevados a cabo por instituciones, municipales, estatales, o federales, en cuyo caso se cubrirá el importe de dos años y seis meses del impuesto predial que corresponda. Respecto a las construcciones que se hubieren omitido manifestar, si no se pudiere fijar con precisión la fecha de éstas, el causante deberá pagar el impuesto correspondiente a cinco años anteriores a la fecha en que fuere descubierta la omisión, salvo que el interesado pruebe que la construcción data de fecha posterior.
 
 ###### Artículo 23.
 
-Todo convenio relativo al pago del impuesto que se oponga a lo dispuesto en el presente Capítulo, se tendrá como inexistente para efectos fiscales y por lo tanto, no producirá efecto legal alguno.
+Todo convenio relativo al pago del impuesto que se oponga a lo dispuesto en el presente Capítulo se tendrá como inexistente para efectos fiscales y por lo tanto, no producirá efecto legal alguno.
 
 ###### Artículo 24.
 
 Los notarios públicos o jueces de primera instancia que actúen por receptoría y, en general, todos los fedatarios públicos, deberán exigir, previamente al otorgamiento de cualquier instrumento público o certificación de firmas de uno de carácter privado cuyo objeto sean predios ubicados en el Estado, o derechos reales sobre ellos, la comprobación de estar al corriente en el pago de este impuesto.
 
-#### Capítulo II · IMPUESTO SOBRE ADQUISICION DE INMUEBLES Y OTROS DERECHOS REALES
+#### CAPITULO II · IMPUESTO SOBRE ADQUISICION DE INMUEBLES Y OTROS DERECHOS REALES
 
 ###### Artículo 25.
 
@@ -270,13 +277,13 @@ XI. La que se realiza a través del fideicomiso, de conformidad con la legislaci
 
 XII. La que se realiza a través de arrendamiento financiero, y
 
-La permuta, en la que se considerará que se realizan dos adquisiciones.
+XIII. La permuta, en la que se considerará que se realizan dos adquisiciones.
 
 ###### Artículo 27.
 
 No se pagará este impuesto en los siguientes casos:
 
-I. Por la primera asignación o titulación que se derive del "Programa de Certificación de Derechos Ejidales y Titulación de Solares Urbanos", en los términos de la Ley Agraria; así como por las titulaciones derivadas de programas de regularización de tenencia de la tierra realizados por dependencias o instituciones competentes;
+I. Por la primera asignación o titulación que se derive del “Programa de Certificación de Derechos Ejidales y Titulación de Solares Urbanos”, en los términos de la Ley Agraria; así como por las titulaciones derivadas de programas de regularización de tenencia de la tierra realizados por dependencias o instituciones competentes;
 
 II. Por las donaciones, herencias y legados entre cónyuges, ascendientes o descendientes en línea recta, y
 
@@ -296,19 +303,21 @@ La base del impuesto es el que resulte mayor entre el precio pactado o valor dec
 
 Para efecto de determinar la base del impuesto, deberá obtenerse un avalúo catastral con una antigüedad no mayor de seis meses a partir de la fecha en que se formalice la operación.
 
+*ADICIONADO, P.O. 09 DE OCTUBRE DE 2012*
+
 *REFORMADO, P.O. 20 DE AGOSTO DE 2019*
 
-La certificación de avalúo a que se refiere el artículo 4º fracción II de la Ley del Registro Público de la Propiedad y del Catastro para el Estado y Municipios de San Luis Potosí, previo el pago de derechos, podrá solicitarse y obtenerse directamente en las oficinas o módulos que la Autoridad tenga habilitados para tal fin, o bien, de manera electrónica a través de las páginas en la red de comunicación internet, cuyo dominio tengan los H. Ayuntamientos y que contengan, de oficio, la base de datos del padrón catastral, de cada inmueble, en forma completa y actualizada, en términos de las Leyes del, Registro Público de la Propiedad y del Catastro para el Estado y Municipios de San Luis Potosí,; (sic) y de Transparencia y Acceso a la Información Pública del Estado de San Luis Potosí
+La certificación de avalúo a que se refiere el artículo 4° fracción II de la Ley del Registro Público de la Propiedad y del Catastro para el Estado y Municipios de San Luis Potosí, previo el pago de derechos, podrá solicitarse y obtenerse directamente en las oficinas o módulos que la Autoridad tenga habilitados para tal fin, o bien, de manera electrónica a través de las páginas en la red de comunicación internet, cuyo dominio tengan los H. Ayuntamientos y que contengan, de oficio, la base de datos del padrón catastral, de cada inmueble, en forma completa y actualizada, en términos de las Leyes del, Registro Público de la Propiedad y del Catastro para el Estado y Municipios de San Luis Potosí,; y de Transparencia y Acceso a la Información Pública del Estado de San Luis Potosí
 
-*ADICIONADO, P.O. 9 DE OCTUBRE DE 2012*
+*ADICIONADO, P.O. 09 DE OCTUBRE DE 2012*
 
 El pago de los derechos mencionados se podrá efectuar en las oficinas referidas, o bien, en línea, de manera electrónica, a través del portal que los H. Ayuntamientos autoricen, a efecto de que se les abone en la cuenta bancaria de las instituciones de crédito con las que así hayan convenido.
 
-*ADICIONADO, P.O. 9 DE OCTUBRE DE 2012*
+*ADICIONADO, P.O. 09 DE OCTUBRE DE 2012*
 
 Los Ayuntamientos del Estado, que adopten el sistema de expedición y cobro electrónico en línea, deberán establecer los mecanismos necesarios para tal fin y elaborar los procesos que dicha actividad requiera, posibilitando que se obtenga una mejor y más fácil recaudación, de manera ágil y eficiente y una expedición de avalúos expedita, que posibilite el pago del Impuesto Sobre Adquisición de inmueble y otros Derechos Reales, en los mismos términos, pudiendo efectuarse incluso de inmediato., A este efecto, le son aplicables las disposiciones relativas a los avalúos.
 
-*ADICIONADO, P.O. 9 DE OCTUBRE DE 2012*
+*ADICIONADO, P.O. 09 DE OCTUBRE DE 2012*
 
 Los servidores públicos designados por los H. Ayuntamientos que adopten este sistema, quedan debidamente facultados para firmar electrónicamente los documentos oficiales a que se ha hecho mención, bajo las reglas, términos y condiciones que al efecto se establezcan.
 
@@ -316,7 +325,9 @@ Los servidores públicos designados por los H. Ayuntamientos que adopten este si
 
 La tasa del impuesto será la que se determine en la respectiva Ley de Ingresos de cada municipio.
 
-*REFORMADO, P.O. 2 DE OCTUBRE DE 2018*
+*REFORMADO, P.O. 14 DE DICIEMBRE DE 2002*
+
+*REFORMADO, P.O. 02 DE OCTUBRE DE 2018*
 
 Para efectos de vivienda de interés social y vivienda popular se deducirá de la base gravable el importe de diez unidades de medida y actualización vigente, elevados al año, y del impuesto a pagar resultante se deducirá el cincuenta por ciento.
 
@@ -324,7 +335,9 @@ Para efectos de vivienda de interés social y vivienda popular se deducirá de l
 
 Se entiende por vivienda de interés social y popular, las que establece el artículo 60 de la Ley de Hacienda para el Estado de San Luis Potosí.
 
-*REFORMADO, P.O. 2 DE OCTUBRE DE 2018*
+*ADICIONADO, P.O. 14 DE DICIEMBRE DE 2002*
+
+*REFORMADO, P.O. 02 DE OCTUBRE DE 2018*
 
 Se considera vivienda popular con urbanización progresiva la que señalan los artículos 159 y 160 de la Ley de Desarrollo Urbano del Estado de San Luis Potosí; estableciéndose para las mismas una cuota mínima que se indicará en la ley de ingresos del municipio respectivo. En ningún caso el impuesto a pagar podrá ser inferior al importe de cuatro unidades de medida y actualización.
 
@@ -340,7 +353,7 @@ El enajenante será igualmente responsable solidario con el adquirente del cumpl
 
 El sujeto del impuesto o quien resulte responsable solidario en términos del artículo anterior, tendrá un plazo de treinta días para pagarlo, contado a partir del día en que se realice la situación jurídica o de hecho que dé lugar a su causación.
 
-#### Capítulo III · IMPUESTO DE PLUSVALIA
+#### CAPITULO III · IMPUESTO DE PLUSVALIA
 
 ###### Artículo 34.
 
@@ -384,7 +397,7 @@ Los predios cuyo valor se incremente deberán ser identificados por la autoridad
 
 Este impuesto se causará por una sola vez y será independiente del impuesto predial. El impuesto deberá pagarse dentro de los treinta días siguientes a la notificación por parte de la autoridad, en términos del artículo anterior.
 
-#### Capítulo IV · IMPUESTO SOBRE ESPECTACULOS PUBLICOS
+#### CAPITULO IV · IMPUESTO SOBRE ESPECTACULOS PUBLICOS
 
 ###### Artículo 41.
 
@@ -392,7 +405,7 @@ Es objeto de este impuesto la organización, presentación, y/o celebración de 
 
 ###### Artículo 42.
 
-Se consideran espectáculos públicos para efectos de este Capítulo, independientemente del nombre que se de al lugar en donde se lleven a cabo, aquellos de naturaleza artística, recreativa y deportiva por cuya admisión se cobre alguna suma de dinero a título de cuota, cooperación, boleto, "cover", consumo mínimo, o cualquier otro concepto análogo; y, siempre y cuando no se cause el impuesto al valor agregado.
+Se consideran espectáculos públicos para efectos de este Capítulo, independientemente del nombre que se de al lugar en donde se lleven a cabo, aquellos de naturaleza artística, recreativa y deportiva por cuya admisión se cobre alguna suma de dinero a título de cuota, cooperación, boleto, “cover”, consumo mínimo, o cualquier otro concepto análogo; y, siempre y cuando no se cause el impuesto al valor agregado.
 
 ###### Artículo 43.
 
@@ -456,9 +469,9 @@ II. Presentar declaración de pago una vez concluido el espectáculo.
 
 Cuando no se cubra el impuesto dentro del plazo establecido, o no se garantice el interés fiscal en términos del artículo 48 de esta Ley, la autoridad fiscal podrá embargar y secuestrar el mobiliario y equipo que se utilice en el espectáculo, bastando para ello orden escrita fundada y motivada en la que se acredite la falta de pago o garantía. Para la cumplimentación de la orden, la autoridad fiscal podrá solicitar el auxilio de la fuerza pública.
 
-### Título TERCERO · DE LOS DERECHOS
+### TITULO TERCERO · DE LOS DERECHOS
 
-#### Capítulo I · DISPOSICIONES GENERALES
+#### CAPITULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 51.
 
@@ -480,33 +493,31 @@ Corresponde a las leyes y reglamentos específicos el determinar las caracterís
 
 Los municipios podrán prestar algunos de estos servicios directamente, o bien, en términos de las leyes respectivas, concesionar o autorizar a particulares su prestación, conservando en todo caso la autoridad la facultad de cobro.
 
-#### Capítulo II · DE LOS DERECHOS EN PARTICULAR
+#### CAPITULO II · DE LOS DERECHOS EN PARTICULAR
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2003*
+
+*REFORMADO, P.O. 12 DE FEBREO DE 2011*
 
 ###### Artículo 56.
-
-*REFORMADO, P.O. 12 DE FEBRERO DE 2011*
 
 Los servicios por los cuales los municipios podrán establecer tarifas para el cobro de derechos, son: agua potable; aseo público; panteones; rastro; planeación; tránsito y seguridad; registro civil; salubridad; estacionamientos; reparación, conservación y mantenimiento de pavimentos; publicidad y anuncios; monitoreo vehicular; nomenclatura urbana; licencias para ventas de bebidas alcohólicas de baja graduación; expedición de copias, certificaciones y constancias diversas; servicios catastrales; supervisión de alumbrado público; y ocupación de la vía pública. Asimismo, cualquier otro servicio que lleve a cabo el municipio y por el cual no esté expresamente prohibido su cobro.
 
 ###### Artículo 57.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE NOVIEMBRE DE 2026*
+*REFORMADO, P.O. 14 DE AGOSTO DE 2014*
+
+*REFORMADO P.O. 19 DE NOVIEMBRE DE 2026*
 
 El servicio de agua potable consiste en la extracción, tratamiento, conducción, suministro, uso o explotación de agua potable, conexión a la red, así como los servicios de drenaje, alcantarillado sanitario y pluvial, y saneamiento que proporcionen el municipio, el organismo y en su caso los comités de agua rurales.
 
-*REFORMADO, P.O. 14 DE AGOSTO DE 2014*
+Las tarifas correspondientes a estos derechos serán determinadas por la Legislatura Estatal, a propuesta de los ayuntamientos en sus leyes de ingresos en aquellos casos en que el servicio sea prestado directamente por los municipios, o por las juntas de gobierno para el caso de organismos.
 
-Las tarifas correspondientes a estos derechos serán determinadas por la Legislatura Estatal, a propuesta de los ayuntamientos en sus leyes de ingresos en aquellos casos en que el servicio sea prestado por los municipios, o por las juntas de gobierno para el caso de organismos.
-
-*ADICIONADO, P.O. 19 DE NOVIEMBRE DE 2026*
+*ADICIONADO P.O. 19 DE NOVIEMBRE DE 2026*
 
 En el caso de los comités de agua rurales, sus cuotas y tarifas para el cobro de los servicios de agua y conexos se incluirán en la iniciativa de ley de ingresos del municipio respectivo.
 
-*REFORMADO, P.O. 14 DE AGOSTO DE 2014*
-
 Los ayuntamientos y los organismos operadores de agua establecerán anualmente estímulos fiscales en beneficio de las personas con discapacidad y personas adultas mayores, de los que disfrutarán, según corresponda, y hasta por el cincuenta por ciento de los derechos causados.
-
-*REFORMADO, P.O. 14 DE AGOSTO DE 2014*
 
 Para el acceso a los estímulos fiscales señalados en el párrafo anterior, los contribuyentes deberán acreditar su condición de acuerdo al mecanismo que establezca el ayuntamiento u organismo respectivo.
 
@@ -540,17 +551,17 @@ El registro de los nacimientos será totalmente gratuito y no podrá imponerse t
 
 ###### Artículo 64.
 
-El servicio de salubridad es el que en términos de la legislación respectiva, proporcionen los municipios en materia de prevención y tratamiento de enfermedades y la difusión de medidas de higiene y sanidad.
+El servicio de salubridad es el que, en términos de la legislación respectiva, proporcionen los municipios en materia de prevención y tratamiento de enfermedades y la difusión de medidas de higiene y sanidad.
+
+*ADICIONADO, P.O. 12 DE FEBREO DE 2011*
 
 ###### Artículo 64 BIS.
 
-*ADICIONADO, P.O. 12 DE FEBRERO DE 2011*
-
 El servicio de ocupación de la vía pública consiste en la expedición de licencias o permisos para el uso, explotación u ocupación de la misma, mediante la instalación de objetos e infraestructura subterránea, aérea y terrestre, ajenos a la propiedad municipal.
 
-###### Artículo 65.
+*REFORMADO, P.O. 12 DE FEBREO DE 2011*
 
-*REFORMADO, P.O. 12 DE FEBRERO DE 2011*
+###### Artículo 65.
 
 Los municipios podrán cobrar derechos por la expedición de licencias o permisos para el uso, explotación u ocupación de espacios subterráneos, aéreos y terrestres de la vía pública; así como para estacionamiento de vehículos ya sea en forma esporádica o cotidiana, este cobro estará sujeto a la disponibilidad y de conformidad con la normatividad de tránsito y vialidad.
 
@@ -590,9 +601,9 @@ Los servicios catastrales consisten en la emisión de avalúos catastrales, cert
 
 El servicio de supervisión de alumbrado público consistente en la expedición de certificaciones y cuantificación de daños en esta materia, y el de verificación y levantamiento de campo de las instalaciones de alumbrado público; en todo caso tratándose de los fraccionamientos que se pretendan entregar al municipio.
 
-### Título CUARTO · Título CUARTO
+### TITULO CUARTO
 
-#### Capítulo UNICO · CONTRIBUCIONES DE MEJORAS
+#### CAPITULO UNICO · CONTRIBUCIONES DE MEJORAS
 
 ###### Artículo 73.
 
@@ -774,7 +785,7 @@ IX. Esta notificación se hará dentro del plazo de treinta días siguientes a l
 
 ###### Artículo 88.
 
-Recibida la notificación de que habla el artículo anterior, el contribuyente tendrá un plazo de quince días para presentar sus observaciones por escrito y ofrecer, en su caso, las pruebas correspondientes a la autoridad que dictó el acto notificado, la que, con vista del escrito del contribuyente y en su caso las pruebas que ofrezca, dictará la resolución que corresponda.
+Recibida la notificación de que habla el artículo anterior, el contribuyente tendrá un plazo de quince días para presentar sus observaciones por escrito y ofrecer, en su caso, las pruebas correspondientes a la autoridad que dictó el acto notificado, la que, con vista del escrito del contribuyente y en su caso las pruebas que ofrezca, dictarán la resolución que corresponda.
 
 ###### Artículo 89.
 
@@ -820,7 +831,7 @@ Cuando se hagan instalaciones de alumbrado público, si las lámparas se instala
 
 ###### Artículo 94.
 
-*REFORMADO, P.O. 2 DE OCTUBRE DE 2018*
+*REFORMADO, P.O. 02 DE OCTUBRE DE 2018*
 
 Cuando por error en las medidas de los frentes de los inmuebles la determinación del monto de las cuotas correspondientes a los propietarios de cada inmueble sea inexacta, pero la diferencia a favor o en contra no exceda 0.42 de la unidad de medida y actualización, se tendrá como correcta la cuota fijada.
 
@@ -836,9 +847,9 @@ II. La cuota correspondiente a predios no explotados se fijará estimativamente 
 
 La cuota a cargo de los propietarios o poseedores de los predios no cultivados se cubrirá en la forma que establezca el cabildo municipal respectivo.
 
-### Título QUINTO · Título QUINTO
+### TITULO QUINTO
 
-#### Capítulo UNICO · PRODUCTOS
+#### CAPITULO UNICO · PRODUCTOS
 
 ###### Artículo 97.
 
@@ -866,9 +877,9 @@ Para la enajenación de bienes inmuebles y para el otorgamiento de concesiones, 
 
 Lo anterior, sin perjuicio de la obligación de llevar a cabo las enajenaciones previa subasta o licitación pública, en términos de las leyes respectivas.
 
-### Título SEXTO · Título SEXTO
+### TITULO SEXTO
 
-#### Capítulo UNICO · APROVECHAMIENTOS
+#### CAPITULO UNICO · APROVECHAMIENTOS
 
 ###### Artículo 100.
 
@@ -902,9 +913,9 @@ El monto de estas multas será el que establezcan las propias disposiciones apli
 
 Las multas no fiscales no generarán recargos, únicamente se actualizarán conforme lo dispuesto por el Código Fiscal del Estado, desde la fecha en que se notifiquen al particular hasta la fecha en que sean efectivamente pagadas.
 
-### Título SEPTIMO · Título SEPTIMO
+### TITULO SEPTIMO
 
-#### Capítulo UNICO · PARTICIPACIONES Y TRANSFERENCIAS
+#### CAPITULO UNICO · PARTICIPACIONES Y TRANSFERENCIAS
 
 ###### Artículo 103.
 
@@ -912,7 +923,7 @@ Los municipios del Estado recibirán, a través del Estado, participaciones de l
 
 ###### Artículo 104.
 
-Los municipios recibirán asimismo, las transferencias de aportaciones para conceptos específicos de gasto que se determinen en la Ley de Coordinación Fiscal Federal y, en la Ley para la Administración de las Aportaciones Transferidas al Estado y Municipios de San Luis Potosí, debiendo sujetarse a estas disposiciones para su determinación, entrega y aplicación correspondiente.
+Los municipios recibirán, asimismo, las transferencias de aportaciones para conceptos específicos de gasto que se determinen en la Ley de Coordinación Fiscal Federal y, en la Ley para la Administración de las Aportaciones Transferidas al Estado y Municipios de San Luis Potosí, debiendo sujetarse a estas disposiciones para su determinación, entrega y aplicación correspondiente.
 
 ## TRANSITORIOS
 

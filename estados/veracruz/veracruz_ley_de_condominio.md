@@ -7,18 +7,18 @@ jurisdiction: Veracruz
 published: '2009-04-15'
 last_reform: '2009-04-15'
 articles: 77
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=68077&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-10'
+source: https://www.legisver.gob.mx/leyes/LeyesPDF/CONDOMINIOS.pdf
+publisher: H. Congreso del Estado de Veracruz
+captured: '2026-12-19'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley Número 541 que Regula el Régimen de Propiedad en Condominio en el Estado de Veracruz de Ignacio de la Llave
 
-### Título PRIMERO · Título PRIMERO
+### TÍTULO PRIMERO
 
-#### Capítulo I · DISPOSICIONES GENERALES
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 1.
 
@@ -30,7 +30,7 @@ Para efectos de esta Ley, se entenderá por:
 
 I. Asamblea: El órgano máximo de decisión de un condominio, en el que se resolverán los asuntos de interés común del condominio, el cual estará integrado por los condóminos;
 
-II. Asamblea de zona: El órgano máximo de decisión de un grupo determinado de condominios, que forman parte de un conjunto urbano condominal, integrado por los representantes de los condominios que conforman una zona específica, elegidos en asamblea para tal fin, que conocerán y resolverán los asuntos de interés común de ese grupo de condominios;
+II. Asamblea de zona: El órgano máximo de decisión de un grupo determinado de condominios, que forman parte de un conjunto urbano condominal, integrado por los representantes de los condominios que conforman una zona especifica, elegidos en asamblea para tal fin, que conocerán y resolverán los asuntos de interés común de ese grupo de condominios;
 
 III. Asamblea general: El órgano máximo de decisión de un conjunto urbano condominal, integrado por los representantes de los condominios o de zona, según sea el caso, en el que se resolverán los asuntos de interés común. Tratándose de condominios concesionados, la asamblea general se integrará por los propietarios de inmuebles con vías y áreas concesionadas;
 
@@ -42,7 +42,7 @@ VI. Concesión de vías y áreas públicas: El acto administrativo, a título on
 
 VII. Condominio: El inmueble cuya propiedad pertenece a dos o más personas, a quienes corresponde una unidad de propiedad exclusiva y los derechos de copropiedad de los bienes y áreas que son de uso común;
 
-VIII. Condominio concesionado: El conjunto de inmuebles que, parcial o totalmente, formen o no parte de un fraccionamiento, lotificación, conjunto urbano o subdivisión que, por efecto de un acto de concesión otorgada por el Ayuntamiento correspondiente, obtengan el dominio para uso exclusivo de una o varias vías públicas, incluyendo o no otras áreas de uso público;
+VIII. Condominio concesionado: El conjunto de inmuebles que, parcial o totalmente, formen o no parte de un fraccionamiento, lotificación, conjunto urbano o subdivisión que, por efecto de un acto de concesión otorgada por el Ayuntamiento correspondiente, obtengan el dominio para uso exclusivo de una o varias vías publicas, incluyendo o no otras áreas de uso público;
 
 IX. Condominio familiar: El inmueble cuya propiedad pertenece a dos o más familiares, a los que corresponde una unidad de propiedad exclusiva y los derechos de copropiedad de los bienes y áreas que son de uso común, el cual se constituye en un lote con vivienda ya construida;
 
@@ -72,7 +72,7 @@ XX. Unidad de propiedad exclusiva: El piso, departamento, vivienda, local, nave 
 
 La aplicación y vigilancia del cumplimiento de la presente Ley corresponde al Poder Ejecutivo, por conducto del Instituto, y al Poder Judicial del Estado de Veracruz de Ignacio de la Llave.
 
-#### Capítulo II · DEL RÉGIMEN DE PROPIEDAD EN CONDOMINIO
+#### CAPÍTULO II · DEL RÉGIMEN DE PROPIEDAD EN CONDOMINIO
 
 ###### Artículo 4.
 
@@ -106,7 +106,7 @@ El Instituto podrá autorizar el cambio a régimen de propiedad en condominio en
 
 El Instituto también podrá autorizar la constitución de condominios familiares en inmuebles con vivienda ya construida, que cumplan con las siguientes condiciones:
 
-I. Que el uso del suelo, la altura, el número de niveles y la superficie total de construcción estén permitidos por el programa de Desarrollo Urbano correspondiente;
+I. Que el uso del suelo, la altura, el número de niveles y la superficie total de construcción estén permitidos por el programa de desarrollo urbano correspondiente;
 
 II. Que las unidades de propiedad exclusiva con uso distinto al habitacional no rebasen el veinte por ciento de la superficie total construida; y
 
@@ -178,7 +178,7 @@ Las vías y áreas concesionadas se mantendrán bajo la jurisdicción de las aut
 
 ###### Artículo 21.
 
-Para constituir el régimen de propiedad en condominio, el propietario deberá declarar su voluntad en escritura pública, en la cual se hará constar:
+Para constituir el régimen de propiedad en condominio, el propietario deberá declarar su voluntad en escritura publica, en la cual se hará constar:
 
 I. La ubicación, superficie y colindancias del predio que correspondan al condominio o conjunto urbano condominal de que se trate, especificando, en este último caso, las vías, bienes y áreas generales de uso común;
 
@@ -204,7 +204,7 @@ XI. La obligación de los condóminos de aportar las cuotas que determinen las r
 
 XII. Los casos y condiciones en que puede ser modificada la escritura constitutiva.
 
-Al apéndice de la escritura se agregarán, certificados por fe de notario público, los planos generales y particulares, así como el reglamento interior del condominio, y el general y el de construcción debidamente autorizados, en el caso de conjuntos urbanos condominales, excepto en condominios familiares, en los que no será obligatorio el reglamento. Tratándose de condominios concesionados, los planos que definan el límite de las vías y áreas objeto de la concesión.
+XIII. Al apéndice de la escritura se agregarán, certificados por fe de notario público, los planos generales y particulares, así como el reglamento interior del condominio, y el general y el de construcción debidamente autorizados, en el caso de conjuntos urbanos condominales, excepto en condominios familiares, en los que no será obligatorio el reglamento. Tratándose de condominios concesionados, los planos que definan el límite de las vías y áreas objeto de la concesión.
 
 ###### Artículo 22.
 
@@ -218,7 +218,7 @@ En todo contrato de adquisición de los derechos sobre una unidad de propiedad e
 
 Será procedente la extinción del régimen de propiedad en condominio únicamente cuando no se hayan enajenado las partes de propiedad exclusiva o cuando una sola persona llegue a ser propietaria de todas las unidades de propiedad exclusiva.
 
-#### Capítulo III · DE LOS BIENES DE PROPIEDAD EXCLUSIVA Y DE LOS BIENES DE PROPIEDAD COMÚN
+#### CAPÍTULO III · DE LOS BIENES DE PROPIEDAD EXCLUSIVA Y DE LOS BIENES DE PROPIEDAD COMÚN
 
 ###### Artículo 25.
 
@@ -276,7 +276,9 @@ V. Los cimientos, estructura, muros de carga y techos de uso general;
 
 VI. La infraestructura hidráulica, sanitaria, eléctrica, de alumbrado, gas, telefonía y todo lo que se contenga en las vías y áreas generales de uso común, en el caso de conjuntos urbanos condominales; y
 
-VII. Cualesquiera otras partes o instalaciones del condominio o del conjunto urbano condominal, en su caso, que se establezcan con tal carácter en la escritura constitutiva o por acuerdo unánime de los condóminos. En caso de condominios concesionados no hay propiedad común, únicamente los derechos y obligaciones que establezca la concesión sobre el dominio de las vías y áreas concesionadas.
+VII. Cualesquiera otras partes o instalaciones del condominio o del conjunto urbano condominal, en su caso, que se establezcan con tal carácter en la escritura constitutiva o por acuerdo unánime de los condóminos.
+
+En caso de condominios concesionados no hay propiedad común, únicamente los derechos y obligaciones que establezca la concesión sobre el dominio de las vías y áreas concesionadas.
 
 ###### Artículo 30.
 
@@ -348,11 +350,11 @@ En los condominios de construcción vertical, las obras que requieran los techos
 
 ###### Artículo 39.
 
-En los conjuntos urbanos condominales, el mantenimiento de los bienes, áreas y vías generales de uso común y de la infraestructura hidráulica, sanitaria, eléctrica y de cualquier otra naturaleza, estará a cargo de todos los condóminos de los condominios (sic) que lo integren, de manera proporcional.
+En los conjuntos urbanos condominales, el mantenimiento de los bienes, áreas y vías generales de uso común y de la infraestructura hidráulica, sanitaria, eléctrica y de cualquier otra naturaleza, estará a cargo de todos los condóminos de los condominios que lo integren, de manera proporcional.
 
 ###### Artículo 40.
 
-Tratándose de condominios concesiona-dos, la conservación y mantenimiento de las vías y áreas concesionadas, así como de la infraestructura hidráulica y sanitaria y de cualquier otro servicio, será responsabilidad de todos los condóminos, y se requerirá de autorización y supervisión del Ayuntamiento que corresponda para llevar a cabo las obras y trabajos necesarios para tal fin.
+Tratándose de condominios concesionados, la conservación y mantenimiento de las vías y áreas concesionadas, así como de la infraestructura hidráulica y sanitaria y de cualquier otro servicio, será responsabilidad de todos los condóminos, y se requerirá de autorización y supervisión del Ayuntamiento que corresponda para llevar a cabo las obras y trabajos necesarios para tal fin.
 
 ###### Artículo 41.
 
@@ -366,11 +368,11 @@ III. Para realizar obras que se traduzcan en mejorar el aspecto o la comodidad, 
 
 IV. El enajenante es responsable de los vicios ocultos de construcción del condominio o del conjunto urbano condominal; sin embargo, los condóminos podrán proceder a la reparación de los mismos en la proporción que cada uno represente sobre el valor total del condominio o conjunto urbano condominal, dejando a salvo sus derechos para actuar contra aquél, o para hacer efectiva la fianza de garantía que prevé el artículo 21, fracción X, de esta Ley, en su caso; y
 
-V. Se prohíben todos los actos y obras que pongan en peligro la seguridad, estabilidad y conservación de la construcción o afecten la comodidad de los habitantes del condominio o del conjunto urbano condominal; los que impidan permanentemente el uso de una parte o servicio común, aunque sea a uno solo de los condóminos; y los que dañen o demeriten cualquiera de las unidades de propiedad exclusiva. En los dos últimos casos, las obras podrán llevarse a cabo si existe acuerdo unánime entre los condóminos, y en el último, si además se indemniza al afectado a su plena satisfacción.
+Se prohíben todos los actos y obras que pongan en peligro la seguridad, estabilidad y conservación de la construcción o afecten la comodidad de los habitantes del condominio o del conjunto urbano condominal; los que impidan permanentemente el uso de una parte o servicio común, aunque sea a uno solo de los condóminos; y los que dañen o demeriten cualquiera de las unidades de propiedad exclusiva. En los dos últimos casos, las obras podrán llevarse a cabo si existe acuerdo unánime entre los condóminos, y en el último, si además se indemniza al afectado a su plena satisfacción.
 
-### Título SEGUNDO · Título SEGUNDO
+### TÍTULO SEGUNDO
 
-#### Capítulo I · DE LA ADMINISTRACIÓN DE LOS CONDOMINIOS, CONJUNTOS URBANOS CONDOMINALES Y CONDOMINIOS CONCESIONADOS
+#### CAPÍTULO I · DE LA ADMINISTRACIÓN DE LOS CONDOMINIOS, CONJUNTOS URBANOS CONDOMINALES Y CONDOMINIOS CONCESIONADOS
 
 ###### Artículo 42.
 
@@ -474,9 +476,7 @@ En el caso de que se opte por un administrador, éste podrá ser o no alguno de 
 
 Tratándose de conjuntos urbanos condominales o de condominios concesionados, se podrá elegir un comité de administración general o un administrador general, quien ejecutará sus funciones conforme a lo establecido para los condominios.
 
-Cuando el pago de las cuotas o aportaciones se divida en mensualidades, éstas habrán de cubrirse por adelantado. El monto de los fondos se integrará en forma proporcional equivalente al porcentaje que le corresponda sobre el valor nominal del condominio o del conjunto urbano condominal a cada unidad de propiedad exclusiva o a cada lote condominal, respectivamente, según se establezca en la escritura constitutiva. En caso de condominios concesionados, el monto de los fondos se integrará con las aportaciones de todos los condóminos en la misma proporción, sin importar la superficie del terreno o de la construcción, ni su valor.
-
-Cuando dentro de un condominio concesionado existan condominios, cada propietario de unidad exclusiva deberá aportar la misma cantidad que el resto de los condóminos.
+Cuando el pago de las cuotas o aportaciones se divida en mensualidades, éstas habrán de cubrirse por adelantado. El monto de los fondos se integrará en forma proporcional equivalente al porcentaje que le corresponda sobre el valor nominal del condominio o del conjunto urbano condominal a cada unidad de propiedad exclusiva o a cada lote condominal, respectivamente, según se establezca en la escritura constitutiva. En caso de condominios concesionados, el monto de los fondos se integrará con las aportaciones de todos los condóminos en la misma proporción, sin importar la superficie del terreno o de la construcción, ni su valor. Cuando dentro de un condominio concesionado existan condominios, cada propietario de unidad exclusiva deberá aportar la misma cantidad que el resto de los condóminos.
 
 Las primeras aportaciones para la constitución de ambos fondos serán determinadas en la escritura constitutiva del condominio, del conjunto urbano condominal o del condominio concesionado. El fondo de reserva, en tanto no se use, deberá invertirse en valores de renta fija redimibles a la vista. El fondo destinado a la operación, mantenimiento y administración será suficiente para contar anticipadamente con el numerario que cubra los gastos de tres meses.
 
@@ -518,13 +518,13 @@ I. Verificar que el administrador o el comité de administración cumplan los ac
 
 II. Determinar lo procedente en caso de incumplimiento por parte del administrador o comité de administración;
 
-III. Verificar los estados de cuenta que debe rendir el administrador o comité de administración ante la asamblea que corresponda y, en su caso, dar cuenta a ésta de las observaciones encontradas;
+IV. Verificar los estados de cuenta que debe rendir el administrador o comité de administración ante la asamblea que corresponda y, en su caso, dar cuenta a ésta de las observaciones encontradas;
 
-IV. Coadyuvar con el administrador o comité de administración a fomentar entre los condóminos el respeto y conservación de las áreas comunes, así como el cumplimiento de las obligaciones económicas y aportaciones que fije la asamblea; y
+V. Coadyuvar con el administrador o comité de administración a fomentar entre los condóminos el respeto y conservación de las áreas comunes, así como el cumplimiento de las obligaciones económicas y aportaciones que fije la asamblea; y
 
-V. Llevar un libro de las actas, a través de su secretario, en el que constarán los acuerdos tomados en las asambleas correspondientes, mismo que tendrá a la vista de los condóminos, debiendo informarles por escrito a cada uno de los condóminos o representantes de zona o de condominio, según corresponda, las resoluciones que adopte la asamblea respectiva.
+VI. Llevar un libro de las actas, a través de su secretario, en el que constarán los acuerdos tomados en las asambleas correspondientes, mismo que tendrá a la vista de los condóminos, debiendo informarles por escrito a cada uno de los condóminos o representantes de zona o de condominio, según corresponda, las resoluciones que adopte la asamblea respectiva.
 
-#### Capítulo II · DE LOS GASTOS, GRAVÁMENES Y CONTRIBUCIONES
+#### CAPÍTULO II · DE LOS GASTOS, GRAVÁMENES Y CONTRIBUCIONES
 
 ###### Artículo 55.
 
@@ -566,9 +566,9 @@ IV. El contrato de compraventa o promesa de venta respectivos; y
 
 V. La legislación urbana aplicable.
 
-Las violaciones al cumplimiento de las obligaciones establecidas en el presente artículo serán sancionadas en términos de la presente Ley y, como corresponda, por lo dispuesto en los ordenamientos legales aplicables.
+VI. Las violaciones al cumplimiento de las obligaciones establecidas en el presente artículo serán sancionadas en términos de la presente Ley y, como corresponda, por lo dispuesto en los ordenamientos legales aplicables.
 
-#### Capítulo III · DE LA DESTRUCCIÓN, RUINA Y RECONSTRUCCIÓN DE LOS BIENES DEL CONDOMINIO
+#### CAPÍTULO III · DE LA DESTRUCCIÓN, RUINA Y RECONSTRUCCIÓN DE LOS BIENES DEL CONDOMINIO
 
 ###### Artículo 61.
 
@@ -586,9 +586,9 @@ En caso de ruina del condominio o del conjunto urbano condominal, por acuerdo de
 
 Los condominios concesionados se extinguirán de manera automática al término de la concesión si es que no se solicita su prórroga o renovación. Asimismo, la falta de cumplimiento de las obligaciones que contenga la concesión ocasionará su extinción inmediata, quedando el Ayuntamiento otorgante obligado a comunicarlo al Registro Público de la Propiedad, a fin de que se anote marginalmente a la escritura. En ambos casos, las vías y áreas concesionadas volverán a ser del dominio público.
 
-### Título TERCERO · DE LAS AUTORIDADES, LAS SANCIONES, EL ARBITRAJE Y LA MEDIACIÓN
+### TÍTULO TERCERO · DE LAS AUTORIDADES, LAS SANCIONES, EL ARBITRAJE Y LA MEDIACIÓN
 
-#### Capítulo I · DE LAS AUTORIDADES
+#### CAPÍTULO I · DE LAS AUTORIDADES
 
 ###### Artículo 64.
 
@@ -602,7 +602,7 @@ El Instituto realizará campañas tendientes a la promoción de la cultura condo
 
 La mediación en conflictos entre condóminos estará a cargo del Instituto, que asimismo será competente para desahogar los procedimientos arbitrales y para resolver controversias en materia de propiedad en condominio.
 
-#### Capítulo II · DE LAS SANCIONES
+#### CAPÍTULO II · DE LAS SANCIONES
 
 ###### Artículo 67.
 
@@ -630,7 +630,7 @@ Para hacer efectivas las multas impuestas por el Instituto, se seguirá el trám
 
 Las controversias que se susciten con motivo del incumplimiento de las obligaciones por parte de los condóminos, de los administradores o de los comités de administración; o por violaciones al reglamento interior o al general, así como al acta constitutiva del condominio, del conjunto urbano condominal o del condominio concesionado, en su caso, podrán ser resueltas a través del procedimiento de arbitraje, en los términos de la presente Ley.
 
-#### Capítulo III · DEL PROCEDIMIENTO DE ARBITRAJE
+#### CAPÍTULO III · DEL PROCEDIMIENTO DE ARBITRAJE
 
 ###### Artículo 70.
 
@@ -672,7 +672,7 @@ IV. Convenio celebrado vía mediación judicial, o ante el Instituto.
 
 Terminada la instrucción del procedimiento, el Instituto dictará el laudo que resuelva la controversia. En caso de que alguna de las partes, o ambas, consideren que el laudo no es claro en alguno de sus contenidos, solicitarán al Instituto, dentro de los tres días siguientes a la notificación, que se aclare o corrija. La interpretación que emita el Instituto formará parte del laudo.
 
-#### Capítulo IV · DE LA MEDIACIÓN Y CONCILIACIÓN
+#### CAPÍTULO IV · DE LA MEDIACIÓN Y CONCILIACIÓN
 
 ###### Artículo 76.
 
@@ -686,40 +686,24 @@ Los convenios suscritos en vía de mediación o conciliación obligarán a las p
 
 ## TRANSITORIOS
 
-**Artículo Primero.**
+Artículo Primero. La presente Ley entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-La presente Ley entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+Artículo Segundo. Se abroga la Ley sobre Régimen de Propiedad en Condominio para el Estado de Veracruz-Llave, publicada en la Gaceta Oficial del Estado, de fecha dieciocho de junio del año mil novecientos ochenta y ocho.
 
-**Artículo Segundo.**
-
-Se abroga la Ley sobre Régimen de Propiedad en Condominio para el Estado de Veracruz-Llave, publicada en la Gaceta Oficial del estado, de fecha dieciocho de junio del año mil novecientos ochenta y ocho.
-
-**Artículo Tercero.**
-
-Se derogan todas las disposiciones que contravengan la presente Ley.
+Artículo Tercero. Se derogan todas las disposiciones que contravengan la presente Ley.
 
 DADA EN EL SALÓN DE SESIONES DE LA LXI LEGISLATURA DEL HONORABLE CONGRESO DEL ESTADO, EN LA CIUDAD DE XALAPA-ENRÍQUEZ, VERACRUZ DE IGNACIO DE LA LLAVE, A LOS TREINTA DÍAS DEL MES DE MARZO DEL AÑO DOS MIL NUEVE.
 
-FERNANDO GONZÁLEZ ARROYO
+FERNANDO GONZÁLEZ ARROYO DIPUTADO PRESIDENTE
 
-DIPUTADO PRESIDENTE
+HUGO ALBERTO VÁSQUEZ ZÁRATE DIPUTADO SECRETARIO
 
-RÚBRICA.
+Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la constitución Política del Estado, y en cumplimiento del oficio SG/000734 de los diputados presidente y secretario de la Sexagésima Primera Legislatura del Honorable Congreso del Estado, mando se publique y se le de cumplimiento. Residencia el Poder ejecutivo Estatal, a los dos días del mes de abril del año dos mil nueve.
 
-HUGO ALBERTO VÁSQUEZ ZÁRATE
+Atentamente
 
-DIPUTADO SECRETARIO
+Sufragio efectivo. No reelección.
 
-RÚBRICA.
-
-Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/000734 de los diputados presidente y secretario de la Sexagésima Primera Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los dos días del mes de abril del año dos mil nueve.
-
-A t e n t a m e n t e
-
-Sufragio efectivo. No reelección
-
-Licenciado Fidel Herrera Beltrán
-
-Gobernador del Estado
+Licenciado Fidel Herrera Beltrán Gobernador del Estado.
 
 Rúbrica.

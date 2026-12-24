@@ -7,18 +7,18 @@ jurisdiction: Colima
 published: '2017-01-30'
 last_reform: '2026-08-01'
 articles: 421
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=118706&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/LEY_MOVILIDAD_SUSTENTABLE_01agosto2026.docx
+publisher: H. Congreso del Estado de Colima
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley de Movilidad Sustentable para el Estado de Colima
 
-### Título I · DISPOSICIONES GENERALES
+### TÍTULO I · DISPOSICIONES GENERALES
 
-#### Capítulo I · DEL OBJETO, FINES, PREMISAS Y PRINCIPIOS
+#### CAPÍTULO I · DEL OBJETO, FINES, PREMISAS Y PRINCIPIOS
 
 ###### Artículo 1.
 
@@ -80,7 +80,7 @@ XIII. Innovación tecnológica: El diseño y ejecución de los medios orientados
 
 2\. Los principios establecidos en la presente Ley constituirán un conjunto de parámetros que deberán orientar la gestión de la movilidad al cumplimiento de sus fines.
 
-#### Capítulo II · DEL DERECHO Y JERARQUÍA DE LA MOVILIDAD
+#### CAPÍTULO II · DEL DERECHO Y JERARQUÍA DE LA MOVILIDAD
 
 ###### Artículo 4.
 
@@ -108,7 +108,7 @@ II. La fluidez: Estará relacionada con la regularidad y confiabilidad de los se
 
 III. La autonomía: Implicará el uso de la infraestructura y servicios del Sistema de manera independiente para no depender de otros, así como señalización, tecnologías y sistemas de información y comunicación, e imagen del sistema de transporte público;
 
-IV. La optimización: Estará referido (sic) a que en el menor tiempo posible se llegue al destino deseado, y comprenderá la infraestructura necesaria y suficiente, con criterios de equidad para las distintas personas que usan el Sistema;
+IV. La optimización: Estará referido a que en el menor tiempo posible se llegue al destino deseado, y comprenderá la infraestructura necesaria y suficiente, con criterios de equidad para las distintas personas que usan el Sistema;
 
 V. La infraestructura y los servicios de transporte: El Sistema de Movilidad tendrá dos grandes componentes: la infraestructura y los servicios de transporte. La infraestructura para la movilidad se deberá jerarquizar considerando los usos del suelo, las necesidades de movilidad, la conectividad y además deberá gestionarse desde el punto de vista de la construcción así como el mantenimiento. Los servicios de transporte se compondrán por: el transporte público desde la perspectiva de su integración con los otros modos; el no motorizado que deberá considerar la provisión de redes de bicicletas y peatones; el transporte privado desde la gestión para un uso racional del mismo; y el de carga que deberá ser visto desde el concepto del ordenamiento logístico;
 
@@ -122,7 +122,7 @@ Jerarquía de la movilidad
 
 1\. La Administración Pública Estatal y las municipales proporcionarán los medios necesarios para que las personas puedan elegir libremente la forma de trasladarse a fin de acceder a los bienes, servicios y oportunidades que ofrece el Estado y sus municipios. Para el establecimiento de la política pública en la materia se considerará el nivel de vulnerabilidad de los usuarios, las externalidades que genera cada modo de transporte y su contribución a la productividad. Se otorgará prioridad en la utilización del espacio vial y se valorará la distribución de recursos presupuestales de acuerdo a la siguiente jerarquía de movilidad:
 
-*REFORMADA, P.O. 2 DE NOVIEMBRE DE 2019*
+*REFORMADO DECRETO 148, P.O. 02 NOVIEMBRE 2019*
 
 I. Peatones, en especial personas con alguna discapacidad o movilidad limitada y otros sectores de la población con necesidades especiales como: población infantil, adultos mayores y mujeres en periodo de gestación;
 
@@ -170,7 +170,7 @@ Interpretación de la Ley
 
 1\. En el ámbito estatal y para efectos administrativos, en los casos de duda sobre la aplicación o interpretación de las disposiciones contenidas en esta Ley y sus reglamentos, se estará a lo que resuelva el titular del Poder Ejecutivo por conducto de la Secretaría y con la opinión, en su caso, de la Consejería Jurídica del Poder Ejecutivo del Estado.
 
-2\. En todo caso, se deberái (sic) aplicar como criterio fundamental, lo más conveniente para la movilidad y el transporte de bienes, y las usuarias y usuarios.
+2\. En todo caso, se deberá aplicar como criterio fundamental, lo más conveniente para la movilidad y el transporte de bienes, y las usuarias y usuarios.
 
 3\. La interpretación de la presente Ley se hará conforme a los criterios gramatical, sistemático y funcional, atendiendo a su finalidad y a los principios rectores, a falta de éstos, conforme a los principios generales del derecho.
 
@@ -196,7 +196,7 @@ VII. Ley de Asentamientos Humanos del Estado; y
 
 VIII. Todas aquellas, que con independencia de la normatividad señalada en el presente artículo, se requieran para la aplicación de la presente Ley.
 
-#### Capítulo III · DEL GLOSARIO DE TÉRMINOS
+#### CAPÍTULO III · DEL GLOSARIO DE TÉRMINOS
 
 ###### Artículo 13.
 
@@ -206,7 +206,7 @@ Glosario
 
 I. Accesibilidad: A la capacidad de llegar en condiciones adecuadas a los lugares de residencia, trabajo, formación, asistencia sanitaria, interés social, prestación de servicios u ocio, desde el punto de vista de la calidad y disponibilidad de las infraestructuras, redes de movilidad y servicios de transporte;
 
-*ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 9 DE JULIO DE 2022*
+*ADICIONADA DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 II. El Acoso Sexual Callejero, es una forma de violencia unidireccional de connotación sexual ejercidas por una persona desconocida en el transporte público, espacios públicos y/o semipúblicos, generado un malestar en la víctima, manifestándose de manera enunciativa más no limitativa a través de las siguientes conductas:
 
@@ -216,149 +216,291 @@ b) Tocamientos, manoseos, rozamientos y/o exhibicionismo.
 
 c) Toma de fotografías y/o videograbaciones del cuerpo o alguna parte del cuerpo sin consentimiento.
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 III. Agente de Seguridad Pública, Tránsito y Vialidad Municipal: A la persona competente o habilitada por la autoridad competente para cumplir y hacer cumplir las leyes y los reglamentos para el control del tránsito, y en caso de percatarse de una infracción, levantar boletas de infracción e imponer multas;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 IV. Apeadero: Al espacio físico en donde permanecen momentáneamente estacionados los vehículos, mientras se desocupan las posiciones de ascenso y descenso al inicio del servicio y cuyo propósito es evitar la saturación de las bahías en los centros de transferencia modal o bases;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 V. Área de espera para bicicletas: A la zona marcada en el pavimento que permite a los ciclistas aguardar la luz verde del semáforo en una posición adelantada de tal forma que sean visibles a quienes conducen vehículos motorizados;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 VI. Área de transferencia para el transporte: A los espacios destinados a la conexión entre los diversos modos de transporte que permiten un adecuado funcionamiento del tránsito peatonal y vehicular;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 VII. Auditoría de Movilidad: A la evaluación de las operaciones y procesos generados en el transporte de pasajeros, de carga y particular en sus distintas modalidades, para verificar el cumplimiento de la normatividad y de los parámetros de buenas prácticas de operación y servicio, con el objeto de definir e instrumentar las medidas preventivas y correctivas necesarias para proteger a los peatones, ciclistas y a las personas que usan el transporte público;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 VIII. Auditoría de seguridad vial: Al examen formal de un proyecto vial o de tránsito, existente o futuro o de cualquier proyecto que tenga influencia sobre una vía, en la cual un grupo de profesionales calificados informa del riesgo potencial de accidentes y el comportamiento de seguridad de dicho proyecto;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 IX. Autorización: Al acto administrativo mediante el cual se autoriza a organismos, entidades y órganos político administrativos, la prestación del servicio público de transporte, o a personas físicas o morales la incorporación de infraestructura, elementos o servicios a la vialidad, o bien, el uso y aprovechamiento de estos últimos;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 X. Autorregulación: Al esquema voluntario que le permite a las empresas llevar a cabo la verificación técnica de los vehículos de carga en sus diferentes modalidades;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 XI. Ayudas técnicas: A los dispositivos tecnológicos y materiales que permiten habilitar, rehabilitar o compensar una o más limitaciones funcionales, motrices, sensoriales o intelectuales de las personas con discapacidad;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 XII. Banco de proyectos: A la plataforma informática que permite almacenar, actualizar y consultar documentos técnicos referentes a estudios y proyectos en materia de movilidad y seguridad vial;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 XIII. Base de Servicio: Al espacio físico autorizado a los prestadores del servicio de transporte público de pasajeros o de carga en todas sus modalidades, para el ascenso, descenso, transferencia de usuarios, carga y descarga de mercancía y, en su caso, contratación del servicio;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 XIV. Bases de inicio y cierre de circuito: Al espacio destinado para que las unidades que prestan el servicio de transporte público de pasajeros urbano, suburbano y metropolitano inicien y concluyan una ruta;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 XV. Bicicleta: Al vehículo no motorizado de propulsión humana a través de pedales;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 XVI. Bici-estacionamiento: Al espacio físico y/o mobiliario urbano utilizado para sujetar, resguardar y/o custodiar bicicletas por tiempo determinado;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 XVII. Centro de Capacitación para la Movilidad: Al Organismo facultado por la Secretaría de Movilidad a través de una concesión para participar en el proceso de educación vial a los usuarios de los modos de transporte;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 XVIII. Centro de Transferencia Modal: Al espacio físico con infraestructura y equipamiento auxiliar de transporte, que sirve de conexión a los usuarios entre dos o más rutas o modos de transporte;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 XIX. Centros de Control: A los Centros de Control, Inspección, vigilancia y aplicación de las medidas necesarias para el cumplimiento de las disposiciones establecidas en la presente Ley;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 XX. Ciclista: A la Persona que conduce un vehículo de tracción humana a través de pedales. Se considera ciclista también a aquellas personas que conducen bicicletas asistidas por motores eléctricos, siempre y cuando ésta desarrolle velocidades de hasta 25 kilómetros por hora. Los menores de doce años de edad a bordo de un vehículo no motorizado serán considerados peatones;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 XXI. Ciclovías o Ciclorutas: A los espacios destinados al tránsito de vehículos no motorizados, pueden ser de tipos exclusivas o compartidas, siempre con preferencia sobre vehículos motorizados. Se componen de vías, intersecciones, puentes, túneles y cualquier elemento de infraestructura vial o dispositivos para el control del tránsito que permitan a los usuarios desplazarse en forma segura, eficiente y cómoda, creando una red que obedezca la atención de la demanda existente y/o de puntos de origen-destino. Pueden ser urbanas, interurbanas o recreativas, bidireccionales o unidireccionales, según las condiciones imperantes en los espacios donde estén insertos. Además deben garantizar el acceso a los destinos en forma continua y sin requerir que el ciclista realice maniobras que pongan en riesgo su integridad o la de otras personas;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 XXII. Ciclotaxi o bicitaxi: Al Servicio Público de Transporte Individual de Pasajeros en Bicicleta Adaptada consistente en vehículo de propulsión humana a pedales que puede contar con motor eléctrico para asistir su tracción con el propósito de brindar el servicio público de transporte individual de pasajeros, constituido por una estructura que cuenta con asientos para quien conduce y los pasajeros, que podrá contar con remolque. De uso destinado específicamente en zonas de baja velocidad vehicular (zonas 30);
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 XXIII. Cierre de Circuito: A los espacios físicos permitidos en los que, sin realizar base, se efectúa el despacho de las unidades destinadas al servicio público de transporte de pasajeros y de carga, para iniciar o terminar su itinerario; incluye maniobras de ascenso y descenso y en el que se controla el intervalo de salidas entre una y otra unidad;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 XXIV. Complementariedad: A la característica del Sistema Integrado de Transporte Público, en el que los diversos servicios de transporte de personas se estructuran para generar una sola red que permita a los usuarios tener diversas opciones para sus desplazamientos, teniendo como base el Sistema de Transporte Público;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 XXV. Concesión: Al acto administrativo por virtud del cual, el Ejecutivo del Estado, con auxilio de la Secretaría de Movilidad, confiere a una persona física o moral, de nacionalidad mexicana, con residencia en el Estado, la operación y explotación temporal del servicio público local de transporte de pasajeros o de carga, y de los servicios auxiliares mediante la utilización de vías y/o bienes del dominio público o privado del Estado, con excepción de las personas físicas o morales que presten el servicio de transporte privado por arrendamiento a través de aplicaciones tecnológicas.
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 XXVI. Concesionario: A la persona física o moral que es titular de una concesión otorgada por el Ejecutivo del Estado;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 XXVII. Conductor: A la persona que lleva el dominio del movimiento de un vehículo;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 XXVIII. Conductor de servicio público: A la persona que lleva el dominio del movimiento de un vehículo destinado al servicio público y especial de transporte, contando con la capacitación y autorización técnica y legal para conducir a lo largo de la vía pública;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 XXIX. Congestionamiento vial: A la afectación de la vialidad por condición de un flujo vehicular que se ve saturado, debido generalmente al exceso de aforo de las vías comúnmente en las horas de máxima demanda, o que dicho volumen excesivo de vehículos, se deba a alguna causa humana o natural, que impide la circulación normal de los vehículos, ocasionando la concentración de un número considerable de éstos a la vez, en un espacio determinado, produciendo incrementos en los tiempos de viaje, recorridos y consumo excesivo de combustible;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 XXX. Corredor de Transporte: Al Corredor vial con características geométricas suficientes para permitir la operación de un sistema de transporte público de pasajeros semi-masivo o de alta capacidad; con operación regulada, controlada y con un recaudo centralizado, que opera de manera exclusiva en una vialidad con carriles reservados para el transporte público, total o parcialmente confinados, que cuenta con paradas predeterminadas y con una infraestructura para el ascenso y descenso de pasajeros, estaciones ubicadas a lo largo del recorrido, con terminales en su origen y destino, con una organización para la prestación del servicio como personas morales;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 XXXI. Costo social del transporte: A los efectos externos o conjunto de costos que el Sistema de Transporte no integra en sus precios de funcionamiento, compuestos por los costos de la congestión y de la contaminación atmosférica y acústica, y por los derivados de los siniestros y sus consecuencias, del uso del espacio público, del uso de la energía, de los recursos consumidos para la fabricación y disposición de un modo mecanizado de transporte y del impacto indirecto sobre el territorio y la biodiversidad;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 XXXII. Cotitularidad: Es la existencia de dos o más titulares de una misma concesión individual;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 XXXIII. Delegado o su equivalente: Al funcionario público que tiene a su cargo la operación de alguna de las delegaciones estatales de la Secretaría;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 XXXIV. Desplazamiento: Al itinerario, con origen y destino definidos, en el que se utilizan uno o varios medios de transporte y que se puede dividir en una o varias etapas;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 XXXV. Dictamen: Al resultado de la evaluación técnico-jurídica emitida por la autoridad competente, respecto de un asunto sometido a su análisis;
 
-XXXVI. Diseño Universal: Al diseño de productos, entornos, programas y servicios que pueda (sic) utilizar todas las personas en la mayor medida posible sin necesidad de adaptación ni diseño especializado, dicho diseño no excluirá las ayudas técnicas para grupos particulares de personas con discapacidad cuando se necesite. Esta condición será esencial para el diseño de las vialidades y los servicios de transporte público con el fin de permitir su fácil uso y aprovechamiento por parte de las personas, independientemente de sus condiciones;
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
+XXXVI. Diseño Universal: Al diseño de productos, entornos, programas y servicios que pueda utilizar todas las personas en la mayor medida posible sin necesidad de adaptación ni diseño especializado, dicho diseño no excluirá las ayudas técnicas para grupos particulares de personas con discapacidad cuando se necesite. Esta condición será esencial para el diseño de las vialidades y los servicios de transporte público con el fin de permitir su fácil uso y aprovechamiento por parte de las personas, independientemente de sus condiciones;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 XXXVII. Dispositivo de movilidad asistida: Al elemento que permite el desplazamiento de personas con alguna discapacidad o con movilidad limitada, tales como sillas de ruedas, sillas de ruedas motorizadas con velocidades máximas de 10 km/h, andaderas, bastones y perros guía;
 
-XXXVIII. Dispositivos para el Control del Tránsito: Al conjunto de elementos que procuran el ordenamiento de los movimientos del tránsito; previenen y proporcionan información a los usuarios de la vía para garantizar su seguridad, permitiendo una operación efectiva del flujo peatonal y vehicular;
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
+XXXIII. Dispositivos para el Control del Tránsito: Al conjunto de elementos que procuran el ordenamiento de los movimientos del tránsito; previenen y proporcionan información a los usuarios de la vía para garantizar su seguridad, permitiendo una operación efectiva del flujo peatonal y vehicular;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 XXXIX. Educación Vial: Al proceso permanente de carácter interdisciplinario, orientado a la formación de la población para que reconozca valores, aclare conceptos y desarrolle las habilidades y actitudes necesarias para una convivencia armónica entre seres humanos, su cultura y su medio circundante;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 XL. Ejecutivo del Estado: Al Titular del Poder Ejecutivo del Estado;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 XLI. Equipamiento Auxiliar de Transporte: A los Accesorios directos e indirectos que resulten complementarios a la prestación del servicio público de transporte de pasajeros y de carga, que sean susceptibles de permiso por parte de la Secretaría de Movilidad;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 XLII. Estación terminal de vehículos de transporte: Al lugar en donde se efectúa la salida y llegada de las unidades para el ascenso y descenso de pasajeros, tratándose de transporte de carga en general o especializada o de materiales para la construcción, en las que se efectúa la recepción, almacenamiento y despacho de bienes, el acceso, estacionamiento y la salida de los vehículos destinados a este servicio;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 XLIII. Estacionamiento: Al espacio físico o lugar utilizado para custodia y/o resguardo de un vehículo por tiempo determinado;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 XLIV. Estacionamiento en vía pública: Al espacio físico habilitado en la vialidad, que permite el alojamiento de los vehículos bajo responsabilidad propia de quien conduce por su custodia; cuando así lo disponga la autoridad se realizará el pago de una tarifa, donde el cobro será a través de dispositivos o instrumentos que se determinen para tal efecto;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 XLV. Estacionamiento Privado: Al espacio físico por virtud del cual, se satisfacen las necesidades de estacionamiento propias para el resguardo y custodia de vehículos, o para satisfacer las necesidades de instituciones o empresas, siendo el servicio gratuito;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 XLVI. Estacionamiento Público: Al espacio físico por virtud del cual se satisfacen las necesidades del público en general para el resguardo y custodia de sus vehículos, mediante el pago de una tarifa;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 XLVII. Externalidades: A los efectos indirectos que generan los desplazamientos de personas y bienes y que no se reflejan en los costos de los mismos. Los impactos positivos o negativos pueden afectar tanto aquellos que realizan el viaje como a la sociedad en su conjunto;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 XLVIII. Funcionalidad de la vía pública: Al uso adecuado y eficiente de la vía pública, generado a través de la interacción de los elementos que la conforman y de la dinámica propia que en ella se desarrolla, para la óptima prestación de los servicios públicos urbanos, la movilidad y la imagen urbana, procurando la seguridad, comodidad y disfrute de todas las personas usuarias;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 XLIX. Gafete de Chofer de Servicio Público: Al documento oficial que contiene los datos de quien conduce un vehículo de transporte de pasajeros en sus distintas modalidades que permite la conducción de un vehículo de esa naturaleza en el territorio del Estado;
 
-*REFORMADA, P.O. 2 DE NOVIEMBRE DE 2019*
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 L. Grupo Vulnerable: A los sectores de la población que por cierta característica puedan encontrar barreras para ejercer su derecho a la movilidad, tales como población de bajos ingresos, indígenas, personas con discapacidad, adultos mayores, mujeres en estado de gestación, y población infantil y demás personas que por su condición particular padezcan exclusión social;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 LI. Hecho de tránsito: Al evento producido por el tránsito vehicular, en el que interviene por lo menos un vehículo, causando lesiones o muerte de personas y/o daños materiales;
 
-LII. Horario: A la autorización respecto del inicio y terminación de la prestación del servicio de transporte público, así como, en su caso, el señalamiento de la hora de arribo, continuación y terminación de las unidades en cada paradero o checadero;
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
+LII. Horario: A la autorización respecto del inicio y terminación de la prestación del servicio de transporte público, así como, en su caso, el señalamiento de la horade arribo, continuación y terminación de las unidades en cada paradero o checadero;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 LIII. Impacto de movilidad: A la influencia o alteración en los desplazamientos de personas y bienes que causa una obra privada en el entorno en el que se ubica;
 
-LIV. Infracción: A la conducta que transgrede alguna disposición de la presente Ley, sus (sic) reglamento o demás disposiciones normativas aplicables y que tiene como consecuencia una sanción administrativa;
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
+LIV. Infracción: A la conducta que transgrede alguna disposición de la presente Ley, sus reglamentos o demás disposiciones normativas aplicables y que tiene como consecuencia una sanción administrativa;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 LV. Infraestructura Vial: A los conjuntos de elementos con que cuenta la vialidad y que constituyen los nexos o soportes de la movilidad y la accesibilidad, que tienen una finalidad de beneficio general, y su mejor funcionamiento e imagen urbana, que permite el desplazamiento de personas y bienes, así como el funcionamiento de los sistemas de transporte público;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 LVI. Itinerario o Ruta: Al recorrido o trayecto que deben realizan las unidades de transporte público de pasajeros dentro de las vías públicas del Estado, entre puntos extremos e intermedios que fija la concesión o permiso;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 LVII. Ley: A la Ley de Movilidad Sustentable para el Estado de Colima;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 LVIII. Licencia de Conducir: Al documento oficial que contiene los datos de quien conduce un vehículo particular y que avala sus condiciones psicofísicas y aptitudes para conducir;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 LIX. Manifestación: A la concentración humana generalmente al aire libre, incluyéndose en esta la marcha y plantón;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 LX. Medio de transporte: Al conjunto de técnicas, instrumentos y dispositivos de características homogéneas en cuanto a la tecnología que se utilizan para el transporte de personas o bienes;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 LXI. Monto de Recaudo: A la tarifa que pagan las personas en general por la prestación del Servicio de Transporte Público de Pasajeros en el Estado;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 LXII. Motocicleta: Al vehículo motorizado que utiliza manubrio para su conducción, con dos o más ruedas, que está equipado con motor eléctrico o de combustión interna, que cumpla con las disposiciones estipuladas en la Norma Oficial Mexicana en materia de identificación vehicular;
 
-LXIII. Motociclista: A toda persona que conduce y se traslada de un lugar a otro a bordo (sic) de una motocicleta en cualquier (sic) de sus modalidades: motoneta, bicimoto, minimotos, motociclos, mototriciclo o cuatrimoto;
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
+LXIII. Motociclista: A toda persona que conduce y se traslada de un lugar a otro a bordo de una motocicleta en cualquier de sus modalidades: motoneta, bicimoto, minimotos, motociclos, mototriciclo o cuatrimoto;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 LXIV. Movilidad: Al conjunto de desplazamientos de las personas y los bienes a través de diversos modos y que deben hacerse por motivo laboral, formativo, sanitario, social, cultural, de ocio, o cualquier otro tipo;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 LXV. Movilidad no motorizada: Al desplazamiento realizado a pie o a través de vehículos no motorizados;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 LXVI. Movilidad sostenible: A la movilidad que se satisface en un tiempo y con un costo razonable y que minimiza los efectos negativos sobre el entorno y la calidad de vida de las personas;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 LXVII. Movilidad urbana: Al conjunto de desplazamientos de personas y bienes que se realizan para acceder a las oportunidades que ofrece la ciudad. Estos desplazamientos se efectúan mediante redes de comunicación y vehículos en el entorno urbano;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 LXVIII. Nomenclatura: Al conjunto de elementos y objetos visuales que se colocan en la vialidad para indicar los nombres de las colonias, pueblos, barrios, vías y espacios públicos de la Ciudad, con el propósito de su identificación;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 LXIX. Ordenamiento vial: A la regulación ambiental obligatoria respecto de los usos del suelo fuera del suelo urbano, del manejo de los recursos naturales y la realización de actividades para el suelo de conservación y barrancas integradas a los programas de desarrollo urbano;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 LXX. Parque vehicular: Al conjunto de unidades vehiculares destinados a la prestación de servicios de transporte;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 LXXI. Particular: A la persona física o moral que al amparo del registro correspondiente ante la Secretaría de Movilidad, satisface sus necesidades de transporte de pasajeros o de carga, siempre que tengan como fin, el desarrollo de sus actividades personales o el cumplimiento de su objeto social;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 LXXII. Peatón: A la persona que transita por la vialidad a pie y/o que utiliza un dispositivo de movilidad asistida por su condición de movilidad limitada, así como en patines, patineta u otros vehículos recreativos;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 LXXIII. Permisionario: A la persona física o moral que al amparo de un permiso otorgado por la Secretaría de Movilidad, realiza la prestación temporal del servicio público, privado, mercantil o particular de transporte de pasajeros o de carga, sujetándose a las disposiciones de la presente Ley;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 LXXIV. Permiso: Al acto administrativo por virtud del cual, la Secretaría de Movilidad confiere a una persona física o moral la prestación temporal del servicio de transporte público, privado, mercantil y privado de pasajeros o de carga; así como la autorización temporal para la instalación y funcionamiento de sitios, bases de servicio y lanzaderas de transporte público y privado de pasajeros.
 
@@ -366,119 +508,227 @@ Los permisos determinarán las condiciones a la que habrá de sujetarse la opera
 
 El otorgamiento de un permiso, no implica preferencia ni exclusividad en la explotación del servicio, no crean derechos reales y conceden exclusivamente a sus titulares en forma temporal y condicionada el derecho de uso, aprovechamiento, explotación del servicio de acuerdo a la normatividad aplicable;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 LXXV. Permiso para conducir: Al documento que concede la Secretaría de Movilidad a una persona física mayor de dieciséis y menor de dieciocho años de edad, que lo autoriza para conducir un vehículo motorizado, previo cumplimiento de los requisitos establecidos en esta Ley y demás ordenamientos jurídicos y administrativos aplicables;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 LXXVI. Persona con discapacidad: A la persona que padece temporal o permanentemente una disminución en sus facultades físicas, mentales o sensoriales;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 LXXVII. Personal de apoyo vial: Al elemento de la Secretaría de Movilidad responsable de brindar información vial, prestar apoyos a peatones y las personas que conducen vehículos, así como promover la cultura vial y auxiliar en contingencias causadas por accidentes o eventos públicos masivos;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 LXXVIII. Personas con movilidad limitada: A las personas que de forma temporal o permanentemente, debido a enfermedad, edad, accidente o alguna otra condición, realizan un desplazamiento lento, difícil o desequilibrado. Incluye a población infantil, mujeres en periodo de gestación, personas adultas mayores, personas adultas que transitan con infantes, personas con discapacidad, personas con equipaje o paquetes;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 LXXIX. Política Pública: Al conjunto de estrategias, programas y acciones de gobierno y de la sociedad que, de manera integral y con una visión común, articulan procesos que potencien y garanticen el bienestar y calidad de vida para la sociedad;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 LXXX. Práctica discriminatoria: A cualquier acto u omisión cometido por un servidor público, o institución pública de cualquier orden de gobierno que tienda a impedir el acceso y disfrute de las personas a las acciones o programas de movilidad y transporte de bienes;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 LXXXI. Promotor voluntario: Al ciudadano capacitado por la Secretaría que colabora a regular el tránsito en las inmediaciones de centros educativos para garantizar la seguridad vial de los escolares;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 LXXXII. Promovente: A la persona física o moral, con personalidad jurídica, que solicita autorización del impacto de movilidad, y que somete a consideración de la Secretaría de Movilidad las solicitudes de factibilidad de movilidad, informe preventivo y las manifestaciones de impacto de movilidad que correspondan;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 LXXXIII. Redes de acceso a la gestión de la demanda: A los servicios que facilitan el acceso y vinculación entre la oferta y demanda para gestionar los comportamientos de viaje y aumentar la eficiencia de los sistemas de movilidad;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 LXXXIV. Registro: Al acto administrativo mediante el cual la Secretaría de Movilidad inscribe la situación jurídica de los vehículos, los titulares y el transporte local de pasajeros y carga que llevan a cabo las personas físicas o morales, así como los actos jurídicos que conforme a la presente ley deban registrarse;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 LXXXV. Reglamento o reglamentos: Al o los reglamentos que se deriven de la presente Ley;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 LXXXVI. Reglamento de capacidades: Al reglamento sobre el peso, dimensiones y capacidad de los vehículos de autotransporte que transitan en las vialidades del Estado;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 LXXXVII. Reincidencia: A la comisión de dos o más infracciones establecidas en la presente Ley o sus reglamentos, en un periodo no mayor de seis meses;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 LXXXVIII. Remolque: Al vehículo no dotado de medios de propulsión y destinado a ser llevado por otro vehículo. Para efectos de esta Ley, los remolques y casas rodantes que dependan de un vehículo motorizado serán registrados como vehículos independientes;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 LXXXIX. Revista vehicular: A la revisión documental y la inspección física y mecánica de las unidades, equipamiento auxiliar de las unidades de transporte público y privado de pasajeros y carga, a fin de comprobar el cumplimiento de las disposiciones en materia de instalaciones, seguridad, equipo, aditamentos, sistemas y en general, las condiciones de operación y especificaciones técnicas para la óptima prestación del servicio;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 XC. Secretaría: A la Secretaría de Movilidad del Gobierno del Estado;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 XCI. Secretariado Ejecutivo: Al Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 XCII. Secretario: Al titular de la Secretaría;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 XCIII. Seguridad Vial: Al conjunto de políticas y sistemas orientados a la prevención de hechos de tránsito;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 XCIV. Señalamiento horizontal: A los elementos visuales como rayas, símbolos y letras que se aplican sobre la superficie de rodamiento o en obstáculos adyacentes a la misma, de carácter permanente y a base de pintura;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 XCV. Señalamiento vertical: A los elementos visuales que mediante símbolos, leyendas o ambas, tiene por objeto prevenir a las personas sobre la existencia de situaciones de alerta, determinadas restricciones o prohibiciones que limiten su circulación sobre la vialidad, regulaciones sobre la superficie de rodamiento, así como proporcionarles la información necesaria para facilitar sus desplazamientos;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 XCVI. Señalización Vial: Al conjunto de elementos y objetos visuales de contenido informativo, indicativo, restrictivo, preventivo, prohibitivo o de cualquier otro carácter que se colocan en la vialidad;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 XCVII. Servicio de Transporte Público: A la actividad a través de la cual, el Ejecutivo del Estado, satisface las necesidades de transporte de pasajeros o carga en todas sus modalidades, por si, o a través de entidades, mediante el otorgamiento de concesiones o permisos en los casos que establece la presente Ley y que se ofrece en forma continua, uniforme, regular, permanente e ininterrumpida a persona indeterminada o al público en general, mediante diversos medios;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 XCVIII. Servicio Privado o Particular de Transporte: A la actividad por virtud de la cual, mediante el permiso otorgado por la Secretaría, las personas físicas o morales satisfacen sus necesidades de transporte de pasajeros o de carga, relacionadas directamente ya sea con el cumplimiento de su objeto social o con la realización de actividades comerciales o personales, sean éstas de carácter transitorio o permanente, que no se ofrece al público en general y en tanto no impliquen un fin lucrativo o de carácter comercial;
 
-XCIX. Servicios Auxiliares o Conexos: A todos los bienes muebles o inmuebles de infraestructura que resulten complementarios a la prestación del servicio público de transporte, previstos por esta Ley y sus reglamentos y que son susceptibles de permiso o concesión a particulares;
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
+XCIX. Servicios Auxiliares o Conexos: A todos los bienes muebles o inmuebles de infraestructura que resulten complementarios a la prestación del servicio público de transporte, previstos por esta Ley y sus reglamentos y que son susceptibles de permiso o concesión a particulares.
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 C. Sistema de Cobro: A la normatividad, mecanismos e instrumentos de cobro de las tarifas por peaje mediante la implementación y operación de un sistema de prepago, recaudo y control, de acceso a través de un dispositivo electrónico;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 CI. Sistema de Movilidad: Al conjunto de elementos y recursos relacionados, cuya estructura e interacción permiten el desplazamiento de personas y bienes; y todos aquellos que se relacionen directa o indirectamente con la movilidad;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 CII. Sistema de Transporte Individual en Bicicleta Pública: Al conjunto de elementos, que incluye bicicletas, estaciones, equipo tecnológico, entre otros, para prestar el servicio de transporte individual en bicicleta pública de uso compartido al que se accede mediante membresía. Este servicio funge como complemento al Sistema Integrado de Transporte Público para satisfacer la demanda de viajes cortos en las ciudades y localidades de manera eficiente;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 CIII. Sistema Integrado de Transporte Público: Al conjunto de servicios de transporte público de pasajeros que están articulados de manera física, operacional, informativa, de imagen y que tienen un mismo medio de pago;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 CIV. Sostenibilidad: Al conjunto de directrices aplicadas a las políticas de desarrollo y orientadas a garantizar la satisfacción de las necesidades de las generaciones presentes sin poner en riesgo la capacidad de las futuras generaciones para satisfacer las suyas;
 
-CV. Tarifa: Al importe previamente autorizado, que el usuario del servicio de transporte de pasajeros, público y concesionado, debe pagar como contraprestación del servicio recibido, ya sea en numerario con moneda de uso corriente o mediante tarjeta de prepago, debidamente autorizada por la Secretaría; dicha tarifa será publicada para conocimiento (sic) todas las personas usuarias en el Periódico Oficial "El Estado de Colima" y difundida en los medios de comunicación, cuando menos con cinco días de anticipación a su entrada en vigor;
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
+CV. Tarifa: Al importe previamente autorizado, que el usuario del servicio de transporte de pasajeros, público y concesionado, debe pagar como contraprestación del servicio recibido, ya sea en numerario con moneda de uso corriente o mediante tarjeta de prepago, debidamente autorizada por la Secretaría; dicha tarifa será publicada para conocimiento todas las personas usuarias en el Periódico Oficial “El Estado de Colima” y difundida en los medios de comunicación, cuando menos con cinco días de anticipación a su entrada en vigor;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 CVI. Taxi: Al servicio de unidad vehicular de transporte público individual en todas las modalidades que permita esta Ley;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 CVII. Tecnologías sustentables: A las tecnologías que incluyen productos, dispositivos, servicios y procesos amigables con el medio ambiente que reducen o eliminan el impacto al entorno a través del incremento de la eficiencia en el uso de recursos, mejoras en el desempeño y reducción de emisiones contaminantes;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 CVIII. Transferencia modal: Al cambio de un modo de transporte a otro, que realiza una persona para continuar con su desplazamiento;
 
-CVIX (SIC). Transporte Concesionado: Al traslado de personas en lo individual o de manera colectiva, que se realiza al amparo de una concesión para prestar el servicio o al vehículo destinado a esa actividad;
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
-CX (SIC). Transporte Privado: Al traslado de personas en lo individual o colectivamente, que se realiza sin cobro específico por lo que no se considera un servicio o al vehículo destinado a esa actividad;
+CVIX. Transporte Concesionado: Al traslado de personas en lo individual o de manera colectiva, que se realiza al amparo de una concesión para prestar el servicio o al vehículo destinado a esa actividad;
 
-*REFORMADA, P.O. 19 DE JUNIO DE 2019*
+*REFORMADO DEC 112, P.O. 50, 09 JUL 2022) (DEC 79, P.O. 19 JUN 2019*
+
+CX. Transporte Privado: Al traslado de personas en lo individual o colectivamente, que se realiza sin cobro específico por lo que no se considera un servicio o al vehículo destinado a esa actividad;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 CXI. Transporte Privado asistido por aplicaciones tecnológicas: Al transporte de personas en lo individual o colectivamente, mediante contratos entre privados asistidos a través de aplicaciones móviles, que permite conectar la oferta privada con usuarios afiliados a sus servicios.
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 CXII. Transporte Público: Al conjunto de operaciones y medios a cargo del Estado, para trasladar a personas y bienes, a cambio del pago de una remuneración económica;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 CXIII. Usuarios: A todas las personas que realizan desplazamientos haciendo uso del Sistema de Movilidad, incluido el uso del servicio público de transporte de pasajeros o de carga, en cualquiera de sus modalidades, del equipamiento auxiliar de éstos y de las vialidades;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 CXIV. Vehículo: A todo medio autopropulsado que se usa para transportar personas o bienes;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 CXV. Vehículo de emergencia: A las unidades vehiculares que se requieren para atender sucesos inesperados en los que está en riesgo la seguridad de personas o bienes, protección civil, rescate, apoyo vial, bomberos, policía, ambulancia, entre otros;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 CXVI. Vehículo de tracción animal: A los animales que son montados por una persona o remolques que son tirados por animales;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 CXVII. Vehículo motorizado: A aquellos que dependen de una máquina de combustión interna o eléctrica para su tracción, con excepción de los dispositivos de movilidad asistida que desarrollen velocidades menores a 10 km/h y bicicletas asistidas por motor que circulan a menos de 20 km/h. Se considerarán para efectos de esta ley como vehículos motorizados los remolques, casas rodantes u otros similares, que carezcan de propulsión propia pero que circulen por vías públicas;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 CXVIII. Vehículo no motorizado: A aquellos vehículos que utilizan tracción humana para su desplazamiento. Incluye bicicletas asistidas por motor que desarrollen velocidades máximas de 25 kilómetros por hora;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 CXIX. Vía ciclista: A las vías de circulación exclusivas de bicicletas, y se contemplan dos modalidades, las prioritarias y las generales;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 CXX. Vía de acceso controlado: A aquellas vías que cuentan con incorporación y desincorporación al cuerpo de flujo continuo mediante carriles de aceleración y desaceleración en puntos específicos; pueden contener intersecciones a desnivel; cuentan con carriles centrales y laterales separados por camellones. No estará permitido el estacionamiento sobre los carriles centrales o laterales de este tipo de vías y la velocidad máxima en este tipo de vialidades no será nunca mayor a 60 km/h;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 CXXI. Vía peatonal: A aquella destinada a la circulación exclusiva o prioritaria de peatones y en la que el acceso a vehículos está restringida. Estas incluyen: cruces peatonales, aceras y rampas, camellones e isletas, plazas y parques, puentes peatonales, calles peatonales, andadores y calles de prioridad peatonal;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 CXXII. Vía primaria: A aquella que por su forma y función, permite desplazamientos entre distintas zonas de las ciudades y que posibilita un amplio volumen de tránsito vehicular;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 CXXIII. Vía pública: A todo espacio de uso común destinado al libre desarrollo de las actividades urbanas colectivas, entre ellas el tránsito, la prestación de servicios públicos y la instalación de infraestructura y mobiliario urbano; en lo referente a la vialidad se integra por un conjunto de elementos cuya función es permitir los desplazamientos peatonales y vehiculares, así como facilitar la comunicación entre las diferentes áreas de la ciudad;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 CXXIV. Vía secundaria: A aquella que permite la circulación al interior de las colonias, barrios o pueblos, destinada al acceso directo a los inmuebles;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 CXXV. Vialidad: Al conjunto integrado de vías de uso común que conforman la traza urbana de la ciudad, cuya función es facilitar el tránsito eficiente y seguro de personas y vehículos;
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 CXXVI. Vías de Comunicación Terrestre: Al conjunto de vialidades urbanas e interurbanas o regionales;
+
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 CXXVII. Zona de tránsito calmado: Al área delimitada al interior de colonias, barrios, o pueblos, cuyas vías se diseñan para reducir el volumen y velocidad del tránsito, de forma tal que peatones, ciclistas y quienes conducen vehículos motorizados circulen de manera segura; y
 
+*REFORMADO DECRETO 112, P.O. 50, 09 JULIO 2022*
+
 CXXVIII. Zonas Metropolitanas: A los ámbitos geográficos conurbados intermunicipales, cuyos núcleos de población presentan vínculos económicos y sociales que hacen necesaria la planeación conjunta y la coordinación de acciones en materia de movilidad.
 
-### Título II · POLÍTICA, PLANEACIÓN, FINANCIAMIENTO Y GOBERNANZA DE LA MOVILIDAD
+### TÍTULO II · POLÍTICA, PLANEACIÓN, FINANCIAMIENTO Y
 
-#### Capítulo I · DISPOSICIONES GENERALES
+GOBERNANZA DE LA MOVILIDAD
+
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 14.
 
@@ -520,9 +770,9 @@ XVI. Institucionalizar el seguimiento y medición de los resultados con una part
 
 XVII. Establecer objetivos cuantificables y derivados de los objetivos a largo plazo, los cuales deben estar alineados con una visión de la ciudad y del transporte, lo que incluye una estrategia de desarrollo sustentable general.
 
-#### Capítulo II · DE LA GOBERNANZA DE LA MOVILIDAD
+#### CAPÍTULO II · DE LA GOBERNANZA DE LA MOVILIDAD
 
-##### Sección PRIMERA · DE LAS AUTORIDADES
+##### SECCIÓN PRIMERA · DE LAS AUTORIDADES
 
 ###### Artículo 15.
 
@@ -550,11 +800,7 @@ VIII. Las demás autoridades que se señalen en esta Ley y en otras disposicione
 
 Atribuciones del Ejecutivo del Estado
 
-*NOTA: EL 18 DE MAYO DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SÉPTIMO, ASÍ COMO EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 91/2017, DECLARÓ LA INVALIDEZ DEL NUMERAL 1 DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
-
-[En cuanto a los efectos de estas declaraciones de invalidez ver las tesis jurisprudenciales que llevan por rubro y datos de identificación: “CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SOLO TENDRÁ EFECTOS PARA LAS PARTES” (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249); y “CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA”. (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
-
-1\. ES FACULTAD ORIGINARIA DEL EJECUTIVO DEL ESTADO REGULAR, COORDINAR, CONDUCIR Y VIGILAR LA POLÍTICA Y EL SERVICIO DE MOVILIDAD Y DE TRANSPORTE EN EL ESTADO.
+1\. Es facultad originaria del Ejecutivo del Estado regular, coordinar, conducir y vigilar la política y el servicio de movilidad y de transporte en el Estado.
 
 2\. Son atribuciones del Ejecutivo del Estado, que ejercerá de manera directa o con el auxilio de las dependencias y entidades de la Administración Pública del Estado, en materia de movilidad, las siguientes:
 
@@ -566,7 +812,7 @@ III. Promover e impulsar la creación de organismos dedicados a la investigació
 
 IV. Autorizar, con la intervención que en derecho corresponda a la Secretaría de Movilidad, las concesiones del servicio público de transporte, así como modificarlas, extinguirlas, cancelarlas o revocarlas en los términos de la presente Ley y sus reglamentos;
 
-V. Autorizar, con la intervención que en derecho corresponda a la Secretaría (sic) Movilidad y a la Secretaría de Infraestructura y Desarrollo Urbano, concesiones para la construcción, mantenimiento y operación de la infraestructura carretera y equipamiento de las vías de comunicación y del Sistema Integrado del Transporte;
+V. Autorizar, con la intervención que en derecho corresponda a la Secretaría Movilidad y a la Secretaría de Infraestructura y Desarrollo Urbano, concesiones para la construcción, mantenimiento y operación de la infraestructura carretera y equipamiento de las vías de comunicación y del Sistema Integrado del Transporte;
 
 VI. Emitir, a propuesta de la Secretaría, el Programa Estatal de Movilidad y Seguridad Vial;
 
@@ -591,6 +837,8 @@ XV. Formular, aprobar, aplicar, evaluar y modificar las políticas de movilidad,
 XVI. Celebrar convenios con los medios de comunicación masiva para la difusión, la divulgación, la información y la promoción de acciones de seguridad y de educación vial a fin de consolidar en la población; y
 
 XVII. Las demás que le confiera esta Ley y sus reglamentos.
+
+*NOTA: EL 18 DE MAYO DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SÉPTIMO, ASÍ COMO EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 91/2017, DECLARÓ LA INVALIDEZ DEL NUMERAL 1 DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
 ###### Artículo 17.
 
@@ -660,15 +908,11 @@ XXX. Establecer en coordinación con la Secretaría de Salud los servicios de me
 
 XXXI. Asegurar las condiciones de vigilancia y de dirección técnico administrativa, que sean convenientes para el mejor funcionamiento del servicio público;
 
-XXXII. Vigilar y garantizar que los servicios a cargo de concesionarios y permisionarios se lleven a cabo en condiciones (sic) higiene, seguridad, calidad y eficiencia, y demás disposiciones que al efecto señale la presente ley;
+XXXII. Vigilar y garantizar que los servicios a cargo de concesionarios y permisionarios se lleven a cabo en condiciones higiene, seguridad, calidad y eficiencia, y demás disposiciones que al efecto señale la presente ley;
 
 XXXIII. Ordenar la suspensión temporal o total del servicio cuando no reúna las condiciones de seguridad, higiene, calidad y eficiencia;
 
-*NOTA: EL 18 DE MAYO DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SÉPTIMO, ASÍ COMO EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 91/2017, DECLARÓ LA INVALIDEZ DE LA FRACCIÓN XXXIV DEL NUMERAL 1 DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
-
-[En cuanto a los efectos de estas declaraciones de invalidez ver las tesis jurisprudenciales que llevan por rubro y datos de identificación: "CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SOLO TENDRÁ EFECTOS PARA LAS PARTES" (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249); y "CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA". (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
-
-XXXIV. MODIFICAR LOS ITINERARIOS, HORARIOS Y FRECUENCIAS PREVIAMENTE AUTORIZADAS EN ATENCIÓN AL INTERÉS PÚBLICO Y A LA DEMANDA DEL TRANSPORTE;
+XXXIV. Modificar los itinerarios, horarios y frecuencias previamente autorizadas en atención al interés público y a la demanda del transporte;
 
 XXXV. Vigilar el cumplimiento de las tarifas para los servicios públicos de transporte;
 
@@ -712,7 +956,7 @@ LIV. Otorgar los permisos correspondientes para el transporte público, en los t
 
 LV. Tramitar y resolver los recursos administrativos que le competan;
 
-LVI. Instrumentar en coordinación con otras dependencias y con los municipios, programas y campañas de educación para automovilistas, peatones, ciclistas y personas que usan el transporte público, encaminados a la prevención de accidentes, la sana convivencia vial y cortesía (sic) través de la formación de una conciencia social de los problemas peatonales y viales y una cultura de la movilidad en la población;
+LVI. Instrumentar en coordinación con otras dependencias y con los municipios, programas y campañas de educación para automovilistas, peatones, ciclistas y personas que usan el transporte público, encaminados a la prevención de accidentes, la sana convivencia vial y cortesía través de la formación de una conciencia social de los problemas peatonales y viales y una cultura de la movilidad en la población;
 
 LVII. Diseñar, impartir y coordinar cursos de capacitación en materia de su competencia, de manera directa o mediante los entes debidamente reconocidos por este;
 
@@ -732,25 +976,29 @@ LXIV. Ejecutar los acuerdos del Ejecutivo del Estado en todo lo que se refiere a
 
 LXV. Elaborar los proyectos de reglamentos necesarios para la observancia de la presente Ley y someterlos a la autorización del Ejecutivo del Estado;
 
-*REFORMADA, P.O. 9 DE JULIO DE 2022*
+*REFORMADA, DECRETO 112, P.O. 09 DE JULIO DE 2022*
 
 LXVI. Calificar las infracciones a la Ley y sus reglamentos, en el ámbito de su competencia;
 
-*ADICIONADA, P.O. 9 DE JULIO DE 2022*
+*ADICIONADA, DECRETO 112, P.O. 09 DE JULIO DE 2022*
 
 LXVII. Promover, en el ámbito de su competencia, las facilidades y acciones con otras dependencias para la prevención del acoso sexual callejero en el servicio de transporte público;
 
-*REFORMADA, P.O. 1 DE AGOSTO DE 2026*
+*REFORMADA, DECRETO 346, P.O. NÚM. 76, SUPL. 3, 01 AGOSTO 2026*
 
 LXVIII. Impulsar en el ámbito de su competencia, cursos obligatorios a los prestadores de servicios del transporte público, con un enfoque de prevención y erradicación del acoso sexual callejero en el transporte público;
 
-*ADICIONADA, P.O. 1 DE AGOSTO DE 2026*
+*ADICIONADA, DECRETO 346, P.O. NÚM. 76, SUPL. 3, 01 AGOSTO 2026*
 
 LXIX. Establecer en coordinación con el Instituto Colimense de las Mujeres la implementación de protocolos para la prevención y combate a la violencia de género, así como la creación de políticas públicas que incorpore de manera transversal la perspectiva de género y el enfoque de cuidados; y
+
+(CORRIMIENTO, DECRETO 346, P.O. NÚM. 76, SUPL. 3, 01 AGOSTO 2026)
 
 LXX. Las demás facultades y obligaciones que le concedan la presente Ley, los reglamentos que de ella deriven, los acuerdos y órdenes del Ejecutivo del Estado y demás disposiciones jurídicas aplicables.
 
 2\. El Secretario podrá delegar sus atribuciones a oficiales, supervisores, peritos, inspectores, verificadores, notificadores y al demás personal adscrito a su dependencia con el fin de dar cumplimiento de la presente Ley, además de las facultades y atribuciones que tienen conferidas en su nombramiento, gafete y oficio de comisión correspondiente.
+
+*NOTA: EL 18 DE MAYO DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SÉPTIMO, ASÍ COMO EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 91/2017, DECLARÓ LA INVALIDEZ DE LA FRACCIÓN XXXIV DEL NUMERAL 1 DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
 ###### Artículo 18.
 
@@ -896,7 +1144,7 @@ VI. Las demás facultades y obligaciones que le concedan la presente Ley, los re
 
 2\. Los Ayuntamientos podrán delegar al Estado sus responsabilidades a través de la firma de convenios de colaboración, cuando estos no cuenten con los recursos humanos, materiales y financieros para atender atribuciones específicas.
 
-##### Sección SEGUNDA · DE LOS ÓRGANOS AUXILIARES
+##### SECCIÓN SEGUNDA · DE LOS ÓRGANOS AUXILIARES
 
 ###### Artículo 24.
 
@@ -964,7 +1212,7 @@ III. El titular de una de las direcciones generales de la Secretaria, quien fung
 
 IV. Presidente de la Comisión de Comunicaciones, Transporte y Movilidad del H. Congreso del Estado;
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 1 DE AGOSTO DE 2026*
+*REFORMADA, DECRETO 346, P.O. NÚM. 76, SUPL. 3, 01 AGOSTO 2026*
 
 V. Como personas Consejeras Permanentes:
 
@@ -976,45 +1224,45 @@ c. El titular del Instituto Colimense para la Discapacidad;
 
 d. Tres representantes de las Instituciones Públicas de Educación Superior;
 
-*REFORMADO, P.O. 19 DE JUNIO DE 2019*
+*REFORMADO DECRETO 79, P.O. 46, 19 JUNIO 2019*
 
 e. Dos representantes de Instituciones Privadas de Educación Superior en el Estado;
 
-*REFORMADO, P.O. 19 DE JUNIO DE 2019*
+*REFORMADA DECRETO 79, P.O. 46, 19 JUNIO 2019*
 
 f. Un representante de la sociedad de padres de familia de la comunidad estudiantil de nivel educación básica, de instituciones públicas;
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2019*
+*REFORMADO, DECRETO 100, P.O. 29 DE JUNIO DE 2019*
 
 g. Un representante de la comunidad estudiantil de nivel medio superior, de cada una de las instituciones públicas, electos democráticamente y privilegiándose la pluralidad de sus representantes;
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2019*
+*REFORMADO, DECRETO 100, P.O. 29 DE JUNIO DE 2019*
 
 h. Un representante de la comunidad estudiantil de nivel superior, de cada una de las instituciones públicas, electos democráticamente y privilegiándose la pluralidad de sus representantes;
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2019*
+*REFORMADO, DECRETO 100, P.O. 29 DE JUNIO DE 2019*
 
 i. Dos representantes de la comunidad estudiantil de nivel superior, de instituciones privadas incorporadas a la Secretaría de Educación Pública, electos democráticamente y privilegiándose la pluralidad de sus representantes;
 
-*ADICIONADO, P.O. 19 DE JUNIO DE 2019*
+*ADICIONADA DECRETO 79, P.O. 46, 19 JUNIO 2019*
 
 j. Los titulares de las Presidencias Municipales o mediante un suplente acreditado por estos;
 
-*ADICIONADO, P.O. 19 DE JUNIO DE 2019*
+*ADICIONADA DECRETO 79, P.O. 46, 19 JUNIO 2019*
 
 k. Doce miembros permanentes, representantes legales de las empresas de transporte del estado y organizaciones con mayor representatividad en la entidad, relativas a las modalidades de transporte público individual, colectivo y de carga, propuestos por las referidas empresas y organizaciones; y
 
-*ADICIONADO, P.O. 19 DE JUNIO DE 2019*
+*ADICIONADA DECRETO 79, P.O. 46, 19 JUNIO 2019*
 
 l. Tres representantes de las Organizaciones de la Sociedad Civil en materia de movilidad.
 
-*ADICIONADO, P.O. 1 DE AGOSTO DE 2026*
+*ADICIONADA, DECRETO 346, P.O. NÚM. 76, SUPL. 3, 01 AGOSTO 2026*
 
 m. La persona titular del Instituto Colimense de las Mujeres.
 
 VI. A invitación que les extienda el Presidente del Consejo, podrán integrarse:
 
-a. (DEROGADO, P.O. 19 DE JUNIO DE 2019)
+a. DEROGADO. (DECRETO 79, P.O. 46, 19 JUNIO 2019)
 
 b. El Director General de Protección Civil del Estado;
 
@@ -1026,7 +1274,7 @@ e. El Comisario General de la Policía Federal Preventiva;
 
 f. Representantes de los órganos político administrativos relacionados con la política de movilidad del Estado; y
 
-g. (DEROGADO, P.O. 19 DE JUNIO DE 2019)
+g. DEROGADO. (DECRETO 79, P.O. 46, 19 JUNIO 2019)
 
 VII. El Consejo, además, deberá invitar a representantes de los diversos sectores de la población y de las organizaciones sociales y civiles, cuando se atiendan o discutan programas y proyectos que se refieran o afecten a alguno de dichos sectores o bien, cuando éstos manifiesten interés en participar en tales programas y proyectos.
 
@@ -1080,7 +1328,7 @@ Datos abiertos
 
 2\. La Secretaría implementará las medidas necesarias para publicar y difundir los datos en materia de movilidad a través de plataformas en línea que permitan a la ciudadanía consultar y descargar esta información.
 
-#### Capítulo III · DEL SISTEMA ESTATAL DE PLANEACIÓN PARA LA MOVILIDAD
+#### CAPÍTULO III · DEL SISTEMA ESTATAL DE PLANEACIÓN PARA LA MOVILIDAD
 
 ###### Artículo 33.
 
@@ -1388,7 +1636,7 @@ Incorporación de los Programas Especiales de Movilidad Urbana Sustentable
 
 2\. La Secretaría debe velar por la coherencia de las determinaciones que los Programas Especiales de Movilidad Urbana Sustentable y los proyectos específicos establezcan.
 
-#### Capítulo IV · DE LOS INSTRUMENTOS DE DISEÑO, EVALUACIÓN Y SEGUIMIENTO
+#### CAPÍTULO IV · DE LOS INSTRUMENTOS DE DISEÑO, EVALUACIÓN Y SEGUIMIENTO
 
 ###### Artículo 55.
 
@@ -1506,7 +1754,7 @@ X. Intermodalidad; y
 
 XI. Los demás que se establezcan en los Programas y reglamentos emanados de la presente Ley.
 
-#### Capítulo V · DEL PRESUPUESTO Y FINANCIAMIENTO DE LA MOVILIDAD
+#### CAPÍTULO V · DEL PRESUPUESTO Y FINANCIAMIENTO DE LA MOVILIDAD
 
 ###### Artículo 63.
 
@@ -1542,7 +1790,9 @@ Los recursos no tarifados
 
 2\. Los recursos que se generen por la explotación del mobiliario urbano asociado a la movilidad, en los vehículos afectos al servicio y de cualquier ingreso obtenido de la difusión de datos publicitarios en plataformas tecnológicas vinculadas a convenios o contratos de servicio, corresponderán a los concesionarios y permisionarios prestadores del servicio de transporte público.
 
-#### Capítulo VI · DE LA CULTURA, EDUCACIÓN DE LA MOVILIDAD Y PARTICIPACIÓN CIUDADANA
+#### CAPÍTULO VI · DE LA CULTURA, EDUCACIÓN DE LA MOVILIDAD Y
+
+PARTICIPACIÓN CIUDADANA
 
 ###### Artículo 65.
 
@@ -1550,11 +1800,9 @@ Cultura de la Movilidad
 
 1\. La cultura de la movilidad son todas las manifestaciones que surgen de la relación de las personas y las comunidades en la vialidad, entre sí y también su relación con el espacio, la infraestructura, el equipamiento, el transporte y otros elementos de uso público mientras se transportan.
 
+2\. La Secretaría será la encargada de fomentar una cultura de respeto al derecho a la movilidad de sus habitantes y visitantes, garantizando la seguridad, la protección de la vida, la cortesía, y el respeto a la diversidad.
+
 *NOTA: EL 18 DE MAYO DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SÉPTIMO, ASÍ COMO EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 91/2017, DECLARÓ LA INVALIDEZ DEL NUMERAL 2 DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
-
-[En cuanto a los efectos de estas declaraciones de invalidez ver las tesis jurisprudenciales que llevan por rubro y datos de identificación: "CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SOLO TENDRÁ EFECTOS PARA LAS PARTES" (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249); y "CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA". (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
-
-2\. LA SECRETARÍA SERÁ LA ENCARGADA DE FOMENTAR UNA CULTURA DE RESPETO AL DERECHO A LA MOVILIDAD DE SUS HABITANTES Y VISITANTES, GARANTIZANDO LA SEGURIDAD, LA PROTECCIÓN DE LA VIDA, LA CORTESÍA, Y EL RESPETO A LA DIVERSIDAD.
 
 ###### Artículo 66.
 
@@ -1574,7 +1822,7 @@ IV. Coordinarse con otras instancias para la operación de la acción, así como
 
 Cultura de Movilidad Empresarial y de las Instancias Públicas
 
-1\. La Secretaría promoverá la movilidad empresarial inteligente y sustentable, a través de programas de movilidad empresarial, con el fin de promover entre las personas empleadas, modos de transportes seguros, eficientes y sustentables, que ayuden a disminuir las emisiones contaminantes y mejorar la calidad de los viajes del personal. Para lo anterior la Secretaría promoverá con incentivos y otorgará asesoría en cuanto a cultura, educación, logística e infraestructura a las empresas.
+1\. La Secretaría promoverá la movilidad empresarial inteligente y sustentable, a través programas de movilidad empresarial, con el fin de promover entre las personas empleadas, modos de transportes seguros, eficientes y sustentables, que ayuden a disminuir las emisiones contaminantes y mejorar la calidad de los viajes del personal. Para lo anterior la Secretaría promoverá con incentivos y otorgará asesoría en cuanto a cultura, educación, logística e infraestructura a las empresas.
 
 2\. La Secretaría realizará programas de movilidad inteligente y sustentable entre el personal de la Administración Pública Estatal y las municipales, con el fin de que usen de manera cotidiana transportes eficientes y sustentables; que ayuden a disminuir las emisiones contaminantes, la congestión vial y mejorar la calidad de los viajes privilegiando los modos no motorizados de transporte.
 
@@ -1608,7 +1856,7 @@ II. Programas de capacitación para las personas que conduzcan vehículos motori
 
 Capacitación para la movilidad
 
-*REFORMADO, P.O. 9 DE JULIO DE 2022*
+*REFORMADO DECRETO 112, P.O. 09 JULIO 2022*
 
 1\. La Secretaría establecerá un programa de capacitación especial para las personas que conduzcan vehículos de transporte público, que deberán acreditar de manera obligatoria para acceder a los trámites para operar el servicio de transporte público, mismo que deberá incluir un curso con enfoque de prevención y erradicación del acoso sexual callejero ejercido en el transporte público.
 
@@ -1632,9 +1880,9 @@ Participación y Corresponsabilidad Ciudadana
 
 2\. En el diseño y ejecución del Sistema de Planeación de Movilidad se debe dar a través de un proceso participativo de consulta, coordinación y concertación, tanto institucional como con la sociedad civil, para lo cual la Secretaría creará espacios de socialización de información, generación de canales y flujos de comunicación con las entidades responsables de la movilidad.
 
-### Título III · SISTEMA DE MOVILIDAD Y SUS ACTORES
+### TÍTULO III · SISTEMA DE MOVILIDAD Y SUS ACTORES
 
-#### Capítulo I · DE LA DEFINICIÓN DEL SISTEMA DE MOVILIDAD Y SUS ACTORES
+#### CAPÍTULO I · DE LA DEFINICIÓN DEL SISTEMA DE MOVILIDAD Y SUS ACTORES
 
 ###### Artículo 74.
 
@@ -1906,11 +2154,11 @@ a. Disminuir la velocidad del vehículo a treinta kilómetros por hora, a una di
 
 b. Realizar alto total a una distancia de cinco metros antes de las vías y mantenerse en esa forma si el ferrocarril se encuentra a una distancia menor a doscientos metros en dirección al crucero.
 
-*REFORMADA, P.O. 8 DE OCTUBRE DE 2022*
+*REFORMADA DECRETO 152, P.O. 69, 08 OCTUBRE DE 2022*
 
-XXV. Ascender o descender del vehículo sobre el carril contiguo a la acera, en caso de encontrarse un carril confinado para transporte público o ciclista se realizará en la calle transversal siguiente. En caso de que tenga que hacerlo del lado izquierdo extremará precauciones al abrir o cerrar las portezuelas, sin sobrepasar las rayas de división de carril de manera que no haga un corte de circulación y con las luces de advertencia o intermitencia
+XXV. Ascender o descender del vehículo sobre el carril contiguo a la acera, en caso de encontrarse un carril confinado para transporte público o ciclista se realizará en la calle transversal siguiente. En caso de que tenga que hacerlo del lado izquierdo extremará precauciones al abrir o cerrar las portezuelas, sin sobrepasar las rayas de división de carril de manera que no haga un corte de circulación y con las luces de advertencia o intermitencia;
 
-*REFORMADA, P.O. 11 DE MARZO DE 2023*
+*REFORMADA DECRETO 248, P.O. 11, 11 MARZO 2023*
 
 XXVI. Respetar los límites de velocidad establecidos en la señalización vial. A falta de señalamiento restrictivo específico, se estará a los límites de velocidad establecidos en la Ley General de Movilidad y Seguridad Vial.
 
@@ -1930,27 +2178,27 @@ f) 110 km/h para automóviles, 95 km/h para autobuses y 80 km/h para transporte 
 
 g) Ninguna intersección, independientemente de la naturaleza de la vía, podrá tener velocidad de operación mayor a 50 km/h en cualquiera de sus accesos;
 
-*REFORMADA, P.O. 11 DE MARZO DE 2023*
+*ADICIONADA DECRETO 152, P.O. 69, 08 OCTUBRE DE 2022*
 
-XXVII. Abstenerse de transportar personas sobre la caja, la canastilla y en el exterior del vehículo, salvo que se realice en número y en condiciones tales que garanticen la integridad física de los mismos, así como transportar a un número mayor de personas que el especificado en la tarjeta de circulación;
+XXVII. Abstenerse de transportar personas sobre la caja, la canastilla y en el exterior del vehículo, salvo que se realice en número y en condiciones tales que garanticen la integridad física de los mismos, así como transportar a un número mayor de personas que el especificado en la tarjeta de circulación.
 
-*ADICIONADA, P.O. 11 DE MARZO DE 2023*
+*ADICIONADA DECRETO 248, P.O. 11, 11 MARZO 2023*
 
 XXVIII. Que cualquier persona menor de doce años o que por su constitución física lo requiera, viaje en los asientos traseros con un sistema de retención infantil o en un asiento de seguridad que cumpla con los requisitos establecidos en la Norma Oficial Mexicana aplicable;
 
-*ADICIONADA, P.O. 11 DE MARZO DE 2023*
+*ADICIONADA DECRETO 248, P.O. 11, 11 MARZO 2023*
 
 XXIX. La utilización del cinturón de seguridad de forma obligatoria para todos los pasajeros de vehículos motorizados, de acuerdo con los requisitos establecidos en la Norma Oficial Mexicana aplicable. El uso obligatorio de casco para personas conductoras y pasajeros de motocicletas que cumpla con la Norma Oficial Mexicana aplicable en la materia;
 
-*ADICIONADA, P.O. 11 DE MARZO DE 2023*
+*ADICIONADA DECRETO 248, P.O. 11, 11 MARZO 2023*
 
 XXX. La prohibición de hablar por teléfono celular o cualquier otro dispositivo electrónico o de comunicación, así como leer y/o enviar mensajes de texto por medio de cualquier tipo de dispositivo electrónico, salvo que se realice mediante tecnología de manos libres; y
 
-*ADICIONADA, P.O. 11 DE MARZO DE 2023*
+*ADICIONADA DECRETO 248, P.O. 11, 11 MARZO 2023*
 
 XXXI. En el caso de que sea necesaria la utilización de dispositivos electrónicos o de comunicación para la prestación del servicio de transporte, el teléfono celular o cualquier otro tipo de dispositivo electrónico deberá estar debidamente colocado en un sujetador que facilite su manipulación y que no obstaculice la visibilidad al conducir.
 
-2\. El incumplimiento de las obligaciones dispuestas en este artículo por parte de conductores de vehículos motorizados se sancionaraí (sic) de acuerdo a la Ley y el Reglamento correspondiente.
+2\. El incumplimiento de las obligaciones dispuestas en este artículo por parte de conductores de vehículos motorizados se sancionará de acuerdo a la Ley y el Reglamento correspondiente.
 
 ###### Artículo 83.
 
@@ -2010,13 +2258,15 @@ X. No consumir bebidas embriagantes o cualquier tipo de droga, enervantes o sust
 
 XI. Abstenerse de abastecer combustible con pasajeros a bordo;
 
-*REFORMADA, P.O. 29 DE AGOSTO DE 2020*
+*REFORMADO DECRETO 306, P.O. 29 AGOSTO 2020*
 
 XII. Permitir a los servidores públicos de la Secretaría o de autoridad administrativa competente, la revisión o auxilio, cuando ésta sea requerida por causas de interés público;
 
-*ADICIONADA, P.O. 29 DE AGOSTO DE 2020*
+*ADICIONADA DECRETO 306, P.O. 29 AGOSTO 2020*
 
 XIII. Cumplir de forma puntual con los protocolos establecidos en materia de salud por autoridad competente, a causa de brotes epidemiológicos o por motivos de salubridad general, así como las determinaciones administrativas aplicables; y
+
+*ADICIONADA DECRETO 306, P.O. 29 AGOSTO 2020*
 
 XIV. Las demás que señale la presente Ley y su Reglamento respectivo.
 
@@ -2072,13 +2322,15 @@ XXII. Vigilar que el operador de la unidad preste el servicio con cortesía, ama
 
 XXIII. Respetar las tarifas, horarios, rutas e itinerarios autorizados, así como circular por las vialidades señaladas por la autoridad;
 
-*REFORMADA, P.O. 9 DE JULIO DE 2022*
+*REFORMADA DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 XXIV. Tratándose del transporte colectivo urbano, suburbano y foráneo, para la atención y preferencia a las personas con discapacidad y adultas mayores, así como para la prevención del acoso sexual callejero ejercido en el transporte público y para el caso de mujeres acompañadas de sus menores hijos, deberán destinarse exclusivamente por lo menos 16 asientos, 8 por cada lado de la unidad, debiendo estar éstos situados cercanos a la puerta de acceso, los cuales deberán ser de color rosa o morado que distinga al resto de los asientos y una señalética para su identificación, así como garantizar el ascenso y descenso por la puerta delantera;
 
-*ADICIONADA [N. DE E. REPUBLICADA], P.O. 9 DE JULIO DE 2022*
+*ADICIONADA DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 XXV. Cumplir de forma puntual con los protocolos establecidos en materia de salud por autoridad competente, a causa de brotes epidemiológicos o por motivos de salubridad general, así como las determinaciones administrativas aplicables; y
+
+*REFORMADA DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 XXVI. Las demás que señalen esta Ley, sus reglamentos, la concesión o el permiso y demás disposiciones legales aplicables.
 
@@ -2088,7 +2340,7 @@ Corresponsabilidad entre concesionarios, permisionarios o arrendadores con los c
 
 1\. Los titulares de las concesiones, permisos o contratos de renta, sean personas físicas o morales, serán solidariamente responsables respecto al pago de la reparación del daño en cualquier tipo de siniestro o incidente de tránsito en que se vea involucrado el operador del vehículo de servicio de transporte público.
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 2019*
+*REFORMADO DECRETO 148, P.O. 02 NOVIEMBRE 2019*
 
 2\. Además tendrán la obligación de vigilar que los operadores del servicio público de transporte, brinden especial atención y auxilio a los ascensos y descensos de personas con discapacidad, adultos mayores, mujeres en periodo de gestación y menores de edad. Asimismo, se permitirá el acceso de perros guía para invidentes, o la portación de prótesis o cualquier aparato necesario para el desplazamiento de un discapacitado, siempre que el espacio del vehículo lo haga posible.
 
@@ -2130,7 +2382,7 @@ XV. Tener un nombre distintivo exclusivo que los identifique;
 
 XVI. Elegir de forma libre la empresa u organización que brinde los servicios de cobertura de seguro por responsabilidad a pasajeros y daños a terceros, siempre y cuando se encuentren en el Registro de Empresas de Seguros o su equivalente, que se establece en la presente Ley;
 
-XVIII (SIC). Promover que sus concesionarios integrados hagan base en los lugares autorizados del sitio, para el abordaje del pasaje;
+XVIII. Promover que sus concesionarios integrados hagan base en los lugares autorizados del sitio, para el abordaje del pasaje;
 
 XIX. Capacitar a sus concesionarios integrados y conductores de servicio público para mejorar el ejercicio de su función y el cumplimiento de sus obligaciones;
 
@@ -2146,7 +2398,7 @@ XXIV. Reportar a la Secretaría las quejas que reciban de los usuarios y dar seg
 
 XXV. Difundir a través de sus concesionarios integrados las tarifas autorizadas por la Secretaría para la prestación del servicio;
 
-XXVI. Coparticipar con la Secretaria en la organización, difusión e implementación de la revista vehicular del servicio de transporte público;
+XXVI. Coparticipar con la Secretaría en la organización, difusión e implementación de la revista vehicular del servicio de transporte público;
 
 XXVII. Brindar a la Secretaría los informes necesarios para la evaluación de su función en estricto apego a la legislación aplicable;
 
@@ -2194,15 +2446,15 @@ IX. Compartir con la Secretaría los planes de mejora continua de los servicios 
 
 X. Acreditar legalmente la representación ante la Secretaría;
 
-*REFORMADA, P.O. 9 DE JULIO DE 2022*
+*REFORMADA DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 XI. Colaborar con la Secretaría en cualquier programa de verificación documental y vehicular para tener actualizados los registros correspondientes;
 
-*ADICIONADA, P.O. 9 DE JULIO DE 2022*
+*ADICIONADA DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 XII. Colaborar con la Secretaría para la capacitación de los conductores del transporte de uso particular mediante aplicaciones tecnológicas, respecto a la prevención y erradicación del acoso sexual callejero ejercido en el servicio de traslado que prestan;
 
-*ADICIONADA, P.O. 9 DE JULIO DE 2022*
+*ADICIONADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 XIII. Promover el registro de vehículos ante la Secretaría para el uso exclusivo de mujeres conductoras, mismas que deberán brindar servicio a mujeres y en su caso, acompañadas de sus hijos menores, adecuándose para su identificación de acuerdo a las características que indique la Secretaría; y
 
@@ -2214,7 +2466,7 @@ Derechos y obligaciones de empresas de tecnología de recaudo y empresas de moni
 
 1\. Los agentes relacionados a la prestación de los servicios de transporte: empresas de tecnología de recaudo y empresas de monitoreo y control tendrán sus derechos y obligaciones establecidos de acuerdo a las reglas de operación o lineamientos que al efecto se deriven de la presente ley, así como en los contratos correspondientes.
 
-#### Capítulo II · DE LOS COMPONENTES DEL SISTEMA DE MOVILIDAD
+#### CAPÍTULO II · DE LOS COMPONENTES DEL SISTEMA DE MOVILIDAD
 
 ###### Artículo 91.
 
@@ -2228,7 +2480,7 @@ II. Subsistema de Transporte: Se encuentra estructurado alrededor de redes de mo
 
 III. Subsistema de Operación: Se conforma por los centros de control de tránsito, semaforización y sistemas tecnológicos de vigilancia y operación del tránsito, además del cuerpo de supervisión en sitio.
 
-##### Sección PRIMERA · DEL SUBSISTEMA DE INFRAESTRUCTURA Y EQUIPAMIENTO VIAL
+##### SECCIÓN PRIMERA · DEL SUBSISTEMA DE INFRAESTRUCTURA Y EQUIPAMIENTO VIAL
 
 ###### Artículo 92.
 
@@ -2284,7 +2536,7 @@ Competencia entre el Estado y los Municipios en la estructura estratégica de la
 
 Elaboración del Manual de Diseño Vial del Estado de Colima
 
-1\. Con el objeto de garantizar un funcionamiento adecuado de las vialidades para el tránsito peatonal y vehicular, la Secretaria, publicaraí (sic) y mantendraí (sic) actualizado el Manual de Diseño Vial del Estado de Colima.
+1\. Con el objeto de garantizar un funcionamiento adecuado de las vialidades para el tránsito peatonal y vehicular, la Secretaria, publicará y mantendrá actualizado el Manual de Diseño Vial del Estado de Colima.
 
 2\. Es responsabilidad de los ayuntamientos con apoyo de la Secretaría en materia de normatividad dictaminar los señalamientos que serán colocados en las áreas de circulación peatonal y vehicular.
 
@@ -2294,7 +2546,7 @@ Elaboración del Manual de Diseño Vial del Estado de Colima
 
 Espacio Público Peatonal
 
-1\. El Espacio Público Peatonal se clasifican (sic) en:
+1\. El Espacio Público Peatonal se clasifican en:
 
 I. Vías peatonales: Son las que sirven exclusivamente para el tránsito de peatones, debiendo quedar cerradas al acceso de vehículos, pueden ser de carácter urbano o recreativo;
 
@@ -2328,9 +2580,9 @@ VI. Vías de acceso controlado: Son aquellas que cuentan con incorporación y de
 
 VII. Vías regionales: Son vías para el tránsito directo entre diferentes centros de población a efecto de permitir el tránsito de bienes y personas al exterior de las regiones o entre los asentamientos humanos de una misma región según su tipo;
 
-VIII. Vías de tránsito confinado para transporte público: Incluidas en las vías primarias pero se procuraraí (sic) la instalación de carriles para la circulación prioritaria o exclusiva de vehículos de transporte público. Podrán ser utilizados en situaciones de caso fortuito, fuerza mayor o alteración del orden público por vehículos de emergencia respetando las condiciones establecidas en el Reglamento de Tránsito correspondiente. La velocidad máxima en este tipo de vialidades no será nunca mayor a 50 km/h y dependerá de las características del entorno que atraviesen y de las condiciones peatonales existentes; y
+VIII. Vías de tránsito confinado para transporte público: Incluidas en las vías primarias pero se procurará la instalación de carriles para la circulación prioritaria o exclusiva de vehículos de transporte público. Podrán ser utilizados en situaciones de caso fortuito, fuerza mayor o alteración del orden público por vehículos de emergencia respetando las condiciones establecidas en el Reglamento de Tránsito correspondiente. La velocidad máxima en este tipo de vialidades no será nunca mayor a 50 km/h y dependerá de las características del entorno que atraviesen y de las condiciones peatonales existentes; y
 
-IX. Vías preferenciales: Incluidas en las vías primarias pero se procuraraí (sic) la instalación de carriles para la circulación prioritaria o exclusiva de vehículos de transporte público, ciclovías, o compartidas entre éstas dos. Podrán ser utilizados en situaciones de caso fortuito, fuerza mayor o alteración del orden público por vehículos de emergencia respetando las condiciones establecidas en el Reglamento correspondiente. La velocidad máxima en este tipo de vialidades no será nunca mayor a 50 km/h y dependerá de las características del entorno que atraviesen y de las condiciones peatonales existentes.
+IX. Vías preferenciales: Incluidas en las vías primarias pero se procurará la instalación de carriles para la circulación prioritaria o exclusiva de vehículos de transporte público, ciclovías, o compartidas entre éstas dos. Podrán ser utilizados en situaciones de caso fortuito, fuerza mayor o alteración del orden público por vehículos de emergencia respetando las condiciones establecidas en el Reglamento correspondiente. La velocidad máxima en este tipo de vialidades no será nunca mayor a 50 km/h y dependerá de las características del entorno que atraviesen y de las condiciones peatonales existentes.
 
 ###### Artículo 99.
 
@@ -2338,11 +2590,7 @@ Calles completas
 
 1\. Se consideran calles completas las vialidades diseñadas y construidas para operar bajo estrictos controles de seguridad para los usuarios, en las cuales los peatones, ciclistas, usuarios de transporte público y conductores de todas las edades y habilidades son capaces de moverse con seguridad a lo largo y ancho de las vialidades.
 
-*NOTA: EL 18 DE MAYO DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SÉPTIMO, ASÍ COMO EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 91/2017, DECLARÓ LA INVALIDEZ DEL NUMERAL 2 DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
-
-[En cuanto a los efectos de estas declaraciones de invalidez ver las tesis jurisprudenciales que llevan por rubro y datos de identificación: "CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SOLO TENDRÁ EFECTOS PARA LAS PARTES" (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249); y "CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA". (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
-
-2\. LA SECRETARÍA DEBERÁ DESARROLLAR LAS NORMAS, LINEAMIENTOS, POLÍTICAS Y PROYECTOS QUE PROMUEVAN EL ACCESO SEGURO, EFICIENTE, INTEGRADO E INTERCONECTADO A LA MOVILIDAD, ASEGURANDO QUE EXISTAN LOS ESPACIOS ADECUADOS PARA SUS USUARIOS.
+2\. La Secretaría deberá desarrollar las normas, lineamientos, políticas y proyectos que promuevan el acceso seguro, eficiente, integrado e interconectado a la movilidad, asegurando que existan los espacios adecuados para sus usuarios.
 
 3\. La Secretaría deberá elaborar indicadores de eficiencia de calles completas considerando de forma enunciativa, más no limitativa, lo siguiente:
 
@@ -2364,13 +2612,15 @@ VIII. Porcentaje de viajes en transporte público colectivo; y
 
 IX. Las demás que se determinen en los reglamentos, políticas, programas y proyectos emanados de la presente Ley.
 
+*NOTA: EL 18 DE MAYO DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SÉPTIMO, ASÍ COMO EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 91/2017, DECLARÓ LA INVALIDEZ DEL NUMERAL 2 DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+
 ###### Artículo 100.
 
 Infraestructura para la transferencia entre modos de transporte
 
 1\. La infraestructura para la movilidad contará con áreas de transferencia destinadas a la conexión de los diversos modos de transporte que permitan un adecuado funcionamiento del tránsito peatonal y vehicular.
 
-2\. El Gobierno del Estado y los municipios en el ámbito de su competencia deberán establecer y mantener la infraestructura para la movilidad y sus servicios. Se garantizaraí (sic) la estancia y tránsito en la vía pública en condiciones de seguridad y accesibilidad de las vialidades y de los servicios de transporte.
+2\. El Gobierno del Estado y los municipios en el ámbito de su competencia deberán establecer y mantener la infraestructura para la movilidad y sus servicios. Se garantizará la estancia y tránsito en la vía pública en condiciones de seguridad y accesibilidad de las vialidades y de los servicios de transporte.
 
 3\. De conformidad con la presente Ley y los ordenamientos que de ella emanen, la Administración Pública Estatal garantizará que los habitantes del Estado, a través de la infraestructura de transferencia puedan optar libremente dentro de los modos disponibles, aquel que resuelva sus necesidades de traslados. Para ello deberá ofrecer información que permita elegir las alternativas más eficientes para los desplazamientos, dando a conocer las situaciones que alteren la operación de los sistemas de transporte público y las vialidades.
 
@@ -2482,29 +2732,23 @@ IV. Estacionamientos masivos para bicicletas: Corresponde al espacio físico y/o
 
 ###### Artículo 109.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE SEPTIEMBRE DE 2018*
-
-Políticas Generales para los estacionamientos:
+Políticas generales para los estacionamientos
 
 1\. Corresponde a la Secretaría llevar el Registro de Estacionamientos Públicos con base en la información proporcionada por los municipios. La información recabada deberá ser integrada y publicada de forma semestral a través de una base de datos georreferenciada.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2018*
+*REFORMADA DECRETO 547 P.O. 71, 29 SEPTIEMBRE 2018*
 
 2\. Los estacionamientos públicos y privados, deberán contar con las instalaciones necesarias para garantizar la seguridad de las personas y los vehículos. Dispondrán de espacios exclusivos para vehículos que cuenten con distintivo oficial para personas con discapacidad, así como para mujeres embarazadas y adultos mayores; asimismo dispondrán de instalaciones necesarias para proporcionar el servicio a los usuarios de bicicletas y motocicletas.
 
 3\. La Secretaría propondrá al Ejecutivo del Estado, con base en los estudios correspondientes, determinar la política tarifaria para el cobro del servicio en los estacionamientos públicos por cada municipio, siempre buscando cumplir con los objetivos de reducción del uso del automóvil particular e incentivar el uso del transporte público y no motorizado.
 
+4\. El Ejecutivo del Estado podrá implementar sistemas de control, supervisión y cobro de estacionamiento de vehículos en la vía pública, ya sea en forma directa o a través de terceros especializados a quienes se les otorgue un permiso o concesión.
+
+5\. La operación de los sistemas de cobro de estacionamiento en vía pública estará a cargo de la Secretaría, así como a través de terceros, según lo señale el Reglamento correspondiente, de acuerdo a las disposiciones que ahí se establezcan.
+
 *NOTA: EL 18 DE MAYO DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SÉPTIMO, ASÍ COMO EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 91/2017, DECLARÓ LA INVALIDEZ DEL NUMERAL 4 DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-[En cuanto a los efectos de estas declaraciones de invalidez ver las tesis jurisprudenciales que llevan por rubro y datos de identificación: “CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SOLO TENDRÁ EFECTOS PARA LAS PARTES” (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249); y “CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA”. (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
-
-4\. EL EJECUTIVO DEL ESTADO PODRÁ IMPLEMENTAR SISTEMAS DE CONTROL, SUPERVISIÓN Y COBRO DE ESTACIONAMIENTO DE VEHÍCULOS EN LA VÍA PÚBLICA, YA SEA EN FORMA DIRECTA O A TRAVÉS DE TERCEROS ESPECIALIZADOS A QUIENES SE LES OTORGUE UN PERMISO O CONCESIÓN.
-
 *NOTA: EL 18 DE MAYO DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SÉPTIMO, ASÍ COMO EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 91/2017, DECLARÓ LA INVALIDEZ DEL NUMERAL 5 DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
-
-[En cuanto a los efectos de estas declaraciones de invalidez ver las tesis jurisprudenciales que llevan por rubro y datos de identificación: “CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SOLO TENDRÁ EFECTOS PARA LAS PARTES” (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249); y “CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA”. (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
-
-5\. LA OPERACIÓN DE LOS SISTEMAS DE COBRO DE ESTACIONAMIENTO EN VÍA PÚBLICA ESTARÁ A CARGO DE LA SECRETARÍA, ASÍ COMO A TRAVÉS DE TERCEROS, SEGÚN LO SEÑALE EL REGLAMENTO CORRESPONDIENTE, DE ACUERDO A LAS DISPOSICIONES QUE AHÍ SE ESTABLEZCAN.
 
 ###### Artículo 110.
 
@@ -2534,17 +2778,13 @@ II. Mobiliario Urbano: Todo elemento urbano complementario ubicado en vía públ
 
 III. Dispositivos de movilidad: Elementos destinados al control del tránsito, procurando el ordenamiento de los movimientos predecibles, a través del uso adecuado de los mismos, haciendo de la vialidad un elemento funcional de sistema de comunicaciones. Del mismo modo proporcionarán información con el objetivo de prevenir accidentes, preservando la seguridad de quienes utilicen el sistema vial. Los dispositivos viales nunca deberán ser utilizados como medios de publicidad.
 
+2\. La Secretaría será la responsable de establecer y aprobar el mobiliario urbano utilizado para sujetar, resguardar y/o custodiar bicicletas por tiempo determinado, junto con las características de fabricación y mantenimiento.
+
+3\. La Secretaría será la responsable de determinar y aprobar todas aquellas estructuras, objetos y elementos de creación humana, instalados en el espacio público para su uso, delimitación, servicio u ornamentación, tales como: placas de nomenclatura, bancas, luminarias, depósitos de basura, casetas, paraderos entre otros.
+
 *NOTA: EL 18 DE MAYO DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SÉPTIMO, ASÍ COMO EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 91/2017, DECLARÓ LA INVALIDEZ DEL NUMERAL 2 DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-[En cuanto a los efectos de estas declaraciones de invalidez ver las tesis jurisprudenciales que llevan por rubro y datos de identificación: "CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SOLO TENDRÁ EFECTOS PARA LAS PARTES" (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249); y "CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA". (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
-
-2\. LA SECRETARÍA SERÁ LA RESPONSABLE DE ESTABLECER Y APROBAR EL MOBILIARIO URBANO UTILIZADO PARA SUJETAR, RESGUARDAR Y/O CUSTODIAR BICICLETAS POR TIEMPO DETERMINADO, JUNTO CON LAS CARACTERÍSTICAS DE FABRICACIÓN Y MANTENIMIENTO.
-
 *NOTA: EL 18 DE MAYO DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SÉPTIMO, ASÍ COMO EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 91/2017, DECLARÓ LA INVALIDEZ DEL NUMERAL 3 DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
-
-[En cuanto a los efectos de estas declaraciones de invalidez ver las tesis jurisprudenciales que llevan por rubro y datos de identificación: "CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SOLO TENDRÁ EFECTOS PARA LAS PARTES" (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249); y "CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA". (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
-
-3\. LA SECRETARÍA SERÁ LA RESPONSABLE DE DETERMINAR Y APROBAR TODAS AQUELLAS ESTRUCTURAS, OBJETOS Y ELEMENTOS DE CREACIÓN HUMANA, INSTALADOS EN EL ESPACIO PÚBLICO PARA SU USO, DELIMITACIÓN, SERVICIO U ORNAMENTACIÓN, TALES COMO: PLACAS DE NOMENCLATURA, BANCAS, LUMINARIAS, DEPÓSITOS DE BASURA, CASETAS, PARADEROS ENTRE OTROS.
 
 ###### Artículo 113.
 
@@ -2576,7 +2816,7 @@ I. Los servicios auxiliares, obras, construcciones y demás accesorios o conexos
 
 II. Los terrenos que sean necesarios para el derecho de vía y para el establecimiento de los servicios y obras a que se refiere la fracción anterior.
 
-2\. En todo el Estado y los municipios se consideran como vías públicas, para los efectos de esta Ley, únicamente las de comunicación terrestre, sobre su uso y aprovechamiento, asíí (sic) como respecto de la prestación del servicio de transporte público en sus diferentes modalidades, aquellas construidas directamente por el Estado, o en coordinación o colaboración con los municipios o por cooperación con particulares y las de jurisdicción federal o municipal que sean entregadas en administración al Estado.
+2\. En todo el Estado y los municipios se consideran como vías públicas, para los efectos de esta Ley, únicamente las de comunicación terrestre, sobre su uso y aprovechamiento, así como respecto de la prestación del servicio de transporte público en sus diferentes modalidades, aquellas construidas directamente por el Estado, o en coordinación o colaboración con los municipios o por cooperación con particulares y las de jurisdicción federal o municipal que sean entregadas en administración al Estado.
 
 3\. Para la utilización en cualquier forma de los derechos de vía en materia de movilidad y de transporte en el Estado, se requiere contar con la autorización de la autoridad competente conforme a esta Ley, y demás disposiciones aplicables.
 
@@ -2594,7 +2834,7 @@ Colaboración entre autoridades para la gestión de infraestructura
 
 5\. Para incorporar infraestructura, servicios y/o cualquier elemento a la vialidad, es necesario contar con la autorización de las autoridades en el ámbito de sus atribuciones. Las autoridades municipales y la Secretaría se coordinarán para efectos de la incorporación a que se refiere este párrafo.
 
-6\. Los requisitos, procedimiento (sic) para obtener la autorización para la incorporación de infraestructura, servicios y elementos a la vialidad, asíí (sic) como las causas para su extinción y revocación se establecerán en el Reglamento correspondiente.
+6\. Los requisitos, procedimiento para obtener la autorización para la incorporación de infraestructura, servicios y elementos a la vialidad, así como las causas para su extinción y revocación se establecerán en el Reglamento correspondiente.
 
 ###### Artículo 116.
 
@@ -2604,7 +2844,7 @@ Corresponsabilidad para la operación segura de las vialidades
 
 2\. En el otorgamiento o modificación de las autorizaciones para la incorporación de elementos a la vialidad, los municipios deberán ajustarse a los instrumentos del Sistema de Planeación de la Movilidad y al Sistema de Planeación Urbana Territorial.
 
-##### Sección SEGUNDA · DEL SUBSISTEMA DE TRANSPORTE
+##### SECCIÓN SEGUNDA · DEL SUBSISTEMA DE TRANSPORTE
 
 ###### Artículo 117.
 
@@ -2676,7 +2916,7 @@ II. Taxi mixto (personas y de carga): Es el que se presta con vehículos tipo pi
 
 III. Taxi estándar: Es el que se presta con vehículos con capacidad de cinco pasajeros incluido el conductor, con equipamiento de seguridad de fábrica (frenos antibloqueo tipo ABS, bolsas de aire frontales para el conductor y pasajero, testigos auditivos de seguridad además de los que determinen las normas oficiales mexicanas vigentes en cuanto a dispositivos de seguridad en vehículos nuevos), con facilidades para traslado de personas con discapacidad motriz. Se accede a él en la vía pública, por teléfono, radiocomunicación, en sitio, o por aplicación tecnológica que sólo puede ser prestado mediante una concesión de servicio de Transporte Público Individual Motorizado. Las características físicas de los vehículos no deben presentar dimensiones menores entre ejes a 2,360 mm, deben contar con un mínimo de 4 puertas, el maletero o portaequipaje deberá tener una capacidad mínima de 260 litros sin abatir asientos. Los aspectos requeridos deberán ser los de fábrica sin presentar modificaciones, a excepción de los adaptados a personas con discapacidad, los cuales se comprobarán por medio de las fichas técnicas oficiales del fabricante. El pago es en efectivo o con tarjeta de débito, de crédito en terminal portátil y con tarjeta de prepago del Sistema Integrado de Transporte Regional. Con facilidad de emisión de recibos fiscales;
 
-*REFORMADA, P.O. 18 DE SEPTIEMBRE DE 2019*
+*REFORMADO DECRETO 141, P.O. 18 SEPTIEMBRE 2019*
 
 IV. Taxi ejecutivo público: Es el que se presta con vehículos con capacidad de cinco a siete pasajeros incluido el conductor, con equipamiento de seguridad de fábrica (frenos antibloqueos ABS, bolsas de aire frontales para el conductor y pasajero, testigos auditivos de seguridad) y los que determinen las normas oficiales mexicanas vigentes en cuanto a dispositivos de seguridad en vehículos nuevos. Adicionalmente, los vehículos deberán contar con un mínimo de 4 puertas, con equipo de aire acondicionado y elevadores eléctricos en todas sus ventanillas. Las características físicas de los vehículos no deben presentar dimensiones menores entre ejes a 2,600 mm. El maletero o portaequipaje deberá tener una capacidad mínima de 260 litros sin abatir asientos. Se accede a él en la vía pública, por teléfono, radiocomunicación, en sitio, o por aplicación tecnológica y sólo puede ser prestado por particulares que cuenten con una concesión de servicio de Transporte Público Individual Motorizado. El pago es en efectivo, con tarjeta de débito, de crédito en terminal portátil, y con tarjeta de prepago del Sistema Integrado de Transporte Público Regional. Con facilidad de emisión de recibos fiscales; y
 
@@ -2686,11 +2926,11 @@ V. Taxi ecológico: Es el que se presta con vehículos que cuenten con un sistem
 
 Servicio de transporte público individual no motorizado
 
-1\. El servicio de transporte público individual no motorizados (sic) es el que opera con vehículo de propulsión humana a pedales que puede contar con motor eléctrico y se divide en las siguientes modalidades:
+1\. El servicio de transporte público individual no motorizados es el que opera con vehículo de propulsión humana a pedales que puede contar con motor eléctrico y se divide en las siguientes modalidades:
 
 I. Bicicleta pública: Se refiere al conjunto de elementos destinados a brindar un servicio de transporte público individual no motorizado o bicicletas públicas; incluye bicicletas, estaciones o módulos, equipo tecnológico, entre otros, diseñados para satisfacer la demanda de viajes cortos de manera eficiente; y
 
-II. Bici taxi: Es un servicio público de transporte individual que se presta con un vehículo que (sic) constituido por una estructura que cuenta con asientos para el conductor y pasajeros y que podrá contar con remolque se presta a través de permisos y por lo general sólo para su tránsito en las cabeceras municipales o en zonas peatonales declaradas “zonas 30”.
+II. Bici taxi: Es un servicio público de transporte individual que se presta con un vehículo que constituido por una estructura que cuenta con asientos para el conductor y pasajeros y que podrá contar con remolque se presta a través de permisos y por lo general sólo para su tránsito en las cabeceras municipales o en zonas peatonales declaradas “zonas 30”.
 
 ###### Artículo 123.
 
@@ -2698,9 +2938,9 @@ Servicio de Transporte Público Especial
 
 1\. El servicio de transporte público especial se considera para aquellas unidades automotoras que han sido adaptadas o modificadas ya sea para transporte de pasajeros, carga y deportivos, siempre y cuando sean de origen nacional, en caso de ser de origen extranjero deberán cumplir con los requisitos del orden fiscal a que estén sujetas. Se dividen en las siguientes modalidades:
 
-I. De personal: Es el que se brinda en autobuses, microbuses o cualquier otro tipo de vehículo determinado por la Secretaría, que reúnan las características de seguridad y comodidad que determine el Reglamento respectivo, y se prestaraí (sic) a quienes trabajen, cuando se dirijan de sus domicilios a los centros de trabajo y viceversa o cuando su destino se relacione con la actividad laboral;
+I. De personal: Es el que se brinda en autobuses, microbuses o cualquier otro tipo de vehículo determinado por la Secretaría, que reúnan las características de seguridad y comodidad que determine el Reglamento respectivo, y se prestará a quienes trabajen, cuando se dirijan de sus domicilios a los centros de trabajo y viceversa o cuando su destino se relacione con la actividad laboral;
 
-II. Escolar: Es el que se presta en los vehículos idóneos, determinados por la Secretaría, que reúnan las características de seguridad y comodidad que se determinan en las disposiciones reglamentarias correspondientes. El servicio solo podraí (sic) destinarse a quienes se encuentren cursando estudios, cuando se dirijan de sus domicilios a los centros escolares y viceversa, o cuando su destino se relacione con la actividad académica;
+II. Escolar: Es el que se presta en los vehículos idóneos, determinados por la Secretaría, que reúnan las características de seguridad y comodidad que se determinan en las disposiciones reglamentarias correspondientes. El servicio solo podrá destinarse a quienes se encuentren cursando estudios, cuando se dirijan de sus domicilios a los centros escolares y viceversa, o cuando su destino se relacione con la actividad académica;
 
 III. Turístico: Es el que se presta en los lugares que revisten trascendencia histórica, arqueológica, cultural, arquitectónica o recreativa situados en la entidad o fuera de ella, requiriéndose de vehículos que reúnan las características de seguridad y comodidad que determine la Secretaría, en las disposiciones reglamentarias correspondientes;
 
@@ -2740,13 +2980,13 @@ I. Privado individual: Es aquel en el cual el propietario de la unidad o unidade
 
 II. Mercantil y carga privada: Es aquel servicio de transporte en que la mercancía ó carga sea propiedad del dueño del vehículo o exista entre éste y el propietario de lo transportado una relación directa o inmediata, de naturaleza económica, cultural, o relacionada con la prestación de un servicio en que el transporte sea accesorio del principal;
 
-*REFORMADA, P.O. 19 DE JUNIO DE 2019*
+*REFORMADO DECRETO 79, P.O. 46, 19 JUNIO 2019*
 
 III. Servicio de transporte privado por arrendamiento a través de aplicaciones tecnológicas: Es aquel que se otorga por permiso del Ejecutivo del Estado y tiene como objeto trasladar a personas y sus cosas en vehículos, con o sin operador, que previamente se solicita mediante el uso exclusivo de aplicaciones o plataformas tecnológicas y sus dispositivos electrónicos, caracterizándose por no estar sujetos a itinerarios, rutas, frecuencias, ni horario fijo, con vigencia no mayor de un año pudiendo renovarse por un periodo igual, cuyas reglas y especificaciones se sujetan a lo establecido en el presente Título; y
 
-IV. Servicio especial de transporte accesorio: Es el que prestan en forma gratuita las organizaciones, establecimientos y comercios con la finalidad de transportar exclusivamente a sus clientes, visitantes, afiliados y miembros de manera complementaria a su actividad o giro principal. Dicho servicio podrá estar sujeto a itinerario y horario determinado, cumpliendo con las características físicas y operativas que al respecto establezca la Secretaría o señale el Reglamento respectivo.
+III. Servicio especial de transporte accesorio: Es el que prestan en forma gratuita las organizaciones, establecimientos y comercios con la finalidad de transportar exclusivamente a sus clientes, visitantes, afiliados y miembros de manera complementaria a su actividad o giro principal. Dicho servicio podrá estar sujeto a itinerario y horario determinado, cumpliendo con las características físicas y operativas que al respecto establezca la Secretaría o señale el Reglamento respectivo.
 
-##### Sección TERCERA · DEL SUBSISTEMA DE OPERACIÓN
+##### SECCIÓN TERCERA · DEL SUBSISTEMA DE OPERACIÓN
 
 ###### Artículo 126.
 
@@ -2760,7 +3000,9 @@ II. Vehículos del Sistema de Movilidad;
 
 III. Del Registro Público Vehicular; y
 
-IV. Sistemas tecnológicos de operación, vigilancia y control de la operación del transporte público y privado.
+IV.
+
+V. Sistemas tecnológicos de operación, vigilancia y control de la operación del transporte público y privado.
 
 ###### Artículo 127.
 
@@ -2850,7 +3092,7 @@ Vehículos de servicio público
 
 Vehículos para seguridad pública
 
-1\. Son aquellos que sin estar exentos de acatar las disposiciones de esta Ley y sus reglamentos, cumplen funciones de seguridad y asistencia social, por lo que deberán estar plenamente identificados como tales, como (sic) base a las disposiciones relativas.
+1\. Son aquellos que sin estar exentos de acatar las disposiciones de esta Ley y sus reglamentos, cumplen funciones de seguridad y asistencia social, por lo que deberán estar plenamente identificados como tales, como base a las disposiciones relativas.
 
 2\. Los vehículos adscritos a los cuerpos de seguridad pública y los destinados a la prestación de servicios de asistencia social, deberán identificarse con las características que determine esta Ley y el Reglamento respectivo.
 
@@ -2870,7 +3112,7 @@ I. Vehículo de Cero Emisiones (ZEV): Usada principalmente para referirse a los 
 
 II. Vehículo de Parcial Cero Emisiones (PZEV): Son los motores de gasolina que se modifican para ofrecer las emisiones más limpias sin emisiones por evaporación;
 
-III. Vehículo de Súper Ultra Bajas Emisiones (SULEV): Tienen una reducción de contaminantes entre un 76% y un 97% sobre el modelo base del vehículo. Un vehículo que cumple el estándar SULEV tiene emisiones de: hidrocarburos de.01 gramos/milla, monóxido de carbono 1.0 gramos/millas, óxido nitroso 20 gramos/millas y partículas 0.01; y
+III. Vehículo de Súper Ultra Bajas Emisiones (SULEV): Tienen una reducción de contaminantes entre un 76% y un 97% sobre el modelo base del vehículo. Un vehículo que cumple el estándar SULEV tiene emisiones de: hidrocarburos de .01 gramos/milla, monóxido de carbono 1.0 gramos/millas, óxido nitroso 20 gramos/millas y partículas 0.01; y
 
 IV. Vehículo de Bajas Emisiones (LEV): Debe tener una reducción de 50% en las emisiones contaminantes. Estas normas, para turismos, significan emitir menos de 3,4 gramos por milla de monóxido de carbono.
 
@@ -2894,7 +3136,7 @@ II. Se permitirá el entintado de fábrica de ventanas laterales;
 
 III. Ventanas laterales delanteras, sólo está permitido el polarizado no de fábrica del vehículo, con filtro grado 1;
 
-IV. Ventanas laterales traseros (sic) y la ventana posterior está permitido el polarizado no de fábrica del vehículo, con filtro grado 1 o filtro grado 2;
+IV. Ventanas laterales traseros y la ventana posterior está permitido el polarizado no de fábrica del vehículo, con filtro grado 1 o filtro grado 2;
 
 V. Para Vehículos Oficiales o destinados a la Seguridad Pública se permite el polarizado no de fábrica del vehículo, con filtro grado 2; y
 
@@ -3068,11 +3310,9 @@ II. Control de circuito cerrado: permite el monitoreo visual con el propósito d
 
 III. Generación de alertas para tránsito u operación de transporte.
 
+2\. Dichos servicios podrán ser operados por la Secretaría, o bien a través de un tercero con un contrato de operación como se establezca en los pliegos de licitación correspondiente y de acuerdo a los lineamientos de las Leyes correspondientes. Cuando los servicios sean otorgados por un tercero, la Secretaría será la única encargada de validar infracciones viales detectadas por las tecnologías y comparendos digitales.
+
 *NOTA: EL 18 DE MAYO DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SÉPTIMO, ASÍ COMO EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 91/2017, DECLARÓ LA INVALIDEZ DEL NUMERAL 2 DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
-
-[En cuanto a los efectos de estas declaraciones de invalidez ver las tesis jurisprudenciales que llevan por rubro y datos de identificación: "CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SOLO TENDRÁ EFECTOS PARA LAS PARTES" (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249); y "CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA". (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
-
-2\. DICHOS SERVICIOS PODRÁN SER OPERADOS POR LA SECRETARÍA, O BIEN A TRAVÉS DE UN TERCERO CON UN CONTRATO DE OPERACIÓN COMO SE ESTABLEZCA EN LOS PLIEGOS DE LICITACIÓN CORRESPONDIENTE Y DE ACUERDO A LOS LINEAMIENTOS DE LAS LEYES CORRESPONDIENTES. CUANDO LOS SERVICIOS SEAN OTORGADOS POR UN TERCERO, LA SECRETARÍA SERÁ LA ÚNICA ENCARGADA DE VALIDAR INFRACCIONES VIALES DETECTADAS POR LAS TECNOLOGÍAS Y COMPARENDOS DIGITALES.
 
 ###### Artículo 159.
 
@@ -3088,7 +3328,7 @@ Centro de Gestión y Control Operacional para el Transporte Público
 
 1\. La Secretaría coordinará las actividades de supervisión operativa y vigilancia del servicio de transporte público, estaciones de transferencia y servicios auxiliares mediante el Centro de Gestión y Control Operacional para el Transporte Público; mediante la obtención de datos provenientes de diversos sensores, sistema de localización vía satelital y dispositivos de control o vigilancia para su almacenamiento y distribución, buscando la optimización de tiempos y recursos enfocados en la mejora del servicio y la seguridad de quienes utilicen el sistema de transporte público, su infraestructura o equipamiento correspondiente.
 
-#### Capítulo III · DE LA OPERACIÓN DEL SERVICIO DE TRANSPORTE PRIVADO
+#### CAPÍTULO III · DE LA OPERACIÓN DEL SERVICIO DE TRANSPORTE PRIVADO
 
 ###### Artículo 161.
 
@@ -3130,7 +3370,7 @@ Transporte de mercancías y carga privada
 
 1\. El servicio de transporte de mercancías y de carga se divide en las siguientes modalidades:
 
-I. Valores y mensajería: Es aquél dedicado a la custodia de bienes muebles o valores (documentos con valor específico). De mensajería: es aquél servicio de transporte destinado al traslado de cartas, documentos o paquetes;
+I. Valores y mensajería: Es aquél dedicado a la custodia de bienes muebles o valores (documentos con valor específico). De mensajería: es aquel servicio de transporte destinado al traslado de cartas, documentos o paquetes;
 
 II. Grúas de arrastre o salvamento: Servicio dedicado al auxilio, rescate o salvamento de algún vehículo averiado que no es posible movilizar de manera autónoma;
 
@@ -3208,7 +3448,7 @@ Concesiones y/o permisos para el transporte de carga
 
 ###### Artículo 169.
 
-(DEROGADO, P.O. 19 DE JUNIO DE 2019)
+Derogado. (P.O. 79, P.O. 46, 19 JUNIO 2019.)
 
 ###### Artículo 170.
 
@@ -3218,27 +3458,27 @@ Condiciones para la operación del transporte privado por arrendamiento a travé
 
 2\. Para poder operar un servicio de transporte privado por arrendamiento a través de aplicaciones tecnológicas, cada vehículo deberá contar con un permiso de operación ante la Secretaría, que deberá renovarse cada año, mostrando el contrato de adhesión o asociación con la empresa de gestión de la demanda.
 
-3\. Las condiciones del permiso, vigencia y condiciones se sujetarán a lo previsto en el Título V del presente ordenamiento, y estarán sujetados (sic) a la vigencia del contrato con la empresa.
+3\. Las condiciones del permiso, vigencia y condiciones se sujetarán a lo previsto en el Título V del presente ordenamiento, y estarán sujetados a la vigencia del contrato con la empresa.
 
 4\. Los conductores de este servicio deberán portar el permiso para las inspecciones que realice la Secretaría.
 
-*ADICIONADO, P.O. 20 DE AGOSTO DE 2022*
+*REFORMADO DECRETO 127, P.O. 20 AGOSTO 2022*
 
 5\. Los vehículos del Transporte Privado por Arrendamiento a través de Aplicaciones Tecnológicas, deberán contar con un gafete que a efecto proporcione la Subsecretaria de Movilidad en el que obre un código QR de identificación, donde dicho código no solo sea visible en el parabrisas, sino también al interior del vehículo, al alcance del usuario con el objeto de que éste, a través de su celular, pueda escanear dicho código.
 
 La plataforma de la información del código QR en cita, arrojara los datos del vehículo, de su propietario y datos del chofer, generando con ello, certeza y seguridad para el usuario al verificar la información de un transporte seguro, así como que dicha plataforma, pueda fungir como una receptoría de quejas en caso de que la hubiera.
 
+*ADICIONADO DECRETO 127, P.O. 20 AGOSTO 2022*
+
 6\. El servicio de transporte privado por arrendamiento a través de aplicaciones tecnológicas podrá prestarse en todas las vías públicas del Estado, sin importar el punto de origen o de destino, debiendo contar el permisionario con un lugar sede como principal asiento de la prestación del servicio, en cualquiera de los municipios de la entidad.
 
-*ADICIONADO, P.O. 20 DE AGOSTO DE 2022*
-
-Para las obligaciones previstas en (sic) punto 5 de este artículo, su aplicabilidad será gradual y deberá contar con disponibilidad presupuestaria la Subsecretaria de Movilidad, dentro del Presupuesto de Egresos del ejercicio fiscal 2023.
+Para las obligaciones previstas en punto 5 de este artículo, su aplicabilidad será gradual y deberá contar con disponibilidad presupuestaria la Subsecretaria de Movilidad, dentro del Presupuesto de Egresos del ejercicio fiscal 2023.
 
 ###### Artículo 171.
 
 Tarifas del servicio de transporte privado por arrendamiento a través de aplicaciones tecnológicas
 
-1\. Las tarifas que se cobren por el transporte privado por arrendamiento a través de aplicaciones tecnológicas serán informadas al usuario por la (sic) Empresas de Acceso y Gestión de la Demanda, o cualquiera de sus empresas relacionadas, en función de la oferta y la demanda de la propia modalidad de transporte, por lo que será posible que exista un incremento temporal en la tarifa, en un momento y lugar determinado, de acuerdo a las reglas previamente establecidas con la Secretaría a través de los permisos de operación correspondiente.
+1\. Las tarifas que se cobren por el transporte privado por arrendamiento a través de aplicaciones tecnológicas serán informadas al usuario por la Empresas de Acceso y Gestión de la Demanda, o cualquiera de sus empresas relacionadas, en función de la oferta y la demanda de la propia modalidad de transporte, por lo que será posible que exista un incremento temporal en la tarifa, en un momento y lugar determinado, de acuerdo a las reglas previamente establecidas con la Secretaría a través de los permisos de operación correspondiente.
 
 2\. En caso de que ocurra un incremento de tarifa como consecuencia de un aumento en la demanda en una zona y hora determinada, esta será hecha del conocimiento del usuario previo a la confirmación de su solicitud del servicio, por lo que será siempre facultad del usuario solicitar el servicio o esperar a que la tarifa haya vuelto al costo regular.
 
@@ -3262,7 +3502,7 @@ Restricciones de operación
 
 2\. Además los prestadores de servicio que estén bajo este permiso no podrán:
 
-I. (DEROGADA, P.O. 19 DE JUNIO DE 2019)
+I. Derogado. (DECRETO 79, P.O. 46, 19 JUNIO 2019)
 
 II. Subarrendar los vehículos;
 
@@ -3272,7 +3512,7 @@ IV. Hacer base o sitio.
 
 ###### Artículo 173.
 
-(DEROGADO, P.O. 19 DE JUNIO DE 2019)
+Derogado. (P.O. 46, 19 JUNIO 2019)
 
 ###### Artículo 174.
 
@@ -3286,7 +3526,7 @@ Registro de las empresas de redes de gestión de la demanda con plataformas tecn
 
 1\. Las empresas operadoras del servicio de arrendamiento privado y/o de la plataforma tecnológica que tengan implementada para tal efecto, deberán presentar su Registro en el formato, mecanismo o medio de acceso que sea especificado por la Secretaría.
 
-2\. (DEROGADO, P.O. 19 DE JUNIO DE 2019)
+2\. Derogado. (DECRETO 79, P.O. 46, 19 JUNIO 2019)
 
 ###### Artículo 176.
 
@@ -3310,7 +3550,7 @@ Suspensión del servicio
 
 1\. La prestación de este servicio en contravención a lo establecido en los artículos anteriores, dará lugar a la suspensión del permiso por sesenta días, sin perjuicio de su revocación en caso de reincidencia.
 
-#### Capítulo IV · DEL SISTEMA ESTATAL DE INFORMACIÓN DE TRANSPORTE
+#### CAPÍTULO IV · DEL SISTEMA ESTATAL DE INFORMACIÓN DE TRANSPORTE
 
 ###### Artículo 179.
 
@@ -3624,9 +3864,9 @@ Procedimiento de actualización de expedientes
 
 2\. El procedimiento de alta, revisión, actualización y baja de expedientes y datos objeto de registro se establecerá por parte de la Secretaría. Los trámites y servicios que preste, causarán los derechos previstos en la Ley de Hacienda del Estado.
 
-### Título IV · SISTEMA DE TRANSPORTE PÚBLICO DE PASAJEROS
+### TÍTULO IV · SISTEMA DE TRANSPORTE PÚBLICO DE PASAJEROS
 
-#### Capítulo I · DE LAS GENERALIDADES
+#### CAPÍTULO I · DE LAS GENERALIDADES
 
 ###### Artículo 196.
 
@@ -3648,7 +3888,7 @@ Vehículos destinados al servicio de transporte público y especiales
 
 1\. Todos los vehículos vinculados al servicio del Sistema de Transporte Público, deberán contar con la autorización de la Secretaría para poder operar en las distintas modalidades de servicio.
 
-*REFORMADO, P.O. 2 DE NOVIEMBRE DE 2019*
+*REFORMADO DECRETO 148, P.O. 02 NOVIEMBRE 2019*
 
 2\. Los vehículos destinados a la prestación del servicio de transporte, deberán cumplir con las especificaciones sobre antigüedad, técnicas ecológicas, físicas, antropométricas, de seguridad, de capacidad, de comodidad y especiales para usuarios convencionales, con discapacidad, mujeres en periodo de gestación y adultos mayores, que se establezcan en la concesión, permiso o autorizaciones especiales.
 
@@ -3710,7 +3950,7 @@ Manual de Cromática para los Vehículos del Sistema de Transporte Público Cole
 
 1\. La Secretaría emitirá los lineamientos para la cromática de los vehículos destinados al servicio de transporte público de pasajeros, ésta permanecerá vigente hasta por un periodo de diez años y sólo por causas justificadas se autorizará el cambio antes de este término, o cuando se emitan los lineamientos para la cromática del Sistema Integrado de Transporte Público.
 
-*ADICIONADO, P.O. 9 DE JULIO DE 2022*
+*ADICIONADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 2\. La Secretaría formulará los lineamientos pertinentes para la cromática de los vehículos de transporte público que, en su caso, se destinen para el uso exclusivo de mujeres, identificándolos con un color distintivo y con señalética que permita al usuario reconocer que es para la prevención y erradicación del acoso sexual callejero; ésta permanecerá vigente hasta por un periodo de diez años y sólo por causas justificadas se autorizará el cambio antes de este término, o cuando se emitan los lineamientos para la cromática del Sistema Integrado de Transporte Público.
 
@@ -3758,7 +3998,7 @@ I. Autobús de servicio en corredor urbano: 10 (diez) años, prorrogables hasta 
 
 II. Autobús de servicio urbano auxiliar: 10 (diez) años, prorrogables hasta 5 (cinco) más, previa revisión del personal técnico correspondiente de la Secretaría, quien emitirá la cédula de revisión respectiva;
 
-III. Autobús de servicio suburbano: 12 (doce) años, prorrogables hasta 5 (cinco) más, previa revisión del personal técnico correspondiente de la Secretaría, quien emitirá la cédula de revisión respectiva;
+III. Autobús de servicio suburbano:12 (doce) años, prorrogables hasta 5 (cinco) más, previa revisión del personal técnico correspondiente de la Secretaría, quien emitirá la cédula de revisión respectiva;
 
 IV. Autobús de servicio auxiliar suburbano: 8 (ocho) años, prorrogables hasta 2 (dos) más, previa revisión del personal técnico correspondiente de la Secretaría, quien emitirá la cédula de revisión respectiva;
 
@@ -3832,7 +4072,7 @@ Información disponible al usuario
 
 1\. Los usuarios que utilicen el transporte público concesionado, tendrán derecho a conocer el número de licencia, gafete, fotografía y nombre del conductor y matrícula del vehículo concesionado, información que deberá estar colocada en un lugar y tamaño visible en el vehículo, así como el número telefónico del centro de atención al usuario para solicitar información o iniciar una queja.
 
-##### Sección PRIMERA · DEL SISTEMA DE TRANSPORTE PÚBLICO CONVENCIONAL
+##### SECCIÓN PRIMERA · DEL SISTEMA DE TRANSPORTE PÚBLICO CONVENCIONAL
 
 ###### Artículo 218.
 
@@ -3858,7 +4098,7 @@ Equilibrio entre la oferta y la demanda del Sistema de Transporte Púbico Conven
 
 1\. La Secretaría tomará las medidas pertinentes para mantener el equilibrio entre la oferta y la demanda, así como para evitar la superposición innecesaria de rutas, considerando para este último caso que la proporción de la longitud de los tramos donde coincidan no deberá exceder de un sesenta por ciento con relación a la longitud total de alguna de ellas.
 
-##### Sección SEGUNDA · SISTEMA INTEGRADO DE TRANSPORTE PÚBLICO REGIONAL
+##### SECCIÓN SEGUNDA · SISTEMA INTEGRADO DE TRANSPORTE PÚBLICO REGIONAL
 
 ###### Artículo 221.
 
@@ -4046,13 +4286,13 @@ Intermodalidad
 
 1\. Con el objeto de facilitar y promover la intermodalidad en el transporte público, la Secretaría tomará las medidas necesarias para integrar como un componente del Sistema Integrado de Transporte Público Regional, al Sistema de Transporte Individual en Bicicleta Pública y demás servicios de transporte no motorizado.
 
-#### Capítulo II · DEL TRANSPORTE PÚBLICO INDIVIDUAL MOTORIZADO
+#### CAPÍTULO II · DEL TRANSPORTE PÚBLICO INDIVIDUAL MOTORIZADO
 
 ###### Artículo 238.
 
 Definición del Sistema de Transporte Público Individual Motorizado
 
-1\. Para la operación de la totalidad de los servicios que se integren al Sistema de Transporte Público Individual motorizado, la Secretaría fijará las modalidades de servicio, en las que se detallen las condiciones de prestación de servicios de transporte, las obligaciones asumidas por el concesionario o permisionario y los conductores, constituyendo la base contractual; lo anterior con sujeción a los previsto por (sic) Título V de la presente Ley.
+1\. Para la operación de la totalidad de los servicios que se integren al Sistema de Transporte Público Individual motorizado, la Secretaría fijará las modalidades de servicio, en las que se detallen las condiciones de prestación de servicios de transporte, las obligaciones asumidas por el concesionario o permisionario y los conductores, constituyendo la base contractual; lo anterior con sujeción a los previsto por Título V de la presente Ley.
 
 ###### Artículo 239.
 
@@ -4064,7 +4304,7 @@ Planeación, gestión y control del Sistema de Transporte Público Individual Mo
 
 Modalidades de Transporte Público Individual Motorizado
 
-1\. De las modalidades de transporte público descritas en el Título III, el Sistema de Transporte Público Individual Motorizado se componen (sic) de los siguientes servicios:
+1\. De las modalidades de transporte público descritas en el Título III, el Sistema de Transporte Público Individual Motorizado se componen de los siguientes servicios:
 
 I. Taxi;
 
@@ -4082,7 +4322,7 @@ Operación para el servicio de taxi público
 
 1\. El servicio de taxi en todas sus modalidades, excepto en la modalidad de ejecutivo público, tiene como objeto trasladar personas y sus cosas en vehículos con operador, ya sea de forma libre en la vía pública o bien contratado previamente mediante el uso exclusivo de plataformas tecnológicas públicas o privadas y sus dispositivos electrónicos, caracterizándose por no estar sujeto a itinerarios, rutas, frecuencias ni horarios fijos.
 
-*ADICIONADO, P.O. 9 DE JULIO DE 2022*
+*ADICIONADO DECRETO 112, P.O. 9 DE JULIO DE 2022*
 
 2\. La Secretaría impulsará que se destinen unidades del servicio de taxi en todas sus modalidades, para el uso exclusivo de mujeres conductoras, mismas que sólo deberán brindarlo a mujeres y en su caso acompañadas de sus hijos menores, los cuales deberán adecuarse para su identificación, de acuerdo con lo que indique la Secretaría.
 
@@ -4118,11 +4358,11 @@ Seguridad para el usuario
 
 2\. Adicionalmente, todos los vehículos del Sistema deberán ser equipados con dispositivos de seguridad básicos como frenos ABS, bolsas de aire frontales, control electrónico de estabilidad “ESP” y en versiones más equipadas, bolsas de aire frontales y traseras. Con cinturones de seguridad en todas las modalidades de servicio.
 
-*ADICIONADO, P.O. 20 DE AGOSTO DE 2022*
+*ADICIONADO DECRETO 127, P.O. 20 AGOSTO 2022*
 
 3\. Los vehículos del Sistema de Transporte Individual Motorizado, deberán contar con un gafete que afecto proporcione la Subsecretaria de Movilidad en el obre un código QR de identificación, donde dicho código no solo sea visible en el parabrisas, sino también al interior del vehículo, al alcance del usuario con el objeto de que este, a través de su celular, pueda escáner dicho código.
 
-La plataforma de la información del código QR en cita, arrojará los datos del vehículo, de su propietario y datos del chofer, generando con ello, certeza y seguridad para el usuario al verificar la información de un transporte seguro, así como que dicha plataforma, pueda fungir como una receptoría de quejas en caso de que la hubiera.
+La plataforma de la información del código QR en cita, arrojara los datos del vehículo, de su propietario y datos del chofer, generando con ello, certeza y seguridad para el usuario al verificar la información de un transporte seguro, así como que dicha plataforma, pueda fungir como una receptoría de quejas en caso de que la hubiera.
 
 Para las obligaciones previstas en punto 3 de este artículo, su aplicabilidad será gradual y sujeta a la disponibilidad presupuestaria de la Subsecretaria de Movilidad.
 
@@ -4136,7 +4376,7 @@ Participación del usuario en la evaluación del Sistema
 
 3\. Los servicios de taxi y taxi mixto tienen la opción de emitir cualquier opinión del servicio a través de redes sociales y vía telefónica; mientras que los servicios estándar, ejecutivo público y ecológico ofrecen a través de la aplicación de telefonía móvil, el acceso a páginas de reportes específicos.
 
-#### Capítulo III · DEL TRANSPORTE PÚBLICO INDIVIDUAL NO MOTORIZADO
+#### CAPÍTULO III · DEL TRANSPORTE PÚBLICO INDIVIDUAL NO MOTORIZADO
 
 ###### Artículo 248.
 
@@ -4174,11 +4414,9 @@ Tipologías del Sistema de Transporte Público Individual No Motorizado
 
 *NOTA: EL 18 DE MAYO DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SÉPTIMO, ASÍ COMO EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 91/2017, DECLARÓ LA INVALIDEZ DE ESTE ARTÍCULO, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
-[En cuanto a los efectos de estas declaraciones de invalidez ver las tesis jurisprudenciales que llevan por rubro y datos de identificación: "CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SOLO TENDRÁ EFECTOS PARA LAS PARTES" (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249); y "CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA". (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
-
 Jurisdicción del Sistema de Transporte Público Individual No Motorizado
 
-1\. La jurisdicción del Sistemas (sic) de Bicicletas Públicas se refiere a la extensión o cobertura del o los polígonos de actuación e interacción del sistema. La cobertura del o los polígonos del sistema estará acotada al límite municipal, en caso de requerirse una cobertura metropolitana, se deberá garantizar que las condiciones tecnológicas y físico mecánicas de todas las partes que componen los sistemas sean compatibles y no reduzcan, cancelen, limiten o afecten el servicio previamente prestado.
+1\. La jurisdicción del Sistemas de Bicicletas Públicas se refiere a la extensión o cobertura del o los polígonos de actuación e interacción del sistema. La cobertura del o los polígonos del sistema estará acotada al límite municipal, en caso de requerirse una cobertura metropolitana, se deberá garantizar que las condiciones tecnológicas y físico mecánicas de todas las partes que componen los sistemas sean compatibles y no reduzcan, cancelen, limiten o afecten el servicio previamente prestado.
 
 ###### Artículo 253.
 
@@ -4212,7 +4450,7 @@ Monitoreo del Sistema de Transporte Público Individual No Motorizado
 
 Tecnología de monitoreo del Sistema de Transporte Público Individual No Motorizado
 
-1\. Las herramientas del Sistema contratado proveerá (sic) a la Secretaría de las herramientas necesarias para monitorear en tiempo real la utilización de las bicicletas, la ubicación de las mismas, así como el monitoreo de las instalaciones de mantenimiento y distribución de los vehículos, talleres u oficinas. La visualización, contenido, detalle de la información y portabilidad de las herramientas será definido por la Secretaría o en su caso detalladas en el Reglamento respectivo.
+1\. Las herramientas del Sistema contratado proveerá a la Secretaría de las herramientas necesarias para monitorear en tiempo real la utilización de las bicicletas, la ubicación de las mismas, así como el monitoreo de las instalaciones de mantenimiento y distribución de los vehículos, talleres u oficinas. La visualización, contenido, detalle de la información y portabilidad de las herramientas será definido por la Secretaría o en su caso detalladas en el Reglamento respectivo.
 
 ###### Artículo 258.
 
@@ -4226,7 +4464,7 @@ Estándares del servicio para el Sistema de Transporte Público No Motorizado
 
 1\. Se entiende por estándares de servicio a cada uno de los criterios e indicadores establecidos por la Secretaría, que permiten evaluar y verificar el cumplimiento del servicio de operación y mantenimiento del Sistema de Transporte Público Individual No Motorizado.
 
-2\. La evaluación de los estándares de servicio se verificaraí (sic) mediante el análisis de los reportes e información entregada en tiempo y forma por el Prestador del Servicio, para cumplir con cada uno de los criterios establecidos por la Secretaría.
+2\. La evaluación de los estándares de servicio se verificará mediante el análisis de los reportes e información entregada en tiempo y forma por el Prestador del Servicio, para cumplir con cada uno de los criterios establecidos por la Secretaría.
 
 3\. Los estándares de servicio se establecerán con base en las condiciones actuales de la demanda del servicio, viajes diarios, recursos materiales y humanos disponibles y el área de cobertura. El incumplimiento en cualquiera de los aspectos mencionados sobre los estándares de servicio en los términos y condiciones señaladas para cada criterio dará lugar a las sanciones correspondientes para los prestadores de servicios.
 
@@ -4256,7 +4494,9 @@ Participación del usuario en la evaluación del Sistema
 
 1\. Toda información generada u obtenida por parte de los usuarios en la inscripción o utilización del Sistema será propiedad de la Secretaría y podrá ser usada con fines estadísticos con la protección de datos personales por Ley. Se solicitará por medios físicos o electrónicos la participación de los usuarios para completar encuestas, formularios de satisfacción del uso del Sistema.
 
-#### Capítulo IV · DE LA MODERNIZACIÓN DEL TRANSPORTE PÚBLICO COLECTIVO E INDIVIDUAL
+#### CAPÍTULO IV · DE LA MODERNIZACIÓN DEL TRANSPORTE PÚBLICO
+
+COLECTIVO E INDIVIDUAL
 
 ###### Artículo 264.
 
@@ -4290,9 +4530,9 @@ Mecanismos de transición del Sistema de Transporte Público Convencional
 
 2\. La Secretaría buscará fomentar la asociación, coordinación y colaboración de los concesionarios, permisionarios y subrogatorios a través de fondos o esquemas financieros para la consecución de economías de escala, benéficas para todos ellos y la mejor satisfacción de los intereses que les sean comunes.
 
-### Título V · CONCESIONES Y PERMISOS
+### TÍTULO V · CONCESIONES Y PERMISOS
 
-#### Capítulo I · DISPOSICIONES GENERALES
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 267.
 
@@ -4358,17 +4598,15 @@ II. Sistema de peaje;
 
 III. Estaciones;
 
-*NOTA: EL 18 DE MAYO DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SÉPTIMO, ASÍ COMO EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 91/2017, DECLARÓ LA INVALIDEZ DE LA FRACCIÓN IV DEL NUMERAL 3 DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
-
-[En cuanto a los efectos de estas declaraciones de invalidez ver las tesis jurisprudenciales que llevan por rubro y datos de identificación: "CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SOLO TENDRÁ EFECTOS PARA LAS PARTES" (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249); y "CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA". (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
-
-IV. CARRILES EXCLUSIVOS;
+IV. Carriles exclusivos;
 
 V. Estacionamientos masivos; y
 
 VI. Sistemas de Control de la Operación.
 
 4\. Los servicios auxiliares para la movilidad no podrán ser explotados a través de permisos.
+
+*NOTA: EL 18 DE MAYO DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SÉPTIMO, ASÍ COMO EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 91/2017, DECLARÓ LA INVALIDEZ DE LA FRACCIÓN IV DEL NUMERAL 3 DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
 ###### Artículo 271.
 
@@ -4378,7 +4616,19 @@ Tipos de concesión, contratos de operación y permisos por modalidad
 
 Tabla 1. Tipos de concesión, contratos de operación y permisos aplicados a Servicio de Transporte Público
 
-*[N. DE E. VÉASE TABLA EN EL P.O. DE 30 DE ENERO DE 2017, PÁGINA 401.]*
+Tipología de Servicio de Transporte Público | Concesión empresarial | Concesión individual | Contrato de operación | Permiso de operación | Permiso emergente | Permiso de explotación de infraestructura
+
+Colectivo Urbano | Todas las modalidades | Transporte Urbano y Suburbano Convencional Foráneo y Colectivo de baja capacidad | Suburbano y auxiliares suburbanos | Regionales | Todas las modalidades | No aplica
+
+Individual Motorizado (taxi) | No aplica | Todas las modalidades | Ecológico | Ejecutivo | Todas las modalidades | No aplica
+
+Individual No Motorizado: Bici pública | Todas las modalidades | No aplica | No aplica | Bici taxi | No aplica | No aplica
+
+Especial | No aplica | No aplica | De personal y escolar | Todas las modalidades | Todas las modalidades | No aplica
+
+Carga | Todas las modalidades | Todas las modalidades | Todas las modalidades | Todas las modalidades | No aplica | No aplica
+
+Servicios auxiliares para la movilidad | Todas las modalidades | No aplica | No aplica | No aplica | No aplica | Todas las modalidades
 
 ###### Artículo 272.
 
@@ -4400,23 +4650,17 @@ Modalidades de concesión, contratos de operación y permisos
 
 Tabla 2. Tipos de explotación de concesión, contratos de operación y permisos
 
-Tipología de Servicio de Vehículos Rutas Zonas
+Tipología de Servicio de Transporte Público | Vehículos | Rutas | Zonas determinadas
 
-Transporte Público determinadas
+Colectivo Urbano | No aplica | Todas las modalidades | Todas las modalidades
 
-Colectivo Urbano No aplica Todas las Todas modalidades las modalidades
+Individual Motorizado (taxi) | Todas las modalidades | No aplica | No aplica
 
-Individual Motorizado Todas las No aplica No aplica
+Individual No Motorizado | No aplica | No aplica | Todas las modalidades
 
-(taxi) modalidades
+Especial | Todas las modalidades | De personal, escolar y turístico | No aplica
 
-Individual
-
-No Motorizado No aplica No aplica Todas las modalidades
-
-Especial Todas las De personal, modalidades escolar y turístico No aplica
-
-Carga Todas las No aplica Todas las modalidades modalidades
+Carga | Todas las modalidades | No aplica | Todas las modalidades
 
 ###### Artículo 274.
 
@@ -4428,7 +4672,7 @@ Sujetos de concesionamiento
 
 Preferencia de convocatorias para el otorgamiento de concesiones individuales
 
-1\. Tendrán preferencia en las convocatorias para el otorgamiento de concesiones individuales para todas sus modalidades los conductores de servicio público del Estado, que no cuenten o hayan contado con una concesión y demuestren un mínimo de quince años para hombres y diez años para mujeres de antigüedad en la prestación del servicio continuo como trabajo principal, siempre y cuando no se encuentren en los supuesto (sic) de impedimentos para ser concesionario que se establecen en la presente Ley.
+1\. Tendrán preferencia en las convocatorias para el otorgamiento de concesiones individuales para todas sus modalidades los conductores de servicio público del Estado, que no cuenten o hayan contado con una concesión y demuestren un mínimo de quince años para hombres y diez años para mujeres de antigüedad en la prestación del servicio continuo como trabajo principal, siempre y cuando no se encuentren en los supuestos de impedimentos para ser concesionario que se establecen en la presente Ley.
 
 2\. La antigüedad referida en el presente artículo no es acumulable para los conductores de servicio público registrados en empresas privadas para la prestación de servicios de transporte privado por arrendamiento con o sin chofer.
 
@@ -4540,7 +4784,7 @@ Vigencia de la concesión individual
 
 Contenido del Título de Concesión Individual
 
-1\. Las concesiones individuales vendrán acompañados (sic) de un Título de Concesión representando un resumen ejecutivo de la concesión individual, considerando los siguientes elementos:
+1\. Las concesiones individuales vendrán acompañados de un Título de Concesión representando un resumen ejecutivo de la concesión individual, considerando los siguientes elementos:
 
 I. Nombre o razón social en su caso, y domicilio del concesionario;
 
@@ -4612,7 +4856,7 @@ IV. Programa de mantenimiento de vehículos para las concesiones empresariales; 
 
 V. Terminales e instalaciones autorizadas, o las condiciones de uso de la infraestructura especializada.
 
-#### Capítulo II · DEL OTORGAMIENTO DE CONCESIONES
+#### CAPÍTULO II · DEL OTORGAMIENTO DE CONCESIONES
 
 ###### Artículo 286.
 
@@ -4634,7 +4878,7 @@ III. Cuando un conductor de servicio público con una antigüedad mínima de die
 
 IV. Cuando después de haber cubierto los procedimientos de convocatoria cerrada y abierta, se declaren desiertas;
 
-V. En los centros de población menores a 5,000 habitantes y no pertenecientes a una zona metropolitana declarada, y cuando exista un solo interesado en prestar el servicio de transporte en cualquiera de sus modalidades. En éste caso el servicio se prestará exclusivamente al lugar asignado;
+V. En los centros de población menores a 5,000 habitantes y no pertenecientes a una zona metropolitana declarada, y cuando exista un solo interesado en prestar el servicio de transporte en cualquiera de sus modalidades. En este caso el servicio se prestará exclusivamente al lugar asignado;
 
 VI. Cuando al haberse realizado dos convocatorias públicas, estas hubieran sido declaradas desiertas, el Ejecutivo del Estado podrá asignar la operación de los servicios directamente, siempre y cuando el asignado cumpla con los requisitos establecidos en las convocatorias y proyectos correspondientes.
 
@@ -4738,9 +4982,9 @@ VII. Proyecto ejecutivo que responda a los requisitos de la convocatoria, en el 
 
 VIII. Para el caso de concesiones individuales, tener como mínimo 15 años de haber sido conductor de una unidad de servicio público en cualquiera de sus modalidades para hombres y 10 años para mujeres en el Estado y de manera ininterrumpida;
 
-IX. No ser ni haber sido titular de ninguna concesión (sic) servicio de transporte público en cualquiera de sus modalidades, salvo para el caso de las empresas mercantiles;
+IX. No ser ni haber sido titular de ninguna concesión servicio de transporte público en cualquiera de sus modalidades, salvo para el caso de las empresas mercantiles;
 
-X. Otorgar una garantía, misma que determinará la Secretaría y la Secretaría de Planeación y Finanzas en tanto al monto y forma, a fin de que el beneficiadoasegure (sic) la prestación del servicio;
+X. Otorgar una garantía, misma que determinará la Secretaría y la Secretaría de Planeación y Finanzas en tanto al monto y forma, a fin de que el beneficiadoasegure la prestación del servicio;
 
 XI. No encontrarse dentro de los impedimentos para ser concesionario que determina la presente Ley; y
 
@@ -4802,7 +5046,7 @@ Limitantes para los concesionarios
 
 5\. Los fedatarios públicos deberán abstenerse de intervenir, en cualquier forma, en actos o contratos jurídicos relacionados con las concesiones que impliquen contravención a lo dispuesto en la presente Ley.
 
-#### Capítulo III · DEL PROCEDIMIENTO PARA LA MODIFICACIÓN DE CONCESIONES
+#### CAPÍTULO III · DEL PROCEDIMIENTO PARA LA MODIFICACIÓN DE CONCESIONES
 
 ###### Artículo 299.
 
@@ -4864,9 +5108,9 @@ Prórroga de las concesiones empresariales
 
 Certificación de cumplimiento de las obligaciones de la operación de las concesiones empresariales
 
-1\. Para las concesiones empresariales, el concesionario deberá solicitar la prorroga a la Secretaría, con un año de anticipación al término de la vigencia de las concesiones, expresando la justificación técnica, material y financiera, acompañando (sic) de la Certificación de cumplimiento de obligaciones de la operación de la concesión objeto de la prórroga, así como las propuestas que en su caso formule para mejorar la calidad en la prestación del servicio.
+1\. Para las concesiones empresariales, el concesionario deberá solicitar la prorroga a la Secretaría, con un año de anticipación al término de la vigencia de las concesiones, expresando la justificación técnica, material y financiera, acompañando de la Certificación de cumplimiento de obligaciones de la operación de la concesión objeto de la prórroga, así como las propuestas que en su caso formule para mejorar la calidad en la prestación del servicio.
 
-#### Capítulo IV · DEL OTORGAMIENTO DE PERMISOS
+#### CAPÍTULO IV · DEL OTORGAMIENTO DE PERMISOS
 
 ###### Artículo 303.
 
@@ -4904,7 +5148,7 @@ Clasificación de permisos de operación
 
 1\. Los permisos de operación se clasifican en:
 
-I. Permiso de transporte público, en la (sic) modalidades que dicta la presente Ley;
+I. Permiso de transporte público, en las modalidades que dicta la presente Ley;
 
 II. Depósito de vehículos de propiedad particular;
 
@@ -5070,33 +5314,27 @@ Vigencia de permisos de operación
 
 Tabla 3. Vigencia de los permisos de operación.
 
-Tipología de permisos de operación Vigencia máxima Refrendos
+Tipología de permisos de operación | Vigencia máxima | Refrendos
 
-Permisos de operación de transporte público:
+Permisos de operación de transporte público: | |
 
-Colectivo de baja capacidad Hasta por 2 años Pago anual de refrendo
+Colectivo de baja capacidad | Hasta por 2 años | Pago anual de refrendo
 
-Bici taxi Hasta por 3 años Pago anual de refrendo
+Bici taxi | Hasta por 3 años | Pago anual de refrendo
 
-Especial en todas sus modalidades Hasta por 1 año La renovación
+Especial en todas sus modalidades (incluye vehículos para transporte privado de arrendamiento a través de aplicaciones) | Hasta por 1 año | La renovación depende del contrato correspondiente
 
-(incluye vehículos para transporte depende del contrato privado de arrendamiento a través correspondiente de aplicaciones)
+Carga en todas sus modalidades | Hasta por 2 años | Pago anual de refrendo
 
-Carga en todas sus modalidades Hasta por 2 años Pago anual de refrendo
+Depósitos de vehículos de propiedad particular | Hasta por 4 años | Pago anual de refrendo
 
-Depósitos de vehículos de Hasta por 4 años Pago anual de refrendo propiedad particular
+Estacionamientos públicos | Hasta por 4 años | Pago anual de refrendo
 
-Estacionamientos públicos Hasta por 4 años Pago anual de refrendo
+Permisos para Empresas de Redes de Acceso y Gestión de la Demanda de Transporte Público | Hasta por 4 años | Pago anual de refrendo
 
-Permisos para Empresas de Hasta por 4 años Pago anual de refrendo
+Centro de Verificación Vehicular | Hasta por 4 años | Pago anual de refrendo
 
-Redes de Acceso y Gestión de la
-
-Demanda de Transporte Público
-
-Centro de Verificación Vehicular Hasta por 4 años Pago anual de refrendo
-
-Centro de Revisión Físico – Mecánica Hasta por 4 años Pago anual de refrendo
+Centro de Revisión Físico – Mecánica | Hasta por 4 años | Pago anual de refrendo
 
 ###### Artículo 318.
 
@@ -5178,7 +5416,7 @@ Permisos para servicios conexos
 
 1\. Además de los servicios conexos regulados en el presente capítulo, la Secretaría podrá establecer regulación específica para los servicios, actividades e instalaciones vinculadas con la infraestructura necesaria o vinculada a la prestación de las diferentes modalidades de los servicios públicos, ya sea que se ejecuten de manera directa por los concesionarios y permisionarios o por un tercero.
 
-#### Capítulo V · DE LAS CAUSAS DE EXTINCIÓN DE LAS CONCESIONES Y PERMISOS
+#### CAPÍTULO V · DE LAS CAUSAS DE EXTINCIÓN DE LAS CONCESIONES Y PERMISOS
 
 ###### Artículo 326.
 
@@ -5238,7 +5476,7 @@ XVI. Que el concesionario o socio de la empresa concesionaria cambie su nacional
 
 XVII. Cuando en las revisiones documentales a cargo de la Secretaría se acredite que no se conservan las capacidades legales, técnicas, materiales y/o financieras en los términos que establece la presente Ley y los reglamentos correspondientes; y
 
-XVIII. Las demás causas reguladas en la presente esta (sic) Ley y otras disposiciones jurídicas y administrativas aplicables.
+XVIII. Las demás causas reguladas en la presente esta Ley y otras disposiciones jurídicas y administrativas aplicables.
 
 ###### Artículo 328.
 
@@ -5320,7 +5558,7 @@ V. Cuando se exhiba documentación apócrifa o se proporcionen informes o datos 
 
 VI. Hacerse acreedor a dos sanciones en un periodo de tres meses, cuatro sanciones en un periodo de seis meses u ocho sanciones en un periodo de un año, por incumplir, ya sea por sí o a través de sus conductores o personas relacionadas con la prestación del servicio de transporte privado, cualquiera de las obligaciones o condiciones establecidas en la presente Ley y en el permiso o en las disposiciones jurídicas o administrativas aplicables.
 
-#### Capítulo VI · DE LOS PROCEDIMIENTOS PARA LA EXTINCIÓN DE CONCESIONES
+#### CAPÍTULO VI · DE LOS PROCEDIMIENTOS PARA LA EXTINCIÓN DE CONCESIONES
 
 ###### Artículo 332.
 
@@ -5340,7 +5578,7 @@ Efectos legales de la extinción de las concesiones
 
 1\. En el caso de que se declare la extinción de la concesión o permiso por cualquiera de los supuestos legales señalados en la presente Ley, el concesionario o permisionario no tendrá derecho a compensación o indemnización alguna, sea éste persona física o moral.
 
-#### Capítulo VII · DE LA ENAJENACIÓN Y TRANSMISIÓN DE CONCESIONES
+#### CAPÍTULO VII · DE LA ENAJENACIÓN Y TRANSMISIÓN DE CONCESIONES
 
 ###### Artículo 334.
 
@@ -5382,7 +5620,7 @@ IV. Las demás que establezca la presente Ley.
 
 3\. En el caso de concesiones con cotitularidad, la solicitud de transmisión de derechos por alguna de las causas señaladas en este precepto, deberá presentarse solamente cuando fallezcan los titulares de una concesión individual, siendo el primer beneficiario quien podrá presentarse a solicitar la transmisión de derechos correspondientes.
 
-4\. Cuando la transmisión se realice por las causas señaladas en la fracción II de este artículo, los trámites conducentes a favor del beneficiario, no causará (sic) el pago de derecho alguno.
+4\. Cuando la transmisión se realice por las causas señaladas en la fracción II de este artículo, los trámites conducentes a favor del beneficiario, no causará el pago de derecho alguno.
 
 ###### Artículo 337.
 
@@ -5400,7 +5638,7 @@ II. Por cesión de derechos gratuita a favor de quien reúna las condiciones té
 
 4\. Los actos de cesión entre particulares en los cuales se documente y acredite la contraprestación económica, será considerada causal de revocación.
 
-5\. En el caso de cotitularidades, un titular no podrá ceder sus derechos a favor de un tercero, únicamente a favor de su cotitular; en caso de hacerlo será considerad (sic) causal de revocación.
+5\. En el caso de cotitularidades, un titular no podrá ceder sus derechos a favor de un tercero, únicamente a favor de su cotitular; en caso de hacerlo será considerad causal de revocación.
 
 ###### Artículo 338.
 
@@ -5508,9 +5746,9 @@ Causales extraordinarias
 
 1\. En caso de que un trabajador que preste sus servicios a un concesionario de servicio de transporte público, que con motivo de un accidente ocurrido en el desempeño de su trabajo, pierda la vida o quede incapacitado permanentemente para trabajar, a excepción de que se haya encontrado bajo los efectos de bebidas embriagantes, drogas psicotrópicas o interviniendo en la comisión de un delito, el Ejecutivo del Estado le otorgará, previa comprobación de tal circunstancia, a él o a sus beneficiarios legítimos, en su caso, una concesión para la prestación de servicio público de transporte individual, la cual quedará sujeta íntegramente a las disposiciones contenidas en los párrafos precedentes, y con las condicionantes establecidas en la presente Ley.
 
-### Título VI · DE LA POLÍTICA TARIFARIA
+### TÍTULO VI · DE LA POLÍTICA TARIFARIA
 
-#### Capítulo I · DE LOS OBJETIVOS, PRINCIPIOS Y FACULTADES
+#### CAPÍTULO I · DE LOS OBJETIVOS, PRINCIPIOS Y FACULTADES
 
 ###### Artículo 349.
 
@@ -5620,7 +5858,7 @@ Sistema de Recaudo para el Sistema Integrado de Transporte Público Regional
 
 3\. La entidad fiduciaria es aquella encargada de administrar los recursos producto de los ingresos del Sistema de Recaudo y distribuir en la cuantía establecida por la Secretaría, los recursos a que tiene derecho cada uno de los agentes del Sistema Integrado de Transporte Público Regional por la operación del mismo.
 
-#### Capítulo II · DE LA DEFINICIÓN Y METODOLOGÍA DE CÁLCULO DE LA TARIFA
+#### CAPÍTULO II · DE LA DEFINICIÓN Y METODOLOGÍA DE CÁLCULO DE LA TARIFA
 
 ###### Artículo 356.
 
@@ -5748,7 +5986,7 @@ Subsidios de Operación
 
 1\. Cuando los fondos de contingencia para el pago de la tarifa no sean suficientes, el Ejecutivo del Estado podrá establecer un subsidio a la operación, mismo que deberá ser aplicado a través del Fondo de Contingencia. Los subsidios directos deberán de estar aprobados en el Presupuesto de Egresos correspondiente, identificando la fuente del recurso y asegurando la aprobación de la fuente para tales usos.
 
-2\. Todas las personas morales o personas físicas que sean acreedoras a subsidio (sic) directos a la operación del transporte público, deberán transparentar la gestión, gasto de sus recursos y rendición de cuentas, así como permitir la aplicación de auditorías por parte del Ejecutivo en cualquier momento que se solicite.
+2\. Todas las personas morales o personas físicas que sean acreedoras a subsidio directos a la operación del transporte público, deberán transparentar la gestión, gasto de sus recursos y rendición de cuentas, así como permitir la aplicación de auditorías por parte del Ejecutivo en cualquier momento que se solicite.
 
 ###### Artículo 371.
 
@@ -5758,7 +5996,7 @@ Subsidios de proveniencia privada
 
 2\. Los subsidios de proveniencia privada deberán ser canalizados a través del fondo de contingencia correspondiente, y no podrán ser pagados directamente al prestador del servicio.
 
-#### Capítulo III · DE LAS TARIFAS
+#### CAPÍTULO III · DE LAS TARIFAS
 
 ###### Artículo 372.
 
@@ -5792,9 +6030,11 @@ I. Los estudiantes inscritos en planteles educativos incorporados a la Secretar�
 
 II. Las personas con discapacidad;
 
-*REFORMADA, P.O. 2 DE NOVIEMBRE DE 2019*
+*REFORMADO DECRETO 148, P.O. 02 NOVIEMBRE 2019*
 
 III. Los adultos mayores o de la tercera edad de sesenta años o más; y
+
+*REFORMADO DECRETO 79, P.O. 46, 19 JUNIO 2019*
 
 IV. Los menores de tres años quedarán exentos del pago de tarifa.
 
@@ -5820,17 +6060,17 @@ Definición de porcentajes aplicables a usuarios con derecho a tarifa preferenci
 
 Tecnología de validación de la tarifa preferencial
 
-*REFORMADO, P.O. 19 DE JUNIO DE 2019*
+*REFORMADO DECRETO 79, P.O. 46, 19 JUNIO 2019*
 
-1\. Los usuarios de la tarifa preferencial podrán hacer válido su descuento presentando la tarjeta de prepago del sistema de cobro integrado o del sistema que al efecto se establezca. Sin embargo, para hacer válido el descuento a las personas usuarias beneficiadas por dicho descuento será optativo para el usuario el empleo de tarjetas de prepago o el pago en efectivo, mismo que deberá garantizarse solo con el hecho de exhibir una credencial emitida por autoridad competente, ya sea para la tercera edad, de discapacidad o de estudiantes, en el último caso, bastará que la credencial sea emitida por cualquier Institución Educativa incorporada a la Secretaría de Educación Pública que lo acredite como estudiante.
+1\. Los usuarios de la tarifa preferencial podrán hacer válido su descuento presentando la tarjeta de prepago del sistema de cobro integrado o del sistema que al efecto se establezca. Sin embargo, para hacer válido el descuento a las personas usuarias beneficiadas por dicho descuento será optativo para el usuario el empleo de tarjetas de prepago o el pago en efectivo, mismo que deberá garantizarse solo con el hecho de exhibir una credencial emitida por autoridad competente, ya sea para la tercera edad, de discapacidad o de estudiantes, en el último caso, bastará que la credencial sea emitida por cualquier Institución Educativa incorporada a la Secretaria de Educación Pública que lo acredite como estudiante.
 
-*REFORMADO, P.O. 19 DE JUNIO DE 2019*
+*REFORMADO DECRETO 79, P.O. 46, 19 JUNIO 2019*
 
-2\. Los estudiantes según el ciclo de estudio, deberán refrendar la vigencia de su tarjeta de prepago, presentando únicamente la tarjeta y la constancia de inscripción o de pago de colegiatura que cubra el nuevo ciclo. De igual manera, será optativo para el estudiante desde el nivel de primaria, el uso de la tarjeta de prepago o realizar su pago en efectivo, mostrando al momento del pago una credencial emitida por cualquier Institución Educativa incorporada a la Secretaría de Educación Pública que lo acredite como estudiante.
+2\. Los estudiantes según el ciclo de estudio, deberán refrendar la vigencia de su tarjeta de prepago, presentando únicamente la tarjeta y la constancia de inscripción o de pago de colegiatura que cubra el nuevo ciclo. De igual manera, será optativo para el estudiante desde el nivel de primaria, el uso de la tarjeta de prepago o realizar su pago en efectivo, mostrando al momento del pago una credencial emitida por cualquier Institución Educativa incorporada a la Secretaria de Educación Pública que lo acredite como estudiante.
 
 3\. La Secretaría determinará las medidas para que los menores de tres años tengan acceso al servicio sin costo. Para gozar de la exención no requerirán la tarjeta de prepago del sistema de cobro.
 
-#### Capítulo IV · DEL SISTEMAS DE COBRO Y PAGO DE TARIFA
+#### CAPÍTULO IV · DEL SISTEMAS DE COBRO Y PAGO DE TARIFA
 
 ###### Artículo 376.
 
@@ -5866,9 +6106,11 @@ Pago y validación en estaciones de transferencia
 
 2\. Para el caso de usuarios con capacidad diferente, se dispondrá de accesos especiales para facilitar su ingreso a las estaciones.
 
-### Título VII · INSPECCIÓN, VIGILANCIA, INFRACCIONES, SANCIONES Y MEDIOS DE DEFENSA
+### TÍTULO VII · INSPECCIÓN, VIGILANCIA, INFRACCIONES,
 
-#### Capítulo I · DE LA INSPECCIÓN Y VIGILANCIA
+SANCIONES Y MEDIOS DE DEFENSA
+
+#### CAPÍTULO I · DE LA INSPECCIÓN Y VIGILANCIA
 
 ###### Artículo 381.
 
@@ -5882,7 +6124,7 @@ Delegación de funciones de supervisión y vigilancia
 
 1\. La Secretaría, por conducto de los oficiales supervisores, peritos y su personal autorizado, llevarán a cabo la inspección y verificación del cumplimiento de la presente Ley y sus reglamentos, y una vez que se conozca, se percate o se tenga pruebas contundentes de la comisión de infracciones o violaciones a la presente Ley y sus reglamentos, llevadas a cabo por los conductores, poseedores, pasajeros, propietarios, concesionarios o permisionarios, sean personas físicas o morales; en la explotación, conducción, uso u operación de los servicios de transporte público, mercantil o privado en todas sus modalidades, de personas y carga, así como los propietarios y conductores de vehículos particulares, en vías públicas en el Estado; levantarán la boleta de infracción correspondiente, de conformidad a las disposiciones de la Ley y su Reglamento respectivo.
 
-*ADICIONADO, P.O. 9 DE JULIO DE 2022*
+*ADICIONADO DECRETO 112, P.O. 50, 09 JULIO 2022*
 
 2\. La Secretaría, por conducto de los oficiales supervisores, peritos y su personal autorizado, llevará a cabo la inspección y verificación del cumplimiento del respeto a los lugares exclusivos para mujeres, así como que los taxis y vehículos de aplicaciones tecnológicas, de acceso y gestión de la demanda exclusivos para el sector referido, operen bajo las reglas establecidas en la presente ley.
 
@@ -5900,7 +6142,7 @@ Homologación de los reglamentos municipales con la Ley
 
 1\. Las disposiciones y sanciones que establece la presente Ley y sus reglamentos, deberán ser consideradas para el análisis, estudio e implementación de sus normas en materia de vialidad municipal, con el propósito de que sea la norma base para el diseño de los reglamentos municipales. Las sanciones respectivas deberán aplicarse en las actividades de las instituciones de tránsito y vialidad de los municipios.
 
-#### Capítulo II · DE LAS SANCIONES, INFRACCIONES, MEDIOS DE DEFENSA Y PREVENCIÓN DEL DELITO
+#### CAPÍTULO II · DE LAS SANCIONES, INFRACCIONES, MEDIOS DE DEFENSA Y PREVENCIÓN DEL DELITO
 
 ###### Artículo 385.
 
@@ -6076,7 +6318,7 @@ Pago de las Multas
 
 Inhabilitación de servicios de la Secretaría por adeudo de multas
 
-1\. No se dará curso a ningún trámite relativo al registro vehicular, reposición de placas de unidades de servicio público y/o licencias de conducir, ni trámites del servicio público de transporte, cuando previamente no se hayan cubierto o convenido para el pago de los adeudos de multas de infracciones a la presente Ley y sus reglamentos, registradas ante las autoridades de la Secretaría y de Receptoría de Rentas. Además, se deberá presentar constancia de no infracción previo al pago de derechos correspondientes, emitida por las (sic) dependencia competente.
+1\. No se dará curso a ningún trámite relativo al registro vehicular, reposición de placas de unidades de servicio público y/o licencias de conducir, ni trámites del servicio público de transporte, cuando previamente no se hayan cubierto o convenido para el pago de los adeudos de multas de infracciones a la presente Ley y sus reglamentos, registradas ante las autoridades de la Secretaría y de Receptoría de Rentas. Además, se deberá presentar constancia de no infracción previo al pago de derechos correspondientes, emitida por la dependencia competente.
 
 ###### Artículo 399.
 
@@ -6128,13 +6370,15 @@ III. Realizar con otras dependencias campañas de prevención de la violencia co
 
 IV. Las demás que le señalen las disposiciones legales aplicables y el Reglamento de esta Ley.
 
-### Título VIII · CONCURRENCIA DE MOVILIDAD
+(TÍTULO ADICIONADO CON LOS CAPÍTULOS QUE LO INTEGRAN
 
-#### Capítulo I · DEL SISTEMA NACIONAL DE MOVILIDAD Y SEGURIDAD VIAL Y LA POLÍTICA NACIONAL, SECTORIAL Y REGIONAL
+MEDIANTE DECRETO 237, P.O. 2, 14 ENERO 2023)
+
+### TÍTULO VIII · CONCURRENCIA DE MOVILIDAD
+
+#### CAPÍTULO I · DEL SISTEMA NACIONAL DE MOVILIDAD Y SEGURIDAD VIAL Y LA POLÍTICA NACIONAL, SECTORIAL Y REGIONAL
 
 ###### Artículo 405.
-
-*ADICIONADO, P.O. 14 DE ENERO DE 2023*
 
 Sistema Nacional de Movilidad y Seguridad Vial.
 
@@ -6152,59 +6396,49 @@ IV. Por un representante de esta Entidad que designe la persona Titular del Pode
 
 V. El Sistema podrá invitar a participar a otras autoridades de movilidad que se considere necesarias con voz y voto y las demás que se determinen sólo con voz para el debido cumplimiento del objeto de la Ley y de la Ley General de Movilidad y Seguridad Vial.
 
-El sistema Nacional tendrá las facultades en marcadas (sic) en el artículo 7, apartado B de la la (sic) Ley General de Movilidad y Seguridad Vial.
+El sistema Nacional tendrá las facultades en marcadas en el artículo 7, apartado B de la Ley General de Movilidad y Seguridad Vial.
 
 ###### Artículo 406.
 
-*ADICIONADO, P.O. 14 DE ENERO DE 2023*
-
 La política nacional de movilidad y seguridad vial y en la participación de esta Entidad Federativa a través de la Secretaria, diseñará con un enfoque sistémico y ejecutará con base en los principios establecidos en esta Ley y la Ley General de Movilidad y Seguridad Vial y los que para tal efecto emita el Sistema Nacional de Movilidad y Seguridad Vial, así como a través de los mecanismos de coordinación, información y participación correspondientes, con el objetivo de garantizar el derecho a la movilidad con las condiciones establecidas por la Constitución Política de los Estados Unidos Mexicanos.
 
-#### Capítulo II · DE LA ESTRATEGIA NACIONAL DE MOVILIDAD Y SEGURIDAD VIAL
+#### CAPÍTULO II · DE LA ESTRATEGIA NACIONAL DE MOVILIDAD
+
+Y SEGURIDAD VIAL
 
 ###### Artículo 407.
 
-*ADICIONADO, P.O. 14 DE ENERO DE 2023*
-
 En materia concurrente de nuestro Estado de Colima a través de la Secretaría, para la participación en la formulación de la Estrategia Nacional se deberán observar las bases fijadas en los artículos 25 y 26 de la Ley General de Movilidad y Seguridad Vial.
 
-#### Capítulo III · DEL SISTEMA DE INFORMACIÓN TERRITORIAL Y URBANO
+#### CAPÍTULO III · DEL SISTEMA DE INFORMACIÓN TERRITORIAL Y URBANO.
 
 ###### Artículo 408.
 
-*ADICIONADO, P.O. 14 DE ENERO DE 2023*
-
-El Sistema de Información Territorial y Urbano conforme a lo señalado en el artículo 27 de la Ley General de Movilidad y Seguridad Vial, es un instrumento de la Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano que tiene por objeto organizar, actualizar y difundir la información e indicadores sobre el ordenamiento territorial y el desarrollo urbano, donde además se integra, organiza, actualiza, publica y estandariza información de movilidad y seguridad vial, considerando características socioeconómicas, demográficas, de discapacidad y de género de las personas usuarias de la vía y los grupos en situación de vulnerabilidad, para la elaboración de la política pública, programas y acciones que garanticen los derechos, principios, directrices y objetivos de la (sic) normas de la materia.
+El Sistema de Información Territorial y Urbano conforme a lo señalado en el artículo 27 de la Ley General de Movilidad y Seguridad Vial, es un instrumento de la Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano que tiene por objeto organizar, actualizar y difundir la información e indicadores sobre el ordenamiento territorial y el desarrollo urbano, donde además se integra, organiza, actualiza, publica y estandariza información de movilidad y seguridad vial, considerando características socioeconómicas, demográficas, de discapacidad y de género de las personas usuarias de la vía y los grupos en situación de vulnerabilidad, para la elaboración de la política pública, programas y acciones que garanticen los derechos, principios, directrices y objetivos de la normas de la materia.
 
 ###### Artículo 409.
-
-*ADICIONADO, P.O. 14 DE ENERO DE 2023*
 
 En concurrencia con el Sistema de Información Territorial y Urbano, nuestra Entidad federativa a través de la Secretaria y sus Municipios, alimentará la base de datos en el ámbito de sus competencias, de conformidad con esta Ley, la Ley General de Movilidad y Seguridad Vial y demás disposiciones que al efecto se emitan.
 
 Para tal efecto, se deberán suscribir los convenios de coordinación necesarios para la transmisión de la información que exista en los archivos de las diversas dependencias, organismos constitucionalmente autónomos, y municipios que posean datos e información necesaria para que las autoridades competentes elaboren las políticas de movilidad y seguridad vial.
 
-#### Capítulo IV · DE LAS BASES DE DATOS SOBRE MOVILIDAD Y SEGURIDAD VIAL
+#### CAPÍTULO IV · DE LAS BASES DE DATOS SOBRE MOVILIDAD
+
+Y SEGURIDAD VIAL
 
 ###### Artículo 410.
-
-*ADICIONADO, P.O. 14 DE ENERO DE 2023*
 
 Esta Entidad federativa y en el ámbito de las competencias de la Secretaria señaladas en esta Ley, integrarán las bases de datos de movilidad y seguridad vial, las que contendrán, como mínimo, las bases establecidas en el artículo 29 de la Ley General de Movilidad y Seguridad Vial.
 
 ###### Artículo 411.
 
-*ADICIONADO, P.O. 14 DE ENERO DE 2023*
-
 Para el seguimiento, evaluación y control de la política, planes, programas y proyectos en materia de movilidad y seguridad vial, nuestro Estado a través de la Secretaria y mediante los convenios de coordinación respectivos, remitirá, conforme a los organismos y dependencias que correspondan en el ámbito de sus competencias, la información generada en materia de movilidad y seguridad vial.
 
 La información deberá ser remitida en datos georreferenciados y estadísticos, indicadores de movilidad, seguridad vial y gestión administrativa, así como indicadores incluidos en los instrumentos de planeación e información sobre el avance de los proyectos y programas locales.
 
-#### Capítulo V · DE LOS INSTRUMENTOS DE POLÍTICA PÚBLICA DE MOVILIDAD Y SEGURIDAD VIAL PARA LA INFRAESTRUCTURA
+#### CAPÍTULO V · DE LOS INSTRUMENTOS DE POLÍTICA PÚBLICA DE MOVILIDAD Y SEGURIDAD VIAL PARA LA INFRAESTRUCTURA.
 
 ###### Artículo 412.
-
-*ADICIONADO, P.O. 14 DE ENERO DE 2023*
 
 La Secretaria y los diez municipios de nuestra Entidad establecerán en su normativa aplicable que las obras de infraestructura vial urbana y carretera sean diseñadas y ejecutadas bajo los principios, jerarquía de la movilidad y criterios establecidos en la presente Ley y la Ley General de Movilidad y Seguridad Vial, priorizando aquéllas que atiendan a personas peatonas, vehículos no motorizados y transporte público, de conformidad con las necesidades de cada territorio.
 
@@ -6212,19 +6446,13 @@ Los estándares de diseño vial y dispositivos de control del tránsito deberán
 
 ###### Artículo 413.
 
-*ADICIONADO, P.O. 14 DE ENERO DE 2023*
-
 En materia de prevención de siniestros de tránsito, la Secretaria y los diez municipios de nuestra Entidad, deberán establecer estrategias, planes y programas de infraestructura vial que, reconociendo la posibilidad del error humano y la interseccionalidad de las personas usuarias de la vía, se encaminen a evitar muertes, lesiones, incluidas en las que se adquiere alguna discapacidad, a través del mejoramiento de la infraestructura vial.
 
 ###### Artículo 414.
 
-*ADICIONADO, P.O. 14 DE ENERO DE 2023*
-
 Las autoridades competentes del diseño de la red vial, urbana y carretera deberán considerar la vocación de la vía como un espacio público que responde a una doble función de movilidad y de habitabilidad, conforme a lo establecido en el artículo 34 de la Ley General de Movilidad y Seguridad Vial.
 
 ###### Artículo 415.
-
-*ADICIONADO, P.O. 14 DE ENERO DE 2023*
 
 La Secretaria y los diez municipios de nuestra Entidad en el ámbito de su competencia considerarán, además de los principios establecidos en la presente Ley, los siguientes criterios en el diseño y operación de la infraestructura vial, urbana y carretera, para garantizar una movilidad segura, eficiente y de calidad:
 
@@ -6268,11 +6496,9 @@ XIII. Calidad. Las vías deben contar con un diseño adecuado a las necesidades 
 
 XIV. Tratamiento de condiciones climáticas. El proyecto debe incorporar un diseño con un enfoque integral que promueva y permita una menor dependencia de los combustibles fósiles, así como hacer frente a la agenda de adaptación y mitigación al cambio climático.
 
-#### Capítulo VI · DE LA DISTRIBUCIÓN DE COMPETENCIAS Y COORDINACIÓN
+#### CAPÍTULO VI · DE LA DISTRIBUCIÓN DE COMPETENCIAS Y COORDINACIÓN.
 
 ###### Artículo 416.
-
-*ADICIONADO, P.O. 14 DE ENERO DE 2023*
 
 Corresponde a esta Entidad Federativa, en materia concurrente las facultades establecidas en el artículo 67 de la Ley General de Movilidad y Seguridad Vial, que comprenden entre otras las siguientes:
 
@@ -6282,11 +6508,9 @@ II. Vigilar el cumplimiento de las Normas Oficiales Mexicanas expedidas por la F
 
 III. Participar con las autoridades federales, de los municipios y de las demarcaciones territoriales de la Ciudad de México, en la planeación, diseño, instrumentación e implementación de la Estrategia Nacional y de los Convenios de Coordinación Metropolitanos, en los términos previstos en esta Ley, la Ley General de Movilidad y Seguridad Vial y demás disposiciones legales aplicables;
 
-IV. Armonizar los programas de ordenamiento territorial que le competen con lo dispuesto en ésta y otras leyes aplicables.
+IV. Armonizar los programas de ordenamiento territorial que le competen con lo dispuesto en ésta y otras leyes aplicables;
 
 ###### Artículo 417.
-
-*ADICIONADO, P.O. 14 DE ENERO DE 2023*
 
 Corresponde a los Municipios, en materia concurrente las facultades establecidas en el artículo 68 de la Ley General de Movilidad y Seguridad Vial, que comprenden entre otras las siguientes:
 
@@ -6298,13 +6522,13 @@ III. Constituir las instancias locales y de coordinación metropolitana para la 
 
 IV. Facilitar y participar en el Sistema de Movilidad en los términos que establece esta Ley, garantizando que las vías proporcionen un nivel de servicio adecuado para todas las personas, considerando su interseccionalidad, sin importar el modo de transporte que utilicen;
 
-V. Realizar estudios para el diseño, modificación y adecuación de las vías en los centros de población, de conformidad con lo establecido en esta Ley y las necesidades territoriales.
+V. Realizar estudios para el diseño, modificación y adecuación de las vías en los centros de población, de conformidad con lo establecido en esta Ley y las necesidades territoriales;
 
-#### Capítulo VII · DE LA PARTICIPACIÓN SOCIAL DE LA ENTIDAD, MUNICIPIOS Y ZONAS METROPOLITANAS
+#### CAPÍTULO VII · DE LA PARTICIPACIÓN SOCIAL DE LA ENTIDAD,
+
+MUNICIPIOS Y ZONAS METROPOLITANAS.
 
 ###### Artículo 418.
-
-*ADICIONADO, P.O. 14 DE ENERO DE 2023*
 
 Esta Entidad federativa a través de la Secretaria y los municipios, promoverán la creación de Observatorios con la participación de la sociedad, pueblos y comunidades indígenas y afromexicanas, zonas insulares, personas con discapacidad y las organizaciones que les representan, instituciones académicas y de investigación, colegios de profesionistas con incidencia directa en la materia de esta Ley, organismos empresariales del sector ligado a la movilidad, la seguridad vial y al transporte de bienes y mercancías, organizaciones de la sociedad civil organizada y los gobiernos respectivos, para el estudio, investigación y propuestas; evaluación de las políticas públicas, programas y acciones; capacitación a la comunidad; difusión de información y conocimientos sobre la problemática de la movilidad, la seguridad vial, la accesibilidad, la eficiencia, la sostenibilidad, la calidad y la inclusión e igualdad y sus implicaciones en el ordenamiento territorial, y en general sobre la aplicación de la presente Ley.
 
@@ -6312,105 +6536,63 @@ A fin de garantizar la participación efectiva de la sociedad, se deberá tomar 
 
 ###### Artículo 419.
 
-*ADICIONADO, P.O. 14 DE ENERO DE 2023*
-
 Las autoridades correspondientes deberán proporcionar a los Observatorios la información sobre el proceso de reglamentación de la movilidad, del transporte y del tránsito, los planes de desarrollo urbano, de ordenamiento territorial metropolitanos, los actos administrativos y autorizaciones de uso de suelo, así como las bases de datos que forman la plataforma de información del estado, municipio y zona metropolitana.
 
 ###### Artículo 420.
-
-*ADICIONADO, P.O. 14 DE ENERO DE 2023*
 
 Los Observatorios podrán llevar a cabo, de manera conjunta con la Secretaria y los municipios, procesos de consulta y deliberación sobre temas de movilidad y seguridad vial.
 
 ###### Artículo 421.
 
-*ADICIONADO, P.O. 14 DE ENERO DE 2023*
-
 La Secretaria establecerá las regulaciones específicas a que se sujetará la creación y operación de los Observatorios, con base en esta Ley y la Ley General de Movilidad y Seguridad Vial.
 
 ## TRANSITORIOS
 
-**Transitorio PRIMERO.**
+PRIMERO. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Colima”.
 
-La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Colima".
+SEGUNDO. Se abroga la Ley del Transporte y de la Seguridad Vial del Estado de Colima, publicada en el Periódico Oficial “El Estado de Colima” el 23 de septiembre de 2006.
 
-**Transitorio SEGUNDO.**
+TERCERO. Se derogan todas aquellas disposiciones que se opongan al presente ordenamiento.
 
-Se abroga la Ley del Transporte y de la Seguridad Vial del Estado de Colima, publicada en el Periódico Oficial "El Estado de Colima" el 23 de septiembre de 2006.
+CUARTO. El Ejecutivo del Estado, en el ámbito de su competencia, estará facultado para emitir los reglamentos, acuerdos, decretos y lineamientos que estime pertinentes para proveer en la esfera administrativa la exacta observancia de las disposiciones contenidas en la presente ley. En tanto se expiden, se aplicará el Reglamento de Tránsito y Vialidad vigente, en todo aquello que no se oponga al contenido de la presente Ley.
 
-**Transitorio TERCERO.**
+QUINTO. Los ayuntamientos, en el ámbito de su competencia, deberán expedir o adecuar los reglamentos municipales que deriven de esta Ley, permaneciendo entre tanto vigentes los reglamentos municipales existentes, en todo aquello que no se oponga al contenido de la presente Ley.
 
-Se derogan todas aquellas disposiciones que se opongan al presente ordenamiento.
+SEXTO. A efecto de actualizar el Registro Estatal de Instrumentos de Relacionamiento Público-Privado, para contar con un control adecuado de las concesiones y permisos del servicio público de transporte y brindar certeza jurídica a quienes de manera continua y permanente lo han venido presentando sin contar formalmente con el acto administrativo de concesión o con el título de concesión correspondiente, la Secretaría continuará con el Programa de Actualización del Padrón de Concesiones de Transporte Público del Estado de Colima, instrumentándolo como un programa permanente.
 
-**Transitorio CUARTO.**
-
-El Ejecutivo del Estado, en el ámbito de su competencia, estará facultado para emitir los reglamentos, acuerdos, decretos y lineamientos que estime pertinentes para proveer en la esfera administrativa la exacta observancia de las disposiciones contenidas en la presente ley. En tanto se expiden, se aplicará el Reglamento de Tránsito y Vialidad vigente, en todo aquello que no se oponga al contenido de la presente Ley.
-
-**Transitorio QUINTO.**
-
-Los ayuntamientos, en el ámbito de su competencia, deberán expedir o adecuar los reglamentos municipales que deriven de esta Ley, permaneciendo entre tanto vigentes los reglamentos municipales existentes, en todo aquello que no se oponga al contenido de la presente Ley.
-
-**Transitorio SEXTO.**
-
-A efecto de actualizar el Registro Estatal de Instrumentos de Relacionamiento Público-Privado, para contar con un control adecuado de las concesiones y permisos del servicio público de transporte y brindar certeza jurídica a quienes de manera continua y permanente lo han venido presentando sin contar formalmente con el acto administrativo de concesión o con el título de concesión correspondiente, la Secretaría continuará con el Programa de Actualización del Padrón de Concesiones de Transporte Público del Estado de Colima, instrumentándolo como un programa permanente.
-
-**Transitorio SÉPTIMO.**
-
-Los permisos y autorizaciones otorgadas al amparo de la Ley que se abroga, conservarán su vigencia y quienes sean sus titulares mantendrán los derechos que de ellos se deriven, debiendo regirse en lo sucesivo, sin perjuicio de tal vigencia y derechos adquiridos, por las disposiciones de la presente Ley y sus reglamentos.
+SÉPTIMO. Los permisos y autorizaciones otorgadas al amparo de la Ley que se abroga, conservarán su vigencia y quienes sean sus titulares mantendrán los derechos que de ellos se deriven, debiendo regirse en lo sucesivo, sin perjuicio de tal vigencia y derechos adquiridos, por las disposiciones de la presente Ley y sus reglamentos.
 
 Las concesiones otorgadas al amparo de la Ley que se abroga, conservarán su vigencia de forma indefinida y quienes sean sus titulares mantendrán los derechos que de ellos se deriven, debiendo regirse en lo sucesivo, sin perjuicio de tal vigencia y derechos adquiridos, por las disposiciones de la presente Ley y sus reglamentos.
 
-**Transitorio OCTAVO.**
+OCTAVO. Los titulares de concesiones otorgadas antes de la publicación de la presente Ley, tendrán derecho a contar con un Título de Concesión actualizado una vez que acredite haber cumplido con el Programa de Actualización del Padrón de Concesiones de Transporte Público del Estado de Colima, en el que avale la relación público-privada para la prestación del servicio, en los términos señalados en este ordenamiento.
 
-Los titulares de concesiones otorgadas antes de la publicación de la presente Ley, tendrán derecho a contar con un Título de Concesión actualizado una vez que acredite haber cumplido con el Programa de Actualización del Padrón de Concesiones de Transporte Público del Estado de Colima, en el que avale la relación público-privada para la prestación del servicio, en los términos señalados en este ordenamiento.
+NOVENO. Los títulos de concesión que cuenten con una cotitularidad con anterioridad a la entrada en vigor de la presente Ley, persistirán sus efectos mientras sobrevivan los cotitulares.
 
-**Transitorio NOVENO.**
+*REFORMADO DECRETO 104, P.O. 20 DE JULIO DE 2019*
 
-Los títulos de concesión que cuenten con una cotitularidad con anterioridad a la entrada en vigor de la presente Ley, persistirán sus efectos mientras sobrevivan los cotitulares.
+DÉCIMO. Con la finalidad de apoyar la consolidación de empresas de transporte público colectivo y el ajuste interno, escisión o fusión de las sociedades existentes, la Secretaría fungirá como facilitador de los procesos, ajustando el pago de las transmisiones que tenga dicho fin a un diez por ciento de su costo vigente.
 
-*REFORMADO, P.O. 20 DE JULIO DE 2019*
+DÉCIMO PRIMERO. A partir de la entrada en vigor de la presente Ley, se promoverá que los vehículos de transporte público motorizado individual (taxi) contengan en lo posible los dispositivos mínimos de seguridad que se establecen en la presente Ley para cada modalidad. Aquellos que se encuentren ya registrados podrán ser reemplazados por vehículos autorizados, cuando las condiciones físico-mecánicas requieran de la renovación anticipada del vehículo, o cuando cumplan con 9 años de servicio de acuerdo al año de fabricación, cualquiera que ocurra primero.
 
-**Transitorio DÉCIMO.**
+DÉCIMO SEGUNDO. La tarifa preferencial aplicada a todos los estudiantes inscritos en instituciones adscritas en la Secretaría de Educación del Estado podrá ser aplicada una vez concluido el estudio tarifario dentro del Programa de Modernización del Transporte Público.
 
-Con la finalidad de apoyar la consolidación de empresas de transporte público colectivo y el ajuste interno, escisión o fusión de las sociedades existentes, la Secretaría fungirá como facilitador de los procesos, ajustando el pago de las transmisiones que tenga dicho fin a un diez por ciento de su costo vigente.
+DÉCIMO TERCERO. Para los vehículos que operan el servicio de transporte público individual que cumplan con los requerimientos físico-mecánicos y de operación de la modalidad de taxi estándar, se realizará el cambio de modalidad en el Título de Concesión correspondiente, dando preferencia a los concesionarios existentes.
 
-**Transitorio DÉCIMO PRIMERO.**
+DÉCIMO CUARTO. Dentro de los 120 días posteriores a la entrada en vigor de la presente Ley, deberá revisarse la tarifa actual con respecto a las condiciones actuales de operación, para lograr el ajuste necesario en el mismo año.
 
-A partir de la entrada en vigor de la presente Ley, se promoverá que los vehículos de transporte público motorizado individual (taxi) contengan en lo posible los dispositivos mínimos de seguridad que se establecen en la presente Ley para cada modalidad. Aquellos que se encuentren ya registrados podrán ser reemplazados por vehículos autorizados, cuando las condiciones físico-mecánicas requieran de la renovación anticipada del vehículo, o cuando cumplan con 9 años de servicio de acuerdo al año de fabricación, cualquiera que ocurra primero.
+DÉCIMO QUINTO. La implementación de los nuevos esquemas de tarifa técnica y social, así como los subsidios correspondientes deberán ajustarse cuando el Estado esté en grado de invertir en la infraestructura y equipamiento necesario para apoyar la reducción de los costos de operación del sector de transporte.
 
-**Transitorio DÉCIMO SEGUNDO.**
+DÉCIMO SEXTO. Derogado. (DECRETO 79, P.O. 46, 19 JUNIO 2019)
 
-La tarifa preferencial aplicada a todos los estudiantes inscritos en instituciones adscritas en la Secretaría de Educación del Estado podrá ser aplicada una vez concluido el estudio tarifario dentro del Programa de Modernización del Transporte Público.
+En el caso de la tarifa para estudiantes, la aplicación del subsidio se determinará y operará tomando en cuenta las disposiciones contenidas en los acuerdos celebrados entre el Ejecutivo del Estado, concesionarios y Federación de Estudiantes Colimenses de fecha 31 de octubre del 2012 y protocolizados ante fedatario público en fecha 30 de enero de 2013.
 
-**Transitorio DÉCIMO TERCERO.**
+*REFORMADO DECRETO 79, P.O. 46, 19 JUNIO 2019*
 
-Para los vehículos que operan el servicio de transporte público individual que cumplan con los requerimientos físico-mecánicos y de operación de la modalidad de taxi estándar, se realizará el cambio de modalidad en el Título de Concesión correspondiente, dando preferencia a los concesionarios existentes.
+DÉCIMO SÉPTIMO. Las tarifas preferenciales que hagan referencia al pago a través de sistemas de prepago, se aplicarán a partir de la implementación de dicha tecnología, sin que esto implique menoscabo de los derechos ganados a las personas beneficiarias de conformidad con la ley respectiva, debiendo ser opcional para el usuario beneficiado con la tarifa preferencial el pago en efectivo o a través de sistemas de prepago.
 
-**Transitorio DÉCIMO CUARTO.**
+DÉCIMO OCTAVO. En la Ley de Hacienda del Estado se deberán incluir los conceptos de cobro relativos a las autorizaciones, permisos y procesos que se prevén en la presente Ley.
 
-Dentro de los 120 días posteriores a la entrada en vigor de la presente Ley, deberá revisarse la tarifa actual con respecto a las condiciones actuales de operación, para lograr el ajuste necesario en el mismo año.
-
-**Transitorio DÉCIMO QUINTO.**
-
-La implementación de los nuevos esquemas de tarifa técnica y social, así como los subsidios correspondientes deberán ajustarse cuando el Estado esté en grado de invertir en la infraestructura y equipamiento necesario para apoyar la reducción de los costos de operación del sector de transporte.
-
-**Transitorio DÉCIMO SEXTO.**
-
-(DEROGADO, P.O. 19 DE JUNIO DE 2019)
-
-*REFORMADO, P.O. 19 DE JUNIO DE 2019*
-
-**Transitorio DÉCIMO SÉPTIMO.**
-
-Las tarifas preferenciales que hagan referencia al pago a través de sistemas de prepago, se aplicarán a partir de la implementación de dicha tecnología, sin que esto implique menoscabo de los derechos ganados a las personas beneficiarias de conformidad con la ley respectiva, debiendo ser opcional para el usuario beneficiado con la tarifa preferencial el pago en efectivo o a través de sistemas de prepago.
-
-**Transitorio DÉCIMO OCTAVO.**
-
-En la Ley de Hacienda del Estado se deberán incluir los conceptos de cobro relativos a las autorizaciones, permisos y procesos que se prevén en la presente Ley.
-
-**Transitorio DÉCIMO NOVENO.**
-
-La integración de (sic) Sistema de Transporte Público Convencional al Sistema Integrado de Transporte Público Regional, a que se refiere la presente Ley, deberá completarse en un plazo no mayor a diez años.
+DÉCIMO NOVENO. La integración de Sistema de Transporte Público Convencional al Sistema Integrado de Transporte Público Regional, a que se refiere la presente Ley, deberá completarse en un plazo no mayor a diez años.
 
 Para llevar a cabo la integración señalada en el párrafo anterior, el Sistema de Transporte Público Convencional estará a lo siguiente:
 
@@ -6424,33 +6606,19 @@ IV. Para lo anterior, la Secretaría establecerá el Programa de Modernización 
 
 V. La Secretaría tomará las medidas pertinentes para mantener el equilibrio entre la oferta y la demanda, así como para evitar la superposición innecesaria de rutas, considerando para este último caso que la proporción de la longitud de los tramos donde coincidan no deberá exceder de un sesenta por ciento con relación a la longitud total de algunas de ellas.
 
-**Transitorio VIGÉSIMO.**
+VIGÉSIMO. La Secretaría en coordinación con el Instituto para el Medio Ambiente y Desarrollo Sustentable del Estado de Colima desarrollarán las gestiones para que el Estado cuente con el equipamiento necesario para la implementación de las disposiciones de verificación vehicular por emisiones contaminantes a los vehículos registrados en el Estado, misma que será condicionante para la implementación de dichas disposiciones.
 
-La Secretaría en coordinación con el Instituto para el Medio Ambiente y Desarrollo Sustentable del Estado de Colima desarrollarán las gestiones para que el Estado cuente con el equipamiento necesario para la implementación de las disposiciones de verificación vehicular por emisiones contaminantes a los vehículos registrados en el Estado, misma que será condicionante para la implementación de dichas disposiciones.
+VIGÉSIMO PRIMERO. Los trámites y procedimientos administrativos, los de aplicación de sanciones y la substanciación de los recursos iniciados o interpuestos antes de la entrada en vigor de la presente Ley, serán concluidos y resueltos por las autoridades correspondientes, de conformidad con las disposiciones legales vigentes al momento de su inicio o aplicación respectivos.
 
-**Transitorio VIGÉSIMO.**
+VIGÉSIMO SEGUNDO. Los convenios y acuerdos de coordinación y colaboración administrativa relativos al servicio público y especial de transporte, celebrados con anterioridad a la entrada vigor de la presente Ley, quedarán sujetos a la ratificación por parte de la Secretaría a solicitud de las partes, en su caso se modificarán en atención a las reformas legales y reglamentos aplicables.
 
-PRIMERO. Los trámites y procedimientos administrativos, los de aplicación de sanciones y la substanciación de los recursos iniciados o interpuestos antes de la entrada en vigor de la presente Ley, serán concluidos y resueltos por las autoridades correspondientes, de conformidad con las disposiciones legales vigentes al momento de su inicio o aplicación respectivos.
+VIGÉSIMO TERCERO. El Sistema de Recaudo para el Sistema Integrado de Transporte Público Regional previsto por el artículo 357 y demás correlativos y concordantes de la presente Ley, deberá establecerse una vez que la Secretaría y agrupaciones de transportistas establezcan los consensos para su implementación, que constituya un beneficio tangible para los usuarios.
 
-**Transitorio VIGÉSIMO.**
+VIGÉSIMO CUARTO. Derogado. (DECRETO 79, P.O. 46, 19 JUNIO 2019)
 
-SEGUNDO. Los convenios y acuerdos de coordinación y colaboración administrativa relativos al servicio público y especial de transporte, celebrados con anterioridad a la entrada vigor de la presente Ley, quedarán sujetos a la ratificación por parte de la Secretaría a solicitud de las partes, en su caso se modificarán en atención a las reformas legales y reglamentos aplicables.
+VIGÉSIMO QUINTO. Los contratos de arrendamiento a que se refiere el artículo 343 del presente Decreto, deberán regularizarse por el concesionario dentro de un año, contando a partir de la entrada en vigor de la presente Ley. De no hacerlo la Secretaria procederá a exigir la prestación personal y habitual de servicio en los casos descritos por dicho artículo.
 
-**Transitorio VIGÉSIMO.**
-
-TERCERO. El Sistema de Recaudo para el Sistema Integrado de Transporte Público Regional previsto por el artículo 357 y demás correlativos y concordantes de la presente Ley, deberá establecerse una vez que la Secretaría y agrupaciones de transportistas establezcan los consensos para su implementación, que constituya un beneficio tangible para los usuarios.
-
-**Transitorio VIGÉSIMO.**
-
-CUARTO. (DEROGADO, P.O. 19 DE JUNIO DE 2019)
-
-**Transitorio VIGÉSIMO.**
-
-QUINTO. Los contratos de arrendamiento a que se refiere el artículo 343 del presente Decreto, deberán regularizarse por el concesionario dentro de un año, contando (sic) a partir de la entrada en vigor de la presente Ley. De no hacerlo la Secretaría procederá a exigir la prestación personal y habitual de servicio en los casos descritos por dicho artículo.
-
-**Transitorio VIGÉSIMO.**
-
-SEXTO. En ningún caso el Ejecutivo del Estado podrá cancelar el derecho a la concesión cuando el concesionario haya demostrado el cumplimiento de sus obligaciones.
+VIGÉSIMO SEXTO. En ningún caso el Ejecutivo del Estado podrá cancelar el derecho a la concesión cuando el concesionario haya demostrado el cumplimiento de sus obligaciones.
 
 El Gobernador del Estado dispondrá se publique, circule y observe.
 
@@ -6462,150 +6630,34 @@ Por lo tanto mando se imprima, publique, circule y observe.
 
 Dado en Palacio de Gobierno, el 30 treinta de enero de 2017 dos mil diecisiete.
 
-EL GOBERNADOR CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE COLIMA, JOSÉ IGNACION (SIC) PERALTA SÁNCHEZ. Rúbrica. EL SECRETARIO GENERAL DE GOBIERNO, C. ARNOLDO OCHOA GONZÁLEZ. Rúbrica.
+EL GOBERNADOR CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE COLIMA, JOSÉ IGNACION PERALTA SÁNCHEZ. Rúbrica. EL SECRETARIO GENERAL DE GOBIERNO, C. ARNOLDO OCHOA GONZÁLEZ. Rúbrica.
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+N. DEL E. A CONTINUACIÓN, SE TRANSCRIBEN LOS TRANSITORIOS DE LOS DECRETOS QUE REFORMAN EL PRESENTE ORDENAMIENTO
 
-P.O. 29 DE SEPTIEMBRE DE 2018.
+DECRETO | ARTÍCULOS RESOLUTIVOS Y TRANSITORIOS | PUBLICACIÓN
 
-*[N. DE E. TRANSITORIO DEL "DECRETO NO. 547 POR EL QUE SE APRUEBA REFORMAR EL ARTÍCULO 34 Y EL PÁRRAFO PRIMERO DEL ARTÍCULO 67 BIS 2 DE LA LEY PARA LA PROTECCIÓN DE LOS ADULTOS EN PLENITUD DEL ESTADO DE COLIMA; APRUEBA REFORMAR LA FRACCIÓN LX DEL ARTÍCULO 10 Y EL ARTÍCULO 68 DE LA LEY PARA LA INTEGRACIÓN Y DESARROLLO SOCIAL DE LAS PERSONAS CON DISCAPACIDAD DEL ESTADO DE COLIA (SIC) Y SE APRUEBA REFORMAR EL NUMERAL 2 DEL ARTÍCULO 109 DE LA LEY DE MOVILIDAD SUSTENTABLE PARA EL ESTADO DE COLIMA”.]*
+DECRETO 547 | POR EL QUE SE APRUEBA REFORMAR EL ARTÍCULO 34 Y EL PÁRRAFO PRIMERO DEL ARTÍCULO 67 BIS 2 DE LA LEY PARA LA PROTECCIÓN DE LOS ADULTOS EN PLENITUD DEL ESTADO DE COLIMA; APRUEBA REFORMAR LA FRACCIÓN LX DEL ARTÍCULO 10 Y EL ARTÍCULO 68 DE LA LEY PARA LA INTEGRACIÓN Y DESARROLLO SOCIAL DE LAS PERSONAS CON DISCAPACIDAD DEL ESTADO DE COLIMA (SIC) Y SE APRUEBA REFORMAR EL NUMERAL 2 DEL ARTÍCULO 109 DE LA LEY DE MOVILIDAD SUSTENTABLE PARA EL ESTADO DE COLIMA. TRANSITORIO: ÚNICO.- El Presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “EL ESTADO DE COLIMA”. | P.O. 71, 29 SEPTIEMBRE 2018.
 
-**Transitorio ÚNICO.**
+DECRETO 79 | POR EL QUE SE REFORMAN LA FRACCIÓN CX, DEL NUMERAL 1, DEL ARTÍCULO 13; LOS PUNTOS E Y F, DE LA FRACCIÓN V, NUMERAL 1, DEL ARTÍCULO 27; LA FRACCIÓN III, NUMERAL 1, DEL ARTÍCULO 125; LA FRACCIÓN I, DEL NUMERAL 1, DEL ARTÍCULO 183; FRACCIÓN I, NUMERAL 1 Y NUMERAL 2, DEL ARTÍCULO 373; NUMERALES 1 Y 2 DEL ARTÍCULO 375; DÉCIMO SÉPTIMO TRANSITORIO; SE ADICIONAN LOS PUNTOS G, H, I, J, K Y L, DE LA FRACCIÓN V, NUMERAL 1, DEL ARTÍCULO 27; Y SE DEROGAN LOS PUNTOS A Y G DE LA FRACCIÓN VI, DEL NUMERAL 1, DEL ARTÍCULO 27; EL ARTÍCULO 169; LA FRACCIÓN I, DEL NUMERAL 2, DEL ARTÍCULO 172; 173; EL NUMERAL 2, DEL ARTÍCULO 175; ASÍ COMO LAS DISPOSICIONES TRANSITORIAS DÉCIMO SEXTA Y LA VIGÉSIMA CUARTA, TODOS DE LA LEY DE MOVILIDAD SUSTENTABLE PARA EL ESTADO DE COLIMA. TRANSITORIOS: PRIMERO.- El presente Decreto entrará en vigor al inicio del ciclo escolar 2019-2020, de conformidad con el Acuerdo número 13/05/19, expedido por la Secretaría de Educación Pública, que establece el calendario escolar aplicable en toda la República para las escuelas de educación básica (preescolar, primaria y secundaria), públicas y particulares, incorporadas al Sistema Educativo Nacional, y deberá publicarse en el Periódico Oficial “El Estado de Colima”. SEGUNDO.- Dentro de los 90 días naturales siguientes a la entrada en vigor del presente Decreto, el Poder Ejecutivo del Estado deberá adecuar, en su caso, las disposiciones normativas y reglamentarias respectivas, de conformidad con lo que se dispone en este instrumento. TERCERO.- Las credenciales de identificación escolar con la Clave Única de Registro de Alumno (CURA) que emita la Secretaría de Educación del Gobierno del Estado de Colima, a partir del inicio del ciclo escolar 2020-2021, deberán contar con un Código QR u otro medio electrónico de validación que se Acuerdo (sic) en el Consejo Estatal de Movilidad Urbana Sustentable, cuya información contenida consistirá al menos en la corroboración de la pertenencia del estudiante a un plantel incorporado a la Secretaría de Educación Pública, a fin de que los prestadores de servicio público de transporte colectivo puedan verificar tal circunstancia y se realice el descuento de tarifa contemplado en la Ley. El Gobierno del Estado de Colima deberá realizar las gestiones ante el sistema federalizado y cualquier otra institución educativa que preste sus servicios en el Estado, a fin de que las credenciales que expidan cuenten con un Código QR u otro medio electrónico de validación, en los términos del párrafo anterior. En tanto se expiden las credenciales con el sistema electrónico antes mencionado, las ya expedidas con anterioridad serán válidas para la obtención de la tarifa preferencial prevista en el presente Decreto. El Congreso del Estado de Colima, deberá prever la suficiencia presupuestal respectiva para lo establecido en la presente disposición transitoria, en el Presupuesto de Egresos del Estado de Colima del Ejercicio Fiscal 2020. CUARTO.- En lo conducente a los estudiantes de las instituciones educativas del sistema federalizado o a las diversas que presten el servicio de educación en la entidad, tanto públicas como privadas, bastará para acreditar su calidad de estudiante, la presentación de la credencial que las mismas expidan. | P.O. 46, 19 JUNIO 2019
 
-El Presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "EL ESTADO DE COLIMA”.
+DECRETO 100 | POR EL QUE SE REFORMAN LOS ARTÍCULOS 27, EN SUS INCISOS G., H., E I.; 373 EN SU PUNTO 2, ADICIONANDO UN SEGUNDO PÁRRAFO AL MISMO; 374 EN SU PUNTO 1, TODOS DE LA LEY DE MOVILIDAD SUSTENTABLE PARA EL ESTADO DE COLIMA Y SE REFORMA EL ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO NÚM. 79 QUE SE PUBLICÓ EN EL PERIÓDICO OFICIAL “EL ESTADO DE COLIMA. TRANSITORIO: ÚNICO.- El presente Decreto entrará en vigor al inicio del ciclo escolar 2019-2020, de conformidad con el Acuerdo número 13/05/19, expedido por la Secretaría de Educación Pública, que establece el calendario escolar aplicable en toda la República para las escuelas de educación básica (preescolar, primaria y secundaria), públicas y particulares, incorporadas al Sistema Educativo Nacional, y deberá publicarse en el Periódico Oficial “El Estado de Colima”. | P.O. 102, 29 JUNIO 2019
 
-P.O. 19 DE JUNIO DE 2019.
+DECRETO 104 | PRIMERO.- Se reforma el artículo Décimo Transitorio de la Ley de Movilidad Sustentable para el Estado de Colima, para quedar como sigue: DÉCIMO.- Con la finalidad de apoyar la consolidación de empresas de transporte público colectivo y el ajuste interno, escisión o fusión de las sociedades existentes, la Secretaría fungirá como facilitador de los procesos, ajustando el pago de las transmisiones que tenga dicho fin a un diez por ciento de su costo vigente. SEGUNDO.- La Secretaría de Movilidad del Gobierno del Estado de Colima dará a conocer, por medio de su página Web Oficial, así como de manera personal a todos los concesionarios personas físicas de transporte colectivo, el incentivo fiscal que se otorga a través del presente Decreto.” TRANSITORIO: ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Colima”; y estará vigente durante los 90 días naturales siguientes. | P.O. 54, 20 JULIO 2019
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚM. 79 POR EL QUE SE REFORMAN LA FRACCIÓN CX, DEL NUMERAL 1, DEL ARTÍCULO 13; LOS PUNTOS E Y F, DE LA FRACCIÓN V, NUMERAL 1, DEL ARTÍCULO 27; LA FRACCIÓN III, NUMERAL 1, DEL ARTÍCULO 125; LA FRACCIÓN I, DEL NUMERAL 1, DEL ARTÍCULO 183; FRACCIÓN I, NUMERAL 1 Y NUMERAL 2, DEL ARTÍCULO 373; NUMERALES 1 Y 2 DEL ARTÍCULO 375; DÉCIMO SÉPTIMO TRANSITORIO; SE ADICIONAN LOS PUNTOS G, H, I, J, K Y L, DE LA FRACCIÓN V, NUMERAL 1, DEL ARTÍCULO 27; Y SE DEROGAN LOS PUNTOS A Y G DE LA FRACCIÓN VI, DEL NUMERAL 1, DEL ARTÍCULO 27; EL ARTÍCULO 169; LA FRACCIÓN I, DEL NUMERAL 2, DEL ARTÍCULO 172; 173; EL NUMERAL 2, DEL ARTÍCULO 175; ASÍ COMO LAS DISPOSICIONES TRANSITORIAS DÉCIMO SEXTA Y LA VIGÉSIMA CUARTA, TODOS DE LA LEY DE MOVILIDAD SUSTENTABLE PARA EL ESTADO DE COLIMA".]*
+DECRETO 141 | POR EL QUE SE REFORMA LA FRACCIÓN IV DEL NUMERAL 1 DEL ARTÍCULO 121 DE LA LEY DE MOVILIDAD SUSTENTABLE PARA EL ESTADO DE COLIMA” TRANSITORIO: ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Colima”. | P.O. 18 SEPTIEMBRE 2019
 
-*REFORMADO, P.O. 29 DE JUNIO DE 2019*
+DECRETO 148 | POR EL QUE SE REFORMAN CON LA FINALIDAD DE ARMONIZAR EL TÉRMINO DE ADULTO MAYOR EN SUSTITUCIÓN DEL TÉRMINO ADULTO EN PLENITUD EN LA LEY DE DEFENSORÍA PÚBLICA DEL ESTADO DE COLIMA, LEY DE DESARROLLO SOCIAL PARA EL ESTADO DE COLIMA, LEY DE HACIENDA PARA EL ESTADO DE COLIMA, LEY DE MOVILIDAD SUSTENTABLE PARA EL ESTADO DE COLIMA, LEY ESTATAL DE OBRAS PÚBLICAS, LEY DE PARTICIPACIÓN CIUDADANA (SIC) DEL ESTADO DE COLIMA, LEY QUE PREVIENE, COMBATE Y ELIMINA LA DISCRIMINACIÓN EN EL ESTADO DE COLIMA Y LEY DE LA PROCURADURÍA DE LA DEFENSA DEL ADULTO MAYOR PARA EL ESTADO DE COLIMA”. TRANSITORIO: ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Colima". | P.O. 02 NOVIEMBRE 2019
 
-**Transitorio PRIMERO.**
+DECRETO NÚM. 306 | POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE MOVILIDAD SUSTENTABLE PARA EL ESTADO DE COLIMA". TRANSITORIOS: PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Colima". SEGUNDO.- El Titular del Poder Ejecutivo del Estado deberá adecuar las disposiciones reglamentarias correspondientes en un término no mayor a 30 días naturales, contados a partir de la entrada en vigor del presente Decreto. | P.O. 29 DE AGOSTO DE 2020.
 
-El presente Decreto entrará en vigor al inicio del ciclo escolar 2019-2020, de conformidad con el Acuerdo número 13/05/19, expedido por la Secretaría de Educación Pública, que establece el calendario escolar aplicable en toda la República para las escuelas de educación básica (preescolar, primaria y secundaria), públicas y particulares, incorporadas al Sistema Educativo Nacional, y deberá publicarse en el Periódico Oficial “El Estado de Colima”.
+DECRETO NÚM. 112 | POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES A LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA PARA EL ESTADO DE COLIMA, ADEMÁS, SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY PARA REGULAR LA CONVIVENCIA CIVIL EN EL ESTADO DE COLIMA Y SUS MUNICIPIOS, TAMBIÉN SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE MOVILIDAD SUSTENTABLE PARA EL ESTADO DE COLIMA, ASIMISMO, SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DEL PODER EJECUTIVO Y DE LA ADMINISTRACIÓN PÚBLICA DEL ESTADO DE COLIMA. TRANSITORIO: ÚNICO. El presente Decreto entrará en vigor al siguiente día de su publicación en el Periódico Oficial “El Estado de Colima”. | P.O. 09 JULIO 2022
 
-**Transitorio SEGUNDO.**
+DECRETO NÚM. 127 | SE ADICIONA UN PUNTO AL ARTÍCULO 170, PASANDO HACER ESTE EL 5, ASÍ COMO SE ADICIONA UN PUNTO AL ARTÍCULO 246, PASANDO HACER ESTE EL 3, DE LA LEY DE MOVILIDAD SUSTENTABLE PARA EL ESTADO DE COLIMA. TRANSITORIO: PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado. SEGUNDO. Las obligaciones que se generan en el punto 5 del artículo 170 y punto 3 del arábigo 246, con motivo de la entrada en vigor del presente Decreto, se sujetarán a la disponibilidad presupuestaria en la Subsecretaria de Movilidad, dentro del Presupuesto de Egresos 2023. TERCERO. La Subsecretaria desarrollara la plataforma digital, software o aplicación que contengan los datos del vehículo, de su propietario y datos del chofer, del Sistema de Transporte Individual Motorizado y del Transporte Privado por Arrendamiento a través de Aplicaciones Tecnológicas, proporcionando a concesionarios y permisionarios un gafete que contenga un código único de QR, para ponerlo a disposición de los usuarios y puedan éstos verificar la información de un transporte seguro, así como que dicha plataforma, cuente con apartado de receptoría de quejas. | P.O. 60, 20 AGOSTO 2022
 
-Dentro de los 90 días naturales siguientes a la entrada en vigor del presente Decreto, el Poder Ejecutivo del Estado deberá adecuar, en su caso, las disposiciones normativas y reglamentarias respectivas, de conformidad con lo que se dispone en este instrumento.
+DECRETO NÚM. 152 | SE APRUEBA REFORMAR EL ARTÍCULO 82, PÁRRAFO 1, FRACCIONES XXV Y XXVI, ASÍ COMO ADICIONAR LA FRACCIÓN XXVII, AL PÁRRAFO 1, DEL ARTÍCULO 82, DE LA LEY DE MOVILIDAD SUSTENTABLE PARA EL ESTADO DE COLIMA. TRANSITORIO: PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Colima”. SEGUNDO.- El Ejecutivo del Estado y los municipios, en el ámbito de sus respectivas competencias, contarán con un plazo de 60 días naturales para realizar las adecuaciones necesarias a los Reglamentos de la materia, acorde a lo dispuesto en el presente decreto. | P-O. 69, 08 OCTUBRE 2022.
 
-**Transitorio TERCERO.**
+DECRETO NÚM. 237 | Se adiciona un Título, pasando a ser este el Título VIII denominado CONCURRENCIA DE MOVILIDAD, que conforman los Capítulos I “DEL SISTEMA NACIONAL DE MOVILIDAD Y SEGURIDAD VIAL Y LA POLÍTICA NACIONAL, SECTORIAL Y REGIONAL”; II “DE LA ESTRATEGIA NACIONAL DE MOVILIDAD Y SEGURIDAD VIAL”; III “DEL SISTEMA DE INFORMACIÓN TERRITORIAL Y URBANO”; IV “DE LAS BASES DE DATOS SOBRE MOVILIDAD Y SEGURIDAD VIAL”; V “DE LOS INSTRUMENTOS DE POLÍTICA PÚBLICA DE MOVILIDAD Y SEGURIDAD VIAL PARA LA INFRAESTRUCTURA”; VI “DE LA DISTRIBUCIÓN DE COMPETENCIAS Y COORDINACIÓN” y VII “DE LA PARTICIPACIÓN SOCIAL DE LA ENTIDAD, MUNICIPIOS Y ZONAS METROPOLITANAS” integrado por los artículos 405, 406, 407, 408, 409, 410, 411, 412, 413, 414, 415, 416, 417, 418, 419, 420 y 421, a la Ley de Movilidad Sustentable para el Estado de Colima. TRANSITORIO: PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Colima”. SEGUNDO.- El Ejecutivo del Estado y los municipios, en el ámbito de sus respectivas competencias, contarán con un plazo de 180 días naturales para realizar las adecuaciones necesarias a los Reglamentos de la materia, acorde a lo dispuesto en el presente decreto. | P.O. 2, 14 ENERO 2023.
 
-Las credenciales de identificación escolar con la Clave Única de Registro de Alumno (CURA) que emita la Secretaría de Educación del Gobierno del Estado de Colima, a partir del inicio del ciclo escolar 2020-2021, deberán contar con un Código QR u otro medio electrónico de validación que se Acuerdo (sic) en el Consejo Estatal de Movilidad Urbana Sustentable, cuya información contenida consistirá al menos en la corroboración de la pertenencia del estudiante a un plantel incorporado a la Secretaría de Educación Pública, a fin de que los prestadores de servicio público de transporte colectivo puedan verificar tal circunstancia y se realice el descuento de tarifa contemplado en la Ley.
+DECRETO NÚM. 248 | Se reforma la fracción XXVI, así como se adicionan cuatro fracciones, pasando hacer estas las XXVIII, XXIX, XXX y XXXI al artículo 82 de la Ley de Movilidad Sustentable para el Estado de Colima. TRANSITORIO: ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Colima”. | P.O. 11, 11 MARZO 2023.
 
-El Gobierno del Estado de Colima deberá realizar las gestiones ante el sistema federalizado y cualquier otra institución educativa que preste sus servicios en el Estado, a fin de que las credenciales que expidan cuenten con un Código QR u otro medio electrónico de validación, en los términos del párrafo anterior.
-
-En tanto se expiden las credenciales con el sistema electrónico antes mencionado, las ya expedidas con anterioridad serán válidas para la obtención de la tarifa preferencial prevista en el presente Decreto.
-
-El Congreso del Estado de Colima, deberá prever la suficiencia presupuestal respectiva para lo establecido en la presente disposición transitoria, en el Presupuesto de Egresos del Estado de Colima del Ejercicio Fiscal 2020.
-
-**Transitorio CUARTO.**
-
-En lo conducente a los estudiantes de las instituciones educativas del sistema federalizado o a las diversas que presten el servicio de educación en la entidad, tanto públicas como privadas, bastará para acreditar su calidad de estudiante, la presentación de la credencial que las mismas expidan.
-
-P.O. 29 DE JUNIO DE 2019.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO NÚM. 100 POR EL QUE SE REFORMAN LOS ARTÍCULOS 27, EN SUS INCISOS G., H., E I.; 373 EN SU PUNTO 2, ADICIONANDO UN SEGUNDO PÁRRAFO AL MISMO; 374 EN SU PUNTO 1, TODOS DE LA LEY DE MOVILIDAD SUSTENTABLE PARA EL ESTADO DE COLIMA Y SE REFORMA EL ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO NÚM. 79 QUE SE PUBLICÓ EN EL PERIÓDICO OFICIAL “EL ESTADO DE COLIMA”, EDICIÓN NÚMERO 46, DE FECHA 19 DE JUNIO DE 2019”.]*
-
-**Transitorio ÚNICO.**
-
-El presente Decreto entrará en vigor al inicio del ciclo escolar 2019-2020, de conformidad con el Acuerdo número 13/05/19, expedido por la Secretaría de Educación Pública, que establece el calendario escolar aplicable en toda la República para las escuelas de educación básica (preescolar, primaria y secundaria), públicas y particulares, incorporadas al Sistema Educativo Nacional, y deberá publicarse en el Periódico Oficial “El Estado de Colima”.
-
-P.O. 20 DE JULIO DE 2019.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO NÚM. 104 POR EL QUE SE REFORMA EL ARTÍCULO DÉCIMO TRANSITORIO DE LA LEY DE MOVILIDAD SUSTENTABLE PARA EL ESTADO DE COLIMA”.]*
-
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Colima"; y estará vigente durante los 90 días naturales siguientes.
-
-P.O. 18 DE SEPTIEMBRE DE 2019.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO NÚM. 141 POR EL QUE SE REFORMA LA FRACCIÓN IV DEL NUMERAL 1 DEL ARTÍCULO 121 DE LA LEY DE MOVILIDAD SUSTENTABLE PARA EL ESTADO DE COLIMA”.]*
-
-**Transitorio ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Colima”.
-
-P.O. 2 DE NOVIEMBRE DE 2019.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO NÚM. 148 POR EL QUE SE REFORMAN CON LA FINALIDAD DE ARMONIZAR EL TÉRMINO DE ADULTO MAYOR EN SUSTITUCIÓN DEL TÉRMINO ADULTO EN PLENITUD EN LA LEY DE DEFENSORÍA PÚBLICA DEL ESTADO DE COLIMA, LEY DE DESARROLLO SOCIAL PARA EL ESTADO DE COLIMA, LEY DE HACIENDA PARA EL ESTADO DE COLIMA, LEY DE MOVILIDAD SUSTENTABLE PARA EL ESTADO DE COLIMA, LEY ESTATAL DE OBRAS PÚBLICAS, LEY DE PARTICIPACIÓN CIUDADADANA (SIC) DEL ESTADO DE COLIMA, LEY QUE PREVIENE, COMBATE Y ELIMINA LA DISCRIMINACIÓN EN EL ESTADO DE COLIMA Y LEY DE LA PROCURADURÍA DE LA DEFENSA DEL ADULTO MAYOR PARA EL ESTADO DE COLIMA”.]*
-
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Colima".
-
-P.O. 29 DE AGOSTO DE 2020.
-
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚM. 306.- POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE MOVILIDAD SUSTENTABLE PARA EL ESTADO DE COLIMA".]*
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Colima".
-
-**Transitorio SEGUNDO.**
-
-El Titular del Poder Ejecutivo del Estado deberá adecuar las disposiciones reglamentarias correspondientes en un término no mayor a 30 días naturales, contados a partir de la entrada en vigor del presente Decreto.
-
-P.O. 9 DE JULIO DE 2022.
-
-*[N. DE E. TRANSITORIO DEL "DECRETO NÚM. 112.- POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES A LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA PARA EL ESTADO DE COLIMA, ADEMÁS, SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY PARA REGULAR LA CONVIVENCIA CIVIL EN EL ESTADO DE COLIMA Y SUS MUNICIPIOS, TAMBIÉN SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE MOVILIDAD SUSTENTABLE PARA EL ESTADO DE COLIMA, ASIMISMO, SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DEL PODER EJECUTIVO Y DE LA ADMINISTRACIÓN PÚBLICA DEL ESTADO DE COLIMA".]*
-
-**Transitorio ÚNICO.**
-
-El presente Decreto entrará en vigor al siguiente día de su publicación en el Periódico Oficial “El Estado de Colima”.
-
-P.O. 20 DE AGOSTO DE 2022.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚM. 127.- POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE MOVILIDAD SUSTENTABLE PARA EL ESTADO DE COLIMA.”]*
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
-
-**Transitorio SEGUNDO.**
-
-Las obligaciones que se generan en el punto 5 del artículo 170 y punto 3 del arábigo 246, con motivo de la entrada en vigor del presente Decreto, se sujetarán a la disponibilidad presupuestaria en la Subsecretaria de Movilidad, dentro del Presupuesto de Egresos 2023.
-
-**Transitorio TERCERO.**
-
-La Subsecretaria desarrollara la plataforma digital, software o aplicación que contengan los datos del vehículo, de su propietario y datos del chofer, del Sistema de Transporte Individual Motorizado y del Transporte Privado por Arrendamiento a través de Aplicaciones Tecnológicas, proporcionando a concesionarios y permisionarios un gafete que contenga un código único de QR, para ponerlo a disposición de los usuarios y puedan éstos verificar la información de un transporte seguro, así como que dicha plataforma, cuente con apartado de receptoría de quejas.
-
-P.O. 8 DE OCTUBRE DE 2022.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚM. 152.- POR EL QUE SE APRUEBA REFORMAR EL ARTÍCULO 82, PÁRRAFO 1, FRACCIONES XXV Y XXVI, ASÍ COMO, ADICIONAR LA FRACCIÓN XXVII, AL PÁRRAFO 1, DEL ARTÍCULO 82, DE LA LEY DE MOVILIDAD SUSTENTABLE PARA EL ESTADO DE COLIMA, Y SE APRUEBA REFORMAR EL ARTÍCULO 137, PÁRRAFOS SEGUNDO Y CUARTO, DEL CÓDIGO PENAL PARA EL ESTADO DE COLIMA”.]*
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Colima”.
-
-**Transitorio SEGUNDO.**
-
-El Ejecutivo del Estado y los municipios, en el ámbito de sus respectivas competencias, contarán con un plazo de 60 días naturales para realizar las adecuaciones necesarias a los Reglamentos de la materia, acorde a lo dispuesto en el presente decreto.
-
-P.O. 14 DE ENERO DE 2023.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚM. 237.- POR EL QUE SE ADICIONA UN TÍTULO, PASANDO A SER ESTE EL TÍTULO VIII DENOMINADO CONCURRENCIA DE MOVILIDAD, QUE CONFORMAN LOS CAPÍTULOS I “DEL SISTEMA NACIONAL DE MOVILIDAD Y SEGURIDAD VIAL Y LA POLÍTICA NACIONAL, SECTORIAL Y REGIONAL”; II “DE LA ESTRATEGIA NACIONAL DE MOVILIDAD Y SEGURIDAD VIAL”; III “DEL SISTEMA DE INFORMACIÓN TERRITORIAL Y URBANO”; IV “DE LAS BASES DE DATOS SOBRE MOVILIDAD Y SEGURIDAD VIAL”; V “DE LOS INSTRUMENTOS DE POLÍTICA PÚBLICA DE MOVILIDAD Y SEGURIDAD VIAL PARA LA INFRAESTRUCTURA”; VI “DE LA DISTRIBUCIÓN DE COMPETENCIAS Y COORDINACIÓN” Y VII “DE LA PARTICIPACIÓN SOCIAL DE LA ENTIDAD, MUNICIPIOS Y ZONAS METROPOLITANAS” INTEGRADO POR LOS ARTÍCULOS 405, 406, 407, 408, 409, 410, 411, 412, 413, 414, 415, 416, 417, 418, 419, 420 Y 421, A LA LEY DE MOVILIDAD SUSTENTABLE PARA EL ESTADO DE COLIMA”.]*
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Colima”.
-
-**Transitorio SEGUNDO.**
-
-El Ejecutivo del Estado y los municipios, en el ámbito de sus respectivas competencias, contarán con un plazo de 180 días naturales para realizar las adecuaciones necesarias a los Reglamentos de la materia, acorde a lo dispuesto en el presente decreto.
-
-P.O. 11 DE MARZO DE 2023.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO NÚM. 248.- POR EL QUE SE REFORMAN LAS FRACCIONES XXVI Y XXVII, SE ADICIONAN CUATRO FRACCIONES, PASANDO HACER ESTAS LAS XXVIII, XXIX, XXX Y XXXI AL ARTÍCULO 82 DE LA LEY DE MOVILIDAD SUSTENTABLE PARA EL ESTADO DE COLIMA”.]*
-
-**Transitorio ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Colima”.
-
-P.O. 1 DE AGOSTO DE 2026.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO NÚM. 346.- POR EL QUE SE ADICIONAN DISPOSICIONES A LOS ARTÍCULOS 17 Y 27 DE LA LEY DE MOVILIDAD SUSTENTABLE PARA EL ESTADO DE COLIMA”.]*
-
-**Transitorio ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Colima”.
+DECRETO No. 346 | ARTÍCULO ÚNICO. Se reforma la fracción LXVIII; se adiciona la fracción LXIX al artículo 17 haciendo el corrimiento correspondiente, así como el inciso m) a la fracción V del artículo 27 de la Ley de Movilidad Sustentable del Estado de Colima. TRANSITORIO: ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Colima". | PERIÓDICO OFICIAL NÚM. 76, SUPL. NÚM. 3, 01 DE AGOSTO DE 2026.

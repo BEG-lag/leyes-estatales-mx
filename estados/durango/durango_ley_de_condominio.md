@@ -7,16 +7,16 @@ jurisdiction: Durango
 published: '2013-05-05'
 last_reform: '2022-11-20'
 articles: 91
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=96941&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-10'
+source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20CONDOMINIOS.docx
+publisher: H. Congreso del Estado de Durango
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley de Condominios del Estado de Durango
 
-#### Capítulo I · Disposiciones Generales
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 1.
 
@@ -30,7 +30,7 @@ Para los efectos de esta Ley, se entenderá por:
 
 I. Administrador condómino: el condómino de la unidad de propiedad privativa, que es designado administrador por la Asamblea;
 
-II. Administrador profesional: la persona física o jurídica con conocimientos en la administración de condominios que preste sus servicios profesionales, independientes, por acuerdo de la Asamblea. En sus funciones, este administrador ejercerá las facultades que corresponden al administrador condómino;
+II. Administrador profesional: la persona física o jurídica con conocimientos en la administración de condominios que preste sus servicios profesionales independientes, por acuerdo de la Asamblea. En sus funciones, este administrador ejercerá las facultades que corresponden al administrador condómino;
 
 III. Áreas y bienes de uso común: aquéllas áreas cuyo uso, aprovechamiento y mantenimiento es responsabilidad de los condóminos y residentes;
 
@@ -40,9 +40,9 @@ V. Comité de Vigilancia: el órgano de control y vigilancia integrado por cond�
 
 VI. Comités: los grupos integrados por condóminos o vecinos de unidades de propiedad privativa que se organizan para realizar actividades que atiendan algunos servicios complementarios ambientales, de protección civil y de promoción de la cultura condominal en beneficio de la comunidad;
 
-*REFORMADA, P.O. 20 DE NOVIEMBRE DE 2022*
-
 VII. Condominio: Modalidad de propiedad sobre un inmueble que otorga a su titular el derecho exclusivo de uso, goce y disfrute de su unidad privada y a la vez un derecho de copropiedad sobre los bienes de uso común, de acuerdo a las disposiciones de esta Ley, a la Escritura Constitutiva y al Reglamento, y que puede constituirse como persona moral, en cuyo caso además de la estructura, atribuciones y obligaciones de su Consejo de Administradores y administrador o administradores, deberá prever la representación de la persona moral ante autoridades fiscales, administrativas y tribunales.
+
+*FRACCIÓN REFORMADA POR DEC. 245 P.O. 93, DEL 20 DE NOVIEMBRE DE 2022.*
 
 VIII. Condómino: la persona física o jurídica, propietaria de una o más unidades de propiedad privativa;
 
@@ -54,7 +54,7 @@ XI. Cuota extraordinaria: la cantidad monetaria acordada por la Asamblea para su
 
 XII. Cuota ordinaria: la cantidad monetaria acordada por la Asamblea para sufragar los gastos de administración, mantenimiento, de reserva, operación y servicios no individualizados de uso común;
 
-XIII. Cultura Condominal: Todo aquello que contribuya a generar las acciones y actitudes que permitan, en sana convivencia, el cumplimiento del objetivo del régimen del propiedad en condominio. Entendiéndose como elementos necesarios: el respeto y la tolerancia; la responsabilidad y cumplimiento; la corresponsabilidad y participación; la solidaridad y la aceptación mutua;
+XIII. Cultura Condominal: Todo aquello que contribuya a generar las acciones y actitudes que permitan, en sana convivencia, el cumplimiento del objetivo del régimen de propiedad en condominio. Entendiéndose como elementos necesarios: el respeto y la tolerancia; la responsabilidad y cumplimiento; la corresponsabilidad y participación; la solidaridad y la aceptación mutua;
 
 XIV. Ley: Ley de Condominios del Estado de Durango;
 
@@ -62,23 +62,23 @@ XV. Indiviso: el derecho de los condóminos sobre los bienes comunes, proporcion
 
 XVI. Moroso: el condómino o vecino que no ha cumplido con su obligación de pagar dos cuotas ordinarias o una extraordinaria en el plazo establecido por la Asamblea, o que ha incumplido la resolución judicial firme pronunciada en su contra sobre el pago de daños en favor del condominio;
 
-XVII. Régimen de propiedad en condominio: aquel que se constituye sobre bienes inmuebles que en razón de sus características físicas, permite a sus titulares tanto de aprovechamiento exclusivo de áreas de construcciones privativas, como el aprovechamiento común en las áreas o construcción que no admiten división, confiriendo a cada condómino un derecho de propiedad exclusivo sobre la unidad privativa, así como un derecho de copropiedad con los demás condóminos, respecto de las áreas o instalaciones comunes;
+XVII.- Régimen de propiedad en condominio: aquel que se constituye sobre bienes inmuebles que en razón de sus características físicas, permite a sus titulares tanto de aprovechamiento exclusivo de áreas de construcciones privativas, como el aprovechamiento común en las áreas o construcción que no admiten división, confiriendo a cada condómino un derecho de propiedad exclusivo sobre la unidad privativa, así como un derecho de copropiedad con los demás condóminos, respecto de las áreas o instalaciones comunes;
 
 XVIII. Reglamento: Conjunto de acuerdos de observancia obligatoria por los condóminos y vecinos residentes, en los que se establecen las normas internas de convivencia de condominio. Es aprobado por la asamblea y se hará constar en testimonio notarial;
 
 XIX. Unidad de propiedad privativa: el edificio, departamento, piso, vivienda, casa, local, nave de un inmueble, lote de terreno o terreno delimitado y elementos anexos que le correspondan, tales como estacionamientos, cuarto de servicio, jaulas de tendido, lavaderos y cualquier otro elemento que no sean áreas y bienes de uso común sobre el cual el condómino tiene un derecho de propiedad y de uso exclusivos e individual, siempre que esté establecido en la escritura constitutiva; y
 
-XX. Vecino: la persona que tiene el uso, goce y disfrute de una unidad de propiedad privativa, a través de un contrato o convenio, y que no tiene la calidad, de condómino.
+XX. Vecino: la persona que tiene el uso, goce y disfrute de una unidad de propiedad privativa, a través de un contrato o convenio, y que no tiene la calidad de condómino.
 
-#### Capítulo II · Del régimen de propiedad en condominio
+#### CAPÍTULO II · DEL RÉGIMEN DE PROPIEDAD EN CONDOMINIO
 
 ###### Artículo 3.
 
 El régimen de propiedad en condominio de inmuebles puede originarse:
 
-a.- Cuando los diferentes departamentos, viviendas, casas o locales de que conste un edificio o que hubieran sido construidos sobre un inmueble pon partes de uso común pertenezcan a distintos propietarios;
+a.- Cuando los diferentes departamentos, viviendas, casas o locales de que conste un edificio o que hubieran sido construidos sobre un inmueble con partes de uso común pertenezcan a distintos propietarios;
 
-b.- Cuando los diferentes departamentos, viviendas, casas o locales, que se construyan dentro de un inmueble, pero contando éste con partes comunes indivisibles, cuya propiedad privada se reserve en los términos del artículo anterior se destinen a la enajenación a personas distintas;
+b.- Cuando los diferentes departamentos, viviendas, casas o locales, que se construyan dentro de un inmueble, pero contando éste con partes comunes e indivisibles, cuya propiedad privada se reserve en los términos del artículo anterior, se destinen a la enajenación a personas distintas;
 
 c.- Cuando el propietario o propietarios de un inmueble lo divida en diferentes departamentos, viviendas, casas o locales para enajenarlos a distintas personas, siempre que exista un lugar común de propiedad privada, que sea indivisible;
 
@@ -86,51 +86,51 @@ d.- Cuando, derivado de una sucesión de bienes o por acto jurídico diverso, re
 
 El condominio puede constituirse sobre las construcciones en proyecto, en proceso de construcción o ya terminadas. La constitución del régimen de propiedad en condominio es el acto jurídico formal que los propietarios de un inmueble, instrumentan ante el notario público, declarando su voluntad y lo inscriben en el Registro Público de la Propiedad, de establecer esa modalidad de propiedad para su mejor aprovechamiento, y en el que dos o más personas teniendo un derecho privado, utilizan y comparten áreas o espacios de uso y propiedad común asumiendo condiciones que le permitan satisfacer sus necesidades de acuerdo al uso del inmueble, en forma conveniente y adecuada, para todos y cada uno, sin desmerito de su propiedad exclusiva.
 
-Para constituir el régimen, de la propiedad en condominio, el propietario o propietarios deberán declarar su voluntad en escritura pública, en la cual se hará constar:
+Para constituir el régimen de la propiedad en condominio, el propietario o propietarios deberán declarar su voluntad en escritura pública, en la cual se hará constar:
 
-I. La situación, dimensiones y linderos del terreno que corresponda al condominio de que se trate, con especificación precisa de su separación del resto de áreas y si está ubicado dentro de un conjunto o unidad urbana habitacional.
+I.- La situación, dimensiones y linderos del terreno que corresponda al condominio de que se trate, con especificación precisa de su separación del resto de áreas y si está ubicado dentro de un conjunto o unidad urbana habitacional.
 
 Asimismo, cuando se trate de construcciones vastas, los límites de los edificios o de las áreas o secciones que de por sí deban constituir condominios independientes, en virtud de que la ubicación y número de copropiedad origine la separación de los condominios en grupos distintos;
 
-II. Se hará constar haber obtenido la declaratoria a que se refiere el artículo 7 de este ordenamiento y de que las autoridades competentes han expedido las licencias, autorizaciones o permisos de construcciones urbanas y de salubridad, que requieran este tipo de obras;
+II.- Se hará constar haber obtenido la declaratoria a que se refiere el artículo 7 de este ordenamiento y de que las autoridades competentes han expedido las licencias, autorizaciones o permisos de construcciones urbanas y de salubridad, que requieran este tipo de obras;
 
-III. Una descripción general de las construcciones y de la calidad de los materiales empleados o que vayan a utilizarse;
+III.- Una descripción general de las construcciones y de la calidad de los materiales empleados o que vayan a utilizarse;
 
-IV. La descripción de cada departamento, vivienda, casa o local, su número, situación, medidas, piezas de que conste, espacio para estacionamiento de vehículos, si lo hubiere, y demás datos necesarios para identificarlo;
+IV.- La descripción de cada departamento, vivienda, casa o local, su número, situación, medidas, piezas de que conste, espacio para estacionamiento de vehículos, si lo hubiere, y demás datos necesarios para identificarlo;
 
-V. El valor nominal que para los efectos de esta Ley, se asigne a cada departamento, vivienda, casa o local, y el porcentaje que le corresponda sobre el valor total, también nominal, de las partes en condominio;
+V.- El valor nominal que para los efectos de esta Ley, se asigne a cada departamento, vivienda, casa o local, y el porcentaje que le corresponda sobre el valor total, también nominal, de las partes en condominio;
 
-VI. El establecimiento de zonas, instalaciones o adecuaciones para el cumplimiento de las normas establecidas para facilitar a las personas con capacidades diferentes, el uso del inmueble;
+VI.- El establecimiento de zonas, instalaciones o adecuaciones para el cumplimiento de las normas establecidas para facilitar a las personas con capacidades diferentes, el uso del inmueble;
 
-VII. El destino general del condominio y el especial de cada departamento, vivienda, casa o local;
+VII.- El destino general del condominio y el especial de cada departamento, vivienda, casa o local;
 
-VIII. Los bienes de propiedad común, su destino, con la especificación y detalles necesarios, y, en su caso, su situación, medidas, partes de que se compongan, características y demás datos necesarios para su identificación;
+VIII.- Los bienes de propiedad común, su destino, con la especificación y detalles necesarios, y, en su caso, su situación, medidas, partes de que se compongan, características y demás datos necesarios para su identificación;
 
-IX. Características de la póliza de fianza que deben exhibir los obligados, para responder de la ejecución de la construcción y de los vicios de ésta. El monto de la fianza y el término de la misma serán determinados por las autoridades que expidan las licencias de construcción;
+IX.- Características de la póliza de fianza que deben exhibir los obligados, para responder de la ejecución de la construcción y de los vicios de ésta. El monto de la fianza y el término de la misma serán determinados por las autoridades que expidan las licencias de construcción;
 
-X. Los casos y condiciones en que pueda ser modificada la propia Escritura Constitutiva y su Reglamento; y
+X.- Los casos y condiciones en que pueda ser modificada la propia Escritura Constitutiva y su Reglamento; y
 
-XI. . La obligación o no de los condóminos de contratar Póliza de Seguro contra siniestros o fenómenos naturales, con compañía legalmente autorizada para ello;
+XI.- La obligación o no de los condóminos de contratar Póliza de Seguro contra siniestros o fenómenos naturales, con compañía legalmente autorizada para ello;
 
-XII. Tratándose de conjuntos condominales, la constancia de haber donado al ayuntamiento las superficies de terrenos que le señale la ley.
+XII.- Tratándose de conjuntos condominales, la constancia de haber donado al ayuntamiento las superficies de terrenos que le señale la ley.
 
-Al apéndice de la escritura se agregarán, debidamente certificados por el notario, el plano general y los planos correspondientes a cada uno de los departamentos, viviendas; casas o locales y a los elementos comunes; así como el Reglamento.
+Al apéndice de la escritura se agregarán, debidamente certificados por el notario, el plano general y los planos correspondientes a cada uno de los departamentos, viviendas, casas o locales y a los elementos comunes; así como el Reglamento.
 
 ###### Artículo 4.
 
 No podrá autorizarse la construcción del régimen de propiedad en condominio, en aquellas áreas o predios que no cuenten suficiente y adecuadamente con los servicios urbanos indispensables, como son:
 
-I. Agua potable;
+I.- Agua potable;
 
-II. Alcantarillado;
+II.- Alcantarillado;
 
-III. Energía eléctrica;
+III.- Energía eléctrica;
 
-IV. Alumbrado público;
+IV.- Alumbrado público;
 
-V. La infraestructura indispensable para el combate de incendios; y
+V.- La infraestructura indispensable para el combate de incendios; y
 
-VI. Las áreas comunes que permitan la circulación adecuada de peatones y vehículos.
+VI.- Las áreas comunes que permitan la circulación adecuada de peatones y vehículos.
 
 ###### Artículo 5.
 
@@ -158,9 +158,9 @@ c) Turístico, recreativo-deportivo. Son aquéllos que se destinarán además de
 
 d) Industrial. Son aquéllos en donde la unidad de propiedad privativa, se destina a actividades permitidas propias del ramo;
 
-e) Mixtos de usos compatibles. Son aquéllos en donde la utilidad de propiedad privativa, se destina a dos o más usos de los señalados en los incisos anteriores.
+e) Mixtos de usos compatibles. Son aquéllos en donde la unidad de propiedad privativa, se destina a dos o más usos de los señalados en los incisos anteriores.
 
-III. Por Su Administración:
+III.- Por Su Administración:
 
 a) Unidad Condominal.- La que se constituye con un solo condominio; y
 
@@ -200,7 +200,7 @@ Cualquier modificación a la escritura constitutiva del régimen y al reglamento
 
 En todo contrato de adquisición de los derechos de una unidad de propiedad privativa, el enajenante deberá entregar al adquirente una copia simple de la escritura constitutiva del régimen y del reglamento interno, en el que consten las obligaciones a cumplir y los derechos que le asisten.
 
-#### Capítulo III · Derechos, obligaciones y prohibiciones del condómino y del Vecino
+#### CAPÍTULO III · DERECHOS, OBLIGACIONES Y PROHIBICIONES DEL CONDÓMINO Y DEL VECINO
 
 ###### Artículo 15.
 
@@ -240,7 +240,7 @@ IV. Formar parte de la administración del condominio en calidad de administrado
 
 V. Solicitar al administrador que se le brinde información por escrito, respecto al estado que guardan los fondos de administración y mantenimiento, y el de reserva;
 
-VI. Acudir ante el Centro Estatal de Justicia Alternativa o bien al Juzgado administrativo municipal o al Juzgado civil competente, para solicitar su intervención por violaciones a esta Ley, a la escritura constitutiva del régimen, al reglamento Interno, a los acuerdos de la Asamblea, de los condóminos, vecinos o autoridades al interior del condominio;
+VI. Acudir ante el Centro Estatal de Justicia Alternativa o bien al Juzgado administrativo municipal o al Juzgado civil competente, para solicitar su intervención por violaciones a esta Ley, a la escritura constitutiva del régimen, al reglamento interno, a los acuerdos de la Asamblea, de los condóminos, vecinos o autoridades al interior del condominio;
 
 VII. Denunciar ante las autoridades, hechos posiblemente constitutivos de algún delito, o violaciones a esta Ley en agravio del condominio;
 
@@ -316,17 +316,15 @@ IX. Poseer animales que por su número, tamaño o naturaleza afecten las condici
 
 X. Ocupar un cajón de estacionamiento distinto al asignado.
 
-El infractor de estas disposiciones será responsable del pago de los gastos que se efectúen para reparar las instalaciones o restablecer los servicios de que se trate y estará, obligado a dejar las cosas en el estado en que se encontraban; asimismo responderá de los daños y perjuicios que resulten, sin perjuicio de las responsabilidades del orden civil o penal en que puedan incurrir y de las sanciones administrativas que correspondan de acuerdo a esta Ley.
+El infractor de estas disposiciones será responsable del pago de los gastos que se efectúen para reparar las instalaciones o restablecer los servicios de que se trate y estará obligado a dejar las cosas en el estado en que se encontraban; asimismo responderá de los daños y perjuicios que resulten, sin perjuicio de las responsabilidades del orden civil o penal en que puedan incurrir y de las sanciones administrativas que correspondan de acuerdo a esta Ley.
 
 ###### Artículo 25.
 
-Los titulares de una unidad de propiedad privativa ubicada, en la planta baja o en el último piso, no tendrán más derecho que los restantes condóminos, por tanto no podrán hacer excavaciones u otras obras en el subsuelo ni elevar nuevos pisos o realizar construcciones en la azotea. Salvo que lo establezca la escritura constitutiva del régimen o el reglamento interno, ningún condómino podrá ocupar los vestíbulos, jardines, patios y otros lugares especiales de la planta baja, ni los sótanos, ni el subsuelo, ni tampoco ocupar la azotea o techo.
+Los titulares de una unidad de propiedad privativa ubicada en la planta baja o en el último piso, no tendrán más derecho que los restantes condóminos, por tanto no podrán hacer excavaciones u otras obras en el subsuelo ni elevar nuevos pisos o realizar construcciones en la azotea. Salvo que lo establezca la escritura constitutiva del régimen o el reglamento interno, ningún condómino podrá ocupar los vestíbulos, jardines, patios y otros lugares especiales de la planta baja, ni los sótanos, ni el subsuelo, ni tampoco ocupar la azotea o techo.
 
 Los condóminos deberán permitir la realización de las obras o reparaciones generales en el condominio, aún dentro de su propiedad.
 
-#### Capítulo IV · De la Administración
-
-##### Sección primera · De la Asamblea
+#### CAPÍTULO IV · DE LA ADMINISTRACIÓN SECCIÓN PRIMERA DE LA ASAMBLEA
 
 ###### Artículo 26.
 
@@ -342,23 +340,23 @@ Las asambleas se regirán por las siguientes disposiciones:
 
 I. Serán celebradas en las instalaciones del condominio. Cuando esto no sea posible, en un lugar apropiado para ese efecto perteneciente al mismo municipio en donde esté ubicado el condominio, seleccionado por el administrador con opinión del Comité de Vigilancia;
 
-*ADICIONADO, P.O. 7 DE ABRIL DE 2022*
-
 Podrán realizarse a distancia, mediante el uso de herramientas tecnológicas, ante una emergencia declarada por la autoridad respectiva que impida o haga inconveniente la presencia de los condóminos en el recinto destinado para tal efecto, atendiendo a las formalidades que establece la presente ley y los reglamentos correspondientes.
+
+*ADICIONADA POR DEC. 117 P.O 28 DE FECHA 7 DE ABRIL DE 2022.*
 
 II. Sesionarán válidamente con la asistencia de por lo menos el setenta y cinco por ciento del total de los condóminos, en primera convocatoria; con más del cincuenta por ciento de éstos, en segunda convocatoria; o con los que asistan, en tercera convocatoria, salvo los casos especiales señalados en esta Ley;
 
 III. En los casos en los que sólo un condómino represente más del cincuenta por ciento del valor total del inmueble y tenga el carácter de constructor, desarrollador de vivienda o representante del inversionista y los condóminos restantes no asistan a la Asamblea, previo anuncio de la convocatoria de acuerdo a esta Ley, la Asamblea no podrá celebrarse en los términos de la fracción anterior, a menos que asistan al menos cinco condóminos adicionales;
 
-IV. Serán presididas por quien designe la Asamblea. El administrador desempeñará el cargo de secretario de actas y a falta de éste, por quien le corresponda por disposición del reglamento interno. A falta de disposición expresa por quien designe la Asamblea, ésta designará además escrutadores;
+IV. Serán presididas por quien designe la Asamblea. El administrador desempeñará el cargo de secretario de actas y a falta de éste, por quien le corresponda por disposición del reglamento interno. A falta de disposición expresa, por quien designe la Asamblea, ésta designará además escrutadores;
 
-V. Los condóminos podrán ser representados en la Asamblea por apoderados con carta poder otorgada ante dos testigos, pero en ningún caso una sola persona podré representar a más de dos condóminos. El administrador no podrá representar a ningún condómino en la Asamblea;
+V. Los condóminos podrán ser representados en la Asamblea por apoderados con carta poder otorgada ante dos testigos, pero en ningún caso una sola persona podrá representar a más de dos condóminos. El administrador no podrá representar a ningún condómino en la Asamblea;
 
 VI. El vecino sólo asistirá como representante del condómino, cuando así se hubiere estipulado expresamente en el contrato traslativo del uso y disfrute de la unidad de propiedad privativa;
 
 VII. Los condóminos o sus representantes deberán firmar en la lista de asistencia que se anexa en el libro de actas de la Asamblea autorizado, para ser considerados como parte del quórum de la misma;
 
-VIII. Las votaciones serán personales y directas. Para tal electo, cada condómino contará con un número de votos igual al porcentaje de indiviso que su unidad de propiedad privativa represente en el total del valor del condominio establecido en la escritura constitutiva del régimen, salvo lo dispuesto en esta Ley;
+VIII. Las votaciones serán personales y directas. Para tal efecto, cada condómino contará con un número de votos igual al porcentaje de indiviso que su unidad de propiedad privativa represente en el total del valor del condominio establecido en la escritura constitutiva del régimen, salvo lo dispuesto en esta Ley;
 
 IX. Las resoluciones de la Asamblea se aprobarán por mayoría simple, excepto en los casos en que esta Ley, la escritura constitutiva del régimen o el reglamento interno establezcan una mayoría especial;
 
@@ -408,7 +406,7 @@ XII. Instruir al Comité de Vigilancia o a quien se designe para proceder ante l
 
 XIII. Adoptar las medidas conducentes sobre los asuntos de interés común que no se encuentren comprendidos dentro de las funciones conferidas al administrador;
 
-XIV. Resolver los conflictos que plateen los Condóminos, vecinos, administradores o integrantes del Comité de Vigilancia con motivo del ejercicio de los derechos o el incumplimiento de sus obligaciones derivados de esta Ley y la solución no requiera de intervención judicial;
+XIV. Resolver los conflictos que plateen los condóminos, vecinos, administradores o integrantes del Comité de Vigilancia con motivo del ejercicio de los derechos o el incumplimiento de sus obligaciones derivados de esta Ley y la solución no requiera de intervención judicial;
 
 XV. Resolver sobre los acuerdos individuales que se den entre condóminos en relación a sus respectivas unidades de propiedad privativa;
 
@@ -442,7 +440,7 @@ II. El Comité de Vigilancia;
 
 III. Cuando menos el veinte por ciento del total de los condóminos cuyo indiviso represente este porcentaje, salvo lo dispuesto de esta Ley; y,
 
-IV. Cualquier condómino cuando haya pasado un año sin realizarse una asamblea;
+IV.- Cualquier condómino cuando haya pasado un año sin realizarse una asamblea.
 
 Los condóminos que de acuerdo con el informe del administrador estén en condición de morosos, no tendrán derecho para convocar.
 
@@ -456,9 +454,9 @@ a) Quién convoca;
 
 b) Tipo de Asamblea de que se trate;
 
-*REFORMADO, P.O. 7 DE ABRIL DE 2022*
-
 c) Hora, fecha y lugar de celebración o indicar que se realizara bajo la modalidad a distancia estableciendo la plataforma y link respectivo;
+
+*REFORMADA POR DEC. 117 P.O. 28 DE FECHA 7 DE ABRIL DE 2022.*
 
 d) El orden del día;
 
@@ -482,9 +480,9 @@ V. Las determinaciones adoptadas por las asambleas en los términos de esta Ley,
 
 VI. Si el administrador no hace la convocatoria para una Asamblea, cuando por disposición de esta Ley, de la escritura constitutiva del régimen o del reglamento interno, deba hacerla, cualquiera de los condóminos podrá requerirlo para ello, y si en el término de ocho días naturales contados a partir de la fecha del requerimiento, el administrador no convoca a la Asamblea este hecho motivará su remoción;
 
-*REFORMADA, P.O. 23 DE OCTUBRE DE 2022*
+VII. Cuando por la importancia del o los asuntos a tratar en la Asamblea se considere así necesario, el administrador, el Comité de Vigilancia o los condóminos, podrán solicitar la presencia de un mediador, orientador, conciliador o especialista del Centro Estatal de Justicia Alternativa o en su caso, de un fedatario público; y
 
-VII. Cuando por la importancia del o los asuntos a tratar en la Asamblea se considere así necesario, el administrador, el Comité de Vigilancia o los condóminos, podrán solicitar la presencia de un mediador, orientador, conciliador o especialista del Centro Estatal de Justicia Alternativa, o en su caso, de un fedatario público; y
+*FRACCIÓN REFORMADA POR DEC 227, P.O. 85 DE 23 DE OCTUBRE DE 2022.*
 
 VIII. Las convocatorias para Asamblea en la que se pretenda modificar la escritura constitutiva del régimen o el reglamento interno, además de todos los requisitos generales que deban satisfacer conforme a este artículo, deberán incluir las modificaciones que se propongan.
 
@@ -494,7 +492,7 @@ Con excepción de las asambleas convocadas para modificar la escritura constitut
 
 En caso de que el carácter de moroso tenga su origen en el incumplimiento de una resolución judicial firme pronunciada en su contra sobre el pago de daños en favor del condominio, estos morosos no serán considerados para el quórum de instalación de la Asamblea, estando impedidos para ser electos como administrador condómino, o como miembros del Comité de Vigilancia.
 
-##### Sección segunda · Del Administrador
+##### SECCIÓN SEGUNDA · DEL ADMINISTRADOR
 
 ###### Artículo 33.
 
@@ -518,7 +516,7 @@ No podrá ser administrador condómino quien haya sido removido de ese cargo.
 
 ###### Artículo 35.
 
-En el caso de construcción nueva en régimen de propiedad en condominio; el primer administrador será designado por quien otorgue la escritura constitutiva del régimen. Éste durará en su encargo hasta seis meses, plazo dentro del cual convocará a Asamblea Extraordinaria en la que será designado nuevo administrador o se ratificará su designación.
+En el caso de construcción nueva en régimen de propiedad en condominio, el primer administrador será designado por quien otorgue la escritura constitutiva del régimen. Éste durará en su encargo hasta seis meses, plazo dentro del cual convocará a Asamblea Extraordinaria en la que será designado nuevo administrador o se ratificará su designación.
 
 Lo anterior sin perjuicio del derecho de los condóminos a convocar a Asamblea para remover y designar otro administrador en términos de esta Ley.
 
@@ -532,7 +530,7 @@ En caso de que el administrador profesional no cumpla con lo dispuesto en el pá
 
 Excepcionalmente, cuando por causas de fuerza mayor o caso fortuito evidente, no se hubiera convocado, o habiéndose convocado, esta Asamblea no se constituyera o no se designara nuevo administrador, aquél podrá convocar treinta días naturales después de haber concluido su contrato.
 
-Si las convocatorias previstas en los párrafos anteriores, no tuvieran como resultado la designación del administrador, el periodo señalado se propagará por quince días naturales más. Después de esta prórroga el Comité de Vigilancia asumirá las funciones de administrador y convocará a Asamblea para la designación del nuevo administrador.
+Si las convocatorias previstas en los párrafos anteriores, no tuvieran como resultado la designación del administrador, el periodo señalado se prorrogará por quince días naturales más. Después de esta prórroga el Comité de Vigilancia asumirá las funciones de administrador y convocará a Asamblea para la designación del nuevo administrador.
 
 ###### Artículo 37.
 
@@ -620,13 +618,13 @@ XXI. Cumplir con las disposiciones dictadas por la Ley de Protección Civil del 
 
 XXII. Iniciar los procedimientos correspondientes contra los condóminos, vecinos, habitantes del condominio en general, o contra quienes otorgan la escritura constitutiva del régimen, que incumplan con sus obligaciones e incurran en violaciones a esta Ley, a la escritura constitutiva del régimen y al reglamento interno, en coordinación con el Comité de Vigilancia;
 
-XXIII. Impulsar y promover por lo menos una vez al año en coordinación con las autoridades una jornada de difusión de los principios rectores que componen la cultura condominal;
+XXIII. Impulsar y promover por lo menos una vez al año en coordinación con las autoridades, una jornada de difusión de los principios rectores que componen la cultura condominal;
 
 XXIV. Difundir y fomentar entre los condóminos, vecinos y habitantes del condominio, el conocimiento de esta Ley, la escritura constitutiva del régimen y el reglamento interno;
 
 XXV. Emitir bajo su responsabilidad y de acuerdo a la contabilidad del condominio, las constancias de no adeudo, por concepto de cuotas ordinarias y extraordinarias, y demás cuotas que la Asamblea haya determinado, para cada unidad de propiedad privativa, cuando sea solicitada por el condómino, el vecino, así como por las autoridades jurisdiccionales. Dicha constancia será emitida por el administrador en un término que no exceda de cinco días hábiles, a partir del día siguiente al en que el administrador haya recibido la solicitud;
 
-XXVI. Dirimir controversias derivadas de actos de molestia entre los condóminos vecinos o habitantes y, en general, para mantener la paz y tranquilidad entre los mismos;
+XXVI. Dirimir controversias derivadas de actos de molestia entre los condóminos, vecinos o habitantes y, en general, para mantener la paz y tranquilidad entre los mismos;
 
 XXVII. Solicitar la presencia de un mediador y conciliador del Centro Estatal de Justicia Alternativa, para que asista a la Asamblea en cuyo orden del día se pretendan resolver conflictos entre condóminos, vecinos, administradores o integrantes del Comité de Vigilancia;
 
@@ -636,7 +634,7 @@ XXIX. Difundir el aviso de venta que pretenda realizar algún condómino sobre s
 
 XXX. Realizar las demás funciones y cumplir con las obligaciones que establezcan a su cargo esta Ley, la escritura constitutiva del régimen y el reglamento interno;
 
-XXXI. Presentar denuncias y querellas, de representación en materia laboral, así como las especiales para desistirse, transigir, absolver y articular posiciones y recusar.
+XXXI.- Presentar denuncias y querellas, de representación en materia laboral, así como las especiales para desistirse, transigir, absolver y articular posiciones y recusar.
 
 ###### Artículo 41.
 
@@ -658,7 +656,7 @@ III. Un tesorero, que será responsable del manejo contable interno de la admini
 
 Los integrantes del Consejo de Administradores deberán acreditar a la Asamblea el cumplimiento de sus obligaciones de condóminos desde el inicio y durante la totalidad de su gestión.
 
-##### Sección tercera · Del Comité de Vigilancia
+##### SECCIÓN TERCERA · DEL COMITÉ DE VIGILANCIA
 
 ###### Artículo 44.
 
@@ -666,7 +664,7 @@ Los condominios deberán contar con un Comité de Vigilancia integrado por dos o
 
 ###### Artículo 45.
 
-La designación de los miembros del Comité de Vigilancia será por un año o bien, hasta en tanto no sean removidos de su cargo por la Asamblea, desempeñándose en forma honorífica. Sus integrantes podrán ser ratificados por un periodo consecutivo.
+La designación de los miembros del Comité de Vigilancia será por un año o bien, hasta en tanto no sean removidos de su cargo por la Asamblea, desempeñándose en forma honorífica. Sus integrantes podrán ser ratificados por un período consecutivo.
 
 ###### Artículo 46.
 
@@ -694,9 +692,9 @@ X. Convocar a Asamblea cuando a requerimiento por escrito, el administrador no l
 
 XI. Solicitar la presencia de un notario público en los casos previstos en esta Ley, o en los que considere necesario;
 
-*REFORMADO, P.O. 7 DE ABRIL DE 2022*
-
 XII. Solicitar, cuando sea convocante de la Asamblea, la presencia de un mediador y conciliador del Centro Estatal de Justicia Alternativa, para que asista a la Asamblea de manera presencial, o bajo la modalidad de distancia cuando la convocatoria así lo indique, en cuyo orden del día se pretenda resolver conflictos entre condóminos o vecinos, o entre éstos y el administrador o el Comité de Vigilancia;
+
+*FRACCION REFORMADA POR DEC. 117 P.O. 28 DE FECHA 7 DE ABRIL DE 2022.*
 
 XIII. Ostentar la representación legal del condominio por acuerdo previo de la Asamblea Extraordinaria, cuando se requiera formular demanda en contra del administrador;
 
@@ -706,7 +704,7 @@ XV. Acreditar a la Asamblea el cumplimiento de sus obligaciones de condóminos d
 
 XVI. Hacer efectiva la fianza otorgada por el administrador profesional, por acuerdo de la Asamblea Extraordinaria, cuando por el deficiente o negligente desempeño en el cargo de aquél, produzca daños o perjuicios al condominio, sin perjuicio de las demás acciones civiles o penales que procedan; y
 
-XVII. las demás que se deriven de esta Ley, y de la aplicación de otras que impongan deberes a su cargo, así como de la escritura constitutiva del régimen y del reglamento interno.
+XVII. Las demás que se deriven de esta Ley, y de la aplicación de otras que impongan deberes a su cargo, así como de la escritura constitutiva del régimen y del reglamento interno.
 
 ###### Artículo 47.
 
@@ -722,7 +720,7 @@ La integración del Comité de Vigilancia del condominio subdividido o conjunto 
 
 El Comité de Vigilancia del condominio subdividido o conjunto condominal, contará con las mismas funciones referidas al ámbito de la administración de las áreas y bienes de uso común del Comité de Vigilancia del condominio.
 
-#### Capítulo V · Del Reglamento
+#### CAPÍTULO V · DEL REGLAMENTO
 
 ###### Artículo 50.
 
@@ -782,7 +780,7 @@ Cualquier adquirente u ocupante de una unidad de propiedad privativa, está obli
 
 En los contratos de arrendamiento y en los documentos en los que conste cualquiera otro acto traslativo de uso sobre una parte de propiedad privativa, deberá anexarse un ejemplar del reglamento interno, firmado por las partes.
 
-#### Capítulo VI · De las cuotas para gastos y obligaciones comunes de los condóminos
+#### CAPÍTULO VI · DE LAS CUOTAS PARA GASTOS Y OBLIGACIONES COMUNES DE LOS CONDÓMINOS
 
 ###### Artículo 53.
 
@@ -808,7 +806,7 @@ Cuando se trate de cosas o servicios que beneficien a los condóminos en proporc
 
 ###### Artículo 55.
 
-Cuando una construcción conste de diferentes partes o comprenda obras o instalaciones, cualesquiera que sean, destinadas a servir únicamente a una parte del conjunto, podrá establecerse en la escritura constitutiva del régimen o en el reglamento interno, que los gastos especiales relativos serán a cargo del grupo de condóminos beneficiados. También en el caso de las escaleras, ascensores, montacargas y otros elementos, aparatos o instalaciones cuya utilización seré variable por los condóminos, podrán establecerse normas especiales para el reparto de los gastos.
+Cuando una construcción conste de diferentes partes o comprenda obras o instalaciones, cualesquiera que sean, destinadas a servir únicamente a una parte del conjunto, podrá establecerse en la escritura constitutiva del régimen o en el reglamento interno, que los gastos especiales relativos serán a cargo del grupo de condóminos beneficiados. También en el caso de las escaleras, ascensores, montacargas y otros elementos, aparatos o instalaciones cuya utilización será variable por los condóminos, podrán establecerse normas especiales para el reparto de los gastos.
 
 ###### Artículo 56.
 
@@ -852,15 +850,15 @@ Los gravámenes del condominio son divisibles entre las diferentes unidades de p
 
 Cada uno de los condóminos responderá sólo por el gravamen que corresponda a su unidad de propiedad privativa y proporcionalmente respecto de la propiedad común.
 
-#### Capítulo VII · De la Destrucción, Ruina y Reconstrucción del Condominio
+#### CAPÍTULO VII · DE LA DESTRUCCIÓN, RUINA Y RECONSTRUCCIÓN DEL CONDOMINIO
 
 ###### Artículo 64.
 
 Si el inmueble sujeto al Régimen de Propiedad en Condominio estuviera en estado ruinoso o se destruyera en su totalidad o en una proporción que represente más del treinta y cinco por ciento de su valor, sin considerar el valor del terreno y según peritaje practicado por las autoridades competentes o por una Institución Financiera autorizada, se podrá acordar en Asamblea Extraordinaria con la asistencia mínima de la mayoría simple del total de condóminos y por un mínimo de votos que representen el cincuenta y uno por ciento del valor total del condominio y la mayoría simple del número total de condóminos:
 
-a). - La reconstrucción de las partes comunes o su venta, de conformidad con lo establecido en este capítulo, las disposiciones legales sobre desarrollo urbano y otras que fueren aplicables; y
+a).- La reconstrucción de las partes comunes o su venta, de conformidad con lo establecido en este capítulo, las disposiciones legales sobre desarrollo urbano y otras que fueren aplicables; y
 
-b). - La extinción total del régimen.
+b).- La extinción total del régimen.
 
 ###### Artículo 65.
 
@@ -872,7 +870,7 @@ Los condóminos minoritarios que decidan no llevar a cabo la reconstrucción deb
 
 Si se optare por la extinción total del régimen de conformidad con las disposiciones de este capítulo, se deberá decidir sobre la división de los bienes comunes o su venta, de conformidad con el Reglamento y demás leyes aplicables
 
-#### Capítulo VIII · De las Autoridades
+#### CAPÍTULO VIII · DE LAS AUTORIDADES
 
 ###### Artículo 67.
 
@@ -884,23 +882,23 @@ De igual manera, los ayuntamientos deberán corroborar que las autorizaciones re
 
 Previa a la autorización de la construcción, los Ayuntamientos tendrán la obligación de revisar, que la misma contenga las disposiciones siguientes:
 
-I. Descripción, uso y destino del condominio;
+I.- Descripción, uso y destino del condominio;
 
-II. Prohibición sobre el almacenamiento de substancias tóxicas, explosivas o consideradas de alto riesgo;
+II.- Prohibición sobre el almacenamiento de substancias tóxicas, explosivas o consideradas de alto riesgo;
 
-III. Medidas provisionales en caso de ausencia temporal del Administrador o Consejo de Vigilancia;
+III.- Medidas provisionales en caso de ausencia temporal del Administrador o Consejo de Vigilancia;
 
-IV. Formas de extinción del condominio;
+IV.- Formas de extinción del condominio;
 
-V. Especificaciones sobre el suministro de servicios públicos municipales; y,
+V.- Especificaciones sobre el suministro de servicios públicos municipales; y,
 
-VI. Las causas y condiciones bajo las cuales procederá la remoción del Administrador o Comité de Administración del condominio cuando estos incumplan dolosamente con sus obligaciones frente a dicha autoridad.
+VI.- Las causas y condiciones bajo las cuales procederá la remoción del Administrador o Comité de Administración del condominio cuando estos incumplan dolosamente con sus obligaciones frente a dicha autoridad.
 
 ###### Artículo 69.
 
 Es obligación de las autoridades municipales proporcionar a los condominios los servicios públicos de su competencia, a que se refiere el artículo 115 de la Constitución Política de los Estados Unidos Mexicanos, en igualdad de circunstancias que a otros desarrollos habitacionales, comerciales o de servicios no sujetos al régimen condominal. En todo caso, deberá observarse escrupulosamente el régimen legal y reglamentario aplicable en materia de desarrollo urbano y lo conducente en materia de municipalización.
 
-#### Capítulo IX · De los Condominios de interés social o popular
+#### CAPÍTULO IX · DE LOS CONDOMINIOS DE INTERÉS SOCIAL O POPULAR
 
 ###### Artículo 70.
 
@@ -910,23 +908,23 @@ Se declara de orden público e interés social la constitución del régimen de 
 
 El régimen de propiedad en condominio de interés social y popular podrá constituirse en:
 
-I. Los que sean enajenados por el Gobierno Federal, Estatal o Municipal para tal fin;
+I.- Los que sean enajenados por el Gobierno Federal, Estatal o Municipal para tal fin;
 
-II. Los que en cuya adquisición participen con financiamientos o subsidios de quienes se describen en la fracción anterior; y
+II.- Los que en cuya adquisición participen con financiamientos o subsidios de quienes se describen en la fracción anterior; y
 
-III. Los que sean adquiridos por sus ocupantes en cuya adquisición o enajenación también intervengan las entidades descritas;
+III.- Los que sean adquiridos por sus ocupantes en cuya adquisición o enajenación también intervengan las entidades descritas;
 
 ###### Artículo 72.
 
 Estos condominios podrán por medio de su Administrador y sin menoscabo de su propiedad:
 
-I. Solicitar al organismo estatal a cuyo cargo corresponda en (sic) fomento a la vivienda o al ordenamiento territorial, la emisión de la constancia oficial que lo acredite dentro de la clasificación de vivienda de interés social y popular para el pago de cualquier servicio o impuesto cuya cuota esté sujeta a una clasificación económica. La autoridad estará obligada a responder sobre la procedencia o no de la solicitud en un plazo máximo de 30 días; de no ser contestada en dicho plazo será considerada con resultado en sentido afirmativo;
+I. Solicitar al organismo estatal a cuyo cargo corresponda en fomento a la vivienda o al ordenamiento territorial, la emisión de la constancia oficial que lo acredite dentro de la clasificación de vivienda de interés social y popular para el pago de cualquier servicio o impuesto cuya cuota esté sujeta a una clasificación económica. La autoridad estará obligada a responder sobre la procedencia o no de la solicitud en un plazo máximo de 30 días; de no ser contestada en dicho plazo será considerada con resultado en sentido afirmativo;
 
 II. Solicitar su incorporación y aprovechamiento de los presupuestos y subsidios previstos en los programas que la Administración Pública de los Municipios, para apoyar la construcción de infraestructura urbana en las colonias, con el fin de obtener recursos para el mejoramiento y reparaciones mayores de las áreas comunes del condominio, exceptuando los de gastos corriente;
 
 III. Establecer convenios con la Administración Pública de los Municipios de conformidad con los criterios generales que al efecto expida ésta, para recibir en las áreas comunes servicios públicos básicos como: recolección de basura, seguridad pública, protección civil, balizamiento, renovación del mobiliario urbano, bacheo, cambio e instalación de luminarias.
 
-Para ser sujetos de los beneficios determinados en las fracciones anteriores, se deberé acreditar estar constituido en régimen de propiedad en condominio y contar con la organización interna establecida en esta Ley y su Reglamento, presentando para ello copia de la Escritura Constitutiva, Reglamento y el libro de Actas de Asamblea.
+Para ser sujetos de los beneficios determinados en las fracciones anteriores, se deberá acreditar estar constituido en régimen de propiedad en condominio y contar con la organización interna establecida en esta Ley y su Reglamento, presentando para ello copia de la Escritura Constitutiva, Reglamento y el libro de Actas de Asamblea.
 
 En caso de falta de Administrador y con la aprobación de la Asamblea el Comité de Vigilancia podrá firmar las solicitudes y convenios anteriores acreditando únicamente la existencia del régimen condominal.
 
@@ -944,9 +942,9 @@ En todo condominio que sea financiado o construido por subsidios de organismos f
 
 ###### Artículo 76.
 
-Una sola persona no podrá adquirir para sí o por medio de otra, más de una unidad de propiedad exclusiva en los condominios o conjuntos condominales de interés social o popular.
+Una sola persona no podrá adquirir para si o por medio de otra, más de una unidad de propiedad exclusiva en los condominios o conjuntos condominales de interés social o popular.
 
-#### Capítulo X · De la Cultura Condominal
+#### CAPITULO X · DE LA CULTURA CONDOMINAL
 
 ###### Artículo 77.
 
@@ -954,7 +952,7 @@ Se entiende por cultura condominal todo aquello que contribuya a generar las acc
 
 ###### Artículo 78.
 
-Las autoridades municipales del lugar en que se ubique el Condominio proporcionarán a los habitantes y Administradores de inmuebles bajo el régimen de propiedad en condominio, orientación y capacitación a través de diversos cursos y talleres en materia condominal, en coordinación con los organismos de vivienda y otras dependencias e instituciones públicas y privadas.
+Las autoridades municipales del lugar en que se ubique el condominio proporcionarán a los habitantes y Administradores de inmuebles bajo el régimen de propiedad en condominio, orientación y capacitación a través de diversos cursos y talleres en materia condominal, en coordinación con los organismos de vivienda y otras dependencias e instituciones públicas y privadas.
 
 ###### Artículo 79.
 
@@ -976,7 +974,7 @@ Toda persona que sea administrador, integrante del Comité de Vigilancia o del C
 
 Los condóminos o vecinos podrán organizarse en comités para atender, con la colaboración de las autoridades, temas socioculturales y asuntos relacionados con el medio ambiente, seguridad y protección civil, deporte, obras e infraestructura y servicios públicos, entre otros. El reglamento interno establecerá su integración y funciones.
 
-#### Capítulo XI · De la Vigilancia y sanciones
+#### CAPÍTULO XI · DE LA VIGILANCIA Y SANCIONES
 
 ###### Artículo 84.
 
@@ -1002,25 +1000,17 @@ VI. Sancionar a quien incumpla esta Ley, el reglamento interno y el reglamento m
 
 La unidad administrativa municipal podrá sancionar a los condóminos, vecinos, administradores o integrantes del Comité de Vigilancia que incumplan con las obligaciones previstas en esta Ley, la escritura constitutiva del régimen, el reglamento interno o el reglamento municipal correspondiente, con multa:
 
-*REFORMADA, P.O. 19 DE MARZO DE 2017*
-
 I. De una a diez veces la Unidad de Medida y Actualización, así como a cubrir el costo que se genere por la reparación o restablecimiento de los bienes, servicios o áreas de uso común, cuando se hubieren dañado por un mal uso o negligencia;
-
-*REFORMADA, P.O. 19 DE MARZO DE 2017*
 
 II. De quince a treinta veces la Unidad de Medida y Actualización, cuando incumplan con las prohibiciones señaladas en las fracciones II y III del artículo 24;
 
-*REFORMADA, P.O. 19 DE MARZO DE 2017*
-
-III. De veinte a treinta veces la Unidad de Medida y Actualización, por la inobservancia de los establecido (sic) en las fracciones V, VIII, IX y X del artículo 24 de esta Ley;
-
-*REFORMADA, P.O. 19 DE MARZO DE 2017*
+III. De veinte a treinta veces la Unidad de Medida y Actualización, por la inobservancia de los establecido en las fracciones V, VIII, IX y X del artículo 24 de esta Ley;
 
 IV. De veinte a cuarenta veces la Unidad de Medida y Actualización, cuando contravengan lo dispuesto en la fracción IV del artículo 24 y en el segundo párrafo del artículo 25 de esta Ley; y
 
-*REFORMADA, P.O. 19 DE MARZO DE 2017*
-
 V. De cincuenta a trescientas veces la Unidad de Medida y Actualización, cuando se transgreda lo estipulado en las fracciones I, VI y VII del artículo 24 de esta Ley.
+
+*REFORMADO POR DEC. 100 P.O. 23 DE 19 DE MARZO DE 2017.*
 
 ###### Artículo 87.
 
@@ -1042,198 +1032,136 @@ En los casos en que el ejercicio de los derechos o el cumplimiento de las obliga
 
 ###### Artículo 91.
 
-Los servidores públicos que dejaren de cumplir las obligaciones que les impone esta ley, serán sancionados conforme determine el sistema de responsabilidades a ellos aplicable; sin embargo, si la conducta dolosa entraña daños al sistema condominal previsto en esta ley, serán legalmente responsables, en vía de subsidiarios, de los daños y perjuicios que se determinen una vez, calificada su acción u omisión.
+Los servidores públicos que dejaren de cumplir las obligaciones que les impone esta ley, serán sancionados conforme determine el sistema de responsabilidades a ellos aplicable; sin embargo, si la conducta dolosa entraña daños al sistema condominal previsto en esta ley, serán legalmente responsables, en vía de subsidarios, de los daños y perjuicios que se determinen una vez, calificada su acción u omisión.
 
 ## TRANSITORIOS
 
-**Artículo Primero.**
+ARTÍCULO PRIMERO. La presente Ley entrará en vigor a los noventa días siguientes a su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
-La presente Ley entrará en vigor a los noventa días siguientes a su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
-
-**Artículo Segundo.**
-
-Los regímenes de propiedad en condominio existentes en el Estado a la fecha de la entrada en vigor de la presente Ley, contarán con un año para constituirse en Asamblea para elegir administradores, para aprobar en su caso su reglamento interno y para modificar la escritura constitutiva del régimen que conforme a esta Ley están obligados, siempre y cuando no se afecten derechos adquiridos.
+ARTÍCULO SEGUNDO. Los regímenes de propiedad en condominio existentes en el Estado a la fecha de la entrada en vigor de la presente Ley, contarán con un año para constituirse en Asamblea para elegir administradores, para aprobar en su caso su reglamento interno y para modificar la escritura constitutiva del régimen que conforme a esta Ley están obligados, siempre y cuando no se afecten derechos adquiridos.
 
 Los condominios existentes a la fecha de entrada en vigor de la presente Ley, y que no cumplan con los requisitos establecidos en la misma, tendrán un término de un año para que se regularicen.
 
-**Artículo Tercero.**
+ARTÍCULO TERCERO. Se derogan los artículos 263 al 283 de la Ley General de Desarrollo Urbano para el Estado de Durango, para quedar como sigue:
 
-Se derogan los artículos 263 al 283 de la Ley General de Desarrollo Urbano para el Estado de Durango, para quedar como sigue:
+Artículo 263. Derogado.
 
-**Artículo 263.**
+Artículo 264. Derogado.
 
-Derogado.
+Artículo 265. Derogado.
 
-**Artículo 264.**
+Artículo 266. Derogado.
 
-Derogado.
+Artículo 267. Derogado.
 
-**Artículo 265.**
+Artículo 268. Derogado.
 
-Derogado.
+Artículo 269. Derogado.
 
-**Artículo 266.**
+Artículo 270. Derogado.
 
-Derogado.
+Artículo 271. Derogado.
 
-**Artículo 267.**
+Artículo 272.- Derogado.
 
-Derogado.
+Artículo 273. Derogado.
 
-**Artículo 268.**
+Artículo 274. Derogado.
 
-Derogado.
+Artículo 275. Derogado.
 
-**Artículo 269.**
+Artículo 276. Derogado.
 
-Derogado.
+Artículo 277. Derogado.
 
-**Artículo 270.**
+Artículo 278. Derogado.
 
-Derogado.
+Artículo 279. Derogado.
 
-**Artículo 271.**
+Artículo 280. Derogado.
 
-Derogado.
+Artículo 281. Derogado.
 
-**Artículo 272.**
+Artículo 282. Derogado.
 
-Derogado.
+Artículo 283. Derogado.
 
-**Artículo 273.**
+ARTÍCULO CUARTO. Publíquese en el Periódico Oficial del Gobierno del Estado de Durango.
 
-Derogado.
-
-**Artículo 274.**
-
-Derogado.
-
-**Artículo 275.**
-
-Derogado.
-
-**Artículo 276.**
-
-Derogado.
-
-**Artículo 277.**
-
-Derogado.
-
-**Artículo 278.**
-
-Derogado.
-
-**Artículo 279.**
-
-Derogado.
-
-**Artículo 280.**
-
-Derogado.
-
-**Artículo 281.**
-
-Derogado.
-
-**Artículo 282.**
-
-Derogado.
-
-**Artículo 283.**
-
-Derogado.
-
-**Artículo Cuarto.**
-
-Publíquese en el Periódico Oficial del Gobierno del Estado de Durango.
-
-**Artículo Quinto.**
-
-Se derogan todas las disposiciones que se opongan a la presente.
+ARTÍCULO QUINTO. Se derogan todas las disposiciones que se opongan a la presente.
 
 El Ciudadano Gobernador Constitucional del Estado, sancionará, promulgará y dispondrá se publique, circule y observe.
 
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (23) veintitrés días del mes de abril del año (2013) dos mil trece.
 
-DIP. FELIPE DE JESÚS GARZA GONZÁLEZ
+DIP. FELIPE DE JESÚS GARZA GONZÁLEZ, PRESIDENTE; DIP. JUDITH IRENE MURGUÍA CORRAL, SECRETARIA; DIP. MANUELA GUILLERMINA RUIZ EZQUEDA, SECRETARIA. RÚBRICAS.
 
-PRESIDENTE.
+DECRETO 488, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 36 DE FECHA 5/05/2013.
 
-DIP. JUDITH IRENE MURGUÍA CORRAL
+DECRETO 100, LXVII LEGISLATURA, PERIODICO OFICIAL No. 23 DE FECHA 19 DE MARZO DE 2017.
 
-SECRETARIA.
+ARTÍCULO ÚNICO: Se reforma el artículo 86 fracciones del I al V de la Ley de Condominios del Estado de Durango para quedar como sigue:
 
-DIP. MANUELA GUILLERMINA RUIZ EZQUEDA
+**ARTÍCULOS TRANSITORIOS**
 
-SECRETARIA.
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
-POR TANTO MANDO, SE IMPRIMA, PUBLIQUE, CIRCULE Y COMUNIQUESE A QUIENES CORRESPONDA PARA SU EXACTA OBSERVANCIA.
+SEGUNDO. El valor de la Unidad de Medida y Actualización, será el publicado por el Instituto Nacional de Estadística y Geografía (INEGI), en el Diario Oficial de la Federación, en los términos establecidos por la Ley para Determinar el Valor de la Unidad de Medida y Actualización.
 
-DADO EN EL PALACIO DEL PODER EJECUTIVO, EN VICTORIA DE DURANGO, DGO. A LOS 30 TREINTA DÍAS DEL MES DE ABRIL DE 2013 DOS MIL TRECE
+TERCERO. A la fecha de entrada en vigor del presente Decreto, todas las menciones al salario mínimo como unidad de cuenta, índice, base, medida o referencia distintas a su naturaleza, para determinar la cuantía de las obligaciones y supuestos previstos en esta ley, así como en cualquier disposición jurídica que emane de la misma, se entenderán referidas a la Unidad de Medida y Actualización.
 
-EL C. GOBERNADOR CONSTITUCIONAL DEL ESTADO
+CUARTO. Se derogan todas las disposiciones que se opongan a lo establecido en el presente decreto, excepto las relativas a la unidad de cuenta denominada Unidad de Inversión o UDI.
 
-C. P. JORGE HERRERA CALDERA
+El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se publique, circule y observe.
 
-EL SECRETARIO GENERAL DE GOBIERNO
+Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo. a los (31) treinta y un días del mes de enero de (2017) dos mil diecisiete.
 
-PROFR. JAIME FERNANDEZ SARACHO
+DIP. JORGE ALEJANDRO SALUM DEL PALACIO, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. SILVIA PATRICIA JIMÉNEZ DELGADO, SECRETARIA. RÚBRICAS.
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+DECRETO 117, LXIX LEGISLATURA, PERIODICO OFICIAL No. 28 DE FECHA 7 DE ABRIL DE 2022.
 
-P.O. 19 DE MARZO DE 2017.
+ARTÍCULO ÚNICO. - Se adiciona el párrafo segundo a la fracción I del artículo 27; se reforman el inciso c) del artículo 31, la fracción XII del artículo 46, todos ellos de la Ley de Condominios del Estado de Durango.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 100.- POR EL QUE SE REFORMA EL ARTÍCULO 86 FRACCIONES DEL (SIC) I AL V DE LA LEY DE CONDOMINIOS DEL ESTADO DE DURANGO”.]*
+**ARTÍCULOS TRANSITORIOS**
 
-**Transitorio PRIMERO.**
+PRIMERO. - El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
+SEGUNDO. - Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio SEGUNDO.**
+El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se publique, circule y observe.
 
-El valor de la Unidad de Medida y Actualización, será el publicado por el Instituto Nacional de Estadística y Geografía (INEGI), en el Diario Oficial de la Federación, en los términos establecidos por la Ley para Determinar el Valor de la Unidad de Medida y Actualización.
+Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (29) veintinueve días del mes de marzo del año (2022) dos mil veintidós.
 
-**Transitorio TERCERO.**
+DIP. GERARDO GALAVIZ MARTÍNEZ PRESIDENTE. DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ SECRETARIA. DIP. ALEJANDRA DEL VALLE RAMÍREZ SECRETARIA. RUBRICAS
 
-A la fecha de entrada en vigor del presente Decreto, todas las menciones al salario mínimo como unidad de cuenta, índice, base, medida o referencia distintas a su naturaleza, para determinar la cuantía de las obligaciones y supuestos previstos en esta ley, así como en cualquier disposición jurídica que emane de la misma, se entenderán referidas a la Unidad de Medida y Actualización.
+DECRETO 227, LXIX LEGISLATURA, PERIODICO OFICIAL No. 85 DE FECHA 23 DE OCTUBRE DE 2022.
 
-**Transitorio CUARTO.**
+ARTÍCULO ÚNICO. - Se reforma la fracción VII del artículo 31 de la Ley de Condominios del Estado de Durango.
 
-Se derogan todas las disposiciones que se opongan a lo establecido en el presente decreto, excepto las relativas a la unidad de cuenta denominada Unidad de Inversión o UDI.
+**ARTÍCULOS TRANSITORIOS**
 
-P.O. 7 DE ABRIL DE 2022.
+PRIMERO. - El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NO. 117.- QUE CONTIENE REFORMAS Y ADICIONES A LA LEY DE CONDOMINIOS DEL ESTADO DE DURANGO".]*
+SEGUNDO. - Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio PRIMERO.**
+El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se publique, circule y observe.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
+Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (12) doce días del mes de octubre del año (2022) dos mil veintidós.
 
-**Transitorio SEGUNDO.**
+DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMÉNEZ DELGADO SECRETARIA.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+DECRETO 245, LXIX LEGISLATURA, PERIODICO OFICIAL No. 93 DE FECHA 23 DE NOVIEMBRE DE 2022.
 
-P.O. 23 DE OCTUBRE DE 2022.
+ARTÍCULO ÚNICO. - Se reforma la fracción VII del artículo 2 de la Ley de Condominios el Estado de Durango.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 227.- QUE CONTIENE REFORMA A LA FRACCIÓN VII DEL ARTÍCULO 31 DE LA LEY DE CONDOMINIOS DEL ESTADO DE DURANGO”.]*
+**ARTÍCULOS TRANSITORIOS**
 
-**Transitorio PRIMERO.**
+PRIMERO. - El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
+SEGUNDO. - Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio SEGUNDO.**
+El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se publique, circule y observe.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., el día (1ro.) primero del mes de noviembre del año (2022) dos mil veintidós.
 
-P.O. 20 DE NOVIEMBRE DE 2022.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO 245.- QUE CONTIENE REFORMAS A LA FRACCION VII DEL ARTICULO 2 DE LA LEY DE CONDOMINIOS DEL ESTADO DE DURANGO”.]*
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
-
-**Transitorio SEGUNDO.**
-
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.

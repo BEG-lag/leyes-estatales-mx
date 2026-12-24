@@ -7,16 +7,16 @@ jurisdiction: Tlaxcala
 published: '2024-04-04'
 last_reform: '2024-04-04'
 articles: 120
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=172463&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://congresodetlaxcala.gob.mx/archivo/leyes2020/doc/60_Ley_de_Movilid.docx
+publisher: H. Congreso del Estado de Tlaxcala
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley de Movilidad y Seguridad Vial del Estado de Tlaxcala
 
-### Título PRIMERO · DISPOSICIONES GENERALES
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 #### Capítulo I · Del Objeto de la Ley
 
@@ -172,7 +172,7 @@ IV. Diseño universal. Todos los componentes de los sistemas de movilidad deben 
 
 V. Eficiencia. Maximizar los desplazamientos ágiles y asequibles, tanto de personas usuarias como de bienes y mercancías, optimizando los recursos ambientales y económicos disponibles;
 
-VI. Equidad. Considerar y reconocer las condiciones y aspiraciones diferenciadas para garantizar el ejercicio del derecho a la movilidad con igualdad de oportunidades, tanto para mujeres y hombres, así como como (sic) otros grupos en situación de vulnerabilidad;
+VI. Equidad. Considerar y reconocer las condiciones y aspiraciones diferenciadas para garantizar el ejercicio del derecho a la movilidad con igualdad de oportunidades, tanto para mujeres y hombres, así como como otros grupos en situación de vulnerabilidad;
 
 VII. Habitabilidad. Generar condiciones para que las vías cumplan con las funciones de movilidad y creación de espacio público de calidad, a través de la interacción social, la diversidad de actividades y la articulación de servicios, equipamientos e infraestructura;
 
@@ -362,7 +362,7 @@ De conformidad con la legislación aplicable, las autoridades competentes en la 
 
 La Secretaría de Medio Ambiente promoverá y difundirá ampliamente los lugares, tiempos y, en su caso, las sanciones sobre la Verificación Vehicular Obligatoria, de conformidad con la ley de la materia.
 
-### Título SEGUNDO · DE LA JERARQUÍA Y DE LOS CRITERIOS DE LA MOVILIDAD
+### TÍTULO SEGUNDO · DE LA JERARQUÍA Y DE LOS CRITERIOS DE LA MOVILIDAD
 
 #### Capítulo I · Disposiciones generales
 
@@ -452,7 +452,7 @@ Las personas ciclistas y los vehículos para la movilidad activa, incluyendo los
 
 I. Gozar de una movilidad segura y preferencial sobre el transporte público y particular con las salvedades que establece la Ley;
 
-II. Transitar en el sentido de la circulación vehicular u (sic) utilizar preferentemente el carril de extrema derecha de la vía, siempre y cuando no se trate de corredores exclusivos para el transporte público o que así lo determine la autoridad;
+II. Transitar en el sentido de la circulación vehicular u utilizar preferentemente el carril de extrema derecha de la vía, siempre y cuando no se trate de corredores exclusivos para el transporte público o que así lo determine la autoridad;
 
 III. Transitar sobre dos carriles cuando se trate de grupos de más de cincuenta personas ciclistas, estos grupos podrán peticionar adicionalmente el apoyo de los cuerpos de seguridad;
 
@@ -552,7 +552,7 @@ La Secretaría establecerá mecanismos que promuevan la coordinación entre las 
 
 La Secretaría deberá cerciorarse de la existencia y buen funcionamiento del transporte público colectivo para las comunidades indígenas, tomando en cuenta las condiciones socioeconómicas, orográficas, de accesibilidad y disponibilidad, que puedan tener como destino una zona rural o urbana.
 
-### Título TERCERO · DE LAS AUTORIDADES
+### TÍTULO TERCERO · DE LAS AUTORIDADES
 
 #### Capítulo I · De las Autoridades en materia de Movilidad y Seguridad Vial
 
@@ -846,7 +846,9 @@ X. Las demás previstas para el cumplimiento de la presente Ley.
 
 Corresponden a la Secretaría de Salud, a través del Secretariado Técnico del Consejo Estatal para la Prevención de Accidentes, las atribuciones siguientes:
 
-I. Integrar el Sistema Estatal de conformidad con lo establecido en esta Ley;
+I. Integrar el Sistema Estatal de conformidad con lo establecido en
+
+esta Ley;
 
 II. Elaborar guías de práctica clínica y protocolos que permitan mejorar la calidad de la atención médica pre hospitalaria e intrahospitalaria por siniestros de tránsito;
 
@@ -982,7 +984,7 @@ Las votaciones se tomarán por mayoría de sus integrantes, teniendo quien lo pr
 
 Los integrantes del Sistema Estatal podrán designar a la persona que lo supla cuando no le sea posible su participación.
 
-### Título CUARTO · DE LA PLANEACIÓN Y DE LAS FUENTES DE FINANCIAMIENTO
+### TÍTULO CUARTO · DE LA PLANEACIÓN Y DE LAS FUENTES DE FINANCIAMIENTO
 
 #### Capítulo I · De la Planeación
 
@@ -1038,7 +1040,7 @@ V. Establecer medidas para el transporte seguro, eficiente y sustentable de bien
 
 VI. Considerar un equilibrio sustentable entre el desarrollo económico, la equidad social y la calidad ambiental de las ciudades;
 
-VII. Establecer instrumentos de participación ciudadana;
+VII. Establecer instrumentos participación ciudadana;
 
 VIII. Establecer las bases de coordinación entre las autoridades en materia de movilidad y, en general, de las dependencias y entidades de la Administración Pública Estatal;
 
@@ -1112,15 +1114,15 @@ El Fondo operará de conformidad con las reglas de operación que para tal efect
 
 Los municipios podrán implementar mecanismos de financiamiento para la movilidad de acuerdo a su normatividad.
 
-### Título QUINTO · DEL REGISTRO ESTATAL DE LA MOVILIDAD
+### TÍTULO QUINTO · DEL REGISTRO ESTATAL DE LA MOVILIDAD
 
 #### Capítulo Único · Del Registro
 
 ###### Artículo 77.
 
-El Registro, es el acto por elcual (sic) se inscribe en la base de datos a cargo de la Secretaría, en términos del artículo 29 de la Ley General, en la que se administra, reúne y procesa la información relativa a los registros e inscripciones de licencias de conducir, concesiones, permisos, autorizaciones, empresas de redes de transporte, registro de vehículos de servicio público del Estado y las modificaciones que sufran y los derechos legalmente constituidos sobre las mismas, así como de la movilidad motorizada de uso particular.
+El Registro, es el acto por elcual se inscribe en la base de datos a cargo de la Secretaría, en términos del artículo 29 de la Ley General, en la que se administra, reúne y procesa la información relativa a los registros e inscripciones de licencias de conducir, concesiones, permisos, autorizaciones, empresas de redes de transporte, registro de vehículos de servicio público del Estado y las modificaciones que sufran y los derechos legalmente constituidos sobre las mismas, así como de la movilidad motorizada de uso particular.
 
-### Título SEXTO · DE LOS INSTRUMENTOS DE LA MOVILIDAD Y LA SEGURIDAD VIAL
+### TÍTULO SEXTO · DE LOS INSTRUMENTOS DE LA MOVILIDAD Y LA SEGURIDAD VIAL
 
 #### Capítulo I · De la Infraestructura para la Movilidad y la Seguridad Vial
 
@@ -1282,7 +1284,7 @@ La Secretaría emitirá y expedirá reglas y condiciones de calidad del servicio
 
 Los municipios adecuarán o expedirán sus reglamentos, desarrollando y promoviendo un esquema de movilidad metropolitano, acorde al Sistema de Movilidad de conformidad con lo dispuesto en la Ley General, en esta Ley y su reglamento.
 
-### Título SÉPTIMO · DEL OBSERVATORIO CIUDADANO DE LA MOVILIDAD Y LA SEGURIDAD
+### TÍTULO SÉPTIMO · DEL OBSERVATORIO CIUDADANO DE LA MOVILIDAD Y LA SEGURIDAD
 
 #### Capítulo Único · Disposiciones Generales
 
@@ -1318,7 +1320,7 @@ IV. Llevar a cabo estudios en el área de la movilidad y seguridad vial, en cola
 
 La organización y funcionamiento de los Observatorios, estará previsto en el Reglamento de esta Ley, y en los correspondientes de los municipios.
 
-### Título OCTAVO · DE LA ACCESIBILIDAD Y SEGURIDAD
+### TÍTULO OCTAVO · DE LA ACCESIBILIDAD Y SEGURIDAD
 
 #### Capítulo Único · Disposiciones Generales
 
@@ -1346,7 +1348,7 @@ El diseño de las vialidades y de los transportes debe modificarse o adaptarse a
 
 ###### Artículo 106.
 
-La autoridad competente, de acuerdo a sus atribuciones, deberá aplicar las medidas para controlar y reducir los efectos negativos en la comunidad, derivados de las actividades de trasporte (sic), en específico, la contaminación del aire y la emisión de gases de efecto invernadero.
+La autoridad competente, de acuerdo a sus atribuciones, deberá aplicar las medidas para controlar y reducir los efectos negativos en la comunidad, derivados de las actividades de trasporte, en específico, la contaminación del aire y la emisión de gases de efecto invernadero.
 
 ###### Artículo 107.
 
@@ -1366,7 +1368,7 @@ I. Las licencias de particulares no podrán tener una vigencia mayor a cinco añ
 
 II. Las licencias para la conducción de vehículos de emergencia y transporte escolar, no podrán tener una vigencia mayor de dos años.
 
-### Título NOVENO · CONVENIOS DE COORDINACIÓN METROPOLITANOS
+### TÍTULO NOVENO · CONVENIOS DE COORDINACIÓN METROPOLITANOS
 
 #### Capítulo Único · Disposiciones Generales
 
@@ -1382,7 +1384,7 @@ En el caso de que el Estado sea parte de una zona metropolitana interestatal del
 
 Los convenios de coordinación metropolitanos celebrados entre entidades o entre los tres niveles de gobierno, podrán establecer las autoridades que serán las encargadas de la planeación, diseño, ejecución, operación, monitoreo y evaluación de la política de movilidad y seguridad vial a nivel metropolitano prevista en la Ley General de Movilidad y Seguridad Vial, en esta Ley y demás disposiciones jurídicas aplicables.
 
-### Título DÉCIMO · DE LA INSPECCIÓN, VIGILANCIA, SANCIONES Y MEDIOS DE DEFENSA
+### TÍTULO DÉCIMO · DE LA INSPECCIÓN, VIGILANCIA, SANCIONES Y MEDIOS DE DEFENSA
 
 #### Capítulo I · De la Inspección y Vigilancia
 
@@ -1404,7 +1406,7 @@ La Secretaría impondrá las sanciones determinadas en el Reglamento de la prese
 
 ###### Artículo 116.
 
-Los conductores de vehículos que, con base a lo establecido en esta Ley y otros ordenamientos legales, sean acreedores a una sanción pecuniaria, tendrá (sic) un plazo de quince días naturales contados a partir de la fecha de emisión de la boleta de infracción, para realizar el pago con un descuento del 50% del monto de la infracción, conforme a los (sic) dispuesto por el reglamento de esta Ley.
+Los conductores de vehículos que, con base a lo establecido en esta Ley y otros ordenamientos legales, sean acreedores a una sanción pecuniaria, tendrá un plazo de quince días naturales contados a partir de la fecha de emisión de la boleta de infracción, para realizar el pago con un descuento del 50% del monto de la infracción, conforme a los dispuesto por el reglamento de esta Ley.
 
 Una vez vencido el plazo referido, el infractor tendrá un segundo plazo de 30 días naturales para que realice el pago del 100% del monto de la infracción.
 
@@ -1432,29 +1434,17 @@ En el caso de las sanciones pecuniarias, procede el Recurso de Inconformidad ate
 
 ## TRANSITORIOS
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
+ARTÍCULO SEGUNDO. El Reglamento de la presente Ley deberá expedirse dentro de los noventa días hábiles a partir de su entrada en vigor.
 
-**Artículo SEGUNDO.**
+ARTÍCULO TERCERO. Los municipios contarán con hasta ciento ochenta días para armonizar su normatividad a la presente Ley, contados a partir del día siguiente a la entrada en vigor de esta Ley.
 
-El Reglamento de la presente Ley deberá expedirse dentro de los noventa días hábiles a partir de su entrada en vigor.
+ARTÍCULO CUARTO. El Congreso del Estado Libre y Soberano de Tlaxcala deberá armonizar la legislación en materia de comunicaciones y transportes, en un término de seis meses contados a partir del día siguiente a la entrada en vigor de esta Ley.
 
-**Artículo TERCERO.**
+ARTÍCULO QUINTO. La Secretaría de Movilidad y Transporte del Estado de Tlaxcala contará hasta con noventa días hábiles para actualizar su Reglamento interior, contados a partir del día siguiente a la entrada en vigor de esta Ley.
 
-Los municipios contarán con hasta ciento ochenta días para armonizar su normatividad a la presente Ley, contados a partir del día siguiente a la entrada en vigor de esta Ley.
-
-**Artículo CUARTO.**
-
-El Congreso del Estado Libre y Soberano de Tlaxcala deberá armonizar la legislación en materia de comunicaciones y transportes, en un término de seis meses contados a partir del día siguiente a la entrada en vigor de esta Ley.
-
-**Artículo QUINTO.**
-
-La Secretaría de Movilidad y Transporte del Estado de Tlaxcala contará hasta con noventa días hábiles para actualizar su Reglamento interior, contados a partir del día siguiente a la entrada en vigor de esta Ley.
-
-**Artículo SEXTO.**
-
-Se derogan las disposiciones que se opongan al contenido de la presente Ley.
+ARTÍCULO SEXTO. Se derogan las disposiciones que se opongan al contenido de la presente Ley.
 
 AL EJECUTIVO PARA QUE LO SANCIONE Y MANDE PUBLICAR
 

@@ -7,23 +7,20 @@ jurisdiction: Nuevo León
 published: '1974-12-28'
 last_reform: '2026-12-08'
 articles: 172
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=7749&tPub=1
-publisher: Suprema Corte de Justicia de la Nación y actualizado con el que publica el congreso del estado
-captured: '2026-12-19'
+source: https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/LEY%20DE%20HACIENDA%20PARA%20LOS%20MUNICIPIOS%20DEL%20ESTADO%20DE%20NUEVO%20LEON.docx
+publisher: H. Congreso del Estado de Nuevo León
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
-congress_source: https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/LEY DE HACIENDA PARA LOS MUNICIPIOS DEL ESTADO DE NUEVO LEON.docx
-updated_articles:
-- ARTICULO 65
+audit_date: '2026-12-23'
 ---
 
 # Ley de Hacienda para los Municipios del Estado de Nuevo León
 
-### Título PRIMERO · DISPOSICIONES PRELIMINARES
+### TITULO PRIMERO · DISPOSICIONES PRELIMINARES
 
 ###### Artículo 1o.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE DICIEMBRE DE 1994*
+*REFORMADO PRIMER PARRAFO, P.O. 30 DE DICIEMBRE DE 1994*
 
 Los impuestos, derechos, demás contribuciones y aprovechamientos se regularán por esta Ley, por las demás leyes fiscales, en su defecto por el Código Fiscal del Estado y supletoriamente por el Derecho Común.
 
@@ -33,7 +30,7 @@ Los productos se regularán por las indicadas disposiciones o por lo que, en su 
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 1994*
 
-La Ley de Ingresos de los Municipios del Estado establecerá anualmente los impuestos, derechos, demás contribuciones, productos y aprovechamientos que deban recaudarse.
+La Ley de Ingresos de los Municipios del Estado, establecerá anualmente los impuestos, derechos, demás contribuciones, productos y aprovechamientos que deban recaudarse.
 
 ###### Artículo 3o.
 
@@ -45,7 +42,7 @@ Las normas de Derecho Tributario que establezcan cargas a los particulares y las
 
 ###### Artículo 5o.
 
-La representación y defensa de los Derechos de la Hacienda Pública Municipal corresponderá al C. Tesorero o al representante o representantes que designe, con facultades para practicar las promociones conducentes.
+La. representación y defensa de los Derechos de la Hacienda Pública Municipal corresponderá al C. Tesorero o al representante o representantes que designe, con facultades para practicar las promociones conducentes.
 
 ###### Artículo 6o.
 
@@ -65,13 +62,13 @@ La Tesorería Municipal, es la autoridad competente en el orden administrativo p
 
 Son autoridades fiscales en los Municipios del Estado, las siguientes:
 
-I. El Presidente Municipal.
+I.- El Presidente Municipal.
 
-II. El Tesorero Municipal.
+II.- El Tesorero Municipal.
 
-III. Directores, Jefes o encargados de las Oficinas Recaudadoras.
+III.- Directores, Jefes o encargados de las Oficinas Recaudadoras.
 
-IV. Las demás autoridades municipales a quienes las leyes o los reglamentos, confieran atribuciones en materia fiscal, en lo relativo a la recaudación y/o administración de ingresos municipales.
+IV.- Las demás autoridades municipales a quienes las leyes o los reglamentos, confieran atribuciones en materia fiscal, en lo relativo a la recaudación y/o administración de ingresos municipales.
 
 ###### Artículo 9o.
 
@@ -83,27 +80,37 @@ La determinación, revisión, recaudación, control y administración de los ing
 
 Sólo mediante acuerdo del Ayuntamiento podrá destinarse un Ingreso Fiscal a un fin especial.
 
-###### Artículo 10 Bis.
+###### Artículo 10 bis.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 1996*
 
 Para los efectos de esta Ley se entiende por cuota la cantidad equivalente al salario mínimo general diario vigente en el área geográfica del Municipio de que se trate.
 
-### Título SEGUNDO · IMPUESTOS
+### TITULO SEGUNDO · IMPUESTOS
 
-#### Capítulo I · IMPUESTO SOBRE EL EJERCICIO DE ACTIVIDADES MERCANTILES
+*N. DE E., LOS ARTICULOS QUE INTEGRAN EL CAPITULO PRIMERO, TITULO SEGUNDO, DE ESTA LEY, SE ENCUENTRAN SUSPENDIDOS CON MOTIVO DEL CONVENIO DE ADHESION AL SISTEMA NACIONAL DE COORDINACION FISCAL, CELEBRADO ENTRE EL ESTADO DE NUEVO LEON Y LA SECRETARIA DE HACIENDA Y CREDITO PUBLICO, P.O. 3 DE DICIEMBRE DE 1979.*
+
+#### CAPITULO I · IMPUESTO SOBRE EL EJERCICIO DE ACTIVIDADES MERCANTILES
+
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
 
 ###### Artículo 11.
 
 OBJETO.- La realización de actividades, por los conceptos comprendidos en los artículos 20 y 81 de la Ley Federal de Impuesto Sobre Ingresos Mercantiles, excepto los señalados en la fracción VIII de este último precepto, que se lleven a cabo o surtan sus efectos dentro del territorio del Estado. Son también objeto de este Impuesto, las actividades o la explotación previstas en las fracciones III, IV y V, del Artículo 14 de esta Ley.
 
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
+
 ###### Artículo 12.
 
 SUJETOS.- Las personas físicas, las personas morales, así como las unidades económicas sin personalidad jurídica que realicen los conceptos gravados.
 
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
+
 ###### Artículo 13.
 
 BASE.- Los ingresos totales que se obtengan por los conceptos gravados.
+
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
 
 ###### Artículo 14.
 
@@ -113,119 +120,121 @@ Son causantes mayores los que perciban durante un año de calendario, ingresos t
 
 Son causantes menores los que perciban ingresos de los ya indicados, en el plazo señalado, por una cantidad hasta de \$ 150,000.00.
 
-Son causantes especiales, sin importar el monto de su ingreso, quienes exploten, organicen o patrocinen:
+Son causantes especiales, sin importar el monto de su ingreso, quienes exploten. Organicen o patrocinen:
 
-I. Cabarets, centros nocturnos, lugares públicos de reunión con o sin variedad artística, donde se expenden bebidas alcohólicas al copeo.
+I.- Cabarets, centros nocturnos, lugares públicos de reunión con o sin variedad artística, donde se expenden bebidas alcohólicas al copeo.
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 1976*
 
-II. Bares, cantinas, loncherías y taquerías, que reúnan las características de los establecimientos señalados en las fracciones XXVIII Y XXIX del Artículo 18 de la Ley Federal de Impuestos Sobre Ingresos Mercantiles.
+II.- Bares, cantinas, loncherías y taquerías, que reúnan las características de los establecimientos señalados en las fracciones XXVIII Y XXIX del Artículo 18 de la Ley Federal de Impuestos Sobre Ingresos Mercantiles.
 
-III. Sinfonolas, radiolas, tocadiscos, y en general aparatos electromecánicos reproductores o transmisores de sonido, imágenes, efectos o juegos.
+III.- Sinfonolas, radiolas, tocadiscos, y en general aparatos electromecánicos reproductores o transmisores de sonido, imágenes, efectos o juegos.
 
-IV. Aparatos mecánicos o electromecánicos, accionados con monedas o fichas, de los que se obtengan bebidas, refrescos, dulces, chicles, cigarros, comestibles o cualquier otra mercancía, excepto cuando los mismos no estén para el servicio del público en general.
+IV.- Aparatos mecánicos o electromecánicos, accionados con monedas o fichas, de los que se obtengan bebidas, refrescos, dulces, chicles, cigarros, comestibles o cualquier otra mercancía, excepto cuando los mismos no estén para el servicio del público en general.
 
-V. Casa de asignación o de citas, prostíbulos, hoteles de paso y establecimientos similares.
-
-*ADICIONADA, P.O. 27 DE DICIEMBRE DE 1975*
-
-VI. Granjas o instalaciones avícolas productoras de huevo comercial y de huevo fértil.
+V.- Casa de asignación o de citas, prostíbulos, hoteles de paso y establecimientos similares.
 
 *ADICIONADA, P.O. 27 DE DICIEMBRE DE 1975*
 
-VII. Granjas o instalaciones avícolas productoras de pollo de engorda.
+VI.- Granjas o instalaciones avícolas productoras de huevo comercial y de huevo fértil.
+
+*ADICIONADA, P.O. 27 DE DICIEMBRE DE 1975*
+
+VII.- Granjas o instalaciones avícolas productoras de pollo de engorda.
+
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
 
 ###### Artículo 15.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 1977*
 
-TASA MENORES.- Los causantes menores pagarán impuestos, a cuota fija, de \$75.00 a \$400.00 mensuales, de acuerdo con el capital en giro, el volumen de operaciones, el sector en que estén ubicados y su categoría.
+TASA MENORES.- Los causantes menores pagarán impuestos, a cuota fija, de \$ 75.00 a \$ 400.00 mensuales, de acuerdo con el capital en giro, el volúmen de operaciones, el sector en que estén ubicados y su categoría.
+
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
 
 ###### Artículo 16.
 
 TASA MAYORES.- Los causantes mayores pagarán el impuesto, de acuerdo con la siguiente tarifa:
 
-INGRESOS IMPUESTO MENSUAL
+INGRESOS TOTALES ANUALES: IMPUESTO FIJO MENSUAL A PAGAR:
 
-TOTALES FIJO A PAGAR:
+1.- De \$ 150,000.01 a \$ 250,000.00 \$ 330.00
 
-ANUALES:
+2.- " \$ 250,000.01 " " 390,000.00 \$ 360.00
 
-1.- De \$150,000.01 a \$250,000.00 \$330.00
+3.- " \$ 390,000.01 " " 420,000.00 \$ 395.00
 
-2.-" \$250,000.01 " "390,000.00 \$360.00
+4.- " \$ 420,000.01 " " 520,000.00 \$ 430.00
 
-3.-" \$390,000.01 " "420,000.00 \$395.00
+5.- " \$ 520.000.01 " " 630,000.00 \$ 475.00
 
-4.-" \$420,000.01 " "520,000.00 \$430.00
+6.- " \$ 630.000.01 " " 760,000.00 \$ 520.00
 
-5.-" \$520.000.01 " "630,000.00 \$475.00
+7.- " \$ 760.000.01 " " 930.000.00 \$ 570.00
 
-6.- " \$630.000.01 " "760,000.00 \$520.00
+8.- " \$ 930,000.01 " " 1'100,000.00 \$ 620.00
 
-7.- " \$760.000.01 " "930.000.00 \$570.00
+9.- " \$ 1'100,000.01 " " 1'300,000.00 \$ 660.00
 
-8.- " \$930,000.01 " "1'100,000.00 \$620.00
+10.- " \$ 1'300,000.01 " " 1 '600,000.00 \$ 690.00
 
-9.- " \$1'100,000.0 " "1'300,000.00 \$660.00
+11.- " \$ 1'600,000.01 " " 2'000,000.00 \$ 745.00
 
-10.- " \$1'300,000.0 " "1'600,000.00 \$690.00
+12.- " \$ 2'000,000.01 " " 2'400,000.00 \$ 800.00
 
-11.- " \$1'600,000.0 " "2'000,000.00 \$745.00
+13.- " \$ 2'400,000.01 " " 2'900,000.00 \$ 870.00
 
-12.- " \$2'000,000.0 " "2'400,000.00 \$800.00
+14.- " \$ 2'900,000.01 " " 3'500,000.00 \$ 935.00
 
-13.- " \$2'400,000.0 " "2'900,000.00 \$870.00
+15.- " \$ 3'500,000.01 " " 4'300,000.00 \$ 1,005.00
 
-14.- " \$2'900,000.0 " "3'500,000.00 \$935.00
+16.- " \$ 4'300,000.01 " " 5'200,000.00 \$ 1,080.00
 
-15.- " \$3'500,000.0 " "4'300,000.00 \$1,005.00
+17.- " \$ 5'200,000.01 " " 6'300,000.00 \$ 1,170.00
 
-16.- " \$4'300,000.0 " "5'200,000.00 \$1,080.00
+18.- " \$ 6'300,000.01 " " 7'500,000.00 \$ 1,260.00
 
-17.- " \$5'200,000.01" "6'300,000.00 \$1,170.00
+19.- " \$ 7'500,000.01 " " 9'200,000.00 \$ 1,375.00
 
-18.- " \$6'300,000.01" "7'500,000.00 \$1,260.00
+20.- " \$ 9'200,000.01 " "11'000,000.00 \$ 1,510.00
 
-19.- " \$7'500,000.01" "9'200,000.00 \$1,375.00
+21.- " \$ 11'000,000.01 " "13'000,000.00 \$ 1,650.00
 
-20.- " \$9'200,000.01" "11'000,000.00 \$1,510.00
+22.- " \$ 13'000,000.01 " "16'000,000.00 \$ 1,855.00
 
-21.- " \$11'000,000.01" "13'000,000.00 \$1,650.00
+23.- " \$ 16'000,000.01 " "20'000,000.00 \$ 2,060.00
 
-22.- " \$13'000,000.01" "16'000,000.00 \$1,855.00
+24.- " \$ 20'000,000.01 " "24'000,000.00 \$ 2,475.00
 
-23.- " \$16'000,000.01" "20'000,000.00 \$2,060.00
+25.- " \$ 24'000,000.01 " "30'000,000.00 \$ 2,925.00
 
-24.- " \$20'000,000.01" "24'000,000.00 \$2,475.00
+26.- " \$ 30'000,000.01 " "38'000,000.00 \$ 3,300.00
 
-25.- " \$24'000,000.01" "30'000,000.00 \$2,925.00
+27.- " \$ 38'000,000.01 " "50'000,000.00 \$ 3,900.00
 
-26.- " \$30'000,000.01" "38'000,000.00 \$3,300.00
+28.- " \$ 50'000,000.01 " "60'000,000.00 \$ 4,500.00
 
-27.- " \$38'000,000.01" "50'000,000.00 \$3,900.00
+29.- " \$ 60'000,000.01 " "75'000,000.00 \$ 5,100.00
 
-28.- " \$50'000,000.01" "60'000,000.00 \$4,500.00
+30.- " \$ 75'000,000.01 " "100'000,000.00 \$ 6,300.00
 
-29.- " \$60'000,000.01" "75'000,000.00 \$5,100.00
+31.- " \$100'000,000,01 " "145'000,000.00 \$ 8,700.00
 
-30.- " \$75'000,000.01" "100'000,000.00 \$6,300.00
+32.- " \$145'000,000,01 " "195'000,000.00 \$ 11,250.00
 
-31.- " \$100'000,000.01" "145'000,000.00 \$8,700.00
+33.- " \$195'000,000.01 " "300'000,000.00 \$ 17,250.00
 
-32.- " \$145'000,000.01" "195'000,000.00 \$11,250.00
+34.- " \$300,000,000.01 " "450'000,000.00 \$ 24,750.00
 
-33.- " \$195'000,000.01" "300'000,000.00 \$17,250.00
+35.- " \$450,000,000.01 " "675'000,000.00 \$ 30,750.00
 
-34.- " \$300,000,000.01" "450'000,000.00 \$24,750.00
+36.- " \$675'000,000.01 o más \$ 36,000.00
 
-35.- " \$450,000,000.01" "675'000,000.00 \$30,750.00
-
-36.- " \$675'000,000.01 o más \$36,000.00
-
-La base, para aplicar la tabla anterior, será el ingreso total obtenido por los causantes en el año inmediato anterior. Para este efecto, los causantes deberán presentar, en el mes de enero de cada año, manifestación anual de ingresos en las formas aprobadas por las Tesorerías Municipales, acompañando original y copia fotostática de la tarjeta-pago del Impuesto Federal sobre Ingresos Mercantiles.
+Las base, para aplicar la tabla anterior, será el ingreso total obtenido por los causantes en el año inmediato anterior. Para este efecto, los causantes deberán presentar, en el mes de enero de cada año, manifestación anual de ingresos en las formas aprobadas por las Tesorerías Municipales, acompañando original y copia fotostática de la tarjeta-pago del Impuesto Federal sobre Ingresos Mercantiles.
 
 En el caso de iniciación de operaciones, el impuesto será fijado con base en una estimación de los ingresos esperados para el ejercicio fiscal. Al finalizar el ejercicio, se determinará el ingreso anual proporcional y se ajustará el impuesto a cargo del causante.
+
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
 
 ###### Artículo 17.
 
@@ -235,17 +244,17 @@ TASA ESPECIALES.- Los causantes especiales pagarán el impuesto en la forma sigu
 
 a) Los comprendidos en la Fracción (I) pagarán mensualmente el 1% sobre el monto total de los ingresos que perciban por la enajenación de bebidas alcohólicas.
 
-b) Los comprendidos en la Fracción (II) pagarán una cuota mensual de \$200.00 a \$7,500.00.
+b) Los comprendidos en la Fracción (II) pagarán una cuota mensual de \$ 200.00 A \$ 7,500.00.
 
-c) Los comprendidos en la Fracción (III) pagarán una cuota de \$200.00 a \$750.00, mensuales por unidad.
+c) Los comprendidos en la Fracción (III) pagarán una cuota de \$ 200.00 a \$ 750.00, mensuales por unidad.
 
-d) Los comprendidos en la Fracción (IV) pagarán una cuota de \$50.00 a \$75.00, mensuales por unidad.
+d) Los comprendidos en la Fracción (IV) pagarán una cuota de \$ 50.00 a \$75.00, mensuales por unidad.
 
-e) Los comprendidos en la Fracción (V) pagarán una cuota de \$7,500.00 a \$40,000.00, mensuales.
+e) Los comprendidos en la Fracción (V) pagarán una cuota de \$ 7,500.00 a \$ 40,000.00, mensuales.
 
-f) Los comprendidos en la fracción (VI), en el mes de Enero de cada año liquidarán, según el número de aves que exploten en sus granjas o fincas avícolas, de acuerdo con la siguiente:
+f).- Los comprendidos en la fracción (VI), en el mes de Enero de cada año liquidarán, según el número de aves que exploten en sus granjas o fincas avícolas, de acuerdo con la siguiente:
 
-TARIFA:
+T A R I F A:
 
 NUM. DE AVES: IMPUESTO FIJO ANUAL A
 
@@ -271,29 +280,37 @@ Esta tarifa deberá aplicarse sin escalonamiento.
 
 Cuando en las mismas instalaciones se tengan en explotación conjunta aves Productoras de huevo, propiedad de causantes registrados individualmente esta tarifa se aplicará sobre el total de animales en explotación.
 
-g) Los comprendidos en la fracción VII liquidarán bimestralmente la cantidad de \$0.50 por cada pollo que se tenga en engorda en las referidas granjas o fincas avícolas. Dichos pagos se harán por bimestre anticipados los meses de Enero, Marzo, Mayo, Julio, Septiembre y Noviembre, de cada año.
+g).- Los comprendidos en la fracción VII liquidarán bimestralmente la cantidad de \$0.50 por cada pollo que se tenga en engorda en las referidas granjas o fincas avícolas. Dichos pagos se harán por bimestre anticipados los meses de Enero, Marzo, Mayo, Julio, Septiembre y Noviembre, de cada año.
 
 Para fijar las cuotas señaladas en los incisos b), c), d), y e), el Tesorero Municipal tomará en consideración el capital invertido en los negocios, el volúmen de sus operaciones, el sector en que se encuentren ubicados y su categoría.
+
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
 
 ###### Artículo 18.
 
 DECLARACIONES.- Los causantes especiales deberán presentar una manifestación mensual de ingresos en las formas aprobadas por la Tesorería Municipal.
 
-Los causantes indicados en la Fracción VII del Artículo 81 de la Ley Federal de Impuesto Sobre Ingresos Mercantiles, están obligados a presentar manifestación mensual y a liquidar el impuesto en la Tesorería correspondiente al Municipio donde se encuentren ubicados los bienes.
+Los causantes indicados en la Fracción VII del Artículo 81 de la Ley Federal de impuestos Sobre Ingresos Mercantiles, están obligados a presentar manifestación mensual y a liquidar el impuesto en la Tesorería correspondiente al Municipio donde se encuentren ubicados los bienes.
+
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
 
 ###### Artículo 19.
 
 El Tesorero Municipal tendrá facultad de aplicar las cuotas de los causantes mayores, menores y especiales.
 
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
+
 ###### Artículo 20.
 
-EMPADRONAMIENTO.- Los sujetos de este impuesto están obligados a empadronarse, dentro de los diez días siguientes a la fecha del inicio de operaciones. Quienes estén obligados a recabar autorización previa para operar, se empadronarán dentro del mismo término, contando a partir de la fecha de autorización.
+EMPADROMANIENTO.- Los sujetos de este impuesto está obligados a empadronarse, dentro de los diez días siguientes a la fecha del inicio de operaciones. Quienes estén obligados a recabar autorización previa para operar, se empadronarán dentro del mismo término, contando a partir de la fecha de autorización.
+
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
 
 ###### Artículo 21.
 
 EXENCIONES.- Están exceptuados del pago de este impuesto:
 
-a) Los ingresos afectos al pago del Impuesto Federal sobre Ingresos Mercantiles.
+a) Los ingresos afectos al apago del Impuesto Federal sobre Ingreso Mercantiles.
 
 b) Los ingresos que conforme a la Constitución Política de los Estados Unidos Mexicanos están expresamente concedidos a la imposición Federal.
 
@@ -305,27 +322,31 @@ e) Las ventas de inmuebles realizadas por personas físicas que no hagan del com
 
 f) Los entes u organismos creados por el poder público, para solucionar el problema de la vivienda y de la tenencia legal de la tierra, así como las personas físicas que resulten directamente beneficiadas con sus programas.
 
-g) Las operaciones realizadas por o con personas que lleven a cabo programas concretos, con finalidades y características iguales o similares a las que persigue el fideicomiso denominado "Fomento Metropolitano de Monterrey", para solucionar el problema de la vivienda y de la tenencia legal de la tierra, previa autorización del H. Congreso del Estado, a iniciativa del C. Gobernador, quien solicitará opinión del Presidente Municipal que corresponda.
+las operaciones realizadas por o con personas que lleven a cabo programas concretos, con finalidades y características iguales o similares a las que persigue el fideicomiso denominado Fomento Metropolitano de Monterrey, para solucionar el problema de la vivienda y de la tendencia legal de la tierra, previa autorización del H. Congreso del Estado, a iniciativa del C. Gobernador, quien solicitará opinión del Presidente Municipal que corresponda.
 
-#### Capítulo I BIS · IMPUESTO PREDIAL
+#### CAPITULO I BIS · Impuesto Predial
 
-##### Sección PRIMERA · DEL OBJETO DEL IMPUESTO
+*ADICIONADO CON LOS ARTICULOS Y SECCIONES QUE LO INTEGRAN, P.O. 30 DE DICIEMBRE DE 1983*
 
-###### Artículo 21 Bis.
+##### SECCION PRIMERA · Del Objeto del Impuesto
+
+*ADICIONADA CON LOS ARTICULOS QUE LA INTEGRAN, P.O. 30 DE DICIEMBRE DE 1983*
+
+###### Artículo 21 BIS.
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 1983*
 
 Es objeto de este impuesto:
 
-I. La propiedad de los predios urbanos;
+I.- La propiedad de los predios urbanos;
 
-II. (DEROGADA, P.O. 26 DE DICIEMBRE DE 2003)
+II.- (DEROGADO P.O. 26 DE DICIEMBRE DE 2003.)
 
-III. La propiedad de predios rústicos;
+III.- La propiedad de predios rústicos;
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2003*
+*REFORMADO P.O. 26 DE DICIEMBRE DE 2003.*
 
-IV. La posesión de predios urbanos o rústicos, en los casos siguientes:
+IV.- La posesión de predios urbanos o rústicos, en los casos siguientes:
 
 a) Cuando no exista propietario.
 
@@ -337,9 +358,11 @@ d) Cuando siendo propiedad del Estado, de sus Municipios o de la Federación, se
 
 El objeto del impuesto predial incluye la propiedad o posesión de las construcciones permanentes, edificadas sobre los predios.
 
-##### Sección SEGUNDA · DE LOS SUJETOS DEL IMPUESTO
+##### SECCION SEGUNDA · De los sujetos del Impuesto
 
-###### Artículo 21 Bis 1.
+*ADICIONADA CON LOS ARTICULOS QUE LA INTEGRAN, P.O. 30 DE DICIEMBRE DE 1983*
+
+###### Artículo 21 bis-1.
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 1983*
 
@@ -347,23 +370,27 @@ Son sujetos de este impuesto:
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 1996*
 
-I. Los propietarios, copropietarios y condóminos de predios urbanos, suburbanos o rústicos y de las construcciones permanentes sobre ellos edificadas.
+I.- Los propietarios, copropietarios y condóminos de predios urbanos, suburbanos o rústicos
+
+y de las construcciones permanentes sobre ellos edificadas.
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 1996*
 
-II. Los poseedores de predios urbanos, suburbanos, rústicos y de las construcciones permanentes sobre ellos edificadas, en el caso a que se refiere la fracción IV del Artículo 21 bis.
+II.- Los poseedores de predios urbanos, suburbanos, rústicos y de las construcciones
 
-III. Los fideicomitentes mientras sean poseedores del predio objeto del fideicomiso, o a los fideicomisarios que estén en posesión del predio, en cumplimiento del fideicomiso.
+permanentes sobre ellos edificadas, en el caso a que se refiere la fracción IV del Artículo 21 bis.
 
-IV. Con responsabilidad objetiva los adquirentes por cualquier título de predios urbanos, sub-urbanos o rústicos.
+III.- Los fideicomitentes mientras sean poseedores del predio objeto del fideicomiso, o a los fideicomisarios que estén en posesión del predio, en cumplimiento del fideicomiso.
 
-V. Con responsabilidad solidaria:
+IV.- Con responsabilidad objetiva los adquirentes por cualquier título de predios urbanos, sub-urbanos o rústicos.
 
-a) Los propietarios de predios a que se refiere el inciso b) de la fracción IV del Artículo 21 bis.
+V.- Con responsabilidad solidaria:
 
-La responsabilidad solidaria cesará en este caso, desde el bimestre siguiente a aquél en que el propietario hubiere comprobado fehacientemente ante la autoridad fiscal competente, mediante los elementos de prueba que ésta exija, que ha recibido el pago total del precio pactado en la operación de enajenación y que la falta de escrituración no le es imputable.
+*N. DE E. EN EL P.O. 30 DE DICIEMBRE DE 1983 APARECEN 2 PARRAFOS Y EN EL P.O. DE 27 DE DICIEMBRE DE 1996 APARECE UNO SOLO*
 
-b) La fiduciaria en el caso previsto por la fracción III de este Artículo.
+a) Los propietarios de predios a que se refiere el inciso b) de la fracción IV del Artículo 21 bis. La responsabilidad solidaria cesará en este caso, desde el bimestre siguiente a aquél en que el propietario hubiere comprobado fehacientemente ante la autoridad fiscal competente, mediante los elementos de prueba que ésta exija, que ha recibido el pago total del precio pactado en la operación de enajenación y que la falta de escrituración no le es imputable.
+
+b) La fiduciaria en el caso previsto por la fracción III de este Artículo
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 1996*
 
@@ -373,15 +400,21 @@ c) Los promitentes vendedores y los vendedores con reserva de dominio, en relaci
 
 d) Los funcionarios, empleados y fedatarios públicos que autoricen o den trámite a algún documento, mediante el cual se adquiera, transmita, modifique o extinga el dominio o la posesión de bienes objeto de este Impuesto, sin que se esté al corriente en el pago del mismo.
 
-VI. Los usufructuarios, usuarios y habituarios.
+*ADICIONADO, P.O. 30 DE DICIEMBRE DE 1983*
+
+VI.- Los usufructuarios, usuarios y habituarios.
 
 *ADICIONADA, P.O. 27 DE DICIEMBRE DE 1996*
 
-VII. Los arrendatarios en contratos de arrendamiento financiero de predios en los que se establezca que al término del plazo pactado se le transferirá la propiedad del bien objeto de éstos.
+VII.- Los arrendatarios en contratos de arrendamiento financiero de predios en los que se establezca que al término del plazo pactado se le transferirá la propiedad del bien objeto
 
-##### Sección TERCERA · DETERMINACION DE LA BASE
+de éstos.
 
-###### Artículo 21 Bis 2.
+*ADICIONADA CON LOS ARTICULOS QUE LA INTEGRAN, P.O. 30 DE DICIEMBRE DE 1983*
+
+##### SECCION TERCERA · Determinación de la Base
+
+###### Artículo 21 bis-2.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2004*
 
@@ -389,7 +422,7 @@ La base del Impuesto será el valor catastral de los predios que se determinará
 
 A falta de actualización de las tablas de valores unitarios de suelo y construcción éstas se ajustarán conforme a los porcentajes que autorice el Congreso del Estado.
 
-###### Artículo 21 Bis 3.
+###### Artículo 21Bis 3.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
@@ -401,7 +434,7 @@ Sobre el valor catastral de los predios que se fije en los términos de la Ley r
 
 Cuando el predio se encuentre edificado con diversos departamentos sujetos al régimen de propiedad en condominio, se fijara el impuesto de acuerdo con los valores catastrales, el cual entrará en vigor a partir del bimestre siguiente a la fecha en que se haya autorizado previamente la escritura de constitución del condominio. Si este se constituye sin estar terminadas las construcciones, el impuesto se continuará causando sobre el valor total del terreno y será a cargo de las personas que lo constituyeron. En estos casos, la base se aplicará a cada uno de los departamentos, despachos o locales comerciales a partir del bimestre siguiente a la fecha de la terminación de los mismos o a la fecha en que sean ocupados sin estar terminados; cada predio, departamento, despacho o local se empadronará por separado, girándose a cada cual el documento para el pago correspondiente.
 
-###### Artículo 21 Bis 5.
+###### Artículo 21 bis-5.
 
 *ADICIONADO, P. O. 30 DE DICIEMBRE DE 1983*
 
@@ -411,27 +444,29 @@ La tasa del impuesto, cuando se trate del primer avalúo del predio, se aplicar�
 
 En los casos de modificación del valor catastral de un predio, el impuesto predial se determinará sobre el nuevo valor catastral que resulte, el cual se aplicará a partir del bimestre siguiente a la fecha en que ocurra el hecho o circunstancia que motive la modificación. En caso de que resulte un incremento del impuesto, el contribuyente deberá pagar la diferencia de impuesto que resulte, aún y cuando se hubiere realizado el pago por anualidad, con el valor anterior. Si la modificación al valor catastral conlleva un decremento en el impuesto, la Tesorería Municipal deberá devolver al contribuyente las cantidades pagadas en exceso, desde la fecha en que se dieron los hechos que motivaron la reducción en el valor catastral.
 
-###### Artículo 21 Bis 6.
+###### Artículo 21 bis-6.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 1986*
+*REFORMADO PRIMER PARRAFO, P. O. 31 DE DICIEMBRE DE 1986*
 
 La división de un predio deberá ser manifestada a la Secretaría de Finanzas y Tesorería General del Estado, por los Notarios, Jueces y demás Autoridades, así como por el propietario o por el adquiriente o adquirientes, en su caso, dentro del plazo que establece el Artículo 21 bis-20.
 
-*ADICIONADO, P. O. 30 DE DICIEMBRE DE 1983*
-
 Mientras se practica la valuación correspondiente a cada porción del predio dividido, se tendrá provisionalmente como base gravable para cada una de esas porciones, la parte proporcional del valor con el que venía tributando.
 
-##### Sección CUARTA · DE LA BASE DEL IMPUESTO
+*ADICIONADA CON LOS ARTICULOS QUE LA INTEGRAN, P.O. 30 DE DICIEMBRE DE 1983*
 
-###### Artículo 21 Bis 7.
+##### SECCION CUARTA · De la base del Impuesto.
+
+###### Artículo 21 bis -7.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 1992*
 
 La base del impuesto será el valor catastral del inmueble, el cual será determinado conforme al procedimiento previsto en la Ley del Catastro. Esta base se ajustará a pesos, aumentando o disminuyendo las décimas a la unidad más próxima, según éstas excedan o no de N\$.50.
 
-##### Sección QUINTA · DE LA TASA DEL IMPUESTO
+##### SECCION QUINTA · De la Tasa del Impuesto
 
-###### Artículo 21 Bis 8.
+*ADICIONADA CON LOS ARTICULOS QUE LA INTEGRAN, P.O. 30 DE DICIEMBRE DE 1983*
+
+###### Artículo 21 bis-8.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2004*
 
@@ -445,55 +480,57 @@ En el caso de predios baldíos se pagará el Impuesto Predial adicionando 2 al m
 
 Tratándose de predios con edificaciones comerciales, industriales, de servicios y de cualquier uso distinto al de casa habitación, se pagará el Impuesto Predial adicionando uno al millar a la tasa prevista en el primer párrafo de este Artículo.
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 1996) (F. DE E., P.O. 20 DE ENERO DE 1997*
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 1996)(F. DE E., P.O. 20 DE ENERO DE 1997*
 
 Si una parte de la edificación tiene un uso habitacional, la tasa a que se refiere el párrafo anterior se aplicará únicamente respecto del valor catastral de las construcciones no habitacionales e instalaciones, y en lo que respecta al valor catastral del terreno y de las construcciones e instalaciones cuyo destino no sea posible identificar, se les aplicará la tasa en la proporción que represente el valor catastral de las construcciones e instalaciones identificables como de uso no habitacional, respecto del total de las construcciones con uso identificable, ya sea habitacional o no. A la proporción restante se le aplicará la tasa de acuerdo al primer párrafo de este artículo.
 
-###### Artículo 21 Bis 9.
+###### Artículo 21 bis-9.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE DICIEMBRE DE 1996*
+*REFORMADO PRIMER PARRAFO, P.O. 27 DE DICIEMBRE DE 1996*
 
 El Impuesto Predial se pagará a una tarifa única especial de 2 cuotas anuales, cuando se trate de los siguientes casos:
 
 *REFORMADA, P.O. 26 DE DICIEMBRE DE 2003*
 
-I. Los Predios destinados a planteles escolares no oficiales donde se imparta enseñanza obligatoria en los términos del Artículo 3°. de la Constitución Política de los Estados Unidos Mexicanos, autorizada por el Gobierno Federal o Estatal y sometida a su vigilancia, incluyendo los planteles que impartan enseñanza universitaria, siempre que el inmueble sea propio.
-
-Quedan comprendidos en este beneficio los predios en donde se desarrollen actividades complementarias, conexas o accesorias a la labor educativa, siempre y cuando no sean explotados o utilizados con fines de lucro.
+I.- Los Predios destinados a planteles escolares no oficiales donde se imparta enseñanza obligatoria en los términos del Artículo 3º. de la Constitución Política de los Estados Unidos Mexicanos, autorizada por el Gobierno Federal o Estatal y sometida a su vigilancia, incluyendo los planteles que impartan enseñanza universitaria, siempre que el inmueble sea propio.
 
 *REFORMADA, P.O. 26 DE DICIEMBRE DE 2003*
 
-II. Los predios propiedad de la Universidad Autónoma de Nuevo León, así como los predios propiedad de instituciones públicas, excepto en aquellos en que se realicen actividades con fines de lucro. No se considerarán actividades con fines de lucro respectivamente las que tengan como objeto prestar servicios a maestros, estudiantes, universitarios y servidores de las instituciones públicas.
+Queden comprendidos en este beneficio los predios en donde se desarrollen actividades complementarias, conexas o accesorias a la labor educativa, siempre y cuando no sean explotados o utilizados con fines de lucro.
+
+*REFORMADA, P.O. 26 DE DICIEMBRE DE 2003*
+
+II.- Los predios propiedad de la Universidad Autónoma de Nuevo León, así como los predios propiedad de instituciones públicas, excepto en aquellos en que se realicen actividades con fines de lucro, no se consideraran actividades con fines de lucro, no se considerarán actividades con fines de lucro respectivamente las que tengan como objeto prestar servicios a maestros, estudiantes, universitarios y servidores de las instituciones públicas.
 
 *ADICIONADA, P.O. 30 DE DICIEMBRE DE 1983*
 
-III. Los predios que perteneciendo a particulares, estén destinados a un servicio público gratuito autorizado por el Estado o por el Gobierno Municipal, siempre que por los mismos sus propietarios no perciban renta.
+III.- Los predios que perteneciendo a particulares, estén destinados a un servicio público gratuito autorizado por el Estado o por el Gobierno Municipal, siempre que por los mismos sus propietarios no perciban renta.
 
-*REFORMADA, P.O. 26 DE DICIEMBRE DE 2001) (REPUBLICADA, P.O. 4 DE JULIO DE 2013*
+*REFORMADA, P.O. 04 DE JULIO DE 2013*
 
-IV. Las viviendas cuyo valor catastral no exceda de 6,049 cuotas, siempre que el propietario la habite y no tenga en propiedad o posesión otro bien raíz en el Estado.
+IV.- Las viviendas cuyo valor catastral no exceda de 6,049 cuotas, siempre que el propietario la habite y no tenga en propiedad o posesión otro bien raíz en el Estado.
 
 Si el valor catastral de la vivienda excede de 6,049 cuotas, pero no de 10,188 cuotas, se cubrirá el doble de la tarifa especial.
 
 *ADICIONADA, P.O. 30 DE DICIEMBRE DE 1983*
 
-V. Los predios Ejidales.
+V.- Los predios Ejidales.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 1998*
 
-VI. Los predios afectados al patrimonio de familia, en los términos del Código Civil del Estado, siempre que no sean propietarios o poseedores de otro bien raíz en el Estado.
+VI.- Los predios afectados al patrimonio de familia, en los términos del Código Civil del Estado, siempre que no sean propietarios o poseedores de otro bien raíz en el Estado.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1999*
 
-VII. Los inmuebles propiedad de instituciones de beneficencia privada o de asociaciones con objetivos similares, siempre que dichos inmuebles estén destinados directamente a los fines de las mismas y que en los mismos no se realicen actividades lucrativas o de negocio. No se considerará actividad lucrativa o de negocio, los frutos o productos de los bienes inmuebles de las instituciones o asociaciones que se destinen a los fines de las mismas, siempre que sus informes hayan sido aprobados por la Junta de Beneficencia Privada del Estado.
+VII.- Los inmuebles propiedad de instituciones de beneficencia privada o de asociaciones con objetivos similares, siempre que dichos inmuebles estén destinados directamente a los fines de las mismas y que en los mismos no se realicen actividades lucrativas o de negocio. No se considerará actividad lucrativa o de negocio, los frutos o productos de los bienes inmuebles de las instituciones o asociaciones que se destinen a los fines de las mismas, siempre que sus informes hayan sido aprobados por la Junta de Beneficencia Privada del Estado.
 
-*REFORMADA, P.O. 26 DE DICIEMBRE DE 2001) (REPUBLICADA, P.O. 4 DE JULIO DE 2013*
+*REFORMADA, P.O. 04 DE JULIO DE 2013*
 
-VIII. Los predios pertenecientes a entes u organismos creados por el Gobierno del Estado para solucionar el problema de la vivienda y de la tenencia legal de la tierra; o a las personas que lleven a cabo programas concretos con finalidades y características iguales o similares a las que persigue el fideicomiso denominado "Fomento Metropolitano de Monterrey" respecto de los predios directamente destinados a esos programas; y, predios cuyo valor catastral no exceda de 6,049 cuotas, adquiridos por las personas que resulten directamente beneficiadas con tales programas, siempre que habiten tal inmueble y no sean propietarios o poseedores de otro inmueble en el Estado y que la propiedad o posesión por la que se solicite, esté inscrita en el Registro Público de la Propiedad y del Comercio.
+VIII.- Los predios pertenecientes a entes u organismos creados por el Gobierno del Estado para solucionar el problema de la vivienda y de la tenencia legal de la tierra; o a las personas que lleven a cabo programas concretos con finalidades y características iguales o similares a las que persigue el fideicomiso denominado "Fomento Metropolitano de Monterrey" respecto de los predios directamente destinados a esos programas; y, predios cuyo valor catastral no exceda de 6,049 cuotas, adquiridos por las personas que resulten directamente beneficiadas con tales programas, siempre que habiten tal inmueble y no sean propietarios o poseedores de otro inmueble en el Estado y que la propiedad o posesión por la que se solicite, esté inscrita en el Registro Público de la Propiedad y del Comercio.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2001) (REPUBLICADO, P.O. 4 DE JULIO DE 2013*
+*REFORMADA, P.O. 04 DE JULIO DE 2013*
 
-IX. Los predios cuyo valor catastral no exceda de 7,354 cuotas y pertenezcan a:
+IX.- Los predios cuyo valor catastral no exceda de 7,354 cuotas y pertenezcan a:
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 1983*
 
@@ -511,15 +548,15 @@ c) Veteranos de la Revolución, en los términos del Decreto No. 71 expedido por
 
 d) Personas incapacitadas físicamente para trabajar.
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2002*
+*REFORMADA, P.O. 27 DE DICIEMBRE DE 2002*
 
 e) Jubilados y pensionados con ingresos propios, cuyo monto diario no exceda de dos cuotas y media. En este caso únicamente se exigirá para acreditar este supuesto, la credencial o el documento expedido por Institución Oficial correspondiente y el recibo de ingresos respectivo.
 
-*ADICIONADO, P.O. 13 DE ENERO DE 2007*
+*ADICIONADO P.O. 13 DE ENERO DE 2007*
 
 f) Personas de 60 años y de más edad, con ingresos propios cuyo monto no exceda de dos cuotas y media o sin ingresos. En este caso únicamente se exigirá para acreditar este supuesto, la credencial de elector y el recibo de ingresos respectivo en su caso.
 
-*REFORMADO, P.O. 4 DE JULIO DE 2013*
+*REFORMADO, P.O. 04 DE JULIO DE 2013*
 
 Si el valor catastral del predio excede de 7,354 cuotas y no de 14,708 cuotas, se pagará por concepto de impuesto predial anual el doble de la tarifa especial.
 
@@ -527,19 +564,21 @@ Si el valor catastral del predio excede de 7,354 cuotas y no de 14,708 cuotas, s
 
 Para quedar dentro de los supuestos de esta fracción, las personas antes citadas deberán habitar el inmueble en cuestión y no poseer otro bien raíz en el Estado.
 
-X. (DEROGADA, P.O. 29 DE DICIEMBRE DE 2000)
+X .- (DEROGADA, P.O. 29 DE DICIEMBRE DE 2000)
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 1996*
 
-XI. Los predios pertenecientes a las asociaciones religiosas, siempre que los mismos sean destinados directamente a los fines de las mismas y no sean objeto de actividades lucrativas o de negocio.
+XI.- Los predios pertenecientes a las asociaciones religiosas, siempre que los mismos sean destinados directamente a los fines de las mismas y no sean objeto de actividades lucrativas
+
+o de negocio.
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 2000*
 
 Los contribuyentes que soliciten la tarifa única especial a que se refiere este artículo, deberán estar al corriente en el pago del impuesto predial para ser considerados dentro de dicho beneficio. En los casos establecidos en las fracciones I, II, III, VII y IX, el Ayuntamiento, a propuesta del Presidente Municipal, podrá otorgar, si lo juzga conveniente, una bonificación de hasta un 50% en el monto del rezago de este impuesto, siempre y cuando el beneficiario acredite que tuvo derecho a gozar del citado beneficio durante el período del rezago.
 
-###### Artículo 21 Bis 10.
+###### Artículo 21 Bis-10.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE DICIEMBRE DE 2002*
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 2002*
 
 Los sujetos que se encuentren en las hipótesis previstas en el Artículo anterior, deberán acreditar su situación jurídica ante la Tesorería Municipal, mediante elementos de prueba que ésta exija. Para efectos de la no propiedad de predios, bastará que el interesado manifieste bajo protesta de decir verdad que no es propietario o poseedor de otro bien inmueble en el Estado, conservando el Municipio sus facultades de comprobación. En los casos de solicitudes de tarifa especial donde el requisito sea que el valor del predio no exceda de una cantidad determinada, será a cargo de la propia Autoridad Municipal verificar el valor de acuerdo a sus archivos.
 
@@ -551,21 +590,23 @@ El derecho a cubrir el Impuesto Predial a la tarifa establecida por dicho dispos
 
 Los sujetos beneficiados con la tarifa referida, deberán manifestar a la Tesorería Municipal cualquier modificación a las circunstancias que hubieren motivado el otorgamiento de dicha tarifa, independientemente de que aquélla en todo tiempo podrá realizar las investigaciones necesarias para tal efecto y cancelar en su caso el beneficio otorgado, evento en el cual se hará efectivo el impuesto en los términos del artículo 21 bis-8, a partir del momento en que la autoridad determine que se dejaron de llenar los requisitos de Ley.
 
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 1996*
+*ADICIONADO,P.O. 30 DE DICIEMBRE DE 1995*
 
 La Tesorería Municipal que corresponda, de acuerdo a los párrafos anteriores, deberá dar aviso a la Secretaría de Finanzas y Tesorería General del Estado en un término no mayor de 5 días hábiles, de las resoluciones que emita relativas al otorgamiento, modificación o revocación de tarifas especiales, a fin de actualizar el padrón catastral respectivo.
 
-###### Artículo 21 Bis 11.
+###### Artículo 21 bis-11.
 
 (DEROGADO, P.O. 30 DE DICIEMBRE DE 1991)
 
-##### Sección SEXTA · DEL PAGO DEL IMPUESTO
+##### SECCION SEXTA · Del Pago del Impuesto
 
-###### Artículo 21 BIS 12.
+*ADICIONADA CON LOS ARTICULOS QUE LA INTEGRAN, P.O. 30 DE DICIEMBRE DE 1983*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE DICIEMBRE DE 2016*
+###### Artículo 21 bis-12.
 
-EI Impuesto se causará anualmente y deberá pagarse por bimestres adelantados, que se cubrirán a más tardar el día 5° de los meses de Febrero, Abril, Junio, Agosto, Octubre y Diciembre. El impuesto podrá pagarse por anualidad anticipada a más tardar el día 5° del mes de Marzo, sin recargos. En el caso de que se pague a más tardar el día 5° del mes de Febrero, gozará de una reducción del 15% de dicha anualidad y si lo cubre a más tardar el día 5° del mes de Marzo, gozará de una reducción del 10% de la misma.
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
+
+El Impuesto se causará anualmente y deberá pagarse por bimestres adelantados, que se cubrirán a más tardar el día 5° de los meses de Febrero, Abril, Junio, Agosto, Octubre y Diciembre. El impuesto podrá pagarse por anualidad anticipada a más tardar el día 5° del mes de Marzo, sin recargos. En el caso de que se pague a más tardar el día 5° del mes de Febrero, gozará de una reducción del 15% de dicha anualidad y si lo cubre a más tardar el día 5° del mes de Marzo, gozará de una reducción del 10% de la misma.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2004*
 
@@ -583,11 +624,11 @@ El pago anticipado del Impuesto Predial no impide el cobro de diferencias que de
 
 Cuando se hayan establecido bases provisionales para determinar el monto del impuesto, al aplicar la base definitiva se cobrarán o compensarán las diferencias que resulten.
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2013*
+*ADICIONADO, P.O. 04 DE JULIO DE 2013*
 
 Por el pago del impuesto, el contribuyente recibirá comprobante de pago en términos de lo dispuesto en el artículo 8 del Código Fiscal del Estado.
 
-*NOTA: EL 21 DE NOVIEMBRE DE 2017, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VIII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 109/2017, DECLARÓ LA INVALIDEZ DEL DECRETO 232 POR EL QUE SE ADICIONA UN ÚLTIMO PÁRRAFO A ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 21 DE NOVIEMBRE DE 2017 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+(NOTA: EL 21 DE NOVIEMBRE DE 2017, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VIII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 109/2017, DECLARÓ LA INVALIDEZ DEL DECRETO 232 POR EL QUE SE ADICIONA UN ÚLTIMO PÁRRAFO A ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 21 DE NOVIEMBRE DE 2017 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).
 
 [En cuanto a los efectos de esta declaración de invalidez ver la tesis jurisprudencial que lleva por rubro y datos de identificación: “CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SOLO TENDRÁ EFECTOS PARA LAS PARTES.” (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249).
 
@@ -597,9 +638,11 @@ CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVA
 
 SE FACULTA A LOS AYUNTAMIENTOS PARA PODER OTORGAR UN SUBSIDIO DE HASTA UN 100% DEL INCREMENTO DEL IMPUESTO PREDIAL PARA EL EJERCICIO FISCAL EN EL QUE SE HAYA APROBADO UNA ACTUALIZACIÓN DE LOS VALORES UNITARIOS DE SUELO O CONSTRUCCIÓN EN LOS USOS DE SUELO DE CASA HABITACIÓN.
 
-###### Artículo 21 Bis-12-A.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2005*
+
+*NOTA: EL 21 DE NOVIEMBRE DE 2017, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VIII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 109/2017, DECLARÓ LA INVALIDEZ DEL DECRETO 232 POR EL QUE SE ADICIONA UN ÚLTIMO PÁRRAFO A ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 21 DE NOVIEMBRE DE 2017 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+
+###### Artículo 21 Bis-12-A.
 
 Las personas físicas mayores de 70 años de edad podrán optar por pagar el impuesto predial correspondiente a su vivienda, hasta el momento en que se transmita la propiedad del inmueble, siempre y cuando no tengan en propiedad o posesión otro inmueble en el Estado, y sus ingresos mensuales no excedan de 4 cuotas elevadas al mes.
 
@@ -623,7 +666,7 @@ El impuesto predial podrá ser pagado total o parcialmente en dinero o en especi
 
 ###### Artículo 21 Bis 12-C.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE ENERO DE 2023*
+*REFORMADO, P.O. 25 DE ENERO DE 2023*
 
 Los Municipios, en el ámbito de sus posibilidades, establecerán programas de recaudación fiscal del impuesto predial con la finalidad de fomentar la cultura del medio ambiente, mediante mecanismos de reciclaje o reúso de materiales, así como por el uso de Ecotecnologías.
 
@@ -637,11 +680,11 @@ Los descuentos serán aplicables a las personas que:
 
 *REFORMADA, P.O. 25 DE ENERO DE 2023*
 
-I. Realicen la naturación de cualquier superficie horizontal o vertical, individual o agrupada de su vivienda, siempre y cuando el sistema de naturación ocupe tres cuartas partes del total de la misma y cumpla con lo dispuesto en el reglamento municipal correspondiente; y
+l. Realicen la naturación de cualquier superficie horizontal o vertical, individual o agrupada de su vivienda, siempre y cuando el sistema de naturación ocupe tres cuartas partes del total de la misma y cumpla con lo dispuesto en el reglamento municipal correspondiente; y
 
 *ADICIONADA, P.O. 25 DE ENERO DE 2023*
 
-II. Acrediten la utilización de calentadores solares, sistemas de captación, filtración y uso de aguas pluviales y paneles solares.
+ll. Acrediten la utilización de calentadores solares, sistemas de captación, filtración y uso de aguas pluviales y paneles solares.
 
 ###### Artículo 21 Bis 12-D.
 
@@ -663,53 +706,59 @@ Derivado de las operaciones señaladas en el párrafo anterior, las empresas y/o
 
 Los convenios señalados en el artículo 21 Bis 12-E deberán ser publicados en el Periódico Oficial del Estado de Nuevo León, en un plazo no mayor a 30 días naturales a partir de su celebración.
 
-###### Artículo 21 Bis 13.
+###### Artículo 21 Bis-13.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 1998*
 
 El pago de este impuesto deberá efectuarse en la oficina recaudadora municipal correspondiente o en los lugares que la Tesorería Municipal determine.
 
-###### Artículo 21 Bis 14.
+###### Artículo 21 bis-14.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 1986*
+*REFORMADO PRIMER PARRAFO, P.O. 31 DE DICIEMBRE DE 1986*
 
 La autoridad fiscal municipal tendrá acción real para el cobro del Impuesto Predial y de las prestaciones accesorias a este.
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 1983*
 
-En consecuencia, el procedimiento administrativo de ejecución que establece el Código Fiscal del Estado afectará a los predios directamente, quienquiera que sea el propietario o poseedor. No quedan comprendidas en esta disposición las multas que se impongan cuando se incurra en infracciones al presente Capítulo.
+En consecuencia, el procedimiento administrativo de ejecución que establece el Código Fiscal del Estado afectara a los predios directamente, quienquiera que sea el propietario o poseedor . No quedan comprendidas en esta disposición las multas que se impongan cuando se incurra en infracciones al presente Capitulo.
 
-###### Artículo 21 Bis 15.
+###### Artículo 21 Bis-15.
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2002*
 
 Los Notarios Públicos, Jueces y demás funcionarios autorizados por la Ley para dar Fé Pública y autorizar en forma definitiva, escrituras en que se hagan constar contratos, convenios o resoluciones judiciales o administrativas, cuyo objeto sean predios ubicados en el Estado, deberán exigir constancia de no adeudo, para cuyo efecto se deberá presentar el documento de pago correspondiente. A los fedatarios públicos que incumplan lo dispuesto anteriormente, se les impondrá una sanción de 100 a 150 cuotas.
 
-###### Artículo 21 Bis 16.
+###### Artículo 21 bis-16.
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 1996*
+*REFORMADO PRIMER PARRAFO, P.O. 27 DE DICIEMBRE DE 1996*
 
 En los casos de predios no registrados en los padrones de la Secretaría de Finanzas y Tesorería General del Estado, por causa imputable al sujeto del impuesto, se hará el cobro por cinco años anteriores a la fecha en que la autoridad fiscal tenga conocimiento de la existencia del predio.
 
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 1996*
+
 Tratándose de construcciones no manifestadas, si no se pudiera fijar con precisión la fecha desde la cual se omitió el aviso correspondiente, se hará el cobro del impuesto por los cinco años anteriores a la fecha en que se tenga conocimiento de la ocultación, salvo que el interesado pruebe que la omisión data de fecha posterior.
+
+*ADICIONADO, P.O. 27 DE DICIEMBRE DE 1996*
 
 Corresponde a los contribuyentes determinar las diferencias de construcción a manifestar respecto a lo señalado en el párrafo anterior y en caso de no realizarlo, la autoridad fiscal lo determinará y aplicará directamente al predio de que se trate, dando aviso de este hecho al contribuyente.
 
-###### Artículo 21 Bis 17.
+###### Artículo 21 bis-17.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 1999*
 
 Los documentos para el pago del Impuesto Predial que expida la Secretaría de Finanzas y Tesorería General del Estado o la Tesorería Municipal, sólo tendrán efectos en relación con este mismo impuesto.
 
-##### Sección SEPTIMA · DE LAS MANIFESTACIONES Y AVISOS
+##### SECCION SEPTIMA · De las Manifestaciones y Avisos
 
-###### Artículo 21 Bis 18.
+*ADICIONADA CON LOS ARTICULOS QUE LA INTEGRAN, P.O. 30 DE DICIEMBRE DE 1983*
+
+###### Artículo 21 Bis-18.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 1998*
 
 Las manifestaciones y avisos que los particulares, notarios públicos, jueces y demás fedatarios, deban presentar para efectos de este impuesto, se harán en las formas oficiales y se presentarán expresando todos los datos y acompañando los documentos o planos que se requieran, ante la Secretaría de Finanzas y Tesorería General del Estado y/o en la Tesorería Municipal correspondiente.
 
-###### Artículo 21 Bis 19.
+###### Artículo 21 bis-19.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 1986*
 
@@ -717,7 +766,7 @@ Cuando en las manifestaciones o avisos exigidos, no se expresen los datos o no s
 
 Si transcurre dicho plazo y no se expresan los datos o no se presentan los documentos o planos a que se refiere el párrafo anterior, dicha autoridad no tomará en cuenta estas manifestaciones o avisos, sin perjuicio de imponer al infractor las sanciones que procedan.
 
-###### Artículo 21 Bis 20.
+###### Artículo 21 bis-20.
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 1983*
 
@@ -727,15 +776,15 @@ Las manifestaciones a que alude este Capítulo y la Ley del Catastro, respecto d
 
 También se consideran comprendidas en este Artículo las manifestaciones de división o fusión de predios en que no se opere traslado de dominio alguno, porque las porciones del predio dividido no salgan del dominio del propietario o porque los predios fusionados sean de un solo propietario. Los Notarios Públicos, Jueces y demás fedatarios que autoricen dichas escrituras, tendrán obligación de manifestar también esos contratos, resoluciones o actos a la Secretaría de Finanzas y Tesorería General del Estado, dentro del mismo término que establece el párrafo anterior.
 
-*DEROGADO ÚLTIMO PÁRRAFO, P.O. 27 DE DICIEMBRE DE 1996*
+*DEROGADO ULTIMO PARRAFO, P.O. 27 DE DICIEMBRE DE 1996*
 
-###### Artículo 21 Bis 21.
+###### Artículo 21 bis-21.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 1986*
 
-Los sujetos del impuesto están obligados a manifestar a la Secretaría de Finanzas y Tesorería General del Estado los cambios de domicilio dentro de los quince días siguientes a aquél en que se efectúen. Si no lo hicieren, se tendrá como domicilio para todos los efectos legales el que hubieren señalado anteriormente o, en su defecto, el predio objeto del impuesto.
+Los sujetos del impuesto están obligados a manifestar a la Secretaría de Finanzas y Tesorería General del Estado, los cambios de domicilio dentro de los quince días siguientes a aquél en que se efectúen. Si no lo hicieren, se tendrá como domicilio para todos los efectos legales el que hubieren señalado anteriormente o, en su defecto, el predio objeto del impuesto.
 
-#### Capítulo II · IMPUESTO SOBRE TRASLACION DE DOMINIO
+#### CAPITULO II · IMPUESTO SOBRE TRASLACION DE DOMINIO
 
 ###### Artículo 22.
 
@@ -769,11 +818,17 @@ Los sujetos del impuesto están obligados a manifestar a la Secretaría de Finan
 
 (DEROGADO, P.O. 29 DE DICIEMBRE DE 1995)
 
-#### Capítulo I BIS · (SIC)
+*ADICIONADO CON SUS ARTICULOS QUE LO INTEGRAN, P.O. 30 DE DICIEMBRE DE 1981*
+
+*N. DE E. El Periódico Oficial del 30 de diciembre del 1981 dice por error: ´´Se adiciona Capitulo I Bis´´ siendo II Bis.*
+
+#### CAPITULO I BIS · (SIC)
+
+IMPUESTO SOBRE ADQUICISION DE INMUEBLES
 
 ###### Artículo 28 bis.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE DICIEMBRE DE 2016*
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
 Están obligados al pago del Impuesto Sobre Adquisición de Inmuebles, las personas físicas o morales que adquieran inmuebles que consistan solo el suelo, o en el suelo con construcciones o instalaciones adheridas a él, ubicados en el territorio del Estado, así como los derechos relacionados con los mismos, a que este impuesto se refiere. El impuesto se calculará aplicando la tasa del 3% al valor gravable del inmueble.
 
@@ -783,69 +838,61 @@ Es base de este impuesto el valor gravable, que será el valor que resulte mayor
 
 ###### Artículo 28 bis-1.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE DICIEMBRE DE 2016*
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-En la adquisición de inmuebles cuyo valor gravable no exceda dentro de 30 cuotas elevadas al año y siempre que el adquiriente sea persona física y no posea otro bien raíz en el Estado, cubrirá el impuesto aplicando la tase (sic) del 3% al valor del inmueble, después de reducirlo en 15 cuotas elevadas al año. Para efectos de la no-propiedad de predios, bastará que el interesado manifieste bajo protesta de decir verdad que no es propietario o poseedor de otro bien inmueble en el Estado, conservando el Municipio sus facultades de comprobación.
+En la adquisición de inmuebles cuyo valor gravable no exceda dentro de 30 cuotas elevadas al año y siempre que el adquiriente sea persona física y no posea otro bien raíz en el Estado, cubrirá el impuesto aplicando la tase del 3% al valor del inmueble, después de reducirlo en 15 cuotas elevadas al año. Para efectos de la no-propiedad de predios, bastará que el interesado manifieste bajo protesta de decir verdad que no es propietario o poseedor de otro bien inmueble en el Estado, conservando el Municipio sus facultades de comprobación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE DICIEMBRE DE 1998*
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 1998*
 
-El Impuesto sobre adquisición de inmuebles se cubrirá a una tarifa única especial por cada inmueble equivalente a 7 cuotas, en los siguientes casos:
+El impuesto sobre adquisición de inmuebles se cubrirá a una tarifa única especial por cada inmueble equivalente a 7 cuotas, en los siguientes casos:
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2016*
 
-I. En las adquisiciones realizadas por instituciones de beneficencia privada y asociaciones civiles constituidas legalmente en los términos de la Ley de la Beneficencia Privada para el Estado de Nuevo León, y certificadas por la Junta de Beneficencia Privada del Estado de Nuevo León, respecto de bienes destinados exclusivamente a sus fines.
+I.- En las adquisiciones realizadas por instituciones de beneficencia privada y asociaciones civiles constituidas legalmente en los términos de la Ley de la Beneficencia Privada para el Estado de Nuevo León, y certificadas por la Junta de Beneficencia Privada del Estado de Nuevo León, respecto de bienes destinados exclusivamente a sus fines.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE DICIEMBRE DE 2002*
+*REFORMADA PRIMER PARRAFO, P.O. 27 DE DICIEMBRE DE 2002*
 
-II. En las adquisiciones hechas por instituciones públicas de enseñanza y establecimientos de enseñanza propiedad de particulares que tengan autorización o reconocimiento de validez oficial de estudios en los términos de la Ley General de Educación y de la Ley de Educación del Estado, por los bienes destinados exclusivamente a sus fines educativos.
+II.- En las adquisiciones hechas por instituciones públicas de enseñanza y establecimientos de enseñanza propiedad de particulares que tengan autorización o reconocimiento de validez oficial de estudios en los términos de la Ley General de Educación y de la Ley de Educación del Estado, por los bienes destinados exclusivamente a sus fines educativos.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 1998*
+*ADICIONADO, P.O. 30 DE DICIEMBRE DE 1998*
 
 No quedan comprendidos dentro de este beneficio, los predios destinados a usos distintos de aulas, laboratorios o instalaciones similares de dichos planteles educativos. Tratándose de instalaciones deportivas, culturales o de otra índole, no gozarán de este beneficio, en caso de que las mismas sean utilizadas además para la realización de eventos no gratuitos, distintos de los eventos que realice la propia institución educativa con motivo de la práctica de la enseñanza correspondiente.
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 1991*
 
-III. En las donaciones entre cónyuges y en las adquisiciones que se realicen al constituir o disolver la sociedad conyugal, así como en el acto en que se cambien las capitulaciones matrimoniales.
+III.- En las donaciones entre cónyuges y en las adquisiciones que se realicen al constituir o disolver la sociedad conyugal, así como en el acto en que se cambien las capitulaciones matrimoniales.
 
-*REFORMADA, P.O. 30 DE DICIEMBRE DE 1983*
+IV. - En las adquisiciones realizadas por partidos y asociaciones políticas, para su uso propio.
 
-IV. En las adquisiciones realizadas por partidos y asociaciones políticas, para su uso propio.
+V.- En las adquisiciones que hagan las Juntas de Mejoramiento Moral, Cívico y Material, previa autorización del Ayuntamiento respectivo.
 
-*REFORMADA, P.O. 30 DE DICIEMBRE DE 1983*
-
-V. En las adquisiciones que hagan las Juntas de Mejoramiento Moral, Cívico y Material, previa autorización del Ayuntamiento respectivo.
-
-VI. (DEROGADA, P.O. 27 DE DICIEMBRE DE 2005)
+VI.- SE DEROGA.(P.O. 27 DE DICIEMBRE DE 2005)
 
 *REFORMADA, P.O. 26 DE DICIEMBRE DE 2003*
 
-VII. En las adquisiciones realizadas por entes u organismos públicos creados para solucionar el problema de la vivienda y de la tenencia legal de la tierra, y en las adquisiciones realizadas por o con personas sin fines de lucro que lleven a cabo programas concretos, con finalidades y características iguales o similares, así como las personas que resulten directamente beneficiadas con dichos programas, siempre y cuando estas personas no sean propietarias o poseedoras de otro bien inmueble en el Estado y que lo destinen para su habitación.
+VII.- En las adquisiciones realizadas por entes u organismos públicos creados para solucionar el problema de la vivienda y de la tenencia legal de la tierra, y en las adquisiciones realizadas por o con personas sin fines de lucro que lleven a cabo programas concretos, con finalidades y características iguales o similares, así como las personas que resulten directamente beneficiadas con dichos programas, siempre y cuando estas personas no sean propietarias o poseedoras de otro bien inmueble en el Estado y que lo destinen para su habitación.
 
-VIII. (DEROGADA, P.O. 26 DE DICIEMBRE DE 2003)
+VIII.- (DEROGADA P.O. 26 DE DICIEMBRE DE 2003.)
 
-*REFORMADA, P.O. 30 DE DICIEMBRE DE 1983*
+IX.- En las adquisiciones por informaciones ad-perpetuam y sentencias judiciales que impliquen reconocimiento de posesión de inmuebles, cuyo destino sea el señalado en las Fracciones VII y VIII.
 
-IX. En las adquisiciones por informaciones ad-perpetuam y sentencias judiciales que impliquen reconocimiento de posesión de inmuebles, cuyo destino sea el señalado en las Fracciones VII y VIII.
-
-*REFORMADA, P.O. 30 DE DICIEMBRE DE 1983*
-
-X. En las adquisiciones, derechos o renta a perpetuidad de los lotes en los panteones municipales.
+X.- En las adquisiciones, derechos o renta a perpetuidad de los lotes en los panteones municipales.
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2000*
 
-XI. En las adquisiciones de bienes del dominio privado que realicen los Municipios y las entidades paraestatales de los Municipios.
+XI.- En las adquisiciones de bienes del dominio privado que realicen los Municipios y las entidades paraestatales de los Municipios.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ENERO DE 2007*
+*REFORMADA, P.O. 13 DE ENERO DE 2007*
 
-XII. En las adquisiciones de viviendas cuyo valor gravabable (sic), no exceda de 15 cuotas elevadas al año, siempre que el adquiriente sea una persona física y que no sea propietario o poseedor de otro bien inmueble en el Estado.
+XII.- En las adquisiciones de viviendas cuyo valor gravabable, no exceda de 15 cuotas elevadas al año, siempre que el adquiriente sea una persona física y que no sea propietario o poseedor de otro bien inmueble en el Estado.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2001) (REPUBLICADO, P.O. 4 DE JULIO DE 2013*
+*REFORMADO, P.O. 04 DE JULIO DE 2013*
 
 También se cubrirá la tarifa especial en las adquisiciones de vivienda cuyo valor más alto entre el valor de adquisición y el valor catastral, no exceda de 9,398 cuotas, siempre que el adquirente sea jubilado o pensionado y que no sea propietario o poseedor de otro bien inmueble en el Estado.
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 1983*
 
-XIII. En las adquisiciones que se realicen por causa de muerte.
+XIII.- En las adquisiciones que se realicen por causa de muerte.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 1999*
 
@@ -853,15 +900,15 @@ Cuando uno o más coherederos adquieran porciones mayores a la parte heredada co
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 1992*
 
-XIV. En las donaciones que se hagan entre ascendientes y descendientes en línea recta, así como en las que se hagan entre el adoptante y el adoptado, entre sus respectivos ascendientes y descendientes en línea recta, y entre éstos y aquéllos. En el caso de que el inmueble forme parte de la sociedad conyugal del ascendiente o del descendiente, la tarifa especial operará respecto de la totalidad de los derechos de la sociedad conyugal relacionados con el inmueble.
+XIV.- En las donaciones que se hagan entre ascendientes y descendientes en línea recta, así como en las que se hagan entre el adoptante y el adoptado, entre sus respectivos ascendientes y descendientes en línea recta, y entre éstos y aquéllos. En el caso de que el inmueble forme parte de la sociedad conyugal del ascendiente o del descendiente, la tarifa especial operará respecto de la totalidad de los derechos de la sociedad conyugal relacionados con el inmueble.
 
-*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2001) (REPUBLICADO, P.O. 4 DE JULIO DE 2013*
+*REFORMADO, P.O. 04 DE JULIO DE 2013*
 
 Los predios a los que se les haya aplicado la tarifa especial que señala esta fracción únicamente se les podrá aplicar nuevamente este beneficio, cuando hayan transcurrido 2 años a partir de la fecha de escrituración de la anterior donación.
 
 *ADICIONADA, P.O. 30 DE DICIEMBRE DE 1998*
 
-XV. En las adquisiciones realizadas por asociaciones religiosas, respecto de bienes destinados exclusivamente a sus fines.
+XV.- En las adquisiciones realizadas por asociaciones religiosas, respecto de bienes destinados exclusivamente a sus fines.
 
 *ADICIONADO, P.O. 29 DE DICIEMBRE DE 2000*
 
@@ -871,7 +918,7 @@ En cualquier tiempo en que la Tesorería Municipal advierta que los contribuyent
 
 Para efectos de la no-propiedad de predios, bastará que el interesado manifieste bajo protesta de decir verdad que no es propietario o poseedor de otro bien inmueble en el Estado, conservando el Municipio sus facultades de comprobación, por lo que en caso de falsedad en la declaración manifestada, el interesado será acreedor a una sanción del 50% al 100% de la contribución omitida.
 
-*NOTA: EL 21 DE NOVIEMBRE DE 2017, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VIII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 109/2017, DECLARÓ LA INVALIDEZ DEL DECRETO 232 POR EL QUE SE ADICIONA UN ÚLTIMO PÁRRAFO A ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 21 DE NOVIEMBRE DE 2017 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+(NOTA: EL 21 DE NOVIEMBRE DE 2017, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VIII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 109/2017, DECLARÓ LA INVALIDEZ DEL DECRETO 232 POR EL QUE SE ADICIONA UN ÚLTIMO PÁRRAFO A ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 21 DE NOVIEMBRE DE 2017 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).
 
 [En cuanto a los efectos de esta declaración de invalidez ver la tesis jurisprudencial que lleva por rubro y datos de identificación: "CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SOLO TENDRÁ EFECTOS PARA LAS PARTES." (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249).
 
@@ -881,59 +928,63 @@ CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVA
 
 SE FACULTA A LOS AYUNTAMIENTOS PARA PODER OTORGAR UN SUBSIDIO POR HASTA EL 100% SOBRE EL EXCEDENTE DEL 2% DE LA TASA DEL IMPUESTO SOBRE ADQUISICIÓN DE INMUEBLES.
 
-###### Artículo 28 Bis 2.
-
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 1981*
+
+*NOTA: EL 21 DE NOVIEMBRE DE 2017, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VIII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 109/2017, DECLARÓ LA INVALIDEZ DEL DECRETO 232 POR EL QUE SE ADICIONA UN ÚLTIMO PÁRRAFO A ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 21 DE NOVIEMBRE DE 2017 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+
+###### Artículo 28 Bis 2.
 
 Para efectos de este impuesto se entiende por adquisición, la que se derive de:
 
 *REFORMADA, P.O. 13 DE ENERO DE 2007*
 
-I. Todo acto por el que se trasmitan la propiedad, o cualquiera de sus modalidades, incluyendo derechos de copropiedad, así como la aportación a toda clase de asociaciones y sociedades.
+I.- Todo acto por el que se transmita la propiedad, o cualquiera de sus modalidades, incluyendo derechos de copropiedad, así como la aportación a toda clase de asociaciones y sociedades.
 
-II. La compra-venta en la que el vendedor se reserve la propiedad, aún cuando la transferencia de ésta opere con posterioridad.
+II.- La compra–venta en la que el vendedor se reserve la propiedad, aún cuando la transferencia de ésta opere con posterioridad.
 
-III. La promesa de adquirir, cuando se pacte que el futuro comprador entrará en posesión de los bienes o que el futuro vendedor recibirá el precio de la venta o parte de él antes de que se celebre el contrato prometido.
+III.- La promesa de adquirir, cuando se pacte que el futuro comprador entrará en posesión de los bienes o que el futuro vendedor recibirá el precio de la venta o parte de él antes de que se celebre el contrato prometido.
 
-IV. La cesión de derechos del comprador o del futuro comprador en los casos de las Fracciones II y III que anteceden.
+IV.- La cesión de derechos del comprador o del futuro comprador en los casos de las Fracciones II y III que anteceden.
 
 *REFORMADA, P.O. 13 DE ENERO DE 2007*
 
-V. Fusión y escisión de sociedades. En el caso de escisión no se considera adquisición cuando los accionistas propietarios de las acciones con derecho a voto, de la sociedad escindente y de las escindidas, sean los mismos y con la misma participación, durante un periodo de cinco años posteriores a la fecha en que se realice la escisión; siempre y cuando mantengan la misma participación en el capital.
+V.- Fusión y escisión de sociedades. En el caso de escisión no se considera adquisición cuando los accionistas propietarios de las acciones con derecho a voto, de la sociedad escindente y de las escindidas, sean los mismos y con la misma participación, durante un período de cinco años posteriores a la fecha en que se realice la escisión; siempre y cuando mantengan la misma participación en el capital.
 
-VI. La dación en pago y la liquidación, reducción de capital, pago en especie de remanentes, utilidades o dividendos de asociaciones o sociedades civiles o mercantiles.
+VI.- La dación en pago y la liquidación, reducción de capital, pago en especie de remanentes, utilidades o dividendos de asociaciones o sociedades civiles o mercantiles.
 
-VII. Constitución de usufructo, transmisión de éste o de la nuda propiedad, así como la extinción del usufructo temporal.
+VII.- Constitución de usufructo, transmisión de éste o de la nuda propiedad, así como la extinción del usufructo temporal.
 
-VIII. Prescripción positiva.
+VIII.- Prescripción positiva.
 
-IX. La cesión de derechos del heredero o legatario, cuando entre los bienes de la sucesión haya inmuebles, en la parte relativa y en proporción a éstos.
+IX.- La cesión de derechos del heredero o legatario, cuando entre los bienes de la sucesión haya inmuebles, en la parte relativa y en proporción a éstos.
 
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 1986*
+*REFORMADA,P.O. 31 DE DICIEMBRE DE 1986*
 
-X. Enajenación a través de fideicomiso, en los términos del Código Fiscal del Estado. La transmisión de dominio de un inmueble, en ejecución de un fideicomiso, causará el Impuesto Sobre Adquisición de Inmuebles, salvo cuando ésta se haga en favor del o de los fideicomisarios designados en el acto constitutivo del fideicomiso, o de los adquirientes de los derechos del fideicomisario por cualquier título, siempre que en la constitución o adquisición se haya cubierto el impuesto correspondiente.
+X.- Enajenación a través de fideicomiso, en los términos del Código Fiscal del Estado. La transmisión de dominio de un inmueble, en ejecución de un fideicomiso, causará el Impuesto Sobre Adquisición de Inmuebles, salvo cuando ésta se haga en favor del o de los fideicomisarios designados en el acto constitutivo del fideicomiso, o de los adquirientes de los derechos del fideicomisario por cualquier título, siempre que en la constitución o adquisición se haya cubierto el impuesto correspondiente.
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 1998*
 
-XI. En las adquisiciones, derechos o renta a cualquier plazo, de los lotes en los panteones.
+XI.- En las adquisiciones, derechos o renta a cualquier plazo, de los lotes en los panteones.
 
 *ADICIONADA, P.O. 30 DE DICIEMBRE DE 1998*
 
-XII. La realizada a través de la celebración de poderes irrevocables para actos de dominio siempre y cuando el apoderado no lo ejerza en el término de 6 meses.
-
-*ADICIONADA, P.O. 27 DE DICIEMBRE DE 2002*
-
-XIII. La adjudicación mediante laudo laboral.
-
-*ADICIONADA, P.O. 13 DE ENERO DE 2007*
-
-XIV. La que se realiza en la constitución, transmisión o extinción de un derecho real de superficie.
+XII.- La realizada a través de la celebración de poderes irrevocables para actos de dominio siempre y cuando el apoderado no lo ejerza en el término de 6 meses.
 
 En las permutas se considerará que se efectúan dos adquisiciones.
 
+*ADICIONADA, P.O. 27 DE DICIEMBRE DE 2002*
+
+XIII.- La adjudicación mediante laudo laboral.
+
+*ADICIONADA, P.O. 13 DE ENERO DE 2007*
+
+XIV.- La que se realiza en la constitución, transmisión o extinción de un derecho real de superficie.
+
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 1990*
 
-En las adquisiciones efectuadas a través de arrendamiento financiero, cuando el arrendatario ejerza su opción de compra, se considerarán como una sola adquisición las realizadas por la arrendadora y por el arrendatario financieros (sic), siempre que se demuestre que fue cubierto el impuesto correspondiente a la adquisición efectuada por la arrendadora financiera. Consecuentemente, en estos casos no se generará el impuesto a cargo del arrendatario financiero.
+En las adquisiciones efectuadas a través de arrendamiento financiero, cuando el arrendatario ejerza su opción de compra, se considerarán como una sola adquisición las realizadas por la arrendadora y por el arrendatario financieros, siempre que se demuestre que fue cubierto el impuesto correspondiente a la adquisición efectuada por la arrendadora financiera. Consecuentemente, en estos casos no se generará el impuesto a cargo del arrendatario financiero.
+
+*DEROGADO ULTIMO PARRAFO, P.O.31 DE DICIEMBRE DE 1993*
 
 *REFORMADO, P.O. 13 DE ENERO DE 2007*
 
@@ -945,17 +996,21 @@ Si el arrendatario financiero se encuentra en los supuestos previstos en el art�
 
 En la determinación de este impuesto se deberán seguir las reglas siguientes:
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2001) (REPUBLICADO, P.O. 4 DE JULIO DE 2013*
+*REFORMADA, P.O. 04 DE JULIO DE 2013*
 
-I. Para efectos de este impuesto, se utilizará el salario mínimo general de la zona económica en donde se encuentre ubicado el inmueble, vigente al momento en que se pague el impuesto.
+I.- Para efectos de este impuesto, se utilizará el salario mínimo general de la zona económica en donde se encuentre ubicado el inmueble, vigente al momento en que se pague el impuesto.
+
+*DEROGADO, P.O. 26 DE DICIEMBRE DE 2001*
 
 *REFORMADO, P.O. 13 DE ENERO DE 2007*
 
-El Valor Catastral que se utilice para la determinación de este impuesto, será el vigente al momento en que se pague el impuesto.
+El Valor Catastral que se utilice para la determinación de este impuesto será el vigente al momento en que se pague el impuesto.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE DICIEMBRE DE 2005*
+*DEROGADO , P.O. 26 DE DICIEMBRE DE 2001*
 
-II. Cuando con motivo de la adquisición, el adquiriente asuma la obligación de pagar una o más deudas o de perdonarlas, el importe de ellas se considerará parte del valor de operación pactado. En el valor de operación se deberán incluir las demás cantidades que se cobren o carguen al adquiriente o reciba el enajenante por cualquier otro concepto relacionado con la adquisición del inmueble.
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 2005*
+
+II.- Cuando con motivo de la adquisición, el adquiriente asuma la obligación de pagar una o más deudas o de perdonarlas, el importe de ellas se considerará parte del valor de operación pactado. En el valor de operación se deberán incluir las demás cantidades que se cobren o carguen al adquiriente o reciba el enajenante por cualquier otro concepto relacionado con la adquisición del inmueble.
 
 *REFORMADO, P.O. 26 DE DICIEMBRE DE 2003*
 
@@ -969,9 +1024,9 @@ Para los fines del Impuesto sobre Adquisición de Inmuebles, se considera que el
 
 Cuando el valor de operación se pacte en moneda extranjera, el tipo de cambio se determinará al que se indique en el contrato privado o la escritura pública correspondiente, o en su defecto, de acuerdo al que rija el día de firma del contrato, en su caso el día de firma de la escritura, conforme al que se publicó por el Banco de México, en el Diario Oficial de la Federación.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE DICIEMBRE DE 2005*
+*REFORMADA PRIMER PARRAFO, P.O. 27 DE DICIEMBRE DE 2005*
 
-III. En las adquisiciones que se hagan constar en escrituras públicas, actas fuera de protocolo o cualquier otro instrumento o contrato en que intervengan los notarios, jueces corredores y demás fedatarios que por disposición legal tengan funciones notariales, calcularán el impuesto bajo su responsabilidad, haciendo constar en la escritura o documento el procedimiento para su cálculo y lo declararán y enterarán mediante la formulación de una nota oficial, conforme al modelo autorizado; la nota declaratoria deberá estar firmada por el fedatario conjuntamente con el contribuyente, debiendo señalarse domicilio común para el efecto de oír y recibir notificaciones en el Municipio donde se ubique el inmueble adquirido. Si se omite el señalamiento del domicilio para recibir notificaciones en los términos señalados en este párrafo, la Tesorería Municipal podrá notificar por estrados las resoluciones respectivas. Si el impuesto es cubierto directamente por el contribuyente, el fedatario hará constar tal circunstancia en la escritura del documento en que intervenga, antes de proceder a autorizar dicho instrumento. En el documento que se presente para su inscripción en el Registro Público de la Propiedad y del Comercio, los fedatarios insertarán los datos del recibo oficial o declaración de pago del impuesto correspondiente.
+III.- En las adquisiciones que se hagan constar en escrituras públicas, actas fuera de protocolo o cualquier otro instrumento o contrato en que intervengan los notarios, jueces, corredores, y demás fedatarios que por disposición legal tengan funciones notariales, calcularán el impuesto bajo su responsabilidad, haciendo constar en la escritura o documento el procedimiento para su cálculo y lo declararán y enterarán mediante la formulación de una nota oficial, conforme al modelo autorizado; la nota declaratoria deberá estar firmada por el fedatario conjuntamente con el contribuyente, debiendo señalarse domicilio común para el efecto de oír y recibir notificaciones en el Municipio donde se ubique el inmueble adquirido. Si se omite el señalamiento del domicilio para recibir notificaciones en los términos señalados en este párrafo, la Tesorería Municipal podrá notificar por estrados las resoluciones respectivas. Si el impuesto es cubierto directamente por el contribuyente, el fedatario hará constar tal circunstancia en la escritura del documento en que intervenga, antes de proceder a autorizar dicho instrumento. En el documento que se presente para su inscripción en el Registro Público de la Propiedad y del Comercio, los fedatarios insertarán los datos del recibo oficial o declaración de pago del impuesto correspondiente.
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 1988*
 
@@ -979,23 +1034,21 @@ En los demás casos, los contribuyentes pagarán el impuesto mediante la formula
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 1991*
 
-Los fedatarios públicos, dentro del mes siguiente a la fecha en que se autorice la escritura o se levante el acta fuera de protocolo respectiva (sic), darán aviso a la Tesorería Municipal correspondiente, de los poderes irrevocables para la venta de inmuebles ubicados en el Estado, que se otorguen o ratifiquen ante su fe, cuando no se especifique en ellos el nombre del adquirente. La omisión a la presentación oportuna del aviso se sancionará con multa de 10 a 20 veces el salario mínimo general diario, vigente en la zona económica en donde se encuentre el inmueble.
+Los fedatarios públicos, dentro del mes siguiente a la fecha en que se autorice la escritura o se levante el acta fuera de protocolo respectiva, darán aviso a la Tesorería Municipal correspondiente, de los poderes irrevocables para la venta de inmuebles ubicados en el Estado, que se otorguen o ratifiquen ante su fe, cuando no se especifique en ellos el nombre del adquirente. La omisión a la presentación oportuna del aviso se sancionará con multa de 10 a 20 veces el salario mínimo general diario, vigente en la zona económica en donde se encuentre el inmueble.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 1992*
 
-Se presentará declaración por todas las adquisiciones aún cuando no haya impuesto que enterar. La nota oficial se presentará en original, firmado por el contribuyente o responsable solidario, y 3 copias en la oficina receptora o institución bancaria autorizada.
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 1986*
+Se presentará declaración por todas las adquisiciones aún cuando no haya impuesto que enterar. La nota oficial se presentará en original firmado por el contribuyente o responsable solidario, y 3 copias en la oficina receptora o institución bancaria autorizada.
 
 Los fedatarios no estarán obligados a enterar el impuesto cuando consignen en escrituras públicas operaciones por las que ya se hubiera pagado el impuesto y acompañen a su declaración copia de aquélla con la que se efectuó dicho pago.
 
-IV. (DEROGADA, P.O. 30 DE DICIEMBRE DE 1991)
+IV.- (DEROGADA, P.O. 30 DE DICIEMBRE DE 1991)
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 1998*
 
 El enajenante responde solidariamente del impuesto que deba pagar el adquirente, cesando su responsabilidad desde el momento en que compruebe fehacientemente ante la Tesorería Municipal, mediante los elementos de prueba que ésta exija, que ha recibido el pago total del precio pactado en la operación de enajenación, siempre y cuando la operación se haya elevado a escritura pública.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2001) (REPUBLICADO, P.O. 4 DE JULIO DE 2013*
+*REFORMADO, P.O. 04 DE JULIO DE 2013*
 
 El plazo para computar la extinción de las facultades de las autoridades fiscales a que se refiere el artículo 67 del Código Fiscal del Estado se iniciará a partir de la fecha en que se presente la declaración del impuesto ante la Tesorería Municipal.
 
@@ -1009,31 +1062,39 @@ En el supuesto de que en la declaración del Impuesto Sobre Adquisición de Inmu
 
 *REFORMADO, P.O. 13 DE ENERO DE 2007*
 
-Los Notarios Públicos tendrán la obligación de presentar a las Tesorerías Municipales que correspondan, conjuntamente con la declaración del impuesto, todos los elementos que se requieran para la determinación del impuesto, así como una copia del pago del impuesto predial, y en su caso del impuesto sobre aumento de valor y mejoría específica de la propiedad. También tendrán la obligación de presentar un informe detallado a más tardar durante el mes de enero de cada año, correspondiente al año anterior, sobre las escrituras públicas y cualquier otro documento en que se transmita la propiedad de bienes inmuebles, en los que hubiesen intervenido y que por alguna razón, no fueron inscritos en el Registro Público de la Propiedad y del Comercio y que por consecuencia no estuviese cubierto el Impuesto Sobre Adquisición de Inmuebles. Cuando no se cumpla con la presentación del informe se entenderá para todos los efectos legales que no existen escrituras u otros documentos pendientes de pago del Impuesto.
+Los Notarios Públicos tendrán la obligación de presentar a las Tesorerías Municipales que correspondan, conjuntamente con la declaración del impuesto, todos los elementos que se requieran para la determinación del impuesto, así como una copia del pago del impuesto predial, y en su caso del impuesto sobre aumento de valor y mejoría específica de la propiedad. También tendrán la obligación de presentar un informe detallado a más tardar durante el mes de enero de cada año, correspondiente al año anterior, sobre las escrituras públicas y cualquier otro documento en que se transmita la propiedad de bienes inmuebles, en los que hubiesen intervenido y que por alguna razón, no fueron inscritos en el Registro Público de la Propiedad y del Comercio y que por consecuencia no estuviese cubierto el Impuesto Sobre Adquisición de Inmuebles. Cuando no se cumpla con la presentación del informe se entenderá para todos los efectos legales que no existen escrituras u otros documentos pendientes de pago del impuesto.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 1999*
 
 En caso de no cumplir con lo anterior o haber cumplido en forma parcial, con la obligación descrita en el párrafo anterior, se impondrá al Notario correspondiente una sanción de 100 a 200 cuotas.
 
-###### Artículo 28 Bis 4.
+###### Artículo 28 bis-4.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 1983*
 
 El pago del impuesto deberá hacerse:
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2001) (REPUBLICADO, P.O. 4 DE JULIO DE 2013*
+*REFORMADA, P.O. 04 DE JULIO DE 2013*
 
-I. Dentro de los 60 días naturales seguidos a aquél en que:
+I.- Dentro de los 60 días naturales seguidos a aquél en que:
 
-a) Se constituya o adquiera el usufructo o la nuda propiedad. En el caso de usufructo temporal, cuando se extinga.
+*REFORMADO, P.O. 04 DE JULIO DE 2013*
+
+a) Se constituya o adquiera el usufructo o la nuda propiedad.
+
+En el caso de usufructo temporal, cuando se extinga.
+
+*REFORMADO, P.O. 04 DE JULIO DE 2013*
 
 b) Se cedan los derechos hereditarios o al enajenarse bienes por la sucesión.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 1986*
 
-c) Se realicen los supuestos de enajenación en los términos del Código Fiscal del Estado, tratándose de adquisiciones efectuadas a través de fideicomiso.
+c) Se realicen los supuestos de enajenación en los términos del Código Fiscal del Estado,
 
-d). - (DEROGADA, P.O. 27 DE DICIEMBRE DE 2002)
+tratándose de adquisiciones efectuadas a través de fideicomiso.
+
+d).- (DEROGADA, P.O. 27 DE DICIEMBRE DE 2002)
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2002*
 
@@ -1041,23 +1102,23 @@ En los casos de prescripción positiva, de adjudicaciones y daciones en pago, el
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 1998*
 
-II. Dentro de los tres meses siguientes a aquél en que se presuma transmitido el dominio o celebrado el contrato prometido, en las adquisiciones previstas en el Artículo 28 Bis-2, fracciones II y III. Para este efecto, se presume transmitido el dominio o celebrado el contrato prometido cuando venza el plazo fijado en el contrato respectivo, salvo que se compruebe con instrumento público que el contrato fue rescindido. En caso de que dichas adquisiciones se hagan constar en escritura pública, el impuesto deberá cubrirse dentro de los 30 días siguientes a la fecha de firma de la escritura y en el caso de que ésta llegara a rescindirse, operará lo dispuesto en el Artículo 23 del Código Fiscal del Estado.
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 1993*
+II.- Dentro de los tres meses siguientes a aquél en que se presuma transmitido el dominio o celebrado el contrato prometido, en las adquisiciones previstas en el Artículo 28 Bis-2, fracciones II y III. Para este efecto, se presume transmitido el dominio o celebrado el contrato prometido cuando venza el plazo fijado en el contrato respectivo, salvo que se compruebe con instrumento público que el contrato fue rescindido. En caso de que dichas adquisiciones se hagan constar en escritura pública, el impuesto deberá cubrirse dentro de los 30 días siguientes a la fecha de firma de la escritura y en el caso de que ésta llegara a rescindirse, operará lo dispuesto en el Artículo23 del Código Fiscal del Estado.
 
 Cuando estas operaciones se hayan celebrado respecto de una vivienda o suelo urbanizado, que el adquirente pretenda utilizar como casa-habitación propia y no se posea otro bien raíz en el Estado, tendrá derecho a una prórroga adicional de tres meses para pagar el impuesto generado a su cargo, debiendo en todo caso cubrir los intereses correspondientes al plazo, conforme a la tasa prevista por la Ley de Ingresos de los Municipios del Estado.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1986*
 
-III. Dentro de los treinta días siguientes al momento de efectuarse la cesión de derechos, respecto del impuesto a cargo del cedente que se hubiere generado al adquirir sus derechos sobre el inmueble. El cesionario no responderá por este pago.
+III.- Dentro de los treinta días siguientes al momento de efectuarse la cesión de derechos, respecto del impuesto a cargo del cedente que se hubiere generado al adquirir sus derechos sobre el inmueble. El cesionario no responderá por este pago.
 
-*REFORMADA, P.O. 30 DE DICIEMBRE DE 1992*
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 1992*
 
-IV. En los casos no previstos en las fracciones anteriores, dentro del mes siguiente a aquél en que los contratantes firmen la escritura pública correspondiente, y si no están sujetos a esta formalidad, a partir del momento en que se adquiera el dominio conforme a las leyes.
+IV.- En los casos no previstos en las fracciones anteriores, dentro del mes siguiente a aquél en que los contratantes firmen la escritura pública correspondiente, y si no están sujetos a esta formalidad, a partir del momento en que se adquiera el dominio conforme a las leyes.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2001) (REPUBLICADO, P.O. 4 DE JULIO DE 2013*
+*REFORMADO, P.O. 04 DE JULIO DE 2013*
 
 La autoridad fiscal municipal por sí no podrá modificar el valor catastral; sin perjuicio de los demás derechos de fiscalización que aquélla conserva.
+
+*DEROGADO, P.O. 26 DE DICIEMBRE DE 2001*
 
 El impuesto se cubrirá en efectivo o mediante cheque certificado ante las oficinas receptoras de las Tesorerías Municipales donde se ubique el bien materia del impuesto o en las instituciones bancarias autorizadas por el Municipio correspondiente, localizadas en la circunscripción territorial del propio Municipio de que se trate. Cuando el pago se efectúe extemporáneamente, no podrá enterarse en instituciones bancarias.
 
@@ -1085,7 +1146,7 @@ El plazo de diez días señalado con anterioridad, más un plazo adicional de ci
 
 La Nota Declaratoria del Impuesto Sobre Adquisición de Inmuebles no se admitirá cuando se advierta cualquier irregularidad en ella o el impuesto, la actualización y demás accesorios no estén determinados correctamente.
 
-###### Artículo 28 Bis 5.
+###### Artículo 28 bis-5.
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 1989*
 
@@ -1097,9 +1158,9 @@ Las autoridades judiciales que dicten resoluciones en las que se transmita el do
 
 Los funcionarios adscritos a la Dirección del Registro Público de la Propiedad y del Comercio, no inscribirán documento público o privado alguno en donde conste la trasmisión del dominio de un inmueble, si no se demuestra el pago de este impuesto y se haya hecho constar en el documento a inscribir, los datos del recibo oficial o declaración de pago del impuesto correspondiente.
 
-###### Artículo 28 Bis 6.
+###### Artículo 28 bis-6.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2001) (REPUBLICADO, P.O. 4 DE JULIO DE 2013*
+*REFORMADO, P.O. 04 DE JULIO DE 2013*
 
 Cuando se adquieran derechos sobre un inmueble o una parte de la propiedad del mismo, la reducción a que se refiere el artículo 28 bis-1, se aplicará en la proporción que corresponda a la porción adquirida.
 
@@ -1111,17 +1172,17 @@ Además del enajenante, responderán solidariamente del pago de este impuesto, l
 
 Igualmente serán responsables solidarios las autoridades judiciales que dicten resoluciones en las que se transmita el dominio de uno o varios inmuebles, y no den el aviso a que se refiere el artículo 28 bis-5, párrafo segundo, de esta Ley, así como los funcionarios adscritos a la Dirección del Registro Público de la Propiedad y del Comercio que autoricen la inscripción de documentos públicos o privados, en donde conste la transmisión del dominio de un inmueble, sin haberse cerciorado del pago de este impuesto.
 
-###### Artículo 28 Bis 8.
+###### Artículo 28 bis-8.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2004*
 
 Para los efectos del Artículo anterior, cuando el enajenante, sea un fraccionador, desarrollador o urbanizador inmobiliario, estará obligado a remitir a la Tesorería Municipal, copia de los contratos de promesa de compra-venta y de cesiones de derecho, a más tardar dentro de los 30 días naturales siguientes a la fecha de su celebración. La omisión a la presentación oportuna de la documentación antes mencionada, se sancionará con multa de 10 a 20 cuotas, por cada convenio o contrato.
 
-#### Capítulo III · IMPUESTO SOBRE DIVERSIONES Y ESPECTACULOS PUBLICOS
+#### CAPITULO III · IMPUESTO SOBRE DIVERSIONES Y ESPECTACULOS PUBLICOS
 
 ###### Artículo 29.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE DICIEMBRE DE 1991*
+*REFORMADO PRIMER PARRAFO, P.O. 30 DE DICIEMBRE DE 1991*
 
 OBJETO.- La celebración de espectáculos públicos en el Estado, excepto cuando se realicen en restaurantes, bares, cabarets, salones de fiesta o de baile y centros nocturnos, siempre y cuando por la realización de espectáculos en estos establecimientos se cause el Impuesto al Valor Agregado.
 
@@ -1135,17 +1196,17 @@ Por espectáculo público debe entenderse toda función de esparcimiento, sea te
 
 SUJETOS:- Las personas físicas, morales o unidades económicas sin personalidad jurídica, que ordinaria o accidentalmente organicen o exploten espectáculos públicos.
 
-###### Artículo 30 Bis.
+###### Artículo 30 bis.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 1996*
 
 Responden solidariamente del pago de este Impuesto.
 
-I. Los propietarios, poseedores o responsables de administrar o concesionar los establecimientos o lugares en los que se realicen las actividades gravadas.
+I.- Los propietarios, poseedores o responsables de administrar o concesionar los establecimientos o lugares en los que se realicen las actividades gravadas.
 
-II. Los servidores públicos que tengan a su cargo el otorgamiento de los permisos o licencias para la celebración de la actividad gravada, en caso de no dar aviso a la Tesorería Municipal.
+II.- Los servidores públicos que tengan a su cargo el otorgamiento de los permisos o licencias para la celebración de la actividad gravada, en caso de no dar aviso a la Tesorería Municipal.
 
-III. Los terceros que permitan en cualquier forma, la celebración de espectáculos públicos en instalaciones de su propiedad, si no exigen a los sujetos del Impuesto, el permiso correspondiente y comprobante fehaciente de haber cubierto o garantizado el Impuesto a que se refiere este Capítulo.
+III.- Los terceros que permitan en cualquier forma, la celebración de espectáculos públicos en instalaciones de su propiedad, si no exigen a los sujetos del Impuesto, el permiso correspondiente y comprobante fehaciente de haber cubierto o garantizado el Impuesto a que se refiere este Capítulo.
 
 ###### Artículo 31.
 
@@ -1153,13 +1214,13 @@ III. Los terceros que permitan en cualquier forma, la celebración de espectácu
 
 TASA.- Los sujetos pagarán, por concepto de este impuesto, el 7% de la entrada bruta que genere el espectáculo correspondiente.
 
-###### Artículo 31 Bis.
+###### Artículo 31 bis.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 1996*
 
 Los contribuyentes de este Impuesto, tendrán las siguientes obligaciones:
 
-I. Si explotan las actividades gravadas en forma permanente, deberán proporcionar y registrar en la Tesorería Municipal, los siguientes datos:
+I.- Si explotan las actividades gravadas en forma permanente, deberán proporcionar y registrar en la Tesorería Municipal, los siguientes datos:
 
 a) Si es persona física, el nombre, domicilio fiscal y Registro Federal de Contribuyentes.
 
@@ -1169,45 +1230,45 @@ c) Dar aviso de la celebración del espectáculo, cuando menos con cinco días h
 
 d) Pagar el servicio del Interventor o Interventores que designe la Tesorería Municipal, cubriendo los derechos en razón al costo que le cause a ésta, la prestación de dicho servicio.
 
-II. Si explotan las actividades gravadas en forma eventual o transitoria, sean personas físicas o morales, deberán cumplir los requisitos mencionados en la fracción I, incisos c) y d).
+II.- Si explotan las actividades gravadas en forma eventual o transitoria, sean personas físicas o morales, deberán cumplir los requisitos mencionados en la fracción I, incisos c) y d).
 
 Para los efectos de este artículo, se considera que un contribuyente realiza las actividades gravadas en forma permanente si las lleva a cabo, en un establecimiento, sea fijo o no, con una periodicidad mínima de dos eventos cada mes.
 
 ###### Artículo 32.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 1996*
+*REFORMADO PRIMER PARRAFO, P.O. 31 DE DICIEMBRE DE 1996*
 
-REGLAS:- En la determinación, liquidación y cobro de este impuesto se observarán las reglas siguientes:
+REGLAS:- En la determinación, liquidación y cobro de este impuesto se observaran las reglas siguientes:
 
-I. Los sujetos expedirán el boletaje correspondiente. Cada boleto deberá ser numerado progresivamente y sellado por la Tesorería Municipal, y contener el nombre de la empresa o persona que organice la función, precio de entrada y categoría de la localidad a que de derecho.
+I.- Los sujetos expedirán el boletaje correspondiente. Cada boleto deberá ser numerado progresivamente y sellado por la Tesorería Municipal, y contener el nombre de la empresa o persona que organice la función, precio de entrada y categoría de la localidad a que de derecho.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2001) (REPUBLICADO, P.O. 4 DE JULIO DE 2013*
+*REFORMADO, P.O. 04 DE JULIO DE 2013*
 
 En caso de que los contribuyentes no expidan el boletaje con anterioridad al evento y el organizador del evento utilice medios electrónicos de impresión y/o venta de boletos, se tomará como base para la determinación y liquidación del Impuesto el documento que contiene el reporte electrónico de la venta en las diferentes localidades, el costo de cada una de ellas y el acumulado correspondiente. Los emisores y vendedores de boletaje electrónico serán solidariamente responsables con los organizadores del evento ante el Municipio, de la presentación de toda la documentación necesaria para la determinación y liquidación del impuesto de espectáculos.
 
-*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2003*
+*ADICIONADO P.O. 26 DE DICIEMBRE DE 2003*
 
 Cuando no se expida el boletaje del evento con anterioridad, y no se utilicen los medios electrónicos a que se refiere el párrafo anterior, el aforo o capacidad de ocupación del recinto en el que se celebre el espectáculo público y el precio de entrada al evento, será la base para determinar y liquidar el impuesto, salvo en los casos que los sujetos acrediten la entrada bruta por otros medios aceptados por la autoridad.
 
-II. El impuesto se determinará, al terminar cada función, por los interventores que designe la Tesorería Municipal.
+II.- El impuesto se determinará, al terminar cada función, por los interventores que designe la Tesorería Municipal.
 
-*REFORMADA, P.O. 26 DE DICIEMBRE DE 2003*
+*REFORMADO P.O. 26 DE DICIEMBRE DE 2003*
 
-III. La Tesorería Municipal podrá exigir que los sujetos garanticen, previamente, a la autoridad municipal, la recaudación y entrega puntual del rendimiento del impuesto a que se refiere este Artículo, mediante efectivo o cheque certificado a nombre de la Tesorería Municipal correspondiente, el cual se depositará una vez vencido el término del pago del impuesto, cuando éste no se haya realizado.
+III.- La Tesorería Municipal podrá exigir que los sujetos garanticen, previamente, a la autoridad municipal, la recaudación y entrega puntual del rendimiento del impuesto a que se refiere este Artículo, mediante efectivo o cheque certificado a nombre de la Tesorería Municipal correspondiente, el cual se depositará una vez vencido el término del pago del impuesto, cuando éste no se haya realizado.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2001) (REPUBLICADO, P.O. 4 DE JULIO DE 2013*
+*REFORMADA, P.O. 04 DE JULIO DE 2013*
 
-IV. El impuesto deberá quedar liquidado dentro de los 10-diez días hábiles siguientes a la terminación de la función.
+IV.- El impuesto deberá quedar liquidado dentro de los 10-diez días hábiles siguientes a la terminación de la función.
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 1996*
+*ADICIONADO, P.O. 27 DE DICIEMBRE DE 1996*
 
 En caso de espectáculos o diversiones eventuales, se pagará de inmediato.
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 1996*
 
-V. El Presidente Municipal queda facultado para establecer mediante convenio, una cantidad fija como impuesto, cuando no sea posible su recaudación en la forma y términos de las fracciones anteriores.
+V.- El Presidente Municipal queda facultado para establecer mediante convenio, una cantidad fija como impuesto, cuando no sea posible su recaudación en la forma y términos de las fracciones anteriores.
 
-*NOTA: EL 21 DE NOVIEMBRE DE 2017, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VIII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 109/2017, DECLARÓ LA INVALIDEZ DEL DECRETO 232 POR EL QUE SE ADICIONA UN ÚLTIMO PÁRRAFO A ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 21 DE NOVIEMBRE DE 2017 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+(NOTA: EL 21 DE NOVIEMBRE DE 2017, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VIII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 109/2017, DECLARÓ LA INVALIDEZ DEL DECRETO 232 POR EL QUE SE ADICIONA UN ÚLTIMO PÁRRAFO A ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 21 DE NOVIEMBRE DE 2017 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).
 
 [En cuanto a los efectos de esta declaración de invalidez ver la tesis jurisprudencial que lleva por rubro y datos de identificación: "CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SOLO TENDRÁ EFECTOS PARA LAS PARTES." (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249).
 
@@ -1217,29 +1278,37 @@ CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVA
 
 SE FACULTA A LOS AYUNTAMIENTOS PARA PODER OTORGAR UN SUBSIDIO DE HASTA EL 100% SOBRE EL EXCEDENTE DEL 5% DE LA TASA DEL IMPUESTO SOBRE DIVERSIONES Y ESPECTÁCULOS PÚBLICOS.
 
+*NOTA: EL 21 DE NOVIEMBRE DE 2017, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VIII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 109/2017, DECLARÓ LA INVALIDEZ DEL DECRETO 232 POR EL QUE SE ADICIONA UN ÚLTIMO PÁRRAFO A ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 21 DE NOVIEMBRE DE 2017 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+
 ###### Artículo 32 A.
 
 (DEROGADO, P.O. 30 DE DICIEMBRE DE 1983)
 
-###### Artículo 32 Bis.
+###### Artículo 32 bis.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 1996*
 
-Si los contribuyentes sujetos de este Impuesto, no cumplen con la obligación de otorgar la garantía a que se refiere la fracción III del artículo anterior, la Tesorería Municipal podrá suspender el espectáculo hasta en tanto no se garantice el pago del Impuesto, para lo cual, podrá solicitar el auxilio de la fuerza pública.
+Si los contribuyentes sujetos de este Impuesto, no cumplen con la obligación de otorgar la garantía a que se refiere la fracción III del articulo anterior, la Tesorería Municipal podrá suspender el espectáculo hasta en tanto no se garantice el pago del Impuesto, para lo cual, podrá solicitar el auxilio de la fuerza pública.
 
-###### Artículo 32 Bis 1.
+###### Artículo 32 bis-1.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 1996*
 
 Garantizarán preferentemente el pago de este Impuesto:
 
-I. Los bienes inmuebles en que se exploten espectáculos públicos, cuando sean propiedad del contribuyente sujeto al gravámen.
+I.- Los bienes inmuebles en que se exploten espectáculos públicos, cuando sean propiedad
 
-II. El equipo y las instalaciones que se utilicen en el espectáculo.
+del contribuyente sujeto al gravámen.
 
-III. Los que señala el Código Fiscal del Estado.
+II.- El equipo y las instalaciones que se utilicen en el espectáculo.
 
-#### Capítulo IV · IMPUESTO SOBRE JUEGOS PERMITIDOS
+III.- Los que señala el Código Fiscal del Estado.
+
+C A P I T U L O I V
+
+*N. DE E. Con motivo del Convenio de Adhesión al sistema Nacional de Coordinación Fiscal, celebrado entre el Estado de Nuevo León y la Secretaría de Hacienda y Crédito Público, publicado en el P.O. del 3 de Diciembre 1979, este impuesto se causa en los términos previstos por el artículo Quinto Transitorio de esta Ley).*
+
+IMPUESTO SOBRE JUEGOS PERMITIDOS
 
 ###### Artículo 33.
 
@@ -1253,7 +1322,7 @@ c) Mesas de billar.
 
 d) Patinaderos Públicos y Golfitos.
 
-e) Aparatos mecánicos o electromecánicos, tales como "futbolitos", mecanos, tiro al blanco, pistas de modelos a escala, juegos electrónicos, básculas para personas o cosas y similares a donde el público tenga libre acceso.
+e) Aparatos mecánicos o electromecánicos, tales como futbolitos , mecanos, tiro al blanco, pistas de modelos a escala, juegos electrónicos, básculas para personas o cosas y similares a donde el público tenga libre acceso.
 
 f) Ferias.
 
@@ -1271,25 +1340,29 @@ Tratándose de artículos de propaganda comercial, se pagará el 10 % sobre el v
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 1977*
 
-b) \$300.00 mensuales, por unidad, en el caso del inciso b) del Artículo 33.
+b) \$ 300.00 mensuales, por unidad, en el caso del inciso b) del Artículo 33.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 1977*
 
-c) \$200.00 mensuales, por unidad, en el caso del inciso c) del Artículo 33.
+c) \$ 200.00 mensuales, por unidad, en el caso del inciso c) del Artículo 33.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 1977*
 
-d) de \$200.00 a \$1,500.00 mensuales, por pista, en el caso del inciso d) del Artículo 33.
+d) de \$ 200.00 a \$ 1,500.00 mensuales, por pista, en el caso del inciso d) del Artículo 33.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 1977*
 
-e) de \$100.00 a \$750.00 mensuales, por unidad, en el caso del inciso e) del Artículo 33.
+e) de \$ 100.00 a \$ 750.00 mensuales, por unidad, en el caso del inciso e) del Artículo 33.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 1977*
 
-f) de \$100.00 a \$1,500.00 diarios, en el caso del inciso f) del Artículo 33.
+f) de \$ 100.00 a \$ 1,500.00 diarios, en el caso del inciso f) del Artículo 33.
 
-#### Capítulo V · IMPUESTO SOBRE ANUNCIOS
+*DEROGADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 28 DE DICIEMBRE DE 1979*
+
+C A P I T U L O V
+
+IMPUESTO SOBRE ANUNCIOS
 
 ###### Artículo 36.
 
@@ -1307,7 +1380,11 @@ f) de \$100.00 a \$1,500.00 diarios, en el caso del inciso f) del Artículo 33.
 
 (DEROGADO, P.O. 28 DE DICIEMBRE DE 1979)
 
-#### Capítulo VI · DIVERSOS
+*DEROGADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 30 DE DICIEMBRE DE 1983*
+
+C A P I T U L O V I
+
+D I V E R S O S
 
 ###### Artículo 40.
 
@@ -1317,7 +1394,13 @@ f) de \$100.00 a \$1,500.00 diarios, en el caso del inciso f) del Artículo 33.
 
 (DEROGADO, P.O. 30 DE DICIEMBRE DE 1983)
 
-#### Capítulo VII · IMPUESTO A LA ADQUISICION DE CITRICOS
+#### CAPITULO VII · IMPUESTO A LA ADQUISICION DE CITRICOS
+
+*ADICIONADO CON SUS ARTICULOS QUE LO INTEGRAN, P.O. 30 DE DICIEMBRE DE 1977*
+
+(N.DE E. Los Artículos 41 bis a 41 bis 8 que integran el Capítulo Séptimo, Título Segundo, de esta Ley, se encuentran suspendidos con motivo del Anexo Número 3 al del Convenio de Adhesión al sistema Nacional de Coordinación Fiscal, celebrado entre el Estado de Nuevo León y la Secretaría de Hacienda y Crédito Público, publicado en el P.O. del 3 de Diciembre 1979).
+
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
 
 ###### Artículo 41 Bis.
 
@@ -1325,17 +1408,23 @@ f) de \$100.00 a \$1,500.00 diarios, en el caso del inciso f) del Artículo 33.
 
 OBJETO.- La adquisición de primera mano de productos citrícolas cultivados en el Estado.
 
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
+
 ###### Artículo 41 Bis 1.
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 1977*
 
-SUJETOS.- Son sujetos del Impuesto las personas físicas o morales que, habitual o accidentalmente, adquieran los productos a que se refiere el artículo anterior.
+SUJETOS.- Son sujetos del Impuesto las personas físicas o morales que, habitual o accidentalmente adquieran los productos a que se refiere el artículo anterior.
+
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
 
 ###### Artículo 41 Bis 2.
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 1977*
 
-TASA.- Los sujetos pagarán por concepto de este Impuesto, \$10.00 por tonelada de productos gravados.
+TASA.- Los sujetos pagarán por concepto de este Impuesto, \$ 10.00 por tonelada de productos gravados.
+
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
 
 ###### Artículo 41 Bis 3.
 
@@ -1343,11 +1432,15 @@ TASA.- Los sujetos pagarán por concepto de este Impuesto, \$10.00 por tonelada 
 
 CAUSACION.- El impuesto se causará al adquirirse, por cualquier título, los productos citrícolas y deberá pagarse en la Tesorería Municipal, en cuya jurisdicción se encuentre ubicado el predio productor, antes de que se extraiga del mismo o de sus bodegas o almacenes los productos gravados.
 
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
+
 ###### Artículo 41 Bis 4.
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 1977*
 
 RESPONSABILIDAD SOLIDARIA.- El poseedor por cualquier título de predios destinados a la explotación citrícola, el almacenista, los intermedios, los transportistas y las asociaciones o sociedades de productores, en su caso, deberán exigir la comprobación del pago del impuesto a que se refiere este capítulo, siendo solidariamente responsables de su pago.
+
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
 
 ###### Artículo 41 Bis 5.
 
@@ -1356,6 +1449,8 @@ RESPONSABILIDAD SOLIDARIA.- El poseedor por cualquier título de predios destina
 DECLARACIONES.- A fin de liquidar el impuesto el adquirente deberá presentar ante la autoridad correspondiente, manifestación en la que se indique: la clase de productos adquiridos su peso, el monto del impuesto causado y los demás datos requeridos en las formas oficialmente aprobadas por la Tesorería Municipal.
 
 El pago se hará constar en cada uno de los ejemplares de la declaración.
+
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
 
 ###### Artículo 41 Bis 6.
 
@@ -1367,11 +1462,15 @@ Una copia de la autorización indicada en el párrafo anterior deberá entregar 
 
 Si el transporte se autoriza para una bodega, depósito o planta beneficiadora, ubicada dentro del Estado y posteriormente se envían los productos, total o parcialmente a otros lugares, deberá ampararse su transporte con una nueva guía que deberá expedir la Tesorería Municipal correspondiente, previa la comprobación de pago del impuesto por sus productos.
 
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
+
 ###### Artículo 41 Bis 7.
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 1977*
 
 Para los efectos de este impuesto se entenderá la adquisición de los productos gravados, por el hecho de que se extraigan del predio en que se produjeron.
+
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
 
 ###### Artículo 41 Bis 8.
 
@@ -1379,33 +1478,39 @@ Para los efectos de este impuesto se entenderá la adquisición de los productos
 
 OBLIGACIONES DE LOS PRODUCTORES.- Los productores de las mercancías gravadas tienen las siguientes obligaciones:
 
-I. Registrarse en la Tesorería Municipal en cuya jurisdicción esté ubicado el predio objeto de la explotación agrícola dentro de los 15 días siguientes a la fecha de iniciación de operaciones, haciendo uso de las formas aprobadas.
+I.- Registrarse en la Tesorería Municipal en cuya jurisdicción esté ubicado el predio objeto de la explotación agrícola dentro de los 15 días siguientes a la fecha de iniciación de operaciones, haciendo uso de las formas aprobadas.
 
-II. Dar aviso ante la misma autoridad, y dentro del plazo que señala la Fracción anterior, en los casos de traspaso, cambio de nombre, de razón social suspensión, reanudación o baja de actividades.
+II.- Dar aviso ante la misma autoridad, y dentro del plazo que señala la Fracción anterior, en los casos de traspaso, cambio de nombre, de razón social suspención, reanudación o baja de actividades.
 
-III. Adoptar las medidas de control que para el pago del impuesto establezcan las autoridades correspondientes.
+III.- Adoptar las medidas de control que para el pago del impuesto establezcan las autoridades correspondientes.
 
-#### Capítulo VIII BIS · (SIC)
+#### CAPITULO VIII BIS · (SIC)
 
-###### Artículo 41 Bis 9.
+*ADICIONADO CON SUS ARTICULOS QUE LO INTEGRAN, P.O. 30 DE DICIEMBRE DE 1983*
+
+Impuesto sobre Aumento de Valor y
+
+Mejoría Específica de la Propiedad.
+
+###### Artículo 41 bis-9.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 1999*
 
 El Impuesto sobre Aumento de Valor y Mejoría Específica de la Propiedad, gravitará con carácter real sobre los predios que sean beneficiados por una obra pública, por estimarse que su desarrollo y conclusión acrecentará el valor de dichos predios, sin que esto se deba al esfuerzo económico de sus propietarios o poseedores.
 
-(F. DE E., P.O. 2 DE FEBRERO DE 2000)
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 1999)(F. DE E. 2 DE FERERO DEL 2000*
 
 El impuesto se causa objetivamente sobre el predio y en consecuencia, sigue la suerte de éste, que responde preferentemente por el crédito fiscal cualesquiera que sea el propietario o poseedor sucesivo, al momento en que se cause el impuesto.
 
-###### Artículo 41 Bis 10.
+###### Artículo 41 bis-10.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 1999*
 
 Son sujetos del impuesto:
 
-I. Con responsabilidad directa: los propietarios de los predios y los poseedores de éstos cuando no exista o no esté definido el propietario.
+I.- Con responsabilidad directa: los propietarios de los predios y los poseedores de éstos cuando no exista o no esté definido el propietario.
 
-II. Con responsabilidad solidaria:
+II.- Con responsabilidad solidaria:
 
 a) Los promitentes compradores;
 
@@ -1415,37 +1520,29 @@ c) Las instituciones fiduciarias si el predio está afectado en fideicomiso. La 
 
 Cuando sean personas distintas el propietario de la tierra y el de las construcciones, el impuesto recaerá sobre el primero con responsabilidad directa y sobre el segundo con responsabilidad solidaria.
 
-###### Artículo 41 Bis 11.
+###### Artículo 41 bis-11.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 1999*
 
 El monto total del impuesto no podrá exceder del costo de la obra pública de que se trate.
 
-###### Artículo 41 Bis 12.
+###### Artículo 41 bis-12.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 1999*
+*REFORMADO PRIMER PARRAFO, P.O. 31 DE DICIEMBRE DE 1999*
 
 El costo por derramar de una obra pública estará constituido por lo siguiente:
 
-*ADICIONADA, P.O. 30 DE DICIEMBRE DE 1983*
+I.- Importe del Anteproyecto y del Proyecto.
 
-I. Importe del Anteproyecto y del Proyecto.
-
-*ADICIONADA, P.O. 30 DE DICIEMBRE DE 1983*
-
-II. Importe de las indemnizaciones.
+II.- Importe de las indemnizaciones.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1999*
 
-III. Importe de la obra.
+III.- Importe de la obra.
 
-*ADICIONADA, P.O. 30 DE DICIEMBRE DE 1983*
+IV.- Pago de intereses y gastos bancarios si se requiere financiamiento.
 
-IV. Pago de intereses y gastos bancarios si se requiere financiamiento.
-
-*ADICIONADA, P.O. 30 DE DICIEMBRE DE 1983*
-
-V. Gastos generales para la realización del proyecto.
+V.- Gastos generales para la realización del proyecto.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 1999*
 
@@ -1459,19 +1556,19 @@ El proyecto que realice la autoridad competente deberá contener los estudios ar
 
 El importe de las indemnizaciones se constituye por el monto que resulte de las afectaciones o en su caso, de las expropiaciones de inmuebles necesarios para el desarrollo de la obra.
 
-###### Artículo 41 Bis 13.
+###### Artículo 41 bis-13.
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 1983*
 
 El costo a que se refiere el Artículo anterior disminuirá para los efectos de la derrama, por las aportaciones que autoridades o particulares hagan en beneficio de la obra.
 
-###### Artículo 41 Bis 14.
+###### Artículo 41 bis-14.
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 1983*
 
 Cuando un predio afectado por expropiación lo sea también por este impuesto, el monto de este último se abonará al costo de la primera en la medida de su respectiva compensación.
 
-###### Artículo 41 Bis 15.
+###### Artículo 41 bis-15.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 1999*
 
@@ -1479,17 +1576,17 @@ El decreto legislativo autorizará, en su caso, la forma de financiamiento, dete
 
 El impuesto se causará al día siguiente de la publicación del decreto legislativo y deberá ser pagado dentro de los cinco días siguientes de notificada la liquidación correspondiente.
 
-###### Artículo 41 Bis 16.
+###### Artículo 41 bis-16.
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 1983*
 
 Para calcular el impuesto se requiere determinar primeramente su área de imposición atendiendo a los siguientes factores:
 
-I. Las características, magnitud e importancia de la obra.
+I.- Las características, magnitud e importancia de la obra.
 
-II. La estimación de los beneficios que se derivan de la obra, y de los que se traduzcan en forma de aumento de valor de los terrenos de la zona o zonas que abarque, considerando las condiciones previas y posteriores a la ejecución de la obra, así como el alcance o extensión de los beneficios o aumentos de valor para los predios colindantes o próximos a dicha obra.
+II.- La estimación de los beneficios que se derivan de la obra, y de los que se traduzcan en forma de aumento de valor de los terrenos de la zona o zonas que abarque, considerando las condiciones previas y posteriores a la ejecución de la obra, así como el alcance o extensión de los beneficios o aumentos de valor para los predios colindantes o próximos a dicha obra.
 
-###### Artículo 41 Bis 17.
+###### Artículo 41 bis-17.
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 1983*
 
@@ -1497,17 +1594,17 @@ Determinada dicha área de imposición se calculará el impuesto correspondiente
 
 a) Costo de la obra por derramar.
 
-*REFORMADO, P.O. 9 DE JULIO DE 1997*
+*REFORMADO, P.O. 09 DE JULIO DE 1997*
 
 b) El plano de conjunto del área de imposición, considerándose para cada predio su ubicación, su área, la distancia de su centro de gravedad al eje de la mejora y sus características propias como son: Su importancia actual y futura dentro de la zona en que esté ubicado, así como la proporcionalidad que existe actualmente y que vaya a existir en el futuro, respecto a la importancia entre él y los demás predios de su manzana, entre él y las demás manzanas de su zona y entre él y las demás zonas incluidas en el área de imposición en su caso. A fin de determinar la importancia de cada predio y la proporcionalidad del impuesto, se tomará en cuenta las características topográficas de cada predio en particular, el uso o aprovechamiento del mismo, aplicables para cada zona, sector o municipio; o de conformidad a los factores que se establezcan en el Decreto Legislativo que apruebe la aplicación del impuesto.
 
-###### Artículo 41 Bis 18.
+###### Artículo 41 bis-18.
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 1983*
 
 El impuesto correspondiente a cada predio, dentro del área de imposición, se calculará aplicando la siguiente fórmula:
 
-Ix-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_C\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ xKxAx
+Ix-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_C\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ \_\_\_\_\_ xKxAx
 
 Lx
 
@@ -1515,27 +1612,27 @@ K1 A1 + K2 A2 + Kn An
 
 L1 L2 Ln
 
-En esta fórmula Ix representa el impuesto correspondiente a cada predio; C, el costo por derramar; A1, A2,...An, Las áreas de cada predio; L1, L2…Ln, las distancias más cortas de los centro de gravedad de cada predio al eje de la mejora y K1, K2,…Kn, el factor de proporcionalidad que caracteriza a cada predio y a que se refiere la última parte del inciso b) del Artículo anterior.
+En esta fórmula Ix representa el impuesto correspondiente a cada predio; C, el costo por derramar; A1, A2,….An, Las áreas de cada predio; L1, L2…Ln, las distancias más cortas de los centro de gravedad de cada predio al eje de la mejora y K1, K2,…Kn, el factor de proporcionalidad que caracteriza a cada predio y a que se refiere la última parte del inciso b) del Artículo anterior.
 
 Esta fórmula se ha deducido tomando en consideración que el impuesto correspondiente a cada predio o porción de predio debe ser inversamente proporcional a la distancia de su centro de gravedad al eje de la mejora.
 
-*ADICIONADO, P.O. 9 DE JULIO DE 1997*
+*ADICIONADO, P.O. 09 DE JULIO DE 1997*
 
 Cuando el resultado de cada una de las operaciones que se realicen para la obtención de los factores y demás componentes de la fórmula a que se refiere este Artículo, arroje fracción de unidad, se expresará únicamente hasta la centésima.
 
-###### Artículo 41 Bis 19.
+###### Artículo 41 bis-19.
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 1983*
 
 Cuando la obra consista en la instalación o construcción de redes primarias o redes secundarias de distribución de agua potable, o redes de alcantarillado para los servicios de drenaje sanitario y drenaje pluvial, el área para la cual hayan sido calculadas, y a la que técnica y razonablemente deban servir aunque para ello puedan requerirse obras complementarias posteriores, será la que se tome como área de beneficio o área de influencia.
 
-###### Artículo 41 Bis 20.
+###### Artículo 41 bis-20.
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 1983*
 
 La autoridad fiscal competente, formulará la liquidación del Impuesto sobre Aumento de Valor y Mejoría Específica de la Propiedad, para cada causante en particular, de acuerdo con el proyecto aprobado por el Decreto Legislativo que declare aplicable el impuesto.
 
-###### Artículo 41 Bis 21.
+###### Artículo 41 bis-21.
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 1983*
 
@@ -1557,7 +1654,7 @@ g) La cuota de imposición por metro cuadrado.
 
 h) El importe líquido total del impuesto.
 
-###### Artículo 41 Bis 22.
+###### Artículo 41 bis-22.
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 1983*
 
@@ -1565,25 +1662,25 @@ El causante podrá inconformarse con la liquidación del impuesto, si encontrare
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1999*
 
-I. Se presentará por escrito ante la Tesorería Municipal. En esta promoción se hará ofrecimiento de pruebas.
+I.- Se presentará por escrito ante la Tesorería Municipal. En esta promoción se hará ofrecimiento de pruebas.
 
-II. El escrito será presentado dentro de los diez días siguientes al en que surta efectos la notificación de la liquidación.
+II.- El escrito será presentado dentro de los diez días siguientes al en que surta efectos la notificación de la liquidación.
 
-III. La autoridad encargada de resolver el Recurso proveerá desde luego al desahogo de las pruebas ofrecidas.
+III.- La autoridad encargada de resolver el Recurso proveerá desde luego al desahogo de las pruebas ofrecidas.
 
 Al efecto, señalará un término de quince días dentro del cual los interesados deberán exhibir todos los documentos que hubieren ofrecido; asimismo, deberán presentar a sus peritos y testigos. Si por la naturaleza de las pruebas ofrecidas, o porque su desahogo dependa de terceros, la autoridad considera insuficiente el plazo de quince días, lo ampliará hasta por tres meses más.
 
-IV. Para la resolución del Recurso, la Autoridad Fiscal podrá pedir que se le rindan los informes que estime pertinentes, por parte de quienes hayan intervenido en la formación de la liquidación materia del Recurso.
+IV.- Para la resolución del Recurso, la Autoridad Fiscal podrá pedir que se le rindan los informes que estime pertinentes, por parte de quienes hayan intervenido en la formación de la liquidación materia del Recurso.
 
-V. Rendidas las pruebas y recibidos, en su caso, los informes, se dictará resolución dentro de un plazo que no excederá de quince días.
+V.- Rendidas las pruebas y recibidos, en su caso, los informes, se dictará resolución dentro de un plazo que no excederá de quince días.
 
-###### Artículo 41 Bis 23.
+###### Artículo 41 bis-23.
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 1983*
 
 En lo no previsto por esta Ley, la aplicación y recaudación del impuesto sobre Aumento de Valor y Mejoría Específica de la Propiedad, se hará con apego a las disposiciones del Código Fiscal vigente en el Estado.
 
-###### Artículo 41 Bis 24.
+###### Artículo 41 Bis-24.
 
 *ADICIONADO, P.O. 28 DE DICIEMBRE DE 2010*
 
@@ -1599,109 +1696,109 @@ Para garantizar el interés fiscal en las formas a que se refiere este Artículo
 
 1\. Que el bien inmueble que se otorgue en garantía se encuentre dentro del territorio del Estado;
 
-2\. Que no se haya interpuesto por parte del sujeto obligado ningún medio de defensa en contra del impuesto sobre Aumento de Valor y Mejoría Específica de la Propiedad que se pretende garantizar;
+2\. Que no se haya interpuesto por parte del sujeto obligado ningún medio de defensa en contra del Impuesto sobre Aumento de Valor y Mejoría Específica de la Propiedad que se pretende garantizar;
 
 3\. Que el contribuyente acepte expresamente su compromiso de cubrir oportunamente el crédito fiscal; y
 
 4\. Los demás que considere necesario la autoridad fiscal.
 
-###### Artículo 41 Bis 25.
+###### Artículo 41 bis-25.
 
 *REFORMADO, P.O. 26 DE DICIEMBRE DE 2003*
 
-Al expedirse el decreto legislativo que autoriza la aplicación del Impuesto Sobre Aumento de Valor y Mejoría Específica de la Propiedad para una obra pública, la Tesorería Municipal o la autoridad con facultades delegadas, notificará por oficio al Registro Público de la Propiedad y del Comercio para que realice las anotaciones marginales e inscripción del gravamen en relación con las propiedades afectas al citado impuesto. Los Notarios y Corredores Públicos no autorizarán, ni los Registradores Públicos de la Propiedad inscribirán, actos o contratos que impliquen transmisión de dominio, desmembración del mismo o constitución voluntaria de servidumbres o garantías reales, que tengan relación con inmuebles afectados a este impuesto, si no se les demuestra que se está al corriente en el pago del mismo.
+Al expedirse el decreto legislativo que autoriza la aplicación del impuesto sobre aumento de valor y mejoría específica de la propiedad para una obra pública, la Tesorería Municipal o la autoridad con facultades delegadas, notificará por oficio al Registro Público de la Propiedad y del Comercio para que realice las anotaciones marginales e inscripción del gravamen en relación con las propiedades afectas al citado impuesto. Los Notarios y Corredores Públicos no autorizarán, ni los Registradores Públicos de la Propiedad inscribirán, actos o contratos que impliquen transmisión de dominio, desmembración del mismo o constitución voluntaria de servidumbres o garantías reales, que tengan relación con inmuebles afectados a este impuesto, si no se les demuestra que se está al corriente en el pago del mismo.
 
-###### Artículo 41 Bis 26.
+###### Artículo 41 Bis-26.
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2010*
 
 En lo no previsto en este Capítulo, será de aplicación supletoria, en lo relativo, la Ley de Desarrollo Urbano del Estado de Nuevo León, la Ley de Obras Públicas para el Estado y Municipios de Nuevo León, la Ley del Catastro del Estado y la Ley de Expropiación del Estado.
 
-###### Artículo 41 bis 27.
+###### Artículo 41 Bis-27.
 
 *ADICIONADO, P.O. 28 DE DICIEMBRE DE 2010*
 
-Las facultades de las autoridades fiscales no se extinguirán, para efectos de la comprobación del cumplimiento del pago del impuesto sobre Aumento de Valor y Mejoría Específica de la Propiedad y sus accesorios, así como para determinar y fijar en cantidad liquida el impuesto y sus accesorios e imponer las sanciones que correspondan.
+Las facultades de las autoridades fiscales no se extinguirán, para efectos de la comprobación del cumplimiento del pago del impuesto sobre Aumento de Valor y Mejoría Especifica de la Propiedad y sus accesorios, así como para determinar y fijar en cantidad liquida el impuesto y sus accesorios e imponer las sanciones que correspondan.
 
-###### Artículo 41 bis 28.
+###### Artículo 41 Bis-28.
 
 *ADICIONADO, P.O. 28 DE DICIEMBRE DE 2010*
 
-Los créditos fiscales que correspondan al Impuesto Sobre Aumento de Valor y Mejoría Específica de la Propiedad, y sus accesorios, serán imprescriptibles.
+Los créditos fiscales que correspondan al Impuesto Sobre Aumento de Valor y Mejoría Especifica de la Propiedad, y sus accesorios, serán imprescriptibles.
 
-### Título TERCERO · DERECHOS
+### TITULO TERCERO · DERECHOS
 
-#### Capítulo I · POR COOPERACION PARA OBRAS PUBLICAS
+#### CAPITULO I · POR COOPERACION PARA OBRAS PUBLICAS
 
 ###### Artículo 42.
 
 Los propietarios o poseedores de predios, en su caso, pagarán los derechos de cooperación que establece este título, por la ejecución de las obras públicas de urbanización siguientes:
 
-I. Tubería de distribución de agua potable.
+I.- Tubería de distribución de agua potable.
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1999*
 
-II. Drenaje Sanitario o Pluvial.
+II.- Drenaje Sanitario o Pluvial.
 
-III. Gas.
+III.- Gas
 
-IV. Pavimento o rehabilitación de pavimento.
+IV.- Pavimento o rehabilitación de pavimento.
 
-V. Guarniciones.
+V.- Guarniciones.
 
-VI. Banquetas.
+VI.- Banquetas.
 
-VII. Alumbrado Público.
+VII.- Alumbrado Público.
 
-VIII. Tomas domiciliarias de servicios de agua potable, drenaje sanitario y de gas.
-
-*ADICIONADA, P.O. 31 DE DICIEMBRE DE 1999*
-
-IX. Ornato y Forestación.
+VIII.- Tomas domiciliarias de servicios de agua potable, drenaje sanitario y de gas.
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 1999*
 
-X. Electrificación.
+IX.- Ornato y Forestación.
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 1999*
 
-XI. Obras de rehabilitación y Mantenimiento de las obras ya realizadas, a que se refieren las fracciones anteriores.
+X.- Electrificación.
 
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 1999*
+*ADICIONADA, P.O. 31 DE DICIEMBRE DE 1999*
+
+XI.- Obras de rehabilitación y Mantenimiento de las obras ya realizadas, a que se refieren las fracciones anteriores.
+
+*ADICIONADA, P.O. 31 DE DICIEMBRE DE 1999*
 
 Se consideran como predios beneficiados por las obras a que se refiere este artículo, los localizados con frente o colindantes a ellas, así como los próximos o dentro de las zonas que en forma directa o indirecta se favorezcan con tales obras.
 
 ###### Artículo 43.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 1999*
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1999*
 
 Para establecer los derechos de cooperación a que se refiere el artículo anterior, deberán satisfacerse los siguientes requisitos:
 
-I. Que las obras relativas sean declaradas de específico interés público por parte del Ayuntamiento que corresponda, cuando exista acuerdo afirmativo de por lo menos el 70% de los beneficiarios, por lo que el 100% de los derechos de cooperación se declararán obligatorios.
+I.- Que las obras relativas sean declaradas de específico interés público por parte del Ayuntamiento que corresponda, cuando exista acuerdo afirmativo de por lo menos el 70% de los beneficiarios, por lo que el 100% de los derechos de cooperación se declararán obligatorios.
 
 El Ayuntamiento correspondiente determinará respecto de cada obra la cantidad que deben pagar como cooperación los particulares beneficiados.
 
-II. Que se formule el proyecto relativo y el presupuesto correspondiente.
+II.- Que se formule el proyecto relativo y el presupuesto correspondiente.
 
 Para que se causen los derechos de cooperación indicados, será necesario que los predios se encuentren en las siguientes circunstancias:
 
-I. Si son exteriores, tener frente a la calle donde se ejecuten las obras.
+I.- Si son exteriores, tener frente a la calle donde se ejecuten las obras.
 
-II. Si son interiores, tener acceso mediante servidumbre de paso a la calle en que se ejecuten las obras.
+II.- Si son interiores, tener acceso mediante servidumbre de paso a la calle en que se ejecuten las obras.
 
-III. Estar dentro de las zonas que en forma directa o indirecta se favorezcan con tales obras.
+III.- Estar dentro de las zonas que en forma directa o indirecta se favorezcan con tales obras.
 
 ###### Artículo 44.
 
 SUJETOS.- Están obligados a cubrir derechos de cooperación:
 
-I. Los propietarios de predios beneficiados.
+I.- Los propietarios de predios beneficiados.
 
-II. Los poseedores de predios beneficiados, cuando no exista propietario.
+II.- Los poseedores de predios beneficiados, cuando no exista propietario.
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 1999*
 
-III. Los fideicomitentes, mientras sean poseedores del predio objeto del fideicomiso o los fideicomisarios que estén en posesión del predio en cumplimiento del fideicomiso. En caso de inmuebles objeto de fideicomisos, en los cuales no exista poseedor, la institución fiduciaria cubrirá los derechos por cooperación, cuando el predio esté afectado en fideicomiso, con cargo a quien quede como propietario del predio beneficiado.
+III.- Los fideicomitentes, mientras sean poseedores del predio objeto del fideicomiso o los fideicomisarios que estén en posesión del predio en cumplimiento del fideicomiso. En caso de inmuebles objeto de fideicomisos, en los cuales no exista poseedor, la institución fiduciaria cubrirá los derechos por cooperación, cuando el predio esté afectado en fideicomiso, con cargo a quien quede como propietario del predio beneficiado.
 
 El derecho se causa objetivamente, por el beneficio que recibe el predio y en consecuencia, sigue la suerte de éste, que responde preferentemente por el crédito fiscal cualesquiera que sea el propietario o poseedor sucesivo, al momento en que se cause los Derechos por Cooperación.
 
@@ -1713,9 +1810,9 @@ Cuando se trate de edificios sujetos al régimen de propiedad de condominio, div
 
 Los derechos de cooperación para obras públicas se pagarán conforme a las siguientes reglas:
 
-I. Por metro lineal de frente cuando se trate de las siguientes obras:
+I.- Por metro lineal de frente cuando se trate de las siguientes obras:
 
-a) Instalaciós (sic) de tubería de distribución de agua potable.
+a) Instalaciones de tubería de distribución de agua potable.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 1999*
 
@@ -1725,11 +1822,11 @@ c) Instalación de tubería para gas.
 
 d) Construcción de guarnición de concreto hidráulico.
 
-e) Instalación de alambrado público.
+e)Instalación de alambrado público.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 1999*
 
-f) Ornato y Forestación.
+f)Ornato y Forestación.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 1999*
 
@@ -1743,13 +1840,13 @@ h) Obras de rehabilitación y Mantenimiento de las obras ya realizadas, a que se
 
 Cuando se trate de predios ubicados en esquinas, sólo se cobrará en proporción a los metros lineales del frente mayor tratándose de las obras referidas en los incisos a), b), c), e), f), g) y h).
 
-II. Por metro cuadrado en función del frente o frentes de los predios beneficiados cuando se trate de las siguientes obras:
+II.- Por metro cuadrado en función del frente o frentes de los predios beneficiados cuando se trate de las siguientes obras:
 
 a) Pavimentos o rehabilitación de pavimentos.
 
 b) Construcción o reconstrucción de banquetas.
 
-III. Por unidad, cuando se trate de las siguientes obras:
+III.- Por unidad, cuando se trate de las siguientes obras:
 
 a) Tomas domiciliarias de agua.
 
@@ -1763,7 +1860,7 @@ No obstante lo previsto en las fracciones I y II de este Artículo, la Autoridad
 
 ###### Artículo 47.
 
-El monto de los derechos que, en cada caso concreto deban pagarse, conforme a las reglas del Artículo anterior, se determinará distribuyendo el costo de la obra en forma proporcional entre los sujetos gravados.
+El monto de los derechos que, en cada caso concreto deban pagarse conforme a las reglas del Artículo anterior, se determinará distribuyendo el costo de la obra en forma proporcional entre los sujetos gravados.
 
 ###### Artículo 48.
 
@@ -1771,7 +1868,7 @@ Los derechos de cooperación se causarán cuando el Presidente Municipal acuerde
 
 ###### Artículo 49.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 1999*
+*REFORMADO PRIMER PARRAFO, P.O. 31 DE DICIEMBRE DE 1999*
 
 Los derechos deberán ser pagados al inicio de la obra o dentro del plazo que determine la Tesorería Municipal que corresponda.
 
@@ -1781,51 +1878,51 @@ La Tesorería Municipal formulará y notificará oportunamente al causante, la l
 
 La construcción de obras públicas y cooperación para una zona o sector podrá llevarse a efecto por un Comité de vecinos cuando éstos lo soliciten y así lo autorice la autoridad municipal, siempre que sus integrantes trabajen en forma honoraria; que las obras sean ejecutadas bajo la supervisión de la autoridad respectiva y que los fondos necesarios sean recaudados y administrados por la Tesorería Municipal que corresponda o en su caso, en colaboración y coordinación con la Secretaría de Finanzas y Tesorería General del Estado.
 
-#### Capítulo II · POR SERVICIOS PUBLICOS
+#### CAPITULO II · POR SERVICIOS PUBLICOS
 
 ###### Artículo 50.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE DICIEMBRE DE 1996*
+*REFORMADO PRIMER PARRAFO, P.O. 27 DE DICIEMBRE DE 1996*
 
 RASTRO.- En los Municipios de Allende, Apodaca, Cadereyta Jiménez, García, General Escobedo, Guadalupe, Linares, Juárez, Montemorelos, Monterrey, Sabinas Hidalgo, San Nicolás de los Garza, San Pedro Garza García, Santa Catarina y Santiago, en materia de rastro, se aplicarán las cuotas siguientes, incluyendo servicios de corrales, uso de maquinaria y edificios:
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2010*
 
-I. Por cabeza de ganado mayor con más de 500 kilogramos de peso 4 cuotas
+I.- Por cabeza de ganado mayor con más de 500 kilogramos de peso……………………………………..........................................................4 cuotas
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2010*
 
-II. Por cabeza de ganado mayor con peso de hasta 500 kilogramos 3.5 cuotas
+II.- Por cabeza de ganado mayor con peso de hasta 500 kilogramos.…………………………………..……………………………….3.5 cuotas
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2010*
 
-III. Por cabeza de ganado porcino con más de 100 kilogramos de peso 2.5 cuotas
+III.- Por cabeza de ganado porcino con más de 100 kilogramos de peso…......................................................................................................2.5 cuotas
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2010*
 
-IV. Por cabeza de ganado porcino con peso de hasta 100 kilogramos 1.7 cuotas
+IV.- Por cabeza de ganado porcino con peso de hasta 100 kilogramos…….......................................................................................1.7 cuotas
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 1997*
 
-V. Por cabeza de ganado ovicaprino.5 cuotas
+V.- Por cabeza de ganado ovicaprino.........................................……… .5 cuotas
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 1998*
 
-VI. Por cabrito.25 cuotas
+VI.- Por cabrito...................................................................……………. .25 cuotas
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 1998*
 
-VII. Por ave, con excepción de guajolotes.035 cuotas
+VII.- Por ave, con excepción de guajolotes...........................………….035 cuotas
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 1998*
 
-VIII. Por guajolote.053 cuotas
+VIII.- Por guajolote..............................................................................….053 cuotas
 
 *REFORMADO, P.O. 25 DE DICIEMBRE DE 1978*
 
 En los demás Municipios del Estado se pagará el 50% (cincuenta por ciento) de las cuotas anteriores.
 
-###### Artículo 50 Bis.
+###### Artículo 50 bis.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 1986*
 
@@ -1833,89 +1930,89 @@ REFRIGERACION.- Por el servicio de refrigeración de animales prestado en los ra
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2010*
 
-I. Por cabeza de ganado mayor con más de 500 kilogramos de peso 1.65 cuotas
+I.- Por cabeza de ganado mayor con más de 500 kilogramos de peso…………………………………...................................................... .1.65 cuotas
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2010*
 
-II. Por cabeza de ganado mayor con peso de hasta 500 kilogramos 0.825 cuotas
+II.- Por cabeza de ganado mayor con peso de hasta 500 kilogramos.........................................................................................0.825 cuotas
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2010*
 
-III. Por cabeza de ganado porcino con más de 100 kilogramos de peso 0.55 cuotas
+III.- Por cabeza de ganado porcino con más de 100 kilogramos de peso…………………………………………..…………………………… 0.55 cuotas
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2010*
 
-IV. Por cabeza de ganado porcino con peso de hasta 100 kilogramos 0.3333 cuotas
+IV.- Por cabeza de ganado porcino con peso de hasta 100 kilogramo……...............................................................................0.3333 cuotas
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 1998*
 
-V. Por cabeza de ganado ovicaprino.205 cuotas
+V.- Por cabeza de ganado ovicaprino....................................…………………………… .205 cuotas
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 1998*
 
-VI. Por cabrito.046 cuotas
+VI.- Por cabrito.............................................................................……………….......... .046 cuotas
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 1998*
 
-VII. Por ave.018 cuotas
+VII.- Por ave............................................................................................………………. .018 cuotas
 
 Cuando se trate de animales incompletos se causarán los derechos que establece este artículo si la carne que se presenta corresponde a más del 50% del animal. Si es menor se cobrará el 50% de la cuota.
 
 ###### Artículo 51.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 1997*
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 1997*
 
 Por servicios prestados en materia sanitaria por concepto de control de higiene de carnes frescas o refrigeradas, de ganado o aves:
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2010*
 
-I. Ganado mayor por canal 0.1958 cuotas
+I.- Ganado mayor por canal.............................................................0.1958 cuotas
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2010*
 
-II. Ganado porcino por canal 0.1452 cuotas
+II.- Ganado porcino por canal..........................................................0.1452 cuotas
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 1998*
 
-III. Ganado ovicaprino por canal.053 cuotas
+III.- Ganado ovicaprino por canal..............................................……………………...... .053 cuotas
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 1998*
 
-IV. Cabrito, por cada uno.035 cuotas
+IV.- Cabrito, por cada uno..........................................................…………………......... .035 cuotas
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 1998*
 
-V. Aves, por cada una.012 cuotas
+V.- Aves, por cada una............................................................………………….............. .012 cuotas
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 1998*
 
-VI. Guajolotes, por cada uno.035 cuotas
+VI.- Guajolotes, por cada uno..................................................……………………....... .035 cuotas
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2010*
 
-VII. Cabeza de res o cerdo 0.0385 cuotas
+VII.- Cabeza de res o cerdo.............................................................0.0385 cuotas
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2010*
 
-VIII. Asadura, por pieza 0.0132 cuotas
+VIII.- Asadura, por pieza...................................................................0.0132 cuotas
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2010*
 
-IX. Menudo, por pieza 0.0132 cuotas
+IX.- Menudo, por pieza.................................................................... 0.0132 cuotas
 
 Cuando se trate de animales incompletos, se causarán los derechos que establece este Artículo si la carne que se presenta corresponde a más de 50% del animal, si es menor se cobrará el 50% de la cuota.
 
-#### Capítulo III · POR CONSTRUCCIONES Y URBANIZACIONES
+#### CAPITULO III · POR CONSTRUCCIONES Y URBANIZACIONES
 
 ###### Artículo 52.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 1999*
+*REFORMADO PRIMER PARRAFO, P.O. 31 DE DICIEMBRE DE 1999*
 
 Servicios prestados por las oficinas competentes en materia de Obras Públicas y Desarrollo Urbano.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE DICIEMBRE DE 1994*
+*REFORMADA, P.O. 30 DE DICIEMBRE DE 1994*
 
-I. Por examen y aprobación de planos de construcción se cobrará por metro cuadrado, en cada una de las plantas:
+I.- Por examen y aprobación de planos de construcción se cobrará por metro cuadrado, en cada una de las plantas:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
@@ -1933,21 +2030,21 @@ c) TERCERA CATEGORIA:- Comprende casa-habitación y edificios o conjuntos multif
 
 d) CUARTA CATEGORIA:- Comprende construcciones de bardas en cualquiera de las anteriores categorías, 0.0518 cuotas por metro lineal.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 1988*
-
 Los derechos previstos en esta fracción, en ningún caso serán inferiores a 2.5 cuotas.
 
-*REFORMADA, P.O. 30 DE DICIEMBRE DE 1988*
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 1988*
 
-II. Construcción o reconstrucción de banquetas en el sector urbanizado de la ciudad, cuando el trabajo se realice por el Municipio en razón de no haberla efectuado el obligado dentro del plazo de un mes siguiente al día en que surta efectos la notificación del requerimiento para que efectúe dichas obras. En este caso se pagarán los derechos correspondientes en función del costo real de la obra.
+II.- Construcción o reconstrucción de banquetas en el sector urbanizado de la ciudad, cuando el trabajo se realice por el Municipio en razón de no haberla efectuado el obligado dentro del plazo de un mes siguiente al día en que surta efectos la notificación del requerimiento para que efectúe dichas obras. En este caso se pagarán los derechos correspondientes en función del costo real de la obra.
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2016*
 
-III. Por el permiso para la introducción subterránea de cualquier tipo de conductores en bienes de uso común, se cobrarán 7 cuotas por metro cuadrado o fracción.
+III.- Por el permiso para la introducción subterránea de cualquier tipo de conductores en bienes de uso común, se cobrarán 7 cuotas por metro cuadrado o fracción.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 1988*
 
 En materia de construcciones y urbanizaciones, no se cobrará derecho alguno por cualquier servicio prestado por la Autoridad Municipal, diverso a los señalados expresamente en esta Ley.
 
-###### Artículo 52 Bis.
+###### Artículo 52 bis.
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 1992*
 
@@ -1955,115 +2052,119 @@ Por los servicios prestados en tramitaciones urbanísticas que se realizan en el
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2016*
 
-I. Por subdivisiones, parcelaciones, fusiones y relotificaciones, por cada lote o fracción resultante 42 cuotas
+I.- Por subdivisiones, parcelaciones, fusiones y relotificaciones, por cada lote o fracción resultante................................................................42 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-Por los predios resultantes de hasta 250 metros cuadrados de superficie y los que se deriven de herencias, si el valor catastral de éstos no excede de 6,378 cuotas, siempre que el propietario sea persona física y no tenga otra propiedad raíz en el Estado o, teniendo una sola, su valor catastral no exceda de 12,755 cuotas, se pagarán por cada lote o fracción resultante 4.20 cuotas
+Por los predios resultantes de hasta 250 metros cuadrados de superficie y los que se deriven de herencias, si el valor catastral de éstos no excede de 6,378 cuotas, siempre que el propietario sea persona física y no tenga otra propiedad raíz en el Estado o, teniendo una sola, su valor catastral no exceda de 12,755 cuotas, se pagarán por cada lote o fracción resultante………………4.20 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-Por información de factibilidad y lineamientos de los usos de suelo urbanos y de las edificaciones 2.80 cuotas
+Por información de factibilidad y lineamientos de los usos de suelo urbanos y de las edificaciones.........................................................................2.80 cuotas
 
-*REFORMADA [N. DE E. REPUBLICADO PRIMER PÁRRAFO], P.O. 30 DE DICIEMBRE DE 2016*
+*REFORMADA, P.O. 30 DE DICIEMBRE DE 2016*
 
-II. Por inicio de trámite de licencia de uso de suelo o de edificación, por unidad de edificación o vivienda o por superficie de terreno, conforme a la siguiente tarifa:
-
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
-
-a) Hasta 100 m2 8.40 cuotas
+II.- Por inicio de trámite de licencia de uso de suelo o de edificación, por unidad de edificación o vivienda o por superficie de terreno, conforme a la siguiente tarifa:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-b) Mayor de 100 m2 y hasta 250 m2 16.80 cuotas
+a) Hasta 100 m2....................................................... 8.40 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-c) Mayor de 250 m2 y hasta 500 m2 25.20 cuotas
+b) Mayor de 100 m2 y hasta 250 m2...................... 16.80 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-d) Mayor de 500m2 y hasta 1,000 m2 33.60 cuotas
+c) Mayor de 250 m2 y hasta 500 m2.................... 25.20 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-e) Mayor de 1,000 42 cuotas
-
-*REFORMADA [N. DE E. REPUBLICADO PRIMER PÁRRAFO], P.O. 30 DE DICIEMBRE DE 2016*
-
-III. Por la licencia de uso de suelo o de edificaciones, por unidad de edificación o vivienda o por superficie de terreno, conforme a la siguiente tarifa:
+d) Mayor de 500 m2 y hasta 1,000 m2................... 33.60 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-a) Hasta 1 00 m2 8.40 cuotas
+e) Mayor de 1,000 m2................................................. 42 cuotas
+
+*REFORMADA, P.O. 30 DE DICIEMBRE DE 2016*
+
+III.- Por la licencia de uso de suelo o de edificaciones, por unidad de edificación o vivienda o por superficie de terreno, conforme a la siguiente tarifa:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-b) Mayor de 100m2 y hasta 250m2 16.80 cuotas
+a) Hasta 100 m2......................................................... 8.40 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-c) Mayor de 250 m2 y hasta 500 m2 25.20 cuotas
+b) Mayor de 100 m2 y hasta 250 m2......................... 16.80 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-d) Mayor de 500m2 y hasta 1,000 m2 33.60 cuotas
+c) Mayor de 250 m2 y hasta 500 m2......................... 25.20 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-e) Mayor de 1,000 m2 42 cuotas
+d) Mayor de 500 m2 y hasta 1,000 m2...................... 33.60 cuotas
 
-*REFORMADO [N. DE E. REPUBLICADO PRIMER PÁRRAFO], P.O. 30 DE DICIEMBRE DE 2016*
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
+
+e) Mayor de 1,000 m2................................................ 42 cuotas
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
 Adicionalmente se cubrirá una cantidad complementaria, por metro cuadrado de construcción, excluyendo estacionamientos, conforme a la siguiente tarifa:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-a) Hasta 100 m2 0.112 cuotas
+a) Hasta 100 m2 ............................................ ..... 0.112 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-b) Mayor de 100m2 y hasta 250m2 0.224 cuotas
+b) Mayor de 100 m2 y hasta 250 m2...................... 0.224 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-c) Mayor de 250 m2 y hasta 500 m2 0.336 cuotas
+c) Mayor de 250 m2 y hasta 500 m2 ..................... 0.336 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-d) Mayor de 500 m2 y hasta 1 000 m2 0.434 cuotas
+d) Mayor de 500 m2 y hasta 1000 m2 .................... 0.434 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-e) Mayor de 1000 m2 0.532 cuotas
+e) Mayor de 1000 m2 .............................................. 0.532 cuotas
 
-La cuota prevista en el párrafo anterior, no excederá de \$8.00 por metro cuadrado, para las edificaciones habitacionales multifamiliares. Las casas-habitación estarán exentas del pago de este derecho.
+La cuota prevista en el párrafo anterior, no excederá de \$ 8.00 por metro cuadrado, para las edificaciones habitacionales multifamiliares. Las casas-habitación estarán exentas del pago de
 
-*REFORMADA [N. DE E. REPUBLICADO PRIMER PÁRRAFO], P.O. 30 DE DICIEMBRE DE 2016*
+este derecho.
 
-IV. Por factibilidad y autorización de regímenes en condominio:
+*DEROGADO ULTIMO PARRAFO, P.O. 30 DE DICIEMBRE DE 1994*
+
+*REFORMADA, P.O. 30 DE DICIEMBRE DE 2016*
+
+IV.- Por factibilidad y autorización de regímenes en condominio:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-a) Vertical, por metro cuadrado de construcción, excluyendo estacionamientos 0.168 cuotas
+a) Vertical, por metro cuadrado de construcción, excluyendo estacionamientos ................................................................................... 0.168 cuotas
 
 b) Horizontal, por metro cuadrado de terreno, conforme a la tarifa señalada en la fracción V.
 
 c) Mixto, le serán aplicables los derechos previstos en los incisos a) y b)
 
-*REFORMADA [N. DE E. REPUBLICADO PRIMER PÁRRAFO], P.O. 30 DE DICIEMBRE DE 2016*
+*REFORMADA, P.O. 30 DE DICIEMBRE DE 2016*
 
-V. Por autorización de fraccionamientos:
-
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
-
-a) Por factibilidad y lineamientos 164.50 cuotas
+V.- Por autorización de fraccionamientos:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-b) Por Proyecto Urbanístico 164.50 cuotas
+a) Por factibilidad y lineamientos......................... 164.50 cuotas
 
-*REFORMADO [N. DE E. REPUBLICADO PRIMER PÁRRAFO], P.O. 30 DE DICIEMBRE DE 2016*
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
+
+b) Por Proyecto Urbanístico ..................................... 164.50 cuotas
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
 c) Por Proyecto Ejecutivo, por metro cuadrado de área vendible:
 
@@ -2073,77 +2174,79 @@ c) Por Proyecto Ejecutivo, por metro cuadrado de área vendible:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-A- Lotes con superficie hasta 150 m2 01498 cuotas
+A.- Lotes con superficie hasta 150 m2.................0.1498 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-B.- Lotes con superficie de más de 150m2 hasta 300m2 0.20 cuotas
+B.- Lotes con superficie de más de 150 m2 hasta 300 m2 .................................................... 0.20 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-C. Lotes con superficie mayor de 300 0.24 cuotas
+C.- Lotes con superficie mayor de 300 m2....................................................................... 0.24 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-2.- Industriales ubicados en los municipios de Apodaca, Escobedo, Guadalupe, Juárez, Monterrey, San Nicolás de los Garza, San Pedro Garza García y Santa Catarina 0.1498 cuotas
+2.- Industriales ubicados en los municipios de Apodaca, Escobedo, Guadalupe, Juárez, Monterrey, San Nicolás de los Garza, San Pedro Garza García y Santa Catarina .............................................................. 0.1498 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-3.- Campestres ubicados en los Municipios de Apodaca, García, Guadalupe, Juárez, Monterrey, San Pedro Garza García, Santa Catarina y Santiago 0.1498 cuotas
+3.- Campestres ubicados en los Municipios de Apodaca, García, Guadalupe, Juárez, Monterrey, San Pedro Garza García, Santa Catarina y Santiago ............................................0.1498 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-4.- Campestres ubicados en el resto del Estado.0.0098 cuotas
+4.- Campestres ubicados en el resto del Estado.....0.0098 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-5.- Otros ubicados en los Municipios de Apodaca, Escobedo, García Guadalupe, Juárez, Monterrey, San Nicolás de los Garza, San Pedro Garza García, Santiago y Santa Catarina 0.1498 cuotas
+5.- Otros ubicados en los Municipios de Apodaca, Escobedo, García Guadalupe, Juárez, Monterrey, San Nicolás de los Garza, San Pedro Garza García, Santiago y Santa Catarina .............................................................................. 0.1498 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-6.- Otros ubicados en el resto del Estado 0.0098 cuotas
+6.-Otros ubicados en el resto del Estado............... 0.0098 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-d) Certificación del cumplimiento de requisitos para ventas 164.50 cuotas
+d) Certificación del cumplimiento de requisitos para ventas……...164.50 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-e) Prorroga 81.90 cuotas
+e) Prorroga............................................................................................81.90 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-f) Actualización de garantías 81.90 cuotas
+f) Actualización de garantías...............................................................81.90 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-g) Modificaciones 81.90 cuotas
+g) Modificaciones................................................................................ 81.90 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-h) Recepción de obra 821.10 cuotas
+h) Recepción de obra..........................................................................821.10 cuotas
 
-7.- (DEROGADO, P.O. 31 DE DICIEMBRE DE 1999) (SIC)
+7.- (DEROGADO, P.O. 31 DE DICIEMBRE DE 1999)
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
+*REFORMADA, P.O. 30 DE DICIEMBRE DE 2016*
 
-VI. Por regularización y ordenamiento urbano en fraccionamientos y en licencia de uso de suelo o de edificaciones, se cubrirán las cuotas previstas en este artículo en las fracciones III y V, con un incremento del 105%.
+VI.- Por regularización y ordenamiento urbano en fraccionamientos y en licencia de uso de suelo o de edificaciones, se cubrirán las cuotas previstas en este artículo en las fracciones III y V, con un incremento del 105%.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
+*REFORMADA, P.O. 30 DE DICIEMBRE DE 2016*
 
-VII. Por expedición de copias certificadas de planos 4.90 cuotas
+VII.- Por expedición de copias certificadas de planos ........................ 4.90 cuotas
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
+*REFORMADA, P.O. 30 DE DICIEMBRE DE 2016*
 
-VIII. Por la expedición de diversas constancias y certificaciones 3.5 cuotas
+VIII.- Por la expedición de diversas constancias y certificaciones....... 3.5 cuotas
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
+*REFORMADA, P.O. 30 DE DICIEMBRE DE 2016*
 
-IX. Por información de alineamiento de la vialidad 2.1 cuotas
+IX.- Por información de alineamiento de la vialidad................................ 2.1 cuotas
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 1999*
 
 En los derechos a que se refieren las fracciones II y III, el término edificación se relaciona exclusivamente con el uso de suelo y no con la construcción en sí del inmueble respectivo, por lo que el pago de los derechos a que se refieren dichas fracciones, no excluye al contribuyente de pagar los derechos de construcción a que haya lugar.
+
+*DEROGADO ULTIMO PARRAFO, P.O. 30 DE DICIEMBRE DE 1994*
 
 ###### Artículo 53.
 
@@ -2157,43 +2260,43 @@ Los derechos previstos en el artículo 52 podrán ser cubiertos por los promotor
 
 Quedan exentas del pago de los derechos establecidos en la fracción I del artículo 52 de esta Ley:
 
-I. Las nuevas construcciones individuales de casa habitación con superficie cubierta no mayor de 60 metros cuadrados, siempre que sea la única propiedad del contribuyente.
+I.- Las nuevas construcciones individuales de casa habitación con superficie cubierta no mayor de 60 metros cuadrados, siempre que sea la única propiedad del contribuyente.
 
-II. Las construcciones o reconstrucciones de bardas y banquetas que se efectúen frente a las edificaciones señaladas en la fracción anterior.
+II.- Las construcciones o reconstrucciones de bardas y banquetas que se efectúen frente a las edificaciones señaladas en la fracción anterior.
 
-III. Las obras por arreglo o reparación de fachadas, a no ser que se modifique el diseño original y la instalación o substitución de pisos.
+III.- Las obras por arreglo o reparación de fachadas, a no ser que se modifique el diseño original y la instalación o substitución de pisos.
 
-IV. Los cobertizos de madera y las construcciones de tipo provisional.
+IV.- Los cobertizos de madera y las construcciones de tipo provisional.
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 1989*
 
-Quedan exentos de los Derechos señalados en el Artículo 52 de esta Ley, los entes u organismos creados por el Gobierno del Estado de Nuevo León, para solucionar el problema de la vivienda y de la tenencia legal de la tierra, así como de las personas que, sin fines de lucro, lleven a cabo programas concretos, con finalidades y características iguales o similares a las que persigue el fideicomiso denominado "Fomento Metropolitano de Monterrey", respecto de los predios directamente destinados a esos programas.
+Quedan exentos de los derechos señalados en el Artículo 52 de esta Ley, los entes u organismos creados por el Gobierno del Estado de Nuevo León, para solucionar el problema de la vivienda y de la tenencia legal de la tierra, así como de las personas que, sin fines de lucro, lleven a cabo programas concretos, con finalidades y características iguales o similares a las que persigue el fideicomiso denominado "Fomento Metropolitano de Monterrey", respecto de los predios directamente destinados a esos programas.
 
 ###### Artículo 55.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 1999*
+*REFORMADO PRIMER PARRAFO, P.O. 31 DE DICIEMBRE DE 1999*
 
 Por la inscripción de nuevos fraccionamientos o ampliaciones a los ya existentes, que apruebe la Autoridad Municipal, se cubrirán los siguientes derechos por metro cuadrado del área vendible:
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016) (F. DE E., P.O. 30 DE ENERO DE 2017*
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016)(F. DE E. P.O. 30 DE ENERO DE 2017*
 
-a) Fraccionamientos cuyos lotes tengan una superficie promedio mayor de 250 metros cuadrados 0.0322 cuotas
+a) Fraccionamientos cuyos lotes tengan una superficie promedio mayor de 250 metros cuadrados..............................................................0.0322 cuotas
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016) (F. DE E., P.O. 24 DE FEBRERO DE 2017*
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016) (F. DE E. P.O. 24 DE FEBRERO DE 2017*
 
-b) Fraccionamientos cuyos lotes tengan una superficie promedio entre 150 metros cuadrados y 250 metros cuadrados. 0.0168 cuotas
+b) Fraccionamientos cuyos lotes tengan una superficie promedio entre 150 metros cuadrados y 250 metros cuadrados................................0.0168 cuotas
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016) (F. DE E., P.O. 24 DE FEBRERO DE 2017*
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016) (F. DE E. P.O. 24 DE FEBRERO DE 2017*
 
-c) Fraccionamientos cuyos lotes tengan una superficie promedio menor de 150 metros cuadrados. 0.0126 cuotas
+c) Fraccionamientos cuyos lotes tengan una superficie promedio menor de 150 metros cuadrados.............................................................0.0126 cuotas
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016) (F. DE E., P.O. 24 DE FEBRERO DE 2017*
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016) (F. DE E. P.O. 24 DE FEBRERO DE 2017*
 
-d) Cementerios ubicados en los Municipios de Apodaca, García, Guadalupe, Juárez, Monterrey, San Nicolás de los Garza y San Pedro Garza García 0.0168 cuotas
+d) Cementerios ubicados en los Municipios de Apodaca, García, Guadalupe, Juárez, Monterrey, San Nicolás de los Garza y San Pedro Garza García................................................................................0.0168 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-e) Cementerios ubicados en el resto de los municipios del Estado 0.0126 cuotas
+e) Cementerios ubicados en el resto de los municipios del Estado............................................................................0.0126 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 1994*
 
@@ -2211,7 +2314,9 @@ En todo caso, la placa con el número oficial podrá adquirirse, a elección del
 
 (DEROGADO, P.O. 29 DE DICIEMBRE DE 2000)
 
-#### Capítulo IV · POR CERTIFICACIONES, AUTORIZACIONES, CONSTANCIAS Y REGISTROS
+C A P I T U L O I V
+
+POR CERTIFICACIONES, AUTORIZACIONES, CONSTANCIAS Y REGISTROS
 
 ###### Artículo 57.
 
@@ -2219,61 +2324,61 @@ En todo caso, la placa con el número oficial podrá adquirirse, a elección del
 
 Por expedición de certificados, autorizaciones, constancias o registros:
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2003*
+*REFORMADA, P.O. 26 DE DICIEMBRE DE 2003*
 
-I. Por la expedición de copias, certificaciones, constancias y reproducciones diversas, que expidan las dependencias y entidades del gobierno municipal, se causarán los derechos de acuerdo a las siguientes tarifas:
+I.- Por la expedición de copias, certificaciones, constancias y reproducciones diversas, que expidan las dependencias y entidades del gobierno municipal, se causarán los derechos de acuerdo a las siguientes tarifas:
 
-*REFORMADO [N. DE E. REPUBLICADO PRIMER PÁRRAFO], P.O. 30 DE DICIEMBRE DE 2016*
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
 a) Copias simples por hoja:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-1\. Tamaño carta 0.0168 cuotas
+1\. Tamaño carta.......................................................0.0168 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-2\. Tamaño oficio 0.0238 cuotas
+2\. Tamaño oficio......................................................0.0238 cuotas
 
-*REFORMADO [N. DE E. REPUBLICADO PRIMER PÁRRAFO], P.O. 30 DE DICIEMBRE DE 2016*
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
 b) Copias a color por hoja:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-1\. Tamaño carta 0.0336 cuotas
+1\. Tamaño carta.........................................................0.0336 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-2\. Tamaño oficio 0.0476 cuotas
+2\. Tamaño oficio........................................................0.0476 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-c) Copias certificadas por cada documento, sin perjuicio de lo dispuesto en las fracciones anteriores 1.4 cuota
+c) Copias certificadas por cada documento, sin perjuicio de lo dispuesto en las fracciones anteriores..................................................1.4 cuota
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-d) Copias simples de planos 0.602 cuotas
+d) Copias simples de planos......................................0.602 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-e) Copias simples de planos a color 2.8 cuotas
+e) Copias simples de planos a color..........................2.8 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-f) Copias certificadas de planos 4.2 cuotas
+f) Copias certificadas de planos.................................4.2 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-g) Copias certificadas de planos a color 7 cuotas
+g) Copias certificadas de planos a color………………..7 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-h) Diversas constancias y certificaciones 1.4 cuota
+h) Diversas constancias y certificaciones………………1.4 cuota
 
 *REFORMADO, P.O. 19 DE DICIEMBRE DE 2008*
 
-En caso de reproducción en fotografías, cintas de video, dispositivos de archivos electrónicos o magnéticos, registros digitales, sonoros, visuales, holográficos y, en general, todos aquellos medios o soportes derivados de los avances de la ciencia y la tecnología en que obre la información que se requiera, serán proporcionados por el Interesado.
+En caso de reproducción en fotografías, cintas de video, dispositivos de archivos electrónicos o magnéticos, registros digitales, sonoros, visuales, holográficos y, en general, todos aquellos medios o soportes derivados de los avances de la ciencia y la tecnología en que obre la información que se requiera, serán proporcionados por el interesado.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
@@ -2281,123 +2386,137 @@ En todos los casos, con excepción de las solicitudes tramitadas en los término
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-Tratándose de constancias de no infracciones, relativas a control vehicular,.35 cuotas.
+Tratándose de constancias de no infracciones, relativas a control vehicular, .35 cuotas.
 
-*[N. DE E. POR DISPOSICIÓN DEL ARTÍCULO TERCERO DEL DECRETO NÚM. 340, SE SUSPENDE LA VIGENCIA DE LOS DERECHOS CONTENIDOS EN LA PRESENTE FRACCIÓN, P.O. 31 DE DICIEMBRE DE 1999.]*
+*N. DE E., SUSPENDIDA POR DECRETO No. 239, P.O. 31 DE DICIEMBRE DE 1999.*
 
-II. Por registro de regularización que a juicio de los Municipios deban llevarse a cabo, de negocios señalados en los artículos 58 y 59 de esta Ley, se cobrará una cantidad cincuenta por ciento mayor que la máxima correspondiente señalada en dichos artículos.
+II.- Por registro de regularización que a juicio de los Municipios deban llevarse a cabo, de negocios señalados en los artículos 58 y 59 de esta Ley, se cobrará una cantidad cincuenta por ciento mayor que la máxima correspondiente señalada en dichos artículos.
 
-#### Capítulo V · POR INSCRIPCIONES Y REFRENDO
+C A P I TU L O V
+
+POR INSCRIPCIONES Y REFRENDO
 
 ###### Artículo 58.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE DICIEMBRE DE 1996*
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 1996*
 
 Por inscripción al inicio de las actividades que se señalan, así como por el refrendo anual de la licencia, autorización, permiso o concesión, se cubrirán las siguientes cuotas en los municipios de Apodaca, Cadereyta Jiménez, General Escobedo, García, Guadalupe, Juárez, Monterrey, San Nicolás de los Garza, San Pedro Garza García, Santa Catarina y Santiago:
 
-I. (DEROGADA, P.O. 18 DE MAYO DE 2011)
+I.- DEROGADA. (P.O. 18 DE MAYO DE 2011)
 
-II. (DEROGADA, P.O. 18 DE MAYO DE 2011)
+II.- DEROGADA. (P.O. 18 DE MAYO DE 2011)
 
-III. (DEROGADA, P.O. 18 DE MAYO DE 2011)
+III.- DEROGADA. (P.O. 18 DE MAYO DE 2011)
 
-IV. (DEROGADA, P.O. 18 DE MAYO DE 2011)
+IV.- DEROGADA. (P.O. 18 DE MAYO DE 2011)
 
-V. (DEROGADA, P.O. 18 DE MAYO DE 2011)
+V.- DEROGADA. (P.O. 18 DE MAYO DE 2011)
 
-*[N. DE E. POR DISPOSICIÓN DEL ARTÍCULO TERCERO DEL DECRETO NÚM. 340, SE SUSPENDE LA VIGENCIA DE LOS DERECHOS CONTENIDOS EN LA PRESENTE FRACCIÓN, P.O. 31 DE DICIEMBRE DE 1999.]*
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
-
-VI. Establecimientos donde se expenda o distribuya cualquier clase de carne, de N\$35.00 a N\$110.00.
-
-*[N. DE E. POR DISPOSICIÓN DEL ARTÍCULO TERCERO DEL DECRETO NÚM. 340, SE SUSPENDE LA VIGENCIA DE LOS DERECHOS CONTENIDOS EN LA PRESENTE FRACCIÓN, P.O. 31 DE DICIEMBRE DE 1999.]*
+*N. DE E., SUSPENDIDA POR DECRETO No. 239, P.O. 31 DE DICIEMBRE DE 1999.*
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
 
-VII. Fábricas de hielo, de N\$40.00 a N\$140.00.
+VI.- Establecimientos donde se expenda o distribuya cualquier clase de carne, de \$35.00 a \$110.00.
 
-*[N. DE E. POR DISPOSICIÓN DEL ARTÍCULO TERCERO DEL DECRETO NÚM. 340, SE SUSPENDE LA VIGENCIA DE LOS DERECHOS CONTENIDOS EN LA PRESENTE FRACCIÓN, P.O. 31 DE DICIEMBRE DE 1999.]*
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
-
-VIII. Molinos de Nixtamal, de N\$35.00 a N\$110.00.
-
-*[N. DE E. POR DISPOSICIÓN DEL ARTÍCULO TERCERO DEL DECRETO NÚM. 340, SE SUSPENDE LA VIGENCIA DE LOS DERECHOS CONTENIDOS EN LA PRESENTE FRACCIÓN, P.O. 31 DE DICIEMBRE DE 1999.]*
+*N. DE E., SUSPENDIDA POR DECRETO No. 239, P.O. 31 DE DICIEMBRE DE 1999.*
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
 
-IX. Establecimientos donde se fabrique cualquier clase de tortillas y tostadas, de N\$40.00 a N\$130.00.
+VII.- Fábricas de hielo, de \$40.00 a \$140.00.
 
-*[N. DE E. POR DISPOSICIÓN DEL ARTÍCULO TERCERO DEL DECRETO NÚM. 340, SE SUSPENDE LA VIGENCIA DE LOS DERECHOS CONTENIDOS EN LA PRESENTE FRACCIÓN, P.O. 31 DE DICIEMBRE DE 1999.]*
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
-
-X. Peluquerías y salones de belleza, de N\$35.00 a N\$110.00.
-
-*[N. DE E. POR DISPOSICIÓN DEL ARTÍCULO TERCERO DEL DECRETO NÚM. 340, SE SUSPENDE LA VIGENCIA DE LOS DERECHOS CONTENIDOS EN LA PRESENTE FRACCIÓN, P.O. 31 DE DICIEMBRE DE 1999.]*
+*N. DE E., SUSPENDIDA POR DECRETO No. 239, P.O. 31 DE DICIEMBRE DE 1999.*
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
 
-XI. Salones de masaje, excepto cuando el servicio sea prestado por quiroprácticos, de N\$14,000.00 a N\$36,000.00.
+VIII.- Molinos de nixtamal, de \$35.00 a \$110.00.
 
-*[N. DE E. POR DISPOSICIÓN DEL ARTÍCULO TERCERO DEL DECRETO NÚM. 340, SE SUSPENDE LA VIGENCIA DE LOS DERECHOS CONTENIDOS EN LA PRESENTE FRACCIÓN, P.O. 31 DE DICIEMBRE DE 1999.]*
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
-
-XII. Baños públicos, de N\$140.00 a N\$360.00.
-
-*[N. DE E. POR DISPOSICIÓN DEL ARTÍCULO TERCERO DEL DECRETO NÚM. 340, SE SUSPENDE LA VIGENCIA DE LOS DERECHOS CONTENIDOS EN LA PRESENTE FRACCIÓN, P.O. 31 DE DICIEMBRE DE 1999.]*
+*N. DE E., SUSPENDIDA POR DECRETO No. 239, P.O. 31 DE DICIEMBRE DE 1999.*
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
 
-XIII. Salas de cine, boliches, patinaderos y salones de fiestas infantiles, de N\$70.00 a N\$200.00.
+IX.- Establecimientos donde se fabrique cualquier clase de tortillas y tostadas, de \$40.00 a \$130.00.
 
-*[N. DE E. POR DISPOSICIÓN DEL ARTÍCULO TERCERO DEL DECRETO NÚM. 340, SE SUSPENDE LA VIGENCIA DE LOS DERECHOS CONTENIDOS EN LA PRESENTE FRACCIÓN, P.O. 31 DE DICIEMBRE DE 1999.]*
+*N. DE E., SUSPENDIDA POR DECRETO No. 239, P.O. 31 DE DICIEMBRE DE 1999.*
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
 
-XIV. Terrazas de cine y autocinemas, de N\$40.00 a N\$120.00.
+X.- Peluquerías y salones de belleza, de \$35.00 a \$110.00.
 
-*[N. DE E. POR DISPOSICIÓN DEL ARTÍCULO TERCERO DEL DECRETO NÚM. 340, SE SUSPENDE LA VIGENCIA DE LOS DERECHOS CONTENIDOS EN LA PRESENTE FRACCIÓN, P.O. 31 DE DICIEMBRE DE 1999.]*
+*N. DE E., SUSPENDIDA POR DECRETO No. 239, P.O. 31 DE DICIEMBRE DE 1999.*
 
-XV. Estacionamientos de vehículos en los que se cobre tarifa o pensión al usuario:
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
+
+XI.- Salones de masaje, excepto cuando el servicio sea prestado por quiroprácticos, de \$14,000.00 a \$36,000.00.
+
+*N. DE E., SUSPENDIDA POR DECRETO No. 239, P.O. 31 DE DICIEMBRE DE 1999.*
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
+
+XII.- Baños públicos, de \$140.00 a \$360.00.
+
+*N. DE E., SUSPENDIDA POR DECRETO No. 239, P.O. 31 DE DICIEMBRE DE 1999.*
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
+
+XIII.- Salas de cine, boliches, patinaderos y salones de fiestas infantiles, de \$70.00 a \$200.00.
+
+*N. DE E., SUSPENDIDA POR DECRETO No. 239, P.O. 31 DE DICIEMBRE DE 1999.*
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
+
+XIV.- Terrazas de cine y autocinemas, de \$40.00 a \$120.00.
+
+*N. DE E., SUSPENDIDA POR DECRETO No. 239, P.O. 31 DE DICIEMBRE DE 1999.*
+
+*REFORMADA, P.O. 30 DE DICIEMBRE DE 1991*
+
+XV.- Estacionamientos de vehículos en los que se cobre tarifa o pensión al usuario:
+
+*N. DE E., SUSPENDIDO POR DECRETO No. 239, P.O. 31 DE DICIEMBRE DE 1999.*
+
+*REFORMADO,P.O. 31 DE DICIEMBRE DE 1993*
+
+a) De varias plantas, de \$270.00 a \$900.00.
+
+*N. DE E., SUSPENDIDO POR DECRETO No. 239, P.O. 31 DE DICIEMBRE DE 1999.*
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 1993*
 
-a) De varias plantas, de N\$270.00 a N\$900.00
+b) De una planta techada, de \$135.00 a \$550.00
+
+*N. DE E., SUSPENDIDO POR DECRETO No. 239, P.O. 31 DE DICIEMBRE DE 1999.*
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 1993*
 
-b) De una planta techada, de N\$135.00 a N\$550.00
+c) A la intemperie, de \$110.00 a \$360.00
+
+*N. DE E., SUSPENDIDO POR DECRETO No. 239, P.O. 31 DE DICIEMBRE DE 1999.*
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 1993*
 
-c) A la intemperie, de N\$110.00 a N\$360.00
+d) Con superficie abierta no mayor de 400 metros cuadrados, de \$40.00 a \$120.00
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 1993*
-
-d) Con superficie abierta no mayor de 400 metros cuadrados, de N\$40.00 a N\$120.00
-
-*[N. DE E. POR DISPOSICIÓN DEL ARTÍCULO TERCERO DEL DECRETO NÚM. 340, SE SUSPENDE LA VIGENCIA DE LOS DERECHOS CONTENIDOS EN LA PRESENTE FRACCIÓN, P.O. 31 DE DICIEMBRE DE 1999.]*
+*N. DE E., SUSPENDIDA POR DECRETO No. 239, P.O. 31 DE DICIEMBRE DE 1999.*
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
 
-XVI. Salones de baile, de N\$3,500.00 a N\$8,000.00.
+XVI.- Salones de baile, de \$3,500.00 a \$8,000.00.
 
-*[N. DE E. POR DISPOSICIÓN DEL ARTÍCULO TERCERO DEL DECRETO NÚM. 340, SE SUSPENDE LA VIGENCIA DE LOS DERECHOS CONTENIDOS EN LA PRESENTE FRACCIÓN, P.O. 31 DE DICIEMBRE DE 1999.]*
+*N. DE E., SUSPENDIDA POR DECRETO No. 239, P.O. 31 DE DICIEMBRE DE 1999.*
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
 
-XVII. Radiolas, sinfonolas, tocadiscos, juegos electrónicos y futbolitos, N\$55.00 por unidad.
+XVII.- Radiolas, sinfonolas, tocadiscos, juegos electrónicos y futbolitos, \$55.00 por unidad.
 
-*[N. DE E. POR DISPOSICIÓN DEL ARTÍCULO TERCERO DEL DECRETO NÚM. 340, SE SUSPENDE LA VIGENCIA DE LOS DERECHOS CONTENIDOS EN LA PRESENTE FRACCIÓN, P.O. 31 DE DICIEMBRE DE 1999.]*
+*N. DE E., SUSPENDIDA POR DECRETO No. 239, P.O. 31 DE DICIEMBRE DE 1999.*
 
-*ADICIONADA, P.O. 31 DE DICIEMBRE DE 1993*
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
 
-XVIII. Establecimientos en donde existan mesas de billar, N\$75.00 por unidad.
+XVIII.- Establecimientos en donde existan mesas de billar, \$75.00 por unidad.
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 1998) (F. DE E., P.O. 17 DE JUNIO DE 2011*
+(F. DE E., P.O. 17 DE JUNIO DE 2011)
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 1998*
 
 Los derechos previstos en las fracciones I a V, serán aplicables únicamente a los establecimientos en los que se consuman o expendan bebidas alcohólicas total o parcialmente al público en general.
 
@@ -2407,7 +2526,7 @@ Los derechos previstos en las fracciones I a V, serán aplicables únicamente a 
 
 Por la emisión de la anuencia municipal y en su caso, por revalidación anual de la anuencia municipal, en los términos previstos en la Ley para la Prevención y Combate al Abuso del Alcohol y de Regulación para su Venta y Consumo del Estado de Nuevo León, se cubrirán las siguientes cuotas en los municipios de Apodaca, Cadereyta Jiménez, General Escobedo, García, Guadalupe, Juárez, Monterrey, San Nicolás de los Garza, San Pedro Garza García, Santa Catarina y Santiago:
 
-*REFORMADO [N. DE. E. REPUBLICADO PRIMER PÁRRAFO], P.O. 30 DE DICIEMBRE DE 2016*
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
 A) Licencias y autorizaciones de cambio de giro o domicilio:
 
@@ -2427,7 +2546,7 @@ A) Licencias y autorizaciones de cambio de giro o domicilio:
 
 4.- Hoteles y moteles de paso, con servicio de bar y restaurante-bar, 2,100 cuotas;
 
-*REFORMADO [N. DE. E. REPUBLICADO PRIMER PÁRRAFO], P.O. 30 DE DICIEMBRE DE 2016*
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
 5.- En botella cerrada:
 
@@ -2471,7 +2590,7 @@ i) Tiendas de autoservicio departamentales con un área de exposición al públi
 
 j) Establecimientos que expendan al mayoreo y con servicio de distribución, cerveza o bebidas alcohólicas en botella cerrada, 476 cuotas.
 
-*REFORMADO [N. DE E. REPUBLICADO PRIMER PÁRRAFO], P.O. 30 DE DICIEMBRE DE 2016*
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
 k) Establecimientos que expendan o en los que se consuman bebidas alcohólicas en botella abierta o al copeo:
 
@@ -2511,23 +2630,23 @@ h) Centros o Clubes Sociales, o Deportivos con expendio y consumo de cerveza, vi
 
 i) Centros o Clubes Sociales o Deportivos con consumo de cerveza, vinos y licores, pagarán 0.35 cuotas por metro cuadrado de superficie de consumo. En ningún caso la cantidad a pagar será inferior a 70 cuotas;
 
-*REFORMADO [N. DE E. REPUBLICADO PRIMER PÁRRAFO], P.O. 30 DE DICIEMBRE DE 2016*
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
 j) Hoteles en los que se expendan o consuman cervezas, vinos o licores, pagarán:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-Hasta 150 metros cuadrados de Expendio o consumo abierto al público 210 cuotas
+Hasta 150 metros cuadrados de Expendio o consumo abierto al público..............................................................................210 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-Por el excedente de 150 metros, Pagarán por cada metro cuadrado o fracción de expendio o consumo abierto al público 0.84 cuotas.
+Por el excedente de 150 metros, Pagarán por cada metro cuadrado o fracción de expendio o consumo abierto al público......................0.84 cuotas.
 
-*REFORMADO [N. DE E. REPUBLICADO PRIMER PÁRRAFO], P.O. 30 DE DICIEMBRE DE 2016*
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-En ningún caso la cantidad a pagar Será mayor a 1,400 cuotas
+En ningún caso la cantidad a pagar Será mayor a ....1,400 cuotas
 
-*REFORMADO [N. DE E. REPUBLICADO PRIMER PÁRRAFO], P.O. 30 DE DICIEMBRE DE 2016*
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
 B) Permisos especiales:
 
@@ -2537,9 +2656,9 @@ B) Permisos especiales:
 
 En los casos señalados en los numerales 1 y 2 del inciso B, en ningún caso la cantidad a pagar deberá ser menor a 50 cuotas.
 
-Para la aplicación de los derechos previstos en este Articulo, cuando en un establecimiento existan varios giros, se pagarán los derechos correspondientes para cada uno de ellos.
+Para la aplicación de los derechos previstos en este Artículo, cuando en un establecimiento existan varios giros, se pagarán los derechos correspondientes para cada uno de ellos.
 
-Si algún expendio de bebidas alcohólicas no encuadra especificamente en la clasificación contenida en este Artículo, se equiparará a la que por sus características le sea más semejante.
+Si algún expendio de bebidas alcohólicas no encuadra específicamente en la clasificación contenida en este Artículo, se equiparará a la que por sus características le sea más semejante.
 
 Se entiende por área de exposición al público, la totalidad de piso de venta o consumo a que tiene acceso el público, en un determinado establecimiento.
 
@@ -2555,83 +2674,121 @@ Los montos de las cuotas señaladas en el inciso A) de este artículo se increme
 
 Por inscripción al inicio de las actividades que señalan, así como por el refrendo anual de la licencia, autorización, permiso o concesión, se cubrirán las siguientes cuotas, excepto en los municipios señalados en el artículo 58 de esta ley:
 
-I. (DEROGADA, P.O. 18 DE MAYO DE 2011)
+I.- DEROGADA. (P.O. 18 DE MAYO DE 2011)
 
-II. (DEROGADA, P.O. 18 DE MAYO DE 2011)
+II.- DEROGADA. (P.O. 18 DE MAYO DE 2011)
 
-III. (DEROGADA, P.O. 18 DE MAYO DE 2011)
+III.- DEROGADA. (P.O. 18 DE MAYO DE 2011)
 
-IV. (DEROGADA, P.O. 18 DE MAYO DE 2011)
+IV.- DEROGADA. (P.O. 18 DE MAYO DE 2011)
 
-V. (DEROGADA, P.O. 18 DE MAYO DE 2011)
+V.- DEROGADA. (P.O. 18 DE MAYO DE 2011)
 
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
-
-VI. Establecimientos en donde se expenda o distribuya cualquier clase de carne, de N\$35.00 a N\$110.00.
+*N. DE E. SUSPENDIDA SU VIGENCIA POR DECRETO 340, REFORMADO POR DEC. 326, P.0. 27 DE DICIEMBRE DE 1996*
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
 
-VII. Fábricas de hielo, de N\$40.00 a N\$140.00.
+VI.- Establecimientos en donde se expenda o distribuya cualquier clase de carne, de N\$35.00 a N\$110.00.
+
+*N. DE E. SUSPENDIDA SU VIGENCIA POR DECRETO 340, REFORMADO POR DEC. 326, P.0. 27 DE DICIEMBRE DE 1996*
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
 
-VIII. Molinos de nixtamal, de N\$35.00 a N\$110.00.
+VII.- Fábricas de hielo, de N\$40.00 a N\$140.00.
+
+*N. DE E. SUSPENDIDA SU VIGENCIA POR DECRETO 340, REFORMADO POR DEC. 326, P.0. 27 DE DICIEMBRE DE 1996*
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
 
-IX. Establecimientos donde se fabrique cualquier clase de tortillas y tostadas, de N\$40.00 a N\$130.00.
+VIII.- Molinos de nixtamal, de N\$35.00 a N\$110.00.
+
+*N. DE E. SUSPENDIDA SU VIGENCIA POR DECRETO 340, REFORMADO POR DEC. 326, P.0. 27 DE DICIEMBRE DE 1996*
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
 
-X. Peluquerías y salones de belleza, de N\$35.00 a N\$110.00.
+IX.- Establecimientos donde se fabrique cualquier clase de tortillas y tostadas, de N\$40.00 a N\$130.00.
+
+*N. DE E. SUSPENDIDA SU VIGENCIA POR DECRETO 340, REFORMADO POR DEC. 326, P.0. 27 DE DICIEMBRE DE 1996*
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
 
-XI. Salones de masaje, excepto cuando el servicio sea prestado por quiroprácticos, de N\$6,000.00 a N\$15,000.00.
+X.- Peluquerías y salones de belleza, de N\$35.00 a N\$110.00.
+
+*N. DE E. SUSPENDIDA SU VIGENCIA POR DECRETO 340, REFORMADO POR DEC. 326, P.0. 27 DE DICIEMBRE DE 1996*
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
 
-XII. Baños públicos, de N\$70.00 a N\$180.00.
+XI.- Salones de masaje, excepto cuando el servicio sea prestado por quiroprácticos, de N\$6,000.00 a N\$15,000.00.
+
+*N. DE E. SUSPENDIDA SU VIGENCIA POR DECRETO 340, REFORMADO POR DEC. 326, P.0. 27 DE DICIEMBRE DE 1996*
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
 
-XIII. Salas de cine, autocinemas, boliches, patinaderos y salones de fiestas infantiles, de N\$40.00 a N\$140.00.
+XII.- Baños públicos, de N\$70.00 a N\$180.00.
+
+*N. DE E. SUSPENDIDA SU VIGENCIA POR DECRETO 340, REFORMADO POR DEC. 326, P.0. 27 DE DICIEMBRE DE 1996*
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
 
-XIV. Terrazas de cine y autocinemas, de N\$40.00 a N\$120.00.
+XIII.- Salas de cine, autocinemas, boliches, patinaderos y salones de fiestas infantiles, de N\$40.00 a N\$140.00.
 
-XV. Estacionamientos de vehículos en los que se cobre tarifa o pensión al usuario:
+*N. DE E. SUSPENDIDA SU VIGENCIA POR DECRETO 340, REFORMADO POR DEC. 326, P.0. 27 DE DICIEMBRE DE 1996*
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
+
+XIV.- Terrazas de cine y autocinemas, de N\$40.00 a N\$120.00.
+
+*N. DE E. SUSPENDIDA SU VIGENCIA POR DECRETO 340, REFORMADO POR DEC. 326, P.0. 27 DE DICIEMBRE DE 1996*
+
+*REFORMADA, P.O. 30 DE DICIEMBRE DE 1991*
+
+XV.- Estacionamientos de vehículos en los que se cobre tarifa o pensión al usuario:
+
+*N. DE E. SUSPENDIDA SU VIGENCIA POR DECRETO 340, REFORMADO POR DEC. 326, P.0. 27 DE DICIEMBRE DE 1996*
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 1993*
 
 a) De varias plantas, de N\$130.00 a N\$400.00.
 
+*N. DE E. SUSPENDIDA SU VIGENCIA POR DECRETO 340, REFORMADO POR DEC. 326, P.0. 27 DE DICIEMBRE DE 1996*
+
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 1993*
 
 b) De una planta techada, de N\$100.00 a N\$275.00
+
+*N. DE E. SUSPENDIDA SU VIGENCIA POR DECRETO 340, REFORMADO POR DEC. 326, P.0. 27 DE DICIEMBRE DE 1996*
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 1993*
 
 c) A la intemperie, de N\$70.00 a N\$200.00.
 
+*N. DE E. SUSPENDIDA SU VIGENCIA POR DECRETO 340, REFORMADO POR DEC. 326, P.0. 27 DE DICIEMBRE DE 1996*
+
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 1993*
 
-d) Con superficie no mayor de 400.00 metros cuadrados, de N\$40.00 a N\$135.00.
+d) Con superficie no mayor de 400 metros cuadrados, de N\$40.00 a N\$135.00.
+
+*N. DE E. SUSPENDIDA SU VIGENCIA POR DECRETO 340, REFORMADO POR DEC. 326, P.0. 27 DE DICIEMBRE DE 1996*
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
 
-XVI. Salones de baile, de N\$1,700.00 a N\$4,000.00.
+XVI.- Salones de baile, de N\$1,700.00 a N\$4,000.00.
+
+*N. DE E. SUSPENDIDA SU VIGENCIA POR DECRETO 340, REFORMADO POR DEC. 326, P.0. 27 DE DICIEMBRE DE 1996*
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
 
-XVII. Radiolas, sinfonolas, tocadiscos, juegos electrónicos y futbolitos, N\$35.00 por unidad.
+XVII.- Radiolas, sinfonolas, tocadiscos, juegos electrónicos y futbolitos, N\$35.00 por unidad.
 
-*ADICIONADA, P.O. 31 DE DICIEMBRE DE 1993*
+*N. DE E. SUSPENDIDA SU VIGENCIA POR DECRETO 340, REFORMADO POR DEC. 326, P.0. 27 DE DICIEMBRE DE 1996*
 
-XVIII. Establecimientos en donde existan mesas de billar, N\$50.00 por unidad.
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
 
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 1998) (F. DE E., P.O. 17 DE JUNIO DE 2011*
+XVIII.- Establecimientos en donde existan mesas de billar, N\$50.00 por unidad.
+
+(F. DE E., P.O. 17 DE JUNIO DE 2011)
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 1998*
 
 Los derechos previstos en las fracciones I a V, serán aplicables, únicamente a los establecimientos en los que se consuman o expendan bebidas alcohólicas total o parcialmente al público en general.
 
@@ -2643,15 +2800,15 @@ Por la emisión de la anuencia municipal y en su caso, por la revalidación de l
 
 A) Licencias y autorizaciones de cambio de giro o domicilio:
 
-I. Estadios de futbol y beisbol, arenas de box, lucha libre, plazas de toros y en general todo lugar donde se realicen actividades deportivas, con capacidad de hasta 15 mil personas, 1,000 cuotas y con capacidad de más de 15 mil personas, 1,800 cuotas;
+I.- Estadios de futbol y beisbol, arenas de box, lucha libre, plazas de toros y en general todo lugar donde se realicen actividades deportivas, con capacidad de hasta 15 mil personas, 1,000 cuotas y con capacidad de más de 15 mil personas, 1,800 cuotas;
 
-II. Cabarets, centros nocturnos, discotecas, casas y establecimientos de apuestas, lugares públicos de reunión con variedad artística y similares, con un área de atención al público no mayor de 120 metros cuadrados, 772 cuotas y con superficie de atención al público mayor a 120 metros cuadrados, 872 cuotas;
+II.- Cabarets, centros nocturnos, discotecas, casas y establecimientos de apuestas, lugares públicos de reunión con variedad artística y similares, con un área de atención al público no mayor de 120 metros cuadrados, 772 cuotas y con superficie de atención al público mayor a 120 metros cuadrados, 872 cuotas;
 
-III. Rodeos con capacidad de hasta 1,500 personas, 872 cuotas y con capacidad mayor de 1,500 personas, 1500 cuotas;
+III.- Rodeos con capacidad de hasta 1,500 personas, 872 cuotas y con capacidad mayor de 1,500 personas, 1500 cuotas;
 
-IV. Hoteles y moteles de paso, con servicio de bar y restaurante-bar, 872 cuotas;
+IV.- Hoteles y moteles de paso, con servicio de bar y restaurante-bar, 872 cuotas;
 
-V. Establecimientos que expendan bebidas alcohólicas:
+V.- Establecimientos que expendan bebidas alcohólicas:
 
 1.- En botella cerrada:
 
@@ -2669,7 +2826,7 @@ f) Minisuper y tiendas de conveniencia con un área de exposición al público n
 
 g) Minisuper y tiendas de conveniencia con un área de exposición al público mayor a 120 metros cuadrados, 68 cuotas;
 
-h) Tiendas de autoservicio con un área de exposición al público mayor de 120 metros cuadrados, 118 cuotas; y
+h) Tiendas de autoservicio con un área de exposición al público mayor de 120 metros cuadrados, 118 cuotas; Y
 
 i) Tiendas de autoservicio departamentales con un área de exposición al público mayor a 120 metros cuadrados, 273 cuotas.
 
@@ -2695,11 +2852,13 @@ h) Centros o Clubes Sociales o Deportivos, con expendio o consumo de cerveza, vi
 
 i) Hoteles en los que se expendan o consuman cervezas, vinos o licores, pagarán:
 
-Hasta 150 metros cuadrados de expendio o consumo abierto al público......... 38 cuotas.
+Hasta 150 metros cuadrados de expendio o consumo abierto al público………38 cuotas.
 
-Por el excedente de 150 metros, pagarán por cada metro cuadrado o fracción de expendio o consumo abierto al público.................................... 0.6 cuotas.
+Por el excedente de 150 metros, pagarán por cada metro cuadrado o fracción de
 
-En ningún caso la cantidad a pagar será mayor a................................ 250 cuotas.
+expendio o consumo abierto al público………………………………0.6 cuotas.
+
+En ningún caso la cantidad a pagar será mayor a…………………………..250 cuotas.
 
 B) Permisos especiales:
 
@@ -2707,11 +2866,11 @@ B) Permisos especiales:
 
 2.- Para el consumo de bebidas alcohólicas, 0.075 cuotas por metro cuadrado de superficie de consumo, más un 10% de los derechos por cada día de duración del permiso.
 
-En los casos señalados en los numerales 1 y 2 del inciso B), en ningún caso la cantidad a pagar deberá ser menor a.................... 25 cuotas.
+En los casos señalados en los numerales 1 y 2 del inciso B), en ningún caso la cantidad a pagar deberá ser menor a ……………..………………...25 cuotas.
 
-Para la aplicación de los derechos previstos en este articulo, cuando en un establecimiento existan varios giros, se pagarán los derechos correspondientes para cada uno de ellos.
+Para la aplicación de los derechos previstos en este artículo, cuando en un establecimiento existan varios giros, se pagarán los derechos correspondientes para cada uno de ellos.
 
-Si algún expendio de bebidas alcohólicas no encuadra específicamente en la clasificación contenida en este articulo, se equiparará a la que por sus características le sea más semejante.
+Si algún expendio de bebidas alcohólicas no encuadra específicamente en la clasificación contenida en este artículo, se equiparará a la que por sus características le sea más semejante.
 
 Se entiende por área de exposición al público, la totalidad de piso de venta a que tiene acceso el público, en un determinado establecimiento.
 
@@ -2719,7 +2878,15 @@ Se entiende por área de exposición al público, la totalidad de piso de venta 
 
 Los montos de las cuotas señaladas en el inciso A) de este artículo se incrementarán en un 20% en los Municipios cuyos Ayuntamientos hayan acordado la ampliación de horario conforme lo establecido en el segundo párrafo del artículo 21 de la Ley para la Prevención y combate al abuso del alcohol y de Regulación para su Venta y Consumo para el Estado de Nuevo León.
 
-#### Capítulo VI · POR EXPEDICION DE CEDULA DE EMPADRONAMIENTO Y PATENTE MERCANTIL
+C A P I T U L O V I
+
+POR EXPEDICION DE CEDULA DE EMPADRONAMIENTO
+
+Y PATENTE MERCANTIL
+
+(N.DE E. Los Artículos 60 bis a 61 que integran el Capítulo Sexto, Título Tercero, de esta Ley, se encuentran suspendidos con motivo del Convenio de Adhesión al sistema Nacional de Coordinación Fiscal, celebrado entre el Estado de Nuevo León y la Secretaría de Hacienda y Crédito Público, publicado en el P.O. del 3 de Diciembre 1979).
+
+(N.DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979)
 
 ###### Artículo 60.
 
@@ -2728,6 +2895,8 @@ Los montos de las cuotas señaladas en el inciso A) de este artículo se increme
 CEDULA DE EMPADRONAMIENTO.- La Tesorería Municipal expedirá la cédula correspondiente a las personas físicas, morales o unidades económicas sin personalidad jurídica, que realicen actividades comerciales no comprendidas en el Artículo 58 de esta Ley al empadronarse o al hacer el refrendo anual.
 
 Por la expedición de la cédula de empadronamiento se cobrará una cuota de \$200.00.
+
+*N. DE E. SUSPENDIDO, P.O. 3 DE DICIEMBRE DE 1979*
 
 ###### Artículo 61.
 
@@ -2751,7 +2920,7 @@ De \$ 0.00 a \$ 1,000.00 \$ 15.00
 
 " \$ 500,000.00 en adelante \$ 750.00
 
-#### Capítulo VII · POR REVISION, INSPECCION Y SERVICIOS
+#### CAPITULO VII · POR REVISION, INSPECCION Y SERVICIOS
 
 ###### Artículo 62.
 
@@ -2761,17 +2930,17 @@ Por revisión, inspección y servicios, que se indican a continuación, se fijan
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2016*
 
-I. Por servicios de examen médico, de pericia, de verificación de datos proporcionados por el conductor y de comprobación del cumplimiento de los requisitos contenidos en el Reglamento de Tránsito Municipal, para la autorización de expedición de licencias de manejo, 2.8 cuotas.
+I.- Por servicios de examen médico, de pericia, de verificación de datos proporcionados por el conductor y de comprobación del cumplimiento de los requisitos contenidos en el Reglamento de Tránsito Municipal, para la autorización de expedición de licencias de manejo, 2.8 cuotas.
 
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 1993*
+*ADICIONADO,P.O. 31 DE DICIEMBRE DE 1993*
 
-Esta autorización sólo se expedirá cuando se obtenga la licencia por primera vez y cuando el conductor sobrepase la edad prevista en el Reglamento de Tránsito.
+Esta autorización solo se expedirá cuando se obtenga la licencia por primera vez y cuando el conductor sobrepase la edad prevista en el Reglamento de Tránsito.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
 Permisos para transitar sin placas, 8.4 cuotas.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 31 DE DICIEMBRE DE 1999*
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 1999)(AÑO ANTERIOR ESTUVO DEROGADO*
 
 Dichos permisos serán provisionales y únicamente se otorgarán en caso de baja en el padrón vehicular; siempre y cuando ésta se origine por traslado del vehículo a otra entidad federativa, así como en caso de pérdida o robo de las placas respectivas, previa denuncia del particular ante las autoridades competentes, debiendo otorgarse el permiso por una sola vez, sin exceder del término de 15 días, de acuerdo con el Reglamento respectivo. En circunstancias distintas a lo anterior, que estén debidamente establecidas en los reglamentos municipales, podrán ampliarse el término y la frecuencia en el otorgamiento del permiso, debiéndose cubrir en tal caso, los derechos a que se refiere el párrafo anterior.
 
@@ -2779,57 +2948,57 @@ Dichos permisos serán provisionales y únicamente se otorgarán en caso de baja
 
 Por expedición de licencias para estacionamiento exclusivo para carga y descarga, 7 cuotas.
 
-*[N. DE E. POR DISPOSICIÓN DEL ARTÍCULO TERCERO DEL DECRETO NÚM. 340, SE SUSPENDE LA VIGENCIA DE LOS DERECHOS CONTENIDOS EN LA PRESENTE FRACCIÓN, P.O. 31 DE DICIEMBRE DE 1999.]*
+*N. DE E., SUSPENDIDA POR DECRETO No. 239, P.O. 31 DE DICIEMBRE DE 1999.*
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
 
-II. Por inspecciones que previenen los Reglamentos a nivel municipal, de N\$20.00 a N\$70.00, excepto por la inspección de polvorines, gasolineras, plantas y expendios de gas, en que la cuota será de N\$330.00 a N\$700.00.
+II.- Por inspecciones que previenen los Reglamentos a nivel municipal, de \$20.00 a \$70.00, excepto por la inspección de polvorines, gasolineras, plantas y expendios de gas, en que la cuota será de \$330.00 a \$700.00.
 
-*[N. DE E. POR DISPOSICIÓN DEL ARTÍCULO TERCERO DEL DECRETO NÚM. 340, SE SUSPENDE LA VIGENCIA DE LOS DERECHOS CONTENIDOS EN LA PRESENTE FRACCIÓN, P.O. 31 DE DICIEMBRE DE 1999.]*
+*N. DE E., SUSPENDIDA POR DECRETO No. 239, P.O. 31 DE DICIEMBRE DE 1999.*
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
 
-III. Por servicios de inspección sanitaria de animales que se transporten en vehículos de cualquier índole: N\$40.00 por cabeza de ganado vacuno, caballar, asnar, mular y porcino, y N\$.25 por cabeza de ganado cabrío o lanar.
+III.- Por servicios de inspección sanitaria de animales que se transporten en vehículos de cualquier índole: \$40.00 por cabeza de ganado vacuno, caballar, asnar, mular y porcino, y \$.25 por cabeza de ganado cabrío o lanar.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE DICIEMBRE DE 2016*
+*REFORMADA, P.O. 30 DE DICIEMBRE DE 2016*
 
-IV. Por servicios de revisión de documentación en las operaciones de adquisición de inmuebles, 14 cuotas por cada inmueble.
+IV.- Por servicios de revisión de documentación en las operaciones de adquisición de inmuebles, 14 cuotas por cada inmueble.
 
 *REFORMADO, P.O. 13 DE ENERO DE 2007*
 
 Este derecho se cubrirá únicamente en los casos en que no exista cantidad a pagar por concepto de Impuesto Sobre Adquisición de Inmuebles.
 
-*REFORMADO [N. DE E. REPUBLICADO PRIMER PÁRRAFO], P.O. 30 DE DICIEMBRE DE 2016*
+*REFORMADA, P.O. 30 DE DICIEMBRE DE 2016*
 
-V. Por servicios de examen médico que preste el municipio, a las personas que lo soliciten, de conformidad con las disposiciones legales aplicables en materia de salud, como sigue:
-
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
-
-a) Exámenes médicos en general. 2.8 cuotas
+V.- Por servicios de examen médico que preste el municipio, a las personas que lo soliciten, de conformidad con las disposiciones legales aplicables en materia de salud, como sigue:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-b) Exámenes de laboratorio..........................................4.2 cuotas
+a) Exámenes médicos en general.............................2.8 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-c) Exámenes médicos de embarazo......................... 1.4 cuota
+b) Exámenes de laboratorio......................................4.2 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-d) Duplicado de certificados médicos........................ 1.4 cuota
+c) Exámenes médicos de embarazo.........................1.4 cuota
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-e) Consulta médica o dental general........................ 0.70 cuotas
+d) Duplicado de certificados médicos........................1.4 cuota
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-f) Consulta médica por especialista.......................... 1.05 cuotas
+e) Consulta médica o dental general........................0.70 cuotas
 
-*ADICIONADA, P.O. 26 DE DICIEMBRE DE 2001) (REPUBLICADA, P.O. 4 DE JULIO DE 2013*
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-VI. Por servicios sanitarios que preste el municipio, a las personas que lo soliciten, de conformidad con las disposiciones legales aplicables en materia de salud, como sigue:
+f) Consulta médica por especialista..........................1.05 cuotas
+
+*REFORMADA, P.O. 04 DE JULIO DE 2013*
+
+VI.- Por servicios sanitarios que preste el municipio, a las personas que lo soliciten, de conformidad con las disposiciones legales aplicables en materia de salud, como sigue:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
@@ -2837,11 +3006,11 @@ a) Mantener animales en observación..................... 0.7 cuotas
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
-b) Recoger animales domésticos enfermos............. 0.7 cuotas
+b) Recoger animales domésticos enfermos.............0.7 cuotas
 
 *ADICIONADA, P.O. 30 DE DICIEMBRE DE 2004*
 
-VII. Por servicios de escrituración, para cumplimentar lo dispuesto por el Artículo 1731-Bis del Código Civil vigente en el Estado, 50 cuotas por cada inmueble.
+VII.- Por servicios de escrituración, para cumplimentar lo dispuesto por el Artículo 1731-Bis del Código Civil vigente en el Estado, 50 cuotas por cada inmueble.
 
 ###### Artículo 63.
 
@@ -2853,45 +3022,47 @@ En los servicios que por razones de orden público se vea obligado a prestar el 
 
 Cualquier otro servicio no incluido en esta Ley, que se encuentre establecido en otro ordenamiento, se fijarán igualmente los derechos correspondientes en razón a su costo.
 
-*[N. DE E. POR DISPOSICIÓN DEL ARTÍCULO TERCERO DEL DECRETO NÚM. 340, SE SUSPENDE LA VIGENCIA DE LOS DERECHOS CONTENIDOS EN EL PRESENTE PÁRRAFO, P.O. 31 DE DICIEMBRE DE 1999.]*
+*N. DE E., SUSPENDIDO POR DECRETO No. 239, P.O. 31 DE DICIEMBRE DE 1999.*
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 1985*
 
 Cuando el particular solicite algún servicio que no esté contemplado en esta ley o en algún otro ordenamiento legal, las partes fijarán su monto de común acuerdo.
 
-#### Capítulo VIII · POR EXPEDICION DE LICENCIAS
+#### CAPITULO VIII · POR EXPEDICION DE LICENCIAS
 
 ###### Artículo 64.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE DICIEMBRE DE 1975*
+*REFORMADO PRIMER PARRAFO, P.O. 27 DE DICIEMBRE DE 1975*
 
 Por la expedición de licencias se cobrará:
 
-*[N. DE E. POR DISPOSICIÓN DEL ARTÍCULO TERCERO DEL DECRETO NÚM. 340, SE SUSPENDE LA VIGENCIA DE LOS DERECHOS CONTENIDOS EN LA PRESENTE FRACCIÓN, P.O. 31 DE DICIEMBRE DE 1999.]*
+*N. DE E., SUSPENDIDA POR DECRETO No. 239, P.O. 31 DE DICIEMBRE DE 1999.*
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
 
-I. Para bailes, tertulias, cancioneros, variedades en casinos, clubes, restaurantes, centros sociales, terrazas, que se realicen en forma esporádica y se cobre derecho de admisión o se expida boletaje para la entrada, de N\$65.00 a N\$130.00.
+I.- Para bailes, tertulias, cancioneros, variedades en casinos, clubes, restaurantes, centros sociales, terrazas, que se realicen en forma esporádica y se cobre derecho de admisión o se expida boletaje para la entrada, de \$65.00 a \$130.00.
 
-*[N. DE E. POR DISPOSICIÓN DEL ARTÍCULO TERCERO DEL DECRETO NÚM. 340, SE SUSPENDE LA VIGENCIA DE LOS DERECHOS CONTENIDOS EN LA PRESENTE FRACCIÓN, P.O. 31 DE DICIEMBRE DE 1999.]*
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
-
-II. Por cada corrida de toros y rodeo, N\$1,650.00.
-
-*[N. DE E. POR DISPOSICIÓN DEL ARTÍCULO TERCERO DEL DECRETO NÚM. 340, SE SUSPENDE LA VIGENCIA DE LOS DERECHOS CONTENIDOS EN LA PRESENTE FRACCIÓN, P.O. 31 DE DICIEMBRE DE 1999.]*
+*N. DE E., SUSPENDIDA POR DECRETO No. 239, P.O. 31 DE DICIEMBRE DE 1999.*
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
 
-III. Por cada novillada, N\$550.00.
+II.- Por cada corrida de toros y rodeo, \$1,650.00.
 
-*[N. DE E. POR DISPOSICIÓN DEL ARTÍCULO TERCERO DEL DECRETO NÚM. 340, SE SUSPENDE LA VIGENCIA DE LOS DERECHOS CONTENIDOS EN LA PRESENTE FRACCIÓN, P.O. 31 DE DICIEMBRE DE 1999.]*
+*N. DE E., SUSPENDIDA POR DECRETO No. 239, P.O. 31 DE DICIEMBRE DE 1999.*
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
 
-IV. Por temporada de atracciones, circos y demás espectáculos públicos, de N\$35.00 a N\$130.00.
+III.- Por cada novillada, \$550.00.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 1999*
+*N. DE E., SUSPENDIDA POR DECRETO No. 239, P.O. 31 DE DICIEMBRE DE 1999.*
 
-V. Por licencia y medio de identificación oficial para anuncios que deberá quedar adherido al mismo, se pagarán por metro cuadrado de exposición, 2.5 cuotas.
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1993*
+
+IV.- Por temporada de atracciones, circos y demás espectáculos públicos, de \$35.00 a \$130.00.
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1999*
+
+V.- Por licencia y medio de identificación oficial para anuncios que deberá quedar adherido al mismo, se pagarán por metro cuadrado de exposición, 2.5 cuotas.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 1999*
 
@@ -2899,7 +3070,9 @@ En ningún caso la cantidad a pagar por anuncio será inferior a 2.5 cuotas, ni 
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 1996*
 
-Este derecho se cubrirá anualmente, dentro del mes de Marzo de cada año, o en su caso, antes de la obtención de la licencia y de la instalación del anuncio.
+Este derecho se cubrirá anualmente, dentro del mes de Marzo de cada año, o en su caso,
+
+antes de la obtención de la licencia y de la instalación del anuncio.
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2002*
 
@@ -2917,11 +3090,13 @@ Por licencia para la utilización de equipamiento urbano o la vía pública para
 
 Están exentos del pago, a que se refiere el párrafo anterior, los partidos políticos, siempre que destinen el medio de difusión de que se trate, a la promoción de actividades que sean propias de su objeto.
 
-#### Capítulo IX · Por limpieza de Lotes Baldíos o Casas Desocupadas
+#### CAPITULO IX · Por limpieza de Lotes Baldíos o Casas Desocupadas
+
+*REFORMADO EN SU DENOMINACIÓN, P.O. 30 DE DICIEMBRE DE 2015*
 
 ###### Artículo 65.
 
-*REFORMADO EN SU DENOMINACIÓN, P.O. 30 DE DICIEMBRE DE 2015*
+*REFORMADO, P.O. 21 DE MAYO DE 2021*
 
 Los propietarios de predios como lotes baldíos o casas desocupadas deberán efectuar el desmonte, deshierbe o limpieza de su inmueble, retirando la rama, basura o escombro, tres veces al año a más tardar en los meses de marzo, julio y noviembre respectivamente.
 
@@ -2947,11 +3122,11 @@ Cuando el Municipio efectúe los servicios a los que se refiere el párrafo terc
 
 *REFORMADO [RECORRIDO], P.O. 08 DE DICIEMBRE DE 2026*
 
-a) Lotes baldíos o casas desocupadas con superficie hasta 1,000 metros cuadrados, por cada metro cuadrado de terreno…………… 2 cuotas
+a) Lotes baldíos o casas desocupadas con superficie hasta 1,000 metros cuadrados, por cada metro cuadrado de terreno..........................................2 cuotas
 
 *REFORMADO [RECORRIDO], P.O. 08 DE DICIEMBRE DE 2026*
 
-b) Por el excedente de 1,000 metros cuadrados, por cada metro cuadrado de terreno excedente en lotes baldíos o casas desocupadas......... 1 cuota
+b) Por el excedente de 1,000 metros cuadrados, por cada metro cuadrado de terreno excedente en lotes baldíos o casas desocupadas...................................1 cuota
 
 *REFORMADO [RECORRIDO], P.O. 08 DE DICIEMBRE DE 2026*
 
@@ -2981,41 +3156,45 @@ e) Reincidencia: Se considera que se presenta la reincidencia cuando no se cumpl
 
 El propietario podrá solicitar al Municipio el servicio de recolección, traslado y disposición final de basura producto de la limpieza de su lote baldío o casa desocupada, siendo el costo de este servicio la cantidad de 8.4 cuotas por metro cúbico o fracción de materia recolectada.
 
-#### Capítulo X · POR LIMPIA Y RECOLECCION DE DESECHOS INDUSTRIALES Y COMERCIALES
+#### CAPITULO X · Por Limpia y Recolección de Desechos Industriales y Comerciales
 
-###### Artículo 65 Bis.
+*REFORMADA SU DENOMINACION, P.O. 29 DE DICIEMBRE DE 1989*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2000*
+###### Artículo 65 bis.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2000*
 
 Por el servicio de limpia y recolección de desechos industriales y comerciales, que preste el Municipio, se cobrará por cada inmueble ubicado en el Municipio, por mes:
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2001) (REPUBLICADO, P.O. 4 DE JULIO DE 2013*
+*REFORMAO, P.O. 04 DE JULIO DE 2013*
 
-a) Inmuebles que en promedio generen hasta 5 kilogramos diarios de basura 2 cuotas
+a) Inmuebles que en promedio generen hasta 5 kilogramos diarios de basura ……………………….........……........................................ 2 cuotas
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2001) (REPUBLICADO, P.O. 4 DE JULIO DE 2013*
+*REFORMAO, P.O. 04 DE JULIO DE 2013*
 
-b) Inmuebles que en promedio generen más de 5 Kilogramos y hasta 10 kilogramos diarios de basura 4 cuotas
+b) Inmuebles que en promedio generen más de 5 Kilogramos y hasta 10 kilogramos diarios de basura ………………………… 4 cuotas
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2001) (REPUBLICADO, P.O. 4 DE JULIO DE 2013*
+*REFORMAO, P.O. 04 DE JULIO DE 2013*
 
-c) Inmuebles que en promedio generen más de 10 kilogramos y hasta 25 kilogramos diarios de basura 6 cuotas
+c) Inmuebles que en promedio generen más de 10 kilogramos y hasta 25 kilogramos diarios de basura ..........…………………… 6 cuotas
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2001) (REPUBLICADO, P.O. 4 DE JULIO DE 2013*
+*REFORMAO, P.O. 04 DE JULIO DE 2013*
 
-d) Inmuebles que en promedio generen más de 25 kilogramos y hasta 50 kilogramos diarios de basura 14 cuotas
+d) Inmuebles que en promedio generen más de 25 kilogramos y hasta 50 kilogramos diarios de basura ..………......................... 14 cuotas
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2001) (REPUBLICADO, P.O. 4 DE JULIO DE 2013*
+*REFORMAO, P.O. 04 DE JULIO DE 2013*
 
-e) Inmuebles que en promedio generen más de 50 kilogramos y hasta 100 kilogramos diarios de basura 25 cuotas
+e) Inmuebles que en promedio generen más de 50 kilogramos y hasta 100 kilogramos diarios de basura ....………………….......... 25 cuotas
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2001) (REPUBLICADO, P.O. 4 DE JULIO DE 2013*
+*REFORMAO, P.O. 04 DE JULIO DE 2013*
 
-f) Inmuebles que en promedio generen más de 100 kilogramos y hasta 200 kilogramos diarios de basura 48 cuotas
+f) Inmuebles que en promedio generen más de 100 kilogramos y hasta 200 kilogramos diarios de basura ………………………….. 48 cuotas
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2001) (REPUBLICADO, P.O. 4 DE JULIO DE 2013*
+*REFORMAO, P.O. 04 DE JULIO DE 2013*
 
 g) Inmuebles que en promedio generen más de 200 kilogramos de basura o el equivalente a tres metros cúbicos diarios, se cobrarán 48 cuotas más 0.50 cuotas por cada 5 kilogramos adicionales de basura o fracción que se generen.
+
+*DEROGADO SEGUNDO PARRAFO, P.O. 29 DE DICIEMBRE DE 2000*
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2002*
 
@@ -3025,7 +3204,7 @@ Estarán exentos del pago de esta contribución en los casos de casas-habitació
 
 Las personas físicas o morales obligadas al pago de esta contribución, al inscribirse en la Tesorería Municipal, declararán el volumen promedio diario de basura que generen, pudiendo en su caso solicitar la modificación de la cuota que cubran, debido a un aumento o disminución en el promedio diario de basura que generen. En este caso, la Tesorería Municipal previa comprobación y verificación, modificará la cuota a cargo del particular, con efectos a partir del mes siguiente a aquél en que esto ocurra.
 
-*REFORMADO, P.O. 29 DE JULIO DE 1994*
+*DEROGADO PENULTIMO PARRAFO, P.O. 27 DE DICIEMBRE DE 1996*
 
 Este derecho se pagará por mes, dentro de los primeros 15 días naturales del mismo.
 
@@ -3033,29 +3212,29 @@ Este derecho se pagará por mes, dentro de los primeros 15 días naturales del m
 
 En el caso de los contribuyentes mencionados en los incisos a) y b), deberán efectuar el pago en forma anual y anticipada, a más tardar en el mes de marzo.
 
-#### Capítulo XI · POR OCUPACION DE LA VIA PUBLICA
+#### CAPITULO XI · Por Ocupación de la Vía Pública
 
-###### Artículo 65 Bis 1.
+*ADICIONADO CON LOS ARTICULOS QUE LO INTEGRAN, P.O. 29 DE DICIEMBRE DE 1989*
+
+###### Artículo 65 bis-1.
 
 *ADICIONADO, P.O. 29 DE DICIEMBRE DE 1989*
 
 Por ocupación de la vía pública:
 
-*REFORMADA, P.O. 30 DE DICIEMBRE DE 2016) (F. DE E., P.O. 30 DE ENERO DE 2017*
+*REFORMADA, P.O. 30 DE DICIEMBRE DE 2016)(F. DE E. P.O. 30 DE ENERO DE 2017*
 
 I. Por ocupar la vía pública con toda clase de instalaciones fijas o semifijas, se pagarán 0.0224 cuotas diarias por metro cuadrado completo o fracción. En ningún caso la cantidad a pagar será inferior a lo que corresponda por un metro.
-
-*REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
 Por otras ocupaciones de la vía pública, se pagarán 0.1134 cuotas diarias por metro cuadrado completo o fracción. En ningún caso la cantidad a pagar será inferior a lo que corresponda por un metro.
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2016*
 
-II. Por ocupar la vía pública, los propietarios de sitios de automóviles, de camiones y camionetas de carga o de pasajeros destinados al servicio público, pagarán 7 cuotas por unidad trimestralmente.
+II.- Por ocupar la vía pública, los propietarios de sitios de automóviles, de camiones y camionetas de carga o de pasajeros destinados al servicio público, pagarán 7 cuotas por unidad trimestralmente.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2000*
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2000*
 
-III. Por ocupar la vía pública con cajones para estacionamiento de vehículos, en la extensión que señale el departamento de tránsito, de acuerdo con su reglamento, se pagará una tarifa anual en la forma siguiente:
+III.- Por ocupar la vía pública con cajones para estacionamiento de vehículos, en la extensión que señale el departamento de tránsito, de acuerdo con su reglamento, se pagará una tarifa anual en la forma siguiente:
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2016*
 
@@ -3065,91 +3244,107 @@ a) Las empresas comerciales 7 cuotas por metro cuadrado.
 
 b) Los particulares 2.10 cuotas por metro cuadrado.
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 1996) (REPUBLICADO, P.O. 4 DE JULIO DE 2013*
+*REFORMADO, P.O. 04 DE JULIO DE 2013*
 
 Se exceptúan de lo anterior, los lugares en donde se encuentren instalados parquímetros, en cuyo caso se pagará una cuota adicional por metro cuadrado.
 
-*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2001) (REPUBLICADO, P.O. 4 DE JULIO DE 2013*
+*REFORMADO, P.O. 04 DE JULIO DE 2013*
 
 Dicha tarifa deberá pagarse de manera proporcional conforme los meses completos del año que hayan transcurrido.
 
 *ADICIONADO, P.O. 20 DE OCTUBRE DE 2017*
 
-Los Ayuntamientos dentro de del (sic) ámbito de sus facultades podrán considerar dentro de las bases generales para el otorgamiento de subsidios de contribuciones y demás ingresos municipales tarifas especiales para el estacionamiento de vehículos de personas con discapacidad hasta por un 100% de los derechos.
+Los Ayuntamientos dentro de del ámbito de sus facultades podrán considerar dentro de las bases generales para el otorgamiento de subsidios de contribuciones y demás ingresos municipales tarifas especiales para el estacionamiento de vehículos de personas con discapacidad hasta por un 100% de los derechos
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2003*
+*REFORMADA, P.O. 26 DE DICIEMBRE DE 2003*
 
-IV. Por estacionamiento de vehículos en la vía pública, en aquellos lugares donde existan instalados parquímetros, por cada hora \$ 2.50
+IV.- Por estacionamiento de vehículos en la vía pública, en aquellos lugares donde existan instalados parquímetros, por cada hora \$2.50.
 
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2002*
+*REFORMADO P.O. 27 DICIEMBRE DE 2002*
 
-Cuando los parquímetros estén instalados frente a casas-habitación, los habitantes de las mismas no deberán cubrir los derechos a que se refiere la fracción anterior, por el estacionamiento de sus vehículos, por lo que el Municipio deberá expedir las constancias necesarias para hacer efectiva esta exención, a favor de quienes acrediten encontrarse en los supuestos mencionados.
+Cuando los Parquímetros estén instalados frente a casa-habitación, los habitantes de las mismas no deberán cubrir los derechos a que se refiere la fracción anterior, por el estacionamiento de sus vehículos, por lo que el municipio deberá expedir las constancias necesarias para hacer efectiva esta exención, a favor de quienes acrediten encontrarse en los supuestos mencionados.
 
-*ADICIONADO, P.O. 28 DE DICIEMBRE DE 2010) (F. DE E. P.O. 14 DE ENERO DE 2011*
+*ADICIONADA, P.O. 28 DE DICIEMBRE DE 2010)(F. DE E. P.O. 14 DE ENERO DE 2011*
 
 Cuando los parquímetros se instalen para el ordenamiento vial de una zona determinada, y la cuota se destine a sufragar la construcción de estacionamientos o la habilitación de equipamiento urbano, así como de infraestructura vial lo que tendrá que licitarse conforme los ordenamientos correspondientes, el Ayuntamiento, por acuerdo de las dos terceras partes de sus integrantes, podrá establecer cuotas extraordinarias siempre y cuando éstas se destinen exclusivamente para la recuperación de la inversión y el costo financiero de dichas obras. Lo anterior no presupone que los parquímetros al igual que el espacio público podrán concesionarse, pues en todo momento deberán seguir formando parte del patrimonio municipal.
 
-*ADICIONADO, P.O. 28 DE DICIEMBRE DE 2010*
+*ADICIONADA, P.O. 28 DE DICIEMBRE DE 2010*
 
-En el caso de que la autoridad municipal determine hacer uso de esa facultad, deberá informarlo en un plazo no mayor de 30 días al Congreso del Estado, señalando con precisión el fin al que serán destinados los recursos que se recauden en virtud de esta circunstancia, para que sea analizada su aplicación en la revisión de la cuenta pública correspondiente.
+En el caso de que la autoridad municipal determine hacer uso de esta facultad, deberá informarlo en un plazo no mayor de 30 días al Congreso del Estado, señalando con precisión el fin al que serán destinados los recursos que se recauden en virtud de esta circunstancia, para que sea analizada su aplicación en la revisión de la cuenta pública correspondiente.
 
-*[N. DE E. POR DISPOSICIÓN DEL ARTÍCULO TERCERO DEL DECRETO NÚM. 340, SE SUSPENDE LA VIGENCIA DE LOS DERECHOS CONTENIDOS EN LA PRESENTE FRACCIÓN, P.O. 31 DE DICIEMBRE DE 1999.]*
+*N. DE E., SUSPENDIDA POR DECRETO No. 239, P.O. 31 DE DICIEMBRE DE 1999.*
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 1998*
 
-V. Por ocupar la vía pública los organismos descentralizados del gobierno federal, estatal o municipal y las personas físicas o morales, con toda clase de construcciones o instalaciones permanentes o semipermanentes, pagarán.020 cuotas mensuales por metro cuadrado o fracción.
+V.- Por ocupar la vía pública los organismos descentralizados del gobierno federal, estatal o municipal y las personas físicas o morales, con toda clase de construcciones o instalaciones permanentes o semipermanentes, pagarán .020 cuotas mensuales por metro cuadrado o fracción.
 
-VI. No especificados.
+*REFORMADA, P.O. 27 DE DICIEMBRE DE 1996*
 
-### Título CUARTO · CONTRIBUCIONES POR NUEVOS FRACCIONAMIENTOS, EDIFICACIONES, RELOTIFICACIONES Y SUBDIVISIONES PREVISTAS EN LA LEY DE DESARROLLO URBANO DEL ESTADO DE NUEVO LEÓN
+VI.- No especificados.
 
-###### Artículo 65 Bis 2.
+### TITULO IV · Contribuciones por nuevos Fraccionamientos, Edificaciones, Relotificaciones y Subdivisiones previstas en la Ley de Desarrollo Urbano del Estado de Nuevo León.
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2010) (F. DE E., P.O. 12 DE ENERO DE 2011*
+*REFORMADA SU DENOMINACION, P.O. 28 DE DICIEMBRE DE 2010*
 
-Los fraccionadores, en la autorización de nuevos fraccionamientos, cederán suelo al Municipio para destinos, en los mismos términos a que se refiere la Ley de Desarrollo Urbano del Estado de Nuevo León, conforme a lo dispuesto en los artículos 201, 205, 208, 209, 210, 212, 214 y 215 según el tipo de fraccionamiento. En los conjuntos urbanos o desarrollos sujetos al régimen de propiedad en condominio, los desarrolladores cederán suelo al Municipio en los términos de lo dispuesto por los artículos 201 y 217 de la citada Ley.
+###### Artículo 65 bis-2.
+
+*REFORMADO, P.O. 28 DE DICIEMBRE DE 2010)(F. DE E. P.O. 12 DE ENERO DE 2011*
+
+Los fraccionadores, en la autorización de nuevos fraccionamientos, cederán suelo al Municipio para destinos, en los mismos términos que se refiere la Ley de Desarrollo Urbano del Estado de Nuevo León, conforme a lo dispuesto en los artículos 201, 205, 208, 209, 210, 212, 214 y 215 según el tipo de fraccionamiento. En los conjuntos urbanos o desarrollos sujetos al régimen de propiedad en condominio, los desarrolladores cederán suelo al Municipio en los términos de lo dispuesto por los artículos 201 y 217 de la citada Ley.
 
 Las personas que realicen construcciones para nuevas edificaciones en terrenos no comprendidos en fraccionamientos autorizados, deberán ceder la superficie o pagar al Municipio, en los términos que se refiere el artículo 203 de la misma Ley.
 
-(F. DE E., P.O. 12 DE ENERO DE 2011)
+(F. DE E. P.O. 12 DE ENERO DE 2011)
 
 A quien se le autorice realizar un fraccionamiento funerario o cementerio cederá la superficie al Municipio en los mismos términos a que se refieren los artículos 201 y 211 de la Ley de referencia.
 
 Las personas físicas o morales que soliciten el trámite de relotificaciones o subdivisiones, en su caso deberán complementar proporcionalmente las áreas para equipamientos y fines públicos, o pagarlas al Municipio, cuando proceda, en los términos a que se refieren los artículos 201, 221 y 222 en correlación con el artículo 205, fracción II, de la citada Ley; tratándose de inmuebles en los que los lotes resultantes cuenten o vayan a contar con el uso habitacional unifamiliar, se deberán pagar al Municipio el equivalente del porcentaje a ceder en efectivo, según valor catastral.
 
-### Título QUINTO · PRODUCTOS
+*N. DE E. CONFORME AL DECRETO NUM 31 DE FECHA 29 DE DICIEMBRE DE 2000, EL PRESENTE TITULO SE RECORRIO EN SU ORDEN*
 
-#### Capítulo UNICO · Capítulo UNICO
+### TITULO QUINTO · Productos
+
+*REFORMADA SU DENOMINACION, P.O. 29 DE DICIEMBRE DE 2000*
+
+C A P I T U L O U N I C O
 
 ###### Artículo 66.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 1989*
+*REFORMADO, 29 DE DICIEMBRE DE 1989*
 
 Los Municipios tendrán los siguientes Productos:
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 1996*
 
-I. Del arrendamiento, explotación o enajenación de los bienes de los municipios, incluyendo los locales y pisos ubicados en los mercados municipales.
+I.- Del arrendamiento, explotación o enajenación de los bienes de los municipios, incluyendo
 
-II. Por créditos a favor del municipio.
+los locales y pisos ubicados en los mercados municipales.
 
-III. Por establecimientos o empresas que dependan del Municipio.
+II.- Por créditos a favor del municipio.
 
-IV. Venta de bienes mostrencos.
+III.- Por establecimientos o empresas que dependan del Municipio.
+
+IV.- Venta de bienes mostrencos.
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 1996*
 
-V. Venta de objetos recogidos por los Departamentos de la Administración Municipal.
+V.- Venta de objetos recogidos por los Departamentos de la Administración Municipal.
 
 *ADICIONADA, P.O. 27 DE DICIEMBRE DE 1996*
 
-VI. Venta de impresos, formatos y papel especial.
+VI.- Venta de impresos, formatos y papel especial.
 
-VII. No especificados.
+*REFORMADA, P.O. 27 DE DICIEMBRE DE 1996*
 
-### Título SEXTO · APROVECHAMIENTOS
+VII.- No especificados.
 
-#### Capítulo UNICO · Capítulo UNICO
+*N. DE E. CONFORME AL DECRETO NUM 31 DE FECHA 29 DE DICIEMBRE DE 2000, EL PRESENTE TITULO SE RECORRIO EN SU ORDEN*
+
+### TITULO SEXTO · Aprovechamientos
+
+*REFORMADA SU DENOMINACION, P.O. 29 DE DICIEMBRE DE 2000*
+
+C A P I T U L O U N I C O
 
 ###### Artículo 67.
 
@@ -3157,39 +3352,45 @@ Los Municipios tendrán los siguientes aprovechamientos:
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 1989*
 
-I. Multas por violación a esta Ley, a los Reglamentos vigentes y a las disposiciones, Acuerdos y Circulares del Ayuntamiento o de la Presidencia Municipal.
+I.- Multas por violación a esta Ley, a los Reglamentos vigentes y a las disposiciones, Acuerdos y Circulares del Ayuntamiento o de la Presidencia Municipal.
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 1989*
 
-II. Donativos a favor del Municipio.
+II.- Donativos a favor del Municipio.
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 1989*
 
-III. Accesorios y Rezagos.
+III.- Accesorios y Rezagos.
 
-*ADICIONADA, P.O. 27 DE DICIEMBRE DE 1996*
+(ADICONADA, P.O. 27 DE DICIEMBRE DE 1996)
 
-IV. Toda clase de indemnizaciones, incluyendo las derivadas de daños o deterioros en instalaciones, infraestructura vial, hidráulica, de servicios públicos y demás bienes propiedad del Municipio, las cuales se cobrarán de acuerdo a su costo.
+IV.- Toda clase de indemnizaciones, incluyendo las derivadas de daños o deterioros en instalaciones, infraestructura vial, hidráulica, de servicios públicos y demás bienes propiedad del Municipio, las cuales se cobrarán de acuerdo a su costo.
 
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 1989*
+*REFORMADA, P.O. 27 DE DICIEMBRE DE 1996*
 
-V. No especificados.
+V.- No especificados.
 
 ###### Artículo 68.
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 1989*
 
-Formarán parte de los ingresos municipales las participaciones que les concedan las leyes fiscales de la Federación y del Estado.
+Formarán parte de los Ingresos Municipales las participaciones que les concedan las leyes fiscales de la Federación y del Estado.
 
 Las participaciones a los Municipios en los impuestos y en las participaciones del Estado, serán y se recaudarán en la forma que dispongan las Leyes de la materia.
 
-### Título SEPTIMO · DISPOSICIONES GENERALES
+*N. DE E. CONFORME AL DECRETO NUM 31 DE FECHA 29 DE DICIEMBRE DE 2000, EL PRESENTE TITULO SE RECORRIO EN SU ORDEN*
 
-#### Capítulo UNICO · Capítulo UNICO
+### TITULO SEPTIMO
+
+*REFORMADA SU DENOMINACION, P.O. 29 DE DICIEMBRE DE 2000*
+
+Disposiciones Generales
+
+C A P I T U L O U N I C O
 
 ###### Artículo 69.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2003*
+*REFORMADO PRIMER PARRAFO, P.O. 26 DE DICIEMBRE DE 2003*
 
 Es facultad de los tesoreros municipales, el determinar los impuestos, aplicar las cuotas de los derechos o establecer el monto de los productos e imponer las multas, de acuerdo con lo establecido por esta Ley o, en su caso, conforme al Código Fiscal del Estado; Cuando se trate de multas, se tomará en consideración el capital invertido en los negocios, el sector en que están ubicados, el volumen de las operaciones, el monto de los ingresos, los gastos propios del giro y otros elementos que permitan graduar la cuantía de la multa correspondiente, de acuerdo con los datos que proporcionen los contribuyentes, o los que en su caso obtenga la autoridad a través del ejercicio de las facultades legales que le correspondan.
 
@@ -3197,7 +3398,7 @@ En ningún caso se calificará a los causantes con cuotas inferiores a las míni
 
 ###### Artículo 70.
 
-El Tesorero Municipal podrá ordenar la práctica de inspecciones a los causantes cuando lo estime conveniente, para comprobar o ratificar los datos o informaciones que se hayan tomado en cuenta para fijar los impuestos o derechos a que se refiere esta Ley.
+El Tesorero Municipal podrá ordenar la practica de inspecciones a los causantes cuando lo estime conveniente, para comprobar o ratificar los datos o informaciones que se hayan tomado en cuenta para fijar los impuestos o derechos a que se refiere esta Ley.
 
 ###### Artículo 71.
 
@@ -3219,7 +3420,7 @@ Quienes por disposición de la Ley requieran de autorización municipal previa p
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 1989*
 
-Las personas físicas o morales obligadas al pago de contribuciones municipales en forma periódica, excepto el Impuesto Predial, deberán registrarse ante la Tesorería Municipal dentro del mes siguiente al día en que inicien actividades por las cuales deban pagar tales contribuciones, debiendo hacer uso de las formas oficialmente aprobadas, que les serán proporcionadas en la Tesorería Municipal, anotando en ellas los datos y acompañando los anexos que se les requieran. Cuando el mismo contribuyente tenga sucursales, bodegas o dependencias, deberá registrar cada una de ellas por separado.
+Las personas físicas o morales obligadas al pago de contribuciones municipales en forma periódica, excepto el Impuesto Predial, deberán registrarse ante la Tesorería Municipal dentro del mes siguiente al día en que inicien actividades por las cuales deban pagar tales contribuciones, debiendo hacer uso de las formas oficialmente aprobadas, que les serán proporcionadas en la Tesorería Municipal, anotando en ellas los datos y acompañando los anexos que se les requiera. Cuando el mismo contribuyente tenga sucursales, bodegas o dependencias, deberá registrar cada una de ellas por separado.
 
 En los casos en que se requiera permiso previo para operar, deberá cumplirse este requisito.
 
@@ -3231,17 +3432,17 @@ Para los efectos de esta Ley, se entiende como fecha de iniciación de operacion
 
 *REFORMADO, P.O. 26 DE DICIEMBRE DE 2003*
 
-No podrán iniciar operaciones sin autorización previa y por escrito de la autoridad municipal, los siguientes negocios: establecimientos donde se expenda o distribuya cualquier clase de carne; fábricas de hielo; estacionamientos con cobro de tarifa o pensión; peluquerías; salones de belleza; salones de masaje que no sean atendidos por quiroprácticos; baños públicos; molinos de nixtamal; establecimientos donde se fabrique cualquier clase de tortillas y tostadas; cabarets; centros nocturnos; discotecas; casas y establecimientos de apuestas; rodeos; lugares públicos de reunión con variedad artística y similares; hoteles de paso; cantinas; bares; cervecerías; restaurantes-bares; estadios de futbol; beisbol; arenas de box; lucha libre; plazas de toros y en general todo lugar donde se realicen actividades deportivas; futbolitos; billares; cualquier establecimiento que venda cerveza, vinos de mesa y bebidas alcohólicas; salas de cine; terrazas de cine; auto cinemas; boliches; patinaderos; salones de baile; salones de fiestas infantiles; centros o clubes; sociales o deportivos; juegos electrónicos; radiolas; sinfonolas y tocadiscos.
+No podrán iniciar operaciones sin autorización previa y por escrito de la autoridad municipal, los siguientes negocios: establecimientos donde se expenda o distribuya cualquier clase de carne; fábricas de hielo; estacionamientos con cobro de tarifa o pensión; peluquerías; salones de belleza; salones de masaje que no sean atendidos por quiroprácticos; baños públicos; molinos de nixtamal; establecimientos donde se fabrique cualquier clase de tortillas y tostadas; cabarets; centros nocturnos; discotecas; casas y establecimientos de apuestas; rodeos; lugares públicos de reunión con variedad artística y similares; hoteles de paso; cantinas; bares; cervecerías; restaurantes-bares; estadios de futbol; beisbol; arenas de box; lucha libre; plazas de toros y en general todo lugar donde se realicen actividades deportivas; futbolitos; billares; cualquier establecimiento que venda cerveza, vinos de mesa y bebidas alcohólicas; salas de cine; terrazas de cine; auto cinemas; boliches; patinaderos; salones de baile; salones de fiestas infantiles; centros o clubes sociales o deportivos; juegos electrónicos; radiolas; sinfonolas y tocadiscos.
 
 Los negocios que requieran autorización, deberán solicitarla oportunamente por escrito dirigido al C. Presidente Municipal con las copias que se soliciten, pidiendo la autorización respectiva y una vez resuelta favorablemente su solicitud, se procederá a la inscripción del negocio, trámite que deberá realizar el interesado dentro del término de 30 días naturales.
 
 ###### Artículo 76.
 
-(DEROGADO, P.O. 26 DE DICIEMBRE DE 2003)
+(DEROGADO P.O. 26 DE DICIEMBRE DE 2003.)
 
 ###### Artículo 77.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE DICIEMBRE DE 1996*
+*REFORMADO PRIMER PARRAFO, P.O. 27 DE DICIEMBRE DE 1996*
 
 En los casos de cambio de objeto, de nombre, razón social, denominación, así como en los de traspaso o clausura del negocio, los contribuyentes deberán dar aviso dentro de los diez días siguientes a la fecha en que hayan realizado las modificaciones expresadas.
 
@@ -3279,7 +3480,7 @@ Las infracciones a la presente Ley, que no estén consignadas en disposiciones e
 
 ###### Artículo 84.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 1989*
+*REFORMADO PRIMER PARRAFO, P.O. 29 DE DICIEMBRE DE 1989*
 
 La morosidad en el pago de cualquier Impuesto, Derecho o Aprovechamiento, causará recargos en los términos fijados por la Ley de Ingresos para los Municipios del Estado, a partir de la fecha en que aquéllos sean exigibles.
 
@@ -3295,7 +3496,7 @@ Si un pago no es espontáneo, además de los recargos mencionados se aplicará a
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 1988*
 
-En cualquier prestación fiscal que resulte a cargo del contribuyente en los términos de esta Ley, vencido el plazo concedido para el pago, se podrá iniciar el Procedimiento Administrativo de Ejecución para obtener su cobro.
+En cualquier prestación fiscal que resulte a cargo del contribuyente, en los términos de esta Ley, vencido el plazo concedido para el pago, se podrá iniciar el Procedimiento Administrativo de Ejecución para obtener su cobro.
 
 ###### Artículo 86.
 
@@ -3319,15 +3520,15 @@ Una vez iniciado el procedimiento administrativo de ejecución, se cobrarán al 
 
 ###### Artículo 90.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 1989*
+*REFORMADO PRIMER PARRAFO, P.O. 29 DE DICIEMBRE DE 1989*
 
 No causan impuestos los bienes del dominio público de los Municipios, del Estado o de la Federación.
 
 El C. Presidente Municipal hará las declaraciones generales o especiales que correspondan y podrán asimismo eximir de impuestos en cualquier otro caso, en que el producto de una actividad se destine a fines de interés público debidamente comprobados.
 
-###### Artículo 91.
+*N. DE E., SUSPENDIDO POR DECRETO No. 239, P.O. 31 DE DICIEMBRE DE 1999.*
 
-*[N. DE E. POR DISPOSICIÓN DEL ARTÍCULO TERCERO DEL DECRETO NÚM. 340, SE SUSPENDE LA APLICACIÓN DEL PRESENTE ARTÍCULO, P.O. 31 DE DICIEMBRE DE 1999.]*
+###### Artículo 91.
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 1993*
 
@@ -3343,65 +3544,51 @@ Queda facultado el Presidente Municipal para disminuir o aún condonar los recar
 
 ## TRANSITORIOS
 
-**Artículo 1o.**
+ARTICULO 1o.- La presente Ley entrará en vigor el día 1o. de enero de 1975.
 
-La presente Ley entrará en vigor el día 1o. de enero de 1975.
+ARTICULO 2o.- Quedan comprendidos en la aplicación de esta Ley, todo aquellos causantes que aparezcan inscritos como tales en las Oficinas Fiscales y a los que no aparezcan, se les hará efectivo el impuesto a partir de la fecha en que se compruebe que estuvieron obligados a cubrirlo.
 
-**Artículo 2o.**
+ARTICULO 3o.- Los causantes que cubran extemporáneamente prestaciones fiscales de años anteriores, estarán sujetos a las sanciones y recargos establecidos en las Leyes aplicables.
 
-Quedan comprendidos en la aplicación de esta Ley, todo aquellos causantes que aparezcan inscritos como tales en las Oficinas Fiscales y a los que no aparezcan, se les hará efectivo el impuesto a partir de la fecha en que se compruebe que estuvieron obligados a cubrirlo.
-
-**Artículo 3o.**
-
-Los causantes que cubran extemporáneamente prestaciones fiscales de años anteriores, estarán sujetos a las sanciones y recargos establecidos en las Leyes aplicables.
-
-**Artículo 4o.**
-
-Se derogan las disposiciones y Leyes que se opongan al fiel y exacto cumplimiento de la presente Ley.
+ARTICULO 4o.- Se derogan las disposiciones y Leyes que se opongan al fiel y exacto cumplimiento de la presente Ley.
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 1979*
 
-**Artículo 5o.**
-
-Durante 1980 y mientras permanezca en vigor la adhesión del Estado de Nuevo León al Sistema Nacional de Coordinación Fiscal a que se contraen el Convenio de Adhesión al Sistema Nacional de Coordinación Fiscal y el Convenio de Colaboración Administrativa en Materia Fiscal Federal, celebrados y suscritos por el Estado de Nuevo León y la Secretaría de Hacienda y Crédito Público en la ciudad de Mazatlán, Sinaloa, el 19 de octubre de 1979, así como los diversos convenios de colaboración que se celebrarían y suscribirían con motivo de dicha adhesión, el Impuesto sobre Juegos Permitidos de esta Ley permanecerá en vigor en la forma y términos siguientes:
+ARTICULO 5o.- Durante 1980 y mientras permanezca en vigor la adhesión del Estado de Nuevo León al Sistema Nacional de Coordinación Fiscal a que se contraen el Convenio de Adhesión al Sistema Nacional de Coordinación Fiscal y el Convenio de Colaboración Administrativa en Materia Fiscal Federal, celebrados y suscritos por el Estado de Nuevo León y la Secretaría de Hacienda y Crédito Público en la ciudad de Mazatlán, Sinaloa, el 19 de octubre de 1979, así como los diversos convenios de colaboración que se celebrarían y suscribirían con motivo de dicha adhesión, el Impuesto sobre Juegos Permitidos de esta Ley permanecerá en vigor en la forma y términos siguientes:
 
 IMPUESTO SOBRE JUEGOS PERMITIDOS.
 
-**Artículo 33.**
+ARTICULO 33.- OBJETO.- Es objeto de este impuesto la realización o explotación de:
 
-OBJETO.- Es objeto de este impuesto la realización o explotación de:
-
-a) Rifas, sorteos, loterías de especulación o juegos con premios.
+a)Rifas, sorteos, loterías de especulación o juegos con premios.
 
 b) Ferias.
 
 *ADICIONADO, P.O. 25 DE ABRIL DE 1997*
 
-No quedará comprendido dentro del objeto, la enajenación de billetes y demás comprobantes que permitan participar en loterías, rifas, sorteos y concursos de toda clase, así como los premios que deriven de los mismos, organizados por organismos públicos descentralizados de la Administración Pública Federal, cuyo objeto social sea la obtención de recursos para destinarlos a la asistencia pública.
+No quedará comprendido dentro del objeto, la enajenación de billetes y de más comprobantes que permitan participar en loterías, rifas, sorteos y concursos de toda clase, así como los premios que deriven de los mismos, organizados por organismos públicos descentralizados de la Administración Publica Federal, cuyo objeto social sea la obtención de recursos para destinarlos a la asistencia publica.
 
-**Artículo 34.**
+ARTICULO 34.- SUJETOS.- Las personas físicas, morales o unidades económicas sin personalidad jurídica, que realicen o exploten las actividades gravadas.
 
-SUJETOS.- Las personas físicas, morales o unidades económicas sin personalidad jurídica, que realicen o exploten las actividades gravadas.
-
-**Artículo 35.**
-
-TASA.- Este impuesto se pagará en los siguientes términos:
+ARTICULO 35.- TASA.- Este impuesto se pagará en los siguientes términos:
 
 *REFORMADO, P.O. 25 DE ABRIL DE 1997*
 
 a) 6% sobre el valor comercial de los premios en el caso del inciso a) del artículo 33 de esta Ley.
 
-Tratándose de artículos de propaganda comercial, se pagará el 10% sobre el valor de los artículos rifados.
+Tratándose de artículos de propaganda comercial, se pagará el 10 % sobre el valor de los artículos rifados.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 1998*
 
-El impuesto se cubrirá en el Municipio en cuya circunscripción territorial se vendan los boletos para la realización de las actividades gravadas o se expidan los boletos a título gratuito o condicionados al cumplimiento de algún requisito, entre otros, a la contratación de un servicio, a la adquisición de determinado producto o hasta determinada cantidad de compra, de pago o de depósito.
+El impuesto se cubrirá en el Municipio en cuya circunscripción territorial se vendan los boletos para la realización de las actividades gravadas o se expidan los boletos a titulo gratuito o condicionados al cumplimiento de algún requisito, entre otros, a la contratación de un servicio, a la adquisición de determinado producto o hasta determinada cantidad de compra, de pago o de depósito.
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 2000*
 
-b) De dos a siete cuotas, por día, en el caso del inciso b), del Artículo 33 de esta Ley.
+b) De dos a siete cuotas, por día en el caso del inciso b), del Artículo 33 de esta Ley.
 
-Se exceptúan de pago aquellas actividades, objeto de esta contribución, que sean administradas directamente por el Municipio.
+*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2000*
+
+Se exceptúan de pago aquellas actividades, objeto de este contribución, que sean administradas directamente por el Municipio.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 1996*
 
@@ -3409,65 +3596,47 @@ c) Los contribuyente (sic) de este impuesto tendrán las siguientes obligaciones
 
 1.- Dar aviso a la Tesorería Municipal de la autorización otorgada por la Secretaría de Gobernación, si la hubiere, dentro de los 15 días hábiles siguientes a la fecha de la misma.
 
-2.- Enterar el Impuesto a la Tesorería Municipal dentro de los 15 días hábiles siguientes a la celebración del objeto gravado.
+2.- Enterar el Impuesto a la Tesorería Municipal dentro de los 15 días hábiles siguientes a
+
+la celebración del objeto gravado.
 
 3.- Dar aviso a la Tesorería Municipal de todos y cada uno de los establecimientos ubicados en el Municipio correspondiente, en los que se vendan los boletos para la realización de las actividades gravadas.
 
 *ADICIONADO, P.O. 28 DE DICIEMBRE DE 1979*
 
-**Artículo 6o.**
+ARTICULO 6o.- Si se dan por terminados los Convenios de adhesión al Sistema Nacional de Coordinación Fiscal y de Colaboración Administrativa en Materia Fiscal Federal, mencionados en el transitorio que antecede, así como los diversos convenios de colaboración que se celebrarían o suscribirían con motivo de la adhesión del Estado de Nuevo León al Sistema Nacional de Coordinación Fiscal, el Impuesto sobre Juegos Permitidos de esta Ley, entrará en vigor nuevamente al día siguiente al en que surta sus efectos la terminación de dichos convenios en la misma forma y términos en que aparece establecido en la Ley de Hacienda para los Municipios del Estado de Nuevo León correspondiente al ejercicio de 1979.
 
-Si se dan por terminados los Convenios de adhesión al Sistema Nacional de Coordinación Fiscal y de Colaboración Administrativa en Materia Fiscal Federal, mencionados en el transitorio que antecede, así como los diversos convenios de colaboración que se celebrarían o suscribirían con motivo de la adhesión del Estado de Nuevo León al Sistema Nacional de Coordinación Fiscal, el Impuesto sobre Juegos Permitidos de esta Ley, entrará en vigor nuevamente al día siguiente al en que surta sus efectos la terminación de dichos convenios en la misma forma y términos en que aparece establecido en la Ley de Hacienda para los Municipios del Estado de Nuevo León correspondiente al ejercicio de 1979.
+ARTICULO 7o.- (DEROGADO, P.O. 30 DE DICIEMBRE DE 1995)
 
-**Artículo 7o.**
+ARTICULO 8o.- (DEROGADO, P.O. 30 DE DICIEMBRE DE 1995)
 
-(DEROGADO, P.O. 29 DE DICIEMBRE DE 1995)
+*ADICIONADO, P.O. 30 DE DICIEMBRE DE 1981.*
 
-**Artículo 8o.**
-
-(DEROGADO, P.O. 29 DE DICIEMBRE DE 1995)
-
-*ADICIONADO, P.O. 30 DE DICIEMBRE DE 1981*
-
-**Artículo 9o.**
-
-Tratándose de contratos de promesa de adquirir en los que se esté cumpliendo con los pagos a que se está obligado en los términos de la Ley Federal del Impuesto Sobre la Renta, o de sentencias de prescripción positiva, o de adquisiciones que consten en escritura pública, celebrados, ejecutoriadas o elevadas a la categoría de documento público antes del 1o. de enero de 1982, se deberá cubrir el Impuesto Municipal de Traslación de Dominio en los términos vigentes en la ley al celebrarse el contrato de promesa de adquirir, al declararse ejecutoriada la sentencia de prescripción positiva, o al elevarse a escritura pública la adquisición.
+ARTICULO 9o.- Tratándose de contratos de promesa de adquirir en los que se esté cumpliendo con los pagos a que se está obligado en los términos de la Ley Federal del Impuesto Sobre la Renta, o de sentencias de prescripción positiva, o de adquisiciones que consten en escritura pública, celebrados, ejecutoriadas o elevadas a la categoría de documento público antes del 1º. de enero de 1982, se deberá cubrir el Impuesto Municipal de Traslación de Dominio en los términos vigentes en la ley al celebrarse el contrato de promesa de adquirir, al declararse ejecutoriada la sentencia de prescripción positiva, o al elevarse a escritura pública la adquisición.
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 1983*
 
-**Artículo 10o.**
-
-Las exenciones otorgadas por tiempo determinado para el pago del Impuesto Predial, así como las exenciones o subsidios que por su propia naturaleza no hubieren concluido en el ejercicio fiscal de 1983 respecto del Impuesto Predial y del Impuesto sobre Aumento de Valor y Mejoría Específica de la Propiedad, continuarán vigentes hasta agotar su término o condición.
+ARTICULO 10o.- Las exenciones otorgadas por tiempo determinado para el pago del Impuesto Predial, así como las exenciones o subsidios que por su propia naturaleza no hubieren concluido en el ejercicio fiscal de 1983 respecto del Impuesto Predial y del Impuesto sobre Aumento de Valor y Mejoría Especifica de la Propiedad, continuarán vigentes hasta agotar su término o condición.
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 1983*
 
-**Artículo 11o.**
-
-En las compra-ventas con reserva de dominio o en las promesas de adquirir en que se presuma transmitido el dominio o celebrado el contrato prometido antes del 1o. de enero de 1984, el plazo de 180 días naturales para pagar el Impuesto sobre Adquisición de Inmuebles empezará a contarse a partir del 1o. de enero de 1984.
+ARTICULO 11º.- En las compra-ventas con reserva de dominio o en las promesas de adquirir en que se presuma transmitido el dominio o celebrado el contrato prometido antes del 1°. de enero de 1984, el plazo de 180 días naturales para pagar el Impuesto sobre Adquisición de Inmuebles empezará a contarse a partir del 1°. de enero de 1984.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 1986*
 
-**Artículo 12o.**
-
-El cómputo de recargos y la imposición de multas que se mencionan en el artículo 28 bis-3, fracción IV, de la reforma que entrará en vigor el 1o. de Enero de 1987, se aplicarán a las adquisiciones que consten en escrituras que se protocolicen a partir de 1987. Las adquisiciones protocolizadas hasta 1986 cubrirán recargos y multas en los términos de las leyes vigentes al momento de la causación del impuesto.
+ARTICULO 12o.- El cómputo de recargos y la imposición de multas que se mencionan en el artículo 28 bis-3, fracción IV, de la reforma que entrará en vigor el 1°. de Enero de 1987, se aplicarán a las adquisiciones que consten en escrituras que se protocolicen a partir de 1987. Las adquisiciones protocolizadas hasta 1986 cubrirán recargos y multas en los términos de las leyes vigentes al momento de la causación del impuesto.
 
 *ADICIONADO, P.O. 29 DE DICIEMBRE DE 1989*
 
-**Artículo 13o.**
-
-Los derechos por servicio de limpia y recolección de desechos industriales y comerciales correspondientes a los meses de Enero y Febrero de 1990, podrán ser cubiertos hasta el día 15 de Marzo del mismo año, sin recargos.
+ARTICULO 13o.- Los derechos por servicio de limpia y recolección de desechos industriales y comerciales correspondientes a los meses de Enero y Febrero de 1990, podrán ser cubiertos hasta el día 15 de Marzo del mismo año, sin recargos.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 1999*
 
-**Artículo 14o.**
-
-Se suspende la vigencia del Impuesto Sobre Diversiones y Espectáculos Públicos únicamente en materia de espectáculos cinematográficos por los que se cause el Impuesto al Valor Agregado, mientras permanezca en vigor el Convenio de Adhesión al Sistema Nacional de Coordinación Fiscal, celebrado por el Estado de Nuevo León y la Secretaría de Hacienda y Crédito Público, el 29 de Octubre de 1979.
+ARTICULO 14o.- Se suspende la vigencia del Impuesto Sobre Diversiones y Espectáculos Públicos únicamente en materia de espectáculos cinematográficos por los que se cause el Impuesto al Valor Agregado, mientras permanezca en vigor el Convenio de Adhesión al Sistema Nacional de Coordinación Fiscal, celebrado por el Estado de Nuevo León y la Secretaría de Hacienda y Crédito Público, el 29 de Octubre de 1979.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2012*
 
-**Artículo 15o.**
-
-Para efectos de lo dispuesto en los artículos 58 Bis y 59 Bis de esta Ley, se entiende como anuencia municipal y su revalidación anual, el permiso emitido por el Municipio para el expendio de bebidas alcohólicas hasta el mes de mayo del 2011.
+ARTÍCULO DÉCIMO QUINTO.- Para efectos de lo dispuesto en los artículos 58 Bis y 59 Bis de esta Ley, se entiende como anuencia municipal y su revalidación anual, el permiso emitido por el Municipio para el expendio de bebidas alcohólicas hasta el mes de mayo del 2011.
 
 Por lo tanto envíese al Ejecutivo para su promulgación y publicación en el Periódico Oficial del Gobierno del Estado.
 
@@ -3483,373 +3652,277 @@ EL SECRETARIO GENERAL DE GOBIERNO,
 
 LIC. CESAR SANTOS SANTOS.
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+*N. DE E. A CONTINUACION SE TRANSCRIBEN LOS ARTICULOS TRANSITORIOS DE LOS DECRETOS DE REFORMA A LA PRESENTE LEY.*
 
 P.O. 27 DE DICIEMBRE DE 1975.
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO:- El presente decreto entrará en vigor el día 1o. de Enero de 1976.
 
-:- El presente decreto entrará en vigor el día 1o. de Enero de 1976.
-
-**Artículo SEGUNDO.**
-
-:- Se derogan las disposiciones que se opongan al fiel y exacto cumplimiento de esta Ley.
+ARTICULO SEGUNDO:- Se derogan las disposiciones que se opongan al fiel y exacto cumplimiento de esta Ley.
 
 P.O. 29 DE DICIEMBRE DE 1976.
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO.- Esta Ley entrará en vigor el día 1º. de Enero de 1977.
 
-Esta Ley entrará en vigor el día 1o. de Enero de 1977.
-
-**Artículo SEGUNDO.**
-
-Se derogan las disposiciones que se opongan al fiel y exacto cumplimiento de esta Ley.
+ARTICULO SEGUNDO.- Se derogan las disposiciones que se opongan al fiel y exacto cumplimiento de esta Ley.
 
 P.O. 30 DE DICIEMBRE DE 1977.
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO.- Esta Ley entrará en vigor el día 1o. de Enero de 1978.
 
-Esta Ley entrará en vigor el día 1o. de Enero de 1978.
-
-**Artículo SEGUNDO.**
-
-Se derogan las disposiciones que se opongan al fiel y exacto cumplimiento de esta Ley.
+ARTICULO SEGUNDO.- Se derogan las disposiciones que se opongan al fiel y exacto cumplimiento de esta Ley.
 
 P.O. 25 DE DICIEMBRE DE 1978.
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO:- Esta Ley entrará en vigor el día 1o. de Enero de 1979.
 
-:- Esta Ley entrará en vigor el día 1o. de Enero de 1979.
-
-**Artículo SEGUNDO.**
-
-:- Se derogan las disposiciones que se opongan al fiel y exacto cumpliendo de esta Ley.
+ARTICULO SEGUNDO:- Se derogan las disposiciones que se opongan al fiel y exacto cumpliendo de esta Ley.
 
 P.O. 28 DE DICIEMBRE DE 1979.
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO.- Este Decreto entrará en vigor el día 1o. de enero de 1980.
 
-Este Decreto entrará en vigor el día 1o. de enero de 1980.
-
-**Artículo SEGUNDO.**
-
-Se derogan las leyes, resoluciones y disposiciones que se opongan al presente Decreto.
+ARTICULO SEGUNDO.- Se derogan las leyes, resoluciones y disposiciones que se opongan al presente Decreto.
 
 Lo anterior no exceptúa a los causantes que cubran extemporáneamente créditos fiscales, de las sanciones y recargos que les sean aplicables.
 
 P.O. 29 DE DICIEMBRE DE 1980.
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO:- Este Decreto entrará en vigor el día 1o. de Enero de 1981.
 
-:- Este Decreto entrará en vigor el día 1o. de Enero de 1981.
-
-**Artículo SEGUNDO.**
-
-:- Se derogan las leyes, resoluciones y disposiciones que se opongan al presente Decreto.
+ARTICULO SEGUNDO:- Se derogan las leyes, resoluciones y disposiciones que se opongan al presente Decreto.
 
 Lo anterior no exceptúa a los causantes que cubran extemporáneamente créditos fiscales, de las sanciones y recargos que les sean aplicables.
 
 P.O. 30 DE DICIEMBRE DE 1981.
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO:- Este Decreto entrará en vigor el día 1º de Enero de 1982.
 
-:- Este Decreto entrará en vigor el día 1o. de Enero de 1982.
+ARTICULO SEGUNDO:- Se derogan las leyes resoluciones y disposiciones que se opongan al presente Decreto.
 
-**Artículo SEGUNDO.**
+P.O. 31 DE DICIEMBRE DE 1982
 
-:- Se derogan las leyes resoluciones y disposiciones que se opongan al presente Decreto.
+ARTICULO PRIMERO.- Este Decreto entrará en vigor el día 1º de enero de 1983.
 
-P.O. 31 DE DICIEMBRE DE 1982.
-
-**Artículo PRIMERO.**
-
-Este Decreto entrará en vigor el día 1o. de enero de 1983.
-
-**Artículo SEGUNDO.**
-
-Se derogan las Leyes, Resoluciones y Disposiciones que se opongan al Presente Decreto.
+ARTICULO SEGUNDO.- Se deroga las Leyes, Resoluciones y Disposiciones que se opongan al Presente Decreto.
 
 P.O. 30 DE DICIEMBRE DE 1983.
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO.- Este Decreto entrará en vigor el día 1°. de enero de 1984.
 
-Este Decreto entrará en vigor el día 1o. de enero de 1984.
+ARTICULO SEGUNDO.- Se derogan todas las Leyes, Resoluciones y Disposiciones que se opongan a la presente Ley.
 
-**Artículo SEGUNDO.**
+P.O. 30 DE DICIEMBRE DE 1984.
 
-Se derogan todas las Leyes, Resoluciones y Disposiciones que se opongan a la presente Ley.
+ARTICULO PRIMERO.- Este Decreto entrará en vigor el día 1°. de enero de 1985.
 
-P.O. 31 DE DICIEMBRE DE 1984.
+ARTICULO SEGUNDO.- Se derogan todas las Leyes, Resoluciones y Disposiciones que se opongan al presente Decreto.
 
-**Artículo PRIMERO.**
-
-Este Decreto entrará en vigor el día 1o. de enero de 1985.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas las Leyes, Resoluciones y Disposiciones que se opongan al presente Decreto.
+SE TRANSCRIBEN UNICAMENTE LOS TRANSITORIOS DEL DECRETO DE REFORMAS QUE SE RELACIONAN CON LA LEY.
 
 P.O. 30 DE DICIEMBRE DE 1985.
 
-**Artículo PRIMERO.**
-
-Este Decreto entrará en vigor el día 1o. de enero de 1986.
-
-**Artículo SEGUNDO.**
-
-Se deroga el artículo 63, fracción II de la Ley de Desarrollo Urbano del Estado en lo que se oponga al dispositivo 56 de la presente ley, derogándose así mismo todas las leyes, resoluciones y disposiciones que contravengan este Decreto.
+ARTICULO PRIMERO.- Este Decreto entrará en vigor el día 1°. de enero de 1986.
 
 P.O. 31 DE DICIEMBRE DE 1986.
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO.- El presente Decreto entrará en vigor el día 1°. de Enero de 1987.
 
-El presente Decreto entrará en vigor el día 1o. de Enero de 1987.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas las disposiciones, leyes y reglamentos que se opongan al contenido del presente Decreto.
+ARTICULO SEGUNDO.- Se derogan todas las disposiciones, leyes y reglamentos que se opongan al contenido del presente Decreto.
 
 P.O. 30 DE DICIEMBRE DE 1987.
 
-**Artículo UNICO.**
+ARTICULO PRIMERO:- El presente Decreto entrará en vigor el 1º. de Enero de 1988.
 
-El presente Decreto entrará en vigor el día 1o. de Enero de 1988.
+ARTICULO SEGUNDO:- Se derogan todas las disposiciones, leyes y reglamentos que se opongan al contenido del presente Decreto.
 
-P.O. 30 DE DICIEMBRE DE 1988.
+ARTICULO TERCERO:- Con motivo de la reforma efectuada al artículo 28 de la Constitución Política del Estado, deberá entenderse que las disposiciones fiscales y administrativas de la Entidad que mencionan al Municipio de Garza García, se refieren al Municipio de San Pedro Garza García.
 
-**Transitorio UNICO.**
+P.O. 30 DE DICIEMBRE DE 1988
 
-El presente Decreto entrará en vigor el día 1º de Enero de 1989.
+UNICO.- El presente Decreto entrará en vigor el día 1º. De Enero de 1989.
 
-P.O. 29 DE DICIEMBRE DE 1989.
+P.O. 29 DE DICIEMBRE DE 1989
 
-**Transitorio UNICO.**
+UNICO.- La presente Ley entrará en vigor el día 1º de Enero de 1990.
 
-La presente Ley entrará en vigor el día 1º de Enero de 1990.
+P.O. 31 DE DICIEMBRE DE 1990
 
-P.O. 31 DE DICIEMBRE DE 1990.
+UNICO:- El presente Decreto entrará en vigor el día 1º. De Enero de 1991
 
-**Transitorio UNICO.**
+P.O. 30 DE DICIEMBRE DE 1991
 
-El presente Decreto entrará en vigor el día 1º. de Enero de 1991.
-
-P.O. 30 DE DICIEMBRE DE 1991.
-
-**Transitorio UNICO.**
-
-:- El presente Decreto entrará en vigor el día Primero de Enero de 1992.
+UNICO.- El presente Decreto entrará en vigor el día Primero de Enero de 1992.
 
 P.O. 30 DE DICIEMBRE DE 1992.
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente Decreto entrará en vigor el día 1º de Enero de 1993, con excepción de los derechos previstos por el artículo 52 bis, los cuales se aplicarán conforme les sean transferidas a los Municipios, en los términos previstos por la Ley de Desarrollo Urbano del Estado, las funciones correspondientes a los servicios respecto de los cuales se establecen estos derechos.
 
-El presente Decreto entrará en vigor el día 1o de Enero de 1993, con excepción de los derechos previstos por el artículo 52 bis, los cuales se aplicarán conforme les sean transferidas a los Municipios, en los términos previstos por la Ley de Desarrollo Urbano del Estado, las funciones correspondientes a los servicios respecto de los cuales se establecen estos derechos.
-
-**Transitorio SEGUNDO.**
-
-Las cantidades monetarias expresadas en esta Ley, se entienden referidas a la unidad a que hace referencia el artículo 1º del Decreto por el que se crea una nueva unidad del Sistema Monetario de los Estados Unidos Mexicanos, expedido por el Congreso de la Unión el día 18 de Junio de 1992 y publicado en el Diario Oficial de la Federación el día 22 del mismo mes y año.
+SEGUNDO.- Las cantidades monetarias expresadas en esta Ley, se entienden referidas a la unidad a que hace referencia el artículo 1º del Decreto por el que se crea una nueva unidad del Sistema Monetario de los Estados Unidos Mexicanos, expedido por el Congreso de la Unión el día 18 de Junio de 1992 y publicado en el Diario Oficial de la Federación el día 22 del mismo mes y año.
 
 P.O. 31 DE DICIEMBRE DE 1993.
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente Decreto entrará en vigor el día 1o. de Enero de 1994, con excepción de los derechos previstos por el artículo 52 bis, los cuáles se aplicarán conforme les sean transferidas a los Municipios, en los términos previstos por la Ley de Desarrollo Urbano del Estado, las funciones correspondientes a los servicios respecto de los cuáles se establecen estos derechos.
 
-El presente Decreto entrará en vigor el día 1o. de Enero de 1994, con excepción de los derechos previstos por el artículo 52 bis, los cuáles se aplicarán conforme les sean transferidas a los Municipios, en los términos previstos por la Ley de Desarrollo Urbano del Estado, las funciones correspondientes a los servicios respecto de los cuáles se establecen estos derechos.
+SEGUNDO.- Las asociaciones religiosas constituídas en los términos de la Ley de
 
-**Transitorio SEGUNDO.**
+Asociaciones Religiosas y Culto Público, no pagarán el Impuesto sobre Adquisición de
 
-Las asociaciones religiosas constituídas en los términos de la Ley de Asociaciones Religiosas y Culto Público, no pagarán el Impuesto sobre Adquisición de Inmuebles, por las adquisiciones que realicen hasta el 31 de diciembre de 1994.
+Inmuebles, por las adquisiciones que realicen hasta el 31 de diciembre de 1994.
 
-**Transitorio TERCERO.**
+TERCERO.- Durante 1994 el Impuesto Sobre Adquisición de Inmuebles que resulte a cargo del contribuyente, en ningún caso será mayor a aquél que se hubiere determinado en
 
-Durante 1994 el Impuesto Sobre Adquisición de Inmuebles que resulte a cargo del contribuyente, en ningún caso será mayor a aquél que se hubiere determinado en los términos de la Ley vigente al 31 de diciembre de 1990.
+los términos de la Ley vigente al 31 de diciembre de 1990.
 
 P.O. 29 DE JULIO DE 1994.
 
-**Artículo PRIMERO.**
+*N. DE E. POR CONSIDERARLO IMPORTANTE SE TRANSCRIBE EL ARTICULO QUINTO Y SEXTO DEL DECRETO 340.*
 
-El presente Decreto empezará a surtir sus efectos a partir del día 1º de Agosto del 1994.
+ARTICULO QUINTO.- Mientras esté en vigor la coordinación en derechos entre la Federación y el Estado, en los términos previstos por la Ley de Coordinación Fiscal, no se mantendrán en vigor derechos estatales y municipales por:
 
-**Artículo SEGUNDO.**
+I.- Licencias, anuencias previstas al otorgamiento de las mismas, en general concesiones, permisos o autorizaciones, o bien obligaciones y requisitos que condicionen el ejercicio de actividades comerciales o industriales y de prestación de servicios. Así mismo, los que resulten como consecuencia de permitir o tolerar excepciones a una disposición administrativa tales como la ampliación de horario, con excepción de las siguientes:
 
-Si se da por terminada la Adhesión del Estado de Nuevo León, al Sistema Nacional de Coordinación Fiscal, entrarán en vigor nuevamente desde el día siguiente al que surta sus efectos la terminación del dicha Adhesión, los derechos y los artículos suspendidos conforme el presente Decreto.
+a) Licencias de construcción.
 
-**Artículo TERCERO.**
+b) Licencias o permisos para efectuar conexiones a las redes públicas de agua y alcantarillado.
 
-Durante 1994 el Estado garantizará a los Municipios el pago de las diferencias que resulten entre el importe de la recaudación de los derechos suspendidos con motivo de este Decreto, ocurrida en 1993, respecto de la recaudación de los citados derechos, ocurrida en 1994, adicionada con el incremento en las participaciones en que 1994 obtenga cada uno de ellos, siempre que la suma de la recaudación de estos derechos ocurrida en 1994 y el incremento en las participaciones, sea menor al monto de la recaudación en 1993 de los derechos suspendidos. Para estos efectos, a la recaudación de 1993 se le aplicará el factor de 1.05.
+c) Licencias para fraccionar o lotificar terrenos.
 
-P.O. 30 DE DICIEMBRE DE 1994.
+d) Licencias para conducir vehículos.
 
-**Transitorio PRIMERO.**
+e) Expedición de placas y tarjetas para la circulación de vehículos.
 
-El presente Decreto entrará en vigor el día 1o. de Enero de 1995.
+*ADICIONADO,P.O.29 DE DICIEMBRE DE 1995*
 
-P.O. 29 DE DICIEMBRE DE 1995.
+f) Licencias permisos o autorizaciones para el funcionamiento de establecimientos o locales cuyos giros sean enajenación de bebidas alcohólicas o la prestación de servicios que incluyan el expendio de dichas bebidas, siempre que se efectúen total o parcialmente con el público en general.
 
-DECRETO No. 130, POR EL QUE SE REFORMA EL DECRETO NÚMERO 340, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EN FECHA 29 DE JULIO DE 1994, EN SUS ARTÍCULOS TERCERO Y QUINTO, FRACCIÓN III Y PÁRRAFO SEGUNDO Y SE ADICIONA EN SU ARTÍCULO QUINTO, FRACCIÓN I, CON LOS INCISOS F) Y G). SE SUSPENDE LA VIGENCIA DE LOS DERECHOS CONTENIDOS EN LOS ARTÍCULOS 57, FRACCIÓN II; 58, FRACCIONES VI A XVIII; 59, FRACCIONES VI A XVIII; 62, FRACCIONES II, III; 63, ÚLTIMO PÁRRAFO Y 64 FRACCIONES I, II, III Y IV, 69 Y 91 DE LA LEY DE HACIENDA PARA LOS MUNICIPIOS DEL ESTADO.
+*ADICIONADO,P.O.29 DE DICIEMBRE DE 1995*
 
-**Transitorio UNICO.**
+g) Licencias, permisos o autorizaciones para la colocación de anuncios y carteles o la realización de publicidad, excepto los que se realicen por medio de televisión, radios, periódicos o revistas.
 
-El presente Decreto entrará en vigor el día 1o. de Enero de 1996.
+II.- Registros o cualquier acto relacionado con los mismos, a excepción de los siguientes:
 
-P.O. 29 DE DICIEMBRE DE 1995.
+a) Registro Civil.
 
-DECRETO No. 132, POR EL QUE SE REFORMA LA LEY DE HACIENDA PARA LOS MUNICIPIOS DEL ESTADO, EN SUS ARTÍCULOS 21 BIS-9, EN SU PÁRRAFO PRIMERO Y EN SUS FRACCIONES IV, VIII Y IX, PÁRRAFOS PRIMERO Y PENÚLTIMO; 21 BIS-20, EN SU ÚLTIMO PÁRRAFO; 50, EN SUS FRACCIONES I A VIII; 50 BIS, EN SUS FRACCIONES I A VII; 51, EN SUS FRACCIONES I A IX; 52, FRACCIÓN I EN SUS INCISOS A) A C); 52 BIS, FRACCIONES I A IV, INCISO A), V, INCISOS A), B), NUMERALES 1, SUBINCISOS A, B Y C, Y 2 A 6, C) A H), VII Y VIII; 55, EN SUS INCISOS A) A E) Y EN SU PENÚLTIMO PÁRRAFO; 57, EN SU FRACCIÓN I; 58, EN SUS FRACCIONES I, II, III, INCISOS A) A F), IV Y V, INCISOS A) A F); 59, EN SUS FRACCIONES I, II, III, INCISOS A) A F), IV Y V, INCISOS A) A F); 62, EN SU FRACCIÓN I, Y V; 64, FRACCIÓN V, 65, EN SUS INCISOS A) Y B); 65 BIS, EN SUS INCISOS A) A C); 65 BIS-1, EN SUS FRACCIONES I, II Y III, EN SUS INCISOS A) Y B) Y IV. SE ADICIONA LA LEY DE HACIENDA PARA LOS MUNICIPIOS DEL ESTADO EN SUS ARTÍCULOS 58 Y 59 CON UN ÚLTIMO PÁRRAFO, RESPECTIVAMENTE. SE DEROGA LA LEY DE HACIENDA PARA LOS MUNICIPIOS DEL ESTADO EN SUS ARTÍCULOS 22 A 28 Y EN SUS ARTÍCULOS SÉPTIMO Y OCTAVO TRANSITORIOS.
+b) Registro de la Propiedad y del Comercio.
 
-**Transitorio UNICO.**
+*REFORMADA, P.O.29 DE DICIEMBRE DE 1995*
 
-Este decreto entrará en vigor el día 1°. de Enero de 1996.
+III.- Uso de las vías públicas o la tenencia de bienes sobre las mismas. No se considerarán comprendidos dentro de lo dispuesto en esta fracción los derechos de estacionamiento de vehículos, el uso de la vía pública por comerciante ambulantes o con puestos fijos o semifijos, ni por el uso o tenencia de anuncios.
+
+IV.- Actos de inspección y vigilancia.
+
+*REFORMADO, P.O.29 DE DICIEMBRE DE 1995*
+
+Los derechos locales o municipales no podrán ser diferenciales considerando el tipo de actividad a que se dedique el contribuyente, excepto tratándose de derechos diferenciales por los conceptos a los que se refieren los incisos del a) al g) de la fracción I y la fracción III .
+
+Las certificaciones de documentos así como la reposición de éstos por extravío o destrucción parcial o total, no quedarán comprendidas dentro de lo dispuesto en las fracciones I y II de este artículo. Tampoco quedan comprendidas las concesiones por el uso o aprovechamiento de bienes pertenecientes al Estado o a los Municipios.
+
+En ningún caso lo dispuesto en este Decreto se entenderá que limita la facultad del Estado y sus Municipios para requerir licencias, registros, permisos o autorizaciones, otorgar concesiones y realizar actos de inspección y vigilancia, P ara el ejercicio de estas facultades no se podrá exigir cobro alguno, con las salvedades expresamente señaladas en este articulo.
+
+Para los efectos de Coordinación Fiscal con la Federación, se considerarán derechos. Aún cuando tengan una denominación distinta en la Legislación del Estado o de sus Municipios, las contribuciones que tengan las características de Derecho conforme al Código Fiscal y la Ley de Ingresos de la Federación.
+
+También se considerarán como derechos para los efectos de este artículo, las contribuciones u otros, cobros, cualquiera que sea su denominación, que tenga la característica de Derechos de acuerdo con el Código Fiscal de la Federación, aun cuando se cobren por concepto de aportaciones, cooperaciones, donativos, productos, aprovechamientos o como garantía de pago por posibles infracciones.
+
+ARTICULO SEXTO.- Las sanciones a que se refieren los artículos 80, 81 y 82 de la Ley de Hacienda para los Municipios del Estado, se continuarán aplicando utilizando como parámetro de cualificación los derechos correspondientes, aún cuando su vigencia se encuentre suspendida en los términos de este Decreto.
+
+**TRANSITORIOS**
+
+ARTICULO PRIMERO.- El presente Decreto empezará a surtir sus efectos a partir del día 1º de Agosto del 1994.
+
+ARTICULO SEGUNDO.- Si se da por terminada la Adhesión del Estado de Nuevo León, al Sistema Nacional de Coordinación Fiscal, entrarán en vigor nuevamente desde el día siguiente al que surta sus efectos la terminación del dicha Adhesión, los derechos y los artículos suspendidos conforme el presente Decreto.
+
+ARTICULO TERCERO.- Durante 1994 el Estado garantizará a los Municipios el pago de las diferencias que resulten entre el importe de la recaudación de los derechos suspendidos con motivo de este Decreto, ocurrida en 1993, respecto de la recaudación de los citados derechos, ocurrida en 1994, adicionada con el incremento en las participaciones en que 1994 obtenga cada uno de ellos, siempre que la suma de la recaudación de estos derechos ocurrida en 1994 y el incremento en las participaciones, sea menor al monto de la recaudación en 1993 de los derechos suspendidos. Para estos efectos, a la recaudación de 1993 se le aplicará el factor de 1.05.
+
+P.O. 30 DE DICIEMBRE DE 1994
+
+PRIMERO.- El presente Decreto entrará en vigor el día 1º. De Enero de 1995.
+
+P.O. 29 DE DICIEMBRE DE 1995
+
+UNICO.- Este decreto entrará en vigor el día 1o. de Enero de 1996.
+
+P.O. 29 DE DICIEMBRE DE 1995
+
+UNICO.- Este decreto entrará en vigor el día 1o. de Enero de 1996.
 
 P.O. 31 DE JULIO DE 1996.
 
-**Artículo Unico.**
-
-: El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Unico:- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 27 DE DICIEMBRE DE 1996.
 
-DECRETO No. 326, POR EL QUE SE REFORMA EL DECRETO NÚMERO 340, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EN FECHA 29 DE JULIO DE 1994, EN SU ARTÍCULO TERCERO.
-
-**Artículo UNICO.**
-
-El presente Decreto entrará en vigor el día 1o. de Enero de 1997.
-
-P.O. 27 DE DICIEMBRE DE 1996.
-
-DECRETO No. 332, POR EL QUE SE REFORMAN VARIOS ARTÍCULOS DE LA LEY DE HACIENDA PARA LOS MUNICIPIOS DEL ESTADO.
-
-**Transitorio PRIMERO.**
-
-Durante el año de 1997, el Impuesto Sobre Adquisición de Inmuebles se cubrirá a una tarifa especial de 41 cuotas, en las adquisiciones provenientes de dación en pago o adjudicación judicial o fiduciaria, tratándose de contribuyentes que por disposición legal no pueden conservar la propiedad de dichos bienes, tales como Instituciones Nacionales de Crédito, Organizaciones Auxiliares de Crédito y Casas de Bolsa.
-
-Esta tarifa sólo será aplicable siempre y cuando el inmueble se encuentre al corriente en el pago de los impuestos y derechos que le correspondan.
-
-**Transitorio SEGUNDO.**
-
-De acuerdo con lo dispuesto en el artículo 28 bis-8, los fraccionadores, desarrolladores o urbanizadores inmobiliarios que a la fecha de entrada en vigor del presente Decreto, hayan realizado contratos de promesa de compraventa y de cesión de derechos, deberán remitir al Municipio que corresponda, copia de los mismos en un término que no excederá de 90 días hábiles a partir de la entrada en vigor de este Decreto.
-
-**Transitorio TERCERO.**
-
-Durante 1997, el Presidente Municipal podrá establecer una tasa menor en el Impuesto Sobre Diversiones y Espectáculos Públicos, hasta del 50% de la tasa establecida en el artículo 31 de esta Ley.
-
-**Transitorio CUARTO.**
-
-El presente Decreto entrará en vigor el día 1o. de Enero de 1997.
+CUARTO.- El presente Decreto entrará en vigor el día 1o. de Enero de 1997.
 
 P.O. 12 DE FEBRERO DE 1997.
 
-**Transitorio UNICO.**
+PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+P.O. 25 DE ABRIL DE 1997
 
-P.O. 25 DE ABRIL DE 1997.
+UNICO:- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio UNICO.**
+P.O. 09 DE JULIO DE 1997.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
-
-P.O. 9 DE JULIO DE 1997.
-
-**Transitorio UNICO.**
-
-:- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+UNICO:- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 29 DE DICIEMBRE DE 1997.
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente Decreto entrará en vigor a partir del 1° de Enero de 1998.
 
-El presente Decreto entrará en vigor a partir del 1° de Enero de 1998.
-
-**Transitorio SEGUNDO.**
-
-Durante el año de 1998, el Impuesto Sobre Adquisición de Inmuebles se cubrirá a una tarifa especial de 50 cuotas por cada inmueble, en las adquisiciones provenientes de Dación en Pago o Adjudicación Judicial o fiduciaria, tratándose de contribuyentes que por disposición legal no pueden conservar la propiedad de dichos bienes, tales como Instituciones Nacionales de Crédito, Organizaciones Auxiliares de Crédito y Casas de Bolsa.
+SEGUNDO.- Durante el año de 1998, el Impuesto Sobre Adquisición de Inmuebles se cubrirá a una tarifa especial de 50 cuotas por cada inmueble, en las adquisiciones provenientes de Dación en Pago o Adjudicación Judicial o fiduciaria, tratándose de contribuyentes que por disposición legal no pueden conservar la propiedad de dichos bienes, tales como Instituciones Nacionales de Crédito, Organizaciones Auxiliares de Crédito y Casas de Bolsa.
 
 Esta tarifa sólo será aplicable siempre y cuando el inmueble se encuentre al corriente en el pago de los impuestos y derechos que le correspondan.
 
-**Transitorio TERCERO.**
-
-Los derechos previstos en el artículo 52 bis, fracción V, inciso b), numeral 7, se aplicarán exclusivamente a los trámites urbanísticos que se inicien a partir de la vigencia del presente Decreto.
+TERCERO.- Los derechos previstos en el artículo 52 bis, fracción V, inciso b), numeral 7, se aplicarán exclusivamente a los trámites urbanísticos que se inicien a partir de la vigencia del presente Decreto.
 
 P.O. 30 DE DICIEMBRE DE 1998.
 
-**Transitorio Primero.**
+Primero.- El presente Decreto entrará en vigor a partir del 1o. de Enero de 1999.
 
-El presente Decreto entrará en vigor a partir del 1o. de Enero de 1999.
-
-**Transitorio Segundo.**
-
-Durante el año de 1999, el impuesto sobre adquisición de inmuebles se cubrirá a una tarifa especial de 60 cuotas por cada inmueble, en las adquisiciones provenientes de dación en pago o adjudicación judicial o fiduciaria, tratándose de contribuyentes que por disposición legal no pueden conservar la propiedad de dichos bienes, tales como Instituciones Bancarias o Nacionales de Crédito, Organizaciones Auxiliares de Crédito y Casas de Bolsa.
+Segundo.- Durante el año de 1999, el impuesto sobre adquisición de inmuebles se cubrirá a una tarifa especial de 60 cuotas por cada inmueble, en las adquisiciones provenientes de dación en pago o adjudicación judicial o fiduciaria, tratándose de contribuyentes que por disposición legal no pueden conservar la propiedad de dichos bienes, tales como Instituciones Bancarias o Nacionales de Crédito, Organizaciones Auxiliares de Crédito y Casas de Bolsa.
 
 Esta tarifa sólo será aplicable siempre y cuando el inmueble se encuentre al corriente en el pago de los impuestos y derechos que le correspondan, siempre que éstos se cubran a más tardar en el mes siguiente a partir de la fecha de la firma de la escritura correspondiente, conforme al Artículo 28 Bis-4, fracción IV, de esta Ley.
 
-**Transitorio Tercero.**
+Tercero.- Tratándose de operaciones anteriores a 1994, podrá utilizarse para el cálculo del impuesto sobre adquisición de inmuebles, el certificado de valor actual real vigente, aplicándose la tasa vigente a la fecha de operación, con los recargos y demás accesorios, que se hubieren generado hasta la fecha de pago del impuesto.
 
-Tratándose de operaciones anteriores a 1994, podrá utilizarse para el cálculo del impuesto sobre adquisición de inmuebles, el certificado de valor actual real vigente, aplicándose la tasa vigente a la fecha de operación, con los recargos y demás accesorios, que se hubieren generado hasta la fecha de pago del impuesto.
-
-**Transitorio Cuarto.**
-
-La obligación de dar aviso a la Dirección de Catastro a que se refiere el Artículo 28 Bis-4, quinto párrafo, únicamente se aplicará a los Municipios de Apodaca, Escobedo, Guadalupe, Monterrey, San Nicolás de los Garza, San Pedro Garza García y Santa Catarina, Nuevo León.
+Cuarto.- La obligación de dar aviso a la Dirección de Catastro a que se refiere el Artículo 28 Bis-4, quinto párrafo, únicamente se aplicará a los Municipios de Apodaca, Escobedo, Guadalupe, Monterrey, San Nicolás de los Garza, San Pedro Garza García y Santa Catarina, Nuevo León.
 
 P.O. 31 DE DICIEMBRE DE 1999.
 
-DECRETO No. 239, POR EL QUE SE REFORMA EL DECRETO NUMERO 340, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EN FECHA 29 DE JULIO DE 1994, EN SU ARTÍCULO TERCERO.
-
-**Transitorio Único.**
-
-El presente Decreto entrará en vigor el primero de enero del año 2000.
-
-P.O. 31 DE DICIEMBRE DE 1999.
-
-DECRETO No. 252, POR EL QUE SE REFORMAN VARIOS ARTÍCULOS DE LA LEY DE HACIENDA PARA LOS MUNICIPIOS DEL ESTADO.
-
-**Artículo UNICO.**
-
-El presente Decreto entrará en vigor el día 1o. de Enero del año 2000.
+ARTICULO UNICO.- El presente Decreto entrará en vigor el día 1o. de Enero del año 2000.
 
 P.O. 29 DE DICIEMBRE DE 2000.
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO.- Los contribuyentes que hayan realizado el pago de los derechos por la autorización del proyecto urbanístico, con base en el artículo 276 bis. Fracción V, inciso b) de la Ley de Hacienda del Estado vigente hasta el 31 de diciembre de 1999, tratándose de servicios prestados por la Secretaría de Desarrollo Urbano y Obras Públicas del Estado de Nuevo León, en caso de que la autorización del proyecto ejecutivo de fraccionamiento se realice con posterioridad a esa fecha, efectuarán el pago conforme al artículo 52 bis, fracción V, inciso c), de la Ley de Hacienda para los Municipios del Estado vigente hasta el 31 de diciembre de 1999.
 
-Los contribuyentes que hayan realizado el pago de los derechos por la autorización del proyecto urbanístico, con base en el artículo 276 bis, fracción V, inciso b) de la Ley de Hacienda del Estado vigente hasta el 31 de diciembre de 1999, tratándose de servicios prestados por la Secretaría de Desarrollo Urbano y Obras Públicas del Estado de Nuevo León, en caso de que la autorización del proyecto ejecutivo de fraccionamiento se realice con posterioridad a esa fecha, efectuarán el pago conforme al artículo 52 bis, fracción V, inciso c), de la Ley de Hacienda para los Municipios del Estado vigente hasta el 31 de diciembre de 1999.
+ARTICULO SEGUNDO.- El presente decreto entrará en vigor el 1o. de Enero del año 2001.
 
-**Artículo SEGUNDO.**
+P.O. 26 DE DICIEMBRE DE 2001
 
-El presente Decreto entrará en vigor el 1o. de Enero del año 2001.
+Artículo Primero.- El presente Decreto entrará en vigor el 1° de Enero del año 2002.
 
-P.O. 26 DE DICIEMBRE DE 2001.
+Artículo Segundo.- Tratándose de operaciones de escrituración definitiva que se realicen durante el mes de Enero del año 2002, no se requerirá la constancia de pago del Impuesto predial correspondiente al mes de Enero del 2002, siempre que acrediten haber cubierto el Impuesto hasta Diciembre del 2001.
 
-**Artículo Primero.**
+Artículo Tercero.- Durante el año 2002, para efectos del artículo 21 bis–12, el impuesto predial podrá pagarse por anualidad anticipada a más tardar el día 15 del mes de Febrero, en cuyo caso se gozará de una reducción del 15% de dicha anualidad y si lo cubre a más tardar el día 15 del mes de Marzo, gozará de una reducción del 10% de la misma.
 
-El presente Decreto entrará en vigor el 1° de Enero del año 2002.
+Artículo Cuarto.- Los valores actuales reales emitidos antes del 31 de Diciembre del 2001, en los términos de lo dispuesto en el artículo 28 bis 3 de la Ley de Hacienda para los Municipios del Estado, caducarán en el plazo de 12 meses contados a partir de la fecha de su emisión, por lo que en caso de que la determinación de valores emitidos por el H. Congreso del Estado, resulte mayor a éstos, deberá aplicarse para la determinación deI Impuesto Sobre Adquisición de Inmuebles, el valor actual real emitido hasta antes del 31 de Diciembre del 2001, por el período que resulte aplicable.
 
-**Artículo Segundo.**
-
-Tratándose de operaciones de escrituración definitiva que se realicen durante el mes de Enero del año 2002, no se requerirá la constancia de pago del Impuesto predial correspondiente al mes de Enero del 2002, siempre que acrediten haber cubierto el Impuesto hasta Diciembre del 2001.
-
-**Artículo Tercero.**
-
-Durante el año 2002, para efectos del artículo 21 bis-12, el impuesto predial podrá pagarse por anualidad anticipada a más tardar el día 15 del mes de Febrero, en cuyo caso se gozará de una reducción del 15% de dicha anualidad y si lo cubre a más tardar el día 15 del mes de Marzo, gozará de una reducción del 10% de la misma.
-
-**Artículo Cuarto.**
-
-Los valores actuales reales emitidos antes del 31 de Diciembre del 2001, en los términos de lo dispuesto en el artículo 28 bis-3 de la Ley de Hacienda para los Municipios del Estado, caducarán en el plazo de 12 meses contados a partir de la fecha de su emisión, por lo que en caso de que la determinación de valores emitidos por el H. Congreso del Estado, resulte mayor a éstos, deberá aplicarse para la determinación del Impuesto Sobre Adquisición de Inmuebles, el valor actual real emitido hasta antes del 31 de Diciembre del 2001, por el período que resulte aplicable.
-
-**Artículo Quinto.**
-
-En materia de impuesto predial se aplicará, para los años del 2002 al 2006, una desgravación parcial, temporal, a todos los predios, que hayan sufrido incremento en el impuesto a pagar del año 2001 al 2002.
+Artículo Quinto.- En materia de impuesto predial se aplicará, para los años del 2002 al 2006, una desgravación parcial, temporal, a todos los predios, que hayan sufrido incremento en el impuesto a pagar del año 2001 al 2002.
 
 Dicha desgravación será la cantidad que resulte aplicar a la diferencia entre el impuesto causado en el año 2001 y el causado en el 2002, el factor que corresponda según el año, de acuerdo a lo siguiente:
 
 Año Factor
 
-2002.60
+2002 .60
 
-2003.48
+2003 .48
 
-2004.36
+2004 .36
 
-2005.24
+2005 .24
 
-2006.12
+2006 .12
 
 Para los efectos anteriores, se entenderá que el impuesto causado en el año 2002 será el que resulte de las tablas de valores vigentes en dicho año, antes de desgravación.
 
@@ -3857,282 +3930,182 @@ Cuando el aumento de valor de un inmueble se deba a que se agregaron construccio
 
 Cuando los inmuebles a los que se les haya aplicado parcialmente la desgravación sean objeto de fraccionamiento, cesará la aplicación de la desgravación y deberá cubrirse el impuesto en los términos legales.
 
-P.O. 27 DE DICIEMBRE DE 2002.
+P.O. 27 DE DICIEMBRE DE 2002
 
-DECRETO No. 303, POR EL QUE SE REFORMA LA LEY DE HACIENDA PARA LOS MUNICIPIOS DEL ESTADO EN SUS ARTÍCULOS 10; 21 BIS-9, FRACCIONES I Y IX, INCISO E) PRIMER PÁRRAFO; 21 BIS 10 PÁRRAFOS PRIMERO Y SEGUNDO; 21 BIS-15; 28 BIS-1, FRACCIÓN II, PRIMER PÁRRAFO Y EL ÚLTIMO PÁRRAFO DEL ARTÍCULO; 58, FRACCIÓN II; 63, PÁRRAFO SEGUNDO; 64, FRACCIÓN V PÁRRAFO CUARTO; 65, PÁRRAFO SEGUNDO Y 65 BIS, PÁRRAFO SEGUNDO. SE ADICIONA LA LEY DE HACIENDA PARA LOS MUNICIPIOS DEL ESTADO EN SUS ARTÍCULOS 28 BIS-2, CON UNA FRACCIÓN XIII; 28 BIS-4, EN SU FRACCIÓN I, CON UN SEGUNDO PÁRRAFO; 65, CON UN SEGUNDO PÁRRAFO, PASANDO EL ACTUAL SEGUNDO REFORMADO A SER TERCERO Y 65 BIS-1, FRACCIÓN IV, CON UN SEGUNDO PÁRRAFO. SE DEROGA LA LEY DE HACIENDA PARA LOS MUNICIPIOS DEL ESTADO EN SU ARTÍCULO 28 BIS-4, FRACCIÓN I, EN SU INCISO D).
+Artículo Primero.- El presente Decreto entrará en vigor el 1° de Enero del año 2003.
 
-**Artículo Primero.**
+Artículo Segundo.- Cuando los inmuebles a los que se les haya aplicado parcialmente la desgravación señalada en el Artículo Quinto Transitorio del Decreto que reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda para los Municipios del Estado, vigente a partir del 1 de Enero de 2002, sean objeto de disminiución del impuesto predial, cesará la aplicación de la desgravación y deberá cubrirse el impuesto en los términos legales.
 
-El presente Decreto entrará en vigor el 1° de Enero del año 2003.
+P.O. 27 DE DICIEMBRE DE 2002
 
-**Artículo Segundo.**
+Artículo Primero.- Este Decreto entrará en vigor a partir del 1° de Enero de 2003.
 
-Cuando los inmuebles a los que se les haya aplicado parcialmente la desgravación señalada en el Artículo Quinto Transitorio del Decreto que reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda para los Municipios del Estado, vigente a partir del 1 de Enero de 2002, sean objeto de disminución del impuesto predial, cesará la aplicación de la desgravación y deberá cubrirse el impuesto en los términos legales.
+P.O. 26 DE DICIEMBRE DE 2003
 
-P.O. 27 DE DICIEMBRE DE 2002.
-
-DECRETO No. 314, POR EL QUE SE ADICIONA LA LEY DE HACIENDA PARA LOS MUNICIPIOS DEL ESTADO DE NUEVO LEÓN EN SU ARTÍCULO 52 CON UNA FRACCIÓN III.
-
-**Artículo Primero.**
-
-Este Decreto entrará en vigor a partir del 1° de Enero de 2003.
-
-P.O. 26 DE DICIEMBRE DE 2003.
-
-**Artículo Único.**
-
-El presente Decreto entrará en vigor el 1° de enero del año 2004.
+Artículo Primero.- Este Decreto entrará en vigor a partir del 1° de Enero de 2004.
 
 P.O. 30 DE DICIEMBRE DE 2004.
 
-**Artículo Único.**
+Artículo Único.- El presente Decreto entrará en vigor el 1º de Enero del año 2005.
 
-El presente Decreto entrará en vigor el 1º de Enero del año 2005.
+P.O. 27 DE DICIEMBRE DE 2005
 
-P.O. 27 DE DICIEMBRE DE 2005.
-
-**Artículo Único.**
-
-El presente Decreto entrará en vigor el 1º de Enero del año 2006.
+Artículo Único.- El presente Decreto entrará en vigor el 1º de Enero del año 2006.
 
 P.O. 13 DE ENERO DE 2007.
 
-**Artículo Único.**
+Artículo Único.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
+*FE DE ERRATAS 22 DE ENERO DE 2007.*
 
-P.O. 19 DE DICIEMBRE DE 2008.
+P.O. 19 DE DICIEMBRE DE 2008 DEC. 300
 
-**Transitorio Único.**
+Único.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+P.O. 24 DE DICIEMBRE DE 2010. DEC. 135
 
-P.O. 24 DE DICIEMBRE DE 2010.
+Único.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio Único.**
+P.O. 28 DE DICIEMBRE DE 2010. DEC. 157
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+Único.- El presente Decreto entrará en vigor a partir del día 1° de enero del 2011.
 
-P.O. 28 DE DICIEMBRE DE 2010.
+P.O. 28 DE DICIEMBRE DE 2010. DEC. 162
 
-DECRETO NÚM. 157 QUE REFORMA LOS ARTÍCULOS 41 BIS-26, LAS FRACCIONES I, II, III Y IV DEL ARTÍCULO 50 BIS, LAS FRACCIONES I, II, VII, VIII Y IX DEL ARTÍCULO 51, EL ARTÍCULO 65 BIS-2 Y LA DENOMINACIÓN DEL TÍTULO IV, Y SE ADICIONAN LOS ARTÍCULOS 41 BIS-24, 41 BIS-27 Y 41 BIS-28, TODOS DE LA LEY DE HACIENDA PARA LOS MUNICIPIOS DEL ESTADO DE NUEVO LEÓN.
+Único.- El presente Decreto entrará en vigor el 1° de Enero del año 2011.
 
-**Transitorio Único.**
+F. DE E. PUBLICADA EN EL PERIÓDICO OFICIAL DE FECHA 12 DE ENERO DE 2011, AL DECRETO NÚMERO 157 PUBLICADO EN EL PERIODICO OFICIAL DEL 28 DE DICIEMBRE DE 2010.
 
-El presente Decreto entrará en vigor a partir del día 1° de enero del 2011.
+F. DE E. PUBLICADA EN EL PERIÓDICO OFICIAL DE FECHA 14 DE ENERO DE 2011, AL DECRETO NÚMERO 162 PUBLICADO EN EL PERIODICO OFICIAL DEL 28 DE DICIEMBRE DE 2010.
 
-P.O. 28 DE DICIEMBRE DE 2010.
+P.O. 18 DE MAYO DE 2011. DEC. 200
 
-DECRETO NÚM. 162 QUE ADICIONA DOS PÁRRAFOS A LA FRACCIÓN IV DEL ARTÍCULO 65 BIS-14 DE LA LEY DE HACIENDA PARA LOS MUNICIPIOS DEL ESTADO DE NUEVO LEÓN.
+Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio Único.**
+Segundo.- Se abroga la Ley Estatal de Prevención y Combate al Abuso del Alcohol, publicada en el Periódico Oficial del Estado de fecha 10 de septiembre de 2003.
 
-El presente Decreto entrará en vigor a partir del día 1° de enero del 2011.
+Tercero.- El Comité de Evaluación de Trámites y Licencias deberá instalarse a más tardar a los 60 días naturales contados a partir de la entrada en vigor del presente Decreto.
 
-P.O. 18 DE MAYO DE 2011.
-
-**Transitorio Primero.**
-
-El presente Decreto entrará en vigor al dia siguiente de su publicación en el Periódico Oficial del Estado.
-
-**Transitorio Segundo.**
-
-Se abroga la Ley Estatal de Prevención y Combate al Abuso del Alcohol, publicada en el Periódico Oficial del Estado de fecha 10 de septiembre de 2003.
-
-**Transitorio Tercero.**
-
-El Comité de Evaluación de Trámites y Licencias deberá instalarse a más tardar a los 60 días naturales contados a partir de la entrada en vigor del presente Decreto.
-
-**Transitorio Cuarto.**
-
-Los municipios deberán remitir a la Secretaria de Finanzas y Tesorería General del Estado, la Información relativa al padrón de licencias o permisos para la venta de bebidas alcohólicas dentro de los siguientes treinta días naturales contados a partir de la entrada en vigor del presente Decreto, que incluya cuando menos el nombre del titular, giro o giros autorizados, domicilio del establecimiento y adeudos de refrendo en su caso, indicando el monto por cada año.
+Cuarto.- Los municipios deberán remitir a la Secretaría de Finanzas y Tesorería General del Estado, la información relativa al padrón de licencias o permisos para la venta de bebidas alcohólicas dentro de los siguientes treinta días naturales contados a partir de la entrada en vigor del presente Decreto, que incluya cuando menos el nombre del titular, giro o giros autorizados, domicilio del establecimiento y adeudos de refrendo en su caso, indicando el monto por cada año.
 
 En aquellos casos en que la Tesorería advierta que la información de integración derivada de los padrones municipales, no corresponda con las personas que se encuentren explotando en virtud de un título legal la licencia correspondiente, procederá la regularización y actualización en el padrón único al que se refiere el presente Decreto, solamente en lo que se refiere al cambio de titular, en el periodo señalado en el siguiente artículo transitorio.
 
-**Transitorio Quinto.**
-
-Las personas que sean titulares de licencias o permisos municipales deberán obtener la licencia estatal que corresponda a su giro dentro de los 90 días naturales contados a partir de la entrada en vigor del presente Decreto, pudiendo prorrogarse dicho periodo por determinación del Secretario de Finanzas y Tesorero General del Estado. Pasada esta fecha, de no haber iniciado en tiempo y forma el trámite para la realización del canje, deberá solicitar nuevamente una licencia o permiso especial en los términos de la presente Ley.
+Quinto.- Las personas que sean titulares de licencias o permisos municipales deberán obtener la licencia estatal que corresponda a su giro dentro de los 90 días naturales contados a partir de la entrada en vigor del presente Decreto, pudiendo prorrogarse dicho período por determinación del Secretario de Finanzas y Tesorero General del Estado. Pasada esta fecha, de no haber iniciado en tiempo y forma el trámite para la realización del canje, deberá solicitar nuevamente una licencia o permiso especial en los términos de la presente Ley.
 
 Al realizar el trámite señalado en el párrafo anterior, los titulares de las licencias o permisos deberán acreditar estar al corriente en el pago de los derechos por refrendo que correspondan, así como en el resto de las obligaciones fiscales que la autoridad requiera, con base a las disposiciones vigentes con anterioridad a la entrada en vigor del presente Decreto.
 
 De acreditar el pago de los derechos por refrendo a que se refiere el párrafo anterior, se expedirá la licencia correspondiente al Titular de la misma. En caso que existan adeudos en el pago de derechos por refrendo, la expedición de la licencia, sólo será procedente, cuando se haya cubierto la totalidad del crédito correspondiente.
 
-**Transitorio Sexto.**
+Sexto.- Las solicitudes de licencia o permiso especial que se encuentren en trámite a la entrada en vigor del presente Decreto, se resolverán conforme a las disposiciones del mismo. En este caso, el pago de derechos que el solicitante hubiera hecho en el municipio para la tramitación de la licencia o el permiso especial, se acreditará al pago correspondiente a la anuencia municipal.
 
-Las solicitudes de licencia o permiso especial que se encuentren en trámite a la entrada en vigor del presente Decreto, se resolverán conforme a las disposiciones del mismo. En este caso, el pago de derechos que el solicitante hubiera hecho en el municipio para la tramitación de la licencia o el permiso especial, se acreditará al pago correspondiente a la anuencia municipal.
+Séptimo.- El Ejecutivo del Estado expedirá el Reglamento de la Ley para la Prevención y Combate al Abuso del Alcohol y de Regulación para su Venta y Consumo para el Estado de Nuevo León, dentro de un término no mayor a ciento ochenta días naturales contados a partir de la entrada en vigor del presente Decreto.
 
-**Transitorio Séptimo.**
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2011)[ARTICULO OCTAVO TRANSITORIO DEL DECRETO 200 PUBLICADO EN EL PERIÓDICO OFICIAL EN FECHA 18 DE MAYO DE 2011]*
 
-El Ejecutivo del Estado expedirá el Reglamento de la Ley para la Prevención y Combate al Abuso del Alcohol y de Regulación para su Venta y Consumo para el Estado de Nuevo León, dentro de un término no mayor a ciento ochenta días naturales contados a partir de la entrada en vigor del presente Decreto.
+Octavo.- Los Ayuntamientos de los Municipios del Estado deberán de expedir o modificar, en su caso, los Reglamentos correspondientes, en los términos del presente Decreto dentro de los doscientos setenta días siguientes a la entrada del vigor del mismo.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2011*
+*N. DE E. FE DE ERRATAS, AL DECRETO 200 PUBLICADO EL 18 DE MAYO DE 2011, P.O. 17 DE JUNIO DE 2011.*
 
-**Transitorio Octavo.**
+P.O. 26 DE DICIEMBRE DE 2011. DEC. 291.
 
-Los Ayuntamientos de los Municipios del Estado deberán de expedir o modificar, en su caso, los Reglamentos correspondientes, en los términos del presente Decreto dentro de los doscientos setenta días siguientes a la entrada del (sic) vigor del mismo.
+Único.- El presente decreto entrará en vigor al día siguiente de su publicación el Periódico Oficial del Estado de Nuevo León.
 
-P.O. 26 DE DICIEMBRE DE 2011.
+P.O. 31 DE DICIEMBRE DE 2012. DEC. 030
 
-**Transitorio Único.**
+Único.- El presente Decreto entrará en vigor el día 1º de enero del año 2013.
 
-El presente decreto entrará en vigor al día siguiente de su publicación (sic) el Periódico Oficial del Estado de Nuevo León.
+P.O. 04 DE JULIO DE 2013. DEC. 078
 
-P.O. 31 DE DICIEMBRE DE 2012.
+Único. El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio Único.**
+P.O. 27 DE DICIEMBRE DE 2013. DEC. 141
 
-El presente Decreto entrará en vigor el día 1° de enero del año 2013.
+Único.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-P.O. 4 DE JULIO DE 2013.
+P.O. 29 DE DICIEMBRE DE 2014. DEC. 232
 
-**Transitorio Único.**
+Único.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+P.O. 30 DE DICIEMBRE DE 2015. DEC. 66
 
-P.O. 27 DE DICIEMBRE DE 2013.
+Primero.- El presente Decreto entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial del Estado de Nuevo León.
 
-**Transitorio Único.**
+Segundo.- Los Municipios del Estado de Nuevo León deberán hacer las modificaciones necesarias a sus ordenamientos jurídicos en un plazo no mayor a 90 días naturales, a partir de la entrada en vigor del presente decreto.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+P.O. DEL 30 DE DICIEMBRE DE 2015. DEC. 69
 
-P.O. 29 DE DICIEMBRE DE 2014.
+Primero.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado de Nuevo León.
 
-**Transitorio Único.**
+Segundo.- Los municipios contarán con 90 días hábiles a partir de la entrada en vigor de este decreto para modificar su reglamentación municipal correspondiente.
 
-El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado.
+P.O. 30 DE DICIEMBRE DE 2016. DEC. 186
 
-P.O. 30 DE DICIEMBRE DE 2015.
+Único.- El presente Decreto entrará en vigor al día 1° de enero del 2017.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚM. 066. SE REFORMA POR ADICIÓN DE LOS ARTÍCULOS 21 BIS 12-B, 21 BIS 12-C, 21 BIS 12-D, 21 BIS 12-E Y 21 BIS 12-F, LA LEY DE HACIENDA PARA LOS MUNICIPIOS DEL ESTADO DE NUEVO LEÓN”.]*
+P.O. 30 DE DICIEMBRE DE 2016. DEC. 214
 
-**Transitorio Primero.**
+Primero.- El presente Decreto entrará en vigor al 01 de enero de 2017.
 
-El presente Decreto entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial del Estado de Nuevo León.
+Segundo.- Las operaciones de compra-venta cuyos avisos pre-preventivo o preventivo realizados en términos del Artículo 2910 del Código Civil para el Estado de Nuevo León, cuyo trámite estuviere ingresado en el Instituto Registral y Catastral de Nuevo León, previo a la entrada en vigor del presente Decreto causaran el impuesto sobre adquisición de inmuebles a la tasa 2%.
 
-**Transitorio Segundo.**
+P.O. 30 DE DICIEMBRE DE 2016. DEC. 222
 
-Los Municipios del Estado de Nuevo León deberán hacer las modificaciones necesarias a sus ordenamientos jurídicos en un plazo no mayor a 90 días naturales, a partir de la entrada en vigor del presente decreto.
+Único.- El presente Decreto entrará en vigor el día 1° de enero del año 2017.
 
-P.O. 30 DE DICIEMBRE DE 2015.
+F. DE E. P.O 30 DE ENERO DE 2017, AL DECRETO 214 PUBLICADO EL 30 DE DICIEMBRE DE 2016.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚM. 069. SE REFORMA EL NOMBRE DEL CAPÍTULO IX DEL TÍTULO TERCERO Y EL ARTÍCULO 65 DE LA LEY DE HACIENDA PARA LOS MUNICIPIOS DEL ESTADO DE NUEVO LEÓN".]*
-
-**Transitorio Primero.**
-
-El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado de Nuevo León.
-
-**Transitorio Segundo.**
-
-Los municipios contarán con 90 días hábiles a partir de la entrada en vigor de este decreto para modificar su reglamentación municipal correspondiente.
-
-P.O. 30 DE DICIEMBRE DE 2016.
-
-*[N. DE E. TRANSITORIO DEL "DECRETO NÚM. 186. SE REFORMA POR MODIFICACIÓN DE LOS ARTÍCULOS 21 BIS 3 Y 21 BIS 4 DE LA LEY DE HACIENDA PARA LOS MUNICIPIOS DEL ESTADO DE NUEVO LEÓN".]*
-
-**Transitorio Único.**
-
-El presente Decreto entrará en vigor al día 1º de enero del 2017.
-
-P.O. 30 DE DICIEMBRE DE 2016.
-
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚM. 214. SE REFORMAN POR MODIFICACIÓN LOS ARTÍCULOS 28 BIS, 28 BIS 1,31, 52, 52 BIS, 55, 57, 58 BIS, 62, 65 Y 65 BIS 1 DE LA LEY DE HACIENDA PARA LOS MUNICIPIOS DEL ESTADO DE NUEVO LEÓN".]*
-
-**Transitorio Primero.**
-
-El presente Decreto entrará en vigor al 01 de enero de 2017.
-
-**Transitorio Segundo.**
-
-Las operaciones de compra-venta cuyos avisos pre-preventivo o preventivo realizados en términos del Artículo 2910 del Código Civil para el Estado de Nuevo León, cuyo trámite estuviere ingresado en el Instituto Registral y Catastral de Nuevo León, previo a la entrada en vigor del presente Decreto causaran el impuesto sobre adquisición de inmuebles a la tasa 2%.
-
-P.O. 30 DE DICIEMBRE DE 2016.
-
-*[N. DE E. TRANSITORIO DEL "DECRETO NÚM. 222 SE EXPIDE LA LEY DE INGRESOS DE LOS MUNICIPIOS DEL ESTADO DE NUEVO LEÓN PARA EL EJERCICIO FISCAL 2017”.]*
-
-**Transitorio Único.**
-
-El presente Decreto entrará en vigor el día 1° de enero del año 2017
-
-*NOTA: EL 21 DE NOVIEMBRE DE 2017, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VIII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 109/2017, DECLARÓ LA INVALIDEZ DEL DECRETO 232, PUBLICADO EL TRES DE FEBRERO DE DOS MIL DIECISIETE EN EL PERIÓDICO OFICIAL DEL ESTADO DE NUEVO LEÓN, LA CUAL SURTIÓ EFECTOS EL 21 DE NOVIEMBRE DE 2017 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+(NOTA: EL 21 DE NOVIEMBRE DE 2017, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VIII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 109/2017, DECLARÓ LA INVALIDEZ DEL DECRETO 232, PUBLICADO EL TRES DE FEBRERO DE DOS MIL DIECISIETE EN EL PERIÓDICO OFICIAL DEL ESTADO DE NUEVO LEÓN, LA CUAL SURTIÓ EFECTOS EL 21 DE NOVIEMBRE DE 2017 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).
 
 [En cuanto a los efectos de esta declaración de invalidez ver la tesis jurisprudencial que lleva por rubro y datos de identificación: “CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SOLO TENDRÁ EFECTOS PARA LAS PARTES.” (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249).
 
 CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA. (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
 
-P.O. 3 DE FEBRERO DE 2017.
+P.O. 3 DE FEBRERO DE 2017. DEC. 232.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚM. 232. SE REFORMAN POR ADICIÓN DE UN ÚLTIMO PÁRRAFO EL ARTÍCULO 21 BIS 12, UN ÚLTIMO PÁRRAFO AL ARTÍCULO 28 BIS 1 Y UN ÚLTIMO PÁRRAFO AL ARTÍCULO 32, TODOS DE LA LEY DE HACIENDA PARA LOS MUNICIPIOS DEL ESTADO DE NUEVO LEÓN".]*
-
-**Transitorio Primero.**
-
-Los Gobiernos Municipales deberán aprobar en sesión de Cabildo la tabla de subsidios a los impuestos y derechos que se otorgarán conforme a este Decreto, así como las bases de los mismos y de las devoluciones de los pagos correspondientes al Impuesto Predial que se hubiesen cobrado con anterioridad, en un término no mayor de siete días posteriores a la entrada en vigor del presente Decreto y no podrán variarse en el transcurso del Ejercicio Fiscal 2017.
+Primero.- Los Gobiernos Municipales deberán aprobar en sesión de Cabildo la tabla de subsidios a los impuestos y derechos que se otorgarán conforme a este Decreto, así como las bases de los mismos y de las devoluciones de los pagos correspondientes al Impuesto Predial que se hubiesen cobrado con anterioridad, en un término no mayor de siete días posteriores a la entrada en vigor del presente Decreto y no podrán variarse en el transcurso del Ejercicio Fiscal 2017.
 
 Una vez publicada la tabla de subsidios y sus bases, será obligatorio otorgar dichos subsidios a todos quienes encuadren en los supuestos de las bases sin necesidad de solicitud expresa del contribuyente.
 
 Así mismo, de conformidad con lo establecido en el Artículo 100, fracción IX de la Ley de Gobierno Municipal del Estado de Nuevo León, los Tesoreros Municipales deberán de incluir en el Informe de Avance de Gestión Financiera los subsidios otorgados.
 
-(F. DE E., P.O. 17 DE FEBRERO DE 2017)
+(F. DE E. P.O. 17 DE FEBRERO DE 2017)
 
 Durante el ejercicio fiscal 2017 en los Municipios donde se haya aprobado una actualización de los valores unitarios de suelo o construcción en los usos de suelo de casa habitación, cuya vigencia inició el 1 de enero de 2017, el impuesto podrá pagarse por anualidad anticipada a más tardar el día 5° del mes de Junio, sin recargos. En el caso de que se pague a más tardar el día 5° del mes de Abril, gozará de una reducción del 15% de dicha anualidad y si lo cubre a más tardar el día 5° del mes de Mayo, gozará de una reducción del 10% de la misma.
 
-**Transitorio Segundo.**
+Segundo.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+F. DE E. P.O. 17 DE FEBRERO DE 2017, AL DECRETO 232 PUBLICADO EL 03 DE ENERO DE 2017.
 
-P.O. 20 DE OCTUBRE DE 2017.
+F. DE. P.O. 24 DE FEBRERO DE 2017, AL DECRETO 214 PUBLICADO EL 30 DE DICIEMBRE DE 2016.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO NÚM. 294. SE REFORMA POR ADICIÓN DE UN PÁRRAFO TERCERO INCISO B) DE LA FRACCIÓN III DEL ARTÍCULO 65 BIS 1, DE LA LEY DE HACIENDA PARA LOS MUNICIPIOS DEL ESTADO DE NUEVO LEÓN”.]*
+P.O. 20 DE OCTUBRE DE 2017. DEC. 294
 
-**Transitorio Único.**
+Único. - El presente Decreto entrará en vigor al siguiente día de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto entrará en vigor al siguiente día de su publicación en el Periódico Oficial del Estado.
+P.O. 29 DE DICIEMBRE DE 2017. DEC. 319
 
-P.O. 29 DE DICIEMBRE DE 2017.
+Primero.- El presente Decreto entrará en vigor el 1 de enero del 2018.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚM. 319. SE REFORMA POR MODIFICACIÓN EL ARTÍCULO 21 BIS 12-C DE LA LEY DE HACIENDA PARA LOS MUNICIPIOS DEL ESTADO DE NUEVO LEÓN”.]*
+Segundo.- Los Ayuntamientos deberán elaborar y aprobar los reglamentos a que hace referencia el inciso I) del Artículo BIS 12-C de la Ley de Hacienda para los Municipios del Estado de Nuevo León, con las especificaciones técnicos ambientales correspondientes, 60 días posteriores a la entrada en vigor del presente Decreto.
 
-**Transitorio Primero.**
+Tercero.- De conformidad con lo establecido en el Artículo 19 de la Ley de Disciplina Financiera para las Entidades Federativas y Municipios los Ayuntamientos deberán contribuir al balance presupuestario sostenible para el ejercicio de 2018.
 
-El presente Decreto entrará en vigor el 1 de enero del 2018.
+*N. DE E. FECHA 09 DE ABRIL DE 2018, SE PUBLICÓ EN EL PERIÓDICO OFICIAL LA CONSTROVERSIA CONSTITUCIONAL 109/2017, DICTADA POR EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, MISMA QUE PUEDE SER CONSULTADA, ASÍ COMO SUS EFECTOS.*
 
-**Transitorio Segundo.**
+P.O. 21 DE MAYO DE 2021. DEC. 501. ART. 65
 
-Los Ayuntamientos deberán elaborar y aprobar los reglamentos a que hace referencia el inciso I) del Artículo (sic) BIS 12-C de la Ley de Hacienda para los Municipios del Estado de Nuevo León, con las especificaciones técnicos ambientales correspondientes, 60 días posteriores a la entrada en vigor del presente Decreto.
+ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio Tercero.**
+P.O. 25 DE ENERO DE 2023. DEC. 307. Art. 21 bis 12-C
 
-De conformidad con lo establecido en el Artículo 19 de la Ley de Disciplina Financiera para las Entidades Federativas y Municipios los Ayuntamientos deberán contribuir al balance presupuestario sostenible para el ejercicio de 2018.
+PRIMERO. El presente Decreto entrará en vigor el 01 de enero de 2023.
 
-P.O. 21 DE MAYO DE 2021.
+SEGUNDO.- Los Ayuntamientos de los Municipios en un plazo no mayor a los 90 días naturales contados a partir de la entrada en vigor del presente Decreto, deberán ajustar sus reglamentos y demás ordenamientos aplicables a las disposiciones del presente Decreto.
 
-*[N. DE E. TRANSITORIO DEL "DECRETO NÚM. 501. SE REFORMA EL ARTÍCULO 65 DE LA LEY DE HACIENDA PARA LOS MUNICIPIOS DEL ESTADO DE NUEVO LEÓN".]*
-
-**Transitorio ÚNICO.**
-
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
-
-P.O. 25 DE ENERO DE 2023.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚM. 307. SE REFORMA (SIC) LOS PÁRRAFOS PRIMERO, SEGUNDO Y LA FRACCIÓN I, Y SE ADICIONA UN PÁRRAFO TERCERO Y LA FRACCIÓN II DEL ARTÍCULO 21 BIS 12-C DE LA LEY DE HACIENDA PARA LOS MUNICIPIOS DEL ESTADO DE NUEVO LEÓN.”]*
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor el 01 de enero de 2023.
-
-**Transitorio SEGUNDO.**
-
-Los Ayuntamientos de los Municipios en un plazo no mayor a los 90 días naturales contados a partir de la entrada en vigor del presente Decreto, deberán ajustar sus reglamentos y demás ordenamientos aplicables a las disposiciones del presente Decreto.
-
-**Transitorio TERCERO.**
-
-Envíese al Ejecutivo para su publicación en el Periódico Oficial del Estado.
+TERCERO.- Envíese al Ejecutivo para su publicación en el Periódico Oficial del Estado.
 
 P.O. 03 DE DICIEMBRE DE 2026. DEC. 246. ART. 65.
 
-**Primero.**
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación.
-
-**Segundo.**
-
-Los Municipios tendrán un plazo de 60 días para adecuar sus reglamentos y demás disposiciones legales, para dar cumplimiento a este Decreto.
+SEGUNDO. Los Municipios tendrán un plazo de 60 días para adecuar sus reglamentos y demás disposiciones legales, para dar cumplimiento a este Decreto.

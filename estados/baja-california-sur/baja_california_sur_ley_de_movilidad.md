@@ -7,18 +7,19 @@ jurisdiction: Baja California Sur
 published: '2023-07-26'
 last_reform: '2023-07-26'
 articles: 73
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=167080&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://www.cbcs.gob.mx/LEYES-BCS/LMovilidadSegVialBCS-.doc
+publisher: H. Congreso del Estado de Baja California Sur
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
+transitory_source: 'Suprema Corte de Justicia de la Nación: el congreso publica menos transitorios'
 ---
 
 # Ley de Movilidad y Seguridad Vial del Estado de Baja California Sur
 
-### Título PRIMERO · DISPOSICIONES GENERALES
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-#### Capítulo I · OBJETO
+#### CAPÍTULO I · OBJETO
 
 ###### Artículo 1.
 
@@ -30,9 +31,9 @@ Son objetivos específicos de la presente Ley:
 
 I. Promover, respetar, proteger y garantizar el derecho de toda persona a la movilidad en condiciones de seguridad vial, accesibilidad, eficiencia, sostenibilidad, calidad, inclusión, igualdad, equidad, asequibilidad, modernidad e innovación tecnológica;
 
-II. Establecer las bases y directrices para planificar, regular, gestionar y ordenar la movilidad de las personas, bienes y de mercancías en el Estado y sus Municipios, bajo un enfoque sistémico, es decir, de sistemas seguro (sic) y a escala humana, donde se contemplen las necesidades, condiciones y límites de las personas, entendiendo la ocurrencia del error humano y comprendiendo los límites del cuerpo humano en la tolerancia a fuerzas físicas de impacto;
+II. Establecer las bases y directrices para planificar, regular, gestionar y ordenar la movilidad de las personas, bienes y de mercancías en el Estado y sus Municipios, bajo un enfoque sistémico, es decir, de sistemas seguro y a escala humana, donde se contemplen las necesidades, condiciones y límites de las personas, entendiendo la ocurrencia del error humano y comprendiendo los límites del cuerpo humano en la tolerancia a fuerzas físicas de impacto;
 
-III. Establecer los mecanismos para integrar las bases de datos de movilidad y seguridad vial que se (sic) integraran el Sistema de Información Territorial y Urbano, de conformidad con las disposiciones de la Ley General y la presente Ley;
+III. Establecer los mecanismos para integrar las bases de datos de movilidad y seguridad vial que se integraran el Sistema de Información Territorial y Urbano, de conformidad con las disposiciones de la Ley General y la presente Ley;
 
 IV. Definir mecanismos de coordinación de las autoridades del Estado, sus Municipios y la sociedad, en materia de movilidad y seguridad vial;
 
@@ -44,7 +45,7 @@ VII. Definir la jerarquía de la movilidad y los principios rectores a que deben
 
 VIII. Establecer las bases para priorizar los modos de transporte de personas, bienes y mercancías, con menor costo ambiental, social y económico, la movilidad no motorizada, vehículos no contaminantes y la intermodalidad; y la formulación y ejecución de acciones de movilidad para la mitigación y adaptación al cambio climático, para la protección y preservación en el territorio nacional y resiliencia;
 
-IX. Promover la ejecución, utilización y el incremento gradual de infraestructura segura para la movilidad, mobiliario y equipamiento auxiliar, peatonal, ciclista, de servicios urbanos, metropolitanos y regionales, y demás elementos relativos inherentes al desplazamiento de personas, bienes y mercancías y al fomento al (sic) uso de la movilidad no motorizada y el transporte público como medios de movilidad sustentable;
+IX. Promover la ejecución, utilización y el incremento gradual de infraestructura segura para la movilidad, mobiliario y equipamiento auxiliar, peatonal, ciclista, de servicios urbanos, metropolitanos y regionales, y demás elementos relativos inherentes al desplazamiento de personas, bienes y mercancías y al fomento al uso de la movilidad no motorizada y el transporte público como medios de movilidad sustentable;
 
 X. Establecer los mecanismos y acciones para la gestión de riesgos en la movilidad que permitan reducir las muertes y lesiones graves ocasionados por siniestros viales, y así salvaguardar la vida, integridad física y bienes de las personas;
 
@@ -52,7 +53,7 @@ XI. Determinar los mecanismos que permitan la participación ciudadana efectiva 
 
 XII. Promover la toma de decisiones con base en evidencia científica y territorial en materia de movilidad y seguridad vial.
 
-#### Capítulo II · GENERALIDADES
+#### CAPÍTULO II · GENERALIDADES
 
 ###### Artículo 3.
 
@@ -168,7 +169,7 @@ XLI. Persona Permisionaria: Persona física o moral autorizada por la Secretarí
 
 XLII. Persona usuaria: La persona que realiza desplazamientos haciendo uso del sistema de movilidad;
 
-XLIII. Personas con discapacidad: Personas a las que hace referencia la fracción XXVII del artículo 2° de (sic) Ley General para la Inclusión de las Personas con Discapacidad, así como por lo dispuesto por el Artículo 3 fracción XXVIII de la Ley Estatal para la Inclusión de las Personas con Discapacidad en Baja California Sur;
+XLIII. Personas con discapacidad: Personas a las que hace referencia la fracción XXVII del artículo 2° de Ley General para la Inclusión de las Personas con Discapacidad, así como por lo dispuesto por el Artículo 3 fracción XXVIII de la Ley Estatal para la Inclusión de las Personas con Discapacidad en Baja California Sur;
 
 XLIV. Personas con movilidad limitada: Toda persona cuya movilidad se ha reducido por motivos de edad, embarazo y alguna otra situación que, sin ser una discapacidad, requiere una atención adecuada y la adaptación a sus necesidades particulares en el servicio;
 
@@ -190,7 +191,7 @@ LII. Sensibilización de género: Diseño, instrumentación y ejecución de prog
 
 LIII. Señalización: Conjunto integrado de dispositivos, marcas y señales que indican la geometría de las vías, sus acotamientos, las velocidades máximas, la dirección de tránsito, así como sus bifurcaciones, cruces y pasos a nivel, garantizando su adecuada visibilidad de manera permanente;
 
-LIV. Servicio de transporte: Actividad mediante la cual la (sic) el Estado en coordinación con los municipios, otorgan permiso o autorización a personas físicas o jurídicas para que suministren el servicio de transporte para satisfacer las necesidades de movilidad de las personas, bienes y mercancías, de conformidad con la normatividad aplicable;
+LIV. Servicio de transporte: Actividad mediante la cual la el Estado en coordinación con los municipios, otorgan permiso o autorización a personas físicas o jurídicas para que suministren el servicio de transporte para satisfacer las necesidades de movilidad de las personas, bienes y mercancías, de conformidad con la normatividad aplicable;
 
 LV. Servicio de transporte público: Actividad a través de la cual el Estado en coordinación con los municipios, satisfacen las necesidades de transporte accesible e incluyente de pasajeros o carga en todas sus modalidades, dentro del área de su jurisdicción;
 
@@ -232,7 +233,7 @@ LXXIII. Vialidad: Conjunto integrado de vías de uso común que conforman la tra
 
 LXXIV. Violencias contra las mujeres: Cualquier acción u omisión, basada en su género, que les cause daño o sufrimiento psicológico, físico, patrimonial, económico, sexual o la muerte, en cualquier ámbito.
 
-#### Capítulo III · PRINCIPIOS DE MOVILIDAD Y SEGURIDAD VIAL
+#### CAPÍTULO III · PRINCIPIOS DE MOVILIDAD Y SEGURIDAD VIAL
 
 ###### Artículo 6.
 
@@ -306,7 +307,7 @@ VIII. Las acciones de concertación son necesarias entre los sectores público, 
 
 IX. El diseño vial y servicio de transporte debe ser modificado o adaptado, incorporando acciones afirmativas sin que se imponga una carga desproporcionada o indebida, a fin de que se garantice la seguridad integral y accesibilidad de los grupos en situación de vulnerabilidad, con base en las necesidades de cada territorio.
 
-#### Capítulo IV · JERARQUÍA DE MOVILIDAD
+#### CAPÍTULO IV · JERARQUÍA DE MOVILIDAD
 
 ###### Artículo 9.
 
@@ -328,7 +329,7 @@ Cuando la situación así lo requiera, los vehículos que presten servicios de e
 
 Se promoverán criterios y condiciones cuyo objetivo es evitar la muerte y lesiones graves por siniestros de tránsito, a través de la creación e implementación de programas y políticas públicas que resguarden la vida e integridad de las personas, en su libre tránsito y desplazamiento por el Estado; teniendo en consideración la jerarquía de movilidad y orden de planificación de la infraestructura establecidos en la presente Ley.
 
-#### Capítulo V · DERECHO A LA MOVILIDAD
+#### CAPÍTULO V · DERECHO A LA MOVILIDAD
 
 ###### Artículo 11.
 
@@ -420,7 +421,7 @@ Las autoridades estatales y municipales procurarán proporcionar, de manera prog
 
 ###### Artículo 19.
 
-A fin de garantizar la inclusión y la igualad en el Estado, la movilidad debe ser igualitario, equitativo e inclusivo (sic), por lo que las autoridades competentes deberán garantizar la equiparación de las oportunidades de la población para alcanzar un efectivo ejercicio de su derecho a la movilidad, independientemente del modo que utilice para trasladarse, poniendo especial énfasis en los grupos en situación de vulnerabilidad por condición física, social, económica, género, edad u otra.
+A fin de garantizar la inclusión y la igualad en el Estado, la movilidad debe ser igualitario, equitativo e inclusivo, por lo que las autoridades competentes deberán garantizar la equiparación de las oportunidades de la población para alcanzar un efectivo ejercicio de su derecho a la movilidad, independientemente del modo que utilice para trasladarse, poniendo especial énfasis en los grupos en situación de vulnerabilidad por condición física, social, económica, género, edad u otra.
 
 ###### Artículo 20.
 
@@ -450,9 +451,9 @@ En los procesos penales iniciados con motivo de un siniestro de tránsito en el 
 
 Para el cumplimiento de lo anterior las autoridades competentes deberán emitir los protocolos de actuación necesarios, que serán de observancia obligatoria para todas las personas servidoras públicas que se relacionen con la materia.
 
-### Título SEGUNDO · DE LAS COMPETENCIAS, COORDINACIÓN Y COLABORACIÓN
+### TÍTULO SEGUNDO · DE LAS COMPETENCIAS, COORDINACIÓN Y COLABORACIÓN
 
-#### Capítulo I · AUTORIDADES COMPETENTES
+#### CAPÍTULO I · AUTORIDADES COMPETENTES
 
 ###### Artículo 22.
 
@@ -474,7 +475,7 @@ VI. Los Ayuntamientos y sus autoridades, y
 
 VII. Las demás autoridades y organismos que tengan facultades relacionadas con la movilidad y seguridad vial en el Estado y sus Municipios.
 
-#### Capítulo II · COMPETENCIAS DE LAS AUTORIDADES ESTATALES
+#### CAPÍTULO II · COMPETENCIAS DE LAS AUTORIDADES ESTATALES
 
 ###### Artículo 23.
 
@@ -488,7 +489,7 @@ III. Coordinarse con las autoridades municipales en materia de transporte para q
 
 IV. Impulsar programas que permitan de manera progresiva la accesibilidad, seguridad, comodidad, calidad y funcionalidad en los medios de transporte público a las personas con discapacidad, garantizando en ese sentido que las empresas del transporte de pasajeros incluyan en sus unidades, especificaciones técnicas y antropométricas adecuadas para las personas con discapacidad.
 
-#### Capítulo III · COMPETENCIAS DE LAS AUTORIDADES MUNICIPALES
+#### CAPÍTULO III · COMPETENCIAS DE LAS AUTORIDADES MUNICIPALES
 
 ###### Artículo 24.
 
@@ -498,21 +499,21 @@ I. Coordinarse con las autoridades estatales en materia de transporte para que, 
 
 II. Establecer políticas públicas que involucren a los particulares en la creación de una cultura que facilite a las personas con discapacidad el acceso a todo tipo de negocios comerciales, transporte y zonas peatonales, evitando los obstáculos y todo tipo de barreras arquitectónicas de conformidad a la Norma Oficial Mexicana respectiva, así como promover el diseño de programas y campañas de educación vial, cortesía urbana y respeto hacia las personas con discapacidad en su tránsito por la vía pública y en lugares de acceso al público.
 
-#### Capítulo IV · DE LA COORDINACIÓN Y COLABORACIÓN
+#### CAPÍTULO IV · DE LA COORDINACIÓN Y COLABORACIÓN
 
 ###### Artículo 25.
 
 Las atribuciones en materia de movilidad y seguridad vial del Estado y de sus municipios, se ejercerán de forma coordinada y articulada por medio de sus dependencias y entidades competentes, así como a través de los mecanismos de coordinación y de colaboración previstos en la Ley General y en la presente Ley, respetando de manera irrestricta la institucionalidad de cada orden de gobierno.
 
-### Título TERCERO · POLÍTICA DE MOVILIDAD Y SEGURIDAD VIAL EN EL ESTADO DE BAJA CALIFORNIA SUR
+### TÍTULO TERCERO · POLÍTICA DE MOVILIDAD Y SEGURIDAD VIAL EN EL ESTADO DE BAJA CALIFORNIA SUR
 
-#### Capítulo I · DE LA POLÍTICA PÚBLICA DE MOVILIDAD Y SEGURIDAD VIAL
+#### CAPÍTULO I · DE LA POLÍTICA PÚBLICA DE MOVILIDAD Y SEGURIDAD VIAL
 
 ###### Artículo 26.
 
-Las estrategias, programas y proyectos que se implementen en el Estado y los Municipios en materia de Movilidad y Seguridad Vial, se emitirán con estricto apego a las disposiciones previstas en la Estrategia Nacional que emita el Sistema Nacional, mismas que deberán estar incluidas en los Planes Estatal y Municipales de Desarrollo. Asimismo, en lo conducente las estrategias, programas y proyectos deberán ajustarse a las disposiciones que en esta materia dispone la Ley General de Asentamientos Humanos, Ordenamientos (sic) Territorial y Desarrollo Urbano.
+Las estrategias, programas y proyectos que se implementen en el Estado y los Municipios en materia de Movilidad y Seguridad Vial, se emitirán con estricto apego a las disposiciones previstas en la Estrategia Nacional que emita el Sistema Nacional, mismas que deberán estar incluidas en los Planes Estatal y Municipales de Desarrollo. Asimismo, en lo conducente las estrategias, programas y proyectos deberán ajustarse a las disposiciones que en esta materia dispone la Ley General de Asentamientos Humanos, Ordenamientos Territorial y Desarrollo Urbano.
 
-#### Capítulo II · DEL SISTEMA DE INFORMACIÓN TERRITORIAL Y URBANO
+#### CAPÍTULO II · DEL SISTEMA DE INFORMACIÓN TERRITORIAL Y URBANO
 
 ###### Artículo 27.
 
@@ -560,9 +561,9 @@ Para el caso de vehículos no motorizados, específicamente bicicletas, monopati
 
 Para efecto de llevar a cabo la transmisión de la información a que refiere el último párrafo del artículo 27 de la Ley General, las autoridades competentes en materia de la presente Ley deberán suscribir los convenios de coordinación necesarios; asimismo, para llevar a cabo el reporte de los indicadores y bases de datos al Sistema de Información Territorial y Urbano, las autoridades citadas deberán igualmente celebrar los convenios de coordinación respectivos señalados en el artículo 30 de la Ley General.
 
-#### Capítulo III · INSTRUMENTOS DE LA POLÍTICA PÚBLICA DE MOVILIDAD Y SEGURIDAD VIAL
+#### CAPÍTULO III · INSTRUMENTOS DE LA POLÍTICA PÚBLICA DE MOVILIDAD Y SEGURIDAD VIAL
 
-##### Sección PRIMERA · POLÍTICA DE MOVILIDAD Y SEGURIDAD VIAL
+##### SECCIÓN PRIMERA · POLÍTICA DE MOVILIDAD Y SEGURIDAD VIAL
 
 ###### Artículo 30.
 
@@ -582,11 +583,13 @@ En la planeación y diseño de la movilidad y la seguridad vial, así como en lo
 
 I. Implementar acciones y mecanismos dentro de los sistemas de movilidad y seguridad vial, así como de las autoridades responsables del territorio, para fortalecer la información disponible y los diagnósticos, que promuevan la implementación de acciones afirmativas y con perspectiva de género que mejoren y hagan más segura, incluyente y eficiente la experiencia de la movilidad de las mujeres y de la movilidad de cuidado.
 
+rgeargrg
+
 II. Incluir en las estrategias e instrumentos de movilidad y seguridad vial, en los tres órdenes de gobierno, acciones afirmativas y con perspectiva de género para prevenir y erradicar las violencias de género. Dichas acciones serán implementadas bajo el principio de transversalidad con las autoridades competentes en los ámbitos de seguridad ciudadana, derechos humanos, entre otras. Esto también incluirá la capacitación en la materia y sensibilización de género de las personas responsables de diseñar, operar y evaluar los sistemas de movilidad.
 
 III. Considerar en la planeación de la movilidad y la seguridad vial los criterios y contenido de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia y la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Baja California Sur; así como incorporar recomendaciones y políticas para asegurar la integridad, dignidad y libertad de las mujeres al hacer uso de la vía, emitidas por el Instituto Nacional de las Mujeres, el Instituto Sudcaliforniano de las Mujeres, la Comisión Nacional de los Derechos Humanos, la Comisión Estatal de los Derechos Humanos de Baja California Sur, la Secretaría de Seguridad Pública del Estado, así como de la sociedad civil, organismos internacionales, nacionales y estatales.
 
-##### Sección SEGUNDA · DE LOS INSTRUMENTOS DE POLÍTICA PÚBLICA DE MOVILIDAD Y SEGURIDAD VIAL PARA LA INFRAESTRUCTURA
+##### SECCIÓN SEGUNDA · DE LOS INSTRUMENTOS DE POLÍTICA PÚBLICA DE MOVILIDAD Y SEGURIDAD VIAL PARA LA INFRAESTRUCTURA
 
 ###### Artículo 33.
 
@@ -668,7 +671,7 @@ La planeación, diseño e implementación de los planes de la infraestructura po
 
 a) Rurales;
 
-b) Semirurales (sic);
+b) Semirurales;
 
 c) Urbanas, y
 
@@ -690,7 +693,7 @@ La Secretaría junto con la Secretaría de Seguridad Pública y los Ayuntamiento
 
 Toda obra en la vía pública destinada a la construcción o conservación de esta, o a la instalación o reparación de servicios, debe contemplar, previamente a su inicio, la colocación de dispositivos de desvíos, reducción de velocidades y protección de obra, conforme a las normas técnicas aplicables a la planeación.
 
-El Estado y los Ayuntamientos deberán estandarizar las especificaciones técnicas de seguridad en las zonas de obras viales, conforme a las normas técnicas aplicables a la planeación en concordancia con lo establecido en la Ley General y en (sic) presente Ley.
+El Estado y los Ayuntamientos deberán estandarizar las especificaciones técnicas de seguridad en las zonas de obras viales, conforme a las normas técnicas aplicables a la planeación en concordancia con lo establecido en la Ley General y en presente Ley.
 
 El diseño vial de las vías públicas deberá atender a la reducción máxima de muerte o lesiones graves a las personas usuarias involucradas en siniestros de tránsito. Asimismo, deberá incorporar criterios que preserven la vida, seguridad, salud integridad y dignidad de las personas usuarias de la vía, particularmente de los grupos en situación de vulnerabilidad.
 
@@ -762,7 +765,9 @@ Las autoridades competentes en materia de la presente Ley, establecerán unidade
 
 A efecto de mejorar la calidad ambiental y disminuir los riesgos de siniestros de tránsito, las autoridades competentes en materia de la presente Ley, podrán promover mecanismos y programas para la renovación del parque vehicular de prestadores del servicio de transporte público de pasajeros y de carga de jurisdicción estatal; asimismo, podrán establecer los acuerdos necesarios para la conservación, mantenimiento, renovación y cumplimiento de las especificaciones técnicas del parque vehicular destinado a la prestación de los sistemas de transporte, además de implementar las medidas necesarias para fomentar la renovación.
 
-##### Sección TERCERA · DE LOS INSTRUMENTOS DE POLÍTICA PÚBLICA DE MOVILIDAD Y SEGURIDAD VIAL DEL TRÁNSITO
+##### SECCIÓN TERCERA · DE LOS INSTRUMENTOS DE POLÍTICA PÚBLICA DE MOVILIDAD
+
+Y SEGURIDAD VIAL DEL TRÁNSITO
 
 ###### Artículo 51.
 
@@ -776,7 +781,7 @@ Para efectos del párrafo anterior, las autoridades citadas deberán reconocer l
 
 Las autoridades competentes en materia de la presente Ley, deberán incluir en sus reglamentos de tránsito disposiciones respecto de las medidas mínimas de tránsito, así como su aplicación y supervisión de éstas, atendiendo y salvaguardando la seguridad, protegiendo la vida y la integridad física de las personas en sus desplazamientos bajo el principio de que toda muerte o lesión por siniestros de tránsito es prevenible; asimismo, deberán establecer en su normativa aplicable, las sanciones correspondientes a quienes infrinjan las medidas mínimas establecidas en el presente artículo.
 
-Por lo anterior los reglamentos de tránsitos (sic) y demás normatividades aplicables tendrán que regirse bajo las siguientes características mínimas:
+Por lo anterior los reglamentos de tránsitos y demás normatividades aplicables tendrán que regirse bajo las siguientes características mínimas:
 
 I. Que las personas conductoras cuenten con licencia o permiso de conducir vigente, la cual deberá ser la adecuada para el tipo de vehículo que se pretenda operar;
 
@@ -860,7 +865,7 @@ La información y registros generados en relación con la atención médica preh
 
 Para efectos de los estándares de vehículos nuevos que refiere la Ley General, las autoridades competentes en materia de la presente Ley, en el ámbito de sus competencias, deberán verificar la seguridad de los vehículos nuevos y en circulación, de acuerdo con las disposiciones normativas vigentes y aplicables.
 
-##### Sección CUARTA · DE LOS INSTRUMENTOS EN MATERIA DE MOVILIDAD Y SEGURIDAD VIAL EN LA GESTIÓN DE LA DEMANDA
+##### SECCIÓN CUARTA · DE LOS INSTRUMENTOS EN MATERIA DE MOVILIDAD Y SEGURIDAD VIAL EN LA GESTIÓN DE LA DEMANDA
 
 ###### Artículo 58.
 
@@ -882,7 +887,7 @@ Las autoridades competentes en materia de la presente Ley, de conformidad con lo
 
 Las autoridades competentes en materia de la presente Ley, preverán la elaboración de estudios de evaluación del impacto en la movilidad y la seguridad vial, lo cual tendrá por objeto analizar y evaluar las posibles influencias o alteraciones generadas por la realización de obras y actividades privadas y públicas, sobre los desplazamientos de las personas y bienes, a fin de evitar o reducir los efectos negativos sobre la calidad de vida, la accesibilidad, la competitividad, y los demás aspectos previstos en la Ley General y en la presente Ley.
 
-##### Sección QUINTA · INSTRUMENTOS FINANCIEROS
+##### SECCIÓN QUINTA · INSTRUMENTOS FINANCIEROS
 
 ###### Artículo 62.
 
@@ -896,7 +901,7 @@ I. Implementar mejoras a la infraestructura para la movilidad no motorizada y pe
 
 II. La mejora de la infraestructura para la movilidad, servicios auxiliares y el transporte que promuevan el diseño universal y la seguridad vial;
 
-III. Desarrollar políticas para reducir siniestros de tránsito, así como proyectos estratégicos de infraestructura para la movilidad y seguridad vial, priorizando aquellos enfocados en proteger la vida e integridad de las personas usuarias de las vías, donde se considere (sic) los factores de riesgo;
+III. Desarrollar políticas para reducir siniestros de tránsito, así como proyectos estratégicos de infraestructura para la movilidad y seguridad vial, priorizando aquellos enfocados en proteger la vida e integridad de las personas usuarias de las vías, donde se considere los factores de riesgo;
 
 IV. Impulsar la planeación de la movilidad y la seguridad vial orientada al fortalecimiento y a mejorar las condiciones del transporte público, su integración con el territorio, así como la distribución eficiente de bienes y mercancías;
 
@@ -910,7 +915,7 @@ VII. Otros que permitan el cumplimiento de la Ley General y de la presente Ley, 
 
 Las dependencias y entidades de la Administración Pública Estatal y Municipal, incorporarán en la ejecución de sus programas de inversión y obras de infraestructura para la movilidad, los principios y las políticas establecidas en la Ley General y en la presente Ley.
 
-##### Sección SEXTA · DE LA SENSIBILIZACIÓN, EDUCACIÓN Y FORMACIÓN EN MATERIA DE MOVILIDAD Y SEGURIDAD VIAL
+##### SECCIÓN SEXTA · DE LA SENSIBILIZACIÓN, EDUCACIÓN Y FORMACIÓN EN MATERIA DE MOVILIDAD Y SEGURIDAD VIAL
 
 ###### Artículo 65.
 
@@ -962,9 +967,9 @@ La formación en materia de movilidad y seguridad vial implica que el personal t
 
 Las autoridades competentes en materia de la presente Ley, en el ámbito de sus respectivas atribuciones, promoverán acciones y mecanismos en coordinación con las dependencias y entidades competentes, las concesionarias, las permisionarias, los sectores privado y social, para que el personal técnico y/o profesional en materia de movilidad y seguridad vial acredite su capacidad técnica y operativa.
 
-### Título CUARTO · DE LA PARTICIPACIÓN
+### TITULO CUARTO · DE LA PARTICIPACIÓN
 
-#### Capítulo ÚNICO · DEL OBSERVATORIO ESTATAL DE MOVILIDAD Y SEGURIDAD VIAL
+#### CAPITULO ÚNICO · DEL OBSERVATORIO ESTATAL DE MOVILIDAD Y SEGURIDAD VIAL
 
 ###### Artículo 69.
 

@@ -7,18 +7,18 @@ jurisdiction: Querétaro
 published: '2013-10-17'
 last_reform: '2024-09-20'
 articles: 188
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=96299&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-027.pdf
+publisher: Legislatura del Estado de Querétaro
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley de Hacienda de los Municipios del Estado de Querétaro
 
 ### Título Primero · Disposiciones generales
 
-#### Capítulo Único · Capítulo Único
+#### Capítulo Único
 
 ###### Artículo 1.
 
@@ -36,7 +36,7 @@ La iniciativa de Ley de Ingresos del Municipio se formulará de conformidad a lo
 
 Para los casos no contemplados expresamente en las disposiciones de esta Ley, se aplicará supletoriamente lo dispuesto en el Código Fiscal del Estado de Querétaro, cuando no sea contraria a dicho ordenamiento.
 
-Para efectos de esta Ley, cada vez que se mencione "Código Fiscal", se entenderá que la referencia es al Código Fiscal del Estado de Querétaro.
+Para efectos de esta Ley, cada vez que se mencione “Código Fiscal”, se entenderá que la referencia es al Código Fiscal del Estado de Querétaro.
 
 ###### Artículo 5.
 
@@ -92,7 +92,7 @@ Ningún Ayuntamiento podrá intervenir o interferir en forma alguna, en las func
 
 ### Título Segundo · De la Hacienda de los Municipios
 
-#### Capítulo Único · Capítulo Único
+#### Capítulo Único
 
 ###### Artículo 14.
 
@@ -152,7 +152,7 @@ e) Unidades sujetas a régimen de condominio;
 
 V. Predio baldío: el predio urbano que carezca de construcciones o tenga únicamente bardas perimetrales, así como los predios que contengan construcciones cuyo valor catastral represente menos del diez por ciento del valor catastral del terreno, sin incluir bardas perimetrales;
 
-VI. Predio de fraccionamiento en proceso de ejecución: el predio o fracción de él, constituido como fraccionamiento en los términos del Código Urbano del Estado de Querétaro, cuya autorización provisional de venta de lotes o la definitiva de fraccionamiento ha sido publicada en el Periódico Oficial del Gobierno del Estado "La Sombra de Arteaga" y que el propietario o copropietarios cuenten con el reconocimiento de causahabiencia. Esta clasificación se conserva hasta que se haga entrega de las obras de urbanización al Municipio correspondiente, en los términos del ordenamiento antes mencionado o se tenga más del sesenta por ciento de la superficie vendible enajenada;
+VI. Predio de fraccionamiento en proceso de ejecución: el predio o fracción de él, constituido como fraccionamiento en los términos del Código Urbano del Estado de Querétaro, cuya autorización provisional de venta de lotes o la definitiva de fraccionamiento ha sido publicada en el Periódico Oficial del Gobierno del Estado “La Sombra de Arteaga” y que el propietario o copropietarios cuenten con el reconocimiento de causahabiencia. Esta clasificación se conserva hasta que se haga entrega de las obras de urbanización al Municipio correspondiente, en los términos del ordenamiento antes mencionado o se tenga más del sesenta por ciento de la superficie vendible enajenada;
 
 VII. Predio de reserva urbana: el predio urbano que no cuente con frente a vialidades y sistemas de infraestructura urbana, que se encuentre fuera del límite de la mancha urbana y que, de conformidad a las disposiciones en materia de desarrollo urbano, le corresponda un uso de suelo urbano o que la autoridad municipal competente le haya autorizado el uso de suelo urbano.
 
@@ -184,8 +184,6 @@ a) Manifestar por escrito y bajo protesta de decir verdad, que no reciben otro i
 
 b) Manifestar por escrito y bajo protesta de decir verdad, que el inmueble objeto del Impuesto es su única propiedad en el Estado o que lo tiene en usufructo y que no posee otras propiedades en el resto de la República Mexicana.
 
-*[N. DE E. DE CONFORMIDAD CON EL ARTÍCULO NOVENO DE LA LEY PUBLICADA EN EL P.O. DE 22 DE DICIEMBRE DE 2019, QUE DEROGA AL ARTÍCULO SEXTO DE LA LEY QUE CREA EL INSTITUTO DE LA FUNCIÓN REGISTRAL DEL ESTADO DE QUERÉTARO Y REFORMA, ADICIONA Y DEROGA DIVERSOS ORDENAMIENTOS, PUBLICADA EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUERÉTARO “LA SOMBRA DE ARTEAGA” DEL 03 DE OCTUBRE DE 2018 Y REFORMADA MEDIANTE DECRETOS PUBLICADOS EN EL MISMO ÓRGANO DE DIFUSIÓN OFICIAL EN FECHAS 19 DE DICIEMBRE DE 2018 Y 30 DE JUNIO DE 2019, EN CONSECUENCIA SE RESTITUYE EL TEXTO DEL PRESENTE PÁRRAFO POR EL TEXTO DE LA REFORMA INMEDIATA ANTERIOR AL 3 DE OCTUBRE DE 2018.]*
-
 Tratándose de la primera vez, quien pretenda obtener el beneficio de pagar un día de Salario Mínimo por concepto de Impuesto Predial, solicitará ante la autoridad municipal correspondiente, la tramitación de la constancia que acredite lo anterior, en el Registro Público de la Propiedad y del Comercio, quien la expedirá sin costo alguno.
 
 c) Habitar dicho inmueble y, por lo tanto, no destinarlo al arrendamiento.
@@ -204,7 +202,7 @@ a) Una vez el Salario Mínimo Diario General Vigente del Estado, quienes cumplan
 
 b) Una vez el Salario Mínimo Diario General Vigente del Estado, quienes cumplan con los requisitos a que se refieren los incisos a) al d) del artículo 24 de la presente Ley y perciban hasta tres Veces Salarios Mínimos Vigentes de la Zona económica correspondiente, por día.
 
-c) El cincuenta por ciento del total de este Impuesto, quienes cumplan con los requisitos a que se refieren los artículo (sic) a) al d) del artículo 24 de la presente Ley y perciban más de tres Veces Salarios Mínimos Vigentes de la Zona económica correspondiente por día.
+c) El cincuenta por ciento del total de este Impuesto, quienes cumplan con los requisitos a que se refieren los artículo a) al d) del artículo 24 de la presente Ley y perciban más de tres Veces Salarios Mínimos Vigentes de la Zona económica correspondiente por día.
 
 ###### Artículo 26.
 
@@ -300,15 +298,11 @@ Para los efectos de la presente Ley, se entenderá por valor catastral aquél qu
 
 ###### Artículo 35.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE MARZO DE 2024*
-
-En el caso de predios objeto de esta Ley, el valor comercial será presentado por el sujeto del Impuesto, dentro de los meses de enero y febrero, mediante avalúo efectuado por tasador autorizado por la Ley o por la autoridad competente.
+En el caso de predios objeto de esta Ley, el valor comercial será presentado por el sujeto del Impuesto, dentro de los meses de enero y febrero, mediante avalúo efectuado por tasador autorizado por la Ley o por la autoridad competente. (Ref. P. O. No. 21, 22-III-24)
 
 En caso de traslado de dominio, el valor considerado será el que subsista para tal efecto.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 22 DE MARZO DE 2024*
-
-En caso de que el contribuyente opte porque el avalúo sea practicado por tasador, se observará lo siguiente:
+En caso de que el contribuyente opte porque el avalúo sea practicado por tasador, se observará lo siguiente: (Ref. P. O. No. 21, 22-III-24)
 
 a) En el mes de enero de cada año, dará aviso a la autoridad competente sobre la opción, manifestando al valuador designado, en la inteligencia de que la práctica del avalúo será a su costa.
 
@@ -354,7 +348,9 @@ Sólo se podrá reducir el pago del Impuesto, cuando se trate de predios urbanos
 
 A la base del Impuesto objeto de esta Ley se aplicará la tarifa anual que corresponda, de acuerdo a las siguientes clasificaciones y criterios:
 
-Tipo Tarifa A Tarifa B
+Tarifa A Tarifa B
+
+Tipo
 
 (al millar) (al millar)
 
@@ -364,11 +360,17 @@ Predio urbano baldío 1.5 8
 
 Predio rústico 0.9 1.2
 
-Predio de fraccionamiento en proceso de ejecución 1.0 1.6
+Predio de fraccionamiento en proceso
+
+1.0 1.6
+
+de ejecución
 
 Predio de reserva urbana 0.9 1.4
 
-Predio de Producción Agrícola, Tarifa Única con dominio pleno que 0.2 provenga de ejido
+Predio de Producción Agrícola, con Tarifa Única
+
+dominio pleno que provenga de ejido 0.2
 
 Los municipios acordarán cuál de las dos tarifas se aplicará para cada año, incorporándolo en su respectiva Iniciativa de Ley de Ingresos, debiendo estar dentro de los parámetros establecidos en la tabla anterior y ser aprobadas por el Ayuntamiento correspondiente, expresando los criterios técnicos que utilizaron para la determinación de las mismas, debiendo anexar copia certificada del acta de Cabildo a la Iniciativa de Ley de Ingresos respectiva, para ser dictaminada por la Legislatura. De no anexar los criterios técnicos, la Legislatura del Estado aprobará en la Ley de Ingresos correspondiente la tarifa B establecida en el presente artículo.
 
@@ -458,9 +460,9 @@ Las autoridades municipales tienen las siguientes facultades:
 
 I. Solicitar de los sujetos del Impuesto, responsables solidarios y terceros, los datos, informes o documentos para verificar el cumplimiento dado a las disposiciones de esta Ley;
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 22 DE MARZO DE 2024*
+II. Solicitar a los tasadores con registro en el Estado, la práctica de avalúos comerciales de predios, referidos al primero de enero de cada año o a la fecha en que sucedan los supuestos del artículo 42 de esta Ley, en los siguientes casos: (Ref. P. O. No. 21, 22-
 
-II. Solicitar a los tasadores con registro en el Estado, la práctica de avalúos comerciales de predios, referidos al primero de enero de cada año o a la fecha en que sucedan los supuestos del artículo 42 de esta Ley, en los siguientes casos:
+III-24)
 
 a) Cuando el contribuyente lo solicite.
 
@@ -470,19 +472,13 @@ c) De inmuebles no inscritos en el Padrón Catastral, debiendo solicitar la insc
 
 d) Cuando el valor comercial declarado por el contribuyente sea menor, en más de un diez por ciento, del valor catastral;
 
-*REFORMADA, P.O. 22 DE MARZO DE 2024*
+III. Fijar el valor comercial del predio mediante avalúo practicado por tasador con registro en el Estado, en uso de su facultad de verificación; (Ref. P. O. No. 21, 22-III-24)
 
-III. Fijar el valor comercial del predio mediante avalúo practicado por tasador con registro en el Estado, en uso de la facultad de verificación;
-
-*REFORMADA, P.O. 22 DE MARZO DE 2024*
-
-IV. Fijar estimativamente el valor comercial del predio, en los casos que el propietario o poseedor impida el acceso del tasador al inmueble objeto de este Impuesto, en los supuestos de las fracciones II y III de este artículo;
+IV. Fijar estimativamente el valor comercial del predio, en los casos que el propietario o poseedor impida el acceso del tasador al inmueble objeto de este Impuesto, en los supuestos de las fracciones II y III de este artículo; (Ref. P. O. No. 21, 22-III-24)
 
 V. Requerir el pago de cantidades omitidas por concepto de este Impuesto;
 
-*REFORMADA, P.O. 22 DE MARZO DE 2024*
-
-VI. Designar a los tasadores con registro en el Estado que deben practicar los avalúos de predios, conforme a lo dispuesto por las fracciones II y III de este artículo;
+VI. Designar a los tasadores con registro en el Estado que deben practicar los avalúos de predios, conforme a lo dispuesto por las fracciones II y III de este artículo; (Ref. P. O. No. 21, 22-III-24)
 
 VII. Imponer las sanciones administrativas por infracciones a esta Ley y formular, ante las autoridades competentes, las denuncias o querellas por la presunta comisión de delitos fiscales; y
 
@@ -508,9 +504,7 @@ III. Registro alfabético, que identificará a cada predio por nombre del sujeto
 
 ###### Artículo 55.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE MARZO DE 2024*
-
-Cuando el contribuyente no esté conforme con el avalúo comercial determinado por la autoridad o por quien ésta haya designado para practicarlo, deberá manifestar su inconformidad por escrito ante la misma, exhibiendo avalúo comercial realizado por perito tasador registrado en el Estado. Dicho escrito se interpondrá dentro de los veinte días hábiles del ejercicio fiscal en el que se presente la inconformidad; la autoridad confirmará el avalúo impugnado o aceptará el ofrecido por el contribuyente.
+Cuando el contribuyente no esté conforme con el avalúo comercial determinado por la autoridad o por quien ésta haya designado para practicarlo, deberá manifestar su inconformidad por escrito ante la misma, exhibiendo avalúo comercial realizado por perito tasador registrado en el Estado. Dicho escrito se interpondrá dentro de los veinte días hábiles del ejercicio fiscal en el que se presente la inconformidad; la autoridad confirmará el avalúo impugnado o aceptará el ofrecido por el contribuyente. (Ref. P. O. No. 21, 22-III-24)
 
 En tanto se resuelva esta inconformidad, el contribuyente depositará previamente a la presentación de la misma, el Impuesto por el año respectivo en los términos de esta Ley, tomando como base el valor comercial determinado por la autoridad y siempre que la cantidad que resulte no sea inferior a la mínima que establece el artículo 23 de esta Ley. La resolución podrá ser sometida a la jurisdicción del Tribunal de lo Contencioso Administrativo del Estado de Querétaro y se tramitará en los términos de la Ley de la materia.
 
@@ -566,7 +560,7 @@ Para los efectos de este artículo, se entiende por Salario Mínimo Diario, el v
 
 ###### Artículo 59.
 
-Están obligados al pago del Impuesto Sobre Traslado de Dominio de Inmuebles, las personas físicas o morales que adquieran inmuebles que consistan en el suelo o en el suelo (sic) y las construcciones adheridas a él, ubicados en el territorio del Estado de Querétaro, así como los derechos relacionados con los mismos. El Impuesto se calculará aplicando la tasa del dos por ciento al valor del inmueble.
+Están obligados al pago del Impuesto Sobre Traslado de Dominio de Inmuebles, las personas físicas o morales que adquieran inmuebles que consistan en el suelo o en el suelo y las construcciones adheridas a él, ubicados en el territorio del Estado de Querétaro, así como los derechos relacionados con los mismos. El Impuesto se calculará aplicando la tasa del dos por ciento al valor del inmueble.
 
 Tratándose de la adquisición de un terreno, el cual tenga construcción al momento del acto o del otorgamiento del contrato respectivo, el adquirente deberá acreditar con la documentación oficial que las construcciones o mejoras fueron hechas por él, de lo contrario, éstas quedarán también gravadas por este Impuesto en los términos de la presente Ley, ya que se considerará que no solamente se transmitió el terreno sin construir, sino también la construcción misma.
 
@@ -676,25 +670,19 @@ Las autorizaciones quedarán sujetas al cumplimiento de los requisitos estableci
 
 ###### Artículo 65.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE MARZO DE 2024*
-
-Será base gravable de este Impuesto, el valor mayor que resulte entre el valor de operación y el valor comercial del inmueble a la fecha de operación, este último determinado por tasador autorizado por el Poder Ejecutivo del Estado, el cual tendrá vigencia de un año o tratándose de la primera enajenación de parcelas sobre las que se hubiere adoptado el domicilio, por el avalúo practicado en los términos de la Ley Agraria.
+Será base gravable de este Impuesto, el valor mayor que resulte entre el valor de operación y el valor comercial del inmueble a la fecha de operación, este último determinado por tasador autorizado por el Poder Ejecutivo del Estado, el cual tendrá vigencia de un año o tratándose de la primera enajenación de parcelas sobre las que se hubiere adoptado el domicilio, por el avalúo practicado en términos de la Ley Agraria. (Ref. P. O. No. 21, 22-III-24)
 
 Cuando no se pacte precio o monto de la operación, el Impuesto se calculará tomando en cuenta el valor comercial, conforme al párrafo anterior.
 
 En la adquisición de bienes por remate, el avalúo fiscal deberá referirse a la fecha en que quede firme la aprobación del mismo.
 
-*REFORMADO, P.O. 22 DE MARZO DE 2024*
-
-Para la adquisición de vivienda cuyo valor no exceda de trescientas setenta y cinco veces el salario mínimo mensual en el Estado, realizada con financiamiento otorgado o relacionado con algún programa de vivienda auspiciado por organismos descentralizados de la Federación o del Estado, el valor comercial podrá ser determinado por el avalúo practicado en términos de la legislación que regula las actividades y servicios financieros para el otorgamiento de crédito garantizado y, como base del Impuesto, el formulado por el tasador autorizado por el Poder Ejecutivo del Estado, quien será responsable del mismo, conforme a lo señalado en este Capítulo.
+Para la adquisición de vivienda cuyo valor no exceda de trescientas setenta y cinco veces el salario mínimo mensual en el Estado, realizada con financiamiento otorgado o relacionado con algún programa de vivienda auspiciado por organismos descentralizados de la Federación o del Estado, el valor comercial podrá ser determinado por el avalúo practicado en términos de la legislación que regula las actividades y servicios financieros para el otorgamiento de crédito garantizado y, como base del Impuesto, el formulado por el tasador autorizado por el Poder Ejecutivo del Estado, quien será responsable del mismo, conforme a lo señalado en este Capítulo. (Ref. P. O. No. 21, 22-III-24)
 
 ###### Artículo 66.
 
-*REFORMADO, P.O. 22 DE MARZO DE 2024*
+Las autoridades fiscales estarán facultadas para practicar, ordenar, o tomar en cuenta el avalúo referido a la fecha de adquisición y cuando el valor que resulte de dicho avalúo exceda de la base gravable en términos del artículo anterior, esta no se tomará en cuenta y el Impuesto se calculará sobre el valor del nuevo avalúo, determinándose las diferencias y los accesorios del Impuesto que resulten, los cuales serán siempre a cargo del sujeto causante y obligado al pago del Impuesto Sobre Traslado de Dominio. (Ref. P. O. No. 21, 22-III-24)
 
-Las autoridades fiscales estarán facultadas para practicar, ordenar, o tomar en cuenta el avalúo referido a la fecha de adquisición y cuando el valor que resulte de dicho avalúo exceda de la base gravable en los términos del artículo anterior, esta no se tomará en cuenta y el Impuesto se calculará sobre el valor del nuevo avalúo, determinándose las diferencias y los accesorios del Impuesto que resulten, los cuales serán siempre a cargo del sujeto causante y obligado al pago del Impuesto Sobre Traslado de Dominio.
-
-Cuando del avalúo practicado, ordenado o tomado en consideración por la dependencia encargada de las finanzas públicas municipales, resulte a la liquidación por diferencias de Impuesto Sobre Traslado de Dominio, los Notarios no serán responsables solidarios por las mismas.
+Cuando del avalúo practicado, ordenado o tomado en consideración por la dependencia encargada de las finanzas públicas municipales, resulte a la liquidación por diferencias de Impuesto Sobre Traslado de Dominio, los Notarios no serán responsables solidarios por las mismas. (Ref. P. O. No. 21, 22-III-24)
 
 ###### Artículo 67.
 
@@ -714,17 +702,15 @@ a) Se determinará el valor del bien a la fecha en que se practique el avalúo, 
 
 b) La cantidad obtenida conforme a la fracción anterior, se dividirá entre el factor que se obtenga de dividir el índice nacional de precios al consumidor del mes inmediato anterior a aquel en que se practique el avalúo, entre el índice del mes al cual es referido el mismo; si el avalúo es referido a una fecha en que no se disponga del dato del índice nacional de precios al consumidor, dicha cantidad se dividirá entre el factor que corresponda, según el número de años transcurridos entre la fecha a la cual es referido el avalúo y la fecha en que se practique, de acuerdo a la tabla que dé a conocer para tales efectos la Secretaría de Hacienda y Crédito Público.
 
-*REFORMADO, P.O. 22 DE MARZO DE 2024*
-
-c) El resultado que se obtenga conforme al inciso anterior, será el valor del bien a la fecha a la que el avalúo sea referido. El tasador podrá efectuar ajustes a este valor, cuando existan razones que así lo justifiquen, las cuales deberán señalarse expresamente en el avalúo.
+c) El resultado que se obtenga conforme al inciso anterior, será el valor del bien a la fecha a la que el avalúo sea referido. El tasador podrá efectuar ajustes a este valor, cuando existan razones que así lo justifiquen, las cuales deberán señalarse expresamente en el avalúo. (Ref. P. O. No. 21, 22-III-24)
 
 ###### Artículo 70.
 
-*REFORMADO, P.O. 22 DE MARZO DE 2024*
+Para lo señalado en este Capítulo, los tasadores deberán estar autorizados por el Poder Ejecutivo del Estado, en los términos de la ley de la materia y, en su caso, otorgarán las garantías que para tal efecto éste les requiera. (Ref. P. O. No. 21, 22-III-24)
 
-Para lo señalado en este Capítulo, los tasadores deberán estar autorizados por el Poder Ejecutivo del Estado, en los términos de la ley de la materia y, en su caso, otorgarán las garantías que para tal efecto éste les requiera.
+Los tasadores autorizados, serán los únicos responsables de la forma y contenido de los avalúos, sin perjuicio de la aplicación de las sanciones por las demás infracciones en que incurran. (Ref. P.
 
-Los tasadores autorizados, serán los únicos responsables de la forma y contenido de los avalúos, sin perjuicio de la aplicación de las sanciones por las demás infracciones en que incurran.
+O. No. 21, 22-III-24)
 
 ###### Artículo 71.
 
@@ -772,8 +758,6 @@ IV. La naturaleza o concepto del acto jurídico que se trate;
 
 V. Identificación del inmueble, señalando su ubicación, nomenclatura si la tiene, superficie, linderos y nombre de los colindantes;
 
-*[N. DE E. DE CONFORMIDAD CON EL ARTÍCULO NOVENO DE LA LEY PUBLICADA EN EL P.O. DE 22 DE DICIEMBRE DE 2019, QUE DEROGA AL ARTÍCULO SEXTO DE LA LEY QUE CREA EL INSTITUTO DE LA FUNCIÓN REGISTRAL DEL ESTADO DE QUERÉTARO Y REFORMA, ADICIONA Y DEROGA DIVERSOS ORDENAMIENTOS, PUBLICADA EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUERÉTARO “LA SOMBRA DE ARTEAGA” DEL 03 DE OCTUBRE DE 2018 Y REFORMADA MEDIANTE DECRETOS PUBLICADOS EN EL MISMO ÓRGANO DE DIFUSIÓN OFICIAL EN FECHAS 19 DE DICIEMBRE DE 2018 Y 30 DE JUNIO DE 2019, EN CONSECUENCIA SE RESTITUYE EL TEXTO DE LA PRESENTE FRACCIÓN POR EL TEXTO DE LA REFORMA INMEDIATA ANTERIOR AL 3 DE OCTUBRE DE 2018.]*
-
 VI. Antecedentes de propiedad o de posesión del inmueble en el Registro Público de la Propiedad y del Comercio;
 
 VII. Valor gravable conforme a las disposiciones contenidas en este Capítulo;
@@ -819,8 +803,6 @@ La omisión a lo dispuesto en este artículo constituye una infracción y será 
 La consulta escrita en relación a la base gravable del Impuesto que se formule a la dependencia encargada de las finanzas públicas por quien acredite el interés jurídico, cuando se trate de contratos privados, deberá resolverse dentro de los diez días hábiles siguientes a la fecha de su presentación, sin que con esto interrumpa el plazo para su pago.
 
 ###### Artículo 79.
-
-*[N. DE E. DE CONFORMIDAD CON EL ARTÍCULO NOVENO DE LA LEY PUBLICADA EN EL P.O. DE 22 DE DICIEMBRE DE 2019, QUE DEROGA AL ARTÍCULO SEXTO DE LA LEY QUE CREA EL INSTITUTO DE LA FUNCIÓN REGISTRAL DEL ESTADO DE QUERÉTARO Y REFORMA, ADICIONA Y DEROGA DIVERSOS ORDENAMIENTOS, PUBLICADA EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUERÉTARO “LA SOMBRA DE ARTEAGA” DEL 03 DE OCTUBRE DE 2018 Y REFORMADA MEDIANTE DECRETOS PUBLICADOS EN EL MISMO ÓRGANO DE DIFUSIÓN OFICIAL EN FECHAS 19 DE DICIEMBRE DE 2018 Y 30 DE JUNIO DE 2019, EN CONSECUENCIA SE RESTITUYE EL TEXTO DEL PRESENTE PÁRRAFO POR EL TEXTO DE LA REFORMA INMEDIATA ANTERIOR AL 3 DE OCTUBRE DE 2018.]*
 
 Los encargados del Registro Público de la Propiedad y del Comercio no inscribirán los actos jurídicos a que se refieren los artículos anteriores, sin que se les compruebe haber realizado el pago del Impuesto sobre Traslado de Dominio.
 
@@ -878,111 +860,91 @@ El Impuesto a que se refiere este Capítulo se causa con base en la clasificaci�
 
 ###### Artículo 87.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2022*
-
-Es objeto de este impuesto, el ingreso que se obtenga por la realización de funciones de teatro, circo, lucha libre y boxeo, corridas de toros, espectáculos deportivos, audiciones y espectáculos musicales o de cualquier otro tipo con cuota de admisión y la explotación de aparatos electromecánicos, mecánicos, electrónicos y otros similares accionados o no por monedas, que se realicen en el territorio del Estado de Querétaro.
+Es objeto de este impuesto, el ingreso que se obtenga por la realización de funciones de teatro, circo, lucha libre y boxeo, corridas de toros, espectáculos deportivos, audiciones y espectáculos musicales o de cualquier otro tipo con cuota de admisión y la explotación de aparatos electromecánicos, mecánicos, electrónicos y otros similares accionados o no por monedas, que se realicen en el territorio del Estado de Querétaro. (Ref. P. O. No. 89, 22-XII-22)
 
 ###### Artículo 88.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2022*
+Son sujetos de este impuesto las personas físicas y morales que habitual o eventualmente obtengan ingresos con motivo de las actividades previstas en el artículo anterior. (Ref. P. O. No. 89, 22-XII-22)
 
-Son sujetos de este impuesto las personas físicas y morales que habitual o eventualmente obtengan ingresos con motivo de las actividades previstas en el artículo anterior.
-
-*REFORMADO, P.O. 27 DE ENERO DE 2023*
-
-No se otorgará permiso para la realización de los conceptos previstos en el presente Capítulo, si el sujeto del Impuesto presenta algún adeudo por el mismo, derivado de un evento o espectáculo realizado con anterioridad. El sujeto del Impuesto deberá presentar constancia de no adeudo expedida por autoridad competente, por concepto de dicha contribución, al solicitar el uso oneroso o gratuito al propietario o legal poseedor, del inmueble en donde se realicen las actividades previstas en este Capítulo.
-
-*REFORMADO, P.O. 27 DE ENERO DE 2023*
-
-Los propietarios de los inmuebles en donde se efectúen las actividades consideradas como entretenimientos públicos, serán responsables solidarios del pago del Impuesto, cuando los sujetos del mismo no hayan dado cumplimiento a lo establecido en el presente Capítulo. Se exceptúa de la obligación anterior a la Federación, los Poderes Públicos del Estado y los Municipios.
+No se otorgará permiso para la realización de los conceptos previstos en el presente Capítulo, si el sujeto del Impuesto presenta algún adeudo por el mismo, derivado de un evento o espectáculo realizado con anterioridad. El sujeto del Impuesto deberá presentar constancia de no adeudo expedida por autoridad competente, por concepto de dicha contribución, al solicitar el uso oneroso o gratuito al propietario o legal poseedor, del inmueble en donde se realicen las actividades previstas en este Capítulo. (Ref. P. O. No. 5, 27-I-23) Los propietarios de los inmuebles en donde se efectúen las actividades consideradas como entretenimientos públicos, serán responsables solidarios del pago del Impuesto, cuando los sujetos del mismo no hayan dado cumplimiento a lo establecido en el presente Capítulo. Se exceptúa de la obligación anterior a la Federación, los Poderes Públicos del Estado y los Municipios. (Ref. P. O. No. 5, 27-I-23)
 
 ###### Artículo 89.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2022*
+Este impuesto se causará en el momento en que se perciban los ingresos a que se refiere el artículo 87 de esta Ley y su base será el monto total de los mismos. (Ref. P. O. No. 89, 22-XII-22)
 
-Este impuesto se causará en el momento en que se perciban los ingresos a que se refiere el artículo 87 de esta Ley y su base será el monto total de los mismos.
-
-No se causará el impuesto previsto en el presente Capítulo, respecto del valor de los boletos de cortesía que permitan el acceso al entretenimiento en forma gratuita. El valor de los boletos de cortesía en ningún caso excederá del equivalente al 10% del valor del total de los boletos que se hayan declarado por cada función del entretenimiento. En el propio boleto o contraseña se hará constar que el mismo es gratuito o de cortesía. En todos los casos el boletaje deberá de estar sellado por la dependencia que resulte competente, conforme a las disposiciones previstas en el Capítulo en comento.
+No se causará el impuesto previsto en el presente Capítulo, respecto del valor de los boletos de cortesía que permitan el acceso al entretenimiento en forma gratuita. El valor de los boletos de cortesía en ningún caso excederá del equivalente al 10% del valor del total de los boletos que se hayan declarado por cada función del entretenimiento. En el propio boleto o contraseña se hará constar que el mismo es gratuito o de cortesía. En todos los casos el boletaje deberá de estar sellado por la dependencia que resulte competente, conforme a las disposiciones previstas en el Capítulo en comento. (Ref. P. O. No. 89, 22-XII-22)
 
 ###### Artículo 89 Bis.
 
-*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2022*
+La tasa aplicable para el cálculo de este impuesto será del 8%, con excepción de los espectáculos de teatro y circo a los cuales se aplicará la tasa del 4%. (Adición P. O. No. 89, 22-
 
-La tasa aplicable para el cálculo de este impuesto será del 8%, con excepción de los espectáculos de teatro y circo a los cuales se aplicará la tasa del 4%.
+XII-22)
 
 ###### Artículo 89 Bis-1.
 
-*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2022*
+En los casos de entretenimientos públicos que no sean eventuales y de la explotación de aparatos electromecánicos, mecánicos, electrónicos y otros similares accionados o no por monedas, la dependencia encargada de las finanzas públicas municipales podrá estimar el ingreso gravable del contribuyente y determinar cuotas fijas para el pago del impuesto respectivo. (Adición P. O. No. 89, 22-XII-22)
 
-En los casos de entretenimientos públicos que no sean eventuales y de la explotación de aparatos electromecánicos, mecánicos, electrónicos y otros similares accionados o no por monedas, la dependencia encargada de las finanzas públicas municipales podrá estimar el ingreso gravable del contribuyente y determinar cuotas fijas para el pago del impuesto respectivo.
+Los siguientes conceptos causarán y pagarán el impuesto de manera diaria, mensual o anual; o bien, por el periodo y conforme a la tarifa que se establezca en la Ley de Ingresos del Municipio que corresponda: (Adición P. O. No. 89, 22-XII-22)
 
-Los siguientes conceptos causarán y pagarán el impuesto de manera diaria, mensual o anual; o bien, por el periodo y conforme a la tarifa que se establezca en la Ley de Ingresos del Municipio que corresponda:
+I. Discotecas: Centros Nocturnos; restaurantes y bares en los cuales, de forma adicional al giro, presten el servicio de aparatos electromecánicos, mecánicos, electrónicos y otros similares accionados o no por monedas. (Adición P. O. No. 89, 22-XII-22)
 
-I. Discotecas: Centros Nocturnos; restaurantes y bares en los cuales, de forma adicional al giro, presten el servicio de aparatos electromecánicos, mecánicos, electrónicos y otros similares accionados o no por monedas.
+II. Pistas de baile (aplica exclusivamente para restaurantes y bares). (Adición P. O. No. 89, 22-XII-22)
 
-II. Pistas de baile (aplica exclusivamente para restaurantes y bares).
+III. Billares por mesa. (Adición P. O. No. 89, 22-XII-22)
 
-III. Billares por mesa.
+IV. Máquinas de videojuego, videojuegos en cualquier modalidad, juegos montables de monedas, destreza, entretenimiento y similares, para cada una. Excepto máquinas despachadoras de productos combustibles y otros. (Adición P. O. No. 89, 22-XII-22)
 
-IV. Máquinas de videojuego, videojuegos en cualquier modalidad, juegos montables de monedas, destreza, entretenimiento y similares, para cada una. Excepto máquinas despachadoras de productos combustibles y otros.
+V. Máquinas electrónicas de apuestas, juegos de azar, por cada uno, al interior de centros de apuestas remotas y salas, con sorteos de número en los que se venda y consuman bebidas alcohólicas. (Adición P. O. No. 89, 22-XII-22)
 
-V. Máquinas electrónicas de apuestas, juegos de azar, por cada uno, al interior de centros de apuestas remotas y salas, con sorteos de número en los que se venda y consuman bebidas alcohólicas.
+VI. Mesas de futbolitos y demás juegos de mesa, por cada uno. (Adición P. O. No. 89, 22-XII-22)
 
-VI. Mesas de futbolitos y demás juegos de mesa, por cada uno.
+VII. Sinfonolas, por cada aparato. (Adición P. O. No. 89, 22-XII-22)
 
-VII. Sinfonolas, por cada aparato.
+VIII. Juegos inflables, por cada juego. (Adición P. O. No. 89, 22-XII-22)
 
-VIII. Juegos inflables, por cada juego.
+IX. Juegos mecánicos, por cada uno y por cada día según periodo autorizado. (Adición P. O. No. 89, 22-XII-22) Cuando los pagos contenidos en el presente artículo se realicen de manera anualizada, se deberán hacer conjuntamente con los derechos por la renovación o expedición de la Licencia Municipal de Funcionamiento. (Adición P. O. No. 89, 22-XII-22)
 
-IX. Juegos mecánicos, por cada uno y por cada día según periodo autorizado.
+En caso de que el cobro de este impuesto se establezca de manera anualizada, será de forma proporcional de acuerdo al mes en que se realice el trámite correspondiente ante la Dependencia encargada de regular, vigilar y expedir las Licencias de Funcionamiento Municipal. (Adición P. O. No. 89, 22-XII-22)
 
-Cuando los pagos contenidos en el presente artículo se realicen de manera anualizada, se deberán hacer conjuntamente con los derechos por la renovación o expedición de la Licencia Municipal de Funcionamiento.
+El promotor de los eventos que tengan uso de juegos mecánicos deberá presentar ante el Departamento de Notificación, Cobranza y Ejecución o su equivalente, conforme a las funciones de la dependencia encargada de las finanzas públicas municipales, la autorización que le haya sido expedida por autoridad competente municipal o su equivalente, por lo menos con cinco días hábiles anteriores a la fecha del mismo. (Adición P. O. No. 89, 22-XII-22)
 
-En caso de que el cobro de este impuesto se establezca de manera anualizada, será de forma proporcional de acuerdo al mes en que se realice el trámite correspondiente ante la Dependencia encargada de regular, vigilar y expedir las Licencias de Funcionamiento Municipal.
+Cuando por caso fortuito o fuerza mayor, no puedan ser instalados o no puedan funcionar los juegos mecánicos, no se hará el cobro correspondiente al impuesto, debiendo el interventor designado, levantar acta circunstanciada pormenorizando las causas que originaron dicha situación. (Adición P. O. No. 89, 22-XII-22)
 
-El promotor de los eventos que tengan uso de juegos mecánicos deberá presentar ante el Departamento de Notificación, Cobranza y Ejecución o su equivalente, conforme a las funciones de la dependencia encargada de las finanzas públicas municipales, la autorización que le haya sido expedida por autoridad competente municipal o su equivalente, por lo menos con cinco días hábiles anteriores a la fecha del mismo.
+Para la autorización de cualquier evento, el promotor deberá de presentar un depósito o fianza que garantice el desarrollo del mismo, de acuerdo a las disposiciones legales aplicables. (Adición P. O. No. 89, 22-XII-22)
 
-Cuando por caso fortuito o fuerza mayor, no puedan ser instalados o no puedan funcionar los juegos mecánicos, no se hará el cobro correspondiente al impuesto, debiendo el interventor designado, levantar acta circunstanciada pormenorizando las causas que originaron dicha situación.
-
-Para la autorización de cualquier evento, el promotor deberá de presentar un depósito o fianza que garantice el desarrollo del mismo, de acuerdo a las disposiciones legales aplicables.
-
-La dependencia encargada de las finanzas públicas municipales estará facultada para requerir la información necesaria a los terceros que intervengan en la venta del boletaje del objeto de este impuesto, cuando ésta se haya efectuado por medios electrónicos; lo anterior a efecto de poder contar con los medios pertinentes para los actos de fiscalización y ejercicio de facultades de comprobación.
+La dependencia encargada de las finanzas públicas municipales estará facultada para requerir la información necesaria a los terceros que intervengan en la venta del boletaje del objeto de este impuesto, cuando ésta se haya efectuado por medios electrónicos; lo anterior a efecto de poder contar con los medios pertinentes para los actos de fiscalización y ejercicio de facultades de comprobación. (Adición P. O. No. 89, 22-XII-22)
 
 ###### Artículo 89 Bis-2.
 
-*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2022*
+Para la realización de los conceptos establecidos en el presente Capítulo, se deberá otorgar garantía mediante depósito en efectivo, la cual será avalada conforme a los parámetros que establezca el área competente. (Adición P. O. No. 89, 22-XII-22)
 
-Para la realización de los conceptos establecidos en el presente Capítulo, se deberá otorgar garantía mediante depósito en efectivo, la cual será avalada conforme a los parámetros que establezca el área competente.
-
-La dependencia encargada de las finanzas públicas municipales hará efectiva la garantía relacionada con este impuesto, en caso de incumplimiento de obligaciones; ello considerando el plazo de 30 días naturales contados a partir de la realización del entretenimiento público.
+La dependencia encargada de las finanzas públicas municipales hará efectiva la garantía relacionada con este impuesto, en caso de incumplimiento de obligaciones; ello considerando el plazo de 30 días naturales contados a partir de la realización del entretenimiento público. (Adición P. O. No. 89, 22-XII-22)
 
 ###### Artículo 89 Bis-3.
 
-*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2022*
+De las declaraciones y pago del impuesto: (Adición P. O. No. 89, 22-XII-22)
 
-De las declaraciones y pago del impuesto:
+I. El pago del impuesto deberá efectuarse por los obligados mediante declaración, a más tardar el día veintidós del mes siguiente a aquel al que corresponda el impuesto, excepto en el caso de aquellos entretenimientos de carácter eventual, caso en el que el cobro del impuesto se realizará en el lugar en que se efectúe el evento, por personal designado de la dependencia encargada de las finanzas públicas municipales. Se consideran eventuales aquellos entretenimientos que se ofrezcan al público por un tiempo menor de veinte días; (Adición P. O. No. 89, 22-XII-22)
 
-I. El pago del impuesto deberá efectuarse por los obligados mediante declaración, a más tardar el día veintidós del mes siguiente a aquel al que corresponda el impuesto, excepto en el caso de aquellos entretenimientos de carácter eventual, caso en el que el cobro del impuesto se realizará en el lugar en que se efectúe el evento, por personal designado de la dependencia encargada de las finanzas públicas municipales. Se consideran eventuales aquellos entretenimientos que se ofrezcan al público por un tiempo menor de veinte días;
+II. Las declaraciones se presentarán en las formas oficialmente aprobadas por la dependencia encargada de las finanzas públicas municipales; (Adición P. O. No. 89, 22-XII-22)
 
-II. Las declaraciones se presentarán en las formas oficialmente aprobadas por la dependencia encargada de las finanzas públicas municipales;
+III. Los contribuyentes que no hayan obtenido ingresos, presentarán sus declaraciones expresando las causas de ello, dentro del plazo establecido en la fracción I de este artículo; y (Adición P. O. No. 89, 22-XII-22)
 
-III. Los contribuyentes que no hayan obtenido ingresos, presentarán sus declaraciones expresando las causas de ello, dentro del plazo establecido en la fracción I de este artículo; y
+IV. No se admitirán las declaraciones si en el mismo acto de su presentación no se paga íntegramente el impuesto y, en su caso, los accesorios correspondientes. (Adición P.
 
-IV. No se admitirán las declaraciones si en el mismo acto de su presentación no se paga íntegramente el impuesto y, en su caso, los accesorios correspondientes.
+O. No. 89, 22-XII-22)
 
 ###### Artículo 89 Bis-4.
 
-*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2022*
+Los contribuyentes de este impuesto tendrán las obligaciones siguientes: (Adición P. O. No. 89, 22-XII-22)
 
-Los contribuyentes de este impuesto tendrán las obligaciones siguientes:
+I. Firmar todos los documentos previstos por este Capítulo, bajo protesta de decir verdad; (Adición P. O. No. 89, 22-XII-22)
 
-I. Firmar todos los documentos previstos por este Capítulo, bajo protesta de decir verdad;
+II. Llevar un registro analítico y pormenorizado de las operaciones y actividades por las que cause este impuesto, incluyendo el correspondiente a los premios que pague o entregue con motivo del uso de los aparatos a los que se refiere el artículo 87 de esta Ley; así como los libros de contabilidad, los registros y demás documentos exigidos por la legislación estatal en la materia; (Adición P. O. No. 89, 22-XII-22)
 
-II. Llevar un registro analítico y pormenorizado de las operaciones y actividades por las que cause este impuesto, incluyendo el correspondiente a los premios que pague o entregue con motivo del uso de los aparatos a los que se refiere el artículo 87 de esta Ley; así como los libros de contabilidad, los registros y demás documentos exigidos por la legislación estatal en la materia;
+III. Las personas físicas o morales que tengan relaciones mercantiles con alguno o algunos de los contribuyentes de este impuesto, deberán auxiliar a la dependencia encargada de las finanzas públicas municipales y a sus unidades administrativas, suministrándole los informes y datos que soliciten en relación con la aplicación de este impuesto; y (Adición P. O. No. 89, 22-XII-22)
 
-III. Las personas físicas o morales que tengan relaciones mercantiles con alguno o algunos de los contribuyentes de este impuesto, deberán auxiliar a la dependencia encargada de las finanzas públicas municipales y a sus unidades administrativas, suministrándole los informes y datos que soliciten en relación con la aplicación de este impuesto; y
-
-IV. Los contribuyentes a que se refiere el artículo 87 de esta Ley, deberán proporcionar mensualmente a las autoridades fiscales la información correspondiente a las deducciones generadas con motivo del desarrollo de su actividad. Esta información se presentará a más tardar el día veintidós del mes inmediato posterior al que corresponda la citada información, a través de los formatos que establezca la dependencia encargada de las finanzas públicas municipales.
+IV. Los contribuyentes a que se refiere el artículo 87 de esta Ley, deberán proporcionar mensualmente a las autoridades fiscales la información correspondiente a las deducciones generadas con motivo del desarrollo de su actividad. Esta información se presentará a más tardar el día veintidós del mes inmediato posterior al que corresponda la citada información, a través de los formatos que establezca la dependencia encargada de las finanzas públicas municipales. (Adición P. O. No. 89, 22-XII-22)
 
 #### Capítulo V · Del Impuesto para Educación y Obras Públicas Municipales
 
@@ -1252,15 +1214,13 @@ b) Coeficiente expresado en días de Salario Mínimo de la Zona, por metro cuadr
 
 c) Coeficiente expresado en un número que se aplicará por predio sobre la base del valor catastral del mismo para aquellos inmuebles que tengan una superficie construida mayor al cinco por ciento de la superficie del terreno.
 
-d) Coeficiente expresado en un número que se aplicará por predio sobre la base el (sic) valor catastral del mismo para aquellos inmuebles en donde se realicen actividades industriales, comerciales o de servicios. Se excluyen de este cargo a aquellos predios de uso mixto habitacional comercial o habitacional artesanal cuyo avalúo catastral no exceda el equivalente a 6000 días de Salario Mínimo de la Zona.
+d) Coeficiente expresado en un número que se aplicará por predio sobre la base el valor catastral del mismo para aquellos inmuebles en donde se realicen actividades industriales, comerciales o de servicios. Se excluyen de este cargo a aquellos predios de uso mixto habitacional comercial o habitacional artesanal cuyo avalúo catastral no exceda el equivalente a 6000 días de Salario Mínimo de la Zona.
 
-La base del derecho por servicio de alumbrado público será el resultado de sumar el coeficiente "A" por el número de metros cuadrados del terreno, más el coeficiente "B" multiplicado por el número de metros cuadrados de superficie construida, más el coeficiente "C" multiplicado por el valor catastral del inmueble; cuando se trate de inmuebles de uso industrial, comercial o de servicios, se sumará adicionalmente el coeficiente "D" multiplicado por el valor catastral del inmueble, resultando la cantidad anual a pagar, pudiendo cobrar en forma mensual, bimestral o anual.
+La base del derecho por servicio de alumbrado público será el resultado de sumar el coeficiente “A” por el número de metros cuadrados del terreno, más el coeficiente “B” multiplicado por el número de metros cuadrados de superficie construida, más el coeficiente “C” multiplicado por el valor catastral del inmueble; cuando se trate de inmuebles de uso industrial, comercial o de servicios, se sumará adicionalmente el coeficiente “D” multiplicado por el valor catastral del inmueble, resultando la cantidad anual a pagar, pudiendo cobrar en forma mensual, bimestral o anual.
 
 Se define el valor de los coeficientes así:
 
-COEFICIENTE VALOR DEL COEFICIENTE
-
-EXPRESADO EN VSMGZ
+VALOR DEL COEFICIENTE COEFICIENTE EXPRESADO EN VSMGZ
 
 A 0.2
 
@@ -1292,13 +1252,9 @@ Por los servicios extraordinarios de que habla el artículo anterior, los Oficia
 
 Por los siguientes servicios ordinarios, se causará y pagará lo establecido en la correspondiente Ley de Ingresos de los municipios, de conformidad con la Ley de Hacienda del Estado de Querétaro:
 
-*REFORMADA, P.O. 5 DE SEPTIEMBRE DE 2017*
+I. Actas de reconocimiento de hijos; (Ref. P. O. No. 62, 5-IX-17)
 
-I. Actas de reconocimiento de hijos;
-
-*REFORMADA, P.O. 5 DE SEPTIEMBRE DE 2017*
-
-II. Registro extemporáneo;
+II. Registro extemporáneo; (Ref. P. O. No. 62, 5-IX-17)
 
 III. Legitimación o reconocimiento de personas;
 
@@ -1318,9 +1274,7 @@ X. Corrección de actas; y
 
 XI. Búsqueda de archivos y/o certificaciones de inexistencia de documentos.
 
-*ADICIONADO, P.O. 5 DE SEPTIEMBRE DE 2017*
-
-El Registro Civil competente expedirá, sin costo alguno, la primera copia certificada del acta de registro de nacimiento.
+El Registro Civil competente expedirá, sin costo alguno, la primera copia certificada del acta de registro de nacimiento. (Ref. P. O. No. 62, 5-IX-17)
 
 ###### Artículo 123.
 
@@ -1446,7 +1400,7 @@ Por la publicación en la Gaceta Municipal, por palabra, por la suscripción anu
 
 El plazo para el pago de los derechos referidos en el artículo anterior, será de diez días hábiles contados a partir de la notificación que autorice la publicación del Acuerdo de Cabildo correspondiente.
 
-#### Capítulo XII · Capítulo XII
+Capítulo XII del servicio de registro de fierros quemadores y su renovación
 
 ###### Artículo 136.
 
@@ -1520,7 +1474,7 @@ Para el pago de derechos por uso de vías públicas habilitadas como zonas de me
 
 Para el pago de derechos por uso de zonas de comercio en la vía pública, la realizarán los recaudadores municipales, quienes estarán bajo la directa vigilancia y control del encargado de las finanzas públicas municipales; expidiendo el recibo o boleto numerado correspondiente, mismo que deberá estar autorizado con el sello de dicha dependencia y la fecha del día de la recaudación.
 
-Quienes acrediten ante las autoridades competentes su calidad de adultos mayores, discapacitadas (sic) o bien, su pertenencia a algún grupo o comunidad indígena, pagarán anualmente por concepto de derechos por el uso de la vía pública para la venta de artículos, la cantidad equivalente a un Salario Mínimo General Diario Vigente de la Zona, previa autorización de la autoridad competente.
+Quienes acrediten ante las autoridades competentes su calidad de adultos mayores, discapacitadas o bien, su pertenencia a algún grupo o comunidad indígena, pagarán anualmente por concepto de derechos por el uso de la vía pública para la venta de artículos, la cantidad equivalente a un Salario Mínimo General Diario Vigente de la Zona, previa autorización de la autoridad competente.
 
 ###### Artículo 148.
 
@@ -1780,7 +1734,7 @@ En todo caso, deberán estar previstas en la Ley de Ingresos del Municipio de qu
 
 ### Título Séptimo · De las Participaciones Federales
 
-#### Capítulo Único · Capítulo Único
+#### Capítulo Único
 
 ###### Artículo 181.
 
@@ -1788,7 +1742,7 @@ Las participaciones las constituyen los ingresos que se reciban por otorgamiento
 
 ### Título Octavo · De las Aportaciones Federales
 
-#### Capítulo Único · Capítulo Único
+#### Capítulo Único
 
 ###### Artículo 182.
 
@@ -1796,7 +1750,7 @@ Las aportaciones las constituyen los ingresos que obtengan los municipios, confo
 
 ### Título Noveno · De los ingresos extraordinarios
 
-#### Capítulo Único · Capítulo Único
+#### Capítulo Único
 
 ###### Artículo 183.
 
@@ -1812,121 +1766,89 @@ III. Aportaciones extraordinarias de los entes públicos.
 
 ## TRANSITORIOS
 
-**Artículo Primero.**
+Artículo Primero. La presente Ley entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
 
-La presente Ley entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro "La Sombra de Arteaga".
+Artículo Segundo. Se abroga la Ley de Hacienda de los Municipios del Estado de Querétaro publicada en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”, el 02 de diciembre de 2008.
 
-**Artículo Segundo.**
+Artículo Tercero. Las obligaciones derivadas de la Ley de Hacienda de los Municipios del Estado de Querétaro que se abroga conforme al artículo anterior, que se hubieren originado durante su vigencia por la realización de las situaciones jurídicas previstas en dicho ordenamiento, deberán ser cumplidas conforme a lo establecido en la misma y en las demás disposiciones que al efecto resulten aplicables.
 
-Se abroga la Ley de Hacienda de los Municipios del Estado de Querétaro publicada en el Periódico Oficial del Gobierno del Estado de Querétaro "La Sombra de Arteaga", el 02 de diciembre de 2008.
-
-**Artículo Tercero.**
-
-Las obligaciones derivadas de la Ley de Hacienda de los Municipios del Estado de Querétaro que se abroga conforme al artículo anterior, que se hubieren originado durante su vigencia por la realización de las situaciones jurídicas previstas en dicho ordenamiento, deberán ser cumplidas conforme a lo establecido en la misma y en las demás disposiciones que al efecto resulten aplicables.
-
-**Artículo Cuarto.**
-
-Se derogan todas las disposiciones de igual o menor jerarquía que se opongan a lo dispuesto en la presente Ley.
+Artículo Cuarto. Se derogan todas las disposiciones de igual o menor jerarquía que se opongan a lo dispuesto en la presente Ley.
 
 LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO DE QUERÉTARO Y MANDARÁ SE IMPRIMA, PUBLIQUE Y OBSERVE.
 
-DADO EN EL SALÓN DE SESIONES "CONSTITUYENTES DE 1916-1917" RECINTO OFICIAL DEL PODER LEGISLATIVO, A LOS QUINCE DÍAS DEL MES DE OCTUBRE DEL AÑO DOS MIL TRECE.
+DADO EN EL SALÓN DE SESIONES “CONSTITUYENTES DE 1916-1917” RECINTO OFICIAL DEL PODER LEGISLATIVO, A LOS QUINCE DÍAS DEL MES DE OCTUBRE DEL AÑO DOS MIL TRECE.
 
-A T E N T A M E N T E
+ATENTAMENTE QUINCUAGÉSIMA SÉPTIMA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
 
-QUINCUAGÉSIMA SÉPTIMA LEGISLATURA DEL ESTADO DE QUERÉTARO
+DIP. BRAULIO MARIO GUERRA URBIOLA PRESIDENTE Rúbrica
 
-MESA DIRECTIVA
-
-DIP. BRAULIO MARIO GUERRA URBIOLA
-
-PRESIDENTE
-
-Rúbrica
-
-DIP. GILBERTO PEDRAZA NÚÑEZ
-
-PRIMER SECRETARIO
-
-Rúbrica
+DIP. GILBERTO PEDRAZA NÚÑEZ PRIMER SECRETARIO Rúbrica
 
 Lic. José Eduardo Calzada Rovirosa, Gobernador Constitucional del Estado de Querétaro, en ejercicio de lo dispuesto por los artículos 22 fracción I, 23 de la Constitución Política del Estado de Querétaro y 8 de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro; expido y promulgo la presente LEY DE HACIENDA DE LOS MUNICIPIOS DEL ESTADO DE QUERÉTARO.
 
 Dado en el Palacio de la Corregidora, sede del Poder Ejecutivo del Estado, en la ciudad de Santiago de Querétaro, Qro., el día diecisiete del mes de octubre del año dos mil trece; para su debida publicación y observancia.
 
-Lic. José Eduardo Calzada Rovirosa
+Lic. José Eduardo Calzada Rovirosa Gobernador Constitucional del Estado de Querétaro Rúbrica
 
-Gobernador Constitucional del Estado de Querétaro
+Lic. Jorge López Portillo Tostado Secretario de Gobierno Rúbrica
 
-Rúbrica
+Ing. Germán Giordano Bonilla Secretario de Planeación y Finanzas Rúbrica
 
-Lic. Jorge López Portillo Tostado
+LEY DE HACIENDA DE LOS MUNICIPIOS DEL ESTADO DE QUERÉTARO: PUBLICADA EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO “LA SOMBRA DE ARTEAGA”, EL 17 DE OCTUBRE DE 2013 (P. O. No. 51)
 
-Secretario de Gobierno
+REFORMA, ADICIONA Y DEROGA
 
-Rúbrica
+• Ley que reforma y adiciona el artículo 122 de la Ley de Hacienda de los Municipios del Estado de Querétaro: publicada el 5 de septiembre de 2017 (P. O. No. 62)
 
-Ing. Germán Giordano Bonilla
+• Ley que expide la Ley que crea el Instituto de la Función Registral del Estado de Querétaro y
 
-Secretario de Planeación y Finanzas
+reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley del Notariado del Estado de Querétaro, del la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de Hacienda de los Municipios del Estado de Querétaro, de la Ley de Archivos del Estado de Querétaro, del Código Civil del Estado de Querétaro, del Código Urbano del Estado de Querétaro y de la Ley que reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley de Obra Pública del Estado de Querétaro, de la Ley de Adquisiciones, Enajenaciones, Arrendamientos y Contratación de Servicios del Estado de Querétaro, de la Ley de Deuda Pública del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de Administración Pública Paraestatal del Estado de Querétaro y de la Ley para el Desarrollo de los Jóvenes del Estado de Querétaro: publicada el 3 de octubre de 2018 (P. O. No. 87)
 
-Rúbrica
+• Ley que reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de Planeación del Estado de Querétaro, de la Ley que crea el Instituto de la Función Registral del Estado de Querétaro y de la Ley que expide la Ley que crea el Instituto de la Función Registral del Estado de Querétaro y reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley del Notariado del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de Hacienda de los Municipios del Estado de Querétaro, de la Ley de Archivos del Estado de Querétaro, del Código Civil del Estado de Querétaro, del Código Urbano del Estado de Querétaro y de la Ley que reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley de Obra Pública del Estado de Querétaro, de la Ley de Adquisiciones, Enajenaciones, Arrendamientos y Contratación de Servicios del Estado de Querétaro, de la Ley de Deuda Pública del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de la Administración Pública Paraestatal del Estado de Querétaro y de la Ley para el Desarrollo de los Jóvenes del Estado de Querétaro: publicada el 19 de diciembre de 2018 (P. O. No. 110)
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+• Ley que reforma los artículos cuarto y quinto de la Ley que reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de Planeación del Estado de Querétaro, de la Ley que crea el Instituto de la Función Registral del Estado de Querétaro y de la Ley que expide la Ley que crea el Instituto de la Función Registral del Estado de Querétaro y reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley del Notariado del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de Hacienda de los Municipios del Estado de Querétaro, de la Ley de Archivos del Estado de Querétaro, del Código Civil del Estado de Querétaro, del Código Urbano del Estado de Querétaro y de la Ley que reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley de Obra Pública del Estado de Querétaro, de la Ley de Adquisiciones, Enajenaciones, Arrendamientos y Contratación de Servicios del Estado de Querétaro, de la Ley de Deuda Pública del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de la Administración Pública Paraestatal del Estado de Querétaro y de la Ley para el Desarrollo de los Jóvenes del Estado de Querétaro, publicada en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”, de fecha 19 de diciembre de 2018: publicada el 30 de junio de 2019 (P. O. No. 51)
 
-P.O. 5 DE SEPTIEMBRE DE 2017.
+• Ley que reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de Planeación del Estado de Querétaro, de la Ley para el Manejo de los Recursos Públicos del Estado de Querétaro, de la Ley de Adquisiciones, Enajenaciones, Arrendamientos y Contratación de Servicios del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley Orgánica Municipal del Estado de Querétaro, de la Ley de Cambio Climático para el Estado de Querétaro, y deroga diversas disposiciones de la Ley que expide la Ley que crea el Instituto de la Función Registral del Estado de Querétaro y reforma,
 
-*[N. DE E. TRANSITORIOS DE LA “LEY QUE REFORMA Y ADICIONA EL ARTÍCULO 122 DE LA LEY DE HACIENDA DE LOS MUNICIPIOS DEL ESTADO DE QUERÉTARO”.]*
+adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley del Notariado del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de Hacienda de los Municipios del Estado de Querétaro, de la Ley de Archivos del Estado de Querétaro, del Código Civil del Estado de Querétaro, del Código Urbano del Estado de Querétaro y de la Ley que reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley de Obra Pública del Estado de Querétaro, de la Ley de Adquisiciones, Enajenaciones, Arrendamientos y Contratación de Servicios del Estado de Querétaro, de la Ley de Deuda Pública del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de Administración Pública Paraestatal del Estado de Querétaro y de la Ley para el Desarrollo de los Jóvenes del Estado de Querétaro, publicada en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga” del 03 de octubre de 2018 y reformada mediante decretos publicados en el mismo órgano de difusión oficial en fechas 19 de diciembre de 2018 y 30 de junio de 2019: publicada el 22 de diciembre de 2019 (P. O. No. 91)
 
-**Artículo Primero.**
+• Ley que reforma, adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de la Administración Pública Paraestatal del Estado de Querétaro, de la Ley de Hacienda de los Municipios del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley de Procedimientos Administrativos del Estado de Querétaro, de la Ley de Adquisiciones, Enajenaciones, Arrendamientos y Contratación de Servicios del Estado de Querétaro y de la Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétaro: publicada el 22 de diciembre de 2022 (P. O. No. 89)
 
-La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
+• Ley que adiciona un párrafo al artículo 38 Bis de la Ley de Educación del Estado de Querétaro y reforma diversas disposiciones en materia de tecnologías de la información: publicada el 27 de enero de 2023 (P. O. No. 5)
 
-**Artículo Segundo.**
+• Oficio SSP/876/23/LX, suscrito por la Presidenta de la Mesa Directiva de la LX Legislatura del Estado de Querétaro, mediante el cual se emite la fe de erratas a la Ley que reforma,
 
-Se derogan todas las disposiciones legales vigentes de igual o menor jerarquía en la materia, que resulten contrarias a la presente Ley.
+adiciona y deroga diversas disposiciones de la Ley de Hacienda del Estado de Querétaro, de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro, de la Ley de la Administración Pública Paraestatal del Estado de Querétaro, de la Ley de Hacienda de los Municipios del Estado de Querétaro, del Código Fiscal del Estado de Querétaro, de la Ley de Procedimientos Administrativos del Estado de Querétaro, de la Ley de Adquisiciones, Enajenaciones, Arrendamientos y Contratación de Servicios del Estado de Querétaro y de la Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétaro: oficio publicado el 31 de marzo de 2023 (P. O. No. 21)
 
-*[N. DE E. DE CONFORMIDAD CON EL ARTÍCULO NOVENO DE LA LEY PUBLICADA EN EL P.O. DE 22 DE DICIEMBRE DE 2019, SE DEROGA LA LEY QUE REFORMA, ADICIONA Y DEROGA DIVERSOS ORDENAMIENTOS PUBLICADA EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUERÉTARO “LA SOMBRA DE ARTEAGA” DEL 03 DE OCTUBRE DE 2018 Y REFORMADA MEDIANTE DECRETOS PUBLICADOS EN EL MISMO ÓRGANO DE DIFUSIÓN OFICIAL EN FECHAS 19 DE DICIEMBRE DE 2018 Y 30 DE JUNIO DE 2019, POR LO QUE ESTOS TRANSITORIOS QUEDAN DEROGADOS.]*
+• Ley que crea la Ley del Instituto Registral y Catastral del Estado de Querétaro y reforma,
 
-P.O. 3 DE OCTUBRE DE 2018.
+adiciona y deroga diversas disposiciones de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro; de la Ley Registral del Estado de Querétaro; de la Ley del Notariado del Estado de Querétaro; de la Ley de Catastro para el Estado de Querétaro; de la Ley de Hacienda del Estado de Querétaro; de la Ley de Valuación Inmobiliaria para el Estado de Querétaro; de la Ley de Instituciones de Asistencia Privada del Estado de Querétaro; Ley de Hacienda de los Municipios del Estado de Querétaro, Código de Procedimientos Civiles del Estado de Querétaro; Ley de Expropiación del Estado de Querétaro, Ley de Firma Electrónica Avanzada para el Estado de Querétaro; y del Código Civil del Estado de Querétaro, en materia registral y catastral en el Estado de Querétaro: publicada el 22 de marzo de 2024 (P. O. No. 21)
 
-*[N. DE E. TRANSITORIOS DE LA "LEY QUE EXPIDE LA LEY QUE CREA EL INSTITUTO DE LA FUNCIÓN REGISTRAL DEL ESTADO DE QUERÉTARO Y REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE HACIENDA DEL ESTADO DE QUÉRETARO, DEL CÓDIGO FISCAL DEL ESTADO DE QUÉRETARO, DE LA LEY DEL NOTARIADO DEL ESTADO DE QUÉRETARO, DEL (SIC) LA LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE QUÉRETARO, DE LA LEY DE HACIENDA DE LOS MUNICIPIOS DEL ESTADO DE QUÉRETARO, DE LA LEY DE ARCHIVOS DEL ESTADO DE QUÉRETARO, DEL CÓDIGO CIVIL DEL ESTADO DE QUÉRETARO, DEL CÓDIGO URBANO DEL ESTADO DE QUÉRETARO Y DE LA LEY QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE HACIENDA DEL ESTADO DE QUÉRETARO, DEL CÓDIGO FISCAL DEL ESTADO DE QUÉRETARO, DE LA LEY DE OBRA PÚBLICA DEL ESTADO DE QUÉRETARO, DE LA LEY DE ADQUISICIONES, ENAJENACIONES, ARRENDAMIENTOS Y CONTRATACIÓN DE SERVICIOS DEL ESTADO DE QUÉRETARO, DE LA LEY DE DEUDA PÚBLICA DEL ESTADO DE QUÉRETARO, DE LA LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE QUÉRETARO, DE LA LEY DE ADMINISTRACIÓN PÚBLICA PARAESTATAL DEL ESTADO DE QUÉRETARO Y DE LA LEY PARA EL DESARROLLO DE LOS JÓVENES DEL ESTADO DE QUÉRETARO".]*
+• Ley que reforma y adiciona diversas disposiciones de la Ley del Instituto Registral y Catastral del Estado de Querétaro, de la Ley Registral del Estado de Querétaro, de la Ley de Catastro para el Estado de Querétaro, de la Ley de Valuación Inmobiliaria para el Estado de Querétaro y de la Ley que crea la Ley del Instituto Registral y Catastral del Estado de Querétaro y reforma, adiciona y deroga diversas disposiciones de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro; de la Ley Registral del Estado de Querétaro; de la Ley del Notariado del Estado de Querétaro; de la Ley de Catastro para el Estado de Querétaro; de la Ley de Hacienda del Estado de Querétaro; de la Ley de Valuación Inmobiliaria para el Estado de Querétaro; de la Ley de Instituciones de Asistencia Privada del Estado de Querétaro; Ley de Hacienda de los Municipios del Estado de Querétaro, Código de Procedimientos Civiles del Estado de Querétaro; Ley de Expropiación del Estado de Querétaro, Ley de Firma Electrónica Avanzada para el Estado de Querétaro; y del Código Civil del Estado de Querétaro, en materia registral y catastral en el Estado de Querétaro: publicada el 20 de septiembre de 2024 (P. O. No. 90)
 
-**Artículo Primero.**
+TRANSITORIOS 5 de septiembre de 2017 (P. O. No. 62)
 
-La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro "La Sombra de Arteaga".
+Artículo Primero. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
 
-*REFORMADO, P.O. 30 DE JUNIO DE 2019*
+Artículo Segundo. Se derogan todas las disposiciones legales vigentes de igual o menor jerarquía en la materia, que resulten contrarias a la presente Ley.
 
-**Artículo Segundo.**
+TRANSITORIOS 3 de octubre de 2018 (P. O. No. 87)
 
-Los artículos de instrucción Segundo al Décimo de la presente Ley, entrarán en vigor a partir del 01 de enero de 2020.
+Artículo Primero. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
 
-**Artículo Tercero.**
+Artículo Segundo. Los artículos de instrucción Segundo al Décimo de la presente Ley, entrarán en vigor a partir del 01 de enero de 2020. (Ref. P. O. No. 51, 30-VI-19)
 
-Se derogan todas las disposiciones de igual o menor jerarquía que se opongan a este Decreto.
+Artículo Tercero. Se derogan todas las disposiciones de igual o menor jerarquía que se opongan a este Decreto.
 
-*[N. DE E. DE CONFORMIDAD CON EL ARTÍCULO NOVENO DE LA LEY PUBLICADA EN EL P.O. DE 22 DE DICIEMBRE DE 2019, SE DEROGA LA LEY QUE REFORMA, ADICIONA Y DEROGA DIVERSOS ORDENAMIENTOS PUBLICADA EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUERÉTARO "LA SOMBRA DE ARTEAGA" DEL 03 DE OCTUBRE DE 2018 Y REFORMADA MEDIANTE DECRETOS PUBLICADOS EN EL MISMO ÓRGANO DE DIFUSIÓN OFICIAL EN FECHAS 19 DE DICIEMBRE DE 2018 Y 30 DE JUNIO DE 2019, POR LO QUE ESTOS TRANSITORIOS QUEDAN DEROGADOS.]*
+TRANSITORIOS 19 de diciembre de 2018 (P. O. No. 110)
 
-P.O. 19 DE DICIEMBRE DE 2018.
+ARTÍCULO PRIMERO. La presente Ley entrará en vigor el 1 de enero de 2019.
 
-*[N. DE E. TRANSITORIOS DE LA "LEY QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE HACIENDA DEL ESTADO DE QUERÉTARO, DE LA LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE QUERÉTARO, DE LA LEY DE PLANEACIÓN DEL ESTADO DE QUERÉTARO, DE LA LEY QUE CREA EL INSTITUTO DE LA FUNCIÓN REGISTRAL DEL ESTADO DE QUERÉTARO Y DE LA LEY QUE EXPIDE LA LEY QUE CREA EL INSTITUTO DE LA FUNCIÓN REGISTRAL DEL ESTADO DE QUERÉTARO Y REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE HACIENDA DEL ESTADO DE QUERÉTARO, DEL CÓDIGO FISCAL DEL ESTADO DE QUERÉTARO, DE LA LEY DEL NOTARIADO DEL ESTADO DE QUERÉTARO, DE LA LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE QUERÉTARO, DE LA LEY DE HACIENDA DE LOS MUNICIPIOS DEL ESTADO DE QUERÉTARO, DE LA LEY DE ARCHIVOS DEL ESTADO DE QUERÉTARO, DEL CÓDIGO CIVIL DEL ESTADO DE QUERÉTARO, DEL CÓDIGO URBANO DEL ESTADO DE QUERÉTARO Y DE LA LEY QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE HACIENDA DEL ESTADO DE QUERÉTARO, DEL CÓDIGO FISCAL DEL ESTADO DE QUERÉTARO, DE LA LEY DE OBRA PÚBLICA DEL ESTADO DE QUERÉTARO, DE LA LEY DE ADQUISICIONES, ENAJENACIONES, ARRENDAMIENTOS Y CONTRATACIÓN DE SERVICIOS DEL ESTADO DE QUERÉTARO, DE LA LEY DE DEUDA PÚBLICA DEL ESTADO DE QUERÉTARO, DE LA LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE QUERÉTARO, DE LA LEY DE LA ADMINISTRACIÓN PÚBLICA PARAESTATAL DEL ESTADO DE QUERÉTARO Y DE LA LEY PARA EL DESARROLLO DE LOS JÓVENES DEL ESTADO DE QUERÉTARO".]*
+ARTÍCULO SEGUNDO. Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
 
-**Artículo PRIMERO.**
+ARTÍCULO TERCERO. Para efecto de las reformas al artículo 27 de la Ley de Planeación del Estado de Querétaro, el titular del Ejecutivo del Estado emitirá las disposiciones reglamentarias que correspondan, en un plazo no mayor a ciento veinte días hábiles posteriores al inicio de la vigencia de la presente Ley.
 
-La presente Ley entrará en vigor el 1 de enero de 2019.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
-
-**Artículo TERCERO.**
-
-Para efecto de las reformas al artículo 27 de la Ley de Planeación del Estado de Querétaro, el titular del Ejecutivo del Estado emitirá las disposiciones reglamentarias que correspondan, en un plazo no mayor a ciento veinte días hábiles posteriores al inicio de la vigencia de la presente Ley.
-
-**Artículo CUARTO.**
-
-Las disposiciones de vigencia anual relativas a la Ley de Hacienda del Estado de Querétaro, para el ejercicio fiscal 2019, serán las siguientes:
+ARTÍCULO CUARTO. Las disposiciones de vigencia anual relativas a la Ley de Hacienda del Estado de Querétaro, para el ejercicio fiscal 2019, serán las siguientes:
 
 I. Por la expedición de los oficios y certificaciones a que se refieren las fracciones III y IV del artículo 127 de la Ley de Hacienda del Estado de Querétaro, que realice la Dirección de Catastro respecto de bienes considerados como vivienda de interés social o popular, se causará un derecho equivalente a 1.25 UMA;
 
@@ -1942,9 +1864,9 @@ Marzo 5%
 
 III. Se cancelan los créditos fiscales por incosteabilidad en el cobro.
 
-Para efectos de esta fracción, se considerán créditos de cobro incosteable, aquellos cuyo importe histórico al 31 de diciembre de 2018, sea inferior o igual al equivalente en moneda nacional a 2000 unidades de inversión.
+Para efectos de esta fracción, se consideran créditos de cobro incosteable, aquellos cuyo importe histórico al 31 de diciembre de 2018, sea inferior o igual al equivalente en moneda nacional a 2000 unidades de inversión.
 
-Se cancelan los adeudos del Impuesto Sobre Tenencia o Uso de Vehículos, así como los derechos por control vehicular previstos en la Ley de Hacienda del Estado de Querétaro, generados por los ejercicios fiscales 2014 y anteriores.
+Se cancelan los adeudos del Impuesto Sobre Tenencia o Uso de Vehículos, así como los derechos por control vehicular previstos en la Ley de Hacienda del Estado de Querétaro, generados por los ejercicios fiscales 2014 y anteriores;
 
 IV. Las personas que resulten beneficiarias de los apoyos contenidos en el Programa de Apoyo a la Tenencia gozarán de una reducción en el impuesto sobre tenencia o uso de vehículos previsto en la Ley de Hacienda del Estado de Querétaro a su cargo, del noventa y nueve por ciento;
 
@@ -1970,7 +1892,7 @@ Los citados contribuyentes, tenedores o usuarios, para comprobar la vigencia de 
 
 VII. El impuesto sobre diversiones y espectáculos públicos a que se refiere el Capítulo Quinto, del Título Tercero, de la Ley de Hacienda del Estado de Querétaro, se reducirá en un 100%. En este caso, los contribuyentes no deberán cumplir con las obligaciones formales relativas a dicha contribución;
 
-VIII. Las obligaciones formales y sustantivas de los contribuyentes del Impuesto Sobre Loterías, Rifas, Sorteos, Concursos y Juegos con Apuestas, previsto por el Capítulo Sexto, del Título Tercero, de la Ley de Hacienda del Estado de Querétaro, se tendrán por cumplidas en su totalidad, por lo que se refiere a los ejercicios 2012, 2013 y 2014, en aquellos casos en los que hubiesen determinado y enterado dicho tributo correspondiente a los citados ejercicios fiscales, aplicando las deducciones a que se refieren los artículos 65, fracciones V y VI y 66, de la mencionada norma hacendaria en vigor a partir del 1° de enero del 2015;
+VIII. Las obligaciones formales y sustantivas de los contribuyentes del Impuesto Sobre Loterías, Rifas, Sorteos, Concursos y Juegos con Apuestas, previsto por el Capítulo Sexto, del Título Tercero, de la Ley de Hacienda del Estado de Querétaro, se tendrán por cumplidas en su totalidad, por lo que se refiere a los ejercicios 2012, 2013 y 2014, en aquellos casos en los que hubiesen determinado y enterado dicho tributo correspondiente a los citados ejercicios fiscales, aplicando las deducciones a que se refieren los artículos 65, fracciones V y VI y 66, de la mencionada norma hacendaria en vigor a partir del 1º de enero del 2015;
 
 IX. Los derechos previstos en los artículos 169 Bis y 169 Ter de la Ley de Hacienda del Estado de Querétaro, podrán reducirse en los términos que establezca el Manual de Procedimientos del Querétaro Centro de Congresos y Querétaro Teatro Metropolitano;
 
@@ -2012,65 +1934,35 @@ d) La inscripción de la cancelación de licencia de ejecución de obras de urba
 
 XIV. Las personas adultas mayores, los jubilados o pensionados y las personas con alguna discapacidad física que presenten la constancia correspondiente emitida por el Sistema Estatal para el Desarrollo Integral de la Familia, estarán exceptuadas del pago de los derechos relativos a la expedición de la constancia única de propiedad por parte del Registro Público de la Propiedad y del Comercio para efectos de obtener los beneficios previstos en las leyes municipales en materia del Impuesto Predial.
 
-*[N. DE E. DE CONFORMIDAD CON EL ARTÍCULO NOVENO DE LA LEY PUBLICADA EN EL P.O. DE 22 DE DICIEMBRE DE 2019, SE DEROGA LA LEY QUE REFORMA, ADICIONA Y DEROGA DIVERSOS ORDENAMIENTOS PUBLICADA EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUERÉTARO "LA SOMBRA DE ARTEAGA" DEL 03 DE OCTUBRE DE 2018 Y REFORMADA MEDIANTE DECRETOS PUBLICADOS EN EL MISMO ÓRGANO DE DIFUSIÓN OFICIAL EN FECHAS 19 DE DICIEMBRE DE 2018 Y 30 DE JUNIO DE 2019, POR LO QUE ESTOS TRANSITORIOS QUEDAN DEROGADOS.]*
+TRANSITORIOS 30 de junio de 2019 (P. O. No. 51)
 
-P.O. 30 DE JUNIO DE 2019.
+ARTÍCULO PRIMERO. La presente Ley entrará en vigor a partir del 1 de julio de 2019.
 
-*[N. DE E. TRANSITORIOS DE LA “LEY QUE REFORMA LOS ARTÍCULOS CUARTO Y QUINTO DE LA LEY QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE HACIENDA DEL ESTADO DE QUERÉTARO, DE LA LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE QUERÉTARO, DE LA LEY DE PLANEACIÓN DEL ESTADO DE QUERÉTARO, DE LA LEY QUE CREA EL INSTITUTO DE LA FUNCIÓN REGISTRAL DEL ESTADO DE QUERÉTARO Y DE LA LEY QUE EXPIDE LA LEY QUE CREA EL INSTITUTO DE LA FUNCIÓN REGISTRAL DEL ESTADO DE QUERÉTARO Y REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE HACIENDA DEL ESTADO DE QUERÉTARO, DEL CÓDIGO FISCAL DEL ESTADO DE QUERÉTARO, DE LA LEY DEL NOTARIADO DEL ESTADO DE QUERÉTARO, DE LA LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE QUERÉTARO, DE LA LEY DE HACIENDA DE LOS MUNICIPIOS DEL ESTADO DE QUERÉTARO, DE LA LEY DE ARCHIVOS DEL ESTADO DE QUERÉTARO, DEL CÓDIGO CIVIL DEL ESTADO DE QUERÉTARO, DEL CÓDIGO URBANO DEL ESTADO DE QUERÉTARO Y DE LA LEY QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE HACIENDA DEL ESTADO DE QUERÉTARO, DEL CÓDIGO FISCAL DEL ESTADO DE QUERÉTARO, DE LA LEY DE OBRA PÚBLICA DEL ESTADO DE QUERÉTARO, DE LA LEY DE ADQUISICIONES, ENAJENACIONES, ARRENDAMIENTOS Y CONTRATACIÓN DE SERVICIOS DEL ESTADO DE QUERÉTARO, DE LA LEY DE DEUDA PÚBLICA DEL ESTADO DE QUERÉTARO, DE LA LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE QUERÉTARO, DE LA LEY DE LA ADMINISTRACIÓN PÚBLICA PARAESTATAL DEL ESTADO DE QUERÉTARO Y DE LA LEY PARA EL DESARROLLO DE LOS JÓVENES DEL ESTADO DE QUERÉTARO, PUBLICADA EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUERÉTARO “LA SOMBRA DE ARTEAGA”, DE FECHA 19 DE DICIEMBRE DE 2018”.]*
+ARTÍCULO SEGUNDO. Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
 
-**Artículo PRIMERO.**
+ARTÍCULO TERCERO. Se autoriza a la Secretaría de Planeación y Finanzas del Poder Ejecutivo del Estado de Querétaro, para realizar las adecuaciones presupuestales necesarias a efecto de dar cumplimiento a lo dispuesto en la presente Ley.
 
-La presente Ley entrará en vigor a partir del 1 de julio de 2019.
+ARTÍCULO CUARTO. Atento a lo establecido en los Artículos Transitorios Segundo y Cuarto, primer párrafo, de la Ley que crea el Instituto de la Función Registral del Estado de Querétaro, y de conformidad con la fracción III del artículo 54 de la Ley de la Administración Pública Paraestatal del Estado de Querétaro, el Consejo Directivo de dicho organismo descentralizado deberá sesionar, previo al 1 de enero de 2020.
 
-**Artículo SEGUNDO.**
+ARTÍCULO QUINTO. Remítase al titular del Poder Ejecutivo del Estado de Querétaro para su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
 
-Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
+TRANSITORIOS 22 de diciembre de 2019 (P. O. No. 91)
 
-**Artículo TERCERO.**
+ARTÍCULO PRIMERO. La presente Ley entrará en vigor el 1 de enero de 2020.
 
-Se autoriza a la Secretaría de Planeación y Finanzas del Poder Ejecutivo del Estado de Querétaro, para realizar las adecuaciones presupuestales necesarias a efecto de dar cumplimiento a lo dispuesto en la presente Ley.
+ARTÍCULO SEGUNDO. Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
 
-**Artículo CUARTO.**
-
-Atento a lo establecido en los Artículos Transitorios Segundo y Cuarto, primer párrafo, de la Ley que crea el Instituto de la Función Registral del Estado de Querétaro, y de conformidad con la fracción III del artículo 54 de la Ley de la Administración Pública Paraestatal del Estado de Querétaro, el Consejo Directivo de dicho organismo descentralizado deberá sesionar, previo al 1 de enero de 2020.
-
-**Artículo QUINTO.**
-
-Remítase al titular del Poder Ejecutivo del Estado de Querétaro para su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
-
-P.O. 22 DE DICIEMBRE DE 2019.
-
-*[N. DE E. TRANSITORIOS DE LA “LEY QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE HACIENDA DEL ESTADO DE QUERÉTARO, DE LA LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE QUERÉTARO, DE LA LEY DE PLANEACIÓN DEL ESTADO DE QUERÉTARO, DE LA LEY PARA EL MANEJO DE LOS RECURSOS PÚBLICOS DEL ESTADO DE QUERÉTARO, DE LA LEY DE ADQUISICIONES, ENAJENACIONES, ARRENDAMIENTOS Y CONTRATACIÓN DE SERVICIOS DEL ESTADO DE QUERÉTARO, DEL CÓDIGO FISCAL DEL ESTADO DE QUERÉTARO, DE LA LEY ORGÁNICA MUNICIPAL DEL ESTADO DE QUERÉTARO, DE LA LEY DE CAMBIO CLIMÁTICO PARA EL ESTADO DE QUERÉTARO, Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY QUE EXPIDE LA LEY QUE CREA EL INSTITUTO DE LA FUNCIÓN REGISTRAL DEL ESTADO DE QUERÉTARO Y REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE HACIENDA DEL ESTADO DE QUERÉTARO, DEL CÓDIGO FISCAL DEL ESTADO DE QUERÉTARO, DE LA LEY DEL NOTARIADO DEL ESTADO DE QUERÉTARO, DE LA LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE QUERÉTARO, DE LA LEY DE HACIENDA DE LOS MUNICIPIOS DEL ESTADO DE QUERÉTARO, DE LA LEY DE ARCHIVOS DEL ESTADO DE QUERÉTARO, DEL CÓDIGO CIVIL DEL ESTADO DE QUERÉTARO, DEL CÓDIGO URBANO DEL ESTADO DE QUERÉTARO Y DE LA LEY QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE HACIENDA DEL ESTADO DE QUERÉTARO, DEL CÓDIGO FISCAL DEL ESTADO DE QUERÉTARO, DE LA LEY DE OBRA PÚBLICA DEL ESTADO DE QUERÉTARO, DE LA LEY DE ADQUISICIONES, ENAJENACIONES, ARRENDAMIENTOS Y CONTRATACIÓN DE SERVICIOS DEL ESTADO DE QUERÉTARO, DE LA LEY DE DEUDA PÚBLICA DEL ESTADO DE QUERÉTARO, DE LA LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE QUERÉTARO, DE LA LEY DE ADMINISTRACIÓN PÚBLICA PARAESTATAL DEL ESTADO DE QUERÉTARO Y DE LA LEY PARA EL DESARROLLO DE LOS JÓVENES DEL ESTADO DE QUERÉTARO, PUBLICADA EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUERÉTARO “LA SOMBRA DE ARTEAGA” DEL 03 DE OCTUBRE DE 2018 Y REFORMADA MEDIANTE DECRETOS PUBLICADOS EN EL MISMO ÓRGANO DE DIFUSIÓN OFICIAL EN FECHAS 19 DE DICIEMBRE DE 2018 Y 30 DE JUNIO DE 2019”.]*
-
-**Artículo PRIMERO.**
-
-La presente Ley entrará en vigor el 1 de enero de 2020.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
-
-**Artículo TERCERO.**
-
-Con relación a las reformas de los artículos 4 y 36 de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro relativas a la Unidad de Comunicación Social y Atención Ciudadana, las alusiones a la Coordinación de Comunicación Social contenidas en otras disposiciones legales y reglamentarias, administrativas, así como en cualquier otro instrumento jurídico, se entenderán hechas a dicha Unidad, debiéndose expedir las disposiciones reglamentarias que resulten necesarias para el cumplimiento de lo dispuesto en esta Ley.
+ARTÍCULO TERCERO. Con relación a las reformas de los artículos 4 y 36 de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro relativas a la Unidad de Comunicación Social y Atención Ciudadana, las alusiones a la Coordinación de Comunicación Social contenidas en otras disposiciones legales y reglamentarias, administrativas, así como en cualquier otro instrumento jurídico, se entenderán hechas a dicha Unidad, debiéndose expedir las disposiciones reglamentarias que resulten necesarias para el cumplimiento de lo dispuesto en esta Ley.
 
 Los asuntos en trámite o procedimientos iniciados ante la Coordinación de Comunicación Social que se encuentren pendientes de atender o de resolución a la entrada en vigor de la presente Ley, serán sustanciados por la Unidad de Comunicación Social y Atención Ciudadana.
 
-**Artículo CUARTO.**
+ARTÍCULO CUARTO. De conformidad con lo previsto en el Artículo Noveno de la presente Ley, se extingue el organismo público descentralizado del Poder Ejecutivo del Estado de Querétaro, denominado Instituto de la Función Registral del Estado de Querétaro, creado mediante Ley publicada el 3 de octubre de 2018 en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
 
-De conformidad con lo previsto en el Artículo Noveno de la presente Ley, se extingue el organismo público descentralizado del Poder Ejecutivo del Estado de Querétaro, denominado Instituto de la Función Registral del Estado de Querétaro, creado mediante Ley publicada el 3 de octubre de 2018 en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
+ARTÍCULO QUINTO. Se autoriza al Director del Registro Público de la Propiedad y del Comercio a efecto de que realice los trámites correspondientes a la cancelación de los registros fiscales y administrativos que se hubiesen generado para efectos de la operación del Instituto de la Función Registral del Estado de Querétaro, así como para la terminación de los instrumentos jurídicos que se hubiesen celebrado con las instituciones financieras para su entrada en operación.
 
-**Artículo QUINTO.**
+ARTÍCULO SEXTO. Las alusiones al Instituto de la Función Registral del Estado de Querétaro contenidas en otras disposiciones legales y reglamentarias, administrativas, así como en cualquier otro instrumento jurídico, se entenderán hechas al Registro Público de la Propiedad y del Comercio, así como al Archivo General de Notarías, ambos del Estado Libre y Soberano de Querétaro, cuando de acuerdo al contexto y al ámbito competencial que corresponda, se refieran a dicho Registro o Archivo.
 
-Se autoriza al Director del Registro Público de la Propiedad y del Comercio a efecto de que realice los trámites correspondientes a la cancelación de los registros fiscales y administrativos que se hubiesen generado para efectos de la operación del Instituto de la Función Registral del Estado de Querétaro, así como para la terminación de los instrumentos jurídicos que se hubiesen celebrado con las instituciones financieras para su entrada en operación.
-
-**Artículo SEXTO.**
-
-Las alusiones al Instituto de la Función Registral del Estado de Querétaro contenidas en otras disposiciones legales y reglamentarias, administrativas, así como en cualquier otro instrumento jurídico, se entenderán hechas al Registro Público de la Propiedad y del Comercio, así como al Archivo General de Notarías, ambos del Estado Libre y Soberano de Querétaro, cuando de acuerdo al contexto y al ámbito competencial que corresponda, se refieran a dicho Registro o Archivo.
-
-**Artículo SÉPTIMO.**
-
-Las disposiciones de vigencia anual relativas a la Ley de Hacienda del Estado de Querétaro, para el ejercicio fiscal 2020, serán las siguientes:
+ARTÍCULO SÉPTIMO. Las disposiciones de vigencia anual relativas a la Ley de Hacienda del Estado de Querétaro, para el ejercicio fiscal 2020, serán las siguientes:
 
 I. Por la expedición de los oficios y certificaciones a que se refieren las fracciones III y IV del artículo 127 de la Ley de Hacienda del Estado de Querétaro, que realice la Dirección de Catastro respecto de bienes considerados como vivienda de interés social o popular, se causará un derecho equivalente a 1.25 UMA;
 
@@ -2158,53 +2050,29 @@ XIV. Las personas adultas mayores, los jubilados o pensionados y las personas co
 
 XV. Los recursos derivados de aprovechamientos relativos al concepto de multas y sanciones, por incumplimiento a las disposiciones en materia de verificación vehicular, se destinarán al Fondo para la Protección Ambiental y el Desarrollo Sustentable en Querétaro, a que se refiere la Ley de Protección Ambiental para el Desarrollo Sustentable del Estado de Querétaro y los Programas que se financien con dicho Fondo.
 
-P.O. 22 DE DICIEMBRE DE 2022.
+TRANSITORIOS 22 de diciembre de 2022 (P. O. No. 89)
 
-*[N. DE E. TRANSITORIOS DE LA “LEY QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE HACIENDA DEL ESTADO DE QUERÉTARO, DE LA LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE QUERÉTARO, DE LA LEY DE LA ADMINISTRACIÓN PÚBLICA PARAESTATAL DEL ESTADO DE QUERÉTARO, DE LA LEY DE HACIENDA DE LOS MUNICIPIOS DEL ESTADO DE QUERÉTARO, DEL CÓDIGO FISCAL DEL ESTADO DE QUERÉTARO, DE LA LEY DE PROCEDIMIENTOS ADMINISTRATIVOS DEL ESTADO DE QUERÉTARO, DE LA LEY DE ADQUISICIONES, ENAJENACIONES, ARRENDAMIENTOS Y CONTRATACIÓN DE SERVICIOS DEL ESTADO DE QUERÉTARO Y DE LA LEY DE COORDINACIÓN FISCAL ESTATAL INTERMUNICIPAL DEL ESTADO DE QUERÉTARO”.]*
+ARTÍCULO PRIMERO. La presente Ley entrará en vigor el 1 de enero de 2023, bajo las modalidades previstas en ésta disposición y los artículos subsecuentes. (Ref. P. O. No. 5, 27-I-23)
 
-*REFORMADO, P.O. 27 DE ENERO DE 2023*
+Las disposiciones referentes a las reformas y adiciones a las fracciones XXXIV y XXXIII del artículo 22 de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro y las reformas a las fracciones XIII del artículo 54 y VII del artículo 55 de la Ley de la Administración Pública Paraestatal del Estado de Querétaro, entrarán en vigor 6 seis meses después de la fecha indicada en el párrafo que antecede. (Ref. P. O. No. 5, 27-I-23)
 
-**Artículo PRIMERO.**
+ARTÍCULO SEGUNDO. Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
 
-La presente Ley entrará en vigor el 1 de enero de 2023, bajo las modalidades previstas en ésta disposición y los artículos subsecuentes.
+ARTÍCULO TERCERO. A partir de la entrada en vigor de la presente Ley, quedarán suspendidas para el Ejercicio Fiscal 2023, las disposiciones relativas al impuesto sobre diversiones y espectáculos públicos previsto en el Capítulo Quinto del Título Tercero de la Ley de Hacienda del Estado de Querétaro, respecto de la circunscripción territorial de aquellos Municipios en cuyas Leyes de Ingresos se prevea el impuesto de entretenimientos públicos municipales y que tengan celebrado convenio de colaboración en materia fiscal con el Poder Ejecutivo del Estado, en el que se establezcan las bases para la recaudación de dicho impuesto municipal, de conformidad con lo establecido en la Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétaro. (Fe de erratas según oficio SSP/876/23/LX emitido por la Presidenta de la Mesa Directiva de la LX Legislatura del Estado de Querétaro, publicado en el P. O. No. 21, 31-III-23)
 
-Las disposiciones referentes a las reformas y adiciones a las fracciones XXXIV y XXXIII del artículo 22 de la Ley Orgánica del Poder Ejecutivo del Estado de Querétaro y las reformas a las fracciones XIII del artículo 54 y VII del artículo 55 de la Ley de la Administración Pública Paraestatal del Estado de Querétaro, entrarán en vigor 6 seis meses después de la fecha indicada en el párrafo que antecede.
+Las obligaciones nacidas antes de la entrada en vigor de la presente Ley por concepto del impuesto sobre diversiones y espectáculos públicos previsto en el Capítulo Quinto del Título Tercero de la Ley de Hacienda del Estado de Querétaro, deberán cumplirse en los términos previstos en dicha Ley respecto de los montos, formas y plazos establecidos, así como en las demás disposiciones fiscales estatales. (Fe de erratas según oficio SSP/876/23/LX emitido por la Presidenta de la Mesa Directiva de la LX Legislatura del Estado de Querétaro, publicado en el P.
 
-**Artículo SEGUNDO.**
+O. No. 21, 31-III-23) Los procedimientos iniciados con anterioridad a la entrada en vigor de la presente Ley, deberán substanciarse y resolverse en términos de las disposiciones fiscales estatales vigentes hasta el 31 de diciembre de 2022.
 
-Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
+ARTÍCULO CUARTO. Los retenedores a que se refiere el artículo 44, párrafo tercero, de la Ley de Hacienda del Estado de Querétaro, que hayan iniciado operaciones de manera previa a la entrada en vigor de esta Ley, darán cumplimiento a la obligación prevista en el párrafo cuarto del citado numeral, dentro de los 10 días siguientes a que cobre vigencia la misma.
 
-(F. DE E., P.O. 31 DE MARZO DE 2023)
+ARTÍCULO QUINTO. Derogado. (P. O. No. 5, 27-I-23)
 
-**Artículo TERCERO.**
+ARTÍCULO SEXTO. Derogado. (P. O. No. 5, 27-I-23)
 
-A partir de la entrada en vigor de la presente Ley, quedarán suspendidas para el Ejercicio Fiscal 2023, las disposiciones relativas al impuesto sobre diversiones y espectáculos públicos previsto en el Capítulo Quinto del Título Tercero de la Ley de Hacienda del Estado de Querétaro, respecto de la circunscripción territorial de aquellos Municipios en cuyas Leyes de Ingresos se prevea el impuesto de entretenimientos públicos municipales y que tengan celebrado convenio de colaboración en materia fiscal con el Poder Ejecutivo del Estado, en el que se establezcan las bases para la recaudación de dicho impuesto municipal, de conformidad con lo establecido en la Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétaro.
+ARTÍCULO SÉPTIMO. Derogado. (P. O. No. 5, 27-I-23)
 
-(F. DE E., P.O. 31 DE MARZO DE 2023)
-
-Las obligaciones nacidas antes de la entrada en vigor de la presente Ley por concepto del impuesto sobre diversiones y espectáculos públicos previsto en el Capítulo Quinto del Título Tercero de la Ley de Hacienda del Estado de Querétaro, deberán cumplirse en los términos previstos en dicha Ley respecto de los montos, formas y plazos establecidos, así como en las demás disposiciones fiscales estatales.
-
-Los procedimientos iniciados con anterioridad a la entrada en vigor de la presente Ley, deberán substanciarse y resolverse en términos de las disposiciones fiscales estatales vigentes hasta el 31 de diciembre de 2022.
-
-**Artículo CUARTO.**
-
-Los retenedores a que se refiere el artículo 44, párrafo tercero, de la Ley de Hacienda del Estado de Querétaro, que hayan iniciado operaciones de manera previa a la entrada en vigor de esta Ley, darán cumplimiento a la obligación prevista en el párrafo cuarto del citado numeral, dentro de los 10 días siguientes a que cobre vigencia la misma.
-
-**Artículo QUINTO.**
-
-(DEROGADO, P.O. 27 DE ENERO DE 2023)
-
-**Artículo SEXTO.**
-
-(DEROGADO, P.O. 27 DE ENERO DE 2023)
-
-**Artículo SÉPTIMO.**
-
-(DEROGADO, P.O. 27 DE ENERO DE 2023)
-
-**Artículo OCTAVO.**
-
-Dentro de los otros ingresos derivados del Sistema de Colaboración Administrativa Estatal Intermunicipal previstos en el segundo párrafo del artículo 2 de la Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétaro, se incluyen los relativos a la recaudación que obtenga el Estado por concepto del impuesto por la prestación del servicio de hospedaje establecido en la Ley de Hacienda del Estado de Querétaro, la cual será distribuida entre los municipios que cumplan con los siguientes elementos de elegibilidad:
+ARTÍCULO OCTAVO. Dentro de los otros ingresos derivados del Sistema de Colaboración Administrativa Estatal Intermunicipal previstos en el segundo párrafo del artículo 2 de la Ley de Coordinación Fiscal Estatal Intermunicipal del Estado de Querétaro, se incluyen los relativos a la recaudación que obtenga el Estado por concepto del impuesto por la prestación del servicio de hospedaje establecido en la Ley de Hacienda del Estado de Querétaro, la cual será distribuida entre los municipios que cumplan con los siguientes elementos de elegibilidad:
 
 I. Consideren en su Ley de Ingresos el cobro del impuesto que tenga por objeto el uso de la propiedad inmobiliaria destinada para la prestación de servicios de hospedaje.
 
@@ -2216,25 +2084,15 @@ La fórmula de distribución de la recaudación obtenida por concepto del impues
 
 La Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro pondrá a disposición de los municipios el convenio al que hace referencia el artículo 33 de la presente Ley para su firma en su caso, a más tardar el último día hábil del mes de enero de 2023.
 
-**Artículo NOVENO.**
+ARTÍCULO NOVENO. Para efectos del impuesto de entretenimientos públicos municipales previsto en la Ley de Hacienda de los Municipios del Estado de Querétaro, tratándose de entretenimientos públicos que se ofrezcan gratuitamente, pero que se condicione el acceso del público a la compra de un artículo en promoción, se tomará como base del impuesto el 50% del valor del artículo promocionado.
 
-Para efectos del impuesto de entretenimientos públicos municipales previsto en la Ley de Hacienda de los Municipios del Estado de Querétaro, tratándose de entretenimientos públicos que se ofrezcan gratuitamente, pero que se condicione el acceso del público a la compra de un artículo en promoción, se tomará como base del impuesto el 50% del valor del artículo promocionado.
+ARTÍCULO DÉCIMO. Derogado. (P. O. No. 5, 27-I-23)
 
-**Artículo DÉCIMO.**
+ARTÍCULO DÉCIMO PRIMERO. Respecto a la contribución obtenida por la prestación del servicio de transporte a demanda, se estará a lo dispuesto en el Título Tercero Bis de la Ley de la Agencia de Movilidad y Modalidades de Transporte Público para el Estado de Querétaro.
 
-(DEROGADO, P.O. 27 DE ENERO DE 2023)
+ARTÍCULO DÉCIMO SEGUNDO. Para efectos del artículo 57 BIS, del Código Fiscal del Estado de Querétaro, podrá tenerse como positiva la opinión de cumplimiento que genere la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro, respecto de aquellas obligaciones que se encuentren vinculadas con una autorización de pago, en parcialidades o diferido, de créditos fiscales, realizando las anotaciones correspondientes.
 
-**Artículo DÉCIMO PRIMERO.**
-
-Respecto a la contribución obtenida por la prestación del servicio de transporte a demanda, se estará a lo dispuesto en el Título Tercero Bis de la Ley de la Agencia de Movilidad y Modalidades de Transporte Público para el Estado de Querétaro.
-
-**Artículo DÉCIMO SEGUNDO.**
-
-Para efectos del artículo 57 BIS, del Código Fiscal del Estado de Querétaro, podrá tenerse como positiva la opinión de cumplimiento que genere la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro, respecto de aquellas obligaciones que se encuentren vinculadas con una autorización de pago, en parcialidades o diferido, de créditos fiscales, realizando las anotaciones correspondientes.
-
-**Artículo DÉCIMO TERCERO.**
-
-Las disposiciones de vigencia anual relativas a la Ley de Hacienda del Estado de Querétaro, para el ejercicio fiscal 2023, serán las siguientes:
+ARTÍCULO DÉCIMO TERCERO. Las disposiciones de vigencia anual relativas a la Ley de Hacienda del Estado de Querétaro, para el ejercicio fiscal 2023, serán las siguientes:
 
 I. Por la expedición de los oficios y certificaciones a que se refieren las fracciones III y IV del artículo 127 de la Ley de Hacienda del Estado de Querétaro, se autoriza a la Dirección de Catastro adscrita a la Secretaría de Finanzas, a realizar la aplicación del cobro del derecho equivalente a 1.25 UMA, respecto de bienes considerados como vivienda de interés social o popular;
 
@@ -2358,7 +2216,9 @@ XXVII. Los contribuyentes de los impuestos establecidos en las Secciones II, III
 
 XXVIII. Los recursos obtenidos en términos de lo previsto en el Capítulo Noveno del Título Tercero de la Ley de Hacienda del Estado de Querétaro, serán destinados principalmente a obras de infraestructura en el Estado, así como para proyectos ambientales;
 
-XXIX. Se autoriza a la Secretaria de Finanzas del Poder Ejecutivo del Estado de Querétaro, para la aplicación de estímulos fiscales de hasta el veinte por ciento por concepto del impuesto por remediación ambiental en la extracción de materiales, establecido en el artículo 83 BIS-5 de la Ley de Hacienda del Estado de Querétaro, en términos de los lineamientos que para tal efecto se emitan.
+XXIX. Se autoriza a la Secretaria de Finanzas del Poder Ejecutivo del Estado de Querétaro, para la aplicación de estímulos fiscales de hasta el veinte por ciento por concepto del impuesto por remediación ambiental en la extracción de materiales, establecido en el
+
+artículo 83 BIS-5 de la Ley de Hacienda del Estado de Querétaro, en términos de los lineamientos que para tal efecto se emitan.
 
 XXX. En el caso de los derechos que se causen en términos de la Ley de Hacienda del Estado de Querétaro, se utilizará la Unidad de Medida y Actualización para su determinación y cálculo, de conformidad con lo establecido en la Ley de la Unidad de Medida y Actualización del Estado de Querétaro y demás disposiciones que al efecto resulten aplicables.
 
@@ -2368,104 +2228,54 @@ XXXI. Los aprovechamientos generados por la Secretaría de Seguridad Ciudadana p
 
 XXXII. Para los Asentamientos en proceso de regularización con la Comisión de Regularización de la Tenencia de la Tierra (CORETT), actualmente Instituto Nacional del Suelo Sustentable (INSUS), con el Instituto de la Vivienda del Estado de Querétaro (IVEQ) o la Secretaría de Desarrollo Social del Estado de Querétaro (SEDESOQ), o cualquier otro programa de regularización del Estado o de los Municipios en dicha materia podrán contar con estímulos fiscales previa validación de la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro.
 
-**Artículo DECIMO.**
+ARTÍCULO DECIMO. Envíese al titular del Poder Ejecutivo del Estado, para su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
 
-(SIC). Envíese al titular del Poder Ejecutivo del Estado, para su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
+TRANSITORIOS 27 de enero de 2023 (P. O. No. 5)
 
-P.O. 27 DE ENERO DE 2023.
+Artículo Primero. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
 
-*[N. DE E. TRANSITORIOS DE LA "LEY QUE ADICIONA UN PÁRRAFO AL ARTÍCULO 38 BIS DE LA LEY DE EDUCACIÓN DEL ESTADO DE QUERÉTARO, Y REFORMA DIVERSAS DISPOSICIONES EN MATERIA DE TECNOLOGÍAS DE LA INFORMACIÓN".]*
+Artículo Segundo. Se derogan todas aquellas disposiciones de igual o menor jerarquía que se opongan a la presente Ley.
 
-**Artículo Primero.**
+Artículo Tercero. Envíese al titular del Poder Ejecutivo del Estado de Querétaro, para su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
 
-La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro "La Sombra de Arteaga".
+TRANSITORIOS 22 de marzo de 2024 (P. O. No. 21)
 
-**Artículo Segundo.**
+Artículo Primero. La presente Ley entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”
 
-Se derogan todas aquellas disposiciones de igual o menor jerarquía que se opongan a la presente Ley.
+El Instituto Registral y Catastral del Estado de Querétaro iniciará operaciones el 01 de enero de 2025. (Ref. P. O. No. 90, 20-IX-24)
 
-**Artículo Tercero.**
+Para tal efecto, se deberán realizar todas las gestiones administrativas y legales que se requieran previo al inicio de operaciones que permitan la correcta integración, formalización, operación y cumplimiento de lo establecido en la presente Ley y demás disposiciones aplicables. (Adición P. O. No. 90, 20-IX-24)
 
-Envíese al titular del Poder Ejecutivo del Estado de Querétaro, para su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro "La Sombra de Arteaga".
+Artículo Segundo. El Director General del Instituto Registral y Catastral del Estado de Querétaro deberá realizar de inmediato los trámites correspondientes para la obtención de los registros fiscales y administrativos que exijan las disposiciones legales, para la debida operación de la entidad paraestatal, así como de las cuentas bancarias, convenios y demás instrumentos jurídicos con instituciones públicas y privadas para el cumplimiento de su objeto.
 
-P.O. 22 DE MARZO DE 2024.
-
-*[N. DE E. TRANSITORIOS DE LA “LEY QUE CREA LA LEY DEL INSTITUTO REGISTRAL Y CATASTRAL DEL ESTADO DE QUERÉTARO Y REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE QUERÉTARO; DE LA LEY REGISTRAL DEL ESTADO DE QUERÉTARO; DE LA LEY DEL NOTARIADO DEL ESTADO DE QUERÉTARO; DE LA LEY DE CATASTRO PARA EL ESTADO DE QUERÉTARO; DE LA LEY DE HACIENDA DEL ESTADO DE QUERÉTARO; DE LA LEY DE VALUACIÓN INMOBILIARIO PARA EL ESTADO DE QUERÉTARO; DE LA LEY DE INSTITUCIONES DE ASISTENCIA PRIVADA DEL ESTADO DE QUERÉTARO; LEY DE HACIENDA DE LOS MUNICIPIOS DEL ESTADO DE QUERÉTARO, CÓDIGO DE PROCEDIMIENTOS CIVILES DEL ESTADO DE QUERÉTARO; LEY DE EXPROPIACIÓN DEL ESTADO DE QUERÉTARO, LEY DE FIRMA ELECTRÓNICA AVANZADA PARA EL ESTADO DE QUERÉTARO; Y DEL CÓDIGO CIVIL DEL ESTADO DE QUERÉTARO, EN MATERIA REGISTRAL Y CATASTRAL EN EL ESTADO DE QUERÉTARO”.]*
-
-**Artículo Primero.**
-
-La presente Ley entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”
-
-*REFORMADO, P.O. 20 DE SEPTIEMBRE DE 2024*
-
-El Instituto Registral y Catastral del Estado de Querétaro iniciará operaciones el 01 de enero de 2025.
-
-*ADICIONADO, P.O. 20 DE SEPTIEMBRE DE 2024*
-
-Para tal efecto, se deberán realizar todas las gestiones administrativas y legales que se requieran previo al inicio de operaciones que permitan la correcta integración, formalización, operación y cumplimiento de lo establecido en la presente Ley y demás disposiciones aplicables.
-
-**Artículo Segundo.**
-
-El Director General del Instituto Registral y Catastral del Estado de Querétaro deberá realizar de inmediato los trámites correspondientes para la obtención de los registros fiscales y administrativos que exijan las disposiciones legales, para la debida operación de la entidad paraestatal, así como de las cuentas bancarias, convenios y demás instrumentos jurídicos con instituciones públicas y privadas para el cumplimiento de su objeto.
-
-**Artículo Tercero.**
-
-Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
+Artículo Tercero. Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
 
 No obstante, las disposiciones administrativas tales como Reglamentos, Lineamientos o Manuales que regulen el funcionamiento del Registro Público de la Propiedad del Estado adscrito a la Secretaría de Gobierno del Poder Ejecutivo del Estado y la Dirección del Catastro adscrita a la Secretaría de Finanzas del Poder Ejecutivo del Estado, seguirán vigentes hasta en tanto se emitan las disposiciones que las sustituyan.
 
-**Artículo Cuarto.**
+Artículo Cuarto. Todas las referencias en las disposiciones jurídicas y administrativas del Registro Público del Estado de Querétaro, Registro Público de la Propiedad y del Comercio, Registro Público de la Propiedad, Registro Público de la Propiedad y el Comercio del Estado de Querétaro, se entenderán realizadas a favor del Instituto Registral y Catastral del Estado de Querétaro, y en lo conducente, al Registro Público de la Propiedad, adscrito al Instituto.
 
-Todas las referencias en las disposiciones jurídicas y administrativas del Registro Público del Estado de Querétaro, Registro Público de la Propiedad y del Comercio, Registro Público de la Propiedad, Registro Público de la Propiedad y el Comercio del Estado de Querétaro, se entenderán realizadas a favor del Instituto Registral y Catastral del Estado de Querétaro, y en lo conducente, al Registro Público de la Propiedad, adscrito al Instituto.
+Artículo Quinto. Todas las referencias en las disposiciones jurídicas y administrativas de la Dirección de Catastro, Dirección de Catastro Estatal, Dirección de Catastro del Estado, Dirección de Catastro adscrita a la Secretaría de Finanzas, se entenderán realizadas a favor del Instituto Registral y Catastral del Estado de Querétaro, y en lo conducente, a la Dirección de Catastro, adscrita al Instituto.
 
-**Artículo Quinto.**
+Artículo Sexto. Los procedimientos y trámites iniciados por la Dirección de Catastro adscrita a la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro con anterioridad al inicio de funciones del Instituto Registral y Catastral del Estado de Querétaro, serán sustanciados y concluidos con todos sus alcances, efectos y facultades por el citado Instituto, atendiendo a su competencia.
 
-Todas las referencias en las disposiciones jurídicas y administrativas de la Dirección de Catastro, Dirección de Catastro Estatal, Dirección de Catastro del Estado, Dirección de Catastro adscrita a la Secretaría de Finanzas, se entenderán realizadas a favor del Instituto Registral y Catastral del Estado de Querétaro, y en lo conducente, a la Dirección de Catastro, adscrita al Instituto.
+Artículo Séptimo. Los procedimientos y trámites iniciados por el Registro Público de la Propiedad adscrito a la Secretaría de Gobierno del Poder Ejecutivo del Estado de Querétaro con anterioridad al inicio de funciones del Instituto Registral y Catastral del Estado de Querétaro, serán sustanciados y concluidos con todos sus alcances, efectos y facultades por el citado Instituto, atendiendo a su competencia.
 
-**Artículo Sexto.**
-
-Los procedimientos y trámites iniciados por la Dirección de Catastro adscrita a la Secretaría de Finanzas del Poder Ejecutivo del Estado de Querétaro con anterioridad al inicio de funciones del Instituto Registral y Catastral del Estado de Querétaro, serán sustanciados y concluidos con todos sus alcances, efectos y facultades por el citado Instituto, atendiendo a su competencia.
-
-**Artículo Séptimo.**
-
-Los procedimientos y trámites iniciados por el Registro Público de la Propiedad adscrito a la Secretaría de Gobierno del Poder Ejecutivo del Estado de Querétaro con anterioridad al inicio de funciones del Instituto Registral y Catastral del Estado de Querétaro, serán sustanciados y concluidos con todos sus alcances, efectos y facultades por el citado Instituto, atendiendo a su competencia.
-
-**Artículo Octavo.**
-
-Los recursos materiales, humanos y financieros con los que cuentan el Registro Público de la Propiedad adscrito a la Secretaría de Gobierno del Poder Ejecutivo del Estado, así como la Dirección de Catastro adscrita a la Secretaría de Finanzas del Poder Ejecutivo del Estado, se trasladarán al organismo público descentralizado denominado Instituto Registral y Catastral del Estado de Querétaro.
+Artículo Octavo. Los recursos materiales, humanos y financieros con los que cuentan el Registro Público de la Propiedad adscrito a la Secretaría de Gobierno del Poder Ejecutivo del Estado, así como la Dirección de Catastro adscrita a la Secretaría de Finanzas del Poder Ejecutivo del Estado, se trasladarán al organismo público descentralizado denominado Instituto Registral y Catastral del Estado de Querétaro.
 
 Los trabajadores del Registro Público de la Propiedad, así como de la Dirección de Catastro, que por virtud de la presente Ley se transferirán al organismo público descentralizado denominado Instituto Registral y Catastral del Estado de Querétaro, conservando los de base sus derechos laborales, de conformidad con las disposiciones aplicables.
 
-**Artículo Noveno.**
+Artículo Noveno. En tanto se emitan las disposiciones normativas, reglamentarias y administrativas que regulan la operación y funcionamiento del Instituto Registral y Catastral del Estado de Querétaro, continuarán vigentes los reglamentos, lineamientos, manuales, normas técnicas y demás normatividad del Registro Público de la Propiedad y la Dirección de Catastro. Artículo Décimo. A partir de la entrada en vigencia de la presente Ley, todas las referencias al Sistema Integral Registral y al Sistema de Catastro e Información Territorial, se entenderán hechas en lo conducente, al Sistema de Información Registral y de Catastro e Información Territorial.
 
-En tanto se emitan las disposiciones normativas, reglamentarias y administrativas que regulan la operación y funcionamiento del Instituto Registral y Catastral del Estado de Querétaro, continuarán vigentes los reglamentos, lineamientos, manuales, normas técnicas y demás normatividad del Registro Público de la Propiedad y la Dirección de Catastro.
+Artículo Decimoprimero. Todas las referencias en las disposiciones jurídicas y administrativas hechas a valuador, valuadores, perito valuador, se entenderán realizadas a tasador, tasadores o perito tasador.
 
-**Artículo Décimo.**
+De igual forma, todas las referencias en las disposiciones jurídicas y administrativas hechas al Consejo de Valuadores del Estado de Querétaro, se entenderán realizas a favor de Consejo de Tasadores del Estado de Querétaro.
 
-A partir de la entrada en vigencia de la presente Ley, todas las referencias al Sistema Integral Registral y al Sistema de Catastro e Información Territorial, se entenderán hechas en lo conducente, al Sistema de Información Registral y de Catastro e Información Territorial.
+Artículo Decimosegundo. Derogado. (P. O. No. 90, 20-IX-24)
 
-**Artículo Decimoprimero.**
+TRANSITORIOS 20 de septiembre de 2024 (P. O. No. 90)
 
-Todas las referencias en las disposiciones jurídicas y administrativas hechas a valuador, valuadores, perito valuador, se entenderán realizadas a tasador, tasadores o perito tasador.
+Primero. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.
 
-De igual forma, todas las referencias en las disposiciones jurídicas y administrativas hechas al Consejo de Valuadores del Estado de Querétaro, se entenderán realizas (sic) a favor de (sic) Consejo de Tasadores del Estado de Querétaro.
+Segundo. Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
 
-**Artículo Decimosegundo.**
-
-(DEROGADO, P.O. 20 DE SEPTIEMBRE DE 2024)
-
-P.O. 20 DE SEPTIEMBRE DE 2024.
-
-*[N. DE E. TRANSITORIOS DE LA “LEY QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA LEY DEL INSTITUTO REGISTRAL Y CATASTRAL DEL ESTADO DE QUERÉTARO, DE LA LEY REGISTRAL DEL ESTADO DE QUERÉTARO, DE LA LEY DE CATASTRO PARA EL ESTADO DE QUERÉTARO, DE LA LEY DE VALUACIÓN INMOBILIARIA PARA EL ESTADO DE QUERÉTARO Y DE LA LEY QUE CREA LA LEY DEL INSTITUTO REGISTRAL Y CATASTRAL DEL ESTADO DE QUERÉTARO Y REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE QUERÉTARO; DE LA LEY REGISTRAL DEL ESTADO DE QUERÉTARO; DE LA LEY DEL NOTARIADO DEL ESTADO DE QUERÉTARO; DE LA LEY DE CATASTRO PARA EL ESTADO DE QUERÉTARO; DE LA LEY DE HACIENDA DEL ESTADO DE QUERÉTARO; DE LA LEY DE VALUACIÓN INMOBILIARIA PARA EL ESTADO DE QUERÉTARO; DE LA LEY DE INSTITUCIONES DE ASISTENCIA PRIVADA DEL ESTADO DE QUERÉTARO; LEY DE HACIENDA DE LOS MUNICIPIOS DEL ESTADO DE QUERÉTARO, CÓDIGO DE PROCEDIMIENTOS CIVILES DEL ESTADO DE QUERÉTARO; LEY DE EXPROPIACIÓN DEL ESTADO DE QUERÉTARO, LEY DE FIRMA ELECTRÓNICA AVANZADA PARA EL ESTADO DE QUERÉTARO; Y DEL CÓDIGO CIVIL DEL ESTADO DE QUERÉTARO, EN MATERIA REGISTRAL Y CATASTRAL EN EL ESTADO DE QUERÉTARO”.]*
-
-**Transitorio Primero.**
-
-La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro "La Sombra de Arteaga".
-
-**Transitorio Segundo.**
-
-Se derogan todas las disposiciones de igual o menor jerarquía que contravengan a la presente Ley.
-
-**Transitorio Tercero.**
-
-Envíese al titular del Poder Ejecutivo del Estado, para su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro "La Sombra de Arteaga".
+Tercero. Envíese al titular del Poder Ejecutivo del Estado, para su publicación en el Periódico Oficial del Gobierno del Estado de Querétaro “La Sombra de Arteaga”.

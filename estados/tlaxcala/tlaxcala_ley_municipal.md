@@ -7,18 +7,18 @@ jurisdiction: Tlaxcala
 published: '2001-12-20'
 last_reform: '2026-05-15'
 articles: 172
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=23157&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://congresodetlaxcala.gob.mx/archivo/leyes2020/doc/99_Ley_municipal_d.docx
+publisher: H. Congreso del Estado de Tlaxcala
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley Municipal del Estado de Tlaxcala
 
-## Libro PRIMERO · De los Elementos del Gobierno Municipal
+## LIBRO PRIMERO · De los Elementos del Gobierno Municipal
 
-### Título PRIMERO · Del Municipio
+### TITULO PRIMERO · Del Municipio
 
 #### Capítulo I · Disposiciones Generales
 
@@ -142,7 +142,7 @@ VIII. Participar en los programas ciudadanos de colaboración; y
 
 IX. Las demás que dispongan las Leyes.
 
-### Título SEGUNDO · Del Gobierno Municipal
+### TITULO SEGUNDO · Del Gobierno Municipal
 
 #### Capítulo I · De la Elección del Ayuntamiento
 
@@ -274,7 +274,7 @@ Las faltas temporales mayores a quince días o absolutas del Síndico, Regidores
 
 Se considerará como falta absoluta de alguno de los integrantes del Ayuntamiento solo por muerte, interdicción, o declaración de ausencia decretada por autoridad judicial de estos; o porque su ausencia se prolongue por más de un año a partir de su separación.
 
-### Título TERCERO · Suspensión o Desaparición del Ayuntamiento y Suspensión o Revocación del Mandato de Alguno de sus Miembros
+### TITULO TERCERO · Suspensión o Desaparición del Ayuntamiento y Suspensión o Revocación del Mandato de Alguno de sus Miembros
 
 #### Capítulo I · De las Causas de Procedimiento
 
@@ -346,9 +346,9 @@ El Concejo Municipal se integrará por un Presidente y cuatro concejales, con su
 
 El Decreto de creación del Concejo determinará la fecha de inicio y conclusión del ejercicio de sus funciones y los cargos que desempeñará cada Concejal.
 
-## Libro SEGUNDO · De la Facultad Reglamentaria Municipal
+## LIBRO SEGUNDO · De la Facultad Reglamentaria Municipal
 
-### Título PRIMERO · Del Organo Reglamentario
+### TITULO PRIMERO · Del Organo Reglamentario
 
 #### Capítulo I · De las Facultades y Obligaciones de los Ayuntamientos
 
@@ -360,13 +360,13 @@ Son facultades y obligaciones de los Ayuntamientos las siguientes:
 
 I. Expedir los bandos de policía y gobierno, los reglamentos, circulares y disposiciones administrativas de observancia general dentro de sus respectivos territorios para fomentar la convivencia, el respeto a los derechos humanos, la participación ciudadana, vecinal y comunitaria, preservar el equilibrio ecológico, propiciar el desarrollo sostenible y garantizar el derecho de toda persona a gozar de un medio ambiente adecuado para su desarrollo, así como para organizar la administración pública municipal para regular las materias, procedimientos, funciones y servicios públicos de su competencia, de acuerdo con las bases normativas que establezcan las leyes;
 
-*REFORMADA, P.O. 11 DE ABRIL DE 2024*
+*REFORMADA, 11 DE ABRIL DE 2024*
 
 II. Aprobar el proyecto de iniciativa de Ley de Ingresos, que deberá respetar los principios constitucionales de proporcionalidad y equidad, y presentarlo al Congreso del Estado, para su análisis, discusión, modificación y, en su caso, aprobación correspondiente, de conformidad con lo que establece el Código Financiero para el Estado de Tlaxcala y sus Municipios y las normas aplicables;
 
 III. Proponer al Congreso del Estado las cuotas y tarifas aplicables a impuestos, derechos y aprovechamientos; así como las contribuciones de mejoras y tablas de valores comerciales del suelo y construcciones que sirvan de base para el cobro de las contribuciones sobre la propiedad inmobiliaria;
 
-*REFORMADA, P.O. 11 DE ABRIL DE 2024*
+*REFORMADA, 11 DE ABRIL DE 2024*
 
 IV. Aprobar su presupuesto anual de egresos, con enfoque de derechos humanos y perspectiva de género, y enviarlo al Congreso del Estado, antes del treinta y uno de diciembre de cada anualidad, para efectos de control y al Periódico Oficial del Gobierno del Estado, para su publicación.
 
@@ -578,11 +578,11 @@ XLVI. Vigilar que los acuerdos y decisiones tomadas para el cumplimiento de las 
 
 XLVII. Crear el área responsable de información pública y la página electrónica, de acceso público, en la que informe y transparente el ejercicio de su administración;
 
-*ADICIONADA, P.O. 3 DE OCTUBRE DE 2023*
+*ADICIONADA, P.O. 03 DE OCTUBRE DE 2023*
 
 XLVIII. Participar con el Gobierno del Estado en el diseño y despliegue de una agenda digital incluyente para la Entidad, ofreciendo servicios y trámites digitales simplificados a la ciudadanía y contribuyendo con la infraestructura para el acceso a trámites y servicios en espacios públicos, así como en la celebración de convenios e instrumentos de concertación con la Agencia Estatal de Gobernanza Digital, en los términos de la legislación aplicable;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 13 DE FEBRERO DE 2023*
+*REUBICADA, P.O. 03 DE OCTUBRE DE 2023*
 
 XLIX. Instalar el Consejo Municipal para la Implementación de la Agenda 2030, el cual será de carácter honorífico y deberá integrarse por las personas titulares de la Presidencia Municipal, de las presidencias de Comunidad y de las secretarías de los ayuntamientos y direcciones de la administración pública municipal, así como por tres ciudadanas y/o ciudadanos, con residencia en el Municipio, que pertenezcan al sector académico y/o a la sociedad civil organizada, con conocimientos en la materia.
 
@@ -590,7 +590,7 @@ La persona titular de la Presidencia Municipal presidirá el Consejo y quien eje
 
 La organización, integración representativa de la ciudadanía y funcionamiento del Consejo, será determinado en el Reglamento que expidan para tal efecto los ayuntamientos, y
 
-*ADICIONADA [N. DE E. REUBICADA], P.O. 13 DE FEBRERO DE 2023*
+*REUBICADA, P.O. 03 DE OCTUBRE DE 2023*
 
 L. Las demás que le otorguen las leyes.
 
@@ -702,7 +702,7 @@ El Presidente Municipal informará en cada sesión de cabildo los avances en el 
 
 ###### Artículo 39.
 
-*REFORMADO, P.O. 9 DE MARZO DE 2022*
+*REFORMADO, P.O. 09 DE MARZO DE 2022*
 
 Los integrantes del Ayuntamiento deberán presentar, por escrito, en sesión de Cabildo, un informe anual de sus actividades, dentro de los primeros quince días del mes de agosto de cada año. El Presidente Municipal lo hará en términos de la fracción XXI del artículo 41 de esta Ley.
 
@@ -718,7 +718,7 @@ Las retribuciones a que tienen derecho los munícipes solo podrán variarse anua
 
 Al determinar las retribuciones de los integrantes del Ayuntamiento y sus incrementos, en su caso, el Cabildo deberá tomar en consideración los lineamientos básicos establecidos en el artículo 127 de la Constitución Política Federal, así como lo que se disponga en su ley reglamentaria.
 
-*REFORMADO, P.O. 9 DE MARZO DE 2022*
+*REFORMADO, P.O. 09 DE MARZO DE 2022*
 
 Los regidores informarán semestralmente, en los meses de julio y diciembre, los avances en el cumplimiento de su Programa Operativo Anual, ante el Cabildo. Además, deberán señalar el horario para atención al público.
 
@@ -756,7 +756,9 @@ XI. Aplicar las disposiciones de los Bandos y Reglamentos municipales y delegar 
 
 XII. Autorizar la cuenta pública y ponerla a disposición del Síndico para su revisión y validación cuando menos tres días hábiles antes de ser enviada al Congreso del Estado. Verificará, además su puntual entrega;
 
-XIII. Vigilar y supervisar el buen funcionamiento de las dependencias y entidades municipales;
+*REFORMADA, P.O. 24 DE FEBRERO DE 2023*
+
+XIII. Celebrar, a nombre del Ayuntamiento, por acuerdo de éste cuando así se requiera, los actos y contratos necesarios para el despacho de los asuntos administrativos, la atención de los servicios en los términos de esta Ley, así como para el establecimiento, administración y desarrollo, en el territorio del Municipio, de áreas naturales protegidas, zonas de restauración ecológica, zonas de valor escénico y zonas sujetas a conservación, así como para la elaboración de programas de ordenamiento ecológico regional, en los que el Municipio participe;
 
 XIV. Visitar los centros de población del Municipio con los funcionarios y comisiones municipales pertinentes, para atender las demandas sociales;
 
@@ -774,9 +776,7 @@ XVI. Vigilar los templos y ceremonias religiosas en los términos del Artículo 
 
 XVII. Disponer de la policía preventiva municipal, para asegurar la conservación del orden público, excepto en los casos en que el mando de ésta deba ejercerlo el Presidente de la República o el Gobernador del Estado;
 
-*REFORMADA, P.O. 24 DE FEBRERO DE 2023*
-
-XVIII. Celebrar, a nombre del Ayuntamiento, por acuerdo de éste cuando así se requiera, los actos y contratos necesarios para el despacho de los asuntos administrativos, la atención de los servicios en los términos de esta Ley, así como para el establecimiento, administración y desarrollo, en el territorio del Municipio, de áreas naturales protegidas, zonas de restauración ecológica, zonas de valor escénico y zonas sujetas a conservación, así como para la elaboración de programas de ordenamiento ecológico regional, en los que el Municipio participe;
+XVIII. Celebrar, a nombre del Ayuntamiento, por acuerdo de éste cuando así se requiera, los actos y contratos necesarios para el despacho de los asuntos administrativos y la atención de los servicios en los términos de esta Ley;
 
 XIX. Hacer cumplir las Leyes Federales y Estatales en el ámbito municipal;
 
@@ -792,21 +792,21 @@ XXIII. Realizar los planes de desarrollo municipal, los programas y acciones ten
 
 *REFORMADA, P.O. 29 DE ABRIL DE 2024*
 
-XXIV. Presentar, dentro de los primeros quince días de cada mes, su cuenta pública al Congreso del Estado;
+XXIV. resentar, dentro de los primeros quince días de cada mes, su cuenta pública al Congreso del Estado;
 
 *REFORMADA, P.O. 29 DE ABRIL DE 2024*
 
 XXV. Presidir el Consejo Consultivo Municipal de Turismo;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE FEBRERO DE 2023*
+*REFORMADA, P.O. 24 DE FEBRERO DE 2023*
 
 XXVI. Observar y vigilar el cumplimiento de las disposiciones legales en materia ambiental, así como constituir el Consejo Municipal de Medio Ambiente, y
 
-*ADICIONADA [N. DE E. REUBICADA], P.O. 24 DE FEBRERO DE 2023*
+*ADICIONADA, P.O. 24 DE FEBRERO DE 2023*
 
 XXVII. Las demás que le otorguen las leyes.
 
-*ADICIONADO, P.O. 29 DE ABRIL DE 2024*
+*ADICIONADA, P.O. 29 DE ABRIL DE 2024*
 
 Las multas o sanciones económicas a que se haga acreedor la persona titular de la Presidencia Municipal, por el incumplimiento de sus funciones o deberes jurídicos, no podrán ser pagadas con recursos del erario municipal.
 
@@ -868,7 +868,7 @@ VII. Guardar respeto en el recinto oficial durante las sesiones y en cualquier a
 
 VIII. Formular con respeto y observancia a la ley sus peticiones; y
 
-*REFORMADA, P.O. 9 DE MARZO DE 2022*
+*REFORMADA, P.O. 09 MARZO DE 2022*
 
 IX. Someter a la aprobación del Cabildo, el horario de atención al público y su Programa Operativo Anual, el cual deberá estar armonizado con el Plan Municipal de Desarrollo. El Programa Operativo Anual deberá presentarse en el mes de enero de cada año, sin perjuicio de que, en su caso, tratándose del año posterior a la renovación ordinaria de los ayuntamientos, se realicen las modificaciones pertinentes, luego de aprobarse el Plan Municipal de Desarrollo, para ajustarlo a éste.
 
@@ -888,13 +888,13 @@ XII. Abstenerse de realizar funciones ejecutivas en la Administración Pública 
 
 XIII. Visitar cuando menos una vez cada treinta días las colonias, barrios, delegaciones, fraccionamientos, ejidos y comunidades, que integran su municipio, realizando las gestiones que sean de su competencia, para conocer los problemas y procurar su solución, y
 
-*ADICIONADA [N. DE E. REUBICADA], P.O. 16 DE MARZO DE 2021*
+*ADICIONADA, P.O. 16 DE MARZO DE 2021*
 
 XIV. Las demás que les otorguen las leyes.
 
 *ADICIONADO, P.O. 16 DE MARZO DE 2021*
 
-La inobservancia a lo previsto en las fracciones LX, X y XII, será causal de incumplimiento de las obligaciones que establece la fracción III del artículo 29 de la presente Ley.
+La inobservancia a lo previsto en las fracciones IX, X y XII, será causal de incumplimiento de las obligaciones que establece la fracción III del artículo 29 de la presente Ley.
 
 #### Capítulo IV · De las Comisiones del Ayuntamiento
 
@@ -960,7 +960,7 @@ k) Promover la capacitación de los elementos policíacos.
 
 l) Las demás que le señale la Ley o acuerde el Ayuntamiento.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 24 DE FEBRERO DE 2023*
+*REFORMADA, P.O. 24 DE FEBRERO DE 2023*
 
 III. La de Desarrollo Urbano, Obras Públicas y Medio Ambiente tendrá las funciones siguientes:
 
@@ -1112,7 +1112,7 @@ d) Establecer mecanismos que faciliten la comunicación de los migrantes con su 
 
 e) Las demás que le establezcan otros ordenamientos o les señale el Ayuntamiento.
 
-*ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 13 DE FEBRERO DE 2023*
+*ADICIONADA, P.O. 13 DE FEBRERO DE 2023*
 
 XI. Comisión de Seguimiento y Evaluación de la Agenda 2030 para el desarrollo municipal, la cual tendrá las siguientes funciones:
 
@@ -1126,7 +1126,7 @@ d) Gestionar la capacitación de las personas servidoras públicas de la adminis
 
 e) Dar seguimiento permanente, transversal, cualitativo, cuantitativo y con perspectiva de género a la elaboración de los planes y programas municipales, verificando que sean congruentes y acordes a lo estipulado en los 17 Objetivos de Desarrollo Sostenible, que forman parte de la Agenda 2030; así como para proponer la implementación e integración de un Órgano de Seguimiento e Instrumentación (OSI).
 
-*ADICIONADA, P.O. P.O. 29 DE ABRIL DE 2024*
+*ADICIONADA, P.O. 29 DE ABRIL DE 2024*
 
 XII. La de Turismo, que tendrá las funciones siguientes:
 
@@ -1150,7 +1150,7 @@ h) Las demás que se establezcan en las leyes y disposiciones municipales aplica
 
 Cada comisión tendrá la obligación de analizar en lo referente a su respectiva materia, el informe sobre la situación que guardan los ramos de la administración pública, que por escrito les envíe el Presidente Municipal, y con el resultado dar cuenta al cabildo.
 
-### Título SEGUNDO · De las Disposiciones Jurídicas del Ayuntamiento
+### TITULO SEGUNDO · De las Disposiciones Jurídicas del Ayuntamiento
 
 #### Capítulo I · De los Bandos, Reglamentos Municipales y de las Disposiciones de Observancia General
 
@@ -1177,6 +1177,8 @@ V. Los titulares de los organismos autónomos municipales; y
 VI. Los habitantes del Municipio de que se trate.
 
 #### Capítulo III · (sic)
+
+Del Procedimiento Reglamentario
 
 ###### Artículo 51.
 
@@ -1212,9 +1214,9 @@ III. Concesionar la prestación de un servicio o la realización de actividades 
 
 Los proyectos de Bandos, Reglamentos y las disposiciones de observancia general serán discutidos y aprobados por el cabildo de acuerdo a lo que establezca el Reglamento Interior del mismo. El contenido de la totalidad de los proyectos de ser aprobatorio se sujetará a lo previsto por el Artículo 37 de esta Ley.
 
-## Libro TERCERO · De la Facultad Ejecutiva Municipal
+## LIBRO TERCERO · De la Facultad Ejecutiva Municipal
 
-### Título PRIMERO · De los Servicios Públicos Municipales
+### TITULO PRIMERO · De los Servicios Públicos Municipales
 
 #### Capítulo I · Disposiciones Generales
 
@@ -1400,7 +1402,7 @@ IV. También podrán celebrar convenios con el Congreso del Estado y el Organo d
 
 V. Con los organismos públicos autónomos para el fomento de la democracia participativa, de la cultura de los derechos humanos y en general, con toda institución que brinde beneficios a la comunidad.
 
-### Título SEGUNDO · Del Régimen Administrativo
+### TITULO SEGUNDO · Del Régimen Administrativo
 
 #### Capítulo I · De la Administración Pública Centralizada
 
@@ -1410,7 +1412,7 @@ V. Con los organismos públicos autónomos para el fomento de la democracia part
 
 La Administración Pública Municipal se integrará, cuando menos, por la Secretaría del Ayuntamiento, la Tesorería Municipal, la Dirección de Seguridad Pública, la Dirección de Obras Públicas, el Juzgado Municipal, la Unidad Municipal de Protección al Medio Ambiente y el Cronista del Municipio. Las personas titulares de la Secretaría del Ayuntamiento, Cronista y Juzgado Municipal los designará la persona titular de la Presidencia Municipal y los deberá ratificar el Cabildo. El Reglamento Interior de cada Ayuntamiento establecerá las demás dependencias necesarias para el cumplimiento de sus funciones y determinará sus facultades.
 
-*REFORMADO, P.O. 9 DE MARZO DE 2022*
+*REFORMADO, P.O. 09 DE MARZO DE 2022*
 
 No podrá designarse, para ocupar cargos en la Administración Pública Municipal, a quienes se haya fincado responsabilidad, mediante resolución ejecutoria, por la comisión de faltas administrativas graves.
 
@@ -1430,7 +1432,7 @@ IV. No ser cónyuge, pariente consanguíneo o por afinidad, en línea recta, sin
 
 ###### Artículo 72.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE MARZO DE 2021*
+*REFORMADO, PRIMER PARRAFO P.O. 16 DE MARZO DE 2021*
 
 Para ser Secretario del Ayuntamiento se debe tener experiencia en administración pública y preferentemente contar con Título Profesional legalmente expedido en materias afines. El Secretario del Ayuntamiento auxiliará en sus funciones al Presidente Municipal y a los integrantes del Ayuntamiento tratándose de la convocatoria y desarrollo de las sesiones de Cabildo, y tendrá las facultades y obligaciones siguientes:
 
@@ -1590,7 +1592,7 @@ Las relaciones de trabajo entre los Municipios y sus Servidores Públicos se reg
 
 Los integrantes del Ayuntamiento, de los Concejos Municipales o los designados por el Congreso del Estado, no tendrán relación laboral alguna con el Ayuntamiento.
 
-### Título TERCERO · Del Patrimonio y de la Hacienda Pública Municipal
+### TITULO TERCERO · Del Patrimonio y de la Hacienda Pública Municipal
 
 #### Capítulo I · De Patrimonio Municipal
 
@@ -1716,13 +1718,13 @@ No se hará pago alguno que no este previsto en el Presupuesto Anual de Egresos 
 
 Las omisiones o excesos de las autoridades municipales en el manejo de la hacienda pública municipal, se sancionarán en los términos previstos por la Ley de Responsabilidades, Sanciones y Estímulos de los Servidores Públicos del Estado de Tlaxcala, y obligarán a su reintegro por parte de los responsables, en caso de existir daño patrimonial.
 
-### Título CUARTO · De la Planeación, Presupuesto y Gasto Público
+### TITULO CUARTO · De la Planeación, Presupuesto y Gasto Público
 
 #### Capítulo I · De la Planeación
 
 ###### Artículo 92.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE ENERO DE 2022*
+*REFORMADO, PRIMER PÁRRAFO, P.O. 31 DE ENERO DE 2022*
 
 Los ayuntamientos planearán sus actividades en el Plan Municipal de Desarrollo, que se elaborará, aprobará y publicará en un plazo no mayor a cuarenta días naturales posteriores a la publicación del Plan Estatal de Desarrollo, cuando el inicio del periodo constitucional del Ejecutivo Estatal y la instalación de los ayuntamientos, sea concurrente. El Plan Municipal de Desarrollo será elaborado, aprobado y publicado en un plazo no mayor a cuatro meses a partir de la instalación del Ayuntamiento correspondiente, cuando dicha instalación dimane de un proceso electoral intermedio respecto al periodo constitucional del Ejecutivo Estatal.
 
@@ -1870,7 +1872,7 @@ En los casos en que exista evidencia suficiente de irregularidades relevantes en
 
 Para los efectos de la revisión y fiscalización de las cuentas públicas municipales los Ayuntamientos informarán por escrito al Congreso del Estado, durante los primeros quince días de cada ejercicio fiscal o durante el mes siguiente a su establecimiento la modificación de las normas, procedimientos y sistemas de control interno que en materia contable implanten.
 
-### Título QUINTO · De las Autoridades Auxiliares
+### TITULO QUINTO · De las Autoridades Auxiliares
 
 #### Capítulo I · De las Presidencias de Comunidad
 
@@ -1968,11 +1970,11 @@ Los Presidentes de Comunidad darán cuenta de los asuntos de su competencia al P
 
 Son facultades y obligaciones de los presidentes de comunidad:
 
-(NOTA 1: EL 3 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VII Y VIII, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 39/2019, DECLARÓ LA INVALIDEZ DE LA FRACCIÓN I DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, Y DETERMINÓ LA REVIVISCENCIA DE SU TEXTO ANTERIOR, LA CUAL SURTIÓ EFECTOS EL 6 DE NOVIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. [EL TEXTO CUYA REVIVISCENCIA SE DETERMINÓ ES: “I. Acudir a las sesiones de cabildo sólo con voz;"] DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
+(NOTA 1: EL 3 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VII Y VIII, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 39/2019, DECLARÓ LA INVALIDEZ DE LA FRACCIÓN I DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, Y DETERMINÓ LA REVIVISCENCIA DE SU TEXTO ANTERIOR, LA CUAL SURTIÓ EFECTOS EL 6 DE NOVIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. [EL TEXTO CUYA REVIVISCENCIA SE DETERMINÓ ES: “I. Acudir a las sesiones de cabildo sólo con voz;"] DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).
 
-(NOTA 2: EL 3 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VII Y VIII, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 28/2019, DECLARÓ LA INVALIDEZ DE LA FRACCIÓN I DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, Y DETERMINÓ LA REVIVISCENCIA DE SU TEXTO ANTERIOR, LA CUAL SURTIÓ EFECTOS EL 6 DE NOVIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. [EL TEXTO CUYA REVIVISCENCIA SE DETERMINÓ ES: “I. Acudir a las sesiones de cabildo sólo con voz;"] DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
+(NOTA 2: EL 3 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VII Y VIII, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 28/2019, DECLARÓ LA INVALIDEZ DE LA FRACCIÓN I DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, Y DETERMINÓ LA REVIVISCENCIA DE SU TEXTO ANTERIOR, LA CUAL SURTIÓ EFECTOS EL 6 DE NOVIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. [EL TEXTO CUYA REVIVISCENCIA SE DETERMINÓ ES: “I. Acudir a las sesiones de cabildo sólo con voz;"] DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).
 
-(NOTA 3: EL 3 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VII Y VIII, ASÍ COMO EN LOS RESOLUTIVOS TERCERO Y CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 38/2019, DECLARÓ LA INVALIDEZ DE LA FRACCIÓN I DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, Y DETERMINÓ LA REVIVISCENCIA DE SU TEXTO ANTERIOR, LA CUAL SURTIÓ EFECTOS EL 11 DE DICIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. [EL TEXTO CUYA REVIVISCENCIA SE DETERMINÓ ES: "I. Acudir a las sesiones de cabildo sólo con voz;"] DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
+(NOTA 3: EL 3 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VII Y VIII, ASÍ COMO EN LOS RESOLUTIVOS TERCERO Y CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 38/2019, DECLARÓ LA INVALIDEZ DE LA FRACCIÓN I DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, Y DETERMINÓ LA REVIVISCENCIA DE SU TEXTO ANTERIOR, LA CUAL SURTIÓ EFECTOS EL 11 DE DICIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. [EL TEXTO CUYA REVIVISCENCIA SE DETERMINÓ ES: "I. Acudir a las sesiones de cabildo sólo con voz;"] DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).
 
 [En cuanto a los efectos de esta declaración de invalidez ver la tesis jurisprudencial que lleva por rubro y datos de identificación: "CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SOLO TENDRÁ EFECTOS PARA LAS PARTES." (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249), y "CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA." (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
 
@@ -2076,7 +2078,7 @@ Las representaciones vecinales encausarán, entre otras acciones, la voz ciudada
 
 El Reglamento Municipal establecerá la forma de integración de las representaciones o juntas vecinales, su funcionamiento, y todo lo concerniente a su régimen legal.
 
-### Título SEXTO · De la Administración Pública Descentralizada
+### TITULO SEXTO · De la Administración Pública Descentralizada
 
 #### Capítulo I · Generalidades
 
@@ -2084,7 +2086,7 @@ El Reglamento Municipal establecerá la forma de integración de las representac
 
 La Administración pPública (sic) Municipal podrá ser descentralizada en sus diversas modalidades, de acuerdo a las necesidades del Ayuntamiento y quedará sujeta a todos los ordenamientos legales en la materia.
 
-#### Capítulo II · De los Organismos Descentralizados
+#### CAPÍTULO II · De los Organismos Descentralizados
 
 ###### Artículo 129.
 
@@ -2214,7 +2216,7 @@ III. Presentar al fideicomitente y al comité técnico la información contable 
 
 IV. Cumplir con los demás requerimientos que se fijen de común acuerdo con el fideicomitente y el comité técnico.
 
-### Título SEPTIMO · De los Organismos de Participación Ciudadana
+### TITULO SEPTIMO · De los Organismos de Participación Ciudadana
 
 #### Capítulo I · De la Participación Ciudadana
 
@@ -2290,9 +2292,11 @@ Los Comités de Desarrollo Municipal, Comunitario y de Obra se sujetarán en su 
 
 Las comisiones o comités para el suministro de agua potable que existan en los Municipios se considerarán como Organismos Públicos Descentralizados y sujetos a lo establecido por esta Ley.
 
-### Título OCTAVO · De los Organismos Coordinados
+### TITULO OCTAVO · De los Organismos Coordinados
 
 #### Capítulo I · Del Registro Civil
+
+*DEROGADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 13 DE NOVIEMBRE DE 2013*
 
 ###### Artículo 151.
 
@@ -2304,7 +2308,7 @@ Las comisiones o comités para el suministro de agua potable que existan en los 
 
 Corresponde a la Secretaría del Ayuntamiento la coordinación de los servicios de la Junta Municipal de Reclutamiento, con la Secretaría de la Defensa Nacional.
 
-## Libro CUARTO · De la Facultad Jurisdiccional Municipal
+## LIBRO CUARTO · De la Facultad Jurisdiccional Municipal
 
 #### Capítulo I · Generalidades
 
@@ -2356,7 +2360,7 @@ IV. Fungir como autoridad investida de fe pública, con potestad jurisdiccional 
 
 V. Expedir, a petición de parte, las certificaciones de los hechos o actuaciones que se realicen ante él; y
 
-VI Consignar ante las autoridades competentes los hechos y a las personas que aparezcan involucradas, en los casos en que haya indicios de que sean delictuosos.
+VI. Consignar ante las autoridades competentes los hechos y a las personas que aparezcan involucradas, en los casos en que haya indicios de que sean delictuosos.
 
 ###### Artículo 157.
 
@@ -2424,6 +2428,8 @@ Los bienes abandonados serán asegurados a través de la Secretaría del Ayuntam
 
 T R A N S l T O R I O S
 
+## TRANSITORIOS
+
 PRIMERO. La presente Ley entrará en vigor el día quince de enero del año dos mil dos.
 
 SEGUNDO. Se abroga la Ley Municipal del Estado de Tlaxcala publicada en el Periódico Oficial del Gobierno del Estado de Tlaxcala, el día 23 de mayo del 2001.
@@ -2456,6 +2462,262 @@ FABIAN PEREZ FLORES
 
 Rúbrica
 
-N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS A LA PRESENTE LEY.
+*N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS A LA PRESENTE LEY.*
 
 P.O. 12 DE FEBRERO DE 2004.
+
+ARTÍCULO PRIMERO. Este decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+
+ARTÍCULO SEGUNDO. Se derogan todas aquellas disposiciones que se contrapongan al contenido de este Decreto.
+
+P.O. 28 DE DICIEMBRE DE 2004.
+
+ARTÍCULO PRIMERO. Esta reforma entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+
+ARTÍCULO SEGUNDO. Se derogan todas aquellas disposiciones que se opongan a esta reforma.
+
+P.O. 25 DE MAYO DE 2006.
+
+ARTÍCULO PRIMERO. Este Decreto de adiciones y reformas encuentra en vigor al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+
+ARTÍCULO SEGUNDO. Se derogan todas aquellas disposiciones que se contrapongan al contenido de este Decreto.
+
+ARTÍCULO TERCERO. Una vez aprobado y publicado este Decreto envíese a través de la Secretaría Parlamentaria a los ayuntamientos del Estado para su debido cumplimiento.
+
+P.O. 13 DE ABRIL DE 2007.
+
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+
+ARTÍCULO SEGUNDO. Los juicios arbitrales que se encuentren en trámite se concluirán de conformidad con los numerales que se derogan, salvo disposición expresa de las partes de sujetarse al procedimiento de mediación y conciliación previsto en la Ley que Regula el Sistema de Mediación y Conciliación en el Estado de Tlaxcala.
+
+ARTÍCULO TERCERO. Los presidentes municipales del Estado, enviarán al Presidente del Tribunal Superior de Justicia, su propuesta de Juez Municipal a efecto de que éste le extienda el nombramiento respectivo, en un plazo no mayor a veinte días hábiles posteriores a la publicación de la Ley que Regula el Sistema de Mediación y Conciliación en el Estado de Tlaxcala.
+
+ARTÍCULO CUARTO. Se derogan todas aquellas disposiciones que contravengan al contenido de este Decreto.
+
+P.O. 15 DE MAYO DE 2009.
+
+PRIMERO. Los miembros de los ayuntamientos que resulten electos el primer domingo de julio del año 2010, ejercerán sus funciones constitucionales del quince de enero del año 2011, al treinta y uno de diciembre del año 2013, a efecto de dar cumplimiento a lo previsto por el artículo octavo transitorio del decreto número 11, publicado en el Periódico Oficial del Gobierno del Estado de fecha 1 de agosto de 2008. Posteriormente, para los efectos de lo previsto por el artículo 90, párrafo cuarto, de la Constitución Política del Estado Libre y Soberano de Tlaxcala, y a lo dispuesto en el artículo 15, de la presente reforma, los integrantes de los ayuntamientos electos en procesos ordinarios tomarán posesión el día primero de enero inmediato posterior a la fecha de su elección.
+
+SEGUNDO. Se derogan todas aquellas disposiciones que se contrapongan al presente Decreto.
+
+TERCERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+
+P.O. 27 DE ABRIL DEL 2010.
+
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
+
+ARTÍCULO SEGUNDO. Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
+
+P.O. 12 DE MAYO DE 2011.
+
+ARTÍCULO ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
+
+P.O. 13 DE NOVIEMBRE DE 2013.
+
+PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
+
+SEGUNDO. Cuando se mencione al Juez del Registro Civil en otros ordenamientos jurídicos se entenderá que se hace referencia al Oficial del Registro Civil.
+
+TERCERO. Dentro de los 15 días siguientes a la entrada en vigor del presente Decreto el Oficial Mayor de (sic) Gobierno del Estado deberá emitir la convocatoria y procedimiento para la elección de los Oficiales del Registro del Estado Civil, mismos que serán publicados en el Periódico Oficial del Gobierno del Estado.
+
+Las personas que resulten designadas para ocupar el cargo de Oficial del Registro Civil, entrarán en funciones el 1° de enero del 2014.
+
+CUARTO. Dentro del término de 15 días siguientes a la entrada en vigor del presente Decreto se deberá expedir el Reglamento del Registro Civil del Estado de Tlaxcala.
+
+QUINTO. El Capitulo I, del Título Octavo denominado "Del Registro Civil", y el artículo 151 de la Ley Municipal, estará vigente hasta el 31 de diciembre del 2013. A partir del 1 de enero del 2014, el Estado comenzará a percibir los ingresos correspondientes al pago de derechos por actos del registro civil, por lo que la Secretaría de Planeación y Finanzas deberá de realizar las previsiones necesarias para la integración del presupuesto de egresos y disposiciones relativas, para el ejercicio fiscal al que se hace referencia.
+
+SEXTO. La Secretaría de Planeación y Finanzas del Gobierno del Estado, queda facultada para realizar las transferencias o resectorización presupuestaria y la adscripción de los recursos humanos que sean necesarios para la debida observancia de este Decreto, con la intervención que le corresponda a la Oficialía Mayor de Gobierno; así como para realizar las adecuaciones a los ramos, programas de inversión y programas operativos que se requieran para el Presupuesto de Egresos del Ejercicio Fiscal en curso y subsecuentes, debiendo integrar en la cuenta pública correspondiente el informe sobre el uso que haga de esta facultad.
+
+SÉPTIMO. Se derogan todas aquellas disposiciones que se opongan al presente Decreto.
+
+P.O. 24 DE DICIEMBRE DE 2014.
+
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día hábil siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
+
+ARTÍCULO SEGUNDO. Para efectos del nombramiento del tesorero y del director de Obras Públicas, el Presidente Municipal deberá observar estrictamente lo dispuesto en los artículos 71 párrafo segundo, 73 y 74 de la Ley Municipal del Estado de Tlaxcala, en caso contrario, tal nombramiento será considerado nulo.
+
+ARTÍCULO TERCERO. Se derogan todas aquellas disposiciones que se opongan al presente Decreto.
+
+P.O. 12 DE OCTUBRE DE 2015.
+
+ARTÍCULO PRIMERO. La presente ley entrará en vigor el día primero de enero del año dos mil diecisiete.
+
+ARTÍCULO SEGUNDO. Se derogan todas aquéllas disposiciones que se opongan al presente decreto.
+
+ARTÍCULO TERCERO. La reforma prevista en al artículo 15 en lo relativo a la fecha en que asumirán el cargo los integrantes del ayuntamiento, entrará en vigor el día treinta y uno de agosto del dos mil veintiuno. Los ayuntamientos que entren en funciones el primero de enero de dos mil diecisiete terminarán el treinta de agosto de dos mil veintiuno, teniendo una duración de cuatro años ocho meses por única ocasión, a efecto de que la elección de los integrantes de los ayuntamientos se haga concurrente con las elecciones federales de dos mil veintiuno y subsecuentes.
+
+ARTÍCULO CUARTO. El derecho de los integrantes de los ayuntamientos a ser reelectos a que se refiere el segundo párrafo del artículo 13 de esta Ley, en términos de lo que dispone el artículo décimo cuarto transitorio del decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia político electoral, publicado en el Diario Oficial de la Federación en fecha diez de febrero de dos mil catorce, no aplicará a quienes fueron electos para el periodo constitucional comprendido del día uno de enero de dos mil catorce a treinta y uno de diciembre de dos mil dieciséis, y lleguen a estar en funciones; ni a quienes, en lo sucesivo, sean electos para un periodo mayor a tres años.
+
+P.O. 30 DE DICIEMBRE DE 2016.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO NO. 303.- POR EL QUE SE ADICIONAN LOS PÁRRAFOS SEGUNDO Y TERCERO A LA FRACCIÓN XV DEL ARTÍCULO 41 DE LA LEY MUNICIPAL DEL ESTADO DE TLAXCALA".]*
+
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+
+ARTÍCULO SEGUNDO. Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
+
+P.O. 12 DE OCTUBRE DE 2017.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO NO. 35.- POR EL QUE SE ADICIONA UN SEGUNDO PÁRRAFO A LA FRACCIÓN XVII DEL ARTÍCULO 33, DE LA LEY MUNICIPAL DEL ESTADO DE TLAXCALA".]*
+
+Artículo Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
+
+Artículo Segundo. Se derogan todas aquellas disposiciones que se contrapongan al presente Decreto.
+
+P.O. 29 DE DICIEMBRE DE 2017.
+
+*[N. DE E. TRANSITORIO DEL "DECRETO NO. 116.- POR EL QUE SE REFORMA EL PÁRRAFO SEGUNDO DEL ARTÍCULO 12 DE LA LEY MUNICIPAL DEL ESTADO DE TLAXCALA".]*
+
+ARTÍCULO ÚNICO. El presente Decreto deberá publicarse en el Periódico Oficial del Gobierno del Estado de Tlaxcala y entrará en vigor el día siguiente al de su publicación.
+
+P.O. 23 DE AGOSTO DE 2018.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO NO. 149.- POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY MUNICIPAL DEL ESTADO DE TLAXCALA".]*
+
+(NOTA 1: EL 3 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VII Y VIII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 39/2019, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DEL PÁRRAFO PRIMERO DEL ARTÍCULO TRANSITORIO PRIMERO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 6 DE NOVIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).
+
+(NOTA 2: EL 3 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VII Y VIII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 28/2019, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DEL PÁRRAFO PRIMERO DEL ARTÍCULO TRANSITORIO PRIMERO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 6 DE NOVIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).
+
+(NOTA 3: EL 3 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VII Y VIII, ASÍ COMO EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 38/2019, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DEL PÁRRAFO PRIMERO DEL ARTÍCULO TRANSITORIO PRIMERO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 11 DE DICIEMBRE DE 2020, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).
+
+[En cuanto a los efectos de esta declaración de invalidez ver la tesis jurisprudencial que lleva por rubro y datos de identificación: "CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SOLO TENDRÁ EFECTOS PARA LAS PARTES." (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249), y "CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA." (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
+
+[N. DE E. DEL ANÁLISIS AL DECRETO NO. 75 DE FECHA 31 DE DICIEMBRE DE 2018, SE ADVIERTE EN SU ARTÍCULO TERCERO QUE "SE ABROGA EL DECRETO APROBADO, POR EL PLENO DEL CONGRESO DEL ESTADO DE TLAXCALA, EL DÍA DIECISÉIS DE AGOSTO DEL AÑO DOS MIL DIECIOCHO, A TRAVÉS DEL CUAL SE MODIFICÓ LO ESTABLECIDO EN EL ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO EMITIDO EL DÍA CATORCE DE AGOSTO DEL AÑO DOS MIL DIECIOCHO", POR LO QUE SE SUGIERE CONSULTAR EL CITADO DECRETO.]
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
+
+ARTÍCULO PRIMERO. EL PRESENTE DECRETO ENTRARÁ EN VIGOR A PARTIR DEL DÍA UNO DE ENERO DEL AÑO DOS MIL DIECINUEVE, DEBIÉNDOSE PUBLICAR EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE TLAXCALA.
+
+Sin perjuicio de lo anterior, por excepción, la reforma al artículo 14 de la Ley Municipal del Estado de Tlaxcala entrará en vigor el día siguiente a su publicación oficial.
+
+ARTÍCULO SEGUNDO. Se derogan las disposiciones que se opongan al contenido de este Decreto.
+
+P.O. 30 DE AGOSTO DE 2018.
+
+*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 154.- POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE TLAXCALA Y LA LEY MUNICIPAL DEL ESTADO DE TLAXCALA”.]*
+
+ARTÍCULO PRIMERO. El presente Decreto iniciará su vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+
+ARTÍCULO SEGUNDO. Se derogan las disposiciones que se opongan al contenido de este Decreto.
+
+(NOTA 1: EL 3 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VII Y VIII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 39/2019, DECLARÓ LA INVALIDEZ DEL ARTÍCULO SEGUNDO DEL DECRETO NO. 75, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE TLAXCALA EL TREINTA Y UNO DE DICIEMBRE DE DOS MIL DIECIOCHO, LA CUAL SURTIÓ EFECTOS EL 6 DE NOVIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).
+
+(NOTA 2: EL 3 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VII Y VIII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 28/2019, DECLARÓ LA INVALIDEZ DEL ARTÍCULO SEGUNDO DEL DECRETO NO. 75, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE TLAXCALA EL TREINTA Y UNO DE DICIEMBRE DE DOS MIL DIECIOCHO, LA CUAL SURTIÓ EFECTOS EL 6 DE NOVIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).
+
+(NOTA 3: EL 3 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VII Y VIII, ASÍ COMO EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 38/2019, DECLARÓ LA INVALIDEZ DEL ARTÍCULO SEGUNDO DEL DECRETO NO. 75, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE TLAXCALA EL TREINTA Y UNO DE DICIEMBRE DE DOS MIL DIECIOCHO, LA CUAL SURTIÓ EFECTOS EL 11 DE DICIEMBRE DE 2020, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).
+
+[En cuanto a los efectos de esta declaración de invalidez ver la tesis jurisprudencial que lleva por rubro y datos de identificación: "CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SOLO TENDRÁ EFECTOS PARA LAS PARTES." (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249), y "CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA." (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
+
+P.O. 31 DE DICIEMBRE DE 2018.
+
+*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 75.- SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY MUNICIPAL DEL ESTADO DE TLAXCALA, Y DEL DECRETO NÚMERO 149 APROBADO EL CATORCE DE AGOSTO DEL AÑO DOS MIL DIECIOCHO”.]*
+
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día uno de enero del año dos mil diecinueve.
+
+ARTÍCULO SEGUNDO. Se derogan las disposiciones que se opongan al contenido de este Decreto
+
+P.O. 24 DE JULIO DE 2019.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO NO. 102.- POR EL QUE SE ADICIONA EL INCISO E), RECORRIÉNDOSE EL ACTUAL INCISO E) PARA EN LO SUBSECUENTE SER INCISO F) DE LA FRACCIÓN VI DEL ARTÍCULO 47 DE LA LEY MUNICIPAL DEL ESTADO DE TLAXCALA Y SE REFORMAN LA FRACCIÓN XIII DEL ARTÍCULO 8 Y LA FRACCIÓN V DEL ARTÍCULO 14, AMBOS DE LA LEY DE EDUCACIÓN PARA EL ESTADO DE TLAXCALA".]*
+
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
+
+ARTÍCULO SEGUNDO. Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
+
+P.O. 16 DE MARZO DE 2021.
+
+[N. DE E. TRANSITORIOS DEL "DECRETO NO. 308.- se reforman: el artículo 4; la fracción V, XVII y XVIII del artículo 34; el párrafo cuarto del artículo 40; la fracción IX del artículo 45; el párrafo segundo del artículo 71; el párrafo primero del artículo 72, y el artículo 75; se adicionan: un tercer párrafo a la fracción XVII del artículo 33; las fracciones XX Bis y XX Ter al artículo 33; la fracción XIX al artículo 34; las fracciones X, XI, XII, XIII y XIV al artículo 45; un segundo párrafo al artículo 45; un párrafo segundo al inciso f) de la fracción IX del artículo 47; la fracción X al artículo 47, y el artículo 71 Bis]
+
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
+
+ARTÍCULO SEGUNDO. Quedan exceptuadas por única ocasión, para el cumplimiento del presente Decreto, las administraciones públicas municipales actualmente en funciones.
+
+ARTÍCULO TERCERO. Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
+
+P.O. 31 DE ENERO DE 2022.
+
+*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 82.- se reforma: el primer párrafo del artículo 92; se adicionan: los artículos 92 Bis, 92 Ter y 92 Quater, todos de la Ley Municipal del Estado de Tlaxcala” ]*
+
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
+
+ARTÍCULO SEGUNDO. Las disposiciones del presente Decreto, serán aplicables a los ayuntamientos que iniciaron funciones a partir del 31 de agosto de 2021.
+
+ARTÍCULO TERCERO. Se derogan todas aquellas disposiciones que se contrapongan al presente Decreto.
+
+P.O. 09 DE MARZO DE 2022.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO NO. 89.- por el que se reforman el artículo 39, el párrafo cuarto del artículo 40, la fracción IX del artículo 45 y el párrafo segundo del artículo 71, todos de la Ley Municipal del Estado de Tlaxcala”]*
+
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día uno de agosto del año dos mil veintidós, con excepción de la reforma al párrafo segundo del artículo 71, la cual iniciará su vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
+
+ARTÍCULO SEGUNDO. Se derogan las disposiciones que se opongan al contenido del presente Decreto.
+
+P.O. 13 DE FEBRERO DE 2023.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO NO. 202, POR EL QUE SE REFORMAN LAS FRACCIONES XLVII Y XLVIII DEL ARTÍCULO 33; SE ADICIONAN LA FRACCIÓN XLIX AL ARTÍCULO 33, Y LA FRACCIÓN XI AL ARTÍCULO 47, TODOS DE LA LEY MUNICIPAL DEL ESTADO DE TLAXCALA”]*
+
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
+
+ARTÍCULO SEGUNDO. Dentro de los cuarenta y cinco días naturales posteriores al inicio de la vigencia de este Decreto, los ayuntamientos de los sesenta municipios del Estado de Tlaxcala, mediante cabildo, deberán expedir el Reglamento respectivo, así como las bases o criterios de selección, bajo los cuales se designarán las tres personas ciudadanas que deberán integrar el Consejo Municipal a que se refiere la fracción XLVIII del artículo 33.
+
+ARTÍCULO TERCERO. En el término de noventa días naturales posteriores al inicio de la vigencia del presente Decreto, los ayuntamientos de los sesenta municipios del Estado de Tlaxcala integrarán e instalarán su correspondiente Consejo Municipal para la Implementación de la Agenda 2030.
+
+ARTÍCULO CUARTO. Se derogan las disposiciones que se opongan a este Decreto.
+
+P.O. 24 DE FEBRERO DE 2023.
+
+[N. DE E. TRANSITORIOS DEL "DECRETO NO. 208, SE REFORMAN LAS FRACCIONES I, IV, LOS INCISOS A), D), F) Y G) DE LA FRACCIÓN XII, ASÍ COMO LAS FRACCIONES XX Y XXXI DEL ARTÍCULO 33; EL PÁRRAFO PRIMERO Y LAS FRACCIONES VII, XVIII, XXIII Y XXVI DEL ARTÍCULO 41; EL PRIMER PÁRRAFO Y EL INCISO F) DE LA FRACCIÓN III, EL INCISO E) DE LA FRACCIÓN VI, DEL ARTÍCULO 47; LA FRACCIÓN II DEL ARTÍCULO 70; Y EL PÁRRAFO PRIMERO DEL ARTÍCULO 71, Y SE ADICIONAN LA FRACCIÓN XXVII AL ARTÍCULO 41; UN SEGUNDO PÁRRAFO AL INCISO C) DE LA FRACCIÓN II DEL ARTÍCULO 47; LA FRACCIÓN II BIS DEL ARTÍCULO 70, Y EL ARTÍCULO 77 BIS; TODOS DE LA LEY MUNICIPAL DEL ESTADO DE TLAXCALA”]
+
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
+
+ARTÍCULO SEGUNDO. Durante el ejercicio fiscal del año dos mil veintitrés, el Ayuntamiento de cada Municipio deberá atender la aplicación de la perspectiva ambiental establecida en este Decreto, con los recursos que tenga destinados a aquella materia, previendo lo necesario en el presupuesto de egresos anual para el año dos mil veinticuatro.
+
+ARTÍCULO TERCERO. El Ayuntamiento de cada Municipio deberá realizar las modificaciones necesarias a su estructura organizacional, en un término de ciento veinte días contados a partir de la publicación de este Decreto.
+
+En el cumplimiento del presente artículo, se observará lo mandatado en el artículo quinto transitorio del Decreto número 106 por el que se expidió la Ley de Protección al Medio Ambiente y el Desarrollo Sostenible del Estado de Tlaxcala, publicado en el Periódico Oficial del Gobierno del Estado el 2 de Junio de 2022.
+
+ARTÍCULO CUARTO. Se derogan las disposiciones que se opongan al presente Decreto.
+
+P.O. 03 DE OCTUBRE DE 2023.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO NO. 238, SE ADICIONA UNA FRACCIÓN XLVIII, RECORRIÉNDOSE LAS SUBSECUENTES AL ARTÍCULO 33 DE LA LEY MUNICIPAL DEL ESTADO DE TLAXCALA”]*
+
+P.O. 23 DE FEBRERO DE 2024.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO NO. 331, SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 92 BIS DE LA LEY MUNICIPAL DEL ESTADO DE TLAXCALA,”]*
+
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
+
+ARTÍCULO SEGUNDO. Se derogan las disposiciones que se opongan al contenido de este Decreto.
+
+P.O. 21 DE MARZO DE 2024.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO NO. 341, SE ADICIONA UNA FRACCIÓN XX QUÁTER AL ARTÍCULO 33 DE LA LEY MUNICIPAL DEL ESTADO DE TLAXCALA”]*
+
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
+
+ARTÍCULO SEGUNDO. Se derogan todas aquellas disposiciones que se opongan al contenido de este Decreto.
+
+P.O. 11 DE ABRIL DE 2024.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO NO. 332, SE REFORMAN LAS FRACCIONES II Y IV DEL ARTÍCULO 33 DE LA LEY MUNICIPAL DEL ESTADO DE TLAXCALA”]*
+
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
+
+ARTÍCULO SEGUNDO. Se derogan todas aquellas disposiciones que se opongan al contenido de este Decreto.
+
+P.O. 29 DE ABRIL DE 2024.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO NO. 349, SE REFORMAN LAS FRACCIONES XXIV Y XXV DEL ARTÍCULO 41 Y EL INCISO B) DE LA FRACCIÓN VII DEL ARTÍCULO 47, Y SE ADICIONAN UNA FRACCIÓN XIX BIS AL ARTÍCULO 33, UN PÁRRAFO SEGUNDO AL ARTÍCULO 41, Y UNA FRACCIÓN XII AL ARTÍCULO 47, TODOS DE LA LEY MUNICIPAL DEL ESTADO DE TLAXCALA,”]*
+
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
+
+ARTÍCULO SEGUNDO. Se derogan las disposiciones que se opongan al contenido de este Decreto.
+
+P.O. 15 DE MAYO DE 2026.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO NO. 272, SE REFORMA EL PÁRRAFO SEGUNDO DEL ARTÍCULO 24 DE LA LEY MUNICIPAL DEL ESTADO DE TLAXCALA.”]*
+
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
+
+ARTÍCULO SEGUNDO. Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.

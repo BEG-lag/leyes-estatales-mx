@@ -7,21 +7,19 @@ jurisdiction: Chihuahua
 published: '2014-07-23'
 last_reform: '2017-02-22'
 articles: 671
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=101795&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-10-15'
+source: https://www.congresochihuahua2.gob.mx/biblioteca/codigos/archivosCodigos/72.doc
+publisher: H. Congreso del Estado de Chihuahua
+captured: '2026-12-23'
 audit: publicado
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 superseded_by: CNPCF
 ---
 
 # Código de Procedimientos Civiles del Estado de Chihuahua
 
-### Título · PRELIMINAR
+### TÍTULO PRELIMINAR · DISPOSICIONES GENERALES
 
 ###### Artículo 1.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Las disposiciones de este Código regirán en el Estado de Chihuahua, en asuntos civiles. Ningún juicio civil tendrá más de dos instancias.
 
@@ -29,65 +27,41 @@ Toda persona que tenga o enfrente un conflicto puede optar, antes del inicio del
 
 ###### Artículo 2.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE OCTUBRE DE 2015*
-
 La observancia de las normas procesales es de orden público. En consecuencia, para la tramitación y resolución de los asuntos ante los tribunales se estará a lo dispuesto por éste Código, sin que por acuerdo de las partes se puedan alterar o modificar las normas esenciales del procedimiento.
 
-*DEROGADO SEGUNDO PÁRRAFO, P.O. 21 DE OCTUBRE DE 2015*
+*[Artículo derogado en el segundo párrafo mediante Decreto No. 1018-2015 I P.O. publicado en el P.O.E. No. 84 del 21 de octubre de 2015]*
 
 ###### Artículo 3.
 
-(REPUBLICADO PRIMER PÁRRAFO, P.O. 21 DE OCTUBRE DE 2015)
-
 En la interpretación de las normas del procedimiento se tendrá en cuenta lo siguiente:
-
-(REPUBLICADA, P.O. 21 DE OCTUBRE DE 2015)
 
 I. Se hará atendiendo a su texto, finalidad y función;
 
-(REPUBLICADA, P.O. 21 DE OCTUBRE DE 2015)
-
 II. La norma se entenderá de manera que contribuya a alcanzar prontitud y equidad en la impartición de justicia;
-
-(REPUBLICADA, P.O. 21 DE OCTUBRE DE 2015)
 
 III. Las disposiciones relativas a las partes deberán siempre interpretarse en el sentido de que todas estas tengan las mismas oportunidades de acción y defensa; y
 
-*REFORMADA [N. DE E. REPUBLICADA], P.O. 21 DE OCTUBRE DE 2015*
-
 IV. Los juicios en los que una o ambas partes sean indígenas se considerarán los usos y costumbres de los pueblos o comunidades indígenas a los que pertenezcan mientras no contravengan lo dispuesto por la Constitución Política de los Estados Unidos Mexicanos y los tratados internacionales en los que México sea parte.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 En caso de silencio, oscuridad o insuficiencia de las disposiciones del presente código, se aplicarán supletoriamente los principios generales del derecho procesal.
 
-###### Artículo 4.
+*[Artículo derogado en la fracción II, y fracciones II y IV recorridas mediante Decreto No. 1018-15 I P.O. publicado en el P.O.E. No. 84 del 21 de octubre de 2015]*
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
+###### Artículo 4.
 
 La iniciativa del proceso, salvo los casos en que corresponde al ministerio público, queda reservada a las partes; el juez o jueza solo procederá de oficio cuando la ley lo determine expresamente.
 
 ###### Artículo 5.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE OCTUBRE DE 2015*
-
 Los Tribunales tienen, sin perjuicio de las especiales que les concede la ley, las siguientes potestades y deberes:
-
-*REFORMADA, P.O. 21 DE OCTUBRE DE 2015*
 
 I. Convocar a las partes a su presencia en cualquier tiempo, para intentar la conciliación o cualquier otro medio alterno de solución de conflictos; en los casos de violencia familiar, se estará a lo dispuesto en el Código de Procedimientos Familiares, para esos efectos;
 
-(REPUBLICADA [N. DE E. ANTES FRACCIÓN III], P.O. 21 DE OCTUBRE DE 2015)
-
 II. Rechazar de plano cualquier incidente o pretensión que racionalmente merezca calificarse de intrascendente o dilatoria, en notoria relación con el asunto que se ventile; y
-
-(REPUBLICADA [N. DE E. ANTES FRACCIÓN IV], P.O. 21 DE OCTUBRE DE 2015)
 
 III. Para el solo efecto de regularizar el proceso, ordenar en cualquier etapa del juicio que se subsane toda omisión o deficiencia formal que notare.
 
 ###### Artículo 6.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Respecto de la fe y crédito que deba darse a los actos de los estados y del Distrito Federal, son aplicables las siguientes reglas:
 
@@ -97,79 +71,53 @@ II. La fuerza ejecutoria de las sentencias pronunciadas por los Tribunales de lo
 
 ###### Artículo 7.
 
-(REPUBLICADO PRIMER PÁRRAFO, P.O. 21 DE OCTUBRE DE 2015)
-
 En los asuntos a que se refiere este Código se respetarán los tratados y convenciones internacionales en vigor, y a falta de ellos, tendrán aplicación las siguientes disposiciones acordes con las reglas de derecho procesal civil internacional:
-
-(REPUBLICADA, P.O. 21 DE OCTUBRE DE 2015)
 
 I. La jurisdicción y competencia de los tribunales del Estado no quedarán excluidas por prórroga en favor de una jurisdicción extranjera hecha por convenio de los particulares;
 
-(REPUBLICADA, P.O. 21 DE OCTUBRE DE 2015)
-
 II. La jurisdicción de los tribunales del Estado no quedará excluida por la litispendencia o conexidad ante un tribunal extranjero;
-
-(REPUBLICADA, P.O. 21 DE OCTUBRE DE 2015)
 
 III. La cosa juzgada procedente de un fallo dictado por un tribunal extranjero sólo tendrá efecto en el Estado, previo reconocimiento por el tribunal del Estado competente, hecho de conformidad con los trámites señalados por el presente Código;
 
-(REPUBLICADA, P.O. 21 DE OCTUBRE DE 2015)
-
 IV. La competencia de los tribunales del Estado se rige por las disposiciones de este Código;
-
-*REFORMADA [N. DE E. REPUBLICADA], P.O. 21 DE OCTUBRE DE 2015*
 
 V. Los medios de prueba admisibles para demostrar la existencia o inexistencia de un acto o hecho jurídicos, se regirán en cuanto a la forma por la ley del lugar en que se produjeron, siempre que no contraríen los principios fundamentales del derecho probatorio previstos en este Código. Se presumirá la coincidencia de la ley extranjera con la ley del Estado y con la ley mexicana, a falta de prueba en contrario; y
 
-(REPUBLICADA, P.O. 21 DE OCTUBRE DE 2015)
-
 VI. Toda persona física o jurídica puede demandar o ser demandada ante los tribunales del Estado, cuando así proceda conforme a las reglas de competencia.
+
+*[Artículo reformado en la fracción V mediante Decreto No. 1018-15 I P.O. publicado en el P.O.E. No. 84 del 21 de octubre de 2015]*
 
 ###### Artículo 8.
 
-(REPUBLICADO PRIMER PÁRRAFO, P.O. 21 DE OCTUBRE DE 2015)
-
 Los procesos sólo se suspenderán mediante resolución judicial en los siguientes casos:
-
-(REPUBLICADA, P.O. 21 DE OCTUBRE DE 2015)
 
 I. Cuando falleciere alguna de las partes que carezca de representante;
 
-(REPUBLICADA, P.O. 21 DE OCTUBRE DE 2015)
-
 II. Por pérdida total o temporal de la capacidad procesal;
-
-*REFORMADA, P.O. 21 DE OCTUBRE DE 2015*
 
 III. Cuando por caso fortuito o de fuerza mayor los tribunales estén imposibilitados materialmente para actuar;
 
-*REFORMADA, P.O. 21 DE OCTUBRE DE 2015*
-
 IV. Podrá decretarse la interrupción, por una sola vez, del procedimiento o la ampliación de términos, cuando exista conformidad entre las partes y no se afecten derechos de terceros, para efectos de conciliar. En ningún caso la interrupción o la ampliación, podrá exceder de 60 días naturales; y
-
-*ADICIONADA, P.O. 21 DE OCTUBRE DE 2015*
 
 V. En los demás casos que establezca la ley.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Para que cese la suspensión se requiere decreto judicial, que se dictará de oficio o a petición de parte, cuando haya desaparecido la causa o motivo que originó la suspensión.
 
-### Título PRIMERO · ACCIONES Y EXCEPCIONES (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+*[Artículo reformado en la fracción IV y adicionado con la V mediante Decreto No. 1018-15 I P.O. publicado en el P.O.E. No.84 del 21 de octubre de 2015]*
 
-#### Capítulo I · ACCIONES (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+### TÍTULO PRIMERO · ACCIONES Y EXCEPCIONES
+
+#### CAPÍTULO I · ACCIONES
 
 ###### Artículo 9.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Sólo puede iniciar un procedimiento judicial o intervenir en él, quien tenga interés en que la autoridad judicial declare o constituya un derecho o imponga una condena y quien tenga el interés contrario.
 
 Podrán promover las personas interesadas, por sí o por sus representantes, apoderados, el ministerio público y aquellos cuya intervención esté autorizada por la ley en casos especiales.
 
-###### Artículo 10.
+*[Artículo reformado mediante Decreto No. 1018-15 I P.O. publicado en el P.O.E. No. 84 del 21 de octubre de 2015]*
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
+###### Artículo 10.
 
 La acción procede en juicio aún cuando no se exprese su nombre o se exprese equivocadamente, con tal de que se determine con claridad la clase de prestación que se exija de la demandada y el título o causa de la acción.
 
@@ -177,19 +125,13 @@ Las acciones civiles toman su denominación del acto o hecho jurídico a que se 
 
 ###### Artículo 11.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Por las acciones reales se reclamarán: la herencia, los derechos reales o la declaración de libertad de gravámenes. Se dan y se ejercitan contra quien tiene en su poder la cosa y tiene obligación real.
 
 ###### Artículo 12.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 La reivindicatoria compete a quien no está en posesión de la cosa de la cual tiene la propiedad, y su efecto será declarar que la parte actora tiene dominio sobre ella y se la entregue la parte demandada con sus frutos y accesiones, en los términos prescritos por el Código Civil.
 
 ###### Artículo 13.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 La o el tenedor de la cosa puede declinar la responsabilidad del juicio, designando a la o el poseedor que lo sea a título de dueño.
 
@@ -197,19 +139,13 @@ La o el poseedor que niegue tener la posesión de la cosa reclamada, la perderá
 
 ###### Artículo 14.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Se puede demandar en reivindicación, además de a quien sea poseedor de la cosa, a aquella persona que para evitar los efectos de la acción reivindicatoria dejó de poseer, y a quien está obligada a restituir la cosa o su estimación si la sentencia fuere condenatoria, aunque no la posea. La parte demandada que pague la estimación de la cosa puede ejercitar a su vez la reivindicación.
 
 ###### Artículo 15.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 No pueden reivindicarse: las cosas que están fuera del comercio, los géneros no determinados al entablarse la demanda, las cosas unidas a otras por vía de accesión según lo dispuesto en el Código Civil, ni las cosas muebles perdidas o robadas que una tercera persona haya adquirido de buena fe en almoneda o de comerciante que en mercado público se dedique a la venta de objetos de la misma especie, sin previo reembolso del precio que aquella haya pagado por ellas. Se presume que no hay buena fe, si de la pérdida o robo se dio aviso público oportunamente.
 
 ###### Artículo 16.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Al adquirente con justo título y de buena fe, le compete la acción para que quien posea de mala fe restituya la cosa con sus frutos y accesiones en los términos del artículo 12 de este Código, aún cuando el primero no haya prescrito la cosa; o para reivindicarla de quien teniendo título de igual calidad, ha poseído por menos tiempo que la parte actora.
 
@@ -217,19 +153,13 @@ No procede esta acción en los casos en que ambas posesiones fuesen dudosas; cua
 
 ###### Artículo 17.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Procederá la acción negatoria: para obtener la declaración de libertad o la reducción de gravámenes de bien inmueble, y la demolición de obras o señales que importen gravámenes; la tildación o anotación en el Registro de la Propiedad; y conjuntamente en su caso, la indemnización de daños y perjuicios. Esta acción se da sólo a la persona que posea a título de dueño, o a quien tenga derecho real sobre el inmueble. Cuando la sentencia sea condenatoria, la parte actora podrá exigir de la parte demandada que caucione el respeto de la libertad del inmueble.
 
 ###### Artículo 18.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Compete la acción confesoria a la persona titular del derecho real del inmueble y a quien se encuentre en posesión del predio dominante que esté interesado en la existencia de la servidumbre. Se da esta acción contra la o el tenedor o poseedor jurídico que contraríe el gravamen, para que se obtenga el reconocimiento, la declaración de los derechos y obligaciones del gravamen, y el pago de los frutos, daños y perjuicios en su caso, y se haga cesar la violación. Si fuese la sentencia condenatoria, la parte actora podrá exigir de la parte demandada que caucione el respeto del derecho.
 
 ###### Artículo 19.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Se intentará la acción hipotecaria: para constituir, ampliar o registrar una hipoteca, o bien, para obtener el pago o la prelación del crédito que la hipoteca garantice. Procederá contra la persona que posea a título de dueño del fundo hipotecado y en su caso, contra las otras personas acreedoras.
 
@@ -237,21 +167,15 @@ Cuando después de anotada la demanda en el Registro Público de la Propiedad y 
 
 ###### Artículo 20.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 La petición de herencia se ejercitará para que sea declarada heredera la parte demandante, se le haga entrega de los bienes hereditarios con sus accesiones, sea indemnizada y se le rindan cuentas.
 
 La petición de herencia se deducirá por el heredero testamentario o por quien haga sus veces en la disposición testamentaria o por el heredero intestamentario; y se da respectivamente, según la situación jurídica que guarden los bienes, contra el albacea, contra quien posea los bienes hereditarios a título de heredero o del cesionario de éste, o contra aquella persona que no tenga título alguno de posesión respecto de los bienes de la herencia o dolosamente dejó de poseerlos. En su caso se estará a lo dispuesto en los artículos 1188 y 1321 del Código Civil.
 
 ###### Artículo 21.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 La persona copropietaria puede deducir las acciones relativas a la cosa común en calidad de dueña, salvo pacto en contrario o ley especial que establezca otra forma para su ejercicio. No puede, sin embargo, transigir ni comprometer en árbitros el negocio sin el consentimiento unánime de las demás personas condueñas.
 
 ###### Artículo 22.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Aquella persona que estando en posesión jurídica de un bien inmueble o de un derecho real, es amenazada grave e ilegítimamente de ser desposeída por parte de una tercera persona, o ya ha sido perturbada en la posesión, le compete el interdicto de retener la posesión contra la perturbadora, la sucesora de la perturbadora, o la que a sabiendas se aproveche directamente de ella.
 
@@ -263,8 +187,6 @@ El juez o jueza tendrá las más amplias facultades para decretar como medida pr
 
 ###### Artículo 23.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 La persona que es despojada de la posesión jurídica o derivada de un bien inmueble, debe ser restituida en la posesión y le compete la acción de recuperarla contra la persona despojadora, contra la que haya mandado cometer el despojo, contra la que a sabiendas y directamente se aproveche de esta y contra la sucesora de la despojante.
 
 Esta acción tiene por objeto restituir a la persona despojada en la posesión, indemnizarla de los daños y perjuicios, obtener de la parte demandada que caucione su abstención de volver a despojar a la demandante, y a la vez conminarla con multa o arresto para el caso de reincidencia.
@@ -272,8 +194,6 @@ Esta acción tiene por objeto restituir a la persona despojada en la posesión, 
 La acción se deducirá dentro del año siguiente a los actos violentos o vías de hecho causantes del despojo. No procede en favor de aquella persona que, con relación a la parte demandada, poseía clandestinamente, por la fuerza, o a su ruego; pero sí contra la persona propietaria despojante que transfirió el uso y aprovechamiento de la cosa por medio de contrato.
 
 ###### Artículo 24.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 A quien posea un predio o tenga derecho real sobre él, compete la acción para suspender la conclusión de una obra perjudicial a sus posesiones, su demolición o modificación en su caso, y la restitución de las cosas al estado anterior a la obra nueva. Compete también al vecino o vecina del lugar cuando la obra nueva se construya en bienes de uso común.
 
@@ -285,8 +205,6 @@ El juez o jueza que conozca del negocio podrá, mediante garantía que otorgue l
 
 ###### Artículo 25.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 La acción de obra peligrosa se da a quien tenga la posesión jurídica o derivada de una propiedad contigua o cercana que pueda resentirse o padecer por la ruina o derrumbe de la otra, caída de un árbol u otro objeto análogo. También se da a quienes tengan derecho privado o público de paso por las inmediaciones de la obra, árbol u otro objeto peligroso.
 
 La finalidad de esta acción es que se adopten medidas urgentes para evitar los riesgos que ofrezca el mal estado de los objetos referidos, obtener la demolición total o parcial de la obra o la destrucción del objeto peligroso.
@@ -295,49 +213,33 @@ El juez o jueza que conozca del negocio podrá, mediante garantía que otorgue l
 
 ###### Artículo 26.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Compete acción a un tercero para coadyuvar en el juicio seguido contra quien sea su codeudor solidario. Igual facultad corresponde al tercero cuyo derecho depende de la subsistencia del derecho de la parte demandada o actora.
 
 ###### Artículo 27.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 La persona deudora de obligación indivisible, que sea demandada por la totalidad de la prestación, puede hacer concurrir al juicio a sus codeudores, siempre y cuando el cumplimiento de la obligación no sea de tal naturaleza que sólo pueda ser satisfecha por la parte demandada.
 
 ###### Artículo 28.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 El tercero obligado a la evicción deberá ser citado a juicio oportunamente para que la sentencia que se dicte pueda pararle perjuicio.
 
 ###### Artículo 29.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 El tercero que aduciendo derecho propio, intente excluir los derechos de la parte actora y de la demandada, o los del primero solamente, tiene facultad de concurrir al pleito con arreglo a las disposiciones que este Código establece para las tercerías.
 
 ###### Artículo 30.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Las acciones personales se deducirán para exigir el cumplimiento de una obligación personal ya sea de dar, de hacer o de no hacer.
 
 ###### Artículo 31.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 El enriquecimiento sin causa de una parte, con detrimento de la otra, presta mérito a la perjudicada para ejercitar la acción de indemnización en la medida en que aquélla se enriqueció.
 
 ###### Artículo 32.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 La parte perjudicada por falta de título legal tiene acción para exigir que la parte obligada le extienda el documento correspondiente.
 
 ###### Artículo 33.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 En las acciones mancomunadas por título de herencia o legado, sean reales o personales, se observarán las reglas siguientes:
 
@@ -347,29 +249,21 @@ II. Si se ha nombrado albacea o interventor, sólo a éstos compete la facultad 
 
 ###### Artículo 34.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Ninguna acción puede ejercitarse sino por aquella persona a quien compete o por su representante legitimo. No obstante esto, el acreedor puede ejercitar las acciones que competen a su deudor cuando conste el crédito de aquél en título ejecutivo y, excitado el deudor para deducirlas, descuide o rehúse hacerlo. El tercero demandado puede paralizar la acción pagando al demandante el monto de su crédito.
 
 Las acciones derivadas de derechos inherentes a la persona del deudor nunca se ejercitarán por el acreedor. Los acreedores que acepten la herencia que corresponde a su deudor, ejercitarán las acciones pertenecientes a éste, en los términos en que el Código Civil lo permita.
 
 ###### Artículo 35.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Las acciones que se ejerciten contra quienes sean herederos no obligan a éstos sino en proporción a sus derechos, salvo en todo caso la responsabilidad que les resulte cuando sea solidaria su obligación con el autor de la herencia, por ocultación de bienes, o por ilicitud en la administración de bienes indivisos.
 
 ###### Artículo 36.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Cuando haya varias acciones contra una misma persona, respecto de una misma cosa y provenga de una misma causa, deberán intentarse en una sola demanda. Por el ejercicio de una o varias de ellas, quedan extinguidas las otras.
 
 No pueden acumularse en la misma demanda acciones contrarias o contradictorias, ni aún con el carácter de subsidiarias; ni las posesorias con las petitorias, ni cuando una dependa del resultado de la otra. Tampoco son acumulables las acciones que, por su cuantía o por su naturaleza, corresponden a jurisdicciones diferentes.
 
 ###### Artículo 37.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 A nadie puede obligarse a intentar o proseguir una acción contra su voluntad, excepto en los casos siguientes:
 
@@ -385,13 +279,9 @@ V. En los supuestos de la fracción II del artículo 33 y 34 de este código.
 
 ###### Artículo 38.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Las acciones duran lo que la obligación que representan, salvo los casos en que la ley señale distinto plazo.
 
 ###### Artículo 39.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Intentada la acción y fijados los puntos cuestionados, no podrán modificarse ni alterarse, salvo los casos en que la ley lo permita.
 
@@ -403,11 +293,9 @@ II. El desistimiento de la demanda después del emplazamiento, que en todo caso 
 
 III. El desistimiento de la acción extingue ésta y no requiere el consentimiento de la parte demandada pero, después de contestada la demanda y hecho el emplazamiento, la que se desista debe pagar las costas del juicio, así como los daños y perjuicios causados, salvo convenio en contrario.
 
-#### Capítulo II · EXCEPCIONES (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO II · EXCEPCIONES
 
 ###### Artículo 40.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Se llaman excepciones las defensas que pueda emplear la parte demandada para impedir el ejercicio actual de la acción o para destruir ésta. En el primer caso son procesales, en el segundo, perentorias.
 
@@ -416,8 +304,6 @@ Las excepciones procederán en juicio aún cuando no se exprese su nombre o se e
 No surtirá efecto alguno en juicio la renuncia anticipada entre las partes, mediante convenio o contrato, respecto del derecho de impugnar el ejercicio de la acción o de oponer excepciones.
 
 ###### Artículo 41.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Son excepciones procesales las siguientes:
 
@@ -439,8 +325,6 @@ VIII. Las demás a que dieren ese carácter las leyes.
 
 ###### Artículo 42.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Salvo lo dispuesto en el artículo siguiente, las excepciones procesales se harán valer al contestar la demanda o la reconvención, y en ningún caso suspenderán el procedimiento.
 
 Si al oponer las excepciones procesales se ofrecen pruebas, estas se harán en los escritos respectivos, expresando con claridad y precisión el hecho o hechos que se tratan de demostrar con las mismas. De no cumplir los requisitos mencionados, no serán admitidas.
@@ -451,15 +335,11 @@ En las excepciones procesales sólo se admitirán como prueba la documental y la
 
 ###### Artículo 43.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 La incompetencia, así como la falta de personalidad o de capacidad, por causas supervenientes a las existentes en el momento de la presentación de la demanda y de su contestación, o, en su caso la reconvención, pueden promoverse en cualquier estado del juicio hasta antes de la citación para sentencia. Se substanciarán en la misma forma que las excepciones procesales similares y se resolverán en forma previa a decidir el juicio en lo principal.
 
 La excusión podrá también oponerse fuera del término señalado para proponer las excepciones procesales, con arreglo a las disposiciones respectivas del Código Civil.
 
 ###### Artículo 44.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 En la excepción de falta de personalidad de la parte actora o en la impugnación que se haga a la personalidad del representante, apoderado de la parte demandada, cuando se declare fundada una u otra, si fuere subsanable el defecto, el tribunal concederá un plazo no mayor de diez días para que se subsane, y de no hacerse así, cuando se trate de la parte demandada, se continuará el juicio en rebeldía de ésta.
 
@@ -467,17 +347,13 @@ Si no fuera subsanable la de la parte actora, el juzgado de inmediato dará por 
 
 ###### Artículo 45.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 La incompetencia puede promoverse por declinatoria o por inhibitoria. El o la litigante que hubiere optado por uno de estos medios no podrá abandonarlo y recurrir al otro. Tampoco se podrán emplear simultáneamente, debiendo pasarse por el resultado de aquél que se hubiere preferido.
-
-*REFORMADO, P.O. 22 DE FEBRERO DE 2017*
 
 La persona que promueva la cuestión de competencia protestará en el escrito o en la comparecencia en que lo hiciere, no haber empleado el otro medio diverso al que inicie. Si resultare falsa la protesta, se le impondrá una multa de hasta 100 Unidades de Medida y Actualización, aunque se hubiere decidido en su favor la competencia o se desista de ella.
 
-###### Artículo 46.
+*[Artículo reformado en el segundo párrafo mediante Decreto No. LXV/RFCLC/0266/2017 I P.E. publicado en el P.O.E. No. 15 del 22 de febrero de 2017]*
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
+###### Artículo 46.
 
 Las cuestiones de competencia sólo podrán entablarse a instancia de parte, pero el juez o jueza que tenga razón fundada para creer que conforme a derecho es incompetente, puede de oficio inhibirse del conocimiento del negocio. Su resolución en ese sentido será apelable en efecto suspensivo.
 
@@ -486,8 +362,6 @@ Si se interpuso el recurso, el tribunal de segunda instancia, sin más trámite 
 Las cuestiones de competencia se tramitan sin suspender el procedimiento, la subsistencia de éste quedará pendiente del resultado de la cuestión de competencia.
 
 ###### Artículo 47.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 La declinatoria de competencia se propondrá ante el juez o jueza a quien se considere incompetente, pidiéndole que se abstenga del conocimiento del negocio y remita los autos al considerado competente.
 
@@ -499,15 +373,11 @@ Si la declinatoria se propuso de acuerdo con lo dispuesto en el artículo 43 de 
 
 ###### Artículo 48.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 La inhibitoria, tratándose de tribunales del Estado, se intentará ante el juez o jueza a quien se considere competente para conocer el asunto, pidiéndole que dirija oficio al que está conociendo del trámite, para que se inhiba de seguir substanciándolo y le remita los autos. El juez o jueza que reciba la solicitud para asumir competencia, dentro de los tres días siguientes decidirá si acepta su competencia o la rechaza, pudiendo abrir previamente a prueba el punto si así lo estimare necesario.
 
 La resolución negativa es apelable en efecto suspensivo, y el tribunal de segunda instancia respectivo sin más trámite que una audiencia en la que informará a la parte apelante si quisiera hacerlo, confirmará o revocará la resolución del juzgado.
 
 ###### Artículo 49.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 El juez o jueza ante quien se promovió la inhibitoria ya sea que él o ella haya admitido su competencia o que hubiere sido declarada en segunda instancia, dirigirá oficio inhibitorio al juez o jueza que conoce del negocio y remitirá desde luego las actuaciones respectivas al tribunal que deba decidir la competencia, haciéndolo saber a la parte interesada.
 
@@ -519,8 +389,6 @@ Contra la resolución del tribunal decidiendo la competencia no cabrá ningún r
 
 ###### Artículo 50.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si por los documentos que se hubieren presentado, o por otras constancias de autos, apareciere que la o el litigante que promueve la inhibitoria o la declinatoria se han sometido a la competencia del tribunal que viene conociendo del negocio, se desechará de plano continuando su curso el juicio.
 
 También se desechará de plano cualquier competencia promovida que no tenga por objeto decidir cuál haya de ser el juzgado o tribunal que deba conocer del asunto.
@@ -528,8 +396,6 @@ También se desechará de plano cualquier competencia promovida que no tenga por
 El desechamiento a que se refiere este artículo, lo hará el tribunal superior al avocarse al conocimiento del conflicto en los términos de los artículos 47 y 49 de este código.
 
 ###### Artículo 51.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Cuando dos o más jueces se nieguen a conocer de determinado asunto, la parte a quien perjudique la determinación ocurrirá al tribunal superior que conforme a la Ley Orgánica del Poder Judicial debe decidir las competencias, a fin de que ordene a quienes se nieguen a conocer, le envíen las constancias de los expedientes en que se contengan sus respectivas resoluciones.
 
@@ -541,13 +407,9 @@ Las disposiciones de este artículo son aplicables en lo conducente a las compet
 
 ###### Artículo 52.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Al dirimirse las cuestiones de competencia sólo los o las litigantes serán consideradas como partes, y éstas podrán desistirse de la competencia antes o después de la remisión de los autos al tribunal superior que deba decidirla. Su desistimiento hará cesar la contienda.
 
 ###### Artículo 53.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Ningún juez o jueza puede sostener competencia con su superior inmediato, pero sí con otro juzgado o tribunal que aunque superior en su clase no ejerza jurisdicción sobre él.
 
@@ -555,13 +417,11 @@ Tampoco puede sostener su competencia el tribunal que reconozca la jurisdicción
 
 ###### Artículo 54.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 En la substanciación de las competencias que se susciten entre los tribunales del Estado y los de la Federación, o de otro Estado, se aplicará el Código Federal de Procedimientos Civiles.
 
-###### Artículo 55.
+*[Artículo reformado mediante Decreto No. 1018-15 I P.O. publicado en el P.O.E. No. 84 del 21 de octubre de 2015]*
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
+###### Artículo 55.
 
 Es nulo lo actuado por el juez o jueza que fuere declarada incompetente o por quien se hubiere desistido, salvo los casos siguientes:
 
@@ -577,8 +437,6 @@ V. Cuando la ley lo disponga expresamente.
 
 ###### Artículo 56.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 La nulidad a que se refiere el artículo anterior es de pleno derecho y por tanto, no requiere declaración judicial.
 
 Los tribunales declarados competentes harán que las cosas se restituyan al estado que tenían antes de practicarse las actuaciones nulas.
@@ -587,13 +445,11 @@ Lo dispuesto en este artículo admite las excepciones expresamente consignadas e
 
 ###### Artículo 57.
 
-*REFORMADO, P.O. 22 DE FEBRERO DE 2017*
-
 Salvo los casos previstos en el artículo 54 de este código, en todos los demás en que sea declarada improcedente la incompetencia, la parte que la hubiere hecho valer será condenada en costas generadas en el procedimiento que hizo nacer y se le impondrá además una multa de hasta 100 Unidades de Medida y Actualización.
 
-###### Artículo 58.
+*[Artículo reformado mediante Decreto No. LXV/RFCLC/0266/2017 I P.E. publicado en el P.O.E. No. 15 del 22 de febrero de 2017]*
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
+###### Artículo 58.
 
 La excepción de litispendencia procede cuando un juez o jueza conoce ya del mismo negocio sobre el que se emplaza al demandado.
 
@@ -604,8 +460,6 @@ Si se declara procedente la excepción dará por concluido el procedimiento inst
 Si por no haberse opuesto oportunamente la excepción de litispendencia, se llegaren a pronunciar sentencias contrarias o contradictorias, de ellas prevalecerá la que primeramente haya causado ejecutoria.
 
 ###### Artículo 59.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 El objeto de la excepción de conexidad es que un mismo tribunal conozca los litigios conexos y los resuelva por una misma sentencia, aún cuando los tramite por cuerda separada.
 
@@ -619,8 +473,6 @@ Si la excepción se hubiere hecho valer en ambos juicios y en los dos se declara
 
 ###### Artículo 60.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 No procederá la excepción de conexidad de litigios:
 
 I. Cuando los litigios están en diversas instancias;
@@ -631,21 +483,15 @@ III. Cuando los juzgados que conozcan respectivamente de los juicios que se señ
 
 ###### Artículo 61.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Cuando se declare la improcedencia de la vía, su efecto será el de dar por concluido el proceso, reservándose a la parte actora sus derechos para que los haga valer en la vía correspondiente. El mismo efecto se produce cuando la improcedencia deriva por razón de la materia que rige el acto.
 
 ###### Artículo 62.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Las excepciones perentorias deben oponerse precisamente al contestar la demanda.
 
 Después de formulada la contestación y fijados los puntos cuestionados, no se admitirá, salvo lo dispuesto en el artículo siguiente, excepción alguna ni se permitirá a la parte demandada que cambie la opuesta, a menos que la parte actora conviniere en ello.
 
 ###### Artículo 63.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Las sentencias ejecutoriadas, las transacciones y pagos judiciales y cualquier otro acto procesal que tenga fuerza de cosa juzgada, impiden se entable o continúe un nuevo juicio sobre las cuestiones resueltas.
 
@@ -655,51 +501,35 @@ Si la excepción se opone antes de la celebración de la audiencia preliminar, s
 
 Si es opuesta después de la celebración de dicha audiencia, se substanciará y decidirá con suspensión del procedimiento, con arreglo a las disposiciones que este código establece para los incidentes.
 
-*REFORMADO, P.O. 22 DE FEBRERO DE 2017*
-
 Si la excepción es declarada procedente, se condenará en costas, daños y perjuicios a la o el litigante contra quien se diere y se le impondrá además, de oficio, una multa de hasta 100 Unidades de Medida y Actualización.
 
-### Título SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+*[Artículo reformado en el quinto párrafo mediante Decreto No. LXV/RFCLC/0266/2017 I P.E. publicado en el P.O.E. No. 15 del 22 de febrero de 2017]*
 
-#### Capítulo I · CAPACIDAD, PERSONALIDAD Y REPRESENTACIÓN PROCESAL (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+### TÍTULO SEGUNDO · REGLAS GENERALES DEL PROCEDIMIENTO
+
+#### CAPÍTULO I · CAPACIDAD, PERSONALIDAD Y REPRESENTACIÓN PROCESAL
 
 ###### Artículo 64.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE OCTUBRE DE 2015*
-
 Las partes podrán autorizar para oír notificaciones en su nombre o representación, a persona con título de licenciado en derecho registrado y autorizado por la Oficina Estatal de Profesiones o por la Secretaría de Educación Pública, para el ejercicio de su profesión, para lo cual se proporcionará su número de cédula o registro correspondiente, quien se entenderá investido de la personalidad del autorizante, con facultades para promover, ofrecer y desahogar pruebas, formular preguntas y posiciones, interponer los recursos que procedan, alegar en las audiencias, y todas las necesarias para realizar cualquier acto en el proceso en defensa de los derechos del autorizante, con excepción de las de substituir la autorización, delegar facultades, desistirse de la acción, de la demanda, excepciones, recursos, transigir, comprometer en árbitros o de celebrar convenios.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 La o las personas profesionales acreditarán fehacientemente contar con la autorización a que se refiere el párrafo anterior; en caso contrario, el juzgado rechazará su intervención, subsistiendo las relativas al cuarto párrafo de este artículo.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 De ser varias las personas autorizadas, la parte interesada nombrará representante común, sin que por ello impida que las demás realicen las promociones e intervengan en las diligencias si la primera no está presente. La o el representante común podrá renunciar a la calidad otorgada, manifestando las causas que la provocaron.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Asimismo, las partes podrán autorizar a personas solamente para oír notificaciones y recibir documentos.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si alguna de las partes pertenece a un pueblo o comunidad indígena y no está asistido en el proceso, el juzgado le proveerá de un defensor o defensora de oficio con las mismas facultades del primer párrafo de este artículo, además de suplir la deficiencia de la queja. Lo mismo se observará cuando se trate de personas en extrema pobreza.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si alguna de las personas que intervienen en el proceso no supiere el idioma español, podrá ser asistida por persona de su confianza, además el juzgado nombrará un traductor e intérprete. Lo anterior aplica también para personas con discapacidad sensorial.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Cuando este código autorice presentar escritos y alguna de las partes o interesados no puedan o no sepa firmar, esta situación se debe hacer constar así. Para estos casos puede firmar otra persona a su ruego y de ser posible, la parte o interesado imprimirá al calce del escrito su huella digital.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si el juez o jueza advierte que una de las partes no está debidamente asistida en el proceso, deberá nombrarle un defensor público de oficio.
 
-###### Artículo 65.
+*[Artículo reformado en el primer párrafo mediante Decreto No. 1018-15 I P.O. publicado en el P.O.E. No. 84 del 21 de octubre de 2015]*
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
+###### Artículo 65.
 
 Por las niñas, niños, adolescentes; personas con discapacidad mental o intelectiva; o aquéllas personas declaradas por la autoridad judicial en estado de interdicción comparecerán:
 
@@ -711,27 +541,19 @@ III. El mandatario o apoderado de los previstos en las fracciones anteriores.
 
 ###### Artículo 66.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Las personas ausentes serán representadas como se previene en la ley de la materia, pero si a juicio del tribunal el asunto de que se trate fuere urgente o perjudicial la dilación, la persona ausente será representada por el ministerio público. En este último caso, si se presentare por la ausente una persona que pueda comparecer en juicio, será admitida como gestor judicial.
 
 ###### Artículo 67.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 La gestión judicial es admisible para representar a la parte actora o a la demandada. Quien sea gestor debe sujetarse a las disposiciones que sobre gestión de negocios establece el Código Civil y tendrá los derechos y facultades de un procurador.
 
 ###### Artículo 68.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 El gestor judicial, antes de ser admitido, debe dar garantía de que la persona por quien gestiona pasará por lo que el gestor haga, y de que cumplirá lo juzgado y sentenciado e indemnizará los perjuicios y gastos que se causen. La garantía será fijada por el juez o jueza.
 
 El garante del gestor judicial quedará sujeto a las disposiciones del Código Civil, según la garantía otorgada.
 
 ###### Artículo 69.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Siempre que dos o más personas ejerciten una misma acción u opongan la misma defensa, deberán litigar unidas y bajo una misma representación y elegirán de entre ellas representante común. Si no lo hicieren, el tribunal nombrará a cualquiera de las partes interesadas.
 
@@ -741,13 +563,9 @@ Si el representante común omitiere hacer uso de los recursos y pruebas que proc
 
 ###### Artículo 70.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Mientras continúe el mandatario o representante en su encargo, los emplazamientos, notificaciones y citaciones que se le hagan, incluso las de las sentencias, tendrán la misma fuerza que si se hicieran a la persona representada, sin que sea permitido pedir que se practiquen con ésta. Lo mismo se entenderá respecto de la persona que haya sido autorizada para oír notificaciones, en tanto no conste en autos la voluntad expresa de la parte que la autorizó para ese efecto, acerca de que no se entiendan en lo sucesivo las notificaciones con dicha persona.
 
 ###### Artículo 71.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Los tribunales examinarán la personalidad de las partes bajo su responsabilidad; no obstante, las partes litigantes tienen derecho de impugnarla en la forma y términos que este código establece.
 
@@ -757,39 +575,29 @@ Contra el auto del tribunal que reconozca la personalidad de una de las partes n
 
 ###### Artículo 72.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 La parte actora no está obligada a justificar la personalidad que atribuye a la parte demandada, sino en el caso en que esta oponga la excepción correspondiente o no conteste la demanda.
 
-#### Capítulo II · ACTUACIONES (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+*[Artículo reformado mediante Decreto No. 1018-15 I P.O. publicado en el P.O.E. No. 84 del 21 de octubre de 2015]*
+
+#### CAPÍTULO II · ACTUACIONES
 
 ###### Artículo 73.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Los actos procesales para los que la ley no exija formas determinadas, podrán realizarse en la que sea adecuada para que cumplan su finalidad.
 
 ###### Artículo 74.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE OCTUBRE DE 2015*
-
 Las actuaciones judiciales se practicarán en días y horas hábiles. Son días hábiles todos los del año, con exclusión de los sábados y domingos, el primero de enero, el primer lunes de febrero, en conmemoración del cinco de febrero; el tercer lunes de marzo, en conmemoración del veintiuno de marzo; el primero y cinco de mayo, el quince y dieciséis de septiembre, el doce de octubre, el tercer lunes de noviembre, en conmemoración del veinte de noviembre; el primero de diciembre de cada seis años cuando corresponda a la transmisión del Poder Ejecutivo Federal; el veinticinco de diciembre, y aquellos en que por acuerdo del Pleno del Tribunal Superior de Justicia del Estado permanezcan cerrados los tribunales.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Se entiende como horas hábiles las que median entre las siete y las diecinueve horas.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 En los juicios relativos a servidumbres legales, interdictos posesorios y los demás que determinen las leyes, no hay días ni horas inhábiles.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 El juzgado puede habilitar los días y horas inhábiles para actuar o para que se practiquen diligencias, cuando hubiere causa urgente que lo exija, expresando cuál sea esta y las diligencias que hayan de practicarse. Si una diligencia o actuación judicial, se hubiere comenzado a practicar en horas hábiles podrá continuarse hasta su conclusión sin necesidad de que el juez o jueza habilite las que no lo fueren.
 
-###### Artículo 75.
+*[Artículo reformado en los párrafos primero y cuarto del Decreto No. 1018-15 I P.O. publicado en el P.O.E. No. 84 del 21 de octubre de 2015]*
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
+###### Artículo 75.
 
 Las actuaciones judiciales y las promociones deberán escribirse en español. Éstas últimas deberán contener el número de expediente, tipo de juicio y nombre de las partes.
 
@@ -803,23 +611,17 @@ Con excepción de los casos previstos por este código, las peticiones y promoci
 
 ###### Artículo 76.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 En las actuaciones judiciales no se emplearán abreviaturas, raspaduras, enmendaduras, ácidos u otras substancias para borrar las palabras o frases equivocadas, sobre las que sólo se pondrá una línea delgada que permita la lectura de lo testado, salvándose al final de la actuación, con toda precisión, el error cometido. Esto último se hará también respecto de las frases o palabras entrerrenglonadas.
 
 La infracción de esta disposición, cuando no sea delictuosa, se castigará disciplinariamente por el superior respectivo.
 
 ###### Artículo 77.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Las actuaciones judiciales que consten por escrito deberán ser autorizadas, bajo pena de nulidad, por el funcionario a quien corresponda dar fe o certificar el acto.
 
 Las actuaciones judiciales que se archiven electrónicamente, serán autentificadas mediante dispositivo físico o digital y certificadas en los términos de la Ley Orgánica del Poder Judicial.
 
 ###### Artículo 78.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Las audiencias en los negocios serán públicas, exceptuándose aquellas en que a juicio del tribunal, sea conveniente que se verifiquen privadamente.
 
@@ -828,8 +630,6 @@ No se permitirá la interrupción de las audiencias por persona alguna, sea de l
 Las audiencias se celebrarán, concurran o no las partes.
 
 ###### Artículo 79.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Todas las demandas y promociones con que se inicie un procedimiento, deberán presentarse en la Oficialía de Turnos, en donde se hará constar el día y hora en que se reciban, así como los documentos que se anexan al escrito respectivo.
 
@@ -845,51 +645,35 @@ De las demandas y promociones por escrito a que se refiere el párrafo primero, 
 
 ###### Artículo 80.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE OCTUBRE DE 2015*
-
 El Pleno del Tribunal Superior de Justicia determinará los mecanismos que garanticen la veracidad en la fecha y hora de recepción de tales documentos.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 En asuntos competencia de las salas del Tribunal Superior de Justicia, las oficialías de turnos de segunda instancia recibirán las demandas o escritos iniciales y promociones, procediendo a la captura y digitalización de sus contenidos.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Las demandas y promociones que se presenten de manera diferente a la señalada en este artículo, se tendrán por no presentadas.
 
-###### Artículo 81.
+*[Artículo reformado en el primer y segundo párrafos mediante Decreto No. 1018-2015 I P.O. publicado en el P.O.E. No. 84 del 21 de octubre de 2015]*
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
+###### Artículo 81.
 
 Los juzgados de primera y salas de segunda instancia, recibirán por sí las declaraciones y presidirán todos los actos de prueba, asistidos del secretario o secretaria judicial o de la persona que haga sus veces.
 
 ###### Artículo 82.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Las diligencias que deban practicarse en lugar distinto al de la residencia del tribunal que conoce del litigio, se encomendarán directamente a la autoridad judicial o auxiliar de ésta que tenga su residencia en el lugar en que aquellas deban practicarse.
 
 ###### Artículo 83.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Las declaraciones por escrito o por comparecencia ante el juez o jueza, se deben rendir bajo protesta de decir verdad y con apercibimiento de la pena que corresponde a quien cometa el delito de falsedad ante autoridad judicial.
 
 ###### Artículo 84.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 No podrá citarse a las o los fedatarios púbicos en calidad de partes, con motivo de los actos en los que únicamente hayan intervenido para dar fe pública.
 
 ###### Artículo 85.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Las diligencias se verificarán en el juzgado o sala, a menos de que por circunstancias especiales deban celebrarse en otro lugar.
 
 ###### Artículo 86.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Al primer escrito o comparecencia deberán acompañarse, sin perjuicio de lo que se establece especialmente para la presentación de la demanda y su contestación, el documento o documentos fehacientes que acrediten el carácter con que la parte litigante se presente en juicio, en el caso de tener la representación legal de alguna persona ya fuere esta física o moral o cuando el derecho que reclame provenga de habérsele trasmitido por otra persona.
 
@@ -897,19 +681,13 @@ Para el cumplimiento de este artículo no bastará, en caso de omisión de los d
 
 ###### Artículo 87.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Cuando de una promoción deba correrse traslado a la parte contraria de quien promueva o al ministerio público, deberán acompañarse al escrito relativo las copias simples necesarias del escrito y documentos que se presenten, una para cada interesado. Si se omitiere total o parcialmente la presentación de las copias, el tribunal prevendrá a la parte promovente que, dentro del término de tres días las exhiba, en la inteligencia que mientras no hiciere su exhibición, no se tendrá por hecha la promoción, y en los casos en que la ley señale un término para hacerla, se tendrá por no hecha en tiempo si la parte interesada no exhibe las copias dentro de este último.
 
 ###### Artículo 88.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Los documentos que se hubieren presentado en juicio se devolverán a las partes que los presentaron, si lo piden; quedando en autos copia exacta de ellos, previo conocimiento que de la solicitud se dé a la parte contraria. Si el juicio estuviere concluido, bastará dejar en autos la razón de la devolución de los documentos.
 
 ###### Artículo 89.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Cada parte podrá pedir que a su costa se le expida copia certificada de los documentos presentados en juicio, de las actuaciones o de los registros en medio electrónico que obren en el procedimiento; en estos casos, las copias se mandarán expedir con conocimiento de la otra parte.
 
@@ -921,19 +699,13 @@ Las copias certificadas a que se refiere este artículo, serán autorizadas por 
 
 ###### Artículo 90.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Las actuaciones y las notificaciones serán nulas, cuando a las primeras les falte alguna de las formalidades esenciales, de manera que la omisión deje sin defensa a alguna de las partes, y cuando la ley expresamente lo disponga; las segundas cuando se hagan en forma distinta a la prevenida en este código.
 
 ###### Artículo 91.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 La nulidad establecida en beneficio de una de las partes, no puede ser invocada por la otra. Tampoco puede ser invocada la nulidad por la parte que dio lugar a ella.
 
 ###### Artículo 92.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 La nulidad deberá ser reclamada en la subsecuente audiencia o actuación y resolverse dentro del plazo de tres días a partir de que la persona interesada tenga conocimiento del vicio o nulidad.
 
@@ -941,15 +713,11 @@ Se entienden consentidas las notificaciones hechas en forma irregular cuando la 
 
 ###### Artículo 93.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Las cuestiones que se susciten con motivo de la nulidad de actuaciones o notificaciones, se substanciarán dando vista a la parte contraria. Si se ofrecieren pruebas y fuesen admitidas, se señalará una audiencia especial en la que se desahogarán las mismas, se oirán alegatos y, de ser posible, se dictará la resolución.
 
 Cuando las partes no ofrezcan pruebas o las que propongan no se admitan, sin más trámite se dictará resolución, si fuera posible; en caso contrario, se dictará dentro del término de tres días.
 
 ###### Artículo 94.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 La nulidad declarada por defecto en el emplazamiento, implica la nulidad de todo lo actuado con posterioridad al mismo.
 
@@ -959,8 +727,6 @@ Las demás nulidades de las actuaciones o notificaciones, por regla general, só
 
 ###### Artículo 95.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 En todos los casos de nulidad de actuaciones o notificaciones sólo se repetirán las declaradas nulas cuando así lo solicitare la parte interesada, salvo que se trate de alguna diligencia decretada de oficio pues, en este caso, el tribunal obrará discrecionalmente.
 
 Si al pronunciarse la sentencia hubiere de declararse la nulidad de alguna actuación o notificación de influencia notoria para la correcta resolución del juicio, el tribunal que conozca de este se abstendrá de declarar sobre la acción o excepción deducidas, y ordenará la reposición del procedimiento hasta antes de correrse traslado a las partes para que alegaren de su derecho, a fin de que, con arreglo a lo dispuesto en la parte final del párrafo anterior, se repitan las actuaciones o notificaciones declaradas nulas, concediéndose para ello un término prudente. Concluido el término, seguirá su curso el juicio.
@@ -969,43 +735,31 @@ Cuando en la sentencia se declaren válidas las actuaciones o notificaciones imp
 
 ###### Artículo 96.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 En ningún caso se entregarán los autos a las partes para que los trasladen fuera del tribunal.
 
 Las frases "dar vista" y "correr traslado" sólo significan que los autos quedan en la secretaría judicial para que se impongan de ellos las personas interesadas, o para que se entreguen las copias. Las disposiciones de este artículo comprenden al Ministerio Público.
 
 ###### Artículo 97.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si se perdieren o destruyeren total o parcialmente los archivos, serán repuestos a costa de la persona responsable, quien quedará obligada a pagar los daños y perjuicios, dando vista a la Fiscalía General del Estado.
 
-#### Capítulo III · AUDIENCIAS (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO III · AUDIENCIAS
 
 ###### Artículo 98.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Las audiencias serán públicas y presididas por el juez o jueza por sí mismos, bajo sanción de nulidad, salvo que a su criterio, a petición de parte, y según la naturaleza del asunto amerite que deban ser privadas. Se desarrollarán oralmente por quienes intervengan o participen en ella.
 
 ###### Artículo 99.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Es obligación de las partes asistir a las audiencias del procedimiento, por sí o a través de sus representantes, siempre y cuando gocen de facultades amplias y expresas para conciliar, transigir y, en su caso, suscribir ante el juzgado el convenio correspondiente.
 
 ###### Artículo 100.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 El juez o jueza determinará el inicio y la conclusión de cada una de las etapas de la audiencia. El no ejercicio de los derechos procesales en la etapa correspondiente, implica su preclusión.
 
 La parte que asista a una audiencia ya iniciada podrá incorporarse a ella en la etapa en que ésta se encuentre, sin perjuicio de la facultad del juez o jueza para procurar la conciliación. Una vez que quienes funjan como testigos, peritos o partes concluyan su intervención, a petición de ellos podrán ausentarse del recinto oficial cuando el juez o jueza lo autorice.
 
 ###### Artículo 101.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 El juez o jueza ordenará la práctica de las pruebas, dirigirá el desarrollo de la audiencia y exigirá el cumplimiento de las formalidades que correspondan, moderando la discusión. Podrá impedir que las alegaciones se desvíen hacia aspectos no pertinentes o inadmisibles. También podrá limitar el tiempo y número de veces del uso de la palabra a las partes que deban intervenir, llamando la atención a quienes hicieren uso abusivo de ese derecho.
 
@@ -1017,21 +771,15 @@ Tampoco podrán portar objetos para molestar, ofender o adoptar comportamiento i
 
 ###### Artículo 102.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Las resoluciones judiciales pronunciadas en las audiencias se tendrán por notificadas en ese mismo acto, sin necesidad de formalidad alguna a quienes estén presentes o debieron concurrir a ella.
 
 ###### Artículo 103.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Durante el desarrollo de las audiencias, de estimarlo necesario, el juez o jueza podrá decretar recesos.
 
 Cuando una audiencia no logre concluirse en la fecha señalada para su celebración, el juez o jueza podrá suspenderla o diferirla y deberá fijarse en el acto, la fecha y hora de su reanudación.
 
 ###### Artículo 104.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Para producir fe, las audiencias se registrarán por medios electrónicos o cualquier otro idóneo a juicio del juez o jueza, que permita garantizar la fidelidad e integridad de la información, la conservación y reproducción de su contenido y el acceso a los mismos a quienes, de acuerdo a la ley, tuvieren derecho a ella.
 
@@ -1051,33 +799,23 @@ IV. La firma del juez o jueza y secretario o secretaria judicial.
 
 ###### Artículo 105.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 El secretario o secretaria judicial deberá certificar el medio en donde se encuentre registrada la audiencia respectiva, identificar dicho medio con el número de expediente y tomar las medidas necesarias para evitar que pueda alterarse.
 
 ###### Artículo 106.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Se podrá solicitar copia simple o certificada de las actas o copia en medios electrónicos de los registros que obren en el procedimiento, la que deberá ser certificada en los términos del artículo anterior. Tratándose de copias simples, el tribunal debe expedir sin demora alguna, aquéllas que se soliciten, bastando que la parte interesada lo realice verbalmente. En ambos casos serán a costa del litigante y previo el pago correspondiente.
 
 ###### Artículo 107.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 La conservación de los registros estará a cargo del juzgado que los haya generado, los que deberán estar debidamente respaldados y certificados en los términos de los artículos 104 y 105 de este código. Cuando por cualquier causa se dañe el soporte material del registro, el juez o jueza ordenará reemplazarlo por una copia fiel que obtendrá de quien la tuviere si no dispone de ella directamente.
 
 ###### Artículo 108.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 En el tribunal estarán disponibles los equipos y el personal de auxilio, necesarios para que las partes tengan acceso a los registros del procedimiento.
 
-#### Capítulo IV · RESOLUCIONES JUDICIALES (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO IV · RESOLUCIONES JUDICIALES
 
 ###### Artículo 109.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Las resoluciones judiciales pueden ser sentencias, interlocutorias o autos.
 
@@ -1090,8 +828,6 @@ Autos, todas las demás determinaciones de trámite.
 Toda resolución escrita expresará la fecha en que se pronuncie y se autorizará por los funcionarios respectivos y por la persona que deba dar fe de ella, con firma entera.
 
 ###### Artículo 110.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Las sentencias se ocuparán sólo de las acciones deducidas y de las excepciones opuestas, respectivamente, en la demanda y en la contestación, y de las demás pretensiones deducidas oportunamente en el litigio. Cuando los puntos litigiosos hubieren sido varios, se hará el pronunciamiento correspondiente a cada uno de ellos.
 
@@ -1113,25 +849,17 @@ Las interlocutorias se ajustarán, en lo posible, a lo establecido para las sent
 
 ###### Artículo 111.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Los autos contendrán una breve exposición del punto de que se trate y la resolución correspondiente precedida de sus fundamentos legales.
 
 ###### Artículo 112.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Los autos deberán dictarse dentro de tres días, las interlocutorias dentro de cinco y las sentencias dentro de diez, salvo lo dispuesto en el Título del Juicio Ordinario. El término para pronunciar un auto empezará a contar desde la fecha de recibo de la promoción o de la comparecencia en su caso, que motiven la providencia; el término para pronunciar la interlocutoria o la sentencia se contará a partir del día que termine la celebración de la audiencia respectiva o a partir del siguiente en que quede notificado el auto de citación correspondiente.
 
 ###### Artículo 113.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Los tribunales no podrán, por ningún motivo, aplazar, demorar, omitir o negar la resolución de las cuestiones que legalmente hayan sido sometidas a su conocimiento. Para los efectos de esta disposición, tratándose de sentencias, no incurrirá en morosidad culpable el funcionario que deba pronunciarla si hubiere dictado por lo menos tres sentencias a la semana, sin contar las pronunciadas en rebeldía, en los días en que haya estado al frente de su oficina, siempre que la celebración de la audiencia o la citación respectiva sea de fecha posterior a las correspondientes de las sentencias pronunciadas.
 
 ###### Artículo 114.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Las resoluciones judiciales, una vez firmadas y autorizadas por los funcionarios respectivos, no podrán ser revocadas o modificadas por quien las dictó ni por quien le substituya en el conocimiento del asunto, pero si podrán aclarar algún concepto, o suplir cualquier omisión que contengan sobre un punto discutido en el litigio.
 
@@ -1143,13 +871,9 @@ Los tribunales no podrán, al realizar la aclaración de una resolución judicia
 
 ###### Artículo 115.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Los autos que no sean apelables podrán revocarse o modificarse mediante la interposición del recurso correspondiente, si se trata de la primera instancia. En la segunda, todos los autos podrán revocarse o modificarse mediante la interposición del recurso respectivo.
 
 ###### Artículo 116.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Las resoluciones judiciales dictadas con el carácter de provisionales pueden modificarse en la sentencia.
 
@@ -1157,39 +881,27 @@ Las resoluciones judiciales firmes dictadas en jurisdicción voluntaria y las de
 
 ###### Artículo 117.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Las resoluciones judiciales se tendrán por consentidas cuando notificada la parte, expresamente manifieste su conformidad o deje pasar el término señalado para interponer el recurso que proceda.
 
 ###### Artículo 118.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Toda resolución tiene a su favor la presunción de haberse pronunciado según la forma prescrita por la ley, con conocimiento de causa y por el tribunal legítimo y competente para pronunciarla.
 
 ###### Artículo 119.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 La sentencia firme o ejecutoriada produce acción y excepción contra quienes litigaron y contra terceros que fueron llamados legalmente al juicio. Con excepción de estos últimos, un tercero puede excepcionarse contra la sentencia firme, salvo contra la que haya recaído en juicio de estado civil a menos que, en este último caso, alegue la colusión de las partes litigantes para perjudicarle, lo cual, de ser así, podrá hacerlo del conocimiento del ministerio público para que se proceda conforme a la ley de la materia.
 
-#### Capítulo V · CORRECCIONES DISCIPLINARIAS Y MEDIOS DE APREMIO (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO V · CORRECCIONES DISCIPLINARIAS Y MEDIOS DE APREMIO
 
 ###### Artículo 120.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Las o los magistrados y jueces tienen el deber de mantener el orden de los debates judiciales y de exigir que las partes, sus representantes y abogados, les guarden y se guarden entre sí el respeto y consideración correspondientes, lo mismo que a las autoridades cuyos actos sean materia de la instancia o petición, o aquellas que por cualquier otro motivo fueren aludidas en los escritos o audiencias. Corregirán las faltas que se cometieren imponiéndole al responsable una corrección disciplinaria, e incluso hacer uso de la fuerza pública si lo amerita el caso. Si las faltas llegaren a ser delictuosas, se dará vista al Ministerio Público.
 
 ###### Artículo 121.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Son correcciones disciplinarias:
 
 I. El apercibimiento;
-
-*REFORMADA, P.O. 22 DE FEBRERO DE 2017*
 
 II. La multa de hasta 100 Unidades de Medida y Actualización; y,
 
@@ -1197,15 +909,13 @@ III. Expulsión del recinto judicial o del lugar donde se celebre la audiencia. 
 
 La multa, tratándose de obreros o jornaleros, no deberá exceder del importe de su jornal o sueldo en una semana.
 
-###### Artículo 122.
+*[Artículo reformado en la fracción II mediante Decreto No. LXV/RFCLC/0266/2017 I P.E. publicado en el P.O.E. No. 15 del 22 de febrero de 2017]*
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
+###### Artículo 122.
 
 Las correcciones disciplinarias podrán imponerse de plano en el acto de cometerse la falta o después, en vista de lo consignado en el expediente o certificación que hubiere extendido el secretario o la secretaria judicial por orden del tribunal.
 
 ###### Artículo 123.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Cuando la corrección disciplinaria consista en multa y recaiga sobre persona que goce sueldo del Erario Público, se dará aviso de ella a la oficina pagadora respectiva para que haga el descuento correspondiente.
 
@@ -1213,15 +923,11 @@ La resolución que imponga una corrección disciplinaria es irrecurrible.
 
 ###### Artículo 124.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Para hacer cumplir las determinaciones el tribunal puede emplear cualesquiera de las siguientes medidas de apremio que estime pertinentes, sin que para ello sea necesario seguir el orden que a continuación se señala:
 
 I. Amonestación;
 
-*REFORMADA, P.O. 22 DE FEBRERO DE 2017*
-
-II. La multa de hasta 100 Unidades de Medida y Actualización;
+II. Multa de hasta 100 Unidades de Medida y Actualización;
 
 III. El uso de la fuerza pública; y,
 
@@ -1231,11 +937,11 @@ Si agotados los medios de apremio no se obtuviera el cumplimiento de la resoluci
 
 La resolución que imponga un medio de apremio será irrecurrible.
 
-#### Capítulo VI · TÉRMINOS JUDICIALES (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+*[Artículo reformado en la fracción II mediante Decreto No. LXV/RFCLC/0266/2017 I P.E. publicado en el P.O.E. No. 15 del 22 de febrero de 2017]*
+
+#### CAPÍTULO VI · TÉRMINOS JUDICIALES
 
 ###### Artículo 125.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Los términos que este código establece, salvo los casos de excepción por él mismo señalados, son improrrogables, y se contarán a partir del día siguiente a aquél en que se hubiere hecho el emplazamiento, citación o notificación; de la fecha del acuse de recibo si la notificación se hubiere realizado por correo electrónico o, en su caso, mediante consulta remota.
 
@@ -1247,33 +953,23 @@ Esta disposición regirá también para la contestación de la demanda, cuando e
 
 ###### Artículo 126.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Para fijar la duración de los términos, los meses se computarán por el número de días que les correspondan y los días se entenderán de veinticuatro horas.
 
 En ningún término se contarán los días en que no puedan tener lugar actuaciones judiciales, salvo las excepciones que la ley establezca; y en los autos se hará constar el día en que comienzan a correr y aquél en que deben concluirse.
 
 ###### Artículo 127.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Los términos no podrán volverse a abrir después de concluidos ni suspenderse, salvo cuando la ley disponga lo contrario, o cuando el uso del término implique la lectura, vista o traslado de los autos y el tribunal no los ponga oportunamente a disposición de la persona interesada.
 
 ###### Artículo 128.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Concluidos los términos concedidos, sin necesidad de instancia de parte ni de especial declaración, seguirá el juicio su curso y, en su caso, se tendrá por perdido el derecho que dentro de ellos debió ejercitarse, salvo los casos en que la ley prevenga otra cosa.
 
 ###### Artículo 129.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Cuando este código no señale término para la práctica de algún acto judicial o para el ejercicio de un derecho, se tendrá por señalado el de tres días.
 
-###### Artículo 129 BIS.
-
-*ADICIONADO, P.O. 21 DE OCTUBRE DE 2015*
+###### Artículo 129 bis.
 
 Operará de pleno derecho la caducidad de la primera instancia cualquiera que sea el estado del juicio desde el primer auto que se dicte en el mismo hasta antes de que concluya la audiencia de pruebas, alegatos y sentencia, si transcurridos ciento veinte días hábiles contados a partir de la notificación de la última determinación judicial no hubiere promoción que tienda a impulsar el procedimiento de cualquiera de las partes.
 
@@ -1299,7 +995,7 @@ IX. La suspensión del procedimiento produce la interrupción del término de la
 
 a) Cuando por fuerza mayor el juez o las partes no puedan actuar; b) En los casos en que es necesario esperar la resolución de una cuestión previa o conexa por el mismo juez o por otras autoridades;
 
-b) (sic) Cuando se pruebe ante el Juez en incidente que se consumó la caducidad por maquinaciones dolosas de una de las partes en perjuicio de la otra; y
+b) Cuando se pruebe ante el Juez en incidente que se consumó la caducidad por maquinaciones dolosas de una de las partes en perjuicio de la otra; y
 
 c) En los demás casos previstos por la Ley.
 
@@ -1309,11 +1005,11 @@ En los juicios que admiten la alzada cabe la apelación en ambos efectos. La dec
 
 XI. Las costas serán a cargo del actor; pero serán compensables con las que corran a cargo del demandado en los casos previstos por la ley y además en aquellos en que opusiere reconvención, compensación, nulidad y, en general, las excepciones que tienden a variar la situación jurídica que privaba entre las partes antes de la presentación de la demanda.
 
-#### Capítulo VII · NOTIFICACIONES (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+*[Artículo adicionado mediante Decreto No. 1018-15 I P.O. publicado en el P.O.E. No. 84 del 21 de octubre de 2015]*
+
+#### CAPÍTULO VII · NOTIFICACIONES
 
 ###### Artículo 130.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Toda actuación judicial, salvo disposición expresa en contrario, debe ser inmediatamente notificada a las personas interesadas conforme al procedimiento establecido en este código.
 
@@ -1321,13 +1017,9 @@ Las resoluciones pronunciadas en audiencia se tendrán por notificadas a quienes
 
 ###### Artículo 131.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Todas las resoluciones se notificarán a las partes; a las personas extrañas al litigio, sólo en el caso en que la resolución así lo exprese, determinándose en ella precisamente la materia u objeto de la diligencia y los nombres de las personas con quienes deba practicarse.
 
 ###### Artículo 132.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Todas las partes litigantes en el primer escrito que presenten o en la primera intervención ante el tribunal, designarán domicilio ubicado en el lugar del juicio para que en él se les hagan las notificaciones y se practiquen las demás diligencias que sean necesarias.
 
@@ -1347,8 +1039,6 @@ Se excluyen de la anterior forma de notificación, el emplazamiento y todas aque
 
 ###### Artículo 133.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Se notificará personalmente en el domicilio de la persona interesada, salvo si se pronunciaren en audiencia y respecto de aquellos que hubieren concurrido o debieron asistir a la misma:
 
 I. El emplazamiento de la parte demandada, la reconvención y la primera notificación en el juicio, aunque sean diligencias preparatorias o se trate de terceros extraños al juicio;
@@ -1358,8 +1048,6 @@ II. La primera resolución que se dicte cuando se dejare de actuar por más de s
 III. En los casos que el tribunal lo considere necesario o la ley lo disponga.
 
 ###### Artículo 134.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si se tratare de la notificación de la demanda y a la primera búsqueda no se encontrare a la parte demandada, cerciorándose quien debe hacer la notificación que la persona interesada tiene su domicilio en dicho lugar y asentando las circunstancias y medios que puedan servir de comprobación de haber acudido al domicilio, se le dejará cita para hora fija dentro del día hábil siguiente, haciendo constar en el citatorio el nombre de la persona a quien se cita, el día y la hora en que debe esperar la notificación, y pondrá en el mismo el sello correspondiente, autorizándose el citatorio por la o el notificador.
 
@@ -1373,25 +1061,17 @@ Las demás notificaciones personales se harán a la persona interesada, o a su r
 
 ###### Artículo 135.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Sin perjuicio de lo dispuesto en el artículo anterior respecto del emplazamiento, cuando después de cerciorado el notificador que la persona por notificar vive en la casa y con quien se entiende la notificación se niegue a recibir ésta, la notificación podrá hacerse en el lugar en que habitualmente trabaje, sin necesidad que el tribunal dicte providencia especial para ello.
 
 ###### Artículo 136.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Cuando no se conociere el lugar en que la persona que debe ser notificada trabaje conforme al artículo anterior, la notificación se podrá hacer en el lugar donde se encuentre.
 
 ###### Artículo 137.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Cuando la persona que por primera vez deba ser notificada se encontrare o residiere en punto distinto del lugar del juicio, se hará la notificación por conducto del tribunal donde se encuentre o resida mediante exhorto o despacho, según corresponda. En el exhorto o despacho se insertará copia de la petición, de los documentos en que ésta se funde y la resolución en cuya virtud se libra. No será necesario insertar la petición y documentos que la funden, cuando de ellos deban entregarse a la persona interesada las copias simples correspondientes.
 
 ###### Artículo 138.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Cuando se ignore el domicilio o paradero de la persona que debe ser notificada, la primera notificación se hará por edictos, publicando la determinación respectiva por tres veces consecutivas de tres en tres días, en un periódico de circulación amplia en el estado.
 
@@ -1405,19 +1085,13 @@ En caso de que en el documento base de la acción se haya pactado domicilio conv
 
 ###### Artículo 139.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Las instituciones y autoridades estarán obligadas a proporcionar la información a que se refiere el artículo 138 de este código, en un plazo no mayor a tres días hábiles y, en caso de no hacerlo, la autoridad judicial dictará las medidas de apremio correspondientes a la persona o funcionario responsables de contestar los informes, sin perjuicio de las responsabilidades en que incurran por su incumplimiento, derivadas de la legislación aplicable a los servidores públicos.
 
 ###### Artículo 140.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 En los despachos o exhortos que se libren y en los edictos que se publiquen conforme a los artículos anteriores, se señalará a las personas emplazadas un término prudente, a juicio del tribunal, para que se apersonen a continuar el procedimiento en el lugar del juicio, apercibiéndoles que de no verificarlo, éste seguirá su curso sin que se les admitan promociones de fuera del lugar del litigio, y que las ulteriores notificaciones y citaciones se les harán por medio de lista, lo cual se hará así mientras no comparezcan por sí o por apoderado.
 
 ###### Artículo 141.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 La segunda y ulteriores notificaciones personales se harán indistintamente por la o el secretario judicial o notificador, si las partes se presentan al tribunal respectivo.
 
@@ -1425,13 +1099,9 @@ Deben firmar las notificaciones la persona que las hace y aquella a quien se hac
 
 ###### Artículo 142.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 La notificación por lista se dará por hecha y surtirá sus efectos legales al día siguiente al que se publica, asentándose en los autos la correspondiente razón, expresando la fecha de la lista fijada en los estrados del tribunal y el número que en esa lista le haya correspondido según se previene en el artículo siguiente.
 
 ###### Artículo 143.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Para los efectos del artículo anterior, las secretarías judiciales de las salas y juzgados o quien los substituya, todos los días, concluido el acuerdo, formarán y autorizarán la lista de los negocios que se hayan acordado, numerándolos por orden sucesivo, y expresando en ella los nombres de las partes litigantes o promoventes, la clase de juicio o procedimiento de que se trate, y el cuaderno o expediente en que se hubiere dictado la resolución.
 
@@ -1439,65 +1109,47 @@ Antes de las nueve horas del día siguiente al del acuerdo, las secretarías jud
 
 ###### Artículo 144.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Cuando se trate de citar a peritos, testigos o personas que no sean parte en el juicio, la notificación se podrá realizar personalmente o por instructivo. Estos instructivos se entregarán por conducto de las partes interesadas en la cita o por medio de notificadores, levantando en ambos casos constancia para agregarse a los autos.
 
 También podrá citarse a las personas a que se refiere este artículo, por correo certificado o por telégrafo, a costa, en ambos casos, de la parte promovente. Cuando se haga por telégrafo la citación, se enviará por duplicado a la oficina que haya de trasmitirlo, la cual devolverá sellándolo previamente, uno de los ejemplares que se agregará al expediente.
 
-#### Capítulo VIII · EXHORTOS Y DESPACHOS (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO VIII · EXHORTOS Y DESPACHOS
 
 ###### Artículo 145.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Cuando tuviera que practicarse alguna diligencia fuera del lugar en que se sigue el juicio, se encargará su cumplimiento al tribunal de aquél en que ha de ejecutarse. También podrán los tribunales, aunque una diligencia deba practicarse dentro de su propia competencia, encomendar a otro de inferior categoría su cumplimiento, si por razón de la distancia fuere más práctico que éste la realice.
 
 ###### Artículo 146.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Los exhortos y despachos que se reciban se proveerán dentro de las veinticuatro horas siguientes a su recepción, y se diligenciarán dentro de los tres días siguientes, a no ser que las diligencias que hubieren de practicarse requieran necesariamente mayor tiempo, en cuyo caso se entenderá prorrogado hasta el de quince días.
 
 ###### Artículo 147.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Los exhortos y despachos contendrán las inserciones necesarias según la naturaleza de la diligencia que se haya de practicar. El tribunal requerido no entrará a juzgar de la legalidad o procedencia de la diligencia que se le encomienda; y no podrá dejar de obsequiar el exhorto o despacho, sino cuando éstos carezcan de los requisitos de forma que este código establece.
 
 ###### Artículo 148.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si no fuere obsequiado el exhorto o despacho dirigido por un juez del estado, el que lo expidió se dirigirá al Tribunal Superior de Justicia para que éste lo haga cumplir si se trata de otro juzgado del estado, o para que requiera su cumplimiento por medio del tribunal de la misma categoría en la entidad a que pertenezca el tribunal requerido.
 
-###### Artículo 149.
+*[Artículo reformado mediante Decreto No. 1018-15 I P.O. publicado en el P.O.E. No. 84 del 21 de octubre de 2015]*
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+###### Artículo 149.
 
 En casos urgentes se podrá realizar mediante telégrafo, remisión facsimilar o correo electrónico; pero en el mensaje se expresará con toda claridad la diligencia de que se trate, el asunto de donde ella emane, el fundamento legal de la providencia y el aviso de que se mandará por el primer correo el exhorto o despacho que ratifique el mensaje.
 
 ###### Artículo 150.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Cuando se trate de exhortos o despachos entre tribunales del estado, no se legalizarán la firma del funcionario exhortante ni la de quien practique las diligencias ordenadas por el tribunal requirente.
 
 ###### Artículo 151.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Los exhortos dirigidos a los tribunales extranjeros o que éstos envíen a los del estado, se sujetarán en su forma y substanciación a las disposiciones relativas del Código Federal de Procedimientos Civiles y a los tratados y convenios internacionales en los que el Estado Mexicano sea parte.
 
 ###### Artículo 152.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Para las diligencias que tengan que practicarse fuera del lugar del juicio, las partes podrán designar persona que, en su representación, asista a aquéllas y acuda a cuanto exija el cumplimiento de las mismas diligencias. Esa designación se expresará en el exhorto o despacho que se libre.
 
 ###### Artículo 153.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 No se notificarán al que presente un exhorto o despacho, ni al representante de que trata el artículo anterior, las providencias que se dicten para cumplimentarlos, sino en los casos siguientes:
 
@@ -1507,21 +1159,15 @@ II. Cuando sea necesario requerirle para que suministre información que pueda f
 
 ###### Artículo 154.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Los tribunales podrán acordar que los exhortos y despachos se entreguen, para hacerlos llegar a su destino, a la parte interesada que hubiere solicitado la práctica de la diligencia, quien tendrá la obligación de devolverlos inmediatamente, si por su mismo conducto se hiciera la devolución.
 
 ###### Artículo 155.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Al dirigirse los tribunales a funcionarios, o autoridades que no sean judiciales, lo harán por medio de oficio.
 
-#### Capítulo IX · COSTAS (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO IX · COSTAS
 
 ###### Artículo 156.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Se llaman costas todos los gastos hechos para promover y sostener un litigio, sean los que inmediatamente originen las promociones y diligencias constantes en los autos, y los demás que fueren indispensables para el fin indicado.
 
@@ -1529,21 +1175,15 @@ Por ningún acto judicial se cobrarán costas.
 
 ###### Artículo 157.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Cuando las o los magistrados, jueces, secretarios, y notificadores o ejecutores practiquen alguna diligencia fuera del lugar del juicio, la parte que la promueva solamente proporcionará alimentos y medios de conducción.
 
 ###### Artículo 158.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Cada parte será inmediatamente responsable de las costas que originen las diligencias que promueva, sin perjuicio que la que fuere condenada al pago de aquéllas, satisfaga a la contraria todas las que hubiere erogado o tuviere que erogar. La condenación comprenderá los honorarios del procurador, cuando fueren abogados con título legal registrado.
 
 Las o los abogados extranjeros no podrán cobrar costas, salvo que estén autorizados legalmente para ejercer su profesión y haya reciprocidad internacional con el país de su origen.
 
 ###### Artículo 159.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 La condenación en costas se hará cuando así lo prevenga la ley.
 
@@ -1559,47 +1199,33 @@ IV. La parte que fuere condenada por dos sentencias conformes en su totalidad en
 
 ###### Artículo 160.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Las costas serán reguladas por la parte a cuyo favor se hubieren declarado, substanciándose en forma incidental. La resolución que se dicte será apelable en el efecto devolutivo de tramitación inmediata, si lo fuere la sentencia.
 
-### Título TERCERO · COMPETENCIA (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+### TÍTULO TERCERO · COMPETENCIA
 
-#### Capítulo I · DISPOSICIONES GENERALES (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 161.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Toda demanda o promoción debe formularse ante tribunal competente. La competencia se determinará por la materia, la cuantía, el grado y el territorio.
 
 ###### Artículo 162.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Salvo la competencia territorial, ninguna otra es prorrogable. Cuando se trate de aquella, las partes pueden desistirse de seguir sosteniendo la competencia de un tribunal, antes o después de la remisión de los autos al superior que debe decidirla.
 
 ###### Artículo 163.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Ningún tribunal puede negarse a conocer de un asunto sino por considerarse incompetente, siempre y cuando lo hagan en el primer proveído que se dicte respecto de la demanda principal, ante la reconvención por lo que hace a la cuantía o durante la audiencia preliminar.
 
 ###### Artículo 164.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Es tribunal competente aquél a que las partes litigantes, cuando se trate de fuero renunciable, se hubieren sometido expresa o tácitamente. En los demás casos, lo es el que designe la ley.
 
 ###### Artículo 165.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Hay sumisión expresa cuando las personas interesadas renuncian clara y terminantemente al fuero que la ley les concede y designan con toda precisión el juez o jueza a quien se someten.
 
 ###### Artículo 166.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Se entienden sometidos tácitamente:
 
@@ -1611,11 +1237,9 @@ III. La parte que habiendo promovido una incompetencia se desista de ella; y,
 
 IV. El tercero opositor y quien por cualquier motivo viniere al juicio.
 
-#### Capítulo II · REGLAS PARA LA FIJACIÓN DE LA COMPETENCIA (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO II · REGLAS PARA LA FIJACIÓN DE LA COMPETENCIA
 
 ###### Artículo 167.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Es juez o jueza competente:
 
@@ -1643,49 +1267,35 @@ VIII. En los juicios donde se vean involucrados directamente derechos de niños,
 
 ###### Artículo 168.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Para determinar la competencia por razón de la cuantía del negocio, se tendrá en cuenta únicamente lo que demande la parte actora como suerte principal a la fecha de la interposición de la demanda.
 
 ###### Artículo 169.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Cuando se trate del ejercicio de acciones derivadas de actos o contratos en que se pacten prestaciones o pensiones periódicas, se computará el importe del negocio atendiendo al monto de un año, aún cuando sólo se reclamen algunas de ellas.
 
 ###### Artículo 170.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 En las contiendas sobre propiedad o posesión de un inmueble, la competencia se determinará por el valor que éste tenga. Si se trata de usufructo o derechos reales sobre inmuebles, por el valor de la cosa misma.
 
 ###### Artículo 171.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 En la reconvención, es juez o jueza competente quien lo sea para conocer de la demanda principal, aunque el valor de aquella sea inferior a la cuantía de su competencia, pero no en el caso contrario.
 
 ###### Artículo 172.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Las cuestiones de tercería deben substanciarse y decidirse por el juez o jueza que sea competente para conocer del asunto principal. Cuando el interés de la tercería exceda del que la ley somete a la competencia del juez o jueza que está conociendo del negocio principal, remitirá éste los autos del juicio y de la tercería al juzgado que designe el tercer opositor y sea competente para conocer de la cuestión; y éste substanciará y resolverá ambos asuntos, con arreglo a las disposiciones de este código.
 
 ###### Artículo 173.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Para los actos preparatorios a juicio y providencias precautorias, será competente el juzgado que lo fuere para conocer del negocio principal.
 
 Si los autos estuvieren en segunda instancia, será competente para dictar la providencia precautoria el juzgado que conoció de ellos en primera instancia. En caso de urgencia, puede dictarla el del lugar donde se halle la persona o la cosa objeto de la providencia y efectuada ésta, se remitirán las actuaciones al tribunal competente.
 
-### Título CUARTO · IMPEDIMENTOS, EXCUSAS Y RECUSACIONES (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+### TÍTULO CUARTO · IMPEDIMENTOS, EXCUSAS Y RECUSACIONES
 
-#### Capítulo I · EXCUSAS (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO I · EXCUSAS
 
 ###### Artículo 174.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Todo magistrado, magistrada, juez, jueza, secretario o secretaria judicial, se tendrá por forzosamente impedido para conocer o intervenir en los casos siguientes:
 
@@ -1715,15 +1325,11 @@ XII. Si se encuentran en una situación diversa a las especificadas que implique
 
 ###### Artículo 175.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Las o los magistrados, jueces, y secretarios judiciales, tienen el deber de excusarse del conocimiento de los negocios en que ocurra alguna de las causas expresadas en el artículo anterior o cualquier otra análoga, aún cuando las partes no los recusen, debiendo expresar concretamente la causa en que se funde.
 
 La excusa debe proponerse inmediatamente que se conozca el hecho que origina el impedimento, ordenando desde luego la remisión de los autos al funcionario o tribunal que deba substituirlos en el conocimiento del negocio.
 
 ###### Artículo 176.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Cuando alguna de las partes, el juzgado o sala que deba conocer del asunto motivo de la excusa consideren que ésta carece de causa legítima, manifestarán su inconformidad dentro de las veinticuatro horas siguientes a la fecha en que surta sus efectos la resolución en que se excusó el funcionario, misma que será resuelta por la sala o por el Pleno del Tribunal, según sea el caso.
 
@@ -1733,39 +1339,29 @@ Si se justifica que la excusa no tuvo causa legítima, la autoridad revisora ord
 
 Para el trámite y calificación de la ilegitimidad de la excusa, se aplicarán en lo conducente las reglas establecidas para la recusación.
 
-#### Capítulo II · RECUSACIÓN (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO II · RECUSACIÓN
 
-##### Sección PRIMERA · QUIÉNES PUEDEN PROPONERLA (REPUBLICADA, P.O. 21 DE OCTUBRE DE 2015)
+##### SECCIÓN PRIMERA · QUIÉNES PUEDEN PROPONERLA
 
 ###### Artículo 177.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Cuando las o los magistrados, jueces o secretarios, no se inhibieren a pesar de existir alguno de los impedimentos expresados en el capítulo que antecede, procede la recusación de ellos, la cual siempre se fundará en causa legal.
 
 ###### Artículo 178.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 En los juicios hereditarios sólo podrán hacer uso de la recusación el albacea o interventor.
 
 ###### Artículo 179.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Cuando en un negocio intervengan varias personas antes de haber nombrado representante común, se tendrán por una sola para el efecto de la recusación.
 
 ###### Artículo 180.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 En el supuesto del artículo anterior, se admitirá la recusación cuando la proponga la mayoría de las personas interesadas.
 
-##### Sección SEGUNDA · NEGOCIOS EN QUE NO TIENE LUGAR LA RECUSACIÓN (REPUBLICADA, P.O. 21 DE OCTUBRE DE 2015)
+##### SECCIÓN SEGUNDA · NEGOCIOS EN QUE NO TIENE LUGAR LA RECUSACIÓN
 
 ###### Artículo 181.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 No se admitirá recusación:
 
@@ -1775,17 +1371,13 @@ II. Al cumplimentar exhortos o despachos; y
 
 III. En las diligencias de mera ejecución, pero sí cuando la o el juez ejecutor deba resolver sobre las excepciones que se opongan.
 
-##### Sección TERCERA · TIEMPO EN QUE DEBE PROPONERSE LA RECUSACIÓN (REPUBLICADA, P.O. 21 DE OCTUBRE DE 2015)
+##### SECCIÓN TERCERA · TIEMPO EN QUE DEBE PROPONERSE LA RECUSACIÓN
 
 ###### Artículo 182.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 En los procedimientos de apremio y en los juicios que empiezan por ejecución, no se dará curso a ninguna recusación sino practicado el aseguramiento, hecho el embargo o desembargo en su caso o registrada la copia certificada de la demanda hipotecaria.
 
 ###### Artículo 183.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Las recusaciones pueden interponerse hasta antes de la calificación sobre la admisibilidad de las pruebas en la audiencia preliminar. Se interpondrá ante el juzgado, expresándose con claridad y precisión la causa en que se funde, quien remitirá de inmediato constancia de las actuaciones respectivas al tribunal superior para su resolución.
 
@@ -1793,11 +1385,9 @@ Si hubieren cambiado los funcionarios del tribunal, la recusación se hará vale
 
 Si se trata de causa legítima de recusación que fuere superveniente, puede alegarla hasta antes de la citación para sentencia, para el efecto de que la persona en quien concurra se inhiba del conocimiento del asunto.
 
-##### Sección CUARTA · EFECTOS DE LA RECUSACIÓN (REPUBLICADA, P.O. 21 DE OCTUBRE DE 2015)
+##### SECCIÓN CUARTA · EFECTOS DE LA RECUSACIÓN
 
 ###### Artículo 184.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Entre tanto se califica o decide, la recusación no suspende la jurisdicción de la o el funcionario recusado.
 
@@ -1805,33 +1395,23 @@ Si la recusación se declara procedente, será nulo lo actuado por la o el funci
 
 ###### Artículo 185.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Declarada procedente la recusación, termina la jurisdicción de la o el magistrado o juez, o la intervención de la o el secretario judicial en el negocio de que se trate.
 
 ###### Artículo 186.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Una vez interpuesta la recusación, la parte recusante no podrá desistirse ni variar la causa en que aquélla se funda.
 
 ###### Artículo 187.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
+Si se declarare improcedente o no probada la causa de recusación que se hubiere alegado, no se volverá a admitir otra recusación a la misma recusante aunque proteste que la causa es superveniente o que no había tenido conocimiento de ella, a menos que hubiere variación en el personal; en cuyo caso, podrá hacerse valer la recusación dela o el nuevo magistrado, juez o secretario judicial.
 
-Si se declarare improcedente o no probada la causa de recusación que se hubiere alegado, no se volverá a admitir otra recusación a la misma recusante aunque proteste que la causa es superveniente o que no había tenido conocimiento de ella, a menos que hubiere variación en el personal; en cuyo caso, podrá hacerse valer la recusación dela (sic) o el nuevo magistrado, juez o secretario judicial.
-
-##### Sección QUINTA · SUBSTANCIACIÓN Y DECISIÓN DE LA RECUSACIÓN (REPUBLICADA, P.O. 21 DE OCTUBRE DE 2015)
+##### SECCIÓN QUINTA · SUBSTANCIACIÓN Y DECISIÓN DE LA RECUSACIÓN
 
 ###### Artículo 188.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Se desechará de plano toda recusación que no estuviere hecha en tiempo, o que no se funde en alguna de las causas a que se refiere el artículo 174 de este código. Su desechamiento lo hará el tribunal que deba conocer de la recusación al tiempo de avocarse el conocimiento de ella.
 
 ###### Artículo 189.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Toda recusación se interpondrá ante la o el juez o magistrado que conozca del negocio, expresándose con toda claridad y precisión la causa en que se funda, remitiendo aquel de inmediato testimonio de las actuaciones respectivas a la autoridad competente para resolver la recusación y un informe sobre los hechos en que la recusación se funde.
 
@@ -1839,49 +1419,37 @@ Las o los magistrados y jueces que deban conocer y resolver una recusación son 
 
 ###### Artículo 190.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Recibidos el testimonio y el informe a que se refiere el artículo anterior por el tribunal que debe decidir la recusación, hará saber la llegada de los mismos a la recusante y dictará la resolución correspondiente.
 
 Si el funcionario recusado omitiera remitir oportunamente el testimonio o el informe, de oficio o a petición de parte, el superior le ordenará su inmediata remisión.
 
 ###### Artículo 191.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 El tribunal que conozca de la recusación abrirá el asunto a prueba, de oficio o a petición de parte, por un término de hasta por cinco días, siendo admisibles todos los medios de prueba establecidos en este código, incluso la confesión del funcionario recusado y de la parte contraria a la recusante.
 
 ###### Artículo 192.
 
-*REFORMADO, P.O. 22 DE FEBRERO DE 2017*
-
 Si se declara improcedente o no probada una causa de recusación, se impondrá a la recusante una multa de hasta 200 Unidades de Medida y Actualización.
 
-###### Artículo 193.
+*[Artículo reformado mediante Decreto No. LXV/RFCLC/0266/2017 I P.E. publicado en el P.O.E. No. 15 del 22 de febrero de 2017]*
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+###### Artículo 193.
 
 Si en la sentencia se declara que procede la recusación, se enviará al juzgado o sala de su origen testimonio de aquella resolución, para que a su vez remita al tribunal que corresponda los autos del procedimiento en que se inició la recusación.
 
 ###### Artículo 194.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si se desecha, se declare improcedente o no se prueba la causa de recusación, se comunicará inmediatamente esa decisión a la o el funcionario recusado.
 
 ###### Artículo 195.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Las recusaciones de las o los secretarios judiciales se substanciarán en los términos que señalan los artículos anteriores, rindiendo la o el secretario su informe al dar cuenta a su superior con el escrito o promoción de recusación.
 
-### Título QUINTO · ACTOS PREJUDICIALES (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+### TÍTULO QUINTO · ACTOS PREJUDICIALES
 
-#### Capítulo I · MEDIOS PREPARATORIOS A JUICIO (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO I · MEDIOS PREPARATORIOS A JUICIO
 
 ###### Artículo 196.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 El juicio podrá prepararse:
 
@@ -1903,137 +1471,93 @@ VIII. Pidiendo la persona que se crea heredero, coheredero, o legatario, la exhi
 
 ###### Artículo 197.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Cuando se pretenda la desocupación por falta de pago de rentas y no existiere contrato de arrendamiento escrito, puede justificarse su existencia mediante confesional, información testimonial, prueba documental o cualesquier otra que sea bastante.
 
 ###### Artículo 198.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Puede prepararse la acción ejecutiva pidiendo a la parte deudora confesión judicial bajo protesta de decir verdad. Hecha la solicitud, el juez o jueza señalará día y hora para la práctica de la diligencia, con el apercibimiento de tenerle por confeso si no compareciere sin justa causa. Para que ésta pueda verificarse, es preciso que la parte deudora se encuentre en el lugar de radicación de las diligencias preparatorias al tiempo de que se le haga la citación, la que deberá hacérsele personalmente, expresándose en ella el objeto de la misma, la cantidad que se reclama y la causa de la obligación.
 
 ###### Artículo 199.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 El documento privado que contenga deuda líquida y sea de plazo cumplido, dará mérito para que el juez o jueza ordene se intime a la parte deudora a efecto de que diga si reconoce como suya la firma que lo calza, reconocimiento que se hará ante el ejecutor en el mismo acto de la diligencia. Cuando intimada se rehúse a contestar si es o no suya la firma, se tendrá por reconocida.
 
 ###### Artículo 200.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 El reconocimiento de documentos privados puede hacerse ante notaría pública, siempre que el reconocimiento lo haga directamente la persona obligada, su representante legítimo o su mandatario con poder bastante.
 
 ###### Artículo 201.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Al pedirse la diligencia preparatoria, deberá expresarse el motivo por el que se solicita y la acción que se trata de ejercitar o que se teme.
 
 ###### Artículo 202.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 El juzgado puede disponer lo que crea conveniente para cerciorarse de la personalidad de quien solicita la diligencia preparatoria, o de la urgencia de examinar a los testigos.
 
 ###### Artículo 203.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Contra la resolución que conceda una diligencia preparatoria no cabrá recurso alguno; contra la que la niegue procederá el de apelación de tramitación inmediata, si fuere apelable la sentencia del juicio que se pretende preparar o que se teme.
 
 ###### Artículo 204.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 La acción que puede ejercitarse conforme a las fracciones II, III, VI, VII y VIII del artículo 196, procede contra cualesquier persona que tenga en su poder documentos o las cosas que en dichas disposiciones se mencionan.
 
 ###### Artículo 205.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Cuando se pida la exhibición de un protocolo o de cualquier otro documento archivado, la diligencia correspondiente se practicará en la oficina respectiva, sin que en ningún caso puedan trasladarse los documentos originales.
 
 ###### Artículo 206.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Las diligencias preparatorias previstas en las fracciones IV y V del artículo 196, así como en el artículo 197, se practicarán con citación de la parte contraria, a quien se correrá traslado de la solicitud por el término de tres días, aplicándose las reglas establecidas para la práctica de la prueba testimonial.
 
 ###### Artículo 207.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Promovido el juicio, el tribunal, a solicitud de quien hubiere pedido la preparación, mandará agregar las diligencias practicadas para que surtan sus efectos.
 
 ###### Artículo 208.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si quien tuviere el documento o cosa mueble fuere la misma persona a quien se va a demandar, y sin causa alguna se negare a exhibirlos, se le apremiará por los medios legales, y si aún así se resistiere a la exhibición, o destruyere, deteriorare u ocultare aquellos, o con dolo o malicia dejare de poseerlos, satisfará todos los daños y perjuicios que se hayan seguido, quedando además sujeta a la responsabilidad en que hubiere incurrido. Si alegare alguna causa para no hacer la exhibición, se le oirá con arreglo a las disposiciones relativas a los incidentes.
 
-#### Capítulo II · PRELIMINARES DE CONSIGNACIÓN (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO II · PRELIMINARES DE CONSIGNACIÓN
 
 ###### Artículo 209.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si la persona acreedora rehusare recibir la prestación debida o dar el documento justificativo de pago, o si fuere persona incierta o incapaz de recibir, podrá la parte deudora librarse de la obligación haciendo consignación del bien.
 
 ###### Artículo 210.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si la persona acreedora fuere cierta y conocida, se le citará para día, hora y lugar determinado, a fin de que reciba o vea depositar el bien debido. Si fuere mueble de difícil conducción, la diligencia se practicará en el lugar donde aquella se encuentre, siempre que fuere dentro del territorio jurisdiccional del juzgado actuante; si estuviera fuera, se le citará y se librará el exhorto o el despacho correspondiente al juzgado del lugar para que en su presencia, la acreedora reciba o vea depositar el bien debido.
 
 ###### Artículo 211.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
-Si la persona acreedora fuere desconocida o no se supiere de su paradero, se le citará mediante edicto que se publicará en un diario que se edite en el lugar donde se encuentran promovidas las diligencias y, en caso de no existir, en unode (sic) la capital del Estado. El juez o jueza señalará el día, hora y lugar en que deba concurrir la acreedora, procurando que cuente con un lapso prudente para que esté en aptitud de presentarse oportunamente.
+Si la persona acreedora fuere desconocida o no se supiere de su paradero, se le citará mediante edicto que se publicará en un diario que se edite en el lugar donde se encuentran promovidas las diligencias y, en caso de no existir, en unode la capital del Estado. El juez o jueza señalará el día, hora y lugar en que deba concurrir la acreedora, procurando que cuente con un lapso prudente para que esté en aptitud de presentarse oportunamente.
 
 Si la persona acreedora tuviere discapacidad mental o intelectiva o sea declarada por la autoridad judicial en estado de interdicción, será citada por conducto de su representante legítimo.
 
 ###### Artículo 212.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si la persona acreedora no comparece en el día, hora y lugar designados, o no envía representante con autorización bastante para que reciba el bien, el juzgado extenderá certificación en que conste la no comparecencia de la acreedora, la descripción del bien ofrecido y el hecho de haber quedado constituido el depósito con la persona o en el establecimiento que se designe por la persona interesada.
 
 ###### Artículo 213.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si el bien debido fuese cierto y determinado que deba ser entregado en el lugar donde se encuentre, y la persona acreedora no lo recibe, retira o transporta, la persona deudora puede obtener del juez o jueza la autorización para depositarlo en otro lugar.
 
 ###### Artículo 214.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Cuando la persona acreedora no haya estado presente en el ofrecimiento y depósito del bien, debe ser notificada de esas diligencias, entregándole copia simple de ellas.
 
 ###### Artículo 215.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 La consignación de dinero puede hacerse exhibiendo certificado de depósito expedido por la Recaudación de Rentas del lugar.
 
 ###### Artículo 216.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Las diligencias que establece este capítulo se seguirán en lo conducente cuando la persona acreedora fuere conocida, pero dudosos sus derechos, debiéndose justificar estos por los medios legales al reclamar la entrega del bien, el que entre tanto se depositará.
 
 ###### Artículo 217.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
-Cuando la persona acreedora se rehusare en el acto de la diligencia a recibir el bien, con la certificación a que se refiere el artículo 212 podrá pedir la persona deudora en juicio, la declaración de liberación contra de (sic) la acreedora.
+Cuando la persona acreedora se rehusare en el acto de la diligencia a recibir el bien, con la certificación a que se refiere el artículo 212 podrá pedir la persona deudora en juicio, la declaración de liberación contra de la acreedora.
 
 ###### Artículo 218.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Las diligencias de consignación y depósito a que se refieren los artículos anteriores, con excepción del caso previsto en el artículo 216, pueden hacerse con intervención de notaría pública, siendo la designación de la persona depositaria bajo la responsabilidad de la deudora.
 
@@ -2041,11 +1565,9 @@ En el caso previsto en el artículo 216 y en todos los demás que se practiquen 
 
 Respecto del depósito regirán, en lo conducente, las disposiciones del embargo de bienes.
 
-#### Capítulo III · PROVIDENCIAS PRECAUTORIAS (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO III · PROVIDENCIAS PRECAUTORIAS
 
 ###### Artículo 219.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Las providencias precautorias podrán dictarse:
 
@@ -2061,85 +1583,57 @@ Las providencias precautorias consistirán en el arraigo de la persona en el cas
 
 ###### Artículo 220.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Las disposiciones del artículo anterior comprenden no sólo a la persona deudora, sino también al tutor, tutriz, albacea o cualquier otro representante legítimo, socio o administrador de bienes ajenos.
 
 ###### Artículo 221.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Las providencias precautorias establecidas por este código podrán decretarse como actos prejudiciales, o bien después de iniciado el juicio, hasta antes de la citación para sentencia. En el segundo caso, la providencia se substanciará en vía incidental.
 
 ###### Artículo 222.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Quien pida la providencia precautoria deberá acreditar el derecho que tiene para gestionar y la necesidad de la medida que solicita. La prueba puede consistir en documentos o testigos.
 
 ###### Artículo 223.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si el arraigo de una persona para que comparezca en juicio se pide al tiempo de entablar la demanda, bastará la petición de la parte actora para que se haga a la parte demandada la correspondiente notificación. En este caso, la providencia se reducirá a prevenir a la parte demandada que no se ausente del lugar del juicio sin dejar previamente representante legitimo o apoderado suficientemente instruido y expensado, para responder de las resultas del juicio.
 
 ###### Artículo 224.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si la petición de arraigo se presentare antes de entablar la demanda, además de la prueba que exige el artículo 222, la parte promovente deberá dar garantía a satisfacción del juez o jueza, de responder de los daños y perjuicios que se sigan a la persona arraigada si no se entabla la demanda.
 
 ###### Artículo 225.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 La persona que quebrante el arraigo quedará sujeto a lo dispuesto por el Código Penal, sin perjuicio de ser compelido por los medios de apremio a volver al lugar del juicio.
 
 ###### Artículo 226.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Cuando se solicite el secuestro provisional, se expresará el valor de la demanda o el de la cosa que se reclama, designando ésta con toda precisión; y el juez o jueza, al decretarlo, fijará la cantidad por la cual haya de practicarse la diligencia.
 
 ###### Artículo 227.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Cuando se pida un secuestro provisional sin fundarlo en título ejecutivo, la parte promovente dará garantía para responder por los daños y perjuicios que se sigan a la parte ejecutada, ya sea porque se revoque la providencia o se absuelva a la parte demandada.
 
 ###### Artículo 228.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si la parte demandada consigna el valor u objeto reclamado, da garantía bastante a juicio del juez o jueza, o prueba tener bienes raíces suficientes para responder del éxito de la demanda, no se llevará a cabo la providencia precautoria, o se levantará la que se hubiere dictado.
 
 ###### Artículo 229.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Ni para recibir las pruebas ni para dictar una providencia precautoria, se citará a la persona contra quien esta se pida.
 
 ###### Artículo 230.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 De toda providencia precautoria es responsable la que la pide; por consiguiente, son a su cargo los daños y perjuicios que se causen.
 
 ###### Artículo 231.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 En la ejecución de las providencias precautorias no se admitirá oposición alguna.
 
 ###### Artículo 232.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 El aseguramiento de bienes decretado por providencia precautoria, se regirá por las reglas generales del secuestro judicial.
 
 ###### Artículo 233.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Ejecutada la providencia precautoria antes de ser entablada la demanda, la que la pidió deberá presentarla dentro de tres días, si el juicio hubiere de seguirse en el lugar en que aquella se dictó. Si debiera seguirse en otro lugar, el juez o jueza aumentará los que prudentemente sean necesarios, atendida la distancia y los medios de comunicación ordinarios.
 
@@ -2147,25 +1641,17 @@ Si la parte promovente no cumple con lo dispuesto en este artículo, la providen
 
 ###### Artículo 234.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 La persona contra quien se haya dictado una providencia precautoria puede reclamarla en cualquier tiempo, hasta antes de que se dicte sentencia ejecutoria; para este efecto se le notificará dicha providencia, en caso de no haberse ejecutado con ella personalmente o con su representante legítimo o apoderado. La reclamación se substanciará en forma incidental.
 
 ###### Artículo 235.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Puede una tercera persona reclamar la providencia precautoria a que se refiere el artículo anterior, cuando sus bienes hayan sido objeto del secuestro. Esta reclamación se substanciará con arreglo a lo dispuesto en el artículo 547 de este código.
 
 ###### Artículo 236.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Cuando la providencia precautoria se dicte por un juez o jueza que no sea quien deba conocer del negocio principal, una vez ejecutada aquélla y resuelta la reclamación que ante él se hubiere formulado con arreglo a los artículos anteriores, se remitirán los autos al juez o jueza competente, los que se agregarán al expediente del juicio para que en él obren los efectos que correspondan conforme a derecho.
 
 ###### Artículo 237.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 La providencia de obra peligrosa, sin perjuicio de poder promoverse como acto prejudicial o después de iniciado el juicio respectivo, puede también por sí misma, poner fin al objeto de la precautoria.
 
@@ -2177,41 +1663,33 @@ No se puede denunciar la obra que alguien hiciere reparando o limpiando los cañ
 
 ###### Artículo 238.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE OCTUBRE DE 2015*
-
-En los casos de obra nueva, el tribunal podrá decretar inmediatamente las medidas prudentes o las que marque la ley para evitar los daños y perjuicios que ocasione o pueda ocasionar en los intereses de la parte promovente, de terceros o del Estado; debiendo suspenderse la obra luego que se notifique la providencia ala (sic) o el dueño, al encargado de la obra o a los o las que la estén ejecutando.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
+En los casos de obra nueva, el tribunal podrá decretar inmediatamente las medidas prudentes o las que marque la ley para evitar los daños y perjuicios que ocasione o pueda ocasionar en los intereses de la parte promovente, de terceros o del Estado; debiendo suspenderse la obra luego que se notifique la providencia ala o el dueño, al encargado de la obra o a los o las que la estén ejecutando.
 
 La o el juez nombrará un perito para que, dentro de un plazo que no exceda de tres días, examine la obra y rinda dictamen respectivo. En vista del dictamen rendido por el perito y estando justificado el derecho de la parte actora para gestionar, el juzgado solicitará garantía bastante para responder de los daños y perjuicios que se sigan al dueño de la obra, bien porque el juicio no sea promovido dentro del término legal, o porque en el que se promueva sea absuelta la parte demandada.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 El dueño de la obra tiene derecho a pedir autorización para continuarla, mientras no se resuelva el juicio sobre la suspensión definitiva o su demolición, siempre que otorgue garantía bastante, que será calificada por el tribunal con audiencia de la parte que obtuvo la providencia, para responder de la demolición y de los daños y perjuicios que se sigan en sus respectivos casos.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 La parte que haya obtenido la providencia de suspensión provisional de una obra nueva debe promover el juicio sobre suspensión definitiva o demolición de lo construido, en su caso, dentro del término de tres días, contados desde que se haya notificado la suspensión de la obra.
 
-### Título SEXTO · JUICIO ORDINARIO (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+*[Artículo reformado en el segundo y tercer párrafo mediante Decreto No. 1018-15 I P.O.E. publicado en el P.O.E. No. 84 del 21 de octubre de 2015]*
 
-#### Capítulo I · DEMANDA, CONTESTACIÓN Y FIJACIÓN DE LA LITIS (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+### TÍTULO SEXTO · JUICIO ORDINARIO
+
+#### CAPÍTULO I · DEMANDA, CONTESTACIÓN Y FIJACIÓN DE LA LITIS
 
 ###### Artículo 239.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Toda contienda que no tenga señalada en este código tramitación especial, se ventilará en el procedimiento oral ordinario. Las disposiciones de este capítulo serán aplicables en lo conducente a los demás procedimientos que establece el código cuando no exista previsión expresa.
+
+*[Artículo reformado mediante Decreto No. 1018-15 I P.O. publicado en el P.O.E. No. 84 del 21 de octubre de 2015]*
 
 ###### Artículo 240.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 En el procedimiento ordinario se observarán los principios de oralidad, publicidad, igualdad, inmediación, contradicción, continuidad y concentración.
 
-###### Artículo 241.
+*[Artículo reformado mediante Decreto No. 1018-15 I P.O. publicado en el P.O.E. No. 84 del 21 de octubre de 2015]*
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
+###### Artículo 241.
 
 El juicio principiará por la demanda, misma que deberá ser por escrito, y contendrá:
 
@@ -2233,33 +1711,21 @@ VIII. La firma de la parte actora o de su representante. Si no supieren o no pud
 
 ###### Artículo 242.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE OCTUBRE DE 2015*
-
 Con la demanda la parte actora debe adjuntar los siguientes documentos:
-
-(REPUBLICADA, P.O. 21 DE OCTUBRE DE 2015)
 
 I. Los que funden o acrediten la acción;
 
-*REFORMADA, P.O. 21 DE OCTUBRE DE 2015*
-
 II. Aquellos que prueben la representación que ostente cuando se demande en nombre de otra persona;
-
-(REPUBLICADA [N. DE E. ANTES FRACCIÓN IV], P.O. 21 DE OCTUBRE DE 2015)
 
 III. Las copias simples necesarias para el traslado.
 
 ###### Artículo 243.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si a criterio del juzgado los hechos de la demanda fueren oscuros, irregulares o imprecisos, prevendrá a la parte actora para que dentro de tres días los aclare, corrija o complete de acuerdo con lo dispuesto en los dos artículos anteriores, para lo cual señalará las omisiones o defectos que a su juicio contenga el escrito.
 
 Si la actora no cumpliere con la prevención a que se refiere el párrafo que antecede, el juzgado, de oficio la desechará. Esta resolución es apelable en efecto suspensivo.
 
 ###### Artículo 244.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Radicada la demanda, no se admitirán a la parte actora otros documentos para acreditar o fundar su acción, excepto:
 
@@ -2269,9 +1735,9 @@ II. Los que no le haya sido posible obtener con anterioridad por causas que no l
 
 III. Los de fecha anterior a la demanda, cuando la parte actora manifieste bajo protesta de decir verdad, que no tuvo antes conocimiento de su existencia y que además no introduzcan elementos nuevos a los puntos que conforman la controversia.
 
-###### Artículo 245.
+*[Artículo derogado en la fracción III y se retrae la IV, mediante Decreto No. 1018-15 I P.O. publicado en el P.O.E. No. 84 del 21 de octubre de 2015]*
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
+###### Artículo 245.
 
 Cuando la demanda reúna los requisitos fijados en los artículos anteriores, la admitirá el juzgado y dispondrá que de ella se corra traslado a la persona o personas contra quienes se promueva, ordenando emplazarles para que dentro de nueve días la contesten.
 
@@ -2281,8 +1747,6 @@ Asimismo, hará saber a la parte demandada que las excepciones procesales se est
 
 ###### Artículo 246.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Los efectos de la presentación de la demanda son:
 
 I. Interrumpir la prescripción; y,
@@ -2290,8 +1754,6 @@ I. Interrumpir la prescripción; y,
 II. Determinar el valor de las prestaciones exigidas.
 
 ###### Artículo 247.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Los efectos del emplazamiento son:
 
@@ -2307,15 +1769,11 @@ V. Originar el interés legal en las obligaciones pecuniarias en las que no se h
 
 ###### Artículo 248.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 La parte demandada deberá contestar la demanda dentro del plazo fijado en el auto de radicación. Las excepciones que se tengan, cualesquiera que sea su naturaleza, se harán valer simultáneamente en la contestación, salvo las supervenientes. Del escrito de contestación se dará vista a la parte actora por el término de tres días para desahogarla.
 
 En la contestación se propondrá la reconvención en los casos en que proceda.
 
 ###### Artículo 249.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 El escrito de contestación se formulará sujetándose a las reglas establecidas para la demanda, aplicándose en su caso y en lo conducente, lo dispuesto en los artículos 241 y 242.
 
@@ -2323,15 +1781,11 @@ La parte demandada que oponga la reconvención deberá presentar las copias simp
 
 ###### Artículo 250.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si en la contestación a la demanda se opusiere reconvención, se correrá traslado a la parte actora por nueve días para que la conteste. Del escrito de contestación a la reconvención se dará vista a la parte contraria por el término de tres días para que la desahogue.
 
 La reconvención de la parte demandada y la contestación de la parte actora a la misma, se formularán sujetándose a las reglas establecidas para la demanda y la contestación.
 
 ###### Artículo 251.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Transcurrido el término del emplazamiento sin que la parte demandada haya dado contestación a la demanda, el juzgado examinará si el emplazamiento fue practicado en forma legal y, de considerarlo ajustado a derecho, de oficio o petición de parte hará la declaración de rebeldía.
 
@@ -2341,15 +1795,11 @@ Si el juez o jueza encontrara que el emplazamiento no se hizo conforme a la ley,
 
 ###### Artículo 252.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Contestada la demanda, se tendrá a la parte demandada por conforme con todos los hechos sobre los que explícitamente no se haya suscitado controversia en razón de no haberlos negado, refutado de diversa manera o expresado que los ignora.
 
 En relación a los hechos no controvertidos, no se admitirá prueba en contrario.
 
 ###### Artículo 253.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Transcurridos los plazos para contestar la demanda y, en su caso, la reconvención y su respuesta, el juzgado señalará fecha y hora para la celebración de la audiencia preliminar, la que deberá fijarse en un término no mayor a diez días.
 
@@ -2357,17 +1807,13 @@ En el mismo acuerdo, el juzgado admitirá, en su caso, las pruebas que fuesen of
 
 ###### Artículo 254.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Confesada la demanda en todas sus partes o allanándose a la misma, el juzgado citará a las partes contendientes a la audiencia de juicio, la que tendrá verificativo en un plazo no mayor de diez días, dictándose en ella la sentencia respectiva. En su caso se observará lo dispuesto en los artículos 261 y 343 de este código.
 
 Si la confesión o el allanamiento no afectan toda la demanda, continuará el procedimiento su curso legal, sin que se admita prueba en contrario sobre los aspectos admitidos o reconocidos.
 
-#### Capítulo II · AUDIENCIA PRELIMINAR (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO II · AUDIENCIA PRELIMINAR
 
 ###### Artículo 255.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 La audiencia preliminar tiene por objeto:
 
@@ -2385,19 +1831,15 @@ VI. La citación para audiencia de juicio.
 
 ###### Artículo 256.
 
-*REFORMADO, P.O. 22 DE FEBRERO DE 2017*
-
 La audiencia preliminar se llevará a cabo con o sin la asistencia de las partes. A quien no acuda sin justa causa calificada por el juzgado, se le impondrá una multa de hasta 50 Unidades de Medida y Actualización.
 
-###### Artículo 257.
+*[Artículo reformado mediante Decreto No. LXV/RFCLC/0266/2017 I P.E. publicado en el P.O.E. No. 15 del 22 de febrero de 2017]*
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
+###### Artículo 257.
 
 El juez o jueza examinará las cuestiones relativas a los presupuestos y excepciones procesales, emitiendo la resolución que corresponda.
 
 ###### Artículo 258.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Resueltas las excepciones procesales, el juzgado procurará la conciliación entre las partes, haciéndoles saber los beneficios de llegar a un convenio, proponiéndoles soluciones, y les exhortará a que intenten un acuerdo que ponga fin al proceso. Si las personas interesadas llegan a un convenio, el juzgado lo aprobará de plano si procede legalmente, teniendo dicho pacto fuerza de cosa juzgada.
 
@@ -2407,13 +1849,9 @@ Si las cuestiones controvertidas fueren puramente de derecho y no de hecho, una 
 
 ###### Artículo 259.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Durante la audiencia, las partes podrán solicitar conjuntamente al juez o jueza la fijación de acuerdos sobre hechos no controvertidos.
 
 ###### Artículo 260.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 El juez o jueza podrá formular proposiciones a las partes para que realicen acuerdos probatorios respecto de aquellas pruebas ofrecidas, a efecto de determinar cuáles resultan innecesarias.
 
@@ -2425,27 +1863,21 @@ En el mismo proveído, la o el juez fijará fecha para la celebración de la aud
 
 ###### Artículo 261.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si se alegaren defectos sobre los hechos no controvertidos, el juez o jueza en la audiencia preliminar dictará las medidas conducentes para subsanarlos.
 
-###### Artículo 262.
+*[Artículo reformado mediante Decreto No. 1018-15 I P.O. publicado en el P.O.E. No. 84 del 21 de octubre de 2015]*
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+###### Artículo 262.
 
 Si estuviere pendiente de resolverse cualquier conflicto competencial, se estará al resultado de la resolución que lo dirima de acuerdo a lo dispuesto por este código.
 
 ###### Artículo 263.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Cualquier cuestión que se resuelva en esta audiencia que no sea impugnable mediante apelación, admite recurso de revocación.
 
-#### Capítulo III · AUDIENCIA DE JUICIO (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO III · AUDIENCIA DE JUICIO
 
 ###### Artículo 264.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Abierta la audiencia se procederá al desahogo de las pruebas que se encuentren debidamente preparadas, en el orden que el juzgado estime pertinente, declarando desiertas aquellas que no fueron preparadas por causas imputables a la oferente. La audiencia no se suspenderá ni diferirá en ningún caso por falta de preparación o desahogo de las pruebas, salvo caso fortuito o fuerza mayor.
 
@@ -2453,17 +1885,13 @@ En la audiencia sólo se concederá el uso de la palabra, una vez a cada una de 
 
 ###### Artículo 265.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 En la audiencia fijada para resolver, el juez o jueza expondrá de forma oral y breve los fundamentos de hecho y de derecho que motivaron su sentencia y leerá únicamente los puntos resolutivos. Acto continuo, quedará a disposición de las partes copia de la sentencia por escrito.
 
 En caso de que a esta audiencia no asistiere ninguna de las partes, se dispensará la lectura de la sentencia.
 
-#### Capítulo IV · INCIDENTES (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO IV · INCIDENTES
 
 ###### Artículo 266.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Son incidentes las cuestiones que se promuevan en juicio y tienen relación inmediata con el negocio principal. Los que no guarden esa relación serán desechados de plano.
 
@@ -2471,47 +1899,35 @@ La resolución que deseche un incidente será apelable en efecto devolutivo de t
 
 ###### Artículo 267.
 
-(REPUBLICADO PRIMER PÁRRAFO, P.O. 21 DE OCTUBRE DE 2015)
-
 Los incidentes se tramitarán por escrito y en el mismo se ofrecerán pruebas. De ser admitido, se dará vista a la contraria por tres días para que se imponga del incidente y, en su caso, ofrezca pruebas, señalándose día y hora para una audiencia de pruebas y alegatos.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 En la audiencia se recibirán las pruebas y los alegatos de las partes, los que deberán ser verbales, dictándose la correspondiente interlocutoria. Cuando las partes no ofrezcan pruebas o las que propongan no se admitan, una vez contestada la vista o transcurrido el término para hacerlo, el juez o jueza procederá a dictar la interlocutoria correspondiente.
 
-###### Artículo 268.
+*[Artículo reformado en el segundo párrafo mediante Decreto No. 1018-15 I P.O. publicado en el P.O.E. No. 84 del 21 de octubre de 2015]*
 
-(REPUBLICADO PRIMER PÁRRAFO, P.O. 21 DE OCTUBRE DE 2015)
+###### Artículo 268.
 
 Los incidentes que surjan con motivo del desarrollo de la audiencia se formularán oralmente y oída la parte contraria el juez o jueza lo resolverá de inmediato.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Tratándose de una cuestión que requiera prueba y de ser procedente su admisión, el juez o jueza ordenará su desahogo en audiencia especial o dentro de alguna de las audiencias del procedimiento, en la cual escuchará los alegatos de las partes, en el orden que determine. Enseguida se dictará la resolución si fuera posible; en caso contrario, citará a las partes para dictarla dentro del término de cinco días.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Cuando las partes no ofrezcan pruebas, éstas no requieran preparación para su desahogo o las que propongan no se admitan, el juez o jueza, sin mayor trámite, dictará la resolución correspondiente.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Si en la audiencia de juicio no pudiere concluirse una cuestión incidental, el juez o jueza continuará con el desarrollo de la misma sin que pueda dictar sentencia, hasta en tanto se resuelva el incidente. En estos supuestos, el término para el pronunciamiento de la sentencia a que se refiere el artículo 264 correrá una vez resueltos los incidentes admitidos.
 
-#### Capítulo V · PRUEBAS (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+*[Artículo reformado en el tercer párrafo mediante Decreto No. 1018-15 I P.O. publicado en el P.O.E. No. 84 del 21 de octubre de 2015]*
 
-##### Sección PRIMERA · REGLAS GENERALES (REPUBLICADA, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO V · PRUEBAS
+
+##### SECCIÓN PRIMERA · REGLAS GENERALES
 
 ###### Artículo 269.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Para conocer la verdad sobre los puntos controvertidos, podrán los tribunales valerse de cualquier persona, cosa o documento, sea de parte o tercero, sin más limitaciones que las pruebas no estén prohibidas por la ley, ni sean contrarias a la ética; y podrán también en todo tiempo, sea cual fuere la naturaleza del negocio, decretar el desahogo o ampliación de cualquier diligencia probatoria, siempre que sea conducente para el conocimiento de la verdad sobre los puntos cuestionados. En la práctica de estas diligencias, los tribunales obrarán como estimen procedente para obtener el mejor resultado de ellas, procurando en todo, tratar con igualdad a las partes.
 
 Contra los autos de prueba que se dicten en los casos de este artículo, no cabrá recurso alguno.
 
 ###### Artículo 270.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 La actora debe probar los hechos constitutivos de su acción y la demandada los de sus excepciones.
 
@@ -2527,13 +1943,9 @@ IV. Cuando la negativa fuere elemento constitutivo de la acción.
 
 ###### Artículo 271.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Sólo los hechos están sujetos a prueba; el derecho extranjero sólo requerirá prueba cuando el juez lo estime necesario y siempre que esté controvertida su existencia o aplicación. Si el juez conociere el derecho extranjero de que se trate, o prefiere investigarlo directamente, podrá relevar a las partes de la prueba.
 
 ###### Artículo 272.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Los terceros están obligados, en todo tiempo, a prestar auxilio a los tribunales en la averiguación de la verdad; en consecuencia, deben sin demora exhibir los documentos y cosas que tengan en su poder cuando para ello fueren requeridos. Los tribunales tienen la facultad y el deber de compelerlos por los medios de apremio para que cumplan con esta obligación; y en caso de oposición, oirán las razones en que la funden y resolverán sin ulterior recurso.
 
@@ -2541,27 +1953,19 @@ De la obligación a que se refiere este artículo están exentos las y los ascen
 
 ###### Artículo 273.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Excepto los casos señalados por la ley, las diligencias de prueba sólo podrán practicarse dentro de la audiencia de juicio, bajo la sanción de nulidad.
 
 Las diligencias de desahogo de pruebas que deban verificarse fuera del tribunal, deben ser presididas por el juez o jueza y registrarse por medios electrónicos o cualquier otro idóneo, que permita garantizar la fidelidad e integridad de la información, la conservación y reproducción de su contenido y el acceso a los mismos a quienes, de acuerdo a la ley, tuvieren derecho a ello.
 
 ###### Artículo 274.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Los tribunales tomarán en consideración, aunque las partes no lo pidan, las constancias de autos y los documentos que hubieren acompañado a la demanda y a la contestación.
 
 ###### Artículo 275.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Cuando una de las partes se oponga sin causa justificada a la inspección o reconocimiento de personas, documentos o cosas que tenga en su poder, o no conteste las preguntas que el tribunal le dirija, se tendrán por ciertas las afirmaciones de la contraparte, salvo prueba en contrario.
 
 ###### Artículo 276.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 La ley reconoce como medios de prueba:
 
@@ -2585,21 +1989,19 @@ IX. Todos los demás medios que produzcan convicción en la o el juzgador.
 
 ###### Artículo 277.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Las disposiciones contenidas en el presente capítulo son aplicables en todos los procedimientos que establece este código, salvo que la ley disponga expresamente otra cosa.
 
 ###### Artículo 278.
 
-*REFORMADO, P.O. 22 DE FEBRERO DE 2017*
-
 Cuando hubiere de recibirse alguna prueba fuera del Estado, una vez admitida, el juez o jueza prevendrá a la oferente para que en el término de tres días exhiba el certificado de depósito de la cantidad que como indemnización se fije, la que podrá ser de 150 a 300 Unidades de Medida y Actualización, la cual se hará efectiva en favor de la contraparte, en caso de que no se desahogue por causas imputables a la oferente. No haciéndose la exhibición dentro del plazo fijado, se tendrá a la interesada por desistida de su solicitud, sin recurso alguno.
 
-##### Sección SEGUNDA · NATURALEZA DE LOS MEDIOS DE PRUEBA EN PARTICULAR Y DE LA FORMA DE PRACTICARLOS (REPUBLICADA, P.O. 21 DE OCTUBRE DE 2015) (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+*[Artículo reformado mediante Decreto No. LXV/RFCLC/0266/2017 I P.E. publicado en el P.O.E. No. 15 del 22 de febrero de 2017]*
+
+##### SECCIÓN SEGUNDA · NATURALEZA DE LOS MEDIOS DE PRUEBA EN PARTICULAR Y DE LA FORMA DE PRACTICARLOS
+
+A) CONFESIÓN
 
 ###### Artículo 279.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Confesión es el reconocimiento que hace alguna de las partes sobre los hechos propios controvertidos que les perjudiquen.
 
@@ -2609,15 +2011,11 @@ Se considerará extrajudicial la confesión que se haga en forma distinta de las
 
 ###### Artículo 280.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Toda parte litigante está obligada a absolver posiciones cuando así lo exigiere la contraria. En los mismos términos podrán articularse posiciones a la o el mandatario o representante de alguna de las partes sobre hechos personales.
 
 La parte que haya de absolver posiciones será apercibida que si dejare de comparecer sin causa justificada, se le declarará confesa de aquellas posiciones que se hayan calificado de legales.
 
 ###### Artículo 281.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 La parte que haya ofrecido la prueba formulará las posiciones oral y directamente a la absolvente, sin perjuicio de que pueda exhibir el pliego de posiciones por escrito, hasta antes de la audiencia señalada para su recepción. Si se presenta pliego, se hará en sobre cerrado que deberá guardarse en el secreto del juzgado, asentándose la razón respectiva en la cubierta.
 
@@ -2625,15 +2023,11 @@ En caso de que la parte absolvente no concurra a la diligencia de prueba, solo p
 
 ###### Artículo 282.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si la parte que debe absolver posiciones reside fuera del lugar del juicio, aquéllas deberán presentarse por escrito. El juez o jueza las calificará con arreglo a los dos artículos siguientes y librará exhorto o despacho al tribunal que corresponda, acompañando cerrado y sellado el pliego en que consten las posiciones, previa copia autorizada que se deje en la secretaría.
 
 El juzgado exhortado practicará las diligencias que correspondan con arreglo a las disposiciones de este código, sin que para ello sea necesario que el tribunal exhortante lo autorice expresamente, con la limitación de que no podrá declarar confesa a ninguna de las partes litigantes.
 
 ###### Artículo 283.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Las posiciones deberán articularse en términos claros y precisos, no ser capciosas o insidiosas, ni contener cada una más que un solo hecho y propio de la absolvente.
 
@@ -2643,13 +2037,9 @@ Se tendrán por insidiosas las posiciones que se dirijan a confundir a la absolv
 
 ###### Artículo 284.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Las posiciones deberán concretarse a hechos que sean objeto de debate y deberán repelerse de oficio las que no satisfagan este requisito. Tampoco se permitirá que se vuelvan a formular posiciones sobre hechos que hayan sido ya objeto de ellas y hubieren sido contestadas.
 
 ###### Artículo 285.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Las posiciones serán formuladas de manera oral por la parte oferente, el juez o jueza las calificará y desechará las que no reúnan los requisitos de los artículos 283 y 284.
 
@@ -2659,37 +2049,27 @@ En caso de que la parte declarante se niegue a contestar, lo hiciera con evasiva
 
 ###### Artículo 286.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Absueltas las posiciones, la parte absolvente tiene derecho de formularlas en el acto a la articulante, si esta hubiere asistido a la diligencia. El tribunal puede libremente cuestionar a las partes sobre los hechos y circunstancias que sean conducentes a la averiguación de la verdad.
 
 ###### Artículo 287.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si no comparece la persona absolvente, el juez o jueza abrirá el sobre que contiene el pliego de posiciones si lo hubiere, calificará y aprobará sólo aquellas que se ajusten a lo dispuesto en los artículos 283 y 284; siempre y cuando esté presente la parte oferente, pues en caso de no comparecer ésta se declarará desierta la prueba.
 
-###### Artículo 288.
+*[Artículo reformado mediante Decreto No. 1018-15 I P.O. publicado en el P.O.E. No. 84 del 21 de octubre de 2015]*
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
+###### Artículo 288.
 
 Si fueren varias las personas que hayan de absolver posiciones, las diligencias se practicarán separadamente evitando que las que declaren primero se comuniquen con las que han de absolver después.
 
 ###### Artículo 289.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Las declaraciones de las partes iniciarán con la protesta de decir verdad y las generales de la absolvente.
 
 ###### Artículo 290.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 En caso de que por enfermedad que lo impida o por circunstancias especiales de la persona que haya de comparecer no lo pudiere hacer, el personal del tribunal se trasladará al domicilio de aquel donde se efectuará la diligencia. Si no fuere posible su desahogo por causas no imputables a la absolvente, el juzgado proveerá lo conducente.
 
 ###### Artículo 291.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 La persona que deba absolver posiciones será declarada confesa:
 
@@ -2701,8 +2081,6 @@ III. Cuando al contestar insista en no responder afirmativa o negativamente.
 
 ###### Artículo 292.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 No podrá ser declarada confesa la parte llamada a absolver posiciones, si no hubiere sido apercibida legalmente con arreglo a lo dispuesto en este código.
 
 Se tendrá por confesa a la parte articulante respecto de los hechos propios que afirme en las posiciones.
@@ -2711,23 +2089,15 @@ La declaración de confesa se hará en la sentencia.
 
 ###### Artículo 293.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Las autoridades que formen parte de la administración pública centralizada o descentralizada, organismos autónomos, sean del orden federal, estatal o municipal, así como de los Poderes Legislativo y Judicial, no absolverán posiciones en la forma que establecen los artículos anteriores, pero la parte contraria podrá pedir que se les libre oficio.
 
 ###### Artículo 294.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 En el oficio a que se refiere el artículo anterior deberán insertarse las posiciones que se quieran realizar, para que por vía de informe sean contestadas en el término que designe el tribunal, y que no excederá de diez días, con el apercibimiento que de no contestar dentro del plazo concedido se le tendrá por confesa, lo mismo que si sus contestaciones no fueren categóricamente afirmativas o negativas.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 B) PRUEBA DOCUMENTAL
 
 ###### Artículo 295.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Son documentos los elementos que por su naturaleza objetiva consignan en sí mismos la memoria de un hecho, acto o acontecimiento mediante el empleo de lenguaje escrito o de una imagen impresa.
 
@@ -2739,8 +2109,6 @@ Por exclusión, son documentos privados los que otorgan los particulares sin la 
 
 ###### Artículo 296.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Se consideran documentos públicos:
 
 I. Las matrices de las escrituras públicas y los testimonios que de ellas se expidan con arreglo a derecho;
@@ -2749,7 +2117,7 @@ II. Los libros de actas, registros, catastro y demás documentos que se hallen e
 
 III. Las certificaciones de actas del estado civil expedidas por el Registro Civil o autoridad facultada para ello;
 
-IV. Las certificaciones de constancias existentes en los archivos públicos expedidas por funcionarios a quienes compete su expedición, ya sea que las mismas se generen de manera manual o electrónica y que sea (sic) autorizadas por medio de firma autógrafa o electrónica del funcionario correspondiente;
+IV. Las certificaciones de constancias existentes en los archivos públicos expedidas por funcionarios a quienes compete su expedición, ya sea que las mismas se generen de manera manual o electrónica y que sea autorizadas por medio de firma autógrafa o electrónica del funcionario correspondiente;
 
 V. Las certificaciones de constancias existentes en los archivos parroquiales que se refieran a actos del estado civil anteriores al establecimiento del Registro Civil;
 
@@ -2765,19 +2133,13 @@ X. Los demás a los que la ley reconozca ese carácter.
 
 ###### Artículo 297.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Los documentos públicos expedidos por autoridades federales o funcionarios de los estados y del Distrito Federal, harán fe en el Estado sin necesidad de legalización.
 
 ###### Artículo 298.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Para que hagan fe en el Estado los documentos públicos procedentes del extranjero, deberán llenar los requisitos que fija el Código Federal de Procedimientos Civiles y los tratados internacionales en los que el Estado Mexicano sea parte.
 
 ###### Artículo 299.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Los documentos se exhibirán al momento de presentar la demanda y contestación, reconvención y su respuesta.
 
@@ -2785,33 +2147,27 @@ En su caso se observará lo dispuesto en el artículo 244 de este código, y par
 
 ###### Artículo 300.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE OCTUBRE DE 2015*
-
 Todo documento redactado en idioma extranjero se presentará original al tribunal acompañado de su traducción al español, si la parte interesada intenta hacerlo valer desde luego en juicio. Si la parte contraria no estuviere conforme con la traducción, en la audiencia preliminar el juez o jueza nombrará una o un traductor para que la practique de nuevo.
 
 Los escritos y notas taquigráficas pueden presentarse por vía de prueba, siempre que se acompañe la traducción de ellos, haciéndose especificación exacta del sistema taquigráfico empleado.
 
-###### Artículo 301.
+*[Artículo reformado en el primer párrafo mediante Decreto No. 1018-15 I P.O. publicado en el P.O.E. No. 84 del 21 de octubre de 2015]*
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
+###### Artículo 301.
 
 Cuando el documento a que se refiere el artículo anterior no tratare de hacerlo valer la parte interesada en juicio sino sólo de autentificarlo, lo presentará al juzgado en vía de diligencias de jurisdicción voluntaria para que nombre una o un traductor que considere apto e imparcial y se encargue de hacer la traducción, a fin de que con ella sea autentificado el documento. Si éste, aunque proceda del extranjero, se encuentra redactado en español y la interesada pretende que se autentifique, no es necesario que lo presente a un juzgado sino sólo a la notaría respectiva, quien practicará esa formalidad con arreglo a derecho.
 
-###### Artículo 302.
+*[Artículo reformado mediante Decreto No. 1018-15 I P.O. publicado en el P.O.E. No. 84 del 21 de octubre de 2015]*
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
+###### Artículo 302.
 
 Siempre que una de las partes litigantes pidiere copia o testimonio de parte de un documento o pieza que obre en los archivos públicos, la contraria tendrá derecho que a su costa se adicione con lo que crea conducente del mismo documento.
 
 ###### Artículo 303.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 La compulsa de documentos existentes en Distrito Judicial distinto al en que se siga el juicio, se practicará mediante exhorto o despacho que dirija el juzgado de los autos al del lugar en que aquéllos se encuentran.
 
 ###### Artículo 304.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Los instrumentos públicos aportados al juicio se tendrán por legítimos y eficaces, salvo que se impugnare expresamente su autenticidad o exactitud por la parte a quien perjudiquen. En este caso, se ordenará el cotejo con los protocolos o archivos, que se practicará por el funcionario que designe el juzgado, constituyéndose al efecto en el archivo o local donde se halle la matriz con la concurrencia de las partes si hubieren asistido, a cuyo fin se señalará previamente el día y la hora. El cotejo podrá hacerlo el juez o jueza por sí misma cuando lo estime necesario.
 
@@ -2819,13 +2175,9 @@ Si el cotejo a que se refiere el párrafo anterior, no pudiere efectuarse por no
 
 ###### Artículo 305.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Los documentos privados se presentarán originales. Cuando formen parte de un libro, expediente o legajo, se exhibirán para que se compulse la parte que señalen las interesadas.
 
 ###### Artículo 306.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si el documento se encuentra en libros o archivos de alguna negociación comercial o industrial, la parte que pida el documento o la constancia deberá fijar con precisión cuál es, y la copia se tomará en el propio establecimiento por el funcionario que designe el juzgado, sin que las o los representantes de este queden obligados a llevar al tribunal los libros de cuentas, sino únicamente las partidas o documentos designados.
 
@@ -2833,35 +2185,27 @@ Si hubiere de darse fe de documentos que se encuentren en poder de las partes o 
 
 ###### Artículo 307.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Los documentos privados y la correspondencia procedentes de una de las interesadas, presentados en juicio por vía de prueba y no objetados por la parte contraria, se tendrán por admitidos y surtirán sus efectos como si hubieran sido reconocidos expresamente.
 
 Puede exigirse el reconocimiento expreso si quien los presenta así lo pidiere, y para este efecto se le mostrarán originales a quien deba reconocerlos. En caso de que se niegue a contestar o conteste con evasivas se tendrán por reconocidos.
 
 ###### Artículo 308.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Sólo pueden reconocer un documento privado quien lo firma, la que lo manda extender, la o el legítimo representante de ellos o la o el apoderado con poder o cláusula especial. Se exceptúan los casos previstos en el Código Civil respecto de las diligencias de apertura de un testamento cerrado.
 
 ###### Artículo 309.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Los documentos que presenten las partes, podrán ser objetados, en cuanto a su alcance y valor probatorio, durante la etapa de admisión de pruebas en la audiencia preliminar. Los presentados con posterioridad deberán serlo durante la audiencia en que se ofrezcan.
 
-###### Artículo 310.
+*[Artículo reformado mediante Decreto No. 1018-15 I P.O. publicado en el P.O.E. No. 84 del 21 de octubre de 2015]*
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+###### Artículo 310.
 
 Podrá pedirse el cotejo de firmas o letras, siempre que se niegue o se ponga en duda la autenticidad de un documento privado o de un documento público que carezca de matriz.
 
 La persona que pida el cotejo a que se refiere el párrafo anterior, designará el documento o documentos indubitados con que deba hacerse.
 
 ###### Artículo 311.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Se considerarán indubitados para el cotejo:
 
@@ -2877,8 +2221,6 @@ V. Las firmas puestas en actuaciones judiciales por la parte cuya firma o letra 
 
 ###### Artículo 312.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Cuando se niegue o se ponga en duda la autenticidad de documentos exhibidos junto con la demanda, si la parte demandada pretende objetarlos de falsedad deberá hacerlo en la contestación y ofrecer en ese momento las pruebas que estime pertinentes.
 
 Tratándose de documentos exhibidos por la parte demandada con su contestación, las objeciones se realizarán en el escrito donde se desahogue la vista de excepciones y defensas, y respecto de los exhibidos por cualquiera de las partes con posterioridad a los escritos que fijan la litis, la objeción se hará en vía incidental dentro de los tres días siguientes a aquel en que en su caso sean admitidos por el tribunal.
@@ -2887,47 +2229,29 @@ Si con la objeción a que se refieren los párrafos anteriores no se ofreciere l
 
 ###### Artículo 313.
 
-(REPUBLICADO PRIMER PÁRRAFO, P.O. 21 DE OCTUBRE DE 2015)
-
 En el caso de impugnación y objeción de falsedad de un documento, se observarán las siguientes reglas:
-
-(REPUBLICADA, P.O. 21 DE OCTUBRE DE 2015)
 
 I. La parte que objete la autenticidad de un documento o lo redarguya de falso, deberá indicar específicamente los motivos y las pruebas que ofrezca para justificar la objeción;
 
-(REPUBLICADA, P.O. 21 DE OCTUBRE DE 2015)
-
 II. Cuando se impugne la autenticidad de un documento privado o público sin matriz, deberán señalarse los documentos indubitables para el cotejo y promover la prueba pericial correspondiente;
-
-*REFORMADA, P.O. 21 DE OCTUBRE DE 2015*
 
 III. De la impugnación se correrá traslado a la parte colitigante para que en el término de tres días manifieste lo que a su derecho convenga y ofrezca pruebas, que se recibirán en la audiencia preliminar o incidental en su caso;
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Lo dispuesto en este artículo sólo da competencia al juez o jueza para conocer y decidir en lo principal la fuerza probatoria del documento impugnado, sin que pueda hacerse declaración alguna que afecte al instrumento y sin perjuicio del procedimiento penal a que hubiera lugar.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si durante la secuela del procedimiento se tramitare diverso proceso penal sobre la falsedad del documento que puede ser de influencia notoria en el litigio, el tribunal sin suspender el juicio y según las circunstancias, podrá determinar al dictar la sentencia si se reservan los derechos de la parte impugnadora para el caso en que penalmente se demuestre la falsedad, o bien, puede subordinar la eficacia ejecutiva de la sentencia a la prestación de una caución.
 
-*DEROGADO ÚLTIMO PÁRRAFO, P.O. 21 DE OCTUBRE DE 2015*
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+*[Artículo derogado en el último párrafo mediante Decreto No. 1018-15 I P.O. publicado en el P.O.E. No. 84 del 21 de octubre de 2015]*
 
 C) PRUEBA PERICIAL
 
 ###### Artículo 314.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 La prueba pericial procede cuando sean necesarios conocimientos especiales en alguna ciencia, arte, técnica, oficio o industria, o cuando lo disponga la ley.
 
 Las o los peritos deben tener título en la ciencia, arte, técnica, oficio o industria a que pertenezca la cuestión sobre la que ha de oírse su parecer, si la ciencia, arte, técnica, oficio o industria requieren título para su ejercicio. Si no lo requirieran o requiriéndolo no hubiere peritos en el lugar, podrán ser nombradas cualesquiera personas entendidas a satisfacción del juzgado aún cuando no tengan título.
 
 ###### Artículo 315.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Las partes propondrán la prueba pericial en los siguientes términos:
 
@@ -2943,27 +2267,21 @@ Tratándose de perito tercero en discordia, deberá notificársele para que dent
 
 V. La falta de presentación del escrito del perito designado por la oferente de la prueba donde acepte y proteste el cargo, dará lugar a que se tenga por desierta dicha pericial. Si la contraria no designare perito, o el perito por ésta designado no presentare el escrito de aceptación y protesta del cargo, se tendrá por conforme con el dictamen que rinda el perito del oferente. En el supuesto que el perito designado por alguna de las partes que haya aceptado y protestado el cargo conferido, no presente su dictamen en el término concedido, se entenderá que dicha parte acepta aquél que se rinda por el perito de la contraria y la pericial se desahogará con ese dictamen. Si los peritos de ambas partes no rinden su dictamen dentro del término concedido, el juez o jueza declarará desierta la prueba.
 
-*REFORMADO, P.O. 22 DE FEBRERO DE 2017*
-
 En los casos a que se refieren las fracciones anteriores, el juez o jueza sancionará a los peritos omisos con multa hasta de 200 Unidades de Medida y Actualización; y
 
 VI. Las o los peritos quedan obligados a asistir a la audiencia respectiva con el fin de exponer verbalmente las conclusiones de sus dictámenes, a efecto de que se desahogue la prueba con los exhibidos y respondan las preguntas que la o el juez o las partes le formulen. En caso de no asistir los peritos designados por las partes, se tendrá por no rendido su dictamen, y de no presentarse el perito tercero en discordia se le impondrá una sanción pecuniaria equivalente a la cantidad que cotizó por sus servicios, la cual será a favor del Fondo Auxiliar para la Administración de Justicia.
 
-###### Artículo 316.
+*[Artículo reformado en la fracción V mediante Decreto No. LXV/RFCLC/0266/2017 I P.E. publicado en el P.O.E. No. 15 del 22 de febrero de 2017]*
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+###### Artículo 316.
 
 Las partes podrán convenir en la designación de un sólo perito para que rinda su dictamen al cual se sujetarán. Antes de que concluya la audiencia de juicio, podrán conformarse con el dictamen del perito de la contraria.
 
 ###### Artículo 317.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Tratándose de avalúos sobre bienes inmuebles, el nombramiento de peritos deberá recaer en una persona especialista en valuación debidamente acreditada ante el Departamento Estatal de Profesiones. Cuando los bienes sean muebles, el avalúo lo practicará un establecimiento comercial dedicado al giro que corresponda, o una persona especialista en valuación debidamente acreditada.
 
 ###### Artículo 318.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 En caso que la prueba pericial verse sobre la firma o escritura de alguna de las partes, en el desahogo de la audiencia preliminar deberá estamparse la firma, rasgos caligráficos o cuerpo de la escritura que el juez o jueza considere necesarios, pudiendo éste o las partes hacer las observaciones que estimen pertinentes a fin de que las o los peritos dictaminen al respecto.
 
@@ -2971,13 +2289,9 @@ Si no compareciere quien debe firmar o escribir, se tendrán como puestas de su 
 
 ###### Artículo 319.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si se trata de fijar valores y la diferencia entre los avalúos de los peritos no excediere de un quince por ciento del mayor precio fijado, se omitirá el nombramiento de perito tercero en discordia, procediendo el juez o jueza con arreglo a lo dispuesto en el artículo 359.
 
 ###### Artículo 320.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 El perito nombrado por el juez o jueza puede ser recusado con expresión de causa, dentro de las cuarenta y ocho horas siguientes a la en que se notifique su nombramiento a las partes.
 
@@ -2989,23 +2303,17 @@ II. Tener interés en el juicio; y,
 
 III. Ser socio, socia, inquilino, inquilina, arrendador, arrendadora, amigo o amiga íntima, enemiga o enemigo manifiesto de alguna de las partes.
 
-*REFORMADO, P.O. 22 DE FEBRERO DE 2017*
-
 La parte litigante que haga valer la recusación, al formularla deberá presentar las pruebas necesarias para demostrar la causa que se alegue, y el juez o jueza de plano la calificará. Contra el auto en que se admite o se deseche la recusación no procederá recurso alguno. Si la recusación se admitiera, se nombrará nuevo perito por el juzgado. En caso de que se desestimara la recusación, se impondrá a la parte recusante una multa de hasta 200 Unidades de Medida y Actualización.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+*[Artículo reformado en el tercer párrafo mediante Decreto No. LXV/RFCLC/0266/2017 I P.E. publicado en el P.O.E. No. 15 del 22 de febrero de 2017]*
 
 D) RECONOCIMIENTO O INSPECCIÓN JUDICIAL
 
 ###### Artículo 321.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 De oficio o a petición de parte, pueden verificarse inspecciones o reconocimientos de lugares, bienes muebles, inmuebles o de personas. Si la prueba es ofrecida por alguna de las partes, deberá indicar con precisión los puntos sobre los que debe versar y su relación con las cuestiones objeto del debate.
 
 ###### Artículo 322.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Al admitir la prueba el juzgado ordenará que el reconocimiento o inspección se practique, antes de la fecha determinada para la audiencia de juicio, en el día, hora y lugar que para tal efecto fije.
 
@@ -3015,17 +2323,11 @@ En su caso se observará lo dispuesto en el artículo 275 de este código.
 
 ###### Artículo 323.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 De la inspección o reconocimiento se levantará acta que firmarán las que a ella hayan concurrido, asentándose los puntos que lo provocaron, las observaciones, declaraciones de peritos y todo lo necesario para esclarecer la verdad que se trata de hacer constar por medio de la diligencia. Cuando fuere necesario, se levantarán planos o se sacarán fotografías del lugar u objeto inspeccionado.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 E) PRUEBA TESTIMONIAL
 
 ###### Artículo 324.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Todas las personas que tengan conocimiento de hechos que las partes deban probar en juicio, están obligadas a declarar como testigos.
 
@@ -3033,21 +2335,15 @@ Sólo podrán ofrecerse hasta tres testigos por cada hecho controvertido.
 
 ###### Artículo 325.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE FEBRERO DE 2017*
-
 Las partes tienen la obligación de presentar sus testigos. Sin embargo, cuando estuvieren imposibilitadas para hacerlo, lo manifestarán así bajo protesta de decir verdad indicando los motivos precisos por los cuales no los puede presentar. El juzgado ordenará la citación con el apercibimiento de arresto hasta por 36 horas o multa hasta por la cantidad de 100 Unidades de Medida y Actualización.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Cuando la citación deba ser realizada por el juzgado, esta se hará por lo menos con dos días de anticipación al día en que deban declarar. Si el testigo citado de esta forma sin causa justificada no asistiere a rendir su declaración, el juez o jueza hará efectivo el apercibimiento realizado y reprogramará su desahogo, sin suspensión de la audiencia.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 En caso que el señalamiento del domicilio de algún testigo resulte inexacto, se impondrá a la parte oferente una multa hasta por la cantidad señalada en el primer párrafo de este artículo. El juzgado despachará oficio de ejecución contra la parte infractora, y declarará desierta la prueba testimonial.
 
-###### Artículo 326.
+*[Artículo reformado en el primer párrafo mediante Decreto No. LXV/RFCLC/0266/2017 I P.E. publicado en el P.O.E. No. 15 del 22 de febrero de 2017]*
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
+###### Artículo 326.
 
 El examen de testigos se hará en presencia de las partes que concurrieren a la audiencia.
 
@@ -3055,19 +2351,13 @@ Después de tomarle al testigo, la protesta de conducirse con verdad y de advert
 
 ###### Artículo 327.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Para el examen de testigos, las preguntas y repreguntas serán formuladas verbal y directamente, tendrán relación directa con los puntos controvertidos y no serán contrarias al derecho o a la moral. Deberán estar concebidas en términos claros y precisos procurando que en una sola no se comprenda más de un hecho. El juez o jueza debe cuidar que se cumplan estas condiciones impidiendo preguntas que las contraríen.
 
 ###### Artículo 328.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 En caso que por enfermedad que lo impida o por circunstancias especiales de la persona que haya de comparecer como testigo no lo pudiere hacer, el personal del Tribunal podrá trasladarse al domicilio de aquella, donde se efectuará la diligencia en presencia de las partes si estas hubieren concurrido. Si no fuere posible su desahogo por causas no imputables a la parte oferente, el juzgado proveerá lo conducente.
 
 ###### Artículo 329.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 A las autoridades que formen parte de la administración pública, centralizada o descentralizada, organismos autónomos, sean del orden Federal, Estatal o Municipal, así como de los Poderes Legislativo, Judicial y de los Municipios del Estado, se les pedirá por oficio su declaración y en la misma forma la rendirán. En el oficio que se les libre se insertarán las preguntas que deben contestar. Para este efecto la parte que promueva la prueba presentará al ofrecerla su interrogatorio por escrito.
 
@@ -3075,35 +2365,25 @@ Cuando hubieren de ser examinadas personas integrantes del cuerpo diplomático m
 
 ###### Artículo 330.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Cuando la persona que sea testigo resida fuera del lugar del juicio, se librará exhorto o despacho al tribunal de la residencia de aquella para que sea examinada. Para este efecto, la parte que promueva la prueba presentará al ofrecerla su interrogatorio por escrito con una copia para la parte contraria. Éstas, dentro de los tres días siguientes al en que hayan recibido la copia del interrogatorio o se tenga legalmente por recibida, podrán presentar sus pliegos de repreguntas. Calificados por el juez o jueza de los autos ambos interrogatorios, los adjuntará en sobres cerrados al exhorto o despacho previa copia certificada que se deje en el expediente. El juzgado requerido practicará la prueba con sujeción a las disposiciones anteriores y a las contenidas en los artículos siguientes sin necesidad de que el tribunal requirente lo autorice para ello.
-
-*REFORMADO, P.O. 22 DE FEBRERO DE 2017*
 
 Una vez admitida, el juez o jueza prevendrá a la parte oferente para que en el término de tres días exhiba el certificado de depósito por la cantidad de 150 a 300 Unidades de Medida y Actualización a efecto de garantizar el desahogo de la misma. En caso que ésta no se desahogue por causas imputables a la oferente, se hará efectivo el certificado a favor del Fondo Auxiliar para la Administración de Justicia.
 
-###### Artículo 331.
+*[Artículo reformado en el segundo párrafo mediante Decreto No. LXV/RFCLC/0266/2017 I P.E. publicado en el P.O.E. No. 15 del 22 de febrero de 2017]*
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
+###### Artículo 331.
 
 Salvo los casos previstos en los artículos 328 y 329 de este código, quienes funjan como testigos serán examinados separada y sucesivamente, sin que unos puedan presenciar las declaraciones de los otros y sólo podrán ausentarse del recinto oficial cuando el juez o jueza lo autorice.
 
 ###### Artículo 332.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Cuando la persona que comparezca como testigo deje de contestar algún punto o haya incurrido en contradicción o se haya expresado con ambigüedad, pueden las partes ponerlo de manifiesto para que el juzgado, si lo estima conveniente, exija al testigo las aclaraciones oportunas.
 
 ###### Artículo 333.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Quienes sean testigos están obligados a dar la razón de su dicho, y el juez o jueza deberá exigirla en todo caso. Se entenderá por razón de su dicho la causa o motivo que le dio ocasión al testigo de presenciar o conocer el hecho sobre el que depone.
 
 ###### Artículo 334.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 En el examen de testigos, pueden las partes rebatir el dicho de aquellos por cualquier circunstancia que en su concepto afecte su credibilidad, cuando esa circunstancia no haya sido ya expresada en sus declaraciones.
 
@@ -3111,13 +2391,9 @@ Las tachas de testigos deberán alegarse con claridad y precisión concluida su 
 
 No es admisible la prueba testimonial para tachar testigos que hayan declarado en el incidente de tachas.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 F) FOTOGRAFÍAS, COPIAS FOTOSTÁTICAS Y DEMÁS ELEMENTOS DE PRUEBA DERIVADOS DE LOS AVANCES DE LA CIENCIA Y LA TECNOLOGÍA.
 
 ###### Artículo 335.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Para acreditar hechos o circunstancias que tengan relación con el negocio que se ventile, pueden las partes presentar fotografías, copias fotostáticas, registros dactiloscópicos, digitales o informáticos, y en general, todos aquellos elementos derivados de los avances de la ciencia y la tecnología.
 
@@ -3127,45 +2403,31 @@ Las copias fotostáticas deberán certificarse respecto de su exactitud por feda
 
 ###### Artículo 336.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 La parte que ofrezca como medio de prueba los señalados en el artículo anterior, deberá indicar los hechos o circunstancias que deseen probarse, además, para su desahogo deberá suministrar al Tribunal los aparatos o elementos necesarios para que pueda apreciarse el valor de los registros y reproducirse los sonidos e imágenes.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 G) PRESUNCIONES
 
 ###### Artículo 337.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Se entenderá por presunción, la conclusión que se obtiene infiriendo de un hecho conocido la existencia de otro desconocido, en razón del nexo lógico y natural que exista entre ambos.
 
 ###### Artículo 338.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Hay presunción legal cuando la ley la establece expresamente y cuando la consecuencia nace inmediata y directamente de ella. Hay presunción humana cuando de un hecho debidamente probado se deduce otro que es consecuencia ordinaria de aquél.
 
 ###### Artículo 339.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 La parte que tiene a su favor una presunción legal, sólo está obligada a probar el hecho en que se funda la presunción.
 
 ###### Artículo 340.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Contra la presunción legal no se admitirá prueba cuando la ley lo prohíba expresamente, ni tampoco cuando el efecto de la presunción es anular un acto o negar una acción, salvo que la ley en este último caso haya reservado el derecho de probar.
 
 Contra las demás presunciones legales y humanas es admisible la prueba.
 
-##### Sección TERCERA · VALOR JUDICIAL DE LAS PRUEBAS (REPUBLICADA, P.O. 21 DE OCTUBRE DE 2015)
+##### SECCIÓN TERCERA · VALOR JUDICIAL DE LAS PRUEBAS
 
 ###### Artículo 341.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 La confesión judicial hace prueba plena cuando concurren en ella las siguientes condiciones:
 
@@ -3179,37 +2441,25 @@ IV. Que sea hecha con arreglo a las disposiciones de la ley.
 
 ###### Artículo 342.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 La confesión tácita o la comprendida en los artículos 198 y 291 de este código y en todos los demás casos, en que con arreglo a la ley deba tenerse por confesa a alguna de las partes, sin que haya hecho confesión expresa sobre el punto de que se trate, produce presunción legal; pero la persona declarada confesa puede destruirla rindiendo prueba en contrario.
 
 ###### Artículo 343.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 La confesión judicial expresa que afecte a toda la demanda, obliga al juez o jueza a otorgar en la sentencia un plazo de gracia a la parte deudora y a reducir las costas.
 
 ###### Artículo 344.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 La confesión hecha en la demanda, en la contestación o en cualquier otro acto del juicio, hará prueba plena sin necesidad de ratificación ni ser ofrecida como prueba.
 
 ###### Artículo 345.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 La confesión extrajudicial hará prueba plena si el juez o jueza incompetente ante quien se hizo era competente en el momento de la confesión o las dos partes lo consideraban como tal, o si se hizo en la demanda o en la contestación.
 
 ###### Artículo 346.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 La confesión extrajudicial hecha en testamento hace prueba plena, salvo en los casos de excepción señalados en el Código Civil.
 
 ###### Artículo 347.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 La confesión no producirá el efecto probatorio a que se refieren los artículos anteriores en los casos en que la ley le niegue ese valor, ni tampoco en aquellos en que venga acompañada de otras pruebas o presunciones que la hagan inverosímil o descubran la intención de defraudar a terceros.
 
@@ -3217,91 +2467,61 @@ El tribunal deberá razonar cuidadosamente la parte de su fallo en que haga apli
 
 ###### Artículo 348.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 La confesión judicial o extrajudicial sólo produce efecto en lo que perjudica a la parte que la hace, pero no podrá dividirse contra su autora sino cuando se refiera a hechos diferentes o cuando una parte de la confesión esté probada por otros medios o cuando en algún extremo sea contraria a la naturaleza o a la ley.
 
 ###### Artículo 349.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Los instrumentos públicos hacen prueba plena, salvo que los presentados como tales hayan sido declarados falsos o que el cotejo, practicado con arreglo al artículo 304 de este código, diere un resultado contrario a la exactitud de los documentos presentados pues, en este caso, éstos no tendrán valor probatorio en los puntos en que no exista conformidad entre ellos y los protocolos o archivos correspondientes.
 
 ###### Artículo 350.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Los instrumentos públicos no se verán afectados en cuanto a su validez por las excepciones que se aleguen para destruir la acción que en ellos se funde, ni podrán objetarse sino con otros posteriores de la misma especie, salvo los casos de nulidad, simulación o falsedad, en los que se podrá hacer uso de cualquier otro medio de prueba. En el caso que se alegare su inexactitud, se estará a lo dispuesto en el artículo 304.
 
 ###### Artículo 351.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Las partidas registradas por los párrocos, anteriores al establecimiento del Registro Civil, harán prueba plena en lo relativo al estado civil de las personas.
 
 ###### Artículo 352.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Las sentencias de los Tribunales y las demás actuaciones judiciales hacen prueba plena.
 
 ###### Artículo 353.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Los documentos privados sólo hacen prueba plena contra su autor cuando fueren reconocidos legalmente. En el reconocimiento expreso de documentos privados es aplicable lo dispuesto en las fracciones I y II del artículo 341 de este código.
 
 ###### Artículo 354.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Para valorar la fuerza probatoria de los mensajes de datos, se estimará primordialmente la fiabilidad del método en que haya sido generada, archivada, comunicada o conservada.
 
 ###### Artículo 355.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 El reconocimiento hecho por el albacea hace prueba plena y la hará también el reconocimiento hecho por una o un heredero en lo que a ellos concierne.
 
 ###### Artículo 356.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Los documentos privados que se comprueben por testigos, tendrán el valor que merezcan sus declaraciones recibidas conforme a las reglas de la prueba testimonial.
 
 ###### Artículo 357.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 El documento que una parte litigante presente, prueba plenamente en su contra en todas sus partes, aunque su contrincante no lo reconozca.
 
 ###### Artículo 358.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 El reconocimiento o inspección judicial hará prueba plena, cuando se haya practicado en objetos que no requieran conocimientos especiales o científicos.
 
 ###### Artículo 359.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 El dictamen de peritos y la prueba testimonial serán valorizadas según el prudente arbitrio del juez o jueza. En el caso del artículo 319, el juez o jueza tomará el término medio entre los avalúos practicados. Si con arreglo a este mismo artículo hubiere sido necesario nombrar perito tercero, se aceptará por el juez o jueza su avalúo si coincide con alguno de los anteriores; no siendo así, se tomará el medio aritmético de los dos que más se aproximen.
 
 ###### Artículo 360.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Las fotografías, copias fotostáticas y demás pruebas científicas y tecnológicas quedan a la prudente calificación del juez o jueza, en la inteligencia de que las copias fotostáticas sólo harán fe cuando estén certificadas.
 
 ###### Artículo 361.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Las presunciones legales hacen prueba plena.
 
 ###### Artículo 362.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Para que la presunción de cosa juzgada surta efecto en otro juicio, es necesario que entre el caso resuelto por sentencia ejecutoria y aquel en que esta sea invocada, haya identidad de personas de las partes litigantes y en la calidad con que lo fueren, en las acciones y en las cosas; pero si las acciones son diversas basta que provengan de una misma causa.
 
@@ -3310,8 +2530,6 @@ En las cuestiones relativas a la validez o nulidad de las disposiciones testamen
 Se entenderá que hay identidad de personas siempre que las partes litigantes del segundo juicio sean causahabientes de las que contendieron en el litigio anterior, o estén unidas a ellas por solidaridad o indivisibilidad de las prestaciones que tienen derecho a exigir u obligación de satisfacer.
 
 ###### Artículo 363.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Los tribunales, según la naturaleza de los hechos, la prueba de ellos y el enlace lógico y natural que existe entre la verdad conocida y la que se busca, apreciarán el valor de las presunciones humanas hasta el grado de poder considerar que su conjunto forma prueba plena. Para que las presunciones a que se refiere este artículo tengan valor probatorio, deberán reunir los siguientes requisitos:
 
@@ -3325,15 +2543,11 @@ IV. Que los indicios se relacionen y armonicen de suerte que reunidos, hagan imp
 
 Para los efectos de este artículo, dentro del concepto genérico de indicios, quedan comprendidos los hechos, circunstancias o antecedentes que, teniendo relación íntima con el hecho cuya existencia se trata de demostrar, permitan establecer una presunción sobre dicha existencia.
 
-#### Capítulo VI · SENTENCIA EJECUTORIA (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO VI · SENTENCIA EJECUTORIA
 
 ###### Artículo 364.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Hay cosa juzgada cuando la sentencia causa ejecutoria. Causan ejecutoria por disposición de ley:
-
-*REFORMADA, P.O. 22 DE FEBRERO DE 2017*
 
 I. Las sentencias pronunciadas en juicios cuyo interés no exceda de 500 Unidades de Medida y Actualización;
 
@@ -3343,9 +2557,9 @@ III. Las que diriman o resuelvan una competencia; y,
 
 IV. Las demás que se declaren irrecurribles por prevención expresa de la ley.
 
-###### Artículo 365.
+*[Artículo reformado en la fracción I mediante Decreto No. LXV/RFCLC/0266/2017 I P.E. publicado en el P.O.E. No. 15 del 22 de febrero de 2017]*
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+###### Artículo 365.
 
 Causan ejecutoria por declaración judicial:
 
@@ -3357,35 +2571,25 @@ III. Las sentencias contra las que se interpuso recurso, pero no se continuó en
 
 ###### Artículo 366.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 En los casos previstos en las fracciones I y II del artículo anterior, el juzgado de oficio o a petición de parte declarará ejecutoriada la sentencia. En el caso a que se refiere la fracción III, la declaración la hará el juez o jueza al resolver sobre el desistimiento, o la sala respectiva al declarar la deserción o al resolver sobre el desistimiento de la parte recurrente.
 
 ###### Artículo 367.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 El auto en que se declare que una sentencia ha causado o no ejecutoria, no admite recurso alguno, observándose en su caso lo dispuesto por la fracción IV del artículo 5 de este código.
 
 ###### Artículo 368.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Las disposiciones de este capítulo son aplicables a todos los procesos que este ordenamiento establece, salvo en los casos en que la ley disponga expresamente lo contrario.
 
-### Título SÉPTIMO · DISPOSICIONES ESPECIALES (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+### TÍTULO SÉPTIMO · DISPOSICIONES ESPECIALES
 
-#### Capítulo I · ACCIONES ESPECIALES (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO I · ACCIONES ESPECIALES
 
 ###### Artículo 369.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
-Si la demanda se basa en un título que contenga deuda líquida y exigible, el juzgado despachará ejecución sin audiencia de la parte demandada, observándose en su caso respecto del secuestro de bienes, lo previsto en (sic) capítulo de los embargos.
+Si la demanda se basa en un título que contenga deuda líquida y exigible, el juzgado despachará ejecución sin audiencia de la parte demandada, observándose en su caso respecto del secuestro de bienes, lo previsto en capítulo de los embargos.
 
 ###### Artículo 370.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Traen aparejada ejecución:
 
@@ -3405,29 +2609,21 @@ VII. El estado de liquidación de adeudos en los términos y condiciones del art
 
 ###### Artículo 371.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Si el título que tenga aparejada ejecución contiene obligación de hacer o de entregar cosas que sin ser dinero, se cuentan por número, peso o medida, sobre cosa cierta y determinada o en especie atendiendo a la naturaleza de la obligación contenida en el título, se señalará un término prudente para que se cumpla la obligación.
 
 ###### Artículo 372.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si con la demanda se pretende obtener el pago o prelación de un crédito garantizado con hipoteca que conste en escritura pública o póliza debidamente registrada y sea de plazo cumplido, exigible en los términos pactados, o que deba anticiparse conforme a los artículos 1842 y 2802 del Código Civil, el juez o jueza ordenará que se inscriba copia certificada de la demanda y del auto de radicación en el Registro Público de la Propiedad.
 
 Cuando el juicio se entable entre quienes contrataron la hipoteca, procederá la orden de inscripción, siempre y cuando el bien hipotecado se encuentre registrado a nombre de la parte demandada.
 
-En el propio auto que admita la demanda, el juez o jueza dispondrá lo siguiente: "En virtud de las constancias que preceden, queda sujeto el inmueble dado en hipoteca al presente juicio, lo que se hace saber a las autoridades y al público, para que no se practique en el mencionado bien ningún embargo, toma de posesión, diligencia precautoria o cualquiera otra que entorpezca el curso del presente juicio o viole los derechos en él adquiridos por la parte demandante."
+En el propio auto que admita la demanda, el juez o jueza dispondrá lo siguiente: "En virtud de las constancias que preceden, queda sujeto el inmueble dado en hipoteca al presente juicio, lo que se hace saber a las autoridades y al público, para que no se practique en el mencionado bien ningún embargo, toma de posesión, diligencia precautoria o cualquiera otra que entorpezca el curso del presente juicio o viole los derechos en él adquiridos por la parte demandante.”
 
 ###### Artículo 373.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si el inmueble no se halla en el lugar del juicio, se librará exhorto al juez o jueza de la ubicación, para que mande inscribir copia certificada de la demanda y su auto de radicación en el Registro Público de la Propiedad correspondiente.
 
 ###### Artículo 374.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Desde el día en que se registre la demanda y su auto de radicación, contrae la parte deudora la obligación de depositaria judicial de la finca hipotecada, de sus frutos y de todos los objetos que con arreglo a la escritura y conforme al Código Civil deban de considerarse como inmovilizados y formando parte del mismo inmueble, de los cuales se formará inventario para agregarlo a los autos.
 
@@ -3437,21 +2633,15 @@ En caso de que el inmueble se encuentre abandonado, la parte actora podrá solic
 
 ###### Artículo 375.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si la sala revoca el fallo de primera instancia que declaró procedente el remate, luego que quede notificada la ejecutoria, devolverá los autos del juicio al juzgado de su origen, y el juez o jueza mandará cancelar la inscripción de la demanda y en su caso, devolverá el inmueble a la parte demandada, ordenándose a la persona depositaria que rinda cuentas en un término que no exceda de treinta días, salvo que dicha depositaria lo haya sido la propia parte demandada. Si el remate se hubiere ya verificado, se hará efectiva la fianza en ejecución de sentencia.
 
 ###### Artículo 376.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Cuando la parte deudora, al contratarse la hipoteca, hubiere convenido en que el inmueble se adjudique a la parte acreedora en el precio que éste tuviere en el momento de exigirse la deuda, presentada la demanda correspondiente, se ordenará proceder al avalúo de la finca sin sustanciar el juicio. La enajenación del inmueble hipotecado a favor de la acreedora se hará en la forma que se hubiere convenido en el contrato y, a falta de convenio, el juzgado, fijado el precio en que debe procederse a la enajenación, a instancia de la parte actora requerirá a la parte demandada para que en el término de tres días otorgue la escritura respectiva y no verificándolo, lo hará el juez o jueza en su rebeldía.
 
 La parte deudora puede oponerse a la enajenación alegando las excepciones que tuviere y esta oposición se substanciará incidentalmente. También pueden oponerse a la enajenación quienes sean acreedores hipotecarios posteriores, alegando la prescripción de la acción hipotecaria ejercitada por la parte acreedora anterior.
 
 ###### Artículo 377.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si con la demanda se pretende la desocupación de un inmueble por falta de pago de rentas de dos o más mensualidades y a ella se acompañe el documento que justifique la relación contractual, el juzgado mandará requerir a la o el arrendatario para que, en el acto de la diligencia justifique con el recibo correspondiente estar al corriente en el pago de las rentas.
 
@@ -3461,21 +2651,15 @@ Durante la práctica del requerimiento, se embargarán y depositarán bienes bas
 
 ###### Artículo 378.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si en el acto de la diligencia de requerimiento a que se refiere el artículo anterior, la o el arrendatario justificara con el recibo correspondiente haber hecho el pago de las pensiones reclamadas o exhibiera su importe, se suspenderá la diligencia asentándose en ella el hecho y agregándose el justificante de pago a los autos para dar cuenta al Tribunal.
 
 En caso de que se hubiera exhibido el importe de las rentas reclamadas, se mandará entregar a la parte actora sin más trámite y se dará por terminado el procedimiento. Si se hubieran exhibido los recibos de pago, de ellos se dará vista a la actora por tres días, y si no los objeta, se dará por concluida la instancia; en caso contrario, se citará a las partes a la audiencia preliminar.
 
 ###### Artículo 379.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Cuando durante el plazo fijado para la desocupación, la o el inquilino exhiba el recibo de las pensiones debidas o el importe de ellas, dará el juez o jueza por terminada la instancia sin hacer condenación en costas. Si los recibos presentados son de fecha posterior a la conclusión del plazo para la desocupación o la exhibición de su importe se hace fuera del término señalado para la desocupación, también se dará por concluido el procedimiento, pero se condenará a la o el inquilino al pago de las costas causadas.
 
 ###### Artículo 380.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 La o el inquilino para justificar la omisión del pago de la renta, podrá oponer como excepciones las previstas en los artículos 2330 a 2333 y 2344 del Código Civil.
 
@@ -3485,13 +2669,9 @@ De las excepciones opuestas se dará vista a la parte actora y en el mismo auto 
 
 ###### Artículo 381.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si en cualquier estado del proceso la o el inquilino probare ser trabajador o trabajadora y encontrarse en estado legal de huelga, el juzgado ordenará desde luego la suspensión del procedimiento. La parte actora, treinta días después de que conforme a la ley haya cesado el estado de huelga, podrá pedir que se continúe el procedimiento, lo cual ordenará el juzgado disponiendo que se haga un nuevo requerimiento a la parte demandada.
 
 ###### Artículo 382.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Si las excepciones fueran declaradas improcedentes, la sentencia señalará el plazo para la desocupación, que será el que falte para cumplirse el señalado por el artículo 377, sin perjuicio de observar en su caso, lo dispuesto por el artículo 343 de este código.
 
@@ -3499,55 +2679,41 @@ La sentencia que decrete la desocupación dispondrá también el pago de las pen
 
 ###### Artículo 383.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 La diligencia de desocupación se entenderá con la parte ejecutada o, en su defecto, con cualquier persona de la familia, doméstica, portera o portero, agente de seguridad, vecinos o vecinas, pudiéndose romper cerraduras si fuere necesario. Los muebles u objetos que en la casa se encuentren, si no hubiera persona de la familia del inquilino u otra autorizada que los recoja, se pondrán en depósito de persona que bajo su responsabilidad designe la parte ejecutante, en el lugar que ella misma señale, previo inventario formal que se realice por la o el ejecutor.
 
-#### Capítulo II · PROCEDIMIENTO EN CASO DE REBELDÍA (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO II · PROCEDIMIENTO EN CASO DE REBELDÍA
 
 ###### Artículo 384.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Cuando se constituya en rebeldía una de las partes por no contestar la demanda, no se volverá a practicar diligencia alguna en su búsqueda. La rebeldía será declarada de oficio o a petición de la parte contraria.
 
 ###### Artículo 385.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Cualquiera que sea el estado del litigio en que quien fue declarado en rebeldía comparezca, se le admitirá como parte y se entenderá con ella su substanciación, sin que esta pueda retroceder en ningún caso.
 
 ###### Artículo 386.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si la parte rebelde se presenta en la audiencia preliminar, tendrá derecho a que se le reciban las pruebas que promueva sobre alguna excepción perentoria, siempre que acredite debidamente que en todo el tiempo transcurrido desde el emplazamiento, estuvo impedida de comparecer en el juicio por fuerza mayor no interrumpida. Esta comprobación se tramitará en vía incidental.
 
 ###### Artículo 387.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si compareciere la parte rebelde durante o después del desahogo de pruebas, pero antes de la citación para sentencia, comprobado el impedimento a que se refiere el artículo que antecede, y se tratare de alguna excepción perentoria, se le recibirán las pruebas y de ser posible se procederá a su desahogo. En caso contrario, se suspenderá la diligencia y señalará fecha para una audiencia especial en la cual se recibirán únicamente las pruebas que a dicha excepción se refieren.
 
-### Título OCTAVO · JUICIOS SUCESORIOS (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+### TÍTULO OCTAVO · JUICIOS SUCESORIOS
 
-#### Capítulo I · DISPOSICIONES GENERALES (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 388.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Luego que se denuncie la muerte de una persona, el Tribunal dictará con audiencia del Ministerio Público y sin perjuicio de lo dispuesto en el artículo 193 del Código Civil, las providencias necesarias para asegurar los bienes, en los siguientes casos:
 
-I. Cuando haya niños, niñas o adolecentes (sic) interesados;
+I. Cuando haya niños, niñas o adolecentes interesados;
 
 II. Cuando haya peligro de que se oculten o dilapiden los bienes; y,
 
 III. Cuando lo pida una o un acreedor que justifique legalmente su crédito.
 
 ###### Artículo 389.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si pasados diez días de la denuncia de la muerte, no se tuviere conocimiento de la designación de albacea, el juzgado a petición de la parte interesada nombrará una o uno con carácter provisional, quien deberá reunir los siguientes requisitos:
 
@@ -3561,49 +2727,35 @@ IV. Otorgar garantía para responder de su manejo, dentro el plazo de diez días
 
 ###### Artículo 390.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 La persona designada como albacea provisional recibirá los bienes por inventario y tendrá el carácter de simple depositaria, sin poder desempeñar otras funciones administrativas que las de mera conservación y las que se refieran al pago de las deudas mortuorias, ambas ejercitadas en su caso con autorización judicial, sin perjuicio de las demás que se le atribuyen expresamente en el capítulo V de este Título.
 
 Si los bienes estuvieren situados en lugares diversos o a largas distancias, bastará para la formación del inventario a que se refiere este artículo, el que se haga mención en él de los títulos de propiedad, si existen entre los papeles de la persona difunta, o la descripción de ellos según las noticias que se tuvieren.
 
 ###### Artículo 391.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 La persona designada albacea provisional cesará en su encargo luego que se nombre o se dé a conocer la o el albacea definitivo, entregando a este los bienes, sin que pueda retenerlos bajo ningún pretexto, ni aún por razón de mejoras o gastos de manutención o reparación.
 
 ###### Artículo 392.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Al promoverse el juicio sucesorio debe presentarse la partida de defunción de la persona autora de la herencia, y no siendo esto posible, otro documento o prueba bastante que justifique el deceso.
 
 ###### Artículo 393.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Cuando con fundamento en la declaración de ausencia o presunción de muerte de una persona ausente se haya abierto su sucesión, si durante la tramitación del juicio se hace constar la fecha de la muerte, desde ella se entenderá abierta la sucesión; y, cesando en sus funciones la persona que la represente, se procederá al nombramiento de la o el albacea.
 
 ###### Artículo 394.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
-En los juicios sucesorios en que haya herederos o legatarios niños, niñas o adolecentes (sic) que no tuvieren representante legitimo, dispondrá el tribunal que ellos designen tutor o tutriz si los niños, niñas o adolecentes (sic) han cumplido catorce años.
+En los juicios sucesorios en que haya herederos o legatarios niños, niñas o adolecentes que no tuvieren representante legitimo, dispondrá el tribunal que ellos designen tutor o tutriz si los niños, niñas o adolecentes han cumplido catorce años.
 
 Si no han llegado a esta edad, o son personas con discapacidad mental o intelectiva, o personas declaradas por la autoridad judicial en estado de interdicción, mayores de edad sin tutor o tutriz, el juzgado nombrará el tutor o tutriz especial que debe representarles en el juicio.
 
-Si el tutor, tutriz o cualquier representante legítimo de alguna persona heredera o legataria, niño, niña o adolecente (sic); persona con discapacidad mental o intelectiva, o personas declaradas por la autoridad judicial en estado de interdicción, tiene interés propio en la herencia, el juzgado lo proveerá, en términos del párrafo que antecede, de un tutor o tutriz especial para el juicio, limitándose la intervención de este sólo a aquello en que el tutor o tutriz propietaria o representante legítimo tenga incompatibilidad.
+Si el tutor, tutriz o cualquier representante legítimo de alguna persona heredera o legataria, niño, niña o adolecente; persona con discapacidad mental o intelectiva, o personas declaradas por la autoridad judicial en estado de interdicción, tiene interés propio en la herencia, el juzgado lo proveerá, en términos del párrafo que antecede, de un tutor o tutriz especial para el juicio, limitándose la intervención de este sólo a aquello en que el tutor o tutriz propietaria o representante legítimo tenga incompatibilidad.
 
 ###### Artículo 395.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 En las sucesiones de personas extranjeras se dará a las autoridades consulares o agentes consulares la intervención que les concede la ley.
 
 ###### Artículo 396.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Son acumulables a los juicios testamentarios e intestados:
 
@@ -3621,19 +2773,13 @@ Los procesos acumulados se tramitarán y resolverán por cuerda separada, suspen
 
 ###### Artículo 397.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
-En los juicios sucesorios el ministerio público representará a las personas herederas ausentes, en tanto no se presenten o no acrediten persona que las represente legítimamente, y a las niñas, niños y adolecentes (sic), personas con discapacidad mental o intelectiva o aquellas personas declaradas por la autoridad judicial en estado de interdicción que no tengan representante legal mientras se les nombra a quien corresponda, hasta que se haga el reconocimiento y declaración de herederos o herederas.
+En los juicios sucesorios el ministerio público representará a las personas herederas ausentes, en tanto no se presenten o no acrediten persona que las represente legítimamente, y a las niñas, niños y adolecentes , personas con discapacidad mental o intelectiva o aquellas personas declaradas por la autoridad judicial en estado de interdicción que no tengan representante legal mientras se les nombra a quien corresponda, hasta que se haga el reconocimiento y declaración de herederos o herederas.
 
 ###### Artículo 398.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 El albacea manifestará dentro de tres días siguientes a su designación, si acepta el cargo. Si lo hace, entrará en la administración de los bienes hereditarios. El juzgado le prevendrá para que en un término que no exceda de treinta días, garantice su manejo con arreglo a lo dispuesto en los artículos 1600 y 1601 del Código Civil, salvo que todas las personas interesadas le hayan dispensado de esa obligación. Si debiendo garantizar su manejo no lo verifica dentro del término señalado, se le removerá de plano.
 
 ###### Artículo 399.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Sin perjuicio de lo dispuesto en el capítulo VIII de este Título, las personas herederas y sus representantes si los hubiere, después de hecho el reconocimiento de sus derechos, podrán separarse del juicio y encomendar a una o un notario público la tramitación de la sucesión hasta su conclusión, procediendo en todo de común acuerdo.
 
@@ -3642,8 +2788,6 @@ Al solicitar la separación del juicio, las personas interesadas deberán manife
 Previamente a la remisión de los autos, el juzgado deberá haber recabado la información a que se refiere el segundo párrafo del artículo 491 de este código.
 
 ###### Artículo 400.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 El juicio sucesorio contendrá lo siguiente:
 
@@ -3669,63 +2813,43 @@ X. Los incidentes que se promuevan y las resoluciones que les recaigan.
 
 ###### Artículo 401.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Si durante la substanciación de la sucesión legítima apareciere testamento, el trámite continuará conforme a las reglas de la testamentaría, a no ser que las disposiciones testamentarias se refieran sólo a una parte de los bienes hereditarios.
 
-#### Capítulo II · SUCESIÓN TESTAMENTARIA (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO II · SUCESIÓN TESTAMENTARIA
 
 ###### Artículo 402.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Quien promueva la testamentaría debe presentar el testamento de la persona autora de la sucesión, cumpliéndose en su caso las siguientes disposiciones.
 
 ###### Artículo 403.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Será preferida para la protocolización de todo testamento cerrado, la notaría del lugar en que haya sido abierto y si hubiere varias, se preferirá la que designe la promovente.
 
 ###### Artículo 404.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si se presentaren dos o más testamentos cerrados de una misma persona, sean de la misma fecha o de diversa, el juzgado procederá respecto de cada uno de ellos como se previene en este capítulo, y los hará protocolizar en una misma notaría en los casos previstos por los artículos 1399 al 1401 del Código Civil.
 
 ###### Artículo 405.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Cuando deba identificarse la firma o hechos relativos al otorgamiento del testamento, se citará a testigos o notaría, en los términos señalados para cada caso en el Código Civil.
 
 ###### Artículo 406.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Cumplidos los requisitos que para cada tipo de testamento establece el Código Civil, se hará la declaración de validez del testamento.
 
 ###### Artículo 407.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 En los casos de testamento marítimo, militar y el otorgado en país extranjero, se aplicarán las disposiciones previstas en el Código Civil Federal y en el Código Federal de Procedimientos Civiles.
 
 ###### Artículo 408.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Presentado el testamento, o cumplidas que fueren las disposiciones anteriores, el juzgado radicará el procedimiento de testamentaría, convocando en el mismo auto a las personas interesadas a una junta para que, si hubiere nombrado albacea en el testamento se les dé a conocer, o si no lo hubiere, procedan a elegirle con arreglo a lo prescrito por el Código Civil.
 
 ###### Artículo 409.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 La junta se verificará dentro de los diez días siguientes a la citación, si la mayoría de las personas herederas residen en el lugar del juicio. Si la mayoría residiere fuera de dicho lugar, el juzgado señalará el plazo que crea prudente.
 
 ###### Artículo 410.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si no se conociere el domicilio de las personas herederas se mandará publicar un edicto en un diario de circulación local o estatal, en los tableros del tribunal respectivo del último domicilio de la persona autora de la sucesión, así como en los del lugar de su nacimiento.
 
@@ -3733,39 +2857,27 @@ Las personas herederas que radiquen fuera del lugar del juicio y conociendo su d
 
 ###### Artículo 411.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
-Si hubiere personas herederas que sean niños, niñas o adolecentes (sic), o con discapacidad mental o intelectiva o declaradas por autoridad judicial en estado de interdicción que tengan tutor o tutriz, se le mandará citar para la junta que previene el artículo 408. Si las personas a quienes se refiere este artículo no tuvieren tutor o tutriz ni representante legitimo, el tribunal procederá de acuerdo con lo dispuesto en el artículo 397.
+Si hubiere personas herederas que sean niños, niñas o adolecentes, o con discapacidad mental o intelectiva o declaradas por autoridad judicial en estado de interdicción que tengan tutor o tutriz, se le mandará citar para la junta que previene el artículo 408. Si las personas a quienes se refiere este artículo no tuvieren tutor o tutriz ni representante legitimo, el tribunal procederá de acuerdo con lo dispuesto en el artículo 397.
 
 Respecto de la persona declarada ausente, se entenderá la citación con quien fuere su representante legítimo.
 
 ###### Artículo 412.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Se citará también al Ministerio Público para que represente a las personas herederas cuyo paradero se ignore, y a las que habiendo sido citadas no se presentaren, durando su función hasta que las interesadas se apersonen en juicio.
 
 ###### Artículo 413.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si el testamento no es impugnado, ni se objeta la capacidad para heredar de las personas interesadas, el juez o jueza en la misma audiencia reconocerá como herederas a las personas que estén nombradas en las porciones que les correspondan.
 
 ###### Artículo 414.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 El auto que niegue la validez del testamento es apelable en efecto suspensivo. El que lo haga sobre la capacidad de una persona para heredar o legar es apelable en efecto devolutivo de tramitación inmediata.
 
 ###### Artículo 415.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 El auto que declare la validez del testamento o la capacidad de la persona heredera o legataria es irrecurrible; si se impugnare la validez del testamento o la capacidad legal de alguna persona heredera o legataria, se substanciará la oposición en juicio ordinario, entre la parte inconforme y la o el albacea en el primer caso, y entre aquella y la heredera o legataria en el segundo, sin que por dicho juicio se suspendan el inventario, el avalúo de los bienes, ni la declaración interina que reconozca la capacidad de la heredera o legataria y la validez del testamento en su caso. Esta declaración adquirirá la fuerza de definitiva, si la parte opositora no promueve el juicio en el término de quince días.
 
 ###### Artículo 416.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Tampoco se suspenderán el inventario ni el avalúo con motivo de las demandas que se deduzcan respecto de los bienes de la herencia, ni de las que la o el albacea entable en nombre de la sucesión. Tanto en este caso, como en el de no suspensión previsto en el artículo que antecede, si las cuestiones sucesorias no han quedado resueltas al momento de la partición, se suspenderá hasta que aquéllas lo sean. En su caso, lo que aumente el caudal hereditario se agregará al inventario, con expresión del origen y demás circunstancias relativas a los bienes nuevamente listados.
 
@@ -3773,33 +2885,23 @@ Lo dispuesto en este artículo es aplicable también a la sucesión legítima.
 
 ###### Artículo 417.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 En la junta contemplada por el artículo 408, podrán las personas herederas nombrar interventor conforme a la facultad que les concede el artículo 1633 del Código Civil, y se nombrará precisamente en los casos previstos por el artículo 1637 del mismo Código. Si las personas herederas no concurrieren a la junta, podrán hacer uso de este derecho con posterioridad.
 
-#### Capítulo III · INTESTADOS (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO III · INTESTADOS
 
 ###### Artículo 418.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Al promoverse un intestado, justificará quien denuncie, en caso de tenerlo, el parentesco o lazo que le hubiere unido a la persona autora de la herencia. Además, en su escrito deberá la persona denunciante, bajo protesta de decir verdad, indicar los nombres y domicilios de quienes sean parientes en línea recta consanguínea que haya dejado la autora de la sucesión y de la o el cónyuge supérstite, concubina o concubinario en su caso, y a falta de estas personas, los nombres y domicilios de quienes sean parientes colaterales consanguíneos hasta el cuarto grado. De ser posible, se presentarán desde luego las copias certificadas de las actas del Registro Civil que acrediten dicho parentesco.
 
 ###### Artículo 419.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 El juzgado tendrá por radicada la sucesión y mandará notificar a las personas que se hubieren señalado como presuntas herederas, haciéndoles saber el nombre de la persona difunta y las demás circunstancias que le identifiquen, así como la fecha del lugar del fallecimiento, para que justifiquen sus derechos a la herencia y nombren una persona como albacea, fijándoseles para este efecto un plazo que, atendidas las circunstancias que concurran, prudentemente señalará.
 
 ###### Artículo 420.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Las personas herederas por sucesión legítima que sean descendientes, ascendientes y cónyuge supérstite de la persona difunta, podrán obtener la declaración de su derecho, justificando con los correspondientes documentos o con la prueba que sea legalmente posible, su parentesco o relación con la autora de la sucesión.
 
 ###### Artículo 421.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Practicadas las diligencias antes previstas, el juzgado dictará la declaración de las personas herederas si la estimare procedente; en caso contrario la denegará con reserva de su derecho a las que la hayan pretendido para que promuevan el juicio respectivo.
 
@@ -3807,19 +2909,13 @@ La resolución que deniegue la declaración de heredera será apelable en el efe
 
 ###### Artículo 422.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si se impugnaren los documentos con que alguna persona pretendiente intente justificar sus derechos, o se combatiere su capacidad para heredar, se substanciará la oposición en juicio, sin que se suspendan el inventario y avalúo de los bienes, ni la declaración que reconozca el derecho o la capacidad de la persona heredera que ha sido objetado. Esta declaración no es apelable, y adquirirá fuerza definitiva si la persona que impugna no promueve el juicio respectivo en el término de quince días.
 
 ###### Artículo 423.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si la oposición entre las personas herederas no versa sobre la validez de los documentos con que se pretende comprobar el parentesco con la persona autora de la sucesión, ni sobre su capacidad para heredar, sino únicamente sobre el derecho de concurrir a la herencia con otras personas herederas, o sobre las porciones que les hayan sido asignadas, la oposición no se substanciará en juicio por separado, siendo la declaración judicial correspondiente apelable en el efecto devolutivo de tramitación inmediata.
 
 ###### Artículo 424.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Hecha la declaración de personas herederas, el juzgado las citará a una junta a fin de que designen albacea. Se omitirá ésta si la heredera fuere única o si las personas interesadas, desde su presentación en juicio dieron su voto por escrito o comparecencia pues, en este caso, al hacerse la declaración de herederas, el juzgado también hará la designación de albacea.
 
@@ -3829,47 +2925,33 @@ En la junta a que se refiere este artículo, es aplicable lo previsto en el art�
 
 ###### Artículo 425.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si la declaración de heredero la solicitaran parientes colaterales dentro del cuarto grado, el juzgado después de recibir los justificantes del entroncamiento, mandará fijar edicto en el tablero del juzgado y en los de los tribunales respectivos de los lugares del fallecimiento y origen de la persona autora de la sucesión, así como su inserción en un diario de circulación local o estatal, anunciando su muerte sin testar y los nombres y grados de parentesco de las personas que reclaman la herencia, convocando a las que se crean con derecho para que comparezcan al juzgado a reclamarlo dentro de quince días.
 
 El juzgado podrá ampliar el plazo anterior, cuando por el origen de la persona autora de la herencia u otras circunstancias, se presuma que puede haber parientes fuera de la República.
 
 ###### Artículo 426.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Transcurrido el término fijado en el edicto, si nadie más se hubiere presentado, mandará el juzgado traer los autos a la vista y hará la declaración de herederos; pero si hubieren comparecido otros parientes distintos de las personas denunciantes o primeras concurrentes, el juzgado señalará un término prudente para que las recién llegadas presenten los justificantes del parentesco con la persona autora de la herencia, procediéndose como se indica en los artículos 421 al 424, tanto en uno como en otro caso.
 
 ###### Artículo 427.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si dentro de quince días después de haberse iniciado el juicio sucesorio, no se presentaren descendientes, cónyuge, ascendientes, concubina, concubinario o colaterales dentro del cuarto grado, el juzgado mandará fijar edicto en la forma y términos indicados en el artículo 425, anunciando la muerte intestada de la persona de cuya sucesión se trate, convocando a los que se crean con derecho a la herencia.
 
 ###### Artículo 428.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Quienes comparezcan a consecuencia de dichas convocatorias, deberán expresar por escrito el grado de parentesco en que se hallen con la persona autora de la herencia, justificándolo con los correspondientes documentos. El tribunal procederá, en lo conducente, de conformidad con lo dispuesto en los artículos del 421 al 424.
 
 ###### Artículo 429.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si no se hubiere presentado ninguna persona aspirante a la herencia, antes o después del edicto, o no fuere reconocida con derecho a ella ninguna de las interesadas, se tendrá como heredera a la asistencia social pública.
 
 ###### Artículo 430.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 La declaración de herederos de un intestado surte el efecto de tener por legítimo poseedor de los bienes, derechos y acciones de la persona autora de la herencia, a la persona en cuyo favor se hizo. Al albacea le serán entregados los bienes hereditarios así como los libros y papeles, sin perjuicio de lo dispuesto en el artículo 193 del Código Civil. La o el albacea provisional, en su caso, deberá rendir sus cuentas al definitivo, así como a las personas herederas.
 
-#### Capítulo IV · INVENTARIO Y AVALÚO (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO IV · INVENTARIO Y AVALÚO
 
 ###### Artículo 431.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Dentro de los cinco días siguientes de haber aceptado el cargo, la o el albacea dará aviso de la formación del inventario y avalúo, y dentro de los sesenta días siguientes a aquella misma fecha, deberá presentarlos al juzgado. El inventario y el avalúo se practicarán simultáneamente, salvo que esto no fuere posible por la naturaleza de los bienes.
 
@@ -3877,13 +2959,9 @@ Si la o el albacea no designare el o los peritos valuadores, lo harán las perso
 
 ###### Artículo 432.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Deben ser citadas para la formación del inventario, la o el cónyuge supérstite, las personas herederas, legatarias y acreedoras que se hubieren presentado.
 
 ###### Artículo 433.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 La o el albacea procederá el día señalado en el artículo anterior a hacer la descripción de los bienes con la mayor claridad y precisión posible, en el orden siguiente: dinero, alhajas, efectos de comercio o industria, semovientes, frutos, muebles, bienes raíces, créditos, documentos y papeles de importancia, bienes ajenos que la persona autora de la herencia tenía en su poder en comodato, depósito, prenda o bajo cualquier otro título, expresándose éste.
 
@@ -3891,21 +2969,15 @@ El inventario será firmado por las personas concurrentes que así lo deseen, y 
 
 ###### Artículo 434.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Los títulos y acciones que se coticen en la Bolsa de Valores podrán valuarse por informe de ésta misma.
 
 No será necesario tasar los bienes cuyos precios consten en instrumento público de fecha que esté comprendida dentro del año inmediato anterior a la muerte de la persona autora de la sucesión.
 
 ###### Artículo 435.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Practicados el inventario y el avalúo serán agregados a los autos, y se pondrán a la vista de las personas interesadas por el término de tres días para que puedan examinarlos.
 
 ###### Artículo 436.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Transcurrido el término fijado en el artículo anterior sin que se haya formulado oposición, el juzgado aprobará el inventario y avalúo.
 
@@ -3915,15 +2987,11 @@ Para que el tribunal pueda dar curso a la oposición que previene este artículo
 
 ###### Artículo 437.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si las partes que dedujeron la oposición no asistieren a la audiencia a que se refiere el artículo anterior, se les tendrá por desistidas de su impugnación. Si dejara de concurrir la o el perito que practicó el avalúo sin justa causa, perderá el derecho de cobrar honorarios por los trabajos que hubiere realizado.
 
 Respecto de las o los peritos que las partes interesadas propusieren con motivo de la tramitación del incidente de oposición, su asistencia a la audiencia queda bajo la responsabilidad de la parte que los haya nombrado, la cual no se suspenderá por la ausencia de todas o de alguna de las personas propuestas como peritos.
 
 ###### Artículo 438.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si las partes reclamantes fueren varias, e idénticas sus oposiciones, deberán nombrar una representante común en la audiencia a que se refieren los dos artículos anteriores.
 
@@ -3931,21 +2999,15 @@ Si las reclamaciones tuvieren por objeto impugnar simultáneamente el inventario
 
 ###### Artículo 439.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 El auto que apruebe el inventario y el avalúo no admite recurso; el que los desapruebe será apelable en efecto suspensivo.
 
 ###### Artículo 440.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Aprobado el inventario y el avalúo, no puede modificarse sino mediando acuerdo del albacea, de la o el cónyuge supérstite en su caso y de las o los herederos. Si faltare el consentimiento de uno de ellos, las modificaciones sólo podrán efectuarse mediante declaración en resolución firme.
 
 Los gastos que origine la formación del inventario y el avalúo serán a cargo de la sucesión, salvo que, tratándose de testamentarías, la o el testador hubiere dispuesto otra cosa.
 
 ###### Artículo 441.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si pasados los términos que señala el artículo 431 de este código, quien sea albacea no promoviere o no presentare concluido el inventario, se estará a lo dispuesto en los artículos 1643 y 1644 del Código Civil.
 
@@ -3955,21 +3017,15 @@ En el caso del artículo 1644, removido la o el albacea, se nombrará a quien de
 
 ###### Artículo 442.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 El inventario aprovecha a todas las personas interesadas aunque no hubieren sido citadas y no puede ser objetado por las que lo hicieron o aprobaron.
 
 ###### Artículo 443.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Aprobados el inventario y el avalúo, se procederá a la liquidación de la herencia, sin perjuicio de lo dispuesto en los artículos 462, 463 y 464 de este Código.
 
-#### Capítulo V · ADMINISTRACIÓN Y RENDICIÓN DE CUENTAS (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO V · ADMINISTRACIÓN Y RENDICIÓN DE CUENTAS
 
 ###### Artículo 444.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 La o el cónyuge supérstite tendrá la posesión y administración de los bienes de la sociedad conyugal, con intervención del albacea, conforme al artículo 193 del Código Civil, y será puesto en ella en cualquier momento que la solicite, aunque antes la haya tenido la o el albacea u otra persona.
 
@@ -3977,25 +3033,17 @@ Contra el auto que otorgue la posesión y administración a la o el cónyuge no 
 
 ###### Artículo 445.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 En el caso del artículo anterior, la intervención del albacea se concretará a vigilar la administración del cónyuge, y cuando observare que no se hace convenientemente dará cuenta al tribunal, quien citará a ambos a una audiencia para dentro de los tres días siguientes, y dentro de otros tres resolverá lo que proceda.
 
 ###### Artículo 446.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si la falta de herederos o herederas de que trata el artículo 1579 del Código Civil depende de que la o el testador hubiere declarado no ser bienes propios o de otra causa que impida la sucesión por intestado, el albacea judicial durará en su encargo hasta que se entreguen los bienes a su legítimo dueño o dueña.
 
 ###### Artículo 447.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si la falta de herederos o herederas depende de incapacidad legal de la persona nombrada o de renuncia, el albacea durará en su encargo el tiempo señalado en el artículo 1580 del Código Civil.
 
 ###### Artículo 448.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si por cualquier motivo no hubiere albacea definitivo después de iniciado el juicio, podrá la o el albacea provisional, con autorización del tribunal, intentar las acciones que tengan por objeto recobrar bienes o hacer efectivos créditos o derechos pertenecientes a aquélla, y contestar las demandas que contra la propia sucesión se entablen.
 
@@ -4003,31 +3051,23 @@ La falta de autorización no podrá ser invocada por terceras personas.
 
 ###### Artículo 449.
 
-*REFORMADO, P.O. 22 DE FEBRERO DE 2017*
+La o el albacea provisional tendrá el dos por ciento del importe de los bienes, si éste no excede de 400 Unidades de Medida y Actualización; si excediere de esa cantidad pero no de 1500, le corresponderá el dos por ciento sobre las primeras cuatrocientas Unidades de Medida y Actualización, y el uno por ciento sobre el excedente de esta cantidad; si el importe de los bienes excediere de 1500 Unidades de Medida y Actualización, tendrá derecho a los porcentajes indicados, y sobre el excedente cobrará el medio por ciento.
 
-La o el albacea provisional tendrá el dos por ciento del importe de los bienes, si este no excede de 400 Unidades de Medida y Actualización; si excediere de esa cantidad pero no de 1500, le corresponderá el dos por ciento sobre las primeras cuatrocientas Unidades de Medida y Actualización, y el uno por ciento sobre el excedente de esta cantidad; si el importe de los bienes excediere de 1500 Unidades de Medida y Actualización, tendrá derecho a los porcentajes indicados, y sobre el excedente cobrará el medio por ciento.
+*[Artículo reformado mediante Decreto No. LXV/RFCLC/0266/2017 I P.E. publicado en el P.O.E. No. 15 del 22 de febrero de 2017]*
 
 ###### Artículo 450.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 El juzgado abrirá en su caso la correspondencia que venga dirigida a la persona autora de la sucesión, en presencia del secretario o secretaria judicial y del albacea, en los períodos que se señalen, según las circunstancias. El albacea recibirá la que tenga relación con el caudal, dejándose testimonio de ella en los autos; y el juzgado conservará la restante para darle en su oportunidad el destino correspondiente.
 
 ###### Artículo 451.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Todas las disposiciones relativas al albacea provisional, son aplicables al albacea definitivo. Respecto a los honorarios correspondientes al albacea definitivo de la intestamentaria, al igual que respecto a sus funciones, regirán las disposiciones relativas al albacea testamentario, aplicándolas en lo conducente.
 
 ###### Artículo 452.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 La o el albacea provisional no puede deducir en juicio las acciones que por razón de mejoras, manutención o reparación tenga con la testamentaría o intestado, sino cuando haya hecho estos gastos con autorización judicial.
 
 ###### Artículo 453.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Durante la substanciación de la sucesión, no se podrán enajenar los bienes inventariados, sino en los casos previstos en los artículos 1609 y 1650 del Código Civil, y en los siguientes:
 
@@ -4039,31 +3079,21 @@ III. Cuando para la enajenación de los frutos se presenten condiciones ventajos
 
 ###### Artículo 454.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Los libros de cuentas y papeles de la persona autora de la sucesión se entregarán al albacea, y hecha la partición, a las o los herederos, observándose respecto a los títulos de propiedad lo prescrito para la partición de la herencia. Los demás papeles quedarán en poder del que haya desempeñado el albaceazgo.
 
 ###### Artículo 455.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si nadie se apersonó alegando derechos a la herencia, o no hubieren sido reconocidas las personas que se presentaron, y en su defecto se haya declarado heredera a la asistencia social pública, se entregarán a ésta los bienes, libros y papeles que con ellos tengan relación. Los demás se archivarán con los autos del intestado en un pliego cerrado y sellado, en cuya cubierta firmarán el juez o jueza, el representante del ministerio público y la secretaria o secretario judicial del primero.
 
 ###### Artículo 456.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 La o el cónyuge en el caso del artículo 444 de este código y el albacea están obligados a rendir cuentas de su administración de forma trimestral, durante el término de su encargo, debiendo presentarlas dentro de los cinco primeros días del mes siguiente al que deben comprender las cuentas.
 
 ###### Artículo 457.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Sin perjuicio de lo dispuesto en los artículos 467 y 468 de este código, también tendrán obligación de rendir cuentas de su administración dentro de los quince días siguientes a aquél en que cesen en sus funciones, las personas a que se refiere el artículo que antecede. El juez o jueza, tanto en los casos a que se refiere este artículo como en los previstos en el artículo anterior, podrá exigir de oficio el cumplimiento de la obligación que se impone a los administradores.
 
 ###### Artículo 458.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Cuando quien administre no rinda la cuenta trimestral, será removido de su encargo. Podrá serlo también, a solicitud de cualquiera de las personas interesadas, cuando alguna de las cuentas no fuere aprobada en su totalidad.
 
@@ -4071,13 +3101,9 @@ En su caso, la garantía otorgada por la o el albacea no se cancelará sino hast
 
 ###### Artículo 459.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Presentada la cuenta, se mandará poner a la vista de las personas interesadas por un término de cinco días, para que se impongan de ella.
 
 ###### Artículo 460.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si todas las personas interesadas aprobaren la cuenta, o no la impugnaren, el juez o jueza la aprobará. Si alguna o algunas de las personas interesadas no estuvieren conformes, se tramitará la oposición en forma incidental, expresando con toda precisión la irregularidad que aleguen. Las que sostengan la misma pretensión deberán nombrar representante común.
 
@@ -4085,19 +3111,13 @@ El auto que apruebe o desapruebe la cuenta es apelable en efecto devolutivo de t
 
 ###### Artículo 461.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Las cantidades que resulten líquidas se depositarán, a disposición del juzgado, en la Recaudación de Rentas del lugar del juicio.
 
 ###### Artículo 462.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 La o el albacea definitivo, dentro de los cinco días siguientes al en que haya sido aprobado el inventario, presentará al juzgado un proyecto para la distribución provisional de los productos de los bienes hereditarios, señalando la parte de aquéllos que cada trimestre deberá entregarse a las o los herederos y legatarios, en proporción a su haber, sin perjuicio de que previamente se tomen las medidas prudentes para asegurar el pago oportuno de las deudas que existan contra la sucesión. La distribución de los productos se hará en efectivo o en especie.
 
 ###### Artículo 463.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Presentado el proyecto, mandará el juez o jueza ponerlo a la vista de las personas interesadas por cinco días. Si aquellas están conformes o nada expresaren dentro del término de la vista, lo aprobará el juez o jueza y mandará abonar a cada una la porción que le corresponda.
 
@@ -4105,53 +3125,37 @@ La inconformidad expresa de alguna de las personas interesadas se substanciará 
 
 ###### Artículo 464.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Cuando los productos de los bienes variasen de trimestre a trimestre, la o el albacea presentará su proyecto de distribución por cada uno de los períodos indicados. En este caso deberán presentar el proyecto respectivo dentro de los primeros cinco días del trimestre correspondiente.
 
 ###### Artículo 465.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Será causa de remoción del albacea el hecho de no presentar el proyecto de distribución provisional de los frutos, previsto en el artículo 462, dentro del término fijado en ese mismo precepto y, en su caso, dentro del señalado en el artículo que antecede; y lo será también el dejar de cubrir durante dos trimestres consecutivos, sin causa justificada, las porciones de los frutos correspondientes a cada persona heredera o legataria.
 
-#### Capítulo VI · LIQUIDACIÓN DE LA HERENCIA (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO VI · LIQUIDACIÓN DE LA HERENCIA
 
 ###### Artículo 466.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 La o el albacea procederá a la liquidación de la herencia, ajustándose estrictamente a las disposiciones relativas del Código Civil.
 
 ###### Artículo 467.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Cuando no alcancen los bienes para pagar las deudas y legados, la o el albacea debe dar cuenta de su administración a quienes sean acreedores y legatarios.
 
 ###### Artículo 468.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Concluidas las operaciones de liquidación, dentro de los ocho días siguientes presentará la o el albacea su cuenta general. Si no la presentare, se le apremiará por los medios legales, siendo aplicables las reglas de ejecución de sentencia.
 
 ###### Artículo 469.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Presentada la cuenta, se procederá con arreglo a lo dispuesto en los artículos 459 al 461 de este código.
 
-#### Capítulo VII · PARTICIÓN DE LA HERENCIA (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO VII · PARTICIÓN DE LA HERENCIA
 
 ###### Artículo 470.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Aprobada la cuenta general, dentro de los cinco días siguientes presentará el albacea el proyecto de partición de los bienes, en los términos que dispone el Código Civil, sujetándose además a lo dispuesto en este capítulo.
 
 ###### Artículo 471.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Cuando el albacea no vaya a hacer por sí mismo la partición, lo manifestará al tribunal dentro de los tres días siguientes a la aprobación de la cuenta general de administración, a fin de que se nombre una persona profesionista con título legal registrado, que se encargue de la partición.
 
@@ -4161,25 +3165,17 @@ La o el cónyuge supérstite, aunque no tengan el carácter de herederos, será 
 
 ###### Artículo 472.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 La o el albacea que no cumpla con presentar el proyecto de partición dentro del término fijado, o deje de hacer la manifestación a que se refiere el artículo anterior, será removido de su encargo.
 
 ###### Artículo 473.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 En su caso el juzgado pondrá a la vista del partidor los autos del juicio, papeles y documentos relativos al caudal, para que elabore el proyecto de partición, señalándole un término que no excederá de quince días para que lo presente al juzgado, bajo el apercibimiento de perder los honorarios que devengare y ser separado de plano de su encargo.
 
 ###### Artículo 474.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 La o el partidor pedirá a las personas interesadas las instrucciones que juzgue necesarias a fin de hacer, en lo posible, las adjudicaciones de conformidad con ellas, en todo lo que estén de acuerdo o de conciliar sus pretensiones. Si no hubiere conformidad entre las interesadas, la o el partidor se sujetará a los principios legales.
 
 ###### Artículo 475.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 El proyecto de partición se sujetará en todo caso, a la designación de porciones que hubiera hecho la o el testador.
 
@@ -4189,15 +3185,11 @@ Si hubiere bienes gravados, se especificarán los gravámenes, indicando el modo
 
 ###### Artículo 476.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Concluido el proyecto de partición, el juzgado lo pondrá a la vista de las personas interesadas por un término de cinco días. Vencido este plazo sin que se presentare alguna oposición, el juez o jueza aprobará el proyecto y adjudicará los bienes a las personas interesadas en la forma en que les hubieren sido aplicados.
 
 El auto que apruebe o desapruebe la partición es apelable en efecto suspensivo.
 
 ###### Artículo 477.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si se promoviere alguna oposición contra el proyecto de partición, se substanciará en forma incidental, con una audiencia común si fueren varias las oposiciones presentadas, a la que concurrirán las personas interesadas y la o el partidor para que se discutan las cuestiones planteadas y se reciban las pruebas.
 
@@ -4205,13 +3197,9 @@ Para que el tribunal pueda dar curso a la oposición que previene este artículo
 
 ###### Artículo 478.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Toda persona legataria de cantidad determinada tiene derecho de pedir que se le apliquen en pago bienes de la herencia.
 
 ###### Artículo 479.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Tienen derecho de exigir la partición de la herencia:
 
@@ -4227,8 +3215,6 @@ V. Las y los herederos de la persona heredera que muere antes de la partición.
 
 ###### Artículo 480.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Pueden oponerse a que se lleve a efecto la partición:
 
 I. Las y los acreedores hereditarios reconocidos legalmente, mientras no se pague su crédito si ya estuviere vencido, y si no lo estuviere, mientras no se les asegure debidamente su pago; y,
@@ -4237,13 +3223,9 @@ II. Los legatarios de cantidad, de alimentos, de educación y de pensiones, mien
 
 ###### Artículo 481.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 La adjudicación de bienes hereditarios se otorgará con las formalidades que por su cuantía exija la ley para su venta. La oficina notarial ante quien se otorgue la escritura correspondiente, en su caso, será designada por el albacea.
 
 ###### Artículo 482.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 La formalización de la partición, cuando haya lugar a su otorgamiento en escritura pública, deberá contener además de los requisitos legales, los siguientes datos:
 
@@ -4261,23 +3243,17 @@ VI. Las firmas de todas las personas interesadas.
 
 ###### Artículo 483.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Los títulos que acrediten la propiedad o el derecho de bienes muebles adjudicados, se entregarán al heredero o legataria a quien pertenezca la cosa, poniéndose en cada instrumento, por la secretaria o secretario judicial, una nota en que se haga constar la adjudicación.
 
 Cuando en un mismo título estén comprendidos bienes adjudicados a diversos coherederos, o uno solo pero dividido entre dos o más, el título hereditario quedará en poder del que tenga mayor interés representado, dándose a los otros copias fehacientes a costa del caudal hereditario.
 
-#### Capítulo VIII · TRAMITACIÓN EXTRAJUDICIAL DE LAS SUCESIONES (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO VIII · TRAMITACIÓN EXTRAJUDICIAL DE LAS SUCESIONES
 
 ###### Artículo 484.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Sin perjuicio de lo dispuesto en el artículo 399 de este Código, la testamentaría en el caso del testamento público abierto y la intestamentaria podrán tramitarse extrajudicialmente desde el inicio, con intervención de una notaría pública, mientras no hubiere controversia alguna, tramitándose aquéllas con arreglo a lo que se establece en los artículos siguientes.
 
 ###### Artículo 485.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Tratándose de los procedimientos sucesorios testamentarios, la o el albacea, si lo hubiere, o las personas herederas se presentarán ante una notaría pública exhibiéndole la partida de defunción de la persona autora de la herencia y un testimonio del testamento. Ante la misma notaría y en el propio acto, harán constar que aceptan la herencia y se reconocen unas a otras sus derechos hereditarios, y que la o el albacea va a proceder a formar el inventario de los bienes de la herencia.
 
@@ -4289,13 +3265,9 @@ Además la o el notario recabará la información a que se refiere el primer pá
 
 ###### Artículo 486.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Las notarías ante quienes se tramite extrajudicialmente una testamentaría que contenga disposiciones para constituir una fundación con fines de asistencia social, estarán obligados a dar aviso a la Junta de Asistencia Social Privada.
 
 ###### Artículo 487.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Tratándose de una sucesión intestamentaria, la totalidad de las personas interesadas al acudir ante la notaría pública, justificarán el parentesco y grado del mismo que las hubiere unido con la persona autora de la herencia.
 
@@ -4307,25 +3279,19 @@ En lo no previsto en este capítulo se estará, en lo conducente, a lo dispuesto
 
 ###### Artículo 488.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Formados por la o el albacea, el inventario y avalúo de los bienes de la masa hereditaria y el proyecto de partición de la herencia, con aprobación de los herederos, los exhibirán ante la notaría quien hará la adjudicación haciéndolo constar en escritura pública donde relacione las demás constancias del procedimiento sucesorio.
 
 ###### Artículo 489.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Siempre que surja oposición de alguna persona heredera o aspirante a la herencia o de cualquier acreedora, la notaría suspenderá su intervención, remitiendo a las personas interesadas ante el juzgado competente.
 
-#### Capítulo IX · PROCEDIMIENTO SUCESORIO ESPECIAL (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO IX · PROCEDIMIENTO SUCESORIO ESPECIAL
 
 ###### Artículo 490.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 En las sucesiones intestadas o testamentarias que se sometan a la tramitación aquí prevista, se observarán los siguientes requisitos:
 
-I. Que las personas interesadas sean mayores de edad. Si entre estas existieren niños, niñas o adolecentes (sic) o personas mayores de edad con discapacidad mental o intelectiva, o personas declaradas por la autoridad judicial en estado de interdicción, estas deberán estar debidamente representadas;
+I. Que las personas interesadas sean mayores de edad. Si entre estas existieren niños, niñas o adolecentes o personas mayores de edad con discapacidad mental o intelectiva, o personas declaradas por la autoridad judicial en estado de interdicción, estas deberán estar debidamente representadas;
 
 II. Que en los casos de intestado, la denuncia se firme por la totalidad de las y los presuntos herederos o sus representantes legítimos, expresando su reconocimiento entre sí y la propuesta para la designación de albacea. Asimismo, exhibirán las actas del estado civil que acrediten la defunción de la persona autora o autoras de la herencia y el entroncamiento de los comparecientes con éstos;
 
@@ -4337,8 +3303,6 @@ V. Presentarán el convenio de liquidación y partición del haber hereditario.
 
 ###### Artículo 491.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 El juzgado ante quien se tramite una sucesión recabará del Departamento del Registro Público de la Propiedad y del Notariado, así como de la Oficina del Registro Público de la Propiedad del correspondiente Distrito, la información de si en sus registros tienen noticia de que la persona autora de la herencia haya otorgado testamento y en su caso la remisión del mismo.
 
 Hecho lo anterior, el juzgado citará a audiencia en la que declarará herederas a las personas que hayan comprobado su parentesco con la o el autor de la sucesión de acuerdo al Código Civil, o a las que hayan sido designadas con ese carácter en el testamento, teniéndose como albacea a la persona propuesta por los herederos o a la designada en la disposición testamentaria.
@@ -4347,19 +3311,15 @@ En la misma audiencia aprobará el inventario y avalúo y el proyecto de partici
 
 ###### Artículo 492.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si existe oposición entre las partes interesadas, el juez o jueza sobreseerá el procedimiento especial a que hace referencia este capítulo y abrirá el proceso sucesorio correspondiente.
 
 Lo mismo se observará cuando de la información rendida por la oficina registral, si se denunció como intestado, se advierta la existencia de un testamento, o si es testamentario, sus disposiciones sean distintas al exhibido.
 
-### Título NOVENO · EJECUCIÓN DE SENTENCIAS (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+### TÍTULO NOVENO · EJECUCIÓN DE SENTENCIAS
 
-#### Capítulo I · DISPOSICIONES GENERALES (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 493.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 La ejecución de sentencia que haya causado ejecutoria, así como las transacciones y los convenios judiciales se hará por el juez o jueza o por el funcionario a quien se encomiende dicha función. Las diligencias practicadas para la ejecución de una sentencia conforme a este capítulo, se denominan vía de apremio.
 
@@ -4367,57 +3327,39 @@ Para que proceda la vía de apremio respecto de convenios y transacciones extraj
 
 ###### Artículo 494.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Cuando se pida la ejecución de sentencia, el juez o jueza señalará a la parte condenada el término improrrogable de cinco días para que la cumpla si en ella no se hubiere fijado algún término para ese efecto.
 
 Los términos de gracia concedidos por la ley o por el juez o jueza no podrán tener efecto sino hasta después de que se hayan embargado en su caso, bienes bastantes para responder de la carga impuesta en la sentencia.
 
 ###### Artículo 495.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Cuando la sentencia condene al pago de una cantidad líquida, no será necesario hacer a la parte condenada el requerimiento a que se refiere el artículo anterior, pudiendo desde luego procederse al embargo, con arreglo a lo dispuesto en el capítulo correspondiente.
 
 ###### Artículo 496.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si los bienes embargados fueren dinero, se hará pago a la parte acreedora inmediatamente después del embargo; si se tratare de sueldos o pensiones, se ordenará a quien deba pagarlos la retención a disposición del juzgado del conocimiento, quien los aplicará al pago de lo debido. En el caso de moneda extranjera, bonos realizables en el acto o acciones de compañías que se coticen en la Bolsa, se adjudicarán en pago a la parte acreedora al fijarse su valor.
 
 ###### Artículo 497.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si en autos no estuviese determinado el valor de los bienes, se procederá a su avalúo y venta en almoneda pública en los términos prevenidos en el capítulo de remates, salvo los casos a que se refiere el artículo anterior y los demás que expresamente exceptúe la ley.
 
 ###### Artículo 498.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Del precio del remate se pagará a la parte ejecutante el importe de su crédito y se cubrirán los gastos que haya causado la ejecución.
 
 ###### Artículo 499.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si la sentencia contuviere condena al pago de cantidad líquida y de otra no líquida, podrá procederse a hacer efectiva la primera, sin esperar a que se liquide la segunda.
 
 ###### Artículo 500.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si la sentencia no contiene cantidad líquida la parte a cuyo favor se pronunció al promover la ejecución presentará su liquidación, de la cual se dará vista por tres días a la parte condenada y sea que la haya o no desahogado, el juez o jueza fallará dentro de igual plazo lo que en derecho corresponda. Esta resolución será apelable en el efecto devolutivo de tramitación inmediata.
 
 ###### Artículo 501.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Cuando la sentencia hubiere condenado al pago de daños y perjuicios sin fijar su importe líquido, se haya o no establecido en ella las bases para su liquidación, quien obtuvo a su favor el fallo sobre este punto presentará la relación e importe de los mismos. De esta regulación se correrá traslado a la parte condenada, observándose lo prevenido en el artículo anterior. Igual procedimiento se seguirá cuando la cantidad no líquida proceda de frutos, rentas o productos de cualquier clase.
 
 ###### Artículo 502.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si la sentencia condena a hacer alguna cosa, el juez o jueza señalará a la parte condenada un plazo prudente para el cumplimiento, atendidas las circunstancias del hecho y de las personas. Si pasado el plazo el obligado no cumpliere, se observarán las reglas siguientes:
 
@@ -4429,19 +3371,13 @@ III. Si el hecho consiste en el otorgamiento de algún documento o la celebraci�
 
 ###### Artículo 503.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si la parte ejecutante optare en cualquiera de los casos enumerados en el artículo anterior por el resarcimiento de daños y perjuicios, se procederá a embargar bienes de la parte deudora por la cantidad que aquella señalare y que el juez o jueza podrá moderar prudentemente, sin perjuicio de que la deudora reclame sobre el monto. Esta reclamación se substanciará como incidente de liquidación de sentencia.
 
 ###### Artículo 504.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Cuando la sentencia condene a rendir cuentas, el juez o jueza señalará un término prudente a la parte obligada e indicará también a quién deben rendirse. En los casos especiales de rendición de cuentas que establece este código se estará a lo dispuesto en los capítulos respectivos.
 
 ###### Artículo 505.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 En el caso a que se refiere la primera parte del artículo anterior, la parte obligada, dentro del término que se le haya fijado y que no se prorrogará sino por una sola vez y por causa grave a juicio del tribunal, rendirá su cuenta presentando los documentos que tenga en su poder. Los que tenga la parte ejecutante, deberá presentarlos oportunamente a la secretaría judicial a disposición de la parte obligada a rendir cuentas.
 
@@ -4449,23 +3385,17 @@ Las cuentas deben contener un preámbulo en que se haga la exposición sucinta d
 
 ###### Artículo 506.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si la parte condenada presenta sus cuentas en el término señalado, quedarán éstas por seis días a la vista de las partes y dentro del mismo tiempo deberán formular las objeciones determinando las partidas no consentidas.
 
 La impugnación de algunas partidas no impide que se despache ejecución a solicitud de parte respecto de aquellas cantidades que confiese tener en su poder la parte deudora u obligada, sin perjuicio de que se substancien las oposiciones formuladas con relación a las partidas que fueron objetadas. Las objeciones se tramitarán en la misma forma que los incidentes para liquidación de una sentencia.
 
 ###### Artículo 507.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si la parte obligada no rindiere las cuentas en el plazo que se le señaló, puede la parte actora pedir que se despache ejecución en su contra, si durante el juicio hubiere comprobado que aquella retenía en su poder ingresos por la cantidad que éstos importaron. La parte obligada puede impugnar el monto de la ejecución, substanciándose incidentalmente en la misma forma que determina el artículo anterior para las objeciones formuladas a las cuentas presentadas.
 
 En el caso de este artículo, podrá pedir la parte ejecutante en lugar de que se despache ejecución contra la parte obligada, que el juzgado nombre un perito contador que forme el estado de cuentas por rendir y, presentado que sea, se dará vista de él a las dos partes. Las objeciones se substanciarán en la forma indicada en los dos artículos anteriores.
 
 ###### Artículo 508.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Cuando la sentencia condene a dividir cosa común y no establezca las bases para ello, se convocará a las partes interesadas a una junta para que en la presencia judicial determinen las bases de la partición o designen un partidor. Si no se pusieren de acuerdo sobre una u otra cosa, el juzgado designará a la persona que proceda a hacer la partición, quien deberá ser perito si para hacerla se necesitaren conocimientos especiales. El juez o jueza señalará un término prudente para que el partidor presente el proyecto de división.
 
@@ -4481,15 +3411,11 @@ La resolución del juzgado, en ambos casos, será apelable en el efecto devoluti
 
 ###### Artículo 509.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si la sentencia condena a no hacer, su infracción se resolverá en el pago de daños y perjuicios en favor de la persona en cuyo beneficio se impuso la obligación, quien tendrá el derecho de señalarlos para que por ellos se despache ejecución, sin perjuicio de la pena que señale el contrato o el testamento en su caso.
 
 La parte ejecutada podrá objetar el monto de los daños y perjuicios, substanciándose la oposición en forma incidental.
 
 ###### Artículo 510.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Cuando en virtud de la sentencia o de alguna otra determinación del juzgado deba entregarse alguna cosa inmueble, se procederá inmediatamente a poner en posesión de la misma a la parte ejecutante o a la persona en quien se fincó el remate aprobado, practicando las diligencias conducentes que solicite la parte interesada.
 
@@ -4499,19 +3425,13 @@ Si la parte obligada se resistiere a entregarla, lo hará el ejecutor quien podr
 
 ###### Artículo 511.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 En caso de no poderse entregar los bienes señalados en la sentencia o diversa resolución, se despachará ejecución por la cantidad que señale la parte ejecutante, la que podrá ser moderada prudentemente por el juez o jueza, sin perjuicio de que la parte deudora pueda oponerse al señalamiento hecho por una u otra, tramitándose la oposición con arreglo a lo dispuesto en el artículo anterior.
 
 ###### Artículo 512.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Todos los gastos y costas que se originen en la ejecución de una sentencia serán a cargo de la parte que fue condenada en ella.
 
 ###### Artículo 513.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 La acción para pedir la ejecución de una sentencia, transacción o convenios judiciales, durará diez años contados desde el día en que se venció el término judicial para el cumplimiento voluntario de lo juzgado y sentenciado.
 
@@ -4519,29 +3439,21 @@ Cuando la sentencia debe ejecutarse en lugar distinto a la jurisdicción del juz
 
 ###### Artículo 514.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Contra la ejecución de sentencias y convenios judiciales, no se admitirán más excepciones que la de pago, si la ejecución se pide dentro de ciento ochenta días; si ha pasado ese término, pero no más de un año, se admitirán, además la transacción, compensación y compromiso en árbitros; y transcurrido más de un año, serán admisibles también la novación, espera, quita, pacto de no pedir y cualquier otro arreglo que modifique la obligación, y la de falsedad del instrumento, siempre que la ejecución no se pida en virtud de ejecutoria o convenio constante en autos.
 
 Todas estas excepciones, sin comprender la de falsedad, deberán ser posteriores a la sentencia, convenio o juicio, y constar en documento público, o privado reconocido judicialmente, o por confesión judicial, y se substanciarán en forma de incidente debiendo, en su caso, promoverse el reconocimiento judicial del documento privado o la confesión del contrario en el mismo escrito en que la excepción se haga valer.
 
 ###### Artículo 515.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Los términos fijados en el artículo anterior se contarán desde la fecha de la sentencia o convenio, a no ser que en ellos se fije el plazo para el cumplimiento de la obligación, en cuyo caso el término se contará desde el día en que se venció dicho término o desde que pudo exigirse la última prestación vencida, si se tratare de prestaciones periódicas.
 
 ###### Artículo 516.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Todo lo que en este Título se dispone respecto de la sentencia ejecutoriada, comprende también las transacciones y convenios extrajudiciales que consten en escritura pública o hubieren sido celebrados en autos, y los laudos que ponen fin a los juicios arbitrales.
 
-#### Capítulo II · EMBARGOS (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO II · EMBARGOS
 
 ###### Artículo 517.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Decretado el auto de ejecución, el cual tendrá fuerza de mandamiento en forma, el ejecutor, salvo lo dispuesto en el artículo 495, requerirá de pago a la parte deudora y, no verificándolo esta en el acto, se procederá a embargar bienes de su propiedad bastantes para cubrir las prestaciones demandadas si se tratase de acción ejecutiva, o las fijadas en la sentencia o en el propio auto de ejecución.
 
@@ -4549,21 +3461,15 @@ Además del caso previsto en el artículo 495, no será necesario el requerimien
 
 ###### Artículo 518.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 En la ejecución de sentencia, si la parte condenada en ella no fuere hallada a la primera búsqueda que se hubiere realizado a fin de hacerle el requerimiento a que se refiere el artículo anterior, se le dejará citatorio para hora fija del siguiente día hábil a fin de que espere al ejecutor. Si la persona citada no esperara, sin necesidad de practicar el requerimiento con un tercero, se procederá al embargo de bienes, teniéndose por renunciado el derecho de la deudora a designar los que deben secuestrarse.
 
 ###### Artículo 519.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si la parte deudora, tratándose de acción ejecutiva, no fuere hallada en su domicilio a la primera búsqueda, se le dejará citatorio para hora fija del siguiente día hábil y, si no esperara, se practicará la diligencia con cualquier persona que se encuentre en la casa o, en su defecto, con la o el vecino inmediato, quien tendrá la obligación de presentarse a intervenir en la diligencia.
 
 Si no se supiere el paradero de la parte deudora, se le requerirá en la forma que previene el artículo 138 de este código. Ocho días después de que surta efecto el requerimiento hecho en la forma indicada, o después de que se haya practicado conforme a lo dispuesto en la primera parte del presente artículo y en el mismo acto, se procederá al embargo de bienes, salvo el derecho de la parte actora para solicitar el secuestro provisional dentro del término de la publicación del edicto, el cual, si se hubiere efectuado, al surtir efectos el requerimiento hecho en esta forma, se tendrá por definitivo.
 
 ###### Artículo 520.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 El derecho de designar los bienes que deben embargarse corresponde a la parte deudora.
 
@@ -4579,8 +3485,6 @@ IV. Cuando los bienes estuvieren en diversos lugares, y prefiriese los que se ha
 
 ###### Artículo 521.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Quedan exceptuados de embargo:
 
 I. Los bienes que constituyen el patrimonio familiar desde su inscripción en el Registro Público de la Propiedad;
@@ -4589,11 +3493,11 @@ II. El vestuario y los muebles del uso ordinario de la parte deudora y su famili
 
 III. Los instrumentos, aparatos y útiles necesarios para el arte u oficio a que la parte deudora este dedicada;
 
-IV. La maquinaria, instrumentos y animales propios para el cultivo agrícola, en cuanto fueren necesarios para el servicio de la finca a que estén destinados, a juicio del juzgado, a cuyo efecto oirá el informe de un perito nombrado por el (sic);
+IV. La maquinaria, instrumentos y animales propios para el cultivo agrícola, en cuanto fueren necesarios para el servicio de la finca a que estén destinados, a juicio del juzgado, a cuyo efecto oirá el informe de un perito nombrado por el;
 
 V. Los libros, aparatos, instrumentos y útiles de las personas que ejerzan o se dediquen a su profesión;
 
-VI. Los efectos, maquinaria e instrumentos propios para el fomento y giro de las negociaciones mercantiles o industriales, en cuanto fueren necesarios para su servicio y movimiento, a juicio del juzgado, a cuyo efecto oirá el dictamen de un perito nombrado por el (sic); pero podrán ser intervenidos juntamente con la negociación a que estén destinados;
+VI. Los efectos, maquinaria e instrumentos propios para el fomento y giro de las negociaciones mercantiles o industriales, en cuanto fueren necesarios para su servicio y movimiento, a juicio del juzgado, a cuyo efecto oirá el dictamen de un perito nombrado por el; pero podrán ser intervenidos juntamente con la negociación a que estén destinados;
 
 VII. Las mieses antes de ser cosechadas, pero no los derechos sobre las siembras;
 
@@ -4611,21 +3515,15 @@ XIII. Las asignaciones de los pensionistas del Erario, en los términos de la le
 
 ###### Artículo 522.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 La parte deudora sujeta a patria potestad o a tutela, la que estuviere físicamente impedida para trabajar, y la que sin culpa carezca de bienes, profesión u oficio, tendrán derecho a que queden asegurados sus alimentos que el juez o jueza fijará atendidas la importancia de la demanda y de los bienes, y las circunstancias de la parte demandada. Esta disposición comprende al donante que fuere demandado por la o el donatario, atendido el importe de la donación.
 
 Se exceptúa de lo previsto en el párrafo anterior, el caso en que la parte actora no tenga más bienes que el importe de la demanda.
 
 ###### Artículo 523.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 En los casos autorizados por la fracción XII del artículo 521, la traba de ejecución en sueldos y salarios de empleados, empleadas y trabajadores o trabajadoras sólo recaerá en la porción permitida legalmente.
 
 ###### Artículo 524.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Cuando se embarguen bienes que estuvieren arrendados, las o los arrendatarios entregarán las rentas al depositario que se haya nombrado.
 
@@ -4633,37 +3531,25 @@ Si al practicarse la diligencia de embargo, la persona arrendataria manifestare 
 
 ###### Artículo 525.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Embargada una cosa no se entenderán embargados también sus frutos, rentas y cuanto a ella pertenezca, sino en el caso que expresamente se haya trabado en ellos también el secuestro.
 
 ###### Artículo 526.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Cuando entre los bienes embargados estuviere comprendida alguna finca destinada a habitación y viviere en ella la parte deudora, no se podrá exigir de esta que la desocupe antes de ser rematada o de que se adjudique en pago a la parte acreedora, ni se le impondrá renta alguna.
 
 ###### Artículo 527.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Cualquier dificultad que se suscite en la diligencia de embargo no la impedirá ni suspenderá; el ejecutor la allanará prudentemente a reserva de lo que determine el juzgado. Para este efecto, inmediatamente después de practicada la diligencia, el ejecutor pasará los autos al juzgado.
 
 ###### Artículo 528.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 De todo embargo de bienes raíces se tomará razón en el Registro Público de la Propiedad, librándose las copias certificadas necesarias para la inscripción del embargo.
 
 ###### Artículo 529.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 El embargo sólo subsistirá en cuanto los bienes que fueron objeto de él basten a cubrir la suerte principal y costas, incluidos los nuevos vencimientos e intereses, hasta la total solución del adeudo, salvo que la ley disponga expresamente lo contrario. La parte deudora, en su caso, podrá solicitar la reducción del secuestro, tramitándose el incidente.
 
 ###### Artículo 530.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Podrá pedirse la ampliación de embargo:
 
@@ -4681,8 +3567,6 @@ La solicitud de ampliación de embargo se tramitará en incidente, salvo en los 
 
 ###### Artículo 531.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Los bienes embargados se pondrán en depósito de persona nombrada por la parte acreedora bajo su responsabilidad, mediante formal inventario.
 
 Se exceptúan de esta disposición los siguientes casos:
@@ -4699,45 +3583,31 @@ El depósito que se haga en los casos de excepción a que se refiere este artíc
 
 ###### Artículo 532.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Cuando se aseguren créditos diversos a los exceptuados en el artículo anterior, el secuestro se reducirá a notificar a quien debe pagarlos que no verifique el pago y retenga la cantidad o cantidades correspondientes a disposición del juzgado, apercibido de doble pago en caso de desobediencia; y a notificarle a la parte acreedora contra quien se haya dictado secuestro que no disponga de esos créditos, apercibiéndole con la sanción que establece el Código Penal respecto del delito de desobediencia y resistencia de particulares.
 
 Si se asegurase el título mismo del crédito, se nombrará un depositario que lo conserve bajo su guarda, quien tendrá la obligación de hacer todo lo necesario para que no se altere ni menoscabe el derecho que el título representa y de intentar todas las acciones y recursos que la ley conceda para hacer efectivo el crédito, quedando sujeto, además, a las obligaciones que impone el Código Civil a los depositarios.
 
 ###### Artículo 533.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si los créditos a que se refiere el artículo anterior fueren litigiosos, la providencia de secuestro se notificará al juzgado de los autos respectivos, dándole a conocer a quien sea depositario nombrado a fin de que pueda desempeñar las obligaciones que le impone la parte final del artículo que antecede.
 
 ###### Artículo 534.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si el embargo recae sobre bienes muebles que no sean dinero, alhajas, muebles preciosos, ni créditos, quien se nombre depositario sólo tendrá el carácter de custodio de los mismos, los que conservará a disposición del juzgado. Si los muebles producen frutos, rendirá cuentas en los términos del artículo 542 de este código.
 
 ###### Artículo 535.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Quien sea depositario, en el caso del artículo anterior, pondrá en conocimiento del juzgado el lugar en que quede constituido el depósito, y recabará la autorización para hacer en caso necesario los gastos de almacenaje. Si no pudiere el depositario hacer los gastos que demande el depósito, el juzgado impondrá esa obligación al que obtuvo la providencia de secuestro.
 
 ###### Artículo 536.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si los muebles depositados fueren cosas fungibles, el depositario tendrá además, obligación de imponerse del precio que en la plaza tengan los efectos confiados a su guarda, a fin de que si encuentra ocasión favorable para su venta, lo ponga desde luego en conocimiento del juzgado con objeto de que éste determine lo que fuere conveniente.
 
 ###### Artículo 537.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
-Si los muebles depositados fueren cosas fáciles de deteriorarse o demeritarse, quien sea depositario deberá examinar frecuentemente su estado y poner en conocimiento del juzgado el deterioro o demérito que en ellos se observe o tema fundadamente que sobrevenga, a fin de que el juez o jueza dicte la medida conducente a evitar el mal, o acuerde su venta con las mejores condiciones en vista de los precios de la plaza y del demérito que hayan sufrido o estén expuestos a sufrir; los objetos embargados.
+Si los muebles depositados fueren cosas fáciles de deteriorarse o demeritarse, quien sea depositario deberá examinar frecuentemente su estado y poner en conocimiento del juzgado el deterioro o demérito que en ellos se observe o tema fundadamente que sobrevenga, a fin de que el juez o jueza dicte la medida conducente a evitar el mal, o acuerde su venta con las mejores condiciones en vista de los precios de la plaza y del demérito que hayan sufrido o estén expuestos a sufrir, los objetos embargados.
 
 ###### Artículo 538.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si el secuestro recayere en finca urbana y sus rentas o sobre éstas solamente, quien sea depositario tendrá el carácter de administrador, con las facultades y obligaciones siguientes:
 
@@ -4755,13 +3625,9 @@ VI. Pagará, previa autorización judicial, los intereses de los gravámenes rec
 
 ###### Artículo 539.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Pedida la autorización a que se refiere la fracción V del artículo anterior, el juez o jueza citará a una audiencia que se verificará dentro de los tres días siguientes, a fin de que las partes, en vista de los documentos que deberán haberse acompañado, resuelvan de común acuerdo si se autoriza o no el gasto. No lográndose el acuerdo, el juez o jueza dictará la resolución que corresponda.
 
 ###### Artículo 540.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si el secuestro se efectúa en una finca rústica o en una negociación mercantil o industrial, el depositario será mero interventor con cargo a la caja, quien además de vigilar la contabilidad, tendrá las siguientes atribuciones:
 
@@ -4781,25 +3647,17 @@ VII. Tomará provisionalmente las medidas que la prudencia aconseje para evitar 
 
 ###### Artículo 541.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si en el cumplimiento de los deberes que el artículo anterior impone al interventor, encontrare que la administración no se hace convenientemente o puede perjudicar los derechos de la parte que pidió y obtuvo el secuestro, lo pondrá en conocimiento del juzgado para que, oyendo previamente a las partes y al interventor, determine lo conveniente.
 
 ###### Artículo 542.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Los que tengan a su cargo la administración o intervención de los bienes secuestrados presentarán al juzgado cada mes, dentro de los primeros cinco días, una cuenta de los frutos de la finca o negociación, y de los gastos erogados.
 
 ###### Artículo 543.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 El juez o jueza, con audiencia de las partes, aprobará o desaprobará la cuenta mensual, y determinará los fondos que deban quedar para los gastos necesarios, mandando depositar el sobrante líquido. Cualquier cuestión relativa a la cuenta se tramitará en forma incidental.
 
 ###### Artículo 544.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Será removido de plano el depositario en los siguientes casos:
 
@@ -4809,23 +3667,19 @@ II. Cuando no haya manifestado su domicilio o el cambio de este; y,
 
 III. Cuando tratándose de bienes muebles no pusiere en conocimiento del juzgado, dentro de las cuarenta y ocho horas siguientes a la entrega, el lugar en donde quede constituido el depósito.
 
-Si la o el depositario removido fuese la parte deudora, el ejecutante nombrará nuevo (sic) persona depositario. Si lo fuese la parte acreedora o la persona por ella nombrada, la nueva elección se hará por el juzgado.
+Si la o el depositario removido fuese la parte deudora, el ejecutante nombrará nuevo persona depositario. Si lo fuese la parte acreedora o la persona por ella nombrada, la nueva elección se hará por el juzgado.
 
 ###### Artículo 545.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Quien sea depositario y la parte actora, cuando esta lo hubiere nombrado, son responsables solidariamente de los bienes secuestrados, y de los daños y perjuicios que se causaren a la parte deudora por la falta de cumplimiento de las obligaciones que la ley impone al depositario.
 
 ###### Artículo 546.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
+Los depositarios e interventores percibirán los honorarios que con arreglo a la ley les correspondan.
 
-Los depositarios e interventores percibirán los honorarios que con arreglo a la ley les correspondan. Cualquier cuestión que se suscite con relación a los honorarios de la o el depositario o del interventor, o sobre el depósito de los bienes embargados, se tramitará en incidente, salvo los casos en que la ley prevenga expresamente otra cosa.
+Cualquier cuestión que se suscite con relación a los honorarios de la o el depositario o del interventor, o sobre el depósito de los bienes embargados, se tramitará en incidente, salvo los casos en que la ley prevenga expresamente otra cosa.
 
 ###### Artículo 547.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Cuando se procediere contra los bienes de una tercera persona, podrá la parte interesada oponerse a la práctica del secuestro, o reclamarlo después de practicado. En su caso, y sin perjuicio de lo dispuesto en la segunda parte del artículo 67 de la Ley del Registro Público de la Propiedad del Estado de Chihuahua, se observarán las reglas siguientes:
 
@@ -4835,39 +3689,27 @@ II. Si el embargo se llevó a cabo dentro del juicio o en ejecución de sentenci
 
 ###### Artículo 548.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Lo dispuesto en este capítulo es aplicable a todos los casos de secuestro judicial, salvo en aquellos casos en que la ley disponga otra cosa.
 
-#### Capítulo III · REMATES (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO III · REMATES
 
 ###### Artículo 549.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Toda venta de bienes que conforme a la ley deba hacerse en subasta pública se sujetará a las disposiciones contenidas en este capítulo, salvo en aquellos casos en que la ley disponga otra cosa.
 
 ###### Artículo 550.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Todo remate de bienes raíces será público y deberá celebrarse en el juzgado en que actúe el juez o jueza que fuere competente para la ejecución.
 
 ###### Artículo 551.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Cuando los bienes embargados fueren raíces, antes de procederse a su avalúo, se expedirá mandamiento al registrador de la propiedad que corresponda, para que remita un certificado de gravámenes actualizado con referencia a dichos bienes; pero si en autos obrare ya otro certificado, sólo se pedirá al registrador el relativo al período transcurrido desde la fecha de aquél hasta la en que se haga la solicitud a que se refiere este artículo.
 
 ###### Artículo 552.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si del certificado de gravámenes aparecieren otros diversos al que motiva la ejecución, se hará saber a las personas acreedoras respectivas el estado de ejecución, para que intervengan en el avalúo y subasta de los bienes, si les conviniere.
 
 ###### Artículo 553.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Las acreedoras citadas conforme al artículo anterior tendrán derecho:
 
@@ -4879,47 +3721,31 @@ III. Para nombrar a su costa perito que, con los nombrados por la parte ejecutan
 
 ###### Artículo 554.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 El avalúo de los bienes embargados se practicará en todos los casos, salvo los expresamente exceptuados por la ley, con arreglo a las disposiciones establecidas para la prueba pericial, en la inteligencia de que si fueren más de dos los peritos valuadores, no habrá necesidad de nombrar tercero en discordia, pues en este caso se aceptará el avalúo fijado por la mayoría y, en su defecto, lo será el término medio entre los dos avalúos que más se aproximen.
 
 El término de vigencia de los avalúos será de un año.
 
 ###### Artículo 555.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Cuando el monto líquido de la condena fuere superior al valor de los bienes gravados, previamente valuados conforme al artículo anterior, y si en el certificado de gravámenes no aparecieren otras personas acreedoras, la parte ejecutante podrá optar por la adjudicación directa de los bienes en el precio fijado en el avalúo.
 
 ###### Artículo 556.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Hecho el avalúo, si se trata de bienes raíces se anunciará la almoneda por dos veces, de siete en siete días, en un periódico de circulación en el Estado, fijándose además en el tablero del juzgado un tanto más del edicto. A petición de cualquiera de las partes, y a su costa, el juzgado puede usar, además del establecido, otro medio de publicación adecuado para convocar postores.
 
 ###### Artículo 557.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Antes de que se declare fincado el remate, o se decrete la adjudicación a la parte acreedora por falta de postores, podrá la parte deudora liberar sus bienes pagando el adeudo principal y sus accesorios legales. Después de fincado el remate o hecha la adjudicación a la parte acreedora, la venta se considerará definitiva, salvo convenio de las partes.
 
 ###### Artículo 558.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si los bienes raíces estuvieren situados en diversos lugares, sin perjuicio de lo dispuesto en el artículo 556, en todos aquéllos se publicarán los edictos en los tableros de los juzgados respectivos. En el caso a que este artículo se refiere, se ampliará el término para la celebración de la almoneda, concediendo el juez o jueza los que prudentemente sean necesarios atendida la distancia en que se hallen los bienes.
 
-*DEROGADO SEGUNDO PÁRRAFO, P.O. 21 DE OCTUBRE DE 2015*
-
 ###### Artículo 559.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Es postura legal la que cubra las dos terceras partes del avalúo o del precio fijado contractualmente a la finca gravada, si en este último caso el convenio respectivo se celebró dentro del año anterior al remate.
 
 ###### Artículo 560.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Para tomar parte en la almoneda, deberán los licitadores consignar previamente en la Recaudación de Rentas del lugar, una cantidad en efectivo del diez por ciento del valor de los bienes que sirve de base para el remate, sin cuyo requisito no serán admitidos.
 
@@ -4929,97 +3755,67 @@ Los certificados de consignación a que se refiere este artículo deberán emiti
 
 ###### Artículo 561.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 La parte ejecutante podrá tomar parte en la almoneda y mejorar las posturas que se hicieren, sin necesidad de consignar el depósito prevenido en el artículo anterior.
 
 ###### Artículo 562.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 La parte postora no puede rematar para un tercero sino con poder y cláusula especial, quedando prohibido hacer postura reservándose la facultad de declarar después el nombre de la persona por quien se hace.
 
 ###### Artículo 563.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Desde que se anuncie el remate y durante éste, se pondrán de manifiesto los planos que hubiere de los bienes por rematar y los avalúos practicados.
 
 ###### Artículo 564.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 El juzgado que ejecuta decidirá de plano cualquier cuestión que se suscite durante la subasta y sus resoluciones no admitirán ningún recurso.
 
 ###### Artículo 565.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 El día y hora señalados para el remate, el juez o jueza pasará lista de las o los postores presentes, declarará que va a proceder al remate y que no admitirá otros nuevos. Enseguida revisará las propuestas presentadas, desechará las que no cubran la postura legal y las que no estuvieren acompañadas del certificado de depósito.
 
 ###### Artículo 566.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Calificadas de buenas las posturas, el juez o jueza las leerá en voz alta o mandará leerlas por el secretario o secretaria judicial, para que todos los postores presentes puedan mejorarlas. Para este efecto, las posturas deberán hacerse por escrito oportunamente.
 
 ###### Artículo 567.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
-Si hubiere varias posturas legales, el juez o jueza decretará cuál sea (sic) la preferente. Será preferente la mejor en oferta de precio, y en caso de que hubiere dos iguales, la que primero se haya presentado. Para este efecto, el secretario o secretaria judicial hará constar en cada una de ellas la hora en que fue presentada.
+Si hubiere varias posturas legales, el juez o jueza decretará cuál sea la preferente. Será preferente la mejor en oferta de precio, y en caso de que hubiere dos iguales, la que primero se haya presentado. Para este efecto, el secretario o secretaria judicial hará constar en cada una de ellas la hora en que fue presentada.
 
 ###### Artículo 568.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Hecha la declaración de la postura considerada preferente, el juez o jueza preguntará si alguno de los postores la mejora. En caso de que alguno la mejore, dentro de los cinco minutos siguientes interrogará de nuevo si algún postor puja la mejora hecha; y así sucesivamente con respecto a las pujas que se hagan. En cualquier momento en que pasados cinco minutos de formulada la pregunta respectiva no se mejore la última postura o puja, declarará el juez o jueza fincado el remate en favor del postor que hubiere hecho aquélla, aprobándolo en su caso, en el mismo acto.
 
-*DEROGADO SEGUNDO PÁRRAFO, P.O. 21 DE OCTUBRE DE 2015*
+*[Artículo derogado en el párrafo segundo mediante Decreto No. 1018-15 I P.O. publicado en el P.O.E. No. 84 del 21 de octubre de 2015]*
 
 ###### Artículo 569.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Aprobado el remate, el juez o jueza prevendrá a la parte compradora que ante el propio juzgado consigne el precio del remate. Si la compradora, dentro del plazo que al efecto le señale el juez o jueza, no consigna el precio, o por otra causa imputable al propio postor no se lleva a cabo la venta, se procederá a nueva subasta como si no se hubiere celebrado la anterior, perdiendo la o el postor el depósito a que se refiere el artículo 560, el cual se aplicará por vía de indemnización por partes iguales a la parte ejecutante y a la ejecutada.
 
 ###### Artículo 570.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Consignado el precio con arreglo al artículo anterior, el juez o jueza prevendrá a la ejecutada para que dentro de tres días otorgue a favor de la compradora la escritura de venta correspondiente, apercibiéndolo que de no hacerlo, lo hará el juzgado en su rebeldía, haciéndose constar esta circunstancia en el documento respectivo.
 
 ###### Artículo 571.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE OCTUBRE DE 2015*
-
 Otorgada la escritura, se darán a quien haya adquirido los títulos de propiedad, apremiando en su caso a la parte ejecutada para que los entregue, y se pondrán los bienes a disposición de la compradora, dándose para ello las órdenes necesarias, aún las de desocupación de fincas habitadas por la parte ejecutada o por terceros que no tuvieren contrato para acreditar el uso de ellos en los términos que fija el Código Civil. A solicitud de la persona compradora, se le dará a conocer como propietaria de los bienes, a las personas que ella misma designe.
-
-*ADICIONADO, P.O. 21 DE OCTUBRE DE 2015*
 
 El acuerdo que ordena en forma definitiva el otorgamiento de la escritura de la adjudicación y la entrega de los bienes rematados, es apelable en efecto devolutivo de tramitación inmediata.
 
-###### Artículo 572.
+*[Artículo adicionado con un segundo párrafo mediante Decreto No. 1018-15 I P.O. publicado en el P.O.E. No. 84 del 21 de octubre de 2015]*
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
+###### Artículo 572.
 
 Con el precio se pagará a la parte acreedora hasta donde alcance, y si hubiere costas pendientes de liquidar, se mantendrá en depósito la cantidad que se estime bastante para pagarse en caso de que hubiere excedente hecho el pago del crédito principal; pero si la parte ejecutante no formula su liquidación dentro de los ocho días siguientes a la constitución del depósito, perderá el derecho de reclamarlas sobre dicho excedente.
 
 ###### Artículo 573.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 El remanente que resulte líquido del precio del remate, después de pagarse al primer embargante, se entregará a la parte ejecutada, salvo el caso de preferencia de derechos.
 
 ###### Artículo 574.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Quien haya reembargado, luego que obtenga sentencia de remate, y en el caso de que éste aún no haya tenido lugar, será parte en el otro juicio para agitarlo hasta que se verifique la almoneda y se practique la liquidación para los efectos del artículo anterior; y tendrá el derecho que le concede el artículo 577 al primer embargante, si esta no hiciere uso de él. La parte reembargante acreditará su personería con el testimonio de la sentencia de remate firme pronunciada a su favor.
 
 ###### Artículo 575.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si la ejecución se hubiere despachado a instancia de un acreedor hipotecario de ulterior grado, el importe de los créditos hipotecarios preferentes de que responda la finca rematada se consignará ante el juzgado correspondiente, y el resto se entregará sin dilación a la ejecutante si notoriamente fuere inferior a su crédito o lo cubriera.
 
@@ -5027,13 +3823,9 @@ Si excediere, se le entregará capital e intereses y las costas líquidas. El re
 
 ###### Artículo 576.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 En caso de que la parte acreedora se adjudique la finca por falta de postores, reconocerá a las demás acreedoras hipotecarias sus créditos para pagarlos al vencimiento de sus respectivas escrituras si no estuvieren ya vencidas, y entregará a la parte deudora, al contado, lo que resulte libre del precio después de hecho el pago.
 
 ###### Artículo 577.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 No habiendo postor, quedará al arbitrio de la parte ejecutante pedir en el momento de la diligencia que se le adjudiquen los bienes por las dos terceras partes del precio que sirvió de base para el remate, o que se saquen de nuevo a subasta pública con una rebaja del veinte por ciento de la tasación.
 
@@ -5041,25 +3833,17 @@ Esta segunda almoneda se anunciará y celebrará en igual forma que la anterior.
 
 ###### Artículo 578.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Si en la segunda almoneda tampoco hubiere licitadores, la parte actora podrá pedir o la adjudicación por las dos terceras partes del precio que haya servido de base para la segunda almoneda, o que se le entreguen en administración los bienes para aplicar sus productos al pago de intereses y extinción del capital y costas.
 
 ###### Artículo 579.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 No conviniendo a la parte ejecutante ninguno de los dos medios expresados en el artículo que precede, podrá pedir que se celebre una tercera y última almoneda, tomando como base y postura legal las fijadas en la segunda almoneda.
 
 ###### Artículo 580.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
-Si en la tercera subasta se hiciere postura admisible en cuanto a precio, pero ofreciendo pagar a plazos o proponiendo alguna otra alternativa, se hará saber a la parte la (sic) acreedora la proposición hecha, quien podrá pedir en los nueve días siguientes la adjudicación de los bienes en las dos terceras partes del precio de la segunda subasta; y si no hiciere uso de este derecho se aprobará el remate en los términos ofrecidos por el postor.
+Si en la tercera subasta se hiciere postura admisible en cuanto a precio, pero ofreciendo pagar a plazos o proponiendo alguna otra alternativa, se hará saber a la parte la acreedora la proposición hecha, quien podrá pedir en los nueve días siguientes la adjudicación de los bienes en las dos terceras partes del precio de la segunda subasta; y si no hiciere uso de este derecho se aprobará el remate en los términos ofrecidos por el postor.
 
 ###### Artículo 581.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si en el contrato se fijó el precio en que una finca hipotecada haya de ser adjudicada a la parte acreedora pero sin haberse renunciado a la subasta pública, el remate se llevará a efecto teniéndose como postura legal la que exceda del precio señalado para la adjudicación y cubra con lo aportado de contado, lo que importe la deuda principal y las costas. Si no comparece postor que ofrezca la postura legal, se llevará a cabo desde luego la adjudicación. Regirá en el caso previsto en este artículo lo dispuesto en los artículos 560, 569, 570 y demás relativos de este capítulo.
 
@@ -5067,13 +3851,9 @@ Si en el contrato se ha fijado precio a la finca hipotecada sin haber convenio e
 
 ###### Artículo 582.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Cuando los bienes cuyo remate se haya decretado fueren muebles, presentados los avalúos, se anunciará su venta por tres veces dentro de tres días en el tablero de avisos del juzgado, rematándose en seguida en pública almoneda y al mejor postor, siendo aplicables en lo no previsto en este artículo, los preceptos que regulan la subasta pública de inmuebles.
 
 ###### Artículo 583.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Cuando conforme a lo prevenido en el artículo 578 la parte acreedora hubiere optado por la administración de los bienes embargados, se observarán las siguientes reglas:
 
@@ -5087,43 +3867,33 @@ IV. La rendición de cuentas y las diferencias que de ellas surgieren se substan
 
 V. La parte acreedora podrá separarse de la administración de los bienes cuando lo crea conveniente y pedir se saquen de nuevo a subasta pública por el precio que sirvió de base a la segunda almoneda y, si no hubiere postor, podrá pedir que se le adjudiquen por las dos terceras partes de ese valor, en cuanto sea necesario para completar el pago, deducido lo que hubiere percibido a cuenta.
 
-#### Capítulo IV · EJECUCIÓN DE SENTENCIAS Y DEMÁS RESOLUCIONES DICTADAS POR LOS TRIBUNALES DEL DISTRITO FEDERAL, LOS ESTADOS Y TRIBUNALES EXTRANJEROS
+#### CAPÍTULO IV · EJECUCIÓN DE SENTENCIAS Y DEMÁS RESOLUCIONES DICTADAS POR LOS TRIBUNALES
+
+DEL DISTRITO FEDERAL, LOS ESTADOS Y TRIBUNALES EXTRANJEROS
 
 ###### Artículo 584.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 El juzgado requerido, que reciba exhorto con las inserciones necesarias conforme a derecho para la ejecución de una sentencia u otra resolución judicial, cumplirá con lo que disponga el juzgado requirente, siempre que lo que haya de ejecutarse no fuere contrario a las leyes del Estado.
 
 ###### Artículo 585.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Ni el juzgado requerido, ni en su caso el Tribunal Superior de Justicia, podrán juzgar el sentido del fallo o de la resolución pronunciada por el tribunal requirente ni de los fundamentos de hecho o de derecho en que se apoyen, sino que se limitarán a examinar su autenticidad y a estimar si conforme a las leyes del Estado debe o no ejecutarse.
 
 ###### Artículo 586.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Las o los jueces ejecutores no podrán oír ni conocer de excepciones que fueren opuestas ante ellos por alguna de las partes que litigan ante el juzgado requirente, y tomará simplemente razón de sus promociones en el expediente, antes de devolverlo.
 
 ###### Artículo 587.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Las sentencias a que se refiere este capítulo no se ejecutarán, sin perjuicio de lo dispuesto en el artículo 584, sino cuando versen sobre cantidad líquida o cosa determinada individualmente.
 
 ###### Artículo 588.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Las sentencias y demás resoluciones judiciales dictadas en otros países tendrán en el Estado la fuerza que establezcan los respectivos tratados internacionales, observándose para su ejecución las reglas dispuestas por el Código Federal de Procedimientos Civiles.
 
-### Título DÉCIMO · ACUMULACIÓN DE AUTOS (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+### TÍTULO DÉCIMO · ACUMULACIÓN DE AUTOS
 
 ###### Artículo 589.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 La acumulación de autos sólo podrá decretarse a instancia de parte legítima, salvo los casos en que conforme a la ley, deba procederse de oficio.
 
@@ -5132,8 +3902,6 @@ El efecto de la acumulación es el que los autos acumulados se sigan sujetando a
 Esta regla no es aplicable a las acumulaciones que se hagan a los juicios atractivos, a cuya tramitación se acomodarán desde luego los que se acumulen a ellos.
 
 ###### Artículo 590.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 La acumulación procede:
 
@@ -5149,8 +3917,6 @@ V. En los casos determinados expresamente por la ley.
 
 ###### Artículo 591.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 No procede la acumulación:
 
 I. Cuando los juicios estén en diversas instancias;
@@ -5160,8 +3926,6 @@ II. Tratándose de procesos interdictales y de jactancia; y
 III. En los juicios que tengan por objeto el pago o aseguramiento de alimentos, y con relación a los hereditarios los que versen sobre pago de deudas mortuorias;
 
 ###### Artículo 592.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 La acumulación puede pedirse en cualquier estado del juicio hasta antes de pronunciarse sentencia en la instancia en que se promueva; y deberá intentarse especificando:
 
@@ -5177,81 +3941,55 @@ V. Los fundamentos legales en que se apoye la acumulación.
 
 ###### Artículo 593.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
-Si un mismo juzgado conoce de los autos cuya acumulación se pide, se citará a las partes a una audiencia que se verificará dentro de tres días, y en ella se dará lectura a las actuaciones que señalen las partes interesadas, y oídos (sic) éstas en defensa de sus derechos si hubieren concurrido a la audiencia, el juez o jueza resolverá dentro de los tres días siguientes.
+Si un mismo juzgado conoce de los autos cuya acumulación se pide, se citará a las partes a una audiencia que se verificará dentro de tres días, y en ella se dará lectura a las actuaciones que señalen las partes interesadas, y oídos éstas en defensa de sus derechos si hubieren concurrido a la audiencia, el juez o jueza resolverá dentro de los tres días siguientes.
 
 ###### Artículo 594.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Si los juicios se siguieren ante jueces diferentes, se promoverá la acumulación ante aquél que conozca del litigio al que los otros deban acumularse. Se entenderá que el litigio más reciente será el que debe acumularse al más antiguo, salvo los casos de juicio atractivo.
 
 ###### Artículo 595.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 El juzgado a quien se pidiere la acumulación en el caso del artículo anterior resolverá en el término de tres días si procede o no aquélla. De considerarla procedente librará oficio dentro de tres días al juzgado que conozca del otro juicio, para que le remita los autos. En el oficio se insertarán las constancias conducentes para dar a conocer la causa por la que se pretende la acumulación.
 
 ###### Artículo 596.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 El juzgado requerido, luego que reciba el oficio a que se refiere el artículo anterior, lo pondrá a la vista de las partes que ante él litigan por el término de tres días, para que dentro de este plazo expongan lo que a su derecho convenga. Pasado dicho término, el juzgado, dentro de los tres días siguientes, dictará su resolución otorgando o negando la acumulación. Otorgada la acumulación y consentida o firme la resolución respectiva, se remitirán los autos al juzgado que los haya pedido.
 
 ###### Artículo 597.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Cuando se negare la acumulación, el juzgado requerido librará dentro de tres días oficio al que la haya ordenado, en el cual insertará las razones en que funde su negativa. Si el juzgado que pidió la acumulación no creyere bastantes los fundamentos de la negativa, remitirá dentro de veinticuatro horas los autos al Tribunal superior de Justicia, con el informe correspondiente, notificando al otro juzgado para que remita los suyos dentro de igual término.
 
 ###### Artículo 598.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si el juzgado que requirió la acumulación encontrare fundados los motivos por los que el juzgado requerido haya negado la acumulación, dentro de los tres días siguientes al en que haya recibido el oficio a que se refiere la primera parte del artículo anterior, deberá desistirse de su pretensión, notificando al otro juzgado para que pueda continuar el trámite del juicio.
 
 ###### Artículo 599.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 El auto de desistimiento a que se refiere el artículo anterior, es apelable en el efecto devolutivo de tramitación inmediata. Los autos en que se conceda la acumulación en los casos a que se refieren los artículos 593 y 596, son apelables en efecto suspensivo.
 
 ###### Artículo 600.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Desde que se pida la acumulación, quedará en suspenso la substanciación de los autos a que aquélla se refiera, hasta que se decida el incidente, sin perjuicio de que se practiquen las diligencias precautorias o urgentes.
 
 ###### Artículo 601.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Es válido todo lo practicado por las o los jueces competentes antes de la acumulación; y lo que practiquen después de pedida ésta será nulo, salvo las diligencias exceptuadas en el artículo anterior.
 
-### Título DÉCIMO PRIMERO · TERCERÍAS (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+### TÍTULO DÉCIMO PRIMERO · TERCERÍAS
 
 ###### Artículo 602.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 A un juicio seguido ante tribunales, pueden venir uno o más terceros, siempre que tengan interés propio y distinto de la parte actora o de la demandada, en la materia del juicio.
 
 ###### Artículo 603.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Las tercerías son coadyuvantes o excluyentes. Es coadyuvante la que auxilia la pretensión de la parte demandante o de la demandada. Las excluyentes se oponen a esa pretensión, y pueden ser de dominio o de preferencia; es de dominio la que se funda en la propiedad que, sobre los bienes en cuestión o sobre la acción ejercitada, alega tener el tercero; es de preferencia la que se funda en el mejor derecho que el tercero deduce para ser pagado.
 
 ###### Artículo 604.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Toda tercería deberá oponerse ante el mismo tribunal que conoce del juicio principal y se tramitará en juicio ordinario.
 
 ###### Artículo 605.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Las tercerías coadyuvantes pueden oponerse sea cual fuere la acción que se ejercite y cualquiera que sea el estado en que el juicio se encuentre, con tal de que no se haya pronunciado sentencia.
 
@@ -5261,25 +3999,17 @@ No podrá interponer tercería excluyente de dominio aquella persona que consint
 
 ###### Artículo 606.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Las o los terceros coadyuvantes se considerarán asociados con la parte cuyo derecho coadyuvan.
 
 ###### Artículo 607.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 La parte demandada debe denunciar el pleito a la obligada a prestar la evicción, antes de la contestación de la demanda, solicitándolo del juzgado, quien, según las circunstancias, ampliará el término del emplazamiento para que el tercero pueda contar con el plazo completo del traslado. El tercero obligado a la evicción, una vez que comparece al juicio, se convierte en el principal.
 
 ###### Artículo 608.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 De la primera petición que haga el tercer coadyuvante, cuando comparezca al juicio, se correrá traslado a las partes litigantes, con excepción del caso previsto en el artículo anterior. La acción que el tercero coadyuvante deduzca deberá juzgarse con la principal en una misma sentencia, entendiéndose lo mismo por lo que respecta a la excepción que, en su caso, hubiere opuesto.
 
 ###### Artículo 609.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 No podrán ocurrir en tercería de preferencia:
 
@@ -5293,13 +4023,9 @@ IV. La parte acreedora a quien la ley lo prohíba en otros casos.
 
 ###### Artículo 610.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 El tercero excluyente de crédito hipotecario tiene derecho de pedir que se registre la demanda y el auto de radicación.
 
 ###### Artículo 611.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Cuando la parte ejecutada esté conforme con la reclamación del tercer opositor, sólo se seguirá el juicio de tercería entre esta y la parte ejecutante.
 
@@ -5307,35 +4033,27 @@ Si las partes actora y demandada se allanaren a la demanda de tercería, el juzg
 
 ###### Artículo 612.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Cuando se presenten varios opositores, si estuvieren conformes en que se siga un solo juicio de tercería, así se procederá, graduándose en una sola sentencia sus créditos.
 
 ###### Artículo 613.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si la tercería fuere sobre bienes muebles, el juicio principal en que se interponga seguirá su trámite y el remate únicamente podrá ser suspendido cuando quien se oponga exhiba titulo suficiente, a juicio del juez o jueza, que acredite su dominio sobre el bien en cuestión, o su derecho respecto de la acción que se ejercita.
 
 Tratándose de inmuebles, el remate sólo se suspenderá si el tercero exhibe escritura pública o instrumento equivalente, inscritos en el Registro Público correspondiente.
 
-Si la tercería fuere de preferencia, se seguirán los procedimientos del juicio principal en que se interponga, hasta la realización de los bienes embargados, suspendiéndose el pago, que se (sic) hará la acreedora que tenga mejor derecho, definida que quede la tercería. Entre tanto se decide ésta, se depositará el precio de los bienes rematados a disposición del juzgado que conoce del negocio.
+Si la tercería fuere de preferencia, se seguirán los procedimientos del juicio principal en que se interponga, hasta la realización de los bienes embargados, suspendiéndose el pago, que se hará la acreedora que tenga mejor derecho, definida que quede la tercería. Entre tanto se decide ésta, se depositará el precio de los bienes rematados a disposición del juzgado que conoce del negocio.
 
 ###### Artículo 614.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 La interposición de una tercería excluyente autoriza a la parte actora o ejecutante a pedir que se mejore la ejecución en otros bienes de la parte deudora.
 
 Si sólo alguno de los bienes secuestrados fuere objeto de la tercería, el procedimiento principal continuará hasta vender y hacer pago a la acreedora con los bienes no comprendidos en la misma tercería.
 
-### Título DÉCIMO SEGUNDO · RECURSOS (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+### TÍTULO DÉCIMO SEGUNDO · RECURSOS
 
-#### Capítulo I · REGLAS GENERALES (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO I · REGLAS GENERALES
 
 ###### Artículo 615.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Procederán los recursos de revocación, apelación y denegada apelación que se interpongan en la forma y términos que establece este Código.
 
@@ -5349,25 +4067,17 @@ III. Los demás a quienes perjudique la resolución, aún cuando no hayan interv
 
 ###### Artículo 616.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Los tribunales no admitirán recursos notoriamente improcedentes; los desecharán de plano, asentando los fundamentos de su resolución. Se exceptúa el caso de denegada apelación, que será calificado por el superior respectivo.
 
 ###### Artículo 617.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 La parte que obtuvo todo lo que pidió no podrá interponer ningún recurso; pero la que sólo haya obtenido en parte, puede intentar el recurso respectivo por aquello que dejó de concedérsele. En este caso, la segunda instancia versará solamente sobre los puntos apelados.
 
 ###### Artículo 618.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Contra las resoluciones dictadas para la ejecución de una sentencia no cabrá recurso alguno, salvo los casos en que la ley expresamente disponga otra cosa; pero aquellas otras resoluciones que, aunque dictadas en dicho procedimiento de ejecución, resuelvan puntos o cuestiones que no afectan directa e inmediatamente a la ejecución misma de la sentencia, admitirán los recursos que con arreglo a los capítulos siguientes de este título, convengan a su naturaleza.
 
 ###### Artículo 619.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 La segunda instancia no puede abrirse sin que se interponga el recurso de apelación. Sin embargo, en las resoluciones que pongan fin al procedimiento a que aluden los artículos 2914, 2915 y 2916 del Código Civil, por las cuales el juez o jueza declare que quien posea se ha convertido en propietario en virtud de la prescripción y ordene que se inscriba en el Registro Público la posesión que se considere apta para prescribir, la revisión de dichas resoluciones se hará de oficio por el tribunal de apelación para resolver sobre la legalidad de las mismas, sin más trámite que la radicación del asunto y citación para sentencia, con intervención del Ministerio Público.
 
@@ -5375,77 +4085,55 @@ En el caso de que se haya interpuesto apelación por alguna de las partes intere
 
 El tribunal está facultado para allegarse los medios de prueba que estime necesarios para la resolución del asunto. Para lo cual, los servidores públicos a quienes se les hubieren solicitado tienen la obligación de expedirlos de inmediato.
 
-#### Capítulo II · RECURSO DE REVOCACIÓN (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO II · RECURSO DE REVOCACIÓN
 
 ###### Artículo 620.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 El recurso de revocación a que hace referencia el artículo 115 de éste código, deberá interponerse por escrito a más tardar dentro del siguiente día en que se hizo la notificación del auto que se va a recurrir, o surtió sus efectos la hecha por medio de lista.
 
 ###### Artículo 621.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Interpuesto en tiempo el recurso, con excepción de los casos a que se refiere el artículo siguiente, el tribunal, de considerarlo necesario, correrá traslado del escrito a la parte contraria por el término de tres días y, evacuado que sea o una vez concluido dicho plazo para hacerlo, sin más trámite dictará resolución.
 
 ###### Artículo 622.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Cuando en una audiencia el tribunal dictare alguna resolución que fuere recurrible por revocación, se interpondrá el recurso verbalmente con vista a la contraria, y el juzgado o sala resolverá inmediatamente.
 
 ###### Artículo 623.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Contra la resolución que conceda o niegue la revocación no cabrá recurso alguno.
 
-#### Capítulo III · RECURSO DE APELACIÓN (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO III · RECURSO DE APELACIÓN
 
-##### Sección PRIMERA · REGLAS GENERALES (REPUBLICADA, P.O. 21 DE OCTUBRE DE 2015)
+##### SECCIÓN PRIMERA · REGLAS GENERALES
 
 ###### Artículo 624.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 El recurso de apelación tiene por objeto que el tribunal de segunda instancia examine si en la resolución apelada se aplicó inexactamente la ley, si se violaron los principios reguladores de la prueba, o si se alteraron los hechos; y en vista de ello, confirme, revoque o modifique la resolución apelada.
 
 ###### Artículo 625.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 La apelación puede admitirse en el efecto devolutivo o en el suspensivo, pudiendo ser el primero de tramitación inmediata o conjunta con la sentencia, según sea el caso.
 
 ###### Artículo 626.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE FEBRERO DE 2017*
-
 Cuando el negocio sea estimable pecuniariamente, las resoluciones judiciales solo serán apelables si el importe de aquel excede de 500 Unidades de Medida y Actualización. Para los efectos de este artículo el importe del negocio se establecerá de acuerdo con lo dispuesto en el artículo 168 de este código.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Las sentencias que fueren recurribles conforme al primer párrafo de este artículo, serán apelables en efecto suspensivo.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Sólo serán apelables los autos e interlocutorias si la sentencia fuere susceptible de apelación o lo disponga la ley.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Los asuntos de cuantía indeterminada siempre serán apelables.
 
-###### Artículo 627.
+*[Artículo reformado en el primer párrafo mediante Decreto No. LXV/RFCLC/0266/2017 I P.E. publicado en el P.O.E. No. 15 del 22 de febrero de 2017]*
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+###### Artículo 627.
 
 El recurso de apelación contra autos se admitirá en el efecto devolutivo de tramitación conjunta con la apelación de la sentencia, sin que sea necesario en tal escrito la expresión de agravios, reservándose su trámite para que se realice en su caso conjuntamente con la tramitación de la apelación que se formule contra la sentencia por la misma parte apelante.
 
 Para que proceda la apelación contra autos o interlocutorias en efecto devolutivo o en el suspensivo, se requiere disposición especial de la ley.
 
 ###### Artículo 628.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 La apelación debe interponerse por escrito ante el tribunal que haya pronunciado el auto, interlocutoria o sentencia, en los siguientes términos:
 
@@ -5459,33 +4147,25 @@ Los acuerdos dictados durante el desarrollo de las audiencias, sólo serán apel
 
 ###### Artículo 629.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Los agravios que hayan de expresarse contra el auto o interlocutoria, cuando se trate de apelaciones de tramitación inmediata o en efecto suspensivo, se expresarán al interponerse el recurso de apelación. Los agravios que en su caso se deban expresar contra resoluciones cuya apelación sea de tramitación conjunta con la sentencia, se expresarán en la forma y términos previstos en el artículo 632 y 633 de este código.
 
-###### Artículo 630.
+*[Artículo reformado mediante Decreto No. 1018-15 I P.O. publicado en el P.O.E. No. 84 del 21 de octubre de 2015]*
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+###### Artículo 630.
 
 Las interlocutorias son apelables, si lo fuere la sentencia. Con la misma condición, son apelables los autos si causan un gravamen que no pueda repararse en la sentencia, o si la ley expresamente lo dispone.
 
 ###### Artículo 631.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Las apelaciones se admitirán o denegarán de plano, y se sustanciarán con un solo escrito de cada parte, de acuerdo a lo dispuesto en el artículo 632 de este Código.
 
-##### Sección SEGUNDA · TRÁMITE DE LA APELACIÓN (REPUBLICADA, P.O. 21 DE OCTUBRE DE 2015)
+##### SECCIÓN SEGUNDA · TRÁMITE DE LA APELACIÓN
 
 ###### Artículo 632.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 En los casos no previstos en el artículo 635, la parte que se sienta agraviada por una resolución judicial que sea apelable en el efecto devolutivo de tramitación conjunta con la sentencia, dentro del tercer día siguiente de aquél en que surta efectos su notificación deberá hacer saber por escrito su inconformidad, apelando preventivamente ésta sin expresar agravios; de no presentarse el escrito, no podrá hacerse valer como violación en la apelación que se interponga contra la sentencia.
 
 ###### Artículo 633.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Tratándose de sentencia, el apelante deberá hacer valer en escrito por separado, los agravios que considere le causaron las determinaciones que combatió en las apelaciones admitidas en efecto devolutivo de tramitación conjunta.
 
@@ -5495,15 +4175,11 @@ En dichos supuestos se dará vista a la contraria para que en el término de sei
 
 ###### Artículo 634.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 El tribunal de alzada estudiará en primer término las violaciones procesales que se hubiesen hecho valer en los recursos de apelación de tramitación conjunta y, de encontrarlas trascendentes, dejará insubsistente la sentencia, regresando los autos originales al juzgado para que éste proceda a reponer el procedimiento.
 
 De no ser procedentes los agravios de las apelaciones de tramitación conjunta con la sentencia, si no se hubieren expresado, o aunque sean fundados no sea necesario que la violación procesal sea reparada por el juzgado de origen, el tribunal estudiará y resolverá la procedencia o no, de los agravios expresados en contra de la sentencia.
 
 ###### Artículo 635.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Además de los casos determinados expresamente en la ley, en la forma y términos que se establecen en este capítulo, se tramitarán de inmediato las apelaciones que se interpongan contra:
 
@@ -5529,19 +4205,13 @@ X. Las resoluciones que siendo apelables se pronuncien en ejecución de sentenci
 
 ###### Artículo 636.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Interpuesta una apelación, si fuera procedente, el juzgado proveerá sobre el efecto en que la admita y dará vista a la parte apelada, para que en el término de tres días si se trata de auto o interlocutoria, o de seis días si se tratare de sentencia, conteste los agravios. El juzgado, tratándose de apelación de tramitación inmediata, ordenará se forme testimonio de apelación con las constancias que considere necesarias.
 
 ###### Artículo 637.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Transcurridos los plazos señalados en el artículo anterior, se remitirá el testimonio o los autos originales cuando se trate de apelación contra sentencia o que deba admitirse en efecto suspensivo. El testimonio de apelación que se forme por el juzgado, se remitirá al tribunal superior, dentro del término de ocho días, contados a partir de la fecha en que precluyó el término de la parte apelada para contestar agravios o, en su caso, del auto en que se tuvieron por contestados.
 
 ###### Artículo 638.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 El tribunal de alzada, al recibir las constancias que remita el juzgado, revisará si la apelación es admisible y calificará si se confirma o no el grado. De encontrarla ajustada a derecho citará a las partes para oír sentencia.
 
@@ -5551,33 +4221,23 @@ Cuando se interponga contra auto o interlocutoria y la apelación se admita en e
 
 ###### Artículo 639.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Tratándose de apelaciones que no se tengan que resolver junto con las apelaciones intermedias que deban tramitarse y resolverse junto con ésta, o bien tratándose de apelaciones intermedias y de sentencia que se tramiten y resuelvan de manera conjunta, y no excedan en número de seis, el tribunal contará con un máximo de veinte días para dictar la sentencia. Si el número de apelaciones que se tengan que resolver de manera conjunta exceden de seis, el plazo se ampliará por diez días más, así como en el caso que tengan que examinarse expedientes complejos o voluminosos.
 
 ###### Artículo 640.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Si no se interpusiera apelación contra la sentencia, se entenderán consentidas las resoluciones y autos que hubieran sido apelados durante el procedimiento y que sean de tramitación conjunta con la sentencia, a excepción de lo previsto en el párrafo segundo del artículo 633 de este código.
 
-#### Capítulo IV · RECURSO DE DENEGADA APELACIÓN (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO IV · RECURSO DE DENEGADA APELACIÓN
 
 ###### Artículo 641.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Contra resoluciones que declaren inadmisible la apelación, procede el recurso de denegada apelación, que en todo caso el juzgado la admitirá.
 
 ###### Artículo 642.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 El recurso se interpondrá por escrito, dentro de tres días desde la fecha en que surtió efectos la notificación del auto que negó la admisión de la apelación.
 
 ###### Artículo 643.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 El juzgado, sin substanciación alguna y sin suspender el procedimiento, enviará al tribunal de alzada testimonio de denegada apelación que deberá contener copia certificada de la resolución apelada, la que la haya declarado inapelable, el escrito en que se interpuso la denegada apelación y en el que se interpuso la apelación desechada, así como las constancias conducentes que el juez o jueza estime necesarias para justificar su determinación.
 
@@ -5585,37 +4245,27 @@ Si el juzgado y el tribunal de apelación se ubican en el mismo lugar, el testim
 
 ###### Artículo 644.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 El tribunal superior, dentro de las veinticuatro horas siguientes a la llegada del testimonio, sin otro trámite mandará traerlo a la vista; y dentro de los tres días siguientes, con las constancias insertas en aquél y de las demás que crea indispensables, que podrá pedir para mejor proveer, revisará si la denegada apelación se interpuso de conformidad con este código, y en caso de que no lo hubiere sido, declarará improcedente el recurso.
 
 Si la denegada apelación se interpuso con arreglo a la ley, entrará el tribunal a decidir sobre la admisión del recurso y calificación del grado.
 
 ###### Artículo 645.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Admitida la apelación en efecto suspensivo, se expedirá copia certificada del auto al juzgado, pidiéndole la remisión del expediente. Si la apelación se admite en el efecto devolutivo de tramitación inmediata, se ordenará al juez o jueza complete el trámite señalado en el artículo 636 de este código, además de emplazar a las partes para que ocurran ante el tribunal de apelación.
 
 ###### Artículo 646.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 El tribunal de segunda instancia mandará substanciar la apelación en el mismo expediente en que se tramitó la denegada.
 
-### Título DÉCIMO TERCERO · JURISDICCIÓN VOLUNTARIA (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+### TÍTULO DÉCIMO TERCERO · JURISDICCIÓN VOLUNTARIA
 
-#### Capítulo I · DISPOSICIONES GENERALES (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 647.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 La jurisdicción voluntaria comprende todos los actos que por disposición de la ley o por solicitud de las personas interesadas se requiere la intervención de la autoridad judicial o, en su caso, de notaría pública, sin que esté promovida, ni se promueva cuestión litigiosa alguna entre partes determinadas.
 
 ###### Artículo 648.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Las notarías públicas podrán conocer de los asuntos de jurisdicción voluntaria, sujetando su actuación a lo previsto por este código y a la Ley del Notariado, cuando se trate de los siguientes:
 
@@ -5627,19 +4277,13 @@ Si del ejercicio de esta facultad, las notarías públicas llegaren a apreciar l
 
 ###### Artículo 649.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Las solicitudes relativas a diligencias de jurisdicción voluntaria se promoverán ante los juzgados, determinándose la competencia conforme a las reglas establecidas para la jurisdicción contenciosa. De los negocios que no puedan ser estimables pecuniariamente conocerán juzgados de primera instancia, salvo lo prescrito en casos especiales.
 
 ###### Artículo 650.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 En el escrito inicial, quien promueva deberá ofrecer todos los elementos de prueba en que funde su petición.
 
 ###### Artículo 651.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 El juzgado, radicada la solicitud, admitirá las pruebas y, de ser necesario, señalará fecha para su desahogo.
 
@@ -5647,25 +4291,19 @@ Desahogadas las pruebas a que se refiere este artículo, sin más trámite se de
 
 ###### Artículo 652.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Se oirá al Ministerio Público cuando así lo disponga la ley o:
 
 I. Cuando la solicitud promovida afecte al interés público;
 
-II. Cuando se refiera a la persona o bienes de niños, niñas o adolecentes (sic); personas con discapacidad mental o intelectiva, o personas declaradas por la autoridad judicial en estado de interdicción; y
+II. Cuando se refiera a la persona o bienes de niños, niñas o adolecentes; personas con discapacidad mental o intelectiva, o personas declaradas por la autoridad judicial en estado de interdicción; y
 
 III. Cuando tenga relación con los derechos o bienes de una persona ausente.
 
 ###### Artículo 653.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Cuando fuere necesaria la audiencia de alguna persona, se le citará conforme a derecho, advirtiéndole en la citación que quedan por tres días a su disposición las actuaciones para que se imponga de éstas. No será obstáculo para la celebración de la audiencia si quien promueve no asiste.
 
 ###### Artículo 654.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si a la solicitud promovida se opusiere parte legítima, se substanciará la oposición en forma incidental, siempre que no se funde en la negativa del derecho del que promueve, pues en este último caso, la controversia se substanciará en los términos establecidos para el juicio oral ordinario.
 
@@ -5673,27 +4311,19 @@ Si la oposición se hiciere por quien no tenga personalidad ni interés en ello,
 
 ###### Artículo 655.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 El juez o jueza podrá variar o modificar las providencias que dictare sin sujeción estricta a los términos y formas establecidos para la jurisdicción contenciosa.
 
 ###### Artículo 656.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 Las resoluciones que decidan las diligencias de jurisdicción voluntaria serán apelables en efecto suspensivo.
 
 ###### Artículo 657.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 Todo conflicto que surja en los negocios a que se refieren los capítulos siguientes y haya de resolverse en juicio contradictorio, se sustanciará en juicio oral ordinario.
 
-#### Capítulo II · INFORMACIONES AD PERPÉTUAM (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO II · INFORMACIONES AD PERPÉTUAM
 
 ###### Artículo 658.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 La información ad perpétuam podrá decretarse cuando no tenga interés más que la parte promovente, y se trate:
 
@@ -5708,8 +4338,6 @@ IV. De comprobar la posesión de un derecho real.
 En los casos de las dos primeras fracciones, la información se recibirá con citación del Ministerio Público; y en el previsto en la fracción IV, con citación de la persona propietaria de la cosa que reporte el gravamen y, en su caso, con la de los demás partícipes del derecho real.
 
 ###### Artículo 659.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 En las informaciones a que se refiere la fracción III del artículo anterior se cumplirán las formalidades señaladas en el Código Civil, así como las siguientes:
 
@@ -5729,21 +4357,15 @@ Se entiende por testigos de arraigo a aquellas personas que tienen bienes inmueb
 
 ###### Artículo 660.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Una vez dictada la resolución respectiva, se entregarán copias certificadas a la interesada, para su inscripción en el Registro Público de la Propiedad.
 
-#### Capítulo III · APEO O DESLINDE (REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
+#### CAPÍTULO III · APEO O DESLINDE
 
 ###### Artículo 661.
-
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
 
 El apeo o deslinde tendrá lugar siempre que no se hayan fijado los límites que separen un predio de otro u otros, o cuando habiéndose fijado existe motivo fundado para creer que no son exactos, ya porque naturalmente se hayan confundido, ya porque se hubieren destruido las señales que los marcaban, o bien porque éstas se hubieren colocado en lugar distinto del primitivo. También tendrá lugar cuando las medidas lineales no se hayan determinado correctamente.
 
 ###### Artículo 662.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Tienen derecho para promover el apeo:
 
@@ -5754,8 +4376,6 @@ II. La poseedora con título bastante para transferir el dominio; y,
 III. La o el usufructuario.
 
 ###### Artículo 663.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 La petición deberá hacerse por escrito ante el tribunal o notaría pública, según proceda, y en ella se expresarán los datos que a continuación se indican, acompañándose a la misma los documentos que en seguida se señalan:
 
@@ -5771,13 +4391,9 @@ V. Los planos y demás documentos que vengan a servir de base para la diligencia
 
 ###### Artículo 664.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Hecha la petición de apeo, el juzgado o notaría pública la notificará a los colindantes para que dentro de tres días presenten títulos o documentos de su posesión, u ofrezcan la información correspondiente en defecto de aquellos. Las informaciones se recibirán con citación de las interesadas, dentro de un término común que no excederá de diez días; en ellas no se admitirán más de tres testigos por cada persona interesada.
 
 ###### Artículo 665.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 La práctica del apeo se llevará a cabo con arreglo a las siguientes disposiciones:
 
@@ -5809,104 +4425,226 @@ VIII. Si fuere necesario identificar alguno o algunos de los puntos deslindados,
 
 ###### Artículo 666.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Terminados los trabajos de campo, el perito deberá presentar al juzgado o notaría pública, dentro del plazo que se le hubiere fijado, el plano del inmueble y un informe en que ha de constar una relación detallada de las operaciones que se ejecutaron para obtener la posición de todos los puntos del perímetro y la superficie del predio, consignándose al efecto todos los datos de campo y los resultados de los cálculos que se hicieron, expresándolos de manera tal que sea posible verificar cualquiera de ellos sin necesidad de recurrir al mismo perito.
 
 La o el perito ha de acompañar a su informe los escritos o manifestaciones originales que le hayan sido entregados con arreglo a lo dispuesto en la fracción V del artículo anterior; y en caso de que alguno o algunos de los colindantes no le hayan presentado manifestación, así lo hará constar en el informe.
 
 ###### Artículo 667.
 
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
-
 Recibido por el juzgado o notaría pública, el expediente formado por el perito, hará comparecer a los dueños de los inmuebles colindantes a una audiencia que se celebrará dentro de los diez días siguientes, a fin de que ratifiquen su conformidad u oposición, con el apercibimiento de que en caso de no comparecer, sin causa justificada, se les tendrá por conformes con el plano e informe del perito. En caso de que durante la audiencia exista oposición por parte de alguno de los colindantes, ésta se tramitará vía incidental, siempre que no se funde en la negativa del derecho del que promueve el negocio, pues en este último caso, la controversia se substanciará en los términos establecidos para el juicio contencioso ante el mismo juzgado que conoció del apeo, o bien, habiéndose tramitado éste en notaría, ante el juzgado que corresponda por razón de turno, en el supuesto de que si no presentaren su demanda dentro de quince días siguientes se les tendrá por desistidos y se aprobará el apeo.
 
 ###### Artículo 668.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Si todas las partes interesadas están conformes, se aprobará en la misma audiencia el apeo, teniéndose las líneas como límites legales del inmueble; si sólo algunos lo estuvieren, respecto de ellos quedará aprobado, mandándose en ambos casos fijar las mojoneras en los puntos no objetados; y con los que se opusieren, se procederá como lo dispone la segunda parte del artículo anterior. En este último caso, si las diligencias se tramitaron ante notaría pública, el juzgado que conozca de la oposición le solicitará la remisión del expediente, el cual deberá contener la constancia de notificación del traslado por quince días a los colindantes para formular su oposición, debiendo el notario enviar todas sus actuaciones al tribunal. Estas resoluciones serán apelables en efecto suspensivo.
 
 ###### Artículo 669.
 
-(REPUBLICADO, P.O. 21 DE OCTUBRE DE 2015)
-
 El apeo aprobado confiere al promovente la posesión del inmueble contra los dueños de las propiedades colindantes que hubieren prestado su conformidad, o que habiéndose opuesto al deslinde fueren judicialmente vencidos o se les hubiere tenido por desistidos de su oposición en términos de los dos artículos que anteceden. Respecto de terceros que no hayan sido oídos, la posesión sólo se adquirirá por el transcurso de más de un año u otro título legal.
 
 ###### Artículo 670.
-
-*REFORMADO, P.O. 21 DE OCTUBRE DE 2015*
 
 Los gastos del apeo se harán por quien lo promueva, y en caso de oposición, será condenado en costas del juicio la persona que fuere vencida.
 
 ## TRANSITORIOS
 
-**Artículo Primero.**
-
-El presente Código iniciará su vigencia, previa publicación en el Periódico Oficial del Estado, según el o los distritos judiciales de que se trate, de la manera siguiente:
+Artículo Primero. El presente Código iniciará su vigencia, previa publicación en el Periódico Oficial del Estado, según el o los distritos judiciales de que se trate, de la manera siguiente:
 
 En el Distrito Judicial Morelos: el veintiocho de octubre de dos mil quince.
 
 Y en el resto de los Distritos Judiciales: el veinticuatro de febrero de dos mil dieciséis.
 
-**Artículo Segundo.**
+*[Artículo reformado mediante Decreto No. 967-2015 XI P.E. publicado en el P.O.E. No. 77 del 26 de septiembre de 2015]*
 
-El Código de Procedimientos Civiles de 1974 seguirá rigiendo en lo conducente, en los procedimientos iniciados con anterioridad a la aplicación del nuevo código y hasta la total solución de los mismos.
+Artículo Segundo. El Código de Procedimientos Civiles de 1974 seguirá rigiendo en lo conducente, en los procedimientos iniciados con anterioridad a la aplicación del nuevo código y hasta la total solución de los mismos.
 
-**Artículo Tercero.**
-
-No procederá la acumulación de procesos, cuando alguno de ellos esté sometido al código anterior y otro a éste código.
+Artículo Tercero. No procederá la acumulación de procesos, cuando alguno de ellos esté sometido al código anterior y otro a éste código.
 
 D A D O en el Salón de Sesiones del Poder Legislativo, en la ciudad de Chihuahua, Chih., a los veintiséis días del mes de junio del año dos mil catorce.
 
 PRESIDENTE. DIP. PEDRO ADALBERTO VILLALOBOS FRAGOSO. Rúbrica. SECRETARIO. DIP. ELISEO COMPEÁN FERNÁNDEZ. Rúbrica. SECRETARIA. DIP. MAYRA GUADALUPE CHÁVEZ JIMÉNEZ. Rúbrica.
 
-Por tanto mando se imprima, publique, circule y se le dé el debido cumplimiento.
+Por tanto mando se imprima, publique, circule y se le dé el debido cumplimento.
 
-En la Ciudad de Chihuahua, Palacio de Gobierno del Estado, a los diecisiete días del mes de julio del año dos mil catorce.
+En la ciudad de Chihuahua, Palacio de Gobierno del Estado, a los diecisiete días del mes de julio del año dos mil catorce.
 
 EL GOBERNADOR CONSTITUCIONAL DEL ESTADO. LIC. CÉSAR HORACIO DUARTE JÁQUEZ. Rúbrica. EL SECRETARIO GENERAL DE GOBIERNO. RAYMUNDO ROMERO MALDONADO. Rúbrica.
 
-N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.
+DECRETO No. 1018-2015 I P.O., mediante el cual en lo específico se reforman, adicionan y derogan diversos artículos del Código de Procedimientos Civiles del Estado de Chihuahua y en lo general se adecúan sus disposiciones, tomando en cuenta tanto lo expuesto por la Ley Federal para Prevenir y Eliminar la Discriminación, así como por los lineamientos derivados de los compromisos normativos internacionales, asumiendo las recomendaciones prácticas que facilitarán la comunicación libre de sexismo.
 
-P.O. 5 DE AGOSTO DE 2015.
+Publicado en el Periódico Oficial del Estado No. 84 del 21 de octubre de 2015
 
-**Artículo ÚNICO.**
+ARTÍCULO PRIMERO.- EN LO ESPECÍFICO. SE REFORMAN: La fracción IV del artículo 3; la fracción V de artículo 7; la fracción IV del artículo 8; el artículo 9 y artículo 54; el primer párrafo del artículo 64; el artículo 72; el primer y cuarto párrafo del artículo 74; el primer y segundo párrafo del artículo 80; el artículo 148; el segundo y tercer párrafo del artículo 238; los artículos 239 y 240; el artículo 261; el segundo párrafo del artículo 267; el tercer párrafo del artículo 268; el artículo 287; el primer párrafo del artículo 300; los artículos 301 y 309; y el artículo 629; SE ADICIONAN: La fracción V del artículo 8; un artículo 129-Bis; y un segundo párrafo del artículo 571; SE DEROGAN: El segundo párrafo del artículo 2; la fracción II del artículo 5, y se recorren las fracciones III y IV; la fracción III del artículo 242 y se retrae la fracción IV; el último párrafo del artículo 313; y el segundo párrafo del artículo 568; todos del Código de Procedimientos Civiles del Estado de Chihuahua.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO SEGUNDO.- EN LO GENERAL. SE ADECUAN: Tomado en cuenta, tanto lo expuesto por la Ley Federal para Prevenir y Eliminar la Discriminación, así como por los lineamientos derivados de los compromisos normativos internacionales, mismos que han sido promovidos por el Consejo Nacional para Prevenir la Discriminación (Conapred), el Instituto Nacional de las Mujeres (Inmujeres) y la Secretaría del Trabajo y Previsión Social (STPS), se han asumido las recomendaciones prácticas que facilitarán la comunicación libre de sexismo, lo anterior, para quedar en los siguientes términos:
 
-P.O. 26 DE SEPTIEMBRE DE 2015.
+**TRANSITORIO**
 
-**Artículo ÚNICO.**
+ARTÍCULO ÚNICO.- El presente Código de Procedimientos Civiles del Estado, atendiendo a lo dispuesto por el Artículo Único del Decreto número 967/2015 XI P.E., de fecha 21 de septiembre de 2015, y previa publicación en el Periódico Oficial del Estado, iniciará su vigencia, en el Distrito Judicial Morelos, el día veintiocho de octubre de dos mil quince; en el resto de los Distritos Judiciales, el veinticuatro de febrero de dos mil dieciséis.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+D A D O en el Salón de Sesiones del Poder Legislativo, en la ciudad de Chihuahua, Chih., a los veinte días del mes de octubre del año dos mil quince.
 
-P.O. 21 DE OCTUBRE DE 2015.
+PRESIDENTE. DIP. LUIS FERNANDO RODRÍGUEZ GINER. Rúbrica. SECRETARIO. DIP. ROGELIO LOYA LUNA. Rúbrica. SECRETARIO. DIP. ROSEMBERG LOERA CHAPARRO. Rúbrica.
 
-**Artículo ÚNICO.**
+Por tanto mando se imprima, publique, circule y se le dé el debido cumplimiento.
 
-El presente Código de Procedimientos Civiles del Estado, atendiendo a lo dispuesto por el Artículo Único del Decreto número 967/2015 XI P.E., de fecha 21 de septiembre de 2015, y previa publicación en el Periódico Oficial del Estado, iniciará su vigencia, en el Distrito Judicial Morelos, el día veintiocho de octubre de dos mil quince; en el resto de los Distritos Judiciales, el veinticuatro de febrero de dos mil dieciséis.
+En la Ciudad de Chihuahua, Palacio de Gobierno del Estado, a los veinte días del mes de octubre del año dos mil quince.
 
-P.O. 1 DE FEBRERO DE 2017.
+EL GOBERNADOR CONSTITUCIONAL DE ESTADO. LIC. CÉSAR HORACIO DUARTE JÁQUEZ. Rúbrica. EL SECRETARIO GENERAL DE GOBIERNO. MARIO TREVIZO SALAZAR. Rúbrica.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO NO. LXV/RFCOD/0115/2016 I P.O., MEDIANTE EL CUAL SE REFORMAN DIVERSOS ARTÍCULOS DEL CÓDIGO DE PROCEDIMIENTOS CIVILES DEL ESTADO”.]*
+DECRETO No. LXV/RFCLC/0266/2017 I P.E., mediante el cual se reforman disposiciones de la Constitución Política, así como de diversas Leyes y Código, todos del Estado de Chihuahua, en materia de desindexación del salario mínimo.
 
-**Artículo ÚNICO.**
+Publicado en el Periódico Oficial del Estado No. 15 del 22 de febrero de 2017
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO OCTAVO.- Se reforman los artículos 45, párrafo segundo; 57; 63, párrafo quinto; 121, párrafo primero, fracción II; 124, primer párrafo, fracción II; 192; 256; 278; 315, fracción V, párrafo segundo; 320, tercer párrafo; 325, párrafo primero; 330, párrafo segundo; 364, fracción I; 449 y 626, párrafo primero, todos del Código de Procedimientos Civiles del Estado de Chihuahua.
 
-P.O. 22 DE FEBRERO DE 2017.
+**TRANSITORIOS**
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. LXV/FRCLC/0266/2017 I P.E.”.]*
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, de conformidad a lo dispuesto por el último párrafo del artículo 202 de la Constitución Política del Estado de Chihuahua.
 
-**Artículo PRIMERO.**
+ARTÍCULO SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente Decreto, entendiéndose que la Unidad de Medida y Actualización será aplicable exclusivamente para los fines previstos en la Norma Federal que le da origen y en las presentes reformas, y que, cuando en las leyes se aluda al salario mínimo y su uso o referencia resulte aplicable, se tendrá como tal el salario mínimo diario general vigente en la Capital del Estado, salvo disposición en contrario.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, de conformidad a lo dispuesto por el último párrafo del artículo 202 de la Constitución Política del Estado de Chihuahua.
+ARTÍCULO TERCERO.- El salario mínimo no podrá ser utilizado como índice, unidad, base, medida o referencia para fines ajenos a su naturaleza.
 
-**Artículo SEGUNDO.**
+D A D O en el Salón de Sesiones del Poder Legislativo, en la ciudad de Chihuahua, Chih., a los veintiséis días del mes de enero del año dos mil diecisiete.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto, entendiéndose que la Unidad de Medida y Actualización será aplicable exclusivamente para los fines previstos en la Norma Federal que le da origen y en las presentes reformas, y que, cuando en las leyes se aluda al salario mínimo y su uso o referencia resulte aplicable, se tendrá como tal el salario mínimo diario general vigente en la Capital del Estado, salvo disposición en contrario.
+PRESIDENTA. DIP. BLANCA AMELIA GÁMEZ GUTIÉRREZ. Rúbrica. SECRETARIA. DIP. ROCÍO GRISEL SÁENZ RAMÍREZ. Rúbrica. SECRETARIO. DIP. JESÚS VILLARREAL MACÍAS. Rúbrica.
 
-**Artículo TERCERO.**
+Por tanto mando se imprima, publique, circule y se le dé el debido cumplimiento.
 
-El salario mínimo no podrá ser utilizado como índice, unidad, base, medida o referencia para fines ajenos a su naturaleza.
+En la Ciudad de Chihuahua, Palacio de Gobierno del Estado, a los veinte días del mes de febrero del año dos mil diecisiete.
+
+EL GOBERNADOR CONSTITUCIONAL DEL ESTADO. LIC. JAVIER CORRAL JURADO. Rúbrica. EL SECRETARIO GENERAL DE GOBIERNO. MTRO. SERGIO CÉSAR ALEJANDRO JÁUREGUI ROBLES. Rúbrica.
+
+ÍNDICE POR ARTÍCULOS
+
+TEMAS | ARTICULOS
+
+TÍTULO PRELIMINAR DISPOSICIONES GENERALES | DEL 1 AL 8
+
+TÍTULO PRIMERO ACCIONES Y EXCEPCIONES CAPÍTULO I ACCIONES | DEL 9 AL 39
+
+CAPÍTULO II EXCEPCIONES | DEL 40 AL 63
+
+TÍTULO SEGUNDO REGLAS GENERALES DEL PROCEDIMIENTO CAPÍTULO I CAPACIDAD, PERSONALIDAD Y REPRESENTACIÓN PROCESAL | DEL 64 AL 72
+
+CAPÍTULO II ACTUACIONES | DEL 73 AL 97
+
+CAPÍTULO III AUDIENCIAS | DEL 98 AL 108
+
+CAPÍTULO IV RESOLUCIONES JUDICIALES | DEL 109 AL 119
+
+CAPÍTULO V CORRECCIONES DISCIPLINARIAS Y MEDIOS DE APREMIO | DEL 120 AL 124
+
+CAPÍTULO VI TÉRMINOS JUDICIALES | DEL 125 AL 129
+
+CAPÍTULO VII NOTIFICACIONES | DEL 130 AL 144
+
+CAPÍTULO VIII EXHORTOS Y DESPACHOS | DEL 145 AL 155
+
+CAPÍTULO IX COSTAS | DEL 156 AL 160
+
+TÍTULO TERCERO COMPETENCIA CAPÍTULO I DISPOSICIONES GENERALES | DEL 161 AL 166
+
+CAPÍTULO II REGLAS PARA LA FIJACIÓN DE LA COMPETENCIA | DEL 167 AL 173
+
+TÍTULO CUARTO IMPEDIMIENTOS, EXCUSAS Y RECUSACIONES CAPÍTULO I EXCUSAS | DEL 174 AL 176
+
+CAPÍTULO II RECUSACIÓN SECCIÓN PRIMERA QUIÉNES PUEDEN PROPONERLA | DEL 177 AL 180
+
+SECCIÓN SEGUNDA NEGOCIOS EN QUE NO TIENE LUGAR LA RECUSACIÓN | 181
+
+SECCIÓN TERCERA TIEMPO EN QUE DEBE PROPONERSE LA RECUSACIÓN | 182 Y 183
+
+SECCIÓN CUARTA EFECTOS DE LA RECUSACIÓN | DEL 184 AL 187
+
+SECCIÓN QUINTA SUBSTANCIACIÓN Y DECISIÓN DE LA RECUSACIÓN | DEL 188 AL 195
+
+TÍTULO QUINTO ACTOS PREJUDICIALES CAPÍTULO I MEDIOS PREPARATORIOS A JUICIO | DEL 196 AL 208
+
+CAPÍTULO II PRELIMINARES DE CONSIGNACIÓN | DEL 209 AL 218
+
+CAPÍTULO III PROVIDENCIAS PRECAUTORIAS | DEL 219 AL 238
+
+TÍTULO SEXTO JUICIO ORDINARIO CAPÍTULO I DEMANDA, CONTESTACIÓN Y FIJACIÓN DE LA LITIS | DEL 239 AL 254
+
+CAPÍTULO II AUDIENCIA PRELIMINAR | DEL 255 AL 263
+
+CAPÍTULO III AUDIENCIA DE JUICIO | 264 Y 265
+
+CAPÍTULO IV INCIDENTES | DEL 266 AL 268
+
+CAPÍTULO V PRUEBAS SECCIÓN PRIMERA REGLAS GENERALES | DEL 269 AL 278
+
+SECCIÓN SEGUNDA NATURALEZA DE LOS MEDIOS DE PRUEBA PARTICULAR Y DE LA FORMA DE PRACTICARLOS A)CONFESIÓN | DEL 279 AL 294
+
+B)PRUEBA DOCUMENTAL | DEL 295 AL 313
+
+C)PRUEBA PERICIAL | DEL 314 AL 320
+
+D) RECONOCIMIENTO O INSPECCIÓN JUDICIAL | DEL 321 AL 323
+
+E)PRUEBA TESTIMONIAL | DEL 324 AL 334
+
+F)FOTOGRAFÍAS, COPIAS FOTOSTÁTICAS Y DEMÁS ELEMENTOS DE PRUEBA DERIVADOS DE LOS AVANCES DE LA CIENCIA Y LA TECNOLOGÍA | 335 Y 336
+
+G)PRESUNCIONES | DEL 337 AL 340
+
+SECCIÓN TERCERA VALOR JUDICIAL DE LAS PRUEBAS | DEL 341 AL 363
+
+CAPÍTULO VI SENTENCIA EJECUTORIA | DEL 364 AL 368
+
+TÍTULO SÉPTIMO DISPOSICIONES ESPECIALES CAPÍTULO I ACCIONES ESPECIALES | DEL 369 AL 383
+
+CAPÍTULO II PROCEDIMIENTO EN CASO DE REBELDÍA | DEL 384 AL 387
+
+TÍTULO OCTAVO JUICIOS SUCESORIOS CAPÍTULO I DISPOSICIONES GENERALES | DEL 388 AL 401
+
+CAPÍTULO II SUCESIÓN TESTAMENTARIA | DEL 402 AL 417
+
+CAPÍTULO III INTESTADOS | DEL 418 AL 430
+
+CAPÍTULO IV INVENTARIO Y AVALÚO | DEL 431 AL 443
+
+CAPÍTULO V ADMINISTRACIÓN Y RENDICIÓN DE CUENTAS | DEL 444 AL 465
+
+CAPÍTULO VI LIQUIDACIÓN DE LA HERENCIA | DEL 466 AL 469
+
+CAPÍTULO VII PARTICIÓN DE LA HERENCIA | DEL 470 AL 483
+
+CAPÍTULO VIII TRAMITACIÓN EXTRAJUDICIAL DE LAS SUCESIONES | 484 AL 489
+
+CAPÍTULO IX PROCEDIMIENTO SUCESORIO ESPECIAL | DEL 490 AL 492
+
+TÍTULO NOVENO EJECUCIÓN DE SENTENCIAS CAPÍTULO I DISPOSICIONES GENERALES | DEL 493 AL 516
+
+CAPÍTULO II EMBARGOS | DEL 517 AL 548
+
+CAPÍTULO III REMATES | DEL 549 AL 583
+
+CAPÍTULO IV EJECUCIÓN DE SENTENCIAS Y DEMÁS RESOLUCIONES DICTADAS POR LOS TRIBUNALES DEL DISTRITO FEDERAL, LOS ESTADOS Y TRIBUNALES EXTRANJEROS | DEL 584 AL 588
+
+TÍTULO DÉCIMO ACUMULACIÓN DE AUTOS | DEL 589 AL 601
+
+TÍTULO DÉCIMO PRIMERO TERCERÍAS | DEL 602 AL 614
+
+TÍTULO DÉCIMO SEGUNDO RECURSOS CAPÍTULO I REGLAS GENERALES | DEL 615 AL 619
+
+CAPÍTULO II RECURSO DE REVOCACIÓN | DEL 620 AL 623
+
+CAPÍTULO III RECURSO DE APELACIÓN SECCIÓN PRIMERA REGLAS GENERALES | DEL 624 AL 631
+
+SECCIÓN SEGUNDA TRÁMITE DE LA APELACIÓN | DEL 632 AL 640
+
+CAPÍTULO IV RECURSO DE DENEGADA APELACIÓN | DEL 641 AL 646
+
+TÍTULO DÉCIMO TERCERO JURISDICCIÓN VOLUNTARIA CAPÍTULO I DISPOSICIONES GENERALES | DEL 647 AL 657
+
+CAPÍTULO II INFORMACIONES AD PERPÉTUAM | DEL 658 AL 660
+
+CAPÍTULO III APEO O DESLINDE | DEL 661 AL 670
+
+TRANSITORIOS | DEL PRIMERO AL TERCERO
+
+DECRETO 1018-2015 I P.O. | TRANSITORIO: ARTÍCULO ÚNICO ARTICULO PRIMERO ARTÍCULO SEGUNDO
+
+**TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.E. | DEL PRIMERO AL TERCERO**
