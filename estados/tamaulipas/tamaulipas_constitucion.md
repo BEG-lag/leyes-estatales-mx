@@ -19,6 +19,15 @@ pending_reforms:
   in_force: '2026-12-19'
   articles:
   - '17'
+article_notes:
+- article: '20'
+  kind: invalidez
+  since: '2015-09-11'
+  note: 'La Suprema Corte declaró inválido el párrafo sexto del apartado A de la base II: desde «El partido político local que no obtenga, al menos, el tres por ciento del total de la votación estatal emitida en» hasta «locales, siempre y cuando conserven su registro a nivel nacional» (acción de inconstitucionalidad 45/2015 y sus acumuladas 46/2015 y 47/2015, resolutivo sexto; efectos desde el 11-09-2015).'
+- article: '20'
+  kind: invalidez
+  since: '2015-09-11'
+  note: 'La Suprema Corte declaró inválido el párrafo tercero del apartado C: desde «Durante el tiempo que comprendan las campañas electorales y hasta la conclusión de la respectiva jornada comicial» hasta «o las necesarias para la protección civil en casos de emergencia» (acción de inconstitucionalidad 45/2015 y sus acumuladas 46/2015 y 47/2015, resolutivo sexto; efectos desde el 11-09-2015).'
 ---
 
 # Constitución Política del Estado de Tamaulipas

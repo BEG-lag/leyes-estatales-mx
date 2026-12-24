@@ -47,6 +47,27 @@ pending_reforms:
   in_force: '2026-12-16'
   articles:
   - '221'
+article_notes:
+- article: '13'
+  kind: invalidez_total
+  since: '2017-11-26'
+  note: 'La Suprema Corte declaró inválido este artículo, con efectos retroactivos al 26-11-2017, y también la fracción I del apartado A reformada el 12-04-2019, con efectos retroactivos al 13-04-2019 (acción de inconstitucionalidad 143/2017, resolutivo segundo; se notificó al congreso el 09-07-2019). El congreso conserva el texto y el primer párrafo del apartado A se reformó el 05-07-2019: lee la sentencia antes de citarlo.'
+- article: '198'
+  kind: invalidez
+  since: '2017-11-26'
+  note: 'La Suprema Corte declaró inválidas estas palabras del párrafo primero: «sea o» (acción de inconstitucionalidad 148/2017, resolutivo cuarto; efectos desde el 26-11-2017).'
+- article: '199'
+  kind: invalidez
+  since: '2017-11-26'
+  note: 'La Suprema Corte declaró inválidos el encabezado «Aborto no punible»; estas palabras del párrafo primero: «Se excusará de pena por aborto y»; y estas del párrafo primero de la fracción I: «dentro de las doce semanas siguientes a la concepción» (acción de inconstitucionalidad 148/2017, resolutivo cuarto; efectos desde el 26-11-2017).'
+- article: '224'
+  kind: invalidez
+  since: '2021-09-10'
+  note: 'La Suprema Corte declaró inválidos los párrafos primero y segundo de la fracción II (acción de inconstitucionalidad 148/2017, resolutivo quinto; efectos desde el 10-09-2021). El segundo es: «En los supuestos de esta fracción, el delito se perseguirá por querella». El primero que marca la sentencia es el anterior a la reforma del 12-04-2019, distinto del que muestra este texto: lee la sentencia.'
+- article: '291'
+  kind: invalidez
+  since: '2020-10-28'
+  note: 'La Suprema Corte declaró inválido el último párrafo en su versión del decreto 780, de octubre de 2020 (acción de inconstitucionalidad 302/2020, resolutivo segundo; efectos desde el 28-10-2020). El que muestra este texto es otro, reformado el 23-02-2021: lee la sentencia antes de citarlo.'
 ---
 
 # Código Penal de Coahuila de Zaragoza

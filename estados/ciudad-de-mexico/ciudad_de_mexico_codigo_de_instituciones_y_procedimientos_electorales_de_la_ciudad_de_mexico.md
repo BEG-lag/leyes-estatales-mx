@@ -24,7 +24,6 @@ pending_reforms:
 - published: '2026-07-13'
   gazette: Gaceta Oficial de la Ciudad de México
   in_force: '2026-07-14'
-  exceptions: true
   articles:
   - '4'
   - 106 Bis

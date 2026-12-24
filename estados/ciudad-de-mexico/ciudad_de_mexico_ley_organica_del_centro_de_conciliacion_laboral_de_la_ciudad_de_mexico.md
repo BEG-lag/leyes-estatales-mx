@@ -15,7 +15,6 @@ pending_reforms:
 - published: '2026-07-13'
   gazette: Gaceta Oficial de la Ciudad de México
   in_force: '2026-07-14'
-  exceptions: true
   articles:
   - '11'
 audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 13-07-2026 que este texto no incluye.

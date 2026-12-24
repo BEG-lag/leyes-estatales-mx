@@ -36,6 +36,19 @@ pending_reforms:
   - '362'
   - '363'
 transitory_source: 'Suprema Corte de Justicia de la Nación: el congreso publica menos transitorios'
+article_notes:
+- article: '59'
+  kind: invalidez
+  since: '2023-10-26'
+  note: 'La Suprema Corte declaró inválidas estas palabras del párrafo último: «En todos los supuestos previstos en el artículo 422 del Código Nacional de Procedimientos Penales» (acción de inconstitucionalidad 221/2023, resolutivos segundo y tercero; efectos retroactivos al 26-10-2023; se notificó al congreso el 19-06-2024).'
+- article: '296'
+  kind: invalidez
+  since: '2021-03-05'
+  note: 'La Suprema Corte declaró inválidas estas palabras del párrafo primero: «privación de derechos relativos a la familia» (acción de inconstitucionalidad 60/2021, resolutivo segundo; efectos desde el 05-03-2021).'
+- article: '426'
+  kind: invalidez
+  since: '2025-03-29'
+  note: 'La Suprema Corte declaró inválidas estas palabras del segundo párrafo: «y en su caso, la suspensión del derecho para ejercer actividades en corporaciones de seguridad pública o de las fuerzas armadas» (acción de inconstitucionalidad 55/2025, resolutivos segundo y tercero; efectos desde el 29-03-2025).'
 ---
 
 # Código Penal para el Estado de Tamaulipas

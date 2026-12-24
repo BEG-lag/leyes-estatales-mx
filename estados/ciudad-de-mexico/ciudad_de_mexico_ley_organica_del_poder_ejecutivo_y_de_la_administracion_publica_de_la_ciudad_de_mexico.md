@@ -36,7 +36,7 @@ pending_reforms:
 - published: '2026-07-13'
   gazette: Gaceta Oficial de la Ciudad de México
   in_force: '2026-07-14'
-  exceptions: true
+  exceptions: 'El art. 28, fracciones LII, LIII, LIX, LX y LXI, se aplica cuando funcione el nuevo órgano de la Contraloría: lee los transitorios.'
   articles:
   - '28'
 - published: '2026-12-16'

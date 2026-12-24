@@ -12,6 +12,25 @@ publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-10-15'
 audit: coincide
 audit_date: '2026-12-19'
+article_notes:
+- article: '773'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo 4º transitorio del Código Familiar, P.O. del 08-11-1983) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '778'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo 4º transitorio del Código Familiar, P.O. del 08-11-1983) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '779'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo 4º transitorio del Código Familiar, P.O. del 08-11-1983) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '780'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo 4º transitorio del Código Familiar, P.O. del 08-11-1983) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '788'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo 4º transitorio del Código Familiar, P.O. del 08-11-1983) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
+- article: '789'
+  kind: contradiccion
+  note: 'Las fuentes se contradicen: la Suprema Corte lo da por derogado (artículo 4º transitorio del Código Familiar, P.O. del 08-11-1983) y el congreso del estado lo publica completo. Confírmalo en el periódico oficial.'
 ---
 
 # Código Civil para el Estado de Hidalgo

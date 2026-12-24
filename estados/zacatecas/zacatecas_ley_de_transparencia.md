@@ -12,6 +12,35 @@ publisher: H. Congreso del Estado de Zacatecas
 captured: '2026-12-23'
 audit: coincide
 audit_date: '2026-12-23'
+article_notes:
+- article: '2'
+  kind: invalidez
+  since: '2026-04-21'
+  note: 'La Suprema Corte declaró inválidas estas palabras de la fracción I: «partidos políticos» y «o sindicato» (controversia constitucional 193/2025, resolutivo tercero; efectos desde el 21-04-2026).'
+- article: '3'
+  kind: invalidez
+  since: '2026-04-21'
+  note: 'La Suprema Corte declaró inválidas estas palabras de la fracción V: desde «el Instituto Electoral del Estado, por cuanto hace al acceso a la información pública de los partidos políticos con» hasta «por cuanto hace al acceso a la información pública de los sindicatos» (controversia constitucional 193/2025, resolutivo tercero; efectos desde el 21-04-2026).'
+- article: '3'
+  kind: invalidez
+  since: '2026-04-21'
+  note: 'La Suprema Corte declaró inválidas estas palabras de la fracción XXIII: «partidos políticos» y «o sindicato» (controversia constitucional 193/2025, resolutivo tercero; efectos desde el 21-04-2026).'
+- article: '6'
+  kind: invalidez
+  since: '2026-04-21'
+  note: 'La Suprema Corte declaró inválidas estas palabras: «partidos políticos» y «o sindicato» (controversia constitucional 193/2025, resolutivo tercero; efectos desde el 21-04-2026).'
+- article: '154'
+  kind: invalidez
+  since: '2026-04-21'
+  note: 'La Suprema Corte declaró inválidas estas palabras del primer párrafo: «o a las y los miembros de los sindicatos, partidos políticos» (controversia constitucional 193/2025, resolutivo tercero; efectos desde el 21-04-2026).'
+- article: '166'
+  kind: invalidez
+  since: '2026-04-21'
+  note: 'La Suprema Corte declaró inválido el primer párrafo: desde «Ante incumplimientos en materia de transparencia y acceso a la información por parte de los partidos políticos, las» hasta «establecidas para los partidos políticos en las leyes aplicables» (controversia constitucional 193/2025, resolutivo tercero; efectos desde el 21-04-2026).'
+- article: '166'
+  kind: invalidez
+  since: '2026-04-21'
+  note: 'La Suprema Corte declaró inválidas estas palabras del párrafo segundo: «sindicatos» (controversia constitucional 193/2025, resolutivo tercero; efectos desde el 21-04-2026).'
 ---
 
 # Ley de Transparencia y Acceso a la Información Pública del Estado de Zacatecas

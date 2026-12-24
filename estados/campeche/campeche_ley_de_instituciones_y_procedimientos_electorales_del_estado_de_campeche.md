@@ -16,7 +16,7 @@ pending_reforms:
   gazette: Periódico Oficial del Estado de Campeche
   decree: '283'
   in_force: '2026-08-29'
-  exceptions: true
+  exceptions: 'La no reelección y el nepotismo se aplican desde el proceso electoral de 2030.'
   articles:
   - '1'
   - '4'

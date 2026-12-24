@@ -12,6 +12,47 @@ publisher: H. Congreso del Estado de Colima
 captured: '2026-12-23'
 audit: coincide
 audit_date: '2026-12-23'
+article_notes:
+- article: '16'
+  kind: invalidez
+  since: '2020-05-18'
+  note: 'La Suprema Corte declaró inválido el numeral 1: «1. Es facultad originaria del Ejecutivo del Estado regular, coordinar, conducir y vigilar la política y el servicio de movilidad y de transporte en el Estado» (controversia constitucional 91/2017, resolutivo tercero; sentencia del 18-05-2020). Si la controversia la promovió un municipio, la invalidez sólo vale para las partes (jurisprudencia P./J. 72/96).'
+- article: '17'
+  kind: invalidez
+  since: '2020-05-18'
+  note: 'La Suprema Corte declaró inválida la fracción XXXIV del numeral 1: «XXXIV. Modificar los itinerarios, horarios y frecuencias previamente autorizadas en atención al interés público y a la demanda del transporte» (controversia constitucional 91/2017, resolutivo tercero; sentencia del 18-05-2020). Si la controversia la promovió un municipio, la invalidez sólo vale para las partes (jurisprudencia P./J. 72/96).'
+- article: '65'
+  kind: invalidez
+  since: '2020-05-18'
+  note: 'La Suprema Corte declaró inválido el numeral 2: «2. La Secretaría será la encargada de fomentar una cultura de respeto al derecho a la movilidad de sus habitantes y visitantes, garantizando la seguridad, la protección de la vida, la cortesía, y el respeto a la diversidad» (controversia constitucional 91/2017, resolutivo tercero; sentencia del 18-05-2020). Si la controversia la promovió un municipio, la invalidez sólo vale para las partes (jurisprudencia P./J. 72/96).'
+- article: '99'
+  kind: invalidez
+  since: '2020-05-18'
+  note: 'La Suprema Corte declaró inválido el numeral 2: desde «2. La Secretaría deberá desarrollar las normas, lineamientos, políticas y proyectos que promuevan el acceso seguro» hasta «asegurando que existan los espacios adecuados para sus usuarios» (controversia constitucional 91/2017, resolutivo tercero; sentencia del 18-05-2020). Si la controversia la promovió un municipio, la invalidez sólo vale para las partes (jurisprudencia P./J. 72/96).'
+- article: '109'
+  kind: invalidez
+  since: '2020-05-18'
+  note: 'La Suprema Corte declaró inválido el numeral 4: desde «4. El Ejecutivo del Estado podrá implementar sistemas de control, supervisión y cobro de estacionamiento de vehículos» hasta «especializados a quienes se les otorgue un permiso o concesión» (controversia constitucional 91/2017, resolutivo tercero; sentencia del 18-05-2020). Si la controversia la promovió un municipio, la invalidez sólo vale para las partes (jurisprudencia P./J. 72/96).'
+- article: '109'
+  kind: invalidez
+  since: '2020-05-18'
+  note: 'La Suprema Corte declaró inválido el numeral 5: desde «5. La operación de los sistemas de cobro de estacionamiento en vía pública estará a cargo de la Secretaría, así como a» hasta «de acuerdo a las disposiciones que ahí se establezcan» (controversia constitucional 91/2017, resolutivo tercero; sentencia del 18-05-2020). Si la controversia la promovió un municipio, la invalidez sólo vale para las partes (jurisprudencia P./J. 72/96).'
+- article: '112'
+  kind: invalidez
+  since: '2020-05-18'
+  note: 'La Suprema Corte declaró inválido el numeral 2: «2. La Secretaría será la responsable de establecer y aprobar el mobiliario urbano utilizado para sujetar, resguardar y/o custodiar bicicletas por tiempo determinado, junto con las características de fabricación y mantenimiento» (controversia constitucional 91/2017, resolutivo tercero; sentencia del 18-05-2020). Si la controversia la promovió un municipio, la invalidez sólo vale para las partes (jurisprudencia P./J. 72/96).'
+- article: '112'
+  kind: invalidez
+  since: '2020-05-18'
+  note: 'La Suprema Corte declaró inválido el numeral 3: desde «3. La Secretaría será la responsable de determinar y aprobar todas aquellas estructuras, objetos y elementos de» hasta «luminarias, depósitos de basura, casetas, paraderos entre otros» (controversia constitucional 91/2017, resolutivo tercero; sentencia del 18-05-2020). Si la controversia la promovió un municipio, la invalidez sólo vale para las partes (jurisprudencia P./J. 72/96).'
+- article: '158'
+  kind: invalidez
+  since: '2020-05-18'
+  note: 'La Suprema Corte declaró inválido el numeral 2: desde «2. Dichos servicios podrán ser operados por la Secretaría, o bien a través de un tercero con un contrato de operación» hasta «viales detectadas por las tecnologías y comparendos digitales» (controversia constitucional 91/2017, resolutivo tercero; sentencia del 18-05-2020). Si la controversia la promovió un municipio, la invalidez sólo vale para las partes (jurisprudencia P./J. 72/96).'
+- article: '270'
+  kind: invalidez
+  since: '2020-05-18'
+  note: 'La Suprema Corte declaró inválida la fracción IV del numeral 3: «IV. Carriles exclusivos» (controversia constitucional 91/2017, resolutivo tercero; sentencia del 18-05-2020). Si la controversia la promovió un municipio, la invalidez sólo vale para las partes (jurisprudencia P./J. 72/96).'
 ---
 
 # Ley de Movilidad Sustentable para el Estado de Colima

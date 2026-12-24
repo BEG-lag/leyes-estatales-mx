@@ -12,6 +12,23 @@ publisher: H. Congreso del Estado de Chihuahua
 captured: '2026-12-23'
 audit: coincide
 audit_date: '2026-12-23'
+article_notes:
+- article: '36'
+  kind: invalidez
+  since: '2026-09-29'
+  note: 'La Suprema Corte declaró inválidas estas palabras del párrafo duodécimo: desde «En el uso de su facultad reglamentaria, los acuerdos generales, lineamientos, reglamentos y resoluciones que emita el» hasta «o el registro de candidaturas previstas en esta Constitución» (acción de inconstitucionalidad 96/2026 y sus acumuladas 97/2026, 99/2026 y 103/2026, resolutivo octavo; efectos desde el 29-09-2026).'
+- article: '37'
+  kind: invalidez
+  since: '2026-09-29'
+  note: 'La Suprema Corte declaró inválidas estas palabras del párrafo cuarto: desde «Para la interpretación y aplicación de las normas previstas en materia electoral, los órganos del Estado deberán» hasta «o el registro de candidaturas previstas en esta Constitución» (acción de inconstitucionalidad 96/2026 y sus acumuladas 97/2026, 99/2026 y 103/2026, resolutivo octavo; efectos desde el 29-09-2026).'
+- article: '170'
+  kind: invalidez
+  since: '2020-01-16'
+  note: 'La Suprema Corte declaró inválida la fracción IV: «IV. Las Sindicaturas Municipales» (controversia constitucional 271/2017, resolutivo segundo; efectos desde el 16-01-2020). Si la controversia la promovió un municipio, la invalidez sólo vale para las partes (jurisprudencia P./J. 72/96).'
+- article: '178'
+  kind: invalidez
+  since: '2020-01-16'
+  note: 'La Suprema Corte declaró inválido el párrafo último de la fracción III: «Se exceptúa del anterior párrafo lo relativo a la figura del Síndico» (controversia constitucional 271/2017, resolutivo segundo; efectos desde el 16-01-2020). Si la controversia la promovió un municipio, la invalidez sólo vale para las partes (jurisprudencia P./J. 72/96).'
 ---
 
 # Constitución Política del Estado Libre y Soberano de Chihuahua

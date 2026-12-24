@@ -12,6 +12,15 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-23'
 audit: coincide
 audit_date: '2026-12-23'
+article_notes:
+- article: '4'
+  kind: invalidez
+  since: '2026-06-18'
+  note: 'La Suprema Corte declaró inválidas estas palabras del último párrafo: «conforme a los términos establecidos por la Ley General y la presente Ley» (controversia constitucional 255/2025, resolutivo segundo; efectos desde el 18-06-2026).'
+- article: '8'
+  kind: invalidez
+  since: '2026-06-18'
+  note: 'La Suprema Corte declaró inválidas estas palabras de la fracción X: «o seguridad nacional» (controversia constitucional 255/2025, resolutivo tercero; efectos desde el 18-06-2026).'
 ---
 
 # Ley de Transparencia, Acceso a la Información Pública y Apertura Institucional para el Estado de Baja California

@@ -12,6 +12,11 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-23'
 audit: coincide
 audit_date: '2026-12-23'
+article_notes:
+- article: '287'
+  kind: invalidez
+  since: '2021-01-27'
+  note: 'La Suprema Corte declaró inválidas estas palabras del párrafo primero: «y forme parte de su activo fijo» (acción de inconstitucionalidad 98/2018, resolutivo cuarto; efectos desde el 27-01-2021 según la Suprema Corte; el congreso anota que se le notificó el 29-01-2021).'
 ---
 
 # Ley de Movilidad y Seguridad Vial

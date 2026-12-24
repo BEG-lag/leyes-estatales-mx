@@ -19,6 +19,15 @@ pending_reforms:
   in_force: '2026-12-05'
   articles:
   - '188'
+article_notes:
+- article: '309'
+  kind: invalidez
+  since: '2020-07-28'
+  note: 'La Suprema Corte declaró inválidas estas palabras de la fracción I: «por nacimiento» (acción de inconstitucionalidad 157/2017, resolutivo segundo; efectos desde el 28-07-2020).'
+- article: '309'
+  kind: invalidez
+  since: '2020-07-28'
+  note: 'La Suprema Corte declaró inválida la fracción III: «III. No tener antecedentes penales» (acción de inconstitucionalidad 157/2017, resolutivo segundo; efectos desde el 28-07-2020).'
 ---
 
 # Ley de Transporte y Movilidad Sustentable para el Estado de Coahuila de Zaragoza

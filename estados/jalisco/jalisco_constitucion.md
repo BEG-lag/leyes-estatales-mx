@@ -13,6 +13,19 @@ captured: '2026-12-23'
 audit: coincide
 audit_date: '2026-12-23'
 audit_note: El congreso no publica en ese documento los transitorios de la última reforma.
+article_notes:
+- article: '13'
+  kind: invalidez
+  since: '2020-09-30'
+  note: 'La Suprema Corte declaró inválido el párrafo tercero de la fracción VIII: desde «Los plazos señalados en el párrafo anterior podrán reducirse hasta en 30 días» hasta «artículo 105 fracción II de la Constitución Política de los Estados Unidos Mexicanos» (acción de inconstitucionalidad 165/2020 y sus acumuladas 166/2020 y 234/2020, resolutivo tercero; efectos desde el 30-09-2020).'
+- article: '52'
+  kind: invalidez
+  since: '2016-06-15'
+  note: 'La Suprema Corte declaró inválido el segundo párrafo: desde «Los tribunales garantizarán el control de convencionalidad de los derechos humanos en todas sus actuaciones» hasta «constitucionales o jurisprudencia que manifieste lo contrario» (acción de inconstitucionalidad 75/2015, resolutivo segundo; efectos desde el 15-06-2016).'
+- article: '91'
+  kind: invalidez
+  since: '2019-09-25'
+  note: 'La Suprema Corte declaró inválida la reforma de la fracción II y revivió su texto anterior: «II. El procedimiento previsto en la legislación penal, previa declaración de procedencia para los servidores públicos en los casos previstos por esta Constitución» (controversia constitucional 99/2016, resolutivos cuarto y quinto; efectos desde el 25-09-2019). Este texto aún muestra la fracción invalidada.'
 ---
 
 # Constitución Política del Estado de Jalisco

@@ -12,6 +12,15 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-23'
 audit: coincide
 audit_date: '2026-12-23'
+article_notes:
+- article: '155'
+  kind: invalidez
+  since: '2020-03-28'
+  note: 'La Suprema Corte declaró inválidas estas palabras de la fracción X: «así como cuidar el uso del lenguaje, evitando proferir palabras obscenas u ofensivas» (acción de inconstitucionalidad 194/2020, resolutivo cuarto; efectos desde el 28-03-2020).'
+- article: '166'
+  kind: invalidez
+  since: '2023-03-08'
+  note: 'La Suprema Corte declaró inválida la fracción IV: «IV. Cuando el solicitante sea un servidor público de la administración pública, así como sus cónyuges, parientes consanguíneos en línea recta, sin limitación de grado» (acción de inconstitucionalidad 194/2020, resolutivo quinto; efectos desde el 08-03-2023).'
 ---
 
 # Ley de Movilidad Sustentable y Transporte del Estado de Baja California

@@ -17,7 +17,7 @@ pending_reforms:
   gazette: Diario Oficial del Estado de Yucatán
   decree: 263/2026
   in_force: '2027-01-01'
-  exceptions: true
+  exceptions: 'Con reglas temporales para 2027 sobre retenciones y avisos: lee el transitorio Segundo.'
   articles:
   - 20-Bis
   - 20-E
